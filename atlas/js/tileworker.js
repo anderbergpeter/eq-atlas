@@ -4,7 +4,7 @@ const N = 128, T = 256;
 onmessage = async (e) => {
   const { id, url, span, hmin, hstep, fine } = e.data;
   try {
-    const r = await fetch(url); if (!r.ok) throw new Error(r.status); const b = new Uint8Array(await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()); const dv = new DataView(b.buffer);
+    const r = await fetch(url); if (!r.ok) throw new Error(r.status); const all = +r.headers.get('content-length') || 130000; let got = 0; const b = new Uint8Array(await new Response(r.body.pipeThrough(new TransformStream({ transform(c, t) { got += c.length; postMessage({ id, part: Math.min(1, got / all) }); t.enqueue(c); } })).pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()); const dv = new DataView(b.buffer);
     const W = 131, h = new Float32Array(W * W); let p = 0, mn = 1e9, mx = -1e9; for (let j = 0; j < W; j++) { let q = 0; for (let i = 0; i < W; i++, p += 2) { q = (q + dv.getUint16(p, true)) & 65535; const v = q * hstep + hmin; h[j * W + i] = v; if (v < mn) mn = v; if (v > mx) mx = v; } }
     const un = () => { const o = new Uint8Array(T * T * 4); for (let c = 0; c < 4; c++) for (let j = 0; j < T; j++) { let a = 0; for (let i = 0; i < T; i++) { a = (a + b[p++]) & 255; o[(j * T + i) * 4 + c] = a; } } return o; }; const col = un(), mat = un();
     const H = (i, j) => h[(j + 1) * W + i + 1]; const st = span / N;

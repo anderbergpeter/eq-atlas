@@ -11,7 +11,7 @@ const ROOT = path.resolve(import.meta.dirname, '../..'); export const TMP = path
 export const TURN = new Set(['unrest', 'mistmoore', 'cazicthule']);
 // Unrest is entered through a square, zigzagging brick tunnel. Each zone holds one half and a copy of the other's; the real halves meet
 // at GATE (Unrest's own coordinates). Since Unrest is turned, its outer half is mirrored so that the way leads on to Cauldron instead of back.
-import { karnor, dreadlands } from './castle.mjs'; import { delve, delved } from './delve.mjs'; import { bores, setRim, loopAt, LINK, tubes } from './bore.mjs'; import { river } from './river.mjs'; import { CRAG, crag, rise } from './crag.mjs';
+import { karnor, dreadlands } from './castle.mjs'; import { delve, delved } from './delve.mjs'; import { bores } from './bore.mjs'; import { river } from './river.mjs'; import { CRAG, crag, rise } from './crag.mjs';
 export const TUNNEL_AT = [304, 2144, 90]; // Unrest's place seen from Cauldron
 /** centre line of the tunnel from the yard of Unrest to the open ground in Cauldron, each half in its own zone's coordinates */
 export const TUNNEL_WAY = { unrest: [[0, 70], [0, 30], [0, -40], [100, -40], [200, -10], [270, -10], [270, -77], [323, -77], [323, -107]], cauldron: [[627, 2005], [697, 2005], [697, 1935], [704, 1900], [690, 1860], [690, 1828], [684, 1800], [680, 1768], [680, 1715]] };
@@ -90,7 +90,6 @@ export function loadZone(z) {
   if (z === 'butcher') for (let i = inst.length - 1; i >= 0; i--) if (/^btow/.test(inst[i].name)) inst.splice(i, 1); // the leaning rocks that look like giant stumps
   bores(z, meshes, inst); if (z === 'firiona' || z === 'lakeofillomen') river(z, meshes); const caves = !quick.on && delved(z, kind(z)) ? delve(z, meshes, inst, TOWN.has(z)) : []; return { a, meshes, inst, texInfo, caves };
 }
-{ let rim = null; setRim(() => rim ||= loopAt(tubes(loadZone('dreadlands').meshes), LINK.to, 40)); }
 
 /** fill cells below `lim` from their surroundings, coarse to fine */
 export function pushpull(src, W, H, lim) {
