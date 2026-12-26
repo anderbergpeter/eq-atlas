@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Norrath</title>
-<link rel="stylesheet" href="./css/atlas.css">
+<link rel="stylesheet" href="./css/atlas.css?v=9d603d047e">
 </head>
 <body>
 <div id="view"></div>
@@ -65,11 +65,16 @@
 
 <div id="intro"><h1>Norrath</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
-<script type="importmap">{ "imports": { "three": "../vendor/three/build/three.module.js" } }</script>
+<!-- stamp: written by tools/stamp.mjs -->
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=9d603d047e","./js/gfx.js":"./js/gfx.js?v=9d603d047e","./js/hollow.js":"./js/hollow.js?v=9d603d047e","./js/labels.js":"./js/labels.js?v=9d603d047e","./js/plants.js":"./js/plants.js?v=9d603d047e","./js/sky.js":"./js/sky.js?v=9d603d047e","./js/structs.js":"./js/structs.js?v=9d603d047e","./js/terrain.js":"./js/terrain.js?v=9d603d047e","./js/ui.js":"./js/ui.js?v=9d603d047e","./js/ultra.js":"./js/ultra.js?v=9d603d047e","./js/walk.js":"./js/walk.js?v=9d603d047e"}}</script>
+<script>window.V = {"js":"9d603d047e","data":"be2be19448","tex":"840cd717e1"};</script>
+<!-- /stamp -->
 <script>
+  // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
+  if (window.V && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) fetch('./version.json?' + Date.now(), { cache: 'no-store' }).then((r) => r.json()).then(async (n) => { const id = [n.js, n.data, n.tex].join(); if (id === [V.js, V.data, V.tex].join() || sessionStorage.getItem('norrath-new') === id) return; sessionStorage.setItem('norrath-new', id); await fetch(location.pathname, { cache: 'reload' }); location.reload(); }).catch(() => {});
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=9d603d047e" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 </body>
 </html>

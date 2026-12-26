@@ -73,6 +73,7 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 | `paintworld.mjs`, `means.json` | Our own surfaces in `tex/world.webp` (`node paint.mjs world`) and their mean colours |
 | `rays.mjs` | Rays through a zone: light, shadow and a check for gaps |
 | `labels.mjs` | Place names and zone exits |
+| `../stamp.mjs` | Run before publishing: stamps the program, the data and the textures, so that no browser mixes an old edition with a new one |
 
 **Exactly from the game:** terrain, roads, water, buildings, dungeons and where every tree stands.
 **Replaced:** the trees, the grass and the fine texture of the ground are modern.
