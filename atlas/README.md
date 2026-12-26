@@ -27,12 +27,12 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 
 | Input | What it does |
 |---|---|
-| Scroll | Zoom toward the pointer |
+| Scroll | Zoom toward the pointer. Over deep water the zoom goes on below the surface |
 | Drag / right-drag | Move / turn and tilt |
 | Click, double-click | Zone info, zoom in |
 | W A S D, Q E | Move and turn |
 | F | Fly freely: mouse and WASD, E or space up, Q down, Shift is faster |
-| V, the Walk button | Go on foot at natural size: mouse and WASD, Shift runs, space jumps. Floors, stairs and walls are solid. V takes off again |
+| V, the Walk button | Go on foot at natural size: mouse and WASD, Shift runs, space jumps. Floors, stairs and walls are solid. In water you swim: look down or press Q to dive, space to rise. V takes off again |
 | Arrow down / up | Go down into the nearest dungeon, change floor |
 | T, the Trees slider | Trees off and on, or how many are shown |
 | L, M, N, H, / | Names, clouds, north up, help, search |
@@ -46,7 +46,7 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 |---|---|
 | `s3d.mjs`, `image.mjs` | Read the client's archives (`.s3d`), zone files (`.wld`) and textures |
 | `classify.mjs` | Decides what every texture is (grass, road, cliff, water, building) and which plant every object is |
-| `zones.mjs` | Rasters the ground of each zone with the game's own heights and colours, 8 feet a square |
+| `zones.mjs` | Rasters the ground of each zone with the game's own heights and colours, 8 feet a square. Where two dungeons share a tunnel (Upper and Lower Guk, Solusek A and B, Neriak) the end walls between them are removed |
 | `layout.mjs` | Places the zones: zone lines pull together, land masses push apart, the sea ends up at one level. Zones that share streets or corridors in the client (Freeport, Commonlands and Ro, Cabilis, Qeynos, Felwithe) are fixed to each other (`RIGID`), checked against the client's own maps |
 | `foot.mjs`, `hang.mjs` | Build up the ground under the cities, and list what still hangs in the air |
 | `compose.mjs` | One height field for everything. The land between the zones is invented and eroded |

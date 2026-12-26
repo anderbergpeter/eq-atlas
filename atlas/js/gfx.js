@@ -28,7 +28,7 @@ vec3 skyCol(vec3 d){
 // optical depth through an atmosphere that thins with height, so the view from above stays clear
 vec3 aerial(vec3 c, vec3 wp){
   if(uIndoor>.5) return c;
-  if(uWet>.01){ float q=distance(wp,uCam); vec3 A=exp(-q*vec3(.050,.021,.023)); vec3 f=mix(vec3(.006,.030,.030),vec3(.030,.120,.115),sat(uWet*2.-1.))*(.35+dot(uSkyC,vec3(.9))); return c*A+f*(1.-A); }
+  if(uWet>.01){ float q=distance(wp,uCam); vec3 A=exp(-q*vec3(.050,.021,.023)*(uWet>1.5?.24:1.)); vec3 f=mix(vec3(.006,.030,.030),vec3(.030,.120,.115),sat(uWet*2.-1.))*(.35+dot(uSkyC,vec3(.9))); return c*A+f*(1.-A); }
   vec3 v=wp-uCam; float d=length(v); const float H=5200.; float a=exp(-max(uCam.y,0.)/H), b=exp(-max(wp.y,0.)/H); float dy=(wp.y-uCam.y)/H;
   float k=abs(dy)>.001 ? (a-b)/dy : a; float od=d*abs(k)*2.05e-5*uHaze;
   vec3 dir=v/d; float dn=sat(-dir.y); vec3 sc=mix(skyCol(normalize(vec3(dir.x,max(dir.y,.02),dir.z))),uSkyC*.27+uHorC*.03,smoothstep(.03,.55,dn));
