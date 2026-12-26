@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="sv">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,9 +11,9 @@
 <div id="labels"></div>
 
 <header>
-  <button id="home" title="Hela världen (Esc)">Norrath</button>
-  <nav id="conts" aria-label="Kontinenter"></nav>
-  <div id="search"><input id="q" type="text" placeholder="Sök zon eller plats" autocomplete="off" spellcheck="false" aria-label="Sök zon eller plats"><div id="hits"></div></div>
+  <button id="home" title="Whole world (Esc)">Norrath</button>
+  <nav id="conts" aria-label="Continents"></nav>
+  <div id="search"><input id="q" type="text" placeholder="Search zone or place" autocomplete="off" spellcheck="false" aria-label="Search zone or place"><div id="hits"></div></div>
 </header>
 
 <aside id="panel" hidden></aside>
@@ -23,44 +23,52 @@
 <div id="storeys" hidden></div>
 
 <footer>
-  <label id="tod" title="Tid på dygnet"><span id="clock">17:36</span><input id="hour" type="range" min="0" max="24" step="0.1" value="17.6" aria-label="Tid på dygnet"></label>
-  <label id="trees" title="Hur mycket träd som visas (T stänger av och på)"><span>Träd</span><input id="treeamt" type="range" min="0" max="100" step="5" value="100" aria-label="Mängd träd"></label>
-  <button id="b-names" aria-pressed="true" title="Namn (L)">Namn</button>
-  <button id="b-clouds" aria-pressed="true" title="Moln (M)">Moln</button>
-  <button id="b-walk" aria-pressed="false" title="Landa och gå till fots (V)">Gå</button>
-  <button id="b-fly" aria-pressed="false" title="Flyg fritt (F)">Flyg</button>
-  <label id="gfx" title="Grafik: högre är vackrare men kräver ett starkare grafikkort (G stegar)"><span>Grafik</span><input id="gfxlev" type="range" min="0" max="4" step="1" value="2" aria-label="Grafik"><output id="gfxname">Medel</output></label>
-  <button id="b-help" aria-pressed="false" title="Kontroller (H)">Hjälp</button>
-  <button id="compass" title="Vrid mot norr (N)"><i></i></button>
+  <label id="tod" title="Time of day"><span id="clock">17:36</span><input id="hour" type="range" min="0" max="24" step="0.1" value="17.6" aria-label="Time of day"></label>
+  <label id="trees" title="How many trees are shown (T turns them off and on)"><span>Trees</span><input id="treeamt" type="range" min="0" max="100" step="5" value="100" aria-label="Amount of trees"></label>
+  <button id="b-names" aria-pressed="true" title="Names (L)">Names</button>
+  <button id="b-clouds" aria-pressed="true" title="Clouds (M)">Clouds</button>
+  <button id="b-walk" aria-pressed="false" title="Land and go on foot (V)">Walk</button>
+  <button id="b-fly" aria-pressed="false" title="Fly freely (F)">Fly</button>
+  <label id="gfx" title="Graphics: higher looks better but needs a stronger graphics card (G steps through)"><span>Graphics</span><input id="gfxlev" type="range" min="0" max="4" step="1" value="2" aria-label="Graphics"><output id="gfxname">Medium</output></label>
+  <button id="b-say" aria-pressed="false" title="Tell us what looks wrong or could be better here">Feedback</button>
+  <button id="b-help" aria-pressed="false" title="Controls (H)">Help</button>
+  <button id="compass" title="Turn to north (N)"><i></i></button>
 </footer>
 
 <div id="stick" aria-hidden="true"><i></i></div>
 
 <div id="note" role="status" hidden></div>
 
+<form id="say" hidden>
+  <label for="saytext">What could be better here?</label>
+  <textarea id="saytext" maxlength="1500" rows="5" required placeholder="For example: the bridge ends in the air, or a house is missing"></textarea>
+  <p class="cred">This place and view are added for you: <b id="saywhere"></b>. Next, a page on GitHub opens where you can add a picture and press the button to send. It needs a free GitHub account, and anyone can read it, so leave out personal details.</p>
+  <div class="act"><button class="pill go" type="submit">Continue</button><button class="pill" type="button" id="sayno">Cancel</button></div>
+</form>
+
 <div id="help" hidden>
   <dl>
-    <dt>Scrolla</dt><dd>Zooma mot muspekaren, från hela världen ner till gräset</dd>
-    <dt>Dra</dt><dd>Flytta kartan</dd>
-    <dt>Högerdra</dt><dd>Vrid och luta (eller Shift + dra)</dd>
-    <dt>Klick</dt><dd>Zoninfo. Dubbelklick zoomar in</dd>
-    <dt>W A S D, Q E</dt><dd>Flytta och vrid</dd>
-    <dt>F</dt><dd>Flyg fritt: styr med musen och WASD. E eller mellanslag uppåt, Q neråt, Shift ger fart, F avslutar</dd>
-    <dt>V</dt><dd>Gå till fots: du landar där du är. WASD går, musen tittar, Shift springer, mellanslag hoppar. I vatten simmar du. Gå genom en zongräns så kommer du in. V lyfter igen</dd>
-    <dt>Pil ner / upp</dt><dd>Våningar i en dungeon. Zooma ut för att lämna den</dd>
-    <dt>T</dt><dd>Träd av och på. Reglaget Träd väljer hur många som visas</dd>
-    <dt>G</dt><dd>Nästa steg i grafiken. Reglaget Grafik går från mycket låg till mycket hög. Mycket hög kräver ett starkt grafikkort</dd>
-    <dt>Esc</dt><dd>Tillbaka till hela världen</dd>
+    <dt>Scroll</dt><dd>Zoom toward the pointer, from the whole world down to the grass</dd>
+    <dt>Drag</dt><dd>Move the map</dd>
+    <dt>Right-drag</dt><dd>Turn and tilt (or Shift + drag)</dd>
+    <dt>Click</dt><dd>Zone info. Double-click zooms in</dd>
+    <dt>W A S D, Q E</dt><dd>Move and turn</dd>
+    <dt>F</dt><dd>Fly freely: steer with the mouse and WASD. E or space goes up, Q down, Shift is faster, F ends it</dd>
+    <dt>V</dt><dd>Go on foot: you land where you are. WASD walks, the mouse looks, Shift runs, space jumps. In water you swim. Walk through a zone line to enter. V takes off again</dd>
+    <dt>Arrow down / up</dt><dd>Floors in a dungeon. Zoom out to leave it</dd>
+    <dt>T</dt><dd>Trees off and on. The Trees slider sets how many are shown</dd>
+    <dt>G</dt><dd>Next graphics step. The Graphics slider goes from very low to very high. Very high needs a strong graphics card</dd>
+    <dt>Esc</dt><dd>Back to the whole world</dd>
   </dl>
-  <p class="cred">Inofficiellt fanprojekt utan koppling till Daybreak Game Company. EverQuest är Daybreaks varumärke. Texturer från ambientCG och Poly Haven (CC0).</p>
+  <p class="cred">Unofficial fan project, not affiliated with Daybreak Game Company. EverQuest is a trademark of Daybreak. Textures from ambientCG and Poly Haven (CC0).</p>
 </div>
 
-<div id="intro"><h1>Norrath</h1><p id="status">Startar …</p></div>
+<div id="intro"><h1>Norrath</h1><p id="status">Starting …</p></div>
 
 <script type="importmap">{ "imports": { "three": "../vendor/three/build/three.module.js" } }</script>
 <script>
   // a dropped connection while the program itself loads: start over a few times instead of hanging
-  function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Kunde inte ladda världen. Ladda om sidan.</p>'); } }
+  function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
 <script type="module" src="./js/main.js" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 </body>

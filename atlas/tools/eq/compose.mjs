@@ -1,7 +1,7 @@
 // Step 3: one height field for all of Norrath. Zones keep their own terrain; the land between them is
 // invented (mountains, coasts) and eroded so that it looks natural.
 import fs from 'node:fs'; import path from 'node:path'; import v8 from 'node:v8';
-import { TMP, CELL, loadZone, pushpull, EQ, zoneData } from './zones.mjs'; import { carve } from './passes.mjs'; import { burrow, burrows } from './bore.mjs'; import { sink } from './river.mjs'; import { footing, pad } from './foot.mjs'; import { OUT, TERRACE } from './castle.mjs'; import { G, plant, sort } from './classify.mjs'; import { openS3D, parseWLD } from './s3d.mjs';
+import { TMP, CELL, allCaves, quick, loadZone, pushpull, EQ, zoneData } from './zones.mjs'; import { carve } from './passes.mjs'; import { burrow, burrows } from './bore.mjs'; import { lower } from './delve.mjs'; import { sink } from './river.mjs'; import { footing, pad } from './foot.mjs'; import { OUT, TERRACE } from './castle.mjs'; import { G, plant, sort } from './classify.mjs'; import { openS3D, parseWLD } from './s3d.mjs';
 export const S = 16; export const GX0 = -89088, GZ0 = -45056, GW = 11137, GH = 5633; // 16-unit grid (multiples of 1024 fit)
 const C = 64, CW = Math.ceil((GW - 1) * S / C) + 1, CH = Math.ceil((GH - 1) * S / C) + 1, Q = C / S;
 const t0 = Date.now(); const log = (...a) => console.log(((Date.now() - t0) / 1000).toFixed(1) + 's', ...a);
@@ -37,8 +37,9 @@ function yieldTo(p) { let gone = 0; for (const o of BESIDE[p.s]) { const q = pre
 const EARTH = new Set(['freportn', 'freportw', 'freporte']);
 function earth(r, cov, W, H) { const n = W * H, d = new Int8Array(n).fill(-1), q = [], from = new Int32Array(n); for (let i = 0; i < n; i++) if (cov[i] === 1 && r.cls[i] !== 255) { d[i] = 0; from[i] = i; q.push(i); } for (let a = 0; a < q.length; a++) { const i = q[a], x = i % W; if (d[i] >= 12) continue; for (const j of [x ? i - 1 : -1, x < W - 1 ? i + 1 : -1, i - W, i + W]) if (j >= 0 && j < n && d[j] < 0 && cov[j] === 1) { d[j] = d[i] + 1; const f = from[j] = from[i]; q.push(j); r.cls[j] = r.cls[f] === G.GRASS && r.sfl[j] < 1e5 ? G.DIRT : r.cls[f]; for (let k = 0; k < 3; k++) r.rgb[j * 3 + k] = r.rgb[f * 3 + k]; } } }
 
+const HOLD = { lakeofillomen: [[-4900, 1250, -2900, 3150, 24, 261]], burningwood: [[3420, -6840, 3980, -6560, 24, 300]] };
 export function prepZone(s, alone) {
-  const l = L[s]; let r = v8.deserialize(fs.readFileSync(path.join(TMP, s + '.v8'))); if (l.city) r = pad(r); if (SHARED[s]) r.inst = r.inst.filter((q) => !twin(s, q.n, q.x, q.z)); const { W, H } = r; const ocean = l.kind === 'ocean', n = W * H;
+  const l = L[s]; let r = v8.deserialize(fs.readFileSync(path.join(TMP, s + '.v8'))); if (l.city) r = pad(r); else if (HOLD[s]) r = pad(r, 56); if (SHARED[s]) r.inst = r.inst.filter((q) => !twin(s, q.n, q.x, q.z)); const { W, H } = r; const ocean = l.kind === 'ocean', n = W * H;
   const cov = new Uint8Array(n); // 1 land, 2 water
   for (let i = 0; i < n; i++) { const wet = r.wat[i] > -1e5 && r.wat[i] > r.g[i] - 0.5; if (r.h[i] > -1e5 && (r.face[i] === 1 || wet)) cov[i] = wet ? 2 : 1; else if (wet) cov[i] = 2; else if (l.city && r.face[i] === 1) cov[i] = 1; }
   if (SEWER.has(s)) for (let i = 0; i < n; i++) if (cov[i] === 2 && r.face[i] !== 1) cov[i] = 0;
@@ -54,6 +55,8 @@ export function prepZone(s, alone) {
   if (s === 'firiona') for (let i = 0; i < n; i++) if (cov[i] === 1) w[i] = Math.max(w[i], 18 * (1 - ss(520, 950, Math.hypot(r.x0 + (i % W) * CELL + 3593, r.z0 + (i / W | 0) * CELL - 198))));
   // solid ground under the walls and houses at the edge
   const foot = footing(s, r, cov, !!l.city); for (const [i, y, k] of foot) { cov[i] = 1; r.g[i] = r.h[i] = y; r.face[i] = 1; w[i] = k; if (l.city && r.sfl[i] < 1e5 && r.sfl[i] - y < 12 && r.cls[i] === 255) { r.cls[i] = G.DIRT; r.rgb[i * 3] = 118; r.rgb[i * 3 + 1] = 101; r.rgb[i * 3 + 2] = 68; } /* bare earth under a floor: nothing grows up through it */ }
+  // where two zones reach over each other the one with the fortress keeps its mountain, out to the last tower
+  if (HOLD[s]) for (const [x0, z0, x1, z1, k, y] of HOLD[s]) for (let i = 0; i < n; i++) { const x = r.x0 + (i % W) * CELL, z = r.z0 + (i / W | 0) * CELL, d = Math.hypot(Math.max(x0 - x, 0, x - x1), Math.max(z0 - z, 0, z - z1)); if (d > 420) continue; if (!cov[i]) { cov[i] = 1; r.g[i] = r.h[i] = y; r.face[i] = 1; r.cls[i] = G.ROCK ?? 0; } w[i] = Math.max(w[i], k * (1 - ss(40, 420, d))); }
   if (EARTH.has(s)) earth(r, cov, W, H);
   // rim of the zone's main body (not its narrow passages): blended into the surrounding land with a ragged edge
   const rim = new Float32Array(n); if (!l.city && !ocean) { const bd = chamfer((i) => din[i] > 210, W, H, CELL); for (let i = 0; i < n; i++) if (cov[i] === 1 && bd[i] < 300 && din[i] < 330) { const x = (i % W) * CELL, y = (i / W | 0) * CELL; rim[i] = 1 - ss(24, 110 + 190 * clamp(0.5 + fbm(x / 420, y / 420, 3) * 1.4, 0, 1), din[i]); } }
@@ -70,7 +73,7 @@ export function prepZone(s, alone) {
 export const lift = (v) => v < 12 ? 12 * Math.exp((v - 12) / 45) : v;
 export const SURF = Object.keys(L).filter((s) => L[s].kind === 'surface' || L[s].kind === 'ocean');
 
-if (process.argv[1] === import.meta.filename) {
+if (process.argv[1] === import.meta.filename) { quick.on = true;
   const se = new Float32Array(GW * GH), sh = new Float32Array(GW * GH), sw = new Float32Array(GW * GH), typ = new Uint8Array(GW * GH), lake = new Float32Array(GW * GH).fill(-1e6); // typ 1 land 2 water(sea level) 3 inland water
   const cRGB = [0, 1, 2].map(() => new Float32Array(CW * CH)), cM = Array.from({ length: 8 }, () => new Float32Array(CW * CH)), cW = new Float32Array(CW * CH), zid = new Int16Array(CW * CH).fill(-1), dens = new Float32Array(CW * CH);
   // plant sizes from the client models
@@ -145,7 +148,7 @@ if (process.argv[1] === import.meta.filename) {
   sink({ H: H16, typ, GW, GX0, GZ0, S }, ['firiona', 'lakeofillomen', 'warslikswood', 'timorous'], loadZone, log);
   // keep dry land clear of the surf except at the actual shore
   for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) { const o = y * GW + x; if (typ[o] === 2 || typ[o] === 3 || H16[o] < 0.5 || H16[o] > 8) continue; const c = Math.min(CH - 1, Math.round(y / Q)) * CW + Math.min(CW - 1, Math.round(x / Q)); if (lm[c] > 0) { const f = Math.min(7, inn[c] * 0.022); if (H16[o] < f) H16[o] = f + H16[o] * 0.12; } }
-  burrow({ H: H16, GW, GH, GX0, GZ0, S }, burrows(loadZone), log);
+  burrow({ H: H16, GW, GH, GX0, GZ0, S }, burrows(loadZone), log); lower({ H: H16, GW, GH, GX0, GZ0, S }, L, allCaves(), log);
   log('height range', mn.toFixed(0), mxh.toFixed(0));
   // ---- biome extension for the invented land
   const w8 = Float32Array.from(cW); for (let k = 0; k < 3; k++) for (let i = 0; i < w8.length; i++) cRGB[k][i] = w8[i] > 0 ? cRGB[k][i] / w8[i] : -1; for (const m of cM) for (let i = 0; i < w8.length; i++) m[i] = w8[i] > 0 ? m[i] / w8[i] : -1;

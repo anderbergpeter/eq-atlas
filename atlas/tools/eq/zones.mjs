@@ -11,7 +11,7 @@ const ROOT = path.resolve(import.meta.dirname, '../..'); export const TMP = path
 export const TURN = new Set(['unrest', 'mistmoore', 'cazicthule']);
 // Unrest is entered through a square, zigzagging brick tunnel. Each zone holds one half and a copy of the other's; the real halves meet
 // at GATE (Unrest's own coordinates). Since Unrest is turned, its outer half is mirrored so that the way leads on to Cauldron instead of back.
-import { karnor, dreadlands } from './castle.mjs'; import { bores, setRim, loopAt, LINK, tubes } from './bore.mjs'; import { river } from './river.mjs'; import { CRAG, crag, rise } from './crag.mjs';
+import { karnor, dreadlands } from './castle.mjs'; import { delve, delved } from './delve.mjs'; import { bores, setRim, loopAt, LINK, tubes } from './bore.mjs'; import { river } from './river.mjs'; import { CRAG, crag, rise } from './crag.mjs';
 export const TUNNEL_AT = [304, 2144, 90]; // Unrest's place seen from Cauldron
 /** centre line of the tunnel from the yard of Unrest to the open ground in Cauldron, each half in its own zone's coordinates */
 export const TUNNEL_WAY = { unrest: [[0, 70], [0, 30], [0, -40], [100, -40], [200, -10], [270, -10], [270, -77], [323, -77], [323, -107]], cauldron: [[627, 2005], [697, 2005], [697, 1935], [704, 1900], [690, 1860], [690, 1828], [684, 1800], [680, 1768], [680, 1715]] };
@@ -44,6 +44,8 @@ const MOUND = new Set(['unrest']);
 export function zoneData(file, joined = true) { const D = JSON.parse(fs.readFileSync(file)); for (const e of D.edges) { if (TURN.has(e.a) && e.ax != null) { e.ax = -e.ax; e.ay = -e.ay; } if (TURN.has(e.b) && e.bx != null) { e.bx = -e.bx; e.by = -e.by; }
   for (const [k, x, y, z] of [['a', 'ax', 'ay', 'az'], ['b', 'bx', 'by', 'bz']]) if (GATE[e[k]] && e.kind === 'line') [e[x], e[y], e[z]] = GATE[e[k]]; if (joined) for (const [k, o, x, y, z] of [['a', 'b', 'ax', 'ay', 'az'], ['b', 'a', 'bx', 'by', 'bz']]) { const g = JOIN[e[k] + '>' + e[o]]; if (g) [e[x], e[y], e[z]] = g; } } return D; }
 // Cities name their walls after shops ("bnkxwl01"), so there the shape decides: a texture used only on upright faces is masonry.
+// and out in the country these are walls, pillars, floors and roofs somebody built, though they are listed as ground
+const MADE = /^(ektow|hhcarv|efstones|efcol|efrbbt|ersymb|efcm|keedr|erbed|gukw|gukf1|nercling|pier[12]|gh\d|centwl|cenpole|fh(base|front|side)|well\d|chimney|aviflat|mtcling|bbdogmouth|bbnewstone|3stone|bbicon|3sdm|caz|r1\.|ogtofer_wl|pilon|templplain|temptowr|f1arena|coord|sbwarent|crjr1|gibrdg|tusk01|sarsym|jkurcol|jkurplaster|eptomwl|kurplaster|hgatep|kurcol|kerncol|ktowfrd|tombcol|konsym|hswalsym|kurfloorsym|vp01|garf|gob01|bluecol|antlers|coor\.|icsnow1pass|border01|wwentstone|wwcol|wwborder|[wb]chess|[wb]knight|stdwm|ablade|wgnom|wgnohatch|wwspike|horn01|cols\.|vp02|drtooth|templflor|avibranch|kruphse|comcol2|konflor|droflr|j?kurfloor|rygbase)/;
 const TOWN = new Set('grobb halas qrg oggok qeynos qeynos2 freporte freportn freportw rivervale cazicthule felwithea felwitheb erudnext paineel crushbone mistmoore unrest cabeast cabwest citymist karnor kael'.split(' '));
 const NATURE = /rock|rk\d*$|mnt|mount|mtn|cliff|tree|palette|grass|grs|dirt|trunk|canal|agua|underwa|slime|snow/, WALLNAME = /[xn]w0?\d|[xn]wl|trm\d|trim|hedge|extwal|entryway|slabs$|cywleav/;
 function masonry(meshes) { const q = {}; for (const m of meshes) for (let t = 0; t < m.pmat.length; t++) { const mt = m.mats[m.pmat[t]]; if (mt?.cls?.k !== K.GROUND) continue; const P = m.pos, [a, b, c] = [0, 1, 2].map((i) => m.idx[t * 3 + i] * 3); const u = [P[b] - P[a], P[b + 1] - P[a + 1], P[b + 2] - P[a + 2]], w = [P[c] - P[a], P[c + 1] - P[a + 1], P[c + 2] - P[a + 2]]; const x = u[1] * w[2] - u[2] * w[1], y = u[2] * w[0] - u[0] * w[2], z = u[0] * w[1] - u[1] * w[0], A = Math.hypot(x, y, z); if (!A) continue; const e = q[mt.tex] ||= [0, 0]; e[0] += A; if (Math.abs(z) / A < 0.12) e[1] += A; } const set = new Set(); for (const n in q) { const s = n.replace(/\.\w+$/, ''); if (WALLNAME.test(s) || (q[n][1] / q[n][0] > 0.85 && !NATURE.test(s))) set.add(n); } for (const m of meshes) for (const mt of m.mats) if (mt?.cls?.k === K.GROUND && set.has(mt.tex)) mt.cls = { k: K.STRUCT }; }
@@ -56,6 +58,10 @@ function twins(z, meshes) { const [ox, oz, boxes] = TWIN[z], at = (m, t, x, w) =
   const F = []; for (const m of loadZone('freportw').meshes) for (let t = 0; t < m.pmat.length; t++) if (solid(m, t)) { const v = at(m, t, 0, 0); if (near(v)) { const f = face(v); if (f) F.push(f); } }
   let n = 0; for (const m of meshes) for (let t = 0; t < m.pmat.length; t++) { if (!solid(m, t)) continue; const v = at(m, t, ox, oz); if (!near(v)) continue; const f = face(v); if (!f) continue; const c = [0, 1, 2].map((k) => (v[0][k] + v[1][k] + v[2][k]) / 3), G = F.filter((g) => g.n[0] * f.n[0] + g.n[1] * f.n[1] + g.n[2] * f.n[2] > .99 && Math.abs(g.n[0] * c[0] + g.n[1] * c[1] + g.n[2] * c[2] - g.d) < .8);
     if ([c, ...v.map((p) => p.map((q, k) => q * .8 + c[k] * .2))].every((p) => G.some((g) => has(g, p)))) { n++; for (let q = 1; q < 3; q++) m.idx[t * 3 + q] = m.idx[t * 3]; } } return n; }
+/** set by who has no use for the caves' faces */
+export const quick = { on: false };
+let kinds = null; const kind = (z) => (kinds ||= JSON.parse(fs.readFileSync(path.join(TMP, 'layout.json'))))[z]?.kind;
+export const allCaves = () => fs.readdirSync(TMP).filter((f) => f.startsWith('cave.')).flatMap((f) => JSON.parse(fs.readFileSync(path.join(TMP, f))));
 export function loadZone(z) {
   const a = openS3D(EQ + z + '.s3d'); const w = parseWLD(a.get(z + '.wld'));
   const meshes = w.meshes(); const tex = new Map();
@@ -64,7 +70,14 @@ export function loadZone(z) {
   let inst = []; if (a.has('objects.wld')) inst = parseWLD(a.get('objects.wld')).instances().filter((i, k) => !(k === 0 && i.name === '') );
   // Freeport's floors, roofs and wall tops ("vltflor1", "brownrf1", "freetop1") carry shop names too: only its earth, grass and water beds are land
   if (/^freport/.test(z)) for (const m of meshes) for (const mt of m.mats) if (mt?.cls?.k === K.GROUND && !/^(dirt|grass|grs|aquaduc)/.test(mt.tex)) mt.cls = { k: K.STRUCT }; else if (/^aquad/.test(mt?.tex || '')) mt.cls = { k: K.GROUND, t: G.ROCK };
-  if (TOWN.has(z)) masonry(meshes); if (CRAG[z]) crag(z, meshes, pushpull, inst);
+  if (TOWN.has(z)) masonry(meshes); else if (kind(z) === 'surface') for (const m of meshes) for (const mt of m.mats) if (mt?.cls?.k === K.GROUND && MADE.test(mt.tex)) mt.cls = { k: K.STRUCT, made: true };
+  // the bridge, its gatehouse and the spires stand on the line between North and South Karana, and the arch of rock on the line to East Karana:
+  // the game keeps a whole copy in each zone. North Karana's are the ones shown
+  if (z === 'southkarana') { for (const m of meshes) for (let t = 0; t < m.pmat.length; t++) { if (m.mats[m.pmat[t]]?.cls?.k !== K.STRUCT) continue; const i = m.idx[t * 3] * 3, x = -m.pos[i + 1], y = -m.pos[i]; if (y > -2330 || x < -1060 || x > -750) continue; let k = m.mats.findIndex((q) => q?.gone); if (k < 0) k = m.mats.push({ gone: true, cls: { k: K.SKIP } }) - 1; m.pmat[t] = k; } inst = inst.filter((p) => !(-p.x < -2330 && -p.y > -1060 && -p.y < -750)); }
+  // the ruin by the walls of Cabilis: its two great floors reach into the city next door, so it stands on the grass
+  if (z === 'lakeofillomen') for (const m of meshes) for (let t = 0; t < m.pmat.length; t++) { if (!/^kurfloor/.test(m.mats[m.pmat[t]]?.tex || '')) continue; const v = [0, 1, 2].map((q) => m.idx[t * 3 + q] * 3), x = v.map((i) => -m.pos[i + 1]), y = v.map((i) => -m.pos[i]); if (Math.min(...x) < 5500 || Math.max(...y) > -5300 || Math.max(Math.max(...x) - Math.min(...x), Math.max(...y) - Math.min(...y)) < 90) continue; let k = m.mats.findIndex((q) => q?.gone); if (k < 0) k = m.mats.push({ gone: true, cls: { k: K.SKIP } }) - 1; m.pmat[t] = k; }
+  if (z === 'eastkarana') inst = inst.filter((p) => p.name !== 'nb');
+  if (CRAG[z]) crag(z, meshes, pushpull, inst);
   // the towers of the City of Mist float in the game, each on its own clod of earth: that earth belongs to the tower, not to the land
   if (z === 'citymist') for (const m of meshes) for (let t = 0; t < m.pmat.length; t++) { const mt = m.mats[m.pmat[t]]; if (mt?.cls?.k !== K.GROUND || Math.min(...[0, 1, 2].map((q) => m.pos[m.idx[t * 3 + q] * 3 + 2])) < 200) continue; let k = m.mats.findIndex((q) => q?.clod === mt.tex); if (k < 0) k = m.mats.push({ ...mt, cls: { k: K.STRUCT }, clod: mt.tex }) - 1; m.pmat[t] = k; }
   if (TURN.has(z)) { for (const p of new Set(meshes.map((m) => m.pos))) for (let i = 0; i < p.length; i += 3) { p[i] = -p[i]; p[i + 1] = -p[i + 1]; } for (const i of inst) { i.x = -i.x; i.y = -i.y; i.rot[2] += 180; } }
@@ -75,7 +88,7 @@ export function loadZone(z) {
   if (z === 'karnor') karnor(meshes); if (z === 'dreadlands') dreadlands(meshes, inst);
   if (TUNNEL[z]) for (const m of meshes) if (!m.tunnel) for (let t = 0; t < m.pmat.length; t++) { const v = [0, 1, 2].map((q) => m.idx[t * 3 + q] * 3), X = v.map((i) => -m.pos[i + 1]), Z = v.map((i) => -m.pos[i]); if (TUNNEL[z](Math.min(...X), Math.max(...X), Math.min(...Z), Math.max(...Z), m.mats[m.pmat[t]]?.tex || '')) for (let q = 1; q < 3; q++) m.idx[t * 3 + q] = m.idx[t * 3]; }
   if (z === 'butcher') for (let i = inst.length - 1; i >= 0; i--) if (/^btow/.test(inst[i].name)) inst.splice(i, 1); // the leaning rocks that look like giant stumps
-  bores(z, meshes, inst); if (z === 'firiona' || z === 'lakeofillomen') river(z, meshes); return { a, meshes, inst, texInfo };
+  bores(z, meshes, inst); if (z === 'firiona' || z === 'lakeofillomen') river(z, meshes); const caves = !quick.on && delved(z, kind(z)) ? delve(z, meshes, inst, TOWN.has(z)) : []; return { a, meshes, inst, texInfo, caves };
 }
 { let rim = null; setRim(() => rim ||= loopAt(tubes(loadZone('dreadlands').meshes), LINK.to, 40)); }
 
@@ -91,7 +104,7 @@ export function pushpull(src, W, H, lim) {
 export const isPool = (z, x, y) => z === 'unrest' && Math.abs(x) <= 40 && y >= 228 && y <= 302;
 
 export function raster(z) {
-  const { meshes, inst } = loadZone(z);
+  const { meshes, inst, caves } = loadZone(z); fs.writeFileSync(path.join(TMP, 'cave.' + z), JSON.stringify(caves));
   let x0 = 1e9, z0 = 1e9, x1 = -1e9, z1 = -1e9;
   for (const m of meshes) if (m.tunnel !== 'bore') for (let t = 0; t < m.pmat.length; t++) { const c = m.mats[m.pmat[t]]?.cls?.k; if (!c || c === K.WATER) continue; for (let q = 0; q < 3; q++) { const i = m.idx[t * 3 + q] * 3, X = -m.pos[i + 1], Z = -m.pos[i]; if (X < x0) x0 = X; if (X > x1) x1 = X; if (Z < z0) z0 = Z; if (Z > z1) z1 = Z; } }
   x0 = Math.floor(x0 / CELL) * CELL; z0 = Math.floor(z0 / CELL) * CELL; const W = Math.ceil((x1 - x0) / CELL) + 1, H = Math.ceil((z1 - z0) / CELL) + 1;

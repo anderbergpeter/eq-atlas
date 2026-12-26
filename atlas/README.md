@@ -1,86 +1,90 @@
 # Norrath
 
-Hela Project 1999-världen som ett enda landskap i webbläsaren. Zooma från alla fem kontinenterna ner till
-grässtråna, gå ner i dungeons våning för våning och kliv genom portalerna till planen.
+The whole Project 1999 world as a single landscape in the browser. Zoom from all five continents down to the
+blades of grass, go down into the dungeons floor by floor, and step through the portals to the planes.
 
-## Starta
+## Start
 
-1. Kör **`Bygg Norrath.bat`** en gång. Den läser din EverQuest-installation och skapar `atlas/world/`
-   (cirka 300 MB, några minuter). Kräver Node 22 eller senare och Google Chrome.
-   Ligger spelet någon annanstans: `node atlas/tools/eq/build.mjs "D:/Spel/EverQuest"`.
-2. Kör **`Starta Norrath Atlas.bat`** (kräver Python) och öppna `http://localhost:8139/atlas/`.
+1. Run **`Bygg Norrath.bat`** once. It reads your EverQuest installation and creates `atlas/world/`
+   (about 300 MB, a few minutes). Needs Node 22 or later and Google Chrome.
+   If the game is somewhere else: `node atlas/tools/eq/build.mjs "D:/Games/EverQuest"`.
+2. Run **`Starta Norrath Atlas.bat`** (needs Python) and open `http://localhost:8139/atlas/`.
 
-`atlas/world/` innehåller modeller och texturer ur spelklienten. De tillhör Daybreak, ligger därför utanför
-git och ska inte publiceras eller delas.
+`atlas/world/` holds models and textures from the game client. They belong to Daybreak, so they are kept out of
+git and must not be published or shared.
 
-## Den publika versionen (`atlas/open/`)
+## The public edition (`atlas/open/`)
 
-Saknas `atlas/world/`, som på GitHub Pages, visas i stället `atlas/open/`. Den innehåller inga modeller eller
-texturer ur spelet: hus, murar, broar, dungeons och plan är nybyggda med egna ytor och CC0-texturer, och
-markfärgerna är egna. Formerna är uppmätta i spelet: terrängen, trädens platser och varje byggnads väggar, tak,
-höjder och material. Unrest är modellerat för hand efter samma mått. Väggar, golv, tak och de flesta
-möbler följer de uppmätta formerna nära; statyer, stenblock, träd och ytornas bilder är egna.
-Visa den lokalt med `http://localhost:8139/atlas/?open`. Bygg om den med `node atlas/tools/eq/build.mjs --open`.
+When `atlas/world/` is missing, as on GitHub Pages, `atlas/open/` is shown instead. It holds no models or
+textures from the game: houses, walls, bridges, dungeons and planes are built anew with surfaces of our own and CC0
+textures, and the colours of the land are our own. The shapes are measured in the game: the terrain, where every tree
+stands, and the walls, roofs, heights and materials of every building. Unrest is modelled by hand from the same measures.
+Walls, floors, roofs and most furniture follow the measured shapes closely; statues, boulders, trees and the pictures on the
+surfaces are our own.
+See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atlas/tools/eq/build.mjs --open`.
 
-## Styrning
+## Controls
 
-| Inmatning | Funktion |
+| Input | What it does |
 |---|---|
-| Scrolla | Zooma mot muspekaren |
-| Dra / högerdra | Flytta / vrid och luta |
-| Klick, dubbelklick | Zoninfo, zooma in |
-| W A S D, Q E | Flytta och vrid |
-| F | Flyg fritt: mus och WASD, E eller mellanslag uppåt, Q neråt, Shift ger fart |
-| V, knappen Gå | Gå till fots i naturlig storlek: mus och WASD, Shift springer, mellanslag hoppar. Golv, trappor och väggar håller emot. V lyfter igen |
-| Pil ner / upp | Gå ner i närmaste dungeon, byt våning |
-| T, reglaget Träd | Träd av och på, eller hur många som visas |
-| L, M, N, H, / | Namn, moln, norr upp, hjälp, sök |
-| Esc | Hela världen |
+| Scroll | Zoom toward the pointer |
+| Drag / right-drag | Move / turn and tilt |
+| Click, double-click | Zone info, zoom in |
+| W A S D, Q E | Move and turn |
+| F | Fly freely: mouse and WASD, E or space up, Q down, Shift is faster |
+| V, the Walk button | Go on foot at natural size: mouse and WASD, Shift runs, space jumps. Floors, stairs and walls are solid. V takes off again |
+| Arrow down / up | Go down into the nearest dungeon, change floor |
+| T, the Trees slider | Trees off and on, or how many are shown |
+| L, M, N, H, / | Names, clouds, north up, help, search |
+| Esc | The whole world |
 
-`#gfaydark` i adressen öppnar en zon direkt. `?t=18.5` väljer klockslag. Reglaget **Grafik** (eller G) går i fem steg från mycket låg till mycket hög. Mycket hög (eller `?ultra`) slår på volymmoln, solstrålar, speglingar, mjukare skuggor och tätare gräs. Det kräver ett starkt grafikkort: på en laptop med två grafikkort måste webbläsaren få det starka i Windows Inställningar, Bildskärm, Grafik.
+`#gfaydark` in the address opens a zone directly. `?t=18.5` picks the hour. The **Graphics** slider (or G) has five steps from very low to very high. Very high (or `?ultra`) turns on volumetric clouds, sun shafts, reflections, softer shadows and denser grass. It needs a strong graphics card: on a laptop with two, the browser has to be given the strong one in Windows Settings, Display, Graphics.
 
-## Hur världen byggs (`tools/eq/`)
+## How the world is built (`tools/eq/`)
 
-| Steg | Vad det gör |
+| Step | What it does |
 |---|---|
-| `s3d.mjs`, `image.mjs` | Läser klientens arkiv (`.s3d`), zonfiler (`.wld`) och texturer |
-| `classify.mjs` | Avgör vad varje textur är (gräs, väg, klippa, vatten, byggnad) och vilken växt varje objekt är |
-| `zones.mjs` | Rastrerar varje zons mark med spelets egna höjder och färger, 8 fot per ruta |
-| `layout.mjs` | Placerar zonerna: zonlinjer drar ihop, landmassor knuffar isär, havet hamnar på samma nivå. Zoner som delar gator eller korridorer i klienten (Freeport, Commonlands och Ro, Cabilis, Qeynos, Felwithe) ligger fast i förhållande till varandra (`RIGID`), kontrollerat mot klientens egna kartor |
-| `foot.mjs`, `hang.mjs` | Bygger upp mark under städerna, och listar det som ändå hänger i luften |
-| `compose.mjs` | Ett höjdfält för allt. Marken mellan zonerna är påhittad och eroderad |
-| `passes.mjs` | Gångar mellan zonerna: en framkomlig väg genom varje zongräns |
-| `tiles.mjs` | Terrängplattor i åtta nivåer, sjöar och alla träd |
-| `structs.mjs`, `webp.mjs` | Städer, byggnader, dungeons och plan |
-| `seat.mjs` | Ställer byggnader och föremål på den färdiga marken |
-| `clear.mjs` | Tar bort träd som växer genom byggnader |
-| `measure.mjs` | Mäter byggnader i ett rutnät: väggar, tak, golv och material |
-| `simplify.mjs` | Tar bort punkter som inte behövs på plana ytor |
-| `unrest.mjs` | Herrgården, häcklabyrinten och tunneln i Estate of Unrest |
-| `vault.mjs` | Banken i North Freeport och husen runt torget |
-| `paint.mjs` | Målar bankens egna bilder till `tex/bank.webp` (körs bara när de ändras) |
-| `castle.mjs` | Fogar ihop Karnor's Castle med muren och hallen i Dreadlands: portar, gård, vallgrav, tak och murarnas höjd |
-| `keep.mjs` | Karnor's Castle i den publika versionen: rum, möbler, facklor och ljus med egna ytor, och var kameran får gå under gården |
-| `places.json` | Zonernas fastlagda platser. Låser världen så att en ändrad zon inte knuffar de andra |
-| `paintestate.mjs`, `paintkarnor.mjs` | Bilderna till `tex/estate.webp` och `tex/karnor.webp` (`node paint.mjs estate` eller `karnor`) |
-| `open.mjs`, `opengeo.mjs` | Ritar den publika versionens byggnader och dungeons efter måtten |
-| `measured.mjs` | Lägger egna ytor på varje uppmätt vägg, golv och tak i den publika versionen, med zonens färgton, ljus från lampor och himmel, och syr ihop skarvarna så att inget glipar |
-| `surfaces.mjs` | Vilket material varje yta i spelet motsvarar bland våra egna, sorterat för hand |
-| `paintworld.mjs`, `means.json` | De egna ytorna i `tex/world.webp` (`node paint.mjs world`) och deras medelfärger |
-| `rays.mjs` | Strålar genom en zon: ljus, skugga och kontroll av genomsikt |
-| `labels.mjs` | Platsnamn och zonutgångar |
+| `s3d.mjs`, `image.mjs` | Read the client's archives (`.s3d`), zone files (`.wld`) and textures |
+| `classify.mjs` | Decides what every texture is (grass, road, cliff, water, building) and which plant every object is |
+| `zones.mjs` | Rasters the ground of each zone with the game's own heights and colours, 8 feet a square |
+| `layout.mjs` | Places the zones: zone lines pull together, land masses push apart, the sea ends up at one level. Zones that share streets or corridors in the client (Freeport, Commonlands and Ro, Cabilis, Qeynos, Felwithe) are fixed to each other (`RIGID`), checked against the client's own maps |
+| `foot.mjs`, `hang.mjs` | Build up the ground under the cities, and list what still hangs in the air |
+| `compose.mjs` | One height field for everything. The land between the zones is invented and eroded |
+| `passes.mjs` | Passages between the zones: a walkable way through every zone line |
+| `bore.mjs` | Tunnels between zones |
+| `delve.mjs` | Caves and tunnels under the open land: finds them, draws their rock, and opens the land at their mouths |
+| `crag.mjs` | The mountain around High Pass Hold |
+| `tiles.mjs` | Terrain tiles in eight levels, lakes and all the trees |
+| `structs.mjs`, `webp.mjs` | Cities, buildings, dungeons and planes |
+| `seat.mjs` | Sets buildings and objects down on the finished ground |
+| `clear.mjs` | Removes trees that grow through buildings |
+| `measure.mjs` | Measures buildings on a grid: walls, roofs, floors and materials |
+| `simplify.mjs` | Removes points that are not needed on flat surfaces |
+| `unrest.mjs` | The manor, the hedge maze and the tunnel of the Estate of Unrest |
+| `vault.mjs` | The bank in North Freeport and the houses around the square |
+| `paint.mjs` | Paints the bank's own pictures into `tex/bank.webp` (only run when they change) |
+| `castle.mjs` | Joins Karnor's Castle to the wall and hall in the Dreadlands: gates, yard, moat, roofs and the height of the walls |
+| `keep.mjs` | Karnor's Castle in the public edition: rooms, furniture, torches and light with our own surfaces, and where the camera may go below the yard |
+| `places.json` | Where the zones lie. Locks the world so that a changed zone does not push the others |
+| `paintestate.mjs`, `paintkarnor.mjs` | The pictures for `tex/estate.webp` and `tex/karnor.webp` (`node paint.mjs estate` or `karnor`) |
+| `open.mjs`, `opengeo.mjs` | Draw the buildings and dungeons of the public edition from the measures |
+| `measured.mjs` | Puts our own surfaces on every measured wall, floor and roof of the public edition, with the zone's tint and light from lamps and sky, and sews the seams so that nothing gapes |
+| `surfaces.mjs` | Which of our own materials each surface in the game corresponds to, sorted by hand |
+| `paintworld.mjs`, `means.json` | Our own surfaces in `tex/world.webp` (`node paint.mjs world`) and their mean colours |
+| `rays.mjs` | Rays through a zone: light, shadow and a check for gaps |
+| `labels.mjs` | Place names and zone exits |
 
-**Exakt från spelet:** terräng, vägar, vatten, byggnader, dungeons och var varje träd står.
-**Utbytt:** träden, gräset och markens ytstruktur är moderna.
-**Påhittat:** landet mellan zonerna och avstånden mellan kontinenterna. Städer och zoner utan träd i spelet får inga påhittade träd.
-**Ändrat:** Unrest, Mistmoore och Cazic-Thule är vända ett halvt varv så att de ligger bortom sina ingångar. Mistmoores yttermurar når ner till marken och kryptan ligger under en kulle, eftersom spelet lämnar dem svävande på utsidan. North Ro, Oasis och South Ro ligger i rak linje längs samma strand. Highpass Hold håller isär Kithicor och East Karana i stället för att ligga under dem, och Paineel ligger i nivå med Toxxulia.
+**Exactly from the game:** terrain, roads, water, buildings, dungeons and where every tree stands.
+**Replaced:** the trees, the grass and the fine texture of the ground are modern.
+**Invented:** the land between the zones and the distances between the continents. Cities and zones without trees in the game get no invented trees.
+**Changed:** Unrest, Mistmoore and Cazic-Thule are turned half a turn so that they lie beyond their entrances. The outer walls of Mistmoore reach the ground and the crypt lies under a hill, because the game leaves them floating on the outside. North Ro, Oasis and South Ro lie in a straight line along one shore. Highpass Hold keeps Kithicor and East Karana apart instead of lying beneath them, and Paineel is level with Toxxulia.
 
-## Källor
+## Sources
 
-- Terräng och modeller: den egna EverQuest-klienten.
-- Zonlinjer: EQEmu/PEQ via [solenum/Everparser](https://github.com/solenum/Everparser).
-- Platsnamn: Brewalls kartor via [devin-hart/nox-maps](https://github.com/devin-hart/nox-maps).
-- Zoninfo: [wiki.project1999.com](https://wiki.project1999.com).
-- Mark, bark, löv och byggmaterial i `tex/`: [Poly Haven](https://polyhaven.com) och [ambientCG](https://ambientcg.com), CC0.
+- Terrain and models: your own EverQuest client.
+- Zone lines: EQEmu/PEQ via [solenum/Everparser](https://github.com/solenum/Everparser).
+- Place names: Brewall's maps via [devin-hart/nox-maps](https://github.com/devin-hart/nox-maps).
+- Zone info: [wiki.project1999.com](https://wiki.project1999.com).
+- Ground, bark, leaves and building materials in `tex/`: [Poly Haven](https://polyhaven.com) and [ambientCG](https://ambientcg.com), CC0.
 
-Inofficiellt fanprojekt utan koppling till Daybreak Game Company. EverQuest är Daybreaks varumärke.
+Unofficial fan project, not affiliated with Daybreak Game Company. EverQuest is a trademark of Daybreak.

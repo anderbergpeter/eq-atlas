@@ -2,7 +2,8 @@
 // height field. Where the client had a tunnel or two zones did not quite meet, this becomes a gorge with a path.
 import { TUNNEL_WAY } from './zones.mjs'; import { way, bed } from './river.mjs';
 // East Commonlands - North Ro and Firiona Vie - the Dreadlands go underground: bore.mjs. Lake of Ill Omen - Firiona Vie follows the stream: river.mjs
-const UNDER = new Set(['ecommons>nro', 'nro>ecommons', 'firiona>dreadlands', 'dreadlands>firiona']);
+// between North and South Karana there is a bridge: the river runs on beneath it
+const UNDER = new Set(['northkarana>southkarana', 'southkarana>northkarana', 'ecommons>nro', 'nro>ecommons', 'firiona>dreadlands', 'dreadlands>firiona']);
 const clamp = (v, a, b) => v < a ? a : v > b ? b : v;
 class Heap { constructor() { this.k = []; this.v = []; } push(k, v) { const K = this.k, V = this.v; let i = K.length; K.push(k); V.push(v); while (i) { const p = i - 1 >> 1; if (K[p] <= k) break; K[i] = K[p]; V[i] = V[p]; i = p; } K[i] = k; V[i] = v; } pop() { const K = this.k, V = this.v, r = V[0], k = K.pop(), v = V.pop(), n = K.length; if (n) { let i = 0; for (;;) { let c = 2 * i + 1; if (c >= n) break; if (c + 1 < n && K[c + 1] < K[c]) c++; if (K[c] >= k) break; K[i] = K[c]; V[i] = V[c]; i = c; } K[i] = k; V[i] = v; } return r; } get size() { return this.k.length; } }
 /** H height field (mutated), typ 0 invented 1 land 2 sea 3 lake, city(o) true inside towns; returns {dist: Uint8Array distance to a path, list} */
