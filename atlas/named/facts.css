@@ -1,0 +1,11 @@
+/* Facts, lore and loot of the named. Takes its colours from the page: --nf-ink, --nf-dim, --nf-gold, --nf-pane, --nf-line. */
+.nf { font-size: 13px; line-height: 1.45; } .nf .nf-lore { margin: 8px 0; color: var(--nf-ink, #efe9dc); font-size: 13px; }
+.nf dl { display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; margin: 8px 0 0; } .nf dt { color: var(--nf-dim, #a9a294); } .nf dd { margin: 0; }
+.nf h3 { margin: 12px 0 4px; font-size: 13px; font-weight: 600; color: var(--nf-gold, #d9b36a); } .nf .nf-hint { margin: 0 0 4px; color: var(--nf-dim, #a9a294); font-size: 12px; }
+.nf ul { list-style: none; margin: 0; padding: 0; } .nf li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; column-gap: 8px; } .nf li ul { flex: 1 0 100%; padding-left: 22px; }
+.nf li a { display: flex; align-items: center; gap: 7px; padding: 3px 4px; margin-left: -4px; border-radius: 5px; color: var(--nf-ink, #efe9dc); text-decoration: none; } .nf li a:hover, .nf li a:focus-visible { background: rgba(255, 255, 255, .09); text-decoration: underline; }
+.nf li small { color: var(--nf-dim, #a9a294); font-size: 11.5px; }
+.nf svg, .nf-tip svg { flex: none; width: 15px; height: 15px; fill: none; stroke: var(--nf-gold, #d9b36a); stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+.nf-tip { position: fixed; z-index: 1000; max-width: min(330px, calc(100vw - 16px)); padding: 9px 12px; background: var(--nf-pane, #101114); color: var(--nf-ink, #efe9dc); border: 1px solid var(--nf-gold, #d9b36a); border-radius: 8px; box-shadow: 0 8px 28px rgba(0, 0, 0, .5); font: 12.5px/1.5 system-ui, "Segoe UI", sans-serif; white-space: pre-wrap; pointer-events: none; } .nf-tip.held { pointer-events: auto; }
+.nf-tip b { display: flex; align-items: center; gap: 7px; margin-bottom: 3px; font-size: 13.5px; } .nf-tip a { display: inline-block; margin-top: 7px; padding: 4px 0; color: var(--nf-gold, #d9b36a); }
+@media (pointer: coarse) { .nf li a { padding: 8px 4px; } }

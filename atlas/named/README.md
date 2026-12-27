@@ -10,6 +10,8 @@ wiki we take facts only, each with a link.
 | File | What it is |
 | --- | --- |
 | `named.json` | who, where, what they look like |
+| `facts.json` | hit points, attacks, lore and loot of the named, and the numbers of every item |
+| `facts.js`, `facts.css` | show them in a card, with the item window under the mouse |
 | `figures.js` | loads the models, dresses them, picks the level of detail, moves them |
 | `idle.js` | the movements |
 | `models/` | the finished models, written by the sculptor |
@@ -62,6 +64,31 @@ wiki we take facts only, each with a link.
   hair, `dragon-metal` a `beard` for the black ones
 - `frost`: from 0 to 1, pale scales with coloured edges, as the ice dragons have
 - `ghost`: `true` for a see-through one, `tone` for the colour of its glow
+
+## facts.json
+
+Loaded only when a card needs it. `facts` has one entry per named, under the same `id` as in `named.json`:
+
+| Field | Meaning |
+| --- | --- |
+| `hp`, `ac`, `hits`, `respawn` | text, as on the wiki. "not certain" or "about" where the wiki is not sure |
+| `does`, `casts`, `immune` | lists. `slowable`: `true` if the wiki says so |
+| `lore` | a few sentences **in our own words**. Leave it out if the wiki has nothing to tell |
+| `loot` | `{ "item": …, "rate": … }`. `rate` is the word that the wiki uses, a percentage where it says "always" but means less. What no longer drops is left out. `gives`: what a quest gives for it |
+
+`items` has every item that is named in the loot: `lines` as they stand in the item window, `kind` for the sign beside
+it, and `page` if the wiki page has another name.
+
+To show it somewhere else:
+
+```js
+import { Facts } from './named/facts.js';
+const F = new Facts(); await F.load();       // brings its own style sheet
+card.innerHTML = '…' + F.html('lord-nagafen'); // '' if there is nothing on that id
+F.wire(card);                                  // the item window. F.hide() when the card goes away
+```
+
+A click on an item opens the wiki in a new tab. On a touch screen the first tap opens the item window, which has the link.
 
 ### Where a loc is on the map
 
