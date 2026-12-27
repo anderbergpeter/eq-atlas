@@ -8,7 +8,7 @@ for (const e of J) if (e.model && e.loc && L[e.zone] && fs.existsSync(path.join(
 for (const [z, list] of [...by].sort()) {
   const { meshes } = loadZone(z), T = []; for (const m of meshes) for (let t = 0; t < m.pmat.length; t++) { const mt = m.mats[m.pmat[t]]; if (!mt?.tex || !mt.cls?.k || mt.cls.k === K.WATER || mt.method === 0) continue; for (let q = 0; q < 3; q++) { const i = m.idx[t * 3 + q] * 3; T.push(-m.pos[i + 1], m.pos[i + 2], -m.pos[i]); } }
   const rays = new Rays({ T: Float64Array.from(T), K: new Uint8Array(T.length / 9), n: T.length / 9 }, 10), hit = (o, d, m) => { const r = rays.hit(o, d, m); return rays.t < 0 ? m : r; }, DOWN = [0, -1, 0], UP = [0, 1, 0];
-  for (const e of list) { const [a, b, h] = Array.isArray(e.loc[0]) ? e.loc[0] : e.loc, s = L[z].turn ? 1 : -1, x = s * b, w = s * a, M = model(e.model), size = e.look?.size || 1, tall = (M.height || 8) * size;
+  for (const e of list) { const [a, b, h] = e.stand || (Array.isArray(e.loc[0]) ? e.loc[0] : e.loc), s = L[z].turn ? 1 : -1, x = s * b, w = s * a, M = model(e.model), size = e.look?.size || 1, tall = (M.height || 8) * size;
     // the floor: the one nearest under the height that is given, else the lowest one with head room
     let y = null; if (h != null) { const d = hit([x, h + 8, w], DOWN, 80); y = d < 80 ? h + 8 - d : null; } if (y === null) { let top = 3000; const l = []; for (let i = 0; i < 40; i++) { const d = hit([x, top, w], DOWN, 6000); if (d >= 6000) break; top -= d; if (hit([x, top + 1, w], UP, tall * .7) >= tall * .7) l.push(top); top -= .5; } y = h == null ? l.at(-1) ?? null : l.sort((p, q) => Math.abs(p - h) - Math.abs(q - h))[0] ?? h; }
     if (y === null) { console.log('no floor', e.id, z, x, w); continue; }
