@@ -20,7 +20,7 @@ export class Facts {
   load() {
     return this.ready ||= (async () => {
       if (!document.querySelector('link[data-nf]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.dataset.nf = ''; l.href = new URL('facts.css' + this.v, this.base).href; document.head.append(l); }
-      const r = await fetch(new URL('facts.json' + this.v, this.base)); if (!r.ok) throw new Error('facts.json: ' + r.status);
+      const [r, m] = await Promise.all([fetch(new URL('facts.json' + this.v, this.base)), import(new URL('item-icons.js' + this.v, import.meta.url).href)]); this.icon = m.icon; if (!r.ok) throw new Error('facts.json: ' + r.status);
       const j = await r.json(); this.facts = j.facts; this.items = j.items; return this;
     })().catch((e) => { this.ready = null; throw e; });
   }
@@ -37,7 +37,7 @@ export class Facts {
 
   /** the item window: under the mouse or the focus, on a touch screen with a tap */
   wire(root) {
-    this.hide(); let touch = false;
+    this.hide(); this.root = root; let touch = false;
     for (const a of root.querySelectorAll('[data-nf-item]')) {
       a.onpointerdown = (e) => { touch = e.pointerType === 'touch'; };
       a.onpointerenter = (e) => { if (e.pointerType !== 'touch') this.show(a); };
@@ -50,8 +50,12 @@ export class Facts {
   show(a, held = false) {
     const n = a.dataset.nfItem, i = this.items[n]; if (!i) return; this.hide(); this.of = a; this.held = held;
     const t = this.tip = document.createElement('div'); t.className = 'nf-tip' + (held ? ' held' : ''); t.setAttribute('role', 'tooltip'); t.id = 'nf-tip'; a.setAttribute('aria-describedby', 'nf-tip');
-    t.innerHTML = `<b>${sign(i.kind)}${esc(n)}</b>${i.lines.map((l) => `<div>${esc(l)}</div>`).join('')}${held ? `<a href="${esc(a.href)}" target="_blank" rel="noopener">Open on the P99 wiki</a>` : ''}`; document.body.append(t);
-    const r = a.getBoundingClientRect(), w = t.offsetWidth, h = t.offsetHeight, side = r.left - w - 14 >= 8 ? r.left - w - 14 : r.right + w + 14 <= innerWidth ? r.right + 14 : null;
+    // as the item window of the game: O and X in the corners, the name in the bar, white lines on black. A line of many numbers breaks between them, never inside one
+    const row = (l) => `<div>${/  /.test(l) ? l.split(/ {2,}/).map((x) => `<span>${esc(x)}</span>`).join(' ') : esc(l)}</div>`;
+    t.innerHTML = `<div class="nf-bar"><i aria-hidden="true">O</i><b>${esc(n)}</b>${held ? '<button type="button" aria-label="Close">X</button>' : '<i aria-hidden="true">X</i>'}</div><div class="nf-win">${this.icon(n, i)}${i.lines.map(row).join('')}${held ? `<a href="${esc(a.href)}" target="_blank" rel="noopener">Open on the P99 wiki</a>` : ''}</div>`; document.body.append(t);
+    const x0 = t.querySelector('button'); if (x0) x0.onclick = () => this.hide();
+    // beside the whole card, so that the list can still be read; where there is no room, over or under the item
+    const r = a.getBoundingClientRect(), c = (this.root?.contains(a) ? this.root : a).getBoundingClientRect(), w = t.offsetWidth, h = t.offsetHeight, side = c.left - w - 10 >= 8 ? c.left - w - 10 : c.right + w + 10 <= innerWidth - 8 ? c.right + 10 : null;
     const x = side ?? Math.max(8, Math.min(innerWidth - w - 8, r.left)), y = side !== null ? r.top + r.height / 2 - h / 2 : r.top - h - 8 >= 8 ? r.top - h - 8 : r.bottom + 8;
     t.style.left = x + 'px'; t.style.top = Math.max(8, Math.min(innerHeight - h - 8, y)) + 'px';
     if (held) { this.off = (e) => { if (!t.contains(e.target) && !a.contains(e.target)) this.hide(); }; addEventListener('pointerdown', this.off, true); }

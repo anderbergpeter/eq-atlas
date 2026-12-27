@@ -11,7 +11,8 @@ wiki we take facts only, each with a link.
 | --- | --- |
 | `named.json` | who, where, what they look like |
 | `facts.json` | hit points, attacks, lore and loot of the named, and the numbers of every item |
-| `facts.js`, `facts.css` | show them in a card, with the item window under the mouse |
+| `facts.js`, `facts.css` | show them in a card, with an item window like the one in the game under the mouse |
+| `item-icons.js` | the pictures in the item window, our own drawings: one for each sort of item, chosen by the name, the skill and the slot. Loaded by `facts.js` |
 | `figures.js` | loads the models, dresses them, picks the level of detail, moves them |
 | `idle.js` | the movements. The word before the dash in the name of a body tells how it moves: `dragon-green` moves as `dragon`. `KIN` says what each kin does when its temper shows |
 | `models/` | the finished models, written by the sculptor |
