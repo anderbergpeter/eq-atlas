@@ -1,8 +1,8 @@
 // Step 3: one height field for all of Norrath. Zones keep their own terrain; the land between them is
 // invented (mountains, coasts) and eroded so that it looks natural.
 import fs from 'node:fs'; import path from 'node:path'; import v8 from 'node:v8';
-import { TMP, CELL, OVER, allCaves, quick, loadZone, pushpull, EQ, zoneData } from './zones.mjs'; import { carve } from './passes.mjs'; import { burrow, burrows } from './bore.mjs'; import { lower, HALL } from './delve.mjs'; import { sink } from './river.mjs'; import { footing, pad } from './foot.mjs'; import { OUT, TERRACE } from './castle.mjs'; import { G, plant, sort } from './classify.mjs'; import { openS3D, parseWLD } from './s3d.mjs';
-import { writeSafe } from './write.mjs'; import { wetTree, isWet } from './water.mjs';
+import { TMP, CELL, OVER, allCaves, quick, loadZone, pushpull, EQ, zoneData } from './zones.mjs'; import { carve } from './passes.mjs'; import { burrow, burrows } from './bore.mjs'; import { lower, HALL } from './delve.mjs'; import { sink } from './river.mjs'; import { footing, pad } from './foot.mjs'; import { core } from './core.mjs'; import { OUT, TERRACE } from './castle.mjs'; import { G, plant, sort } from './classify.mjs'; import { openS3D, parseWLD } from './s3d.mjs';
+import { writeSafe } from './write.mjs'; import { VALE, vale, valePad } from './vale.mjs'; import { wetTree, isWet } from './water.mjs';
 export const S = 16; export const GX0 = -89088, GZ0 = -45056, GW = 11137, GH = 5633; // 16-unit grid (multiples of 1024 fit)
 const C = 64, CW = Math.ceil((GW - 1) * S / C) + 1, CH = Math.ceil((GH - 1) * S / C) + 1, Q = C / S;
 const t0 = Date.now(); const log = (...a) => console.log(((Date.now() - t0) / 1000).toFixed(1) + 's', ...a);
@@ -32,7 +32,7 @@ function bury(s, r, cov) { const [up, where] = BURY[s], { W, H } = r, roof = new
 
 // Cities whose maps overlap. One has the real street where the other has only filled-in ground round its sewers and walls:
 // the real one counts, and between two of a kind the upper one.
-const BESIDE = { freportn: ['freportw', 'freporte'], freportw: ['freportn', 'freporte'], freporte: ['freportn', 'freportw'], qeynos: ['qeynos2'], qeynos2: ['qeynos'], cabeast: ['cabwest'], cabwest: ['cabeast'] };
+const BESIDE = { freportn: ['freportw', 'freporte'], freportw: ['freportn', 'freporte'], freporte: ['freportn', 'freportw'], qeynos: ['qeynos2'], qeynos2: ['qeynos'], cabeast: ['cabwest'], cabwest: ['cabeast'], felwithea: ['felwitheb'], felwitheb: ['felwithea'] };
 function yieldTo(p) { let gone = 0; for (const o of BESIDE[p.s]) { const q = prepZone(o, true); for (let i = 0; i < p.cov.length; i++) { if (!p.cov[i]) continue; const x = Math.round((p.X0 + (i % p.W) * CELL - q.X0) / CELL), y = Math.round((p.Z0 + (i / p.W | 0) * CELL - q.Z0) / CELL); if (x < 0 || y < 0 || x >= q.W || y >= q.H) continue; const j = y * q.W + x; if (!q.cov[j]) continue; const a = p.real[i], b = q.real[j], d = p.g[i] + p.dy - q.g[j] - q.dy; if (a < b || (a === b && d < -3)) { p.cov[i] = 0; gone++; } } } return gone; }
 // the streets of these are bare earth right up to the walls
 const EARTH = new Set(['freportn', 'freportw', 'freporte']);
@@ -49,7 +49,7 @@ const FRONT = { greatdivide: [[208, 8261]], overthere: [[-563, -1530]], frontier
 /** from the mouth of every way in out to the zone's own open country: spots a hundred feet apart */
 const lanes = (s, r, cov, din) => { let l; try { l = JSON.parse(fs.readFileSync(path.join(TMP, 'cave.' + s))).filter((c) => c.way); } catch { return []; } const { W, H } = r, out = []; for (const c of l) { const M = []; for (const [x, z, y, , u, v] of c.mouth) if (!M.some((m) => Math.hypot(m[0] - x, m[1] - z) < 60)) M.push([x, z, y, u, v]); for (const [x, z, y, u, v] of M.slice(0, 12)) { out.push([x, z]); const at = (d) => Math.round((z + v * d - r.z0) / CELL) * W + Math.round((x + u * d - r.x0) / CELL); let i0 = -1; for (let d = 8; d < 60 && i0 < 0; d += 8) if (cov[at(d)] === 1 && Math.abs(r.g[at(d)] - y) < 14) i0 = at(d); if (i0 < 0) continue; const from = new Map([[i0, -1]]), q = [i0]; let end = i0; for (let a = 0; a < q.length && a < 90000; a++) { const i = q[a]; end = i; if (din[i] > 520) break; for (const j of [i - 1, i + 1, i - W, i + W]) if (j >= 0 && j < W * H && cov[j] === 1 && !from.has(j) && Math.abs(r.g[j] - r.g[i]) < 7) { from.set(j, i); q.push(j); } } if (din[end] <= 520) { /* a closed valley: its innermost spot */ for (const i of q) if (din[i] > din[end]) end = i; } let n = 0; for (let i = end; i >= 0; i = from.get(i)) if (n++ % 12 === 0) out.push([r.x0 + (i % W) * CELL, r.z0 + (i / W | 0) * CELL]); } } return out; };
 export function prepZone(s, alone) {
-  const l = L[s]; let r = v8.deserialize(fs.readFileSync(path.join(TMP, s + '.v8'))); if (l.city) r = pad(r); else if (HOLD[s]) r = pad(r, 56); if (SHARED[s]) r.inst = r.inst.filter((q) => !twin(s, q.n, q.x, q.z)); const { W, H } = r; const ocean = l.kind === 'ocean', n = W * H;
+  const l = L[s]; let r = v8.deserialize(fs.readFileSync(path.join(TMP, s + '.v8'))); if (l.city) r = pad(r, valePad(s)); else if (HOLD[s]) r = pad(r, 56); if (SHARED[s]) r.inst = r.inst.filter((q) => !twin(s, q.n, q.x, q.z)); const { W, H } = r; const ocean = l.kind === 'ocean', n = W * H;
   const cov = new Uint8Array(n), under = bare(s, r); // 1 land, 2 water; under: water in a tunnel is no lake
   for (let i = 0; i < n; i++) if (r.face[i] === 2 && r.h[i] > -1e5 && Math.abs(r.h[i] - r.top[i]) < .3) r.face[i] = 1; // seen from both sides, like the lakes of lava
   for (let i = 0; i < n; i++) { const wet = r.wat[i] > -1e5 && r.wat[i] > r.g[i] - 0.5 && !under.has(i); if (r.h[i] > -1e5 && (r.face[i] === 1 || wet)) cov[i] = wet ? 2 : 1; else if (wet) cov[i] = 2; else if (l.city && r.face[i] === 1) cov[i] = 1; }
@@ -60,12 +60,14 @@ export function prepZone(s, alone) {
   if (!ocean) { // keep the main body, drop detached scraps
     const lab = new Int32Array(n), size = [0]; const st = new Int32Array(n); for (let i = 0; i < n; i++) { if (!cov[i] || lab[i]) continue; const id = size.length; let c = 0, p = 0; st[p++] = i; lab[i] = id; while (p) { const q = st[--p]; c++; const x = q % W; if (x && cov[q - 1] && !lab[q - 1]) { lab[q - 1] = id; st[p++] = q - 1; } if (x < W - 1 && cov[q + 1] && !lab[q + 1]) { lab[q + 1] = id; st[p++] = q + 1; } if (q >= W && cov[q - W] && !lab[q - W]) { lab[q - W] = id; st[p++] = q - W; } if (q < n - W && cov[q + W] && !lab[q + W]) { lab[q + W] = id; st[p++] = q + W; } } size.push(c); }
     const mx = Math.max(...size), keep = new Set(); /* a valley that only a cave leads to is no scrap */ for (const [x, z] of fronts(s)) { const i = Math.round((z - r.z0) / CELL) * W + Math.round((x - r.x0) / CELL); if (lab[i] && size[lab[i]] > 60) keep.add(lab[i]); } for (let i = 0; i < n; i++) if (cov[i] && size[lab[i]] < mx * 0.04 && !keep.has(lab[i])) cov[i] = 0; }
-  const real = Uint8Array.from(cov, (v) => v ? 1 : 0); const hill = BURY[s] ? bury(s, r, cov) : [];
+  const real = Uint8Array.from(cov, (v) => v ? 1 : 0); const hill = VALE[s] ? vale(s, r, cov) : BURY[s] ? bury(s, r, cov) : []; if (VALE[s]) for (const [i] of hill) real[i] = 0;
   const din = chamfer((i) => { if (!cov[i]) return true; const x = i % W; return x === 0 || x === W - 1 || i < W || i >= n - W; }, W, H, CELL);
   const w = new Float32Array(n); for (let i = 0; i < n; i++) if (cov[i]) { const d = din[i]; w[i] = l.city ? 60 * ss(0, 90, d) + 1e-3 : (ocean ? (cov[i] === 1 ? 1 : 0.02) : 1) * (clamp(d / 1300, 0, 1) ** 2 * 4 + 1e-4); }
+  // the country of a zone counts for more than the back of its neighbour's hills
+  const mine = !l.city && !ocean ? core(s, r, cov, l) : null, off = mine && chamfer((i) => mine[i], W, H, CELL); if (mine) for (let i = 0; i < n; i++) if (cov[i]) w[i] = mine[i] ? Math.max(w[i], 1.5 * ss(0, 64, din[i])) : w[i] * (1 - .98 * ss(0, 72, off[i]));
   // nothing grows on the floors of a way in, nor on the paving before it
   try { for (const c of JSON.parse(fs.readFileSync(path.join(TMP, 'cave.' + s)))) if (c.way) { const pave = (i, j) => { const o = Math.round((c.zz + (j + .5) * 4 - r.z0) / CELL) * W + Math.round((c.x + (i + .5) * 4 - r.x0) / CELL); if (cov[o] === 1) r.cls[o] = G.DIRT; }; for (const k of c.house) pave(c.cells[k][0], c.cells[k][1]); for (const [i, j, , , u] of c.apron || []) if (u > 1) pave(i, j); } } catch {}
-  for (const [i] of hill) w[i] = 60;
+  for (const [i, , k] of hill) w[i] = k ?? 60;
   // the way into the caves of Firiona Vie lies where the hills of Lake of Ill Omen reach over: here its own land counts
   if (s === 'firiona') for (let i = 0; i < n; i++) if (cov[i] === 1) w[i] = Math.max(w[i], 18 * (1 - ss(520, 950, Math.hypot(r.x0 + (i % W) * CELL + 3593, r.z0 + (i / W | 0) * CELL - 198))));
   // solid ground under the walls and houses at the edge
@@ -82,6 +84,7 @@ export function prepZone(s, alone) {
   // camps and houses near the edge keep their own ground: the hills outside stop short of them
   if (!l.city && !ocean) { const near = new Uint8Array(n); let any = 0; for (const q of r.inst) { if (plant(q.n) || /rock|basalt|boulder|dtow|stalag/.test(q.n)) continue; const i = Math.round((q.z - r.z0) / CELL) * W + Math.round((q.x - r.x0) / CELL); if (q.x < r.x0 || q.x >= r.x0 + W * CELL || i < 0 || i >= n || cov[i] !== 1 || Math.abs(q.y - r.g[i]) > 12) continue; near[i] = 1; any = 1; } if (any) { const d = chamfer((i) => near[i], W, H, CELL); for (let i = 0; i < n; i++) if (rim[i]) rim[i] *= ss(70, 200, d[i]); } }
   if (face) for (let i = 0; i < n; i++) if (rim[i]) rim[i] *= ss(90, 280, face[i]);
+  if (mine) for (let i = 0; i < n; i++) if (rim[i]) rim[i] *= Math.max(ss(0, 90, off[i]), 1 - ss(16, 72, din[i])); /* a valley close to the edge stays a valley */
   // the low sand swells outside Freeport are loose objects in the client: here they are part of the ground
   for (const q of r.inst) { const m = /^freedune([12])$/.exec(q.n); if (!m) continue; const [a, b, h] = m[1] === '1' ? [26.7, 42.8, 2.6] : [22.5, 28.9, 1.9], k = q.s, R = Math.ceil(b * k / CELL), co = Math.cos(q.r * Math.PI / 180), si = Math.sin(q.r * Math.PI / 180), x0 = Math.round((q.x - r.x0) / CELL), z0 = Math.round((q.z - r.z0) / CELL);
     for (let v = -R; v <= R; v++) for (let u = -R; u <= R; u++) { const X = x0 + u, Y = z0 + v, i = Y * W + X; if (X < 0 || Y < 0 || X >= W || Y >= H || cov[i] !== 1 || Math.abs(r.g[i] - q.y) > 6) continue; const dx = r.x0 + X * CELL - q.x, dz = r.z0 + Y * CELL - q.z, e = ((dx * co - dz * si) / (a * k)) ** 2 + ((dx * si + dz * co) / (b * k)) ** 2; if (e < 1) r.g[i] = Math.max(r.g[i], q.y + h * k * (1 - e)); } }

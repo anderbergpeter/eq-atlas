@@ -50,6 +50,8 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 | `layout.mjs` | Places the zones: zone lines pull together, land masses push apart, the sea ends up at one level. Zones that share streets or corridors in the client (Freeport, Commonlands and Ro, Cabilis, Qeynos, Felwithe) are fixed to each other (`RIGID`), checked against the client's own maps |
 | `foot.mjs`, `hang.mjs` | Build up the ground under the cities, and list what still hangs in the air |
 | `compose.mjs` | One height field for everything. The land between the zones is invented and eroded |
+| `core.mjs` | Each zone's own country: what one can walk to inside its zone lines. Where two zones reach over one another this ground comes first, and the backs of the neighbour's hills give way |
+| `vale.mjs` | The valleys that a zone lies in when the land around it is higher |
 | `passes.mjs` | Passages between the zones: a walkable way through every zone line |
 | `bore.mjs` | Tunnels between zones |
 | `delve.mjs` | Caves and tunnels under the open land: finds them, draws their rock, and opens the land at their mouths |
@@ -73,14 +75,16 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 | `paintworld.mjs`, `means.json` | Our own surfaces in `tex/world.webp` (`node paint.mjs world`) and their mean colours |
 | `rays.mjs` | Rays through a zone: light, shadow and a check for gaps |
 | `water.mjs` | Where the game has water inside its caves (`data/wet/`), so that one can dive through flooded tunnels |
+| `gates.mjs` | Every zone line, where one arrives on the other side, and the facing (`data/gates.json`) |
+| `calm.mjs` | Finds surfaces that lie in one and the same plane and sets them a hair apart, so that they do not flicker |
 | `roads.mjs` | The zones' own roads, read from the ground of the game |
 | `labels.mjs` | Place names and zone exits |
-| `../stamp.mjs` | Run before publishing: stamps the program, the data and the textures, so that no browser mixes an old edition with a new one |
+| `../stamp.mjs` | Run before publishing (`stamp.mjs next` raises the version number): stamps the program, the data and the textures, so that no browser mixes an old edition with a new one |
 
 **Exactly from the game:** terrain, roads, water, buildings, dungeons and where every tree stands.
 **Replaced:** the trees, the grass and the fine texture of the ground are modern.
 **Invented:** the land between the zones and the distances between the continents. Cities and zones without trees in the game get no invented trees.
-**Changed:** Unrest, Mistmoore and Cazic-Thule are turned half a turn so that they lie beyond their entrances. The outer walls of Mistmoore reach the ground and the crypt lies under a hill, because the game leaves them floating on the outside. North Ro, Oasis and South Ro lie in a straight line along one shore. Highpass Hold keeps Kithicor and East Karana apart instead of lying beneath them, and Paineel is level with Toxxulia. The streets of Cazic-Thule run on over its cellars and slime caves.
+**Changed:** The zone lines of the game do not add up to one flat world: followed around Antonica they miss by some 17,000 feet. Every zone keeps its own shape, entrances and exits, no zone's country lies over another's, and the ways between them are longer instead. Unrest, Mistmoore and Cazic-Thule are turned half a turn so that they lie beyond their entrances. The outer walls of Mistmoore reach the ground and the crypt lies under a hill, because the game leaves them floating on the outside. North Ro, Oasis and South Ro lie in a straight line along one shore. Highpass Hold keeps Kithicor and East Karana apart instead of lying beneath them, and Paineel is level with Toxxulia. The streets of Cazic-Thule run on over its cellars and slime caves.
 
 ## Sources
 

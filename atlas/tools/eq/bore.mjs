@@ -30,7 +30,14 @@ const S = EC.map(() => 0); { let s = 0; for (let i = 1; i < EC.length; i++) { co
 /** how far along the tunnel a spot lies, 0 to 1; the ends and the cave keep their shape */
 const along = (x, z) => { let b = 1e12, r = 0; for (let i = 1; i < EC.length; i++) { const [ax, az] = EC[i - 1], dx = EC[i][0] - ax, dz = EC[i][1] - az, t = Math.max(0, Math.min(1, ((x - ax) * dx + (z - az) * dz) / (dx * dx + dz * dz))), d = (x - ax - dx * t) ** 2 + (z - az - dz * t) ** 2; if (d < b) { b = d; r = S[i - 1] + (S[i] - S[i - 1]) * t; } } return r; };
 const gap = () => { const a = L().ecommons, b = L().nro; return a && b ? [b.off[0] - a.off[0] + TWIN[0], b.y - a.y, b.off[1] - a.off[1] + TWIN[1]] : [0, 0, 0]; };
-const draw = (x, y, z) => { const t = along(x, z), g = gap(); return [x + g[0] * t, y + g[1] * t, z + g[2] * t]; };
+// Drawn out it grew a third longer than the one people know. Behind the cave its bends are drawn half straight, which takes back most of that; up to the cave nothing is touched.
+const CAVE = 11, EASE = .72; let T_ = null; const shifts = () => { if (T_) return T_; const g = gap(), P = EC.map((p, i) => [p[0] + g[0] * S[i], p[1] + g[2] * S[i]]), n = EC.length - 2, A = P[CAVE], B = P[n]; let l = [0]; for (let i = CAVE + 1; i <= n; i++) l.push(l[l.length - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1])); const len = l[l.length - 1];
+  return T_ = P.map((p, i) => { if (i <= CAVE || i >= n) return [g[0] * S[i], g[2] * S[i]]; const u = l[i - CAVE] / len, e = EASE * Math.min(1, (i - CAVE) / 2, (n - i) / 2); return [p[0] + (A[0] + (B[0] - A[0]) * u - p[0]) * e - EC[i][0], p[1] + (A[1] + (B[1] - A[1]) * u - p[1]) * e - EC[i][1]]; }); };
+/** the same spot as along(), as [knot before, how far to the next] */
+const knot = (x, z) => { let b = 1e12, r = [1, 0]; for (let i = 1; i < EC.length; i++) { const [ax, az] = EC[i - 1], dx = EC[i][0] - ax, dz = EC[i][1] - az, t = Math.max(0, Math.min(1, ((x - ax) * dx + (z - az) * dz) / (dx * dx + dz * dz))), d = (x - ax - dx * t) ** 2 + (z - az - dz * t) ** 2; if (d < b) { b = d; r = [i, t]; } } return r; };
+const draw = (x, y, z) => { const [i, t] = knot(x, z), T = shifts(), a = T[i - 1], b = T[i]; return [x + a[0] + (b[0] - a[0]) * t, y + gap()[1] * along(x, z), z + a[1] + (b[1] - a[1]) * t]; };
+/** the line itself, as drawn */
+export const line = () => EC.map((p, i) => [p[0] + shifts()[i][0], p[1] + shifts()[i][1]]);
 
 /** picks the tunnels out of a zone's meshes, in place; what stands in them is marked p.bore */
 export function bores(z, meshes, inst) {
