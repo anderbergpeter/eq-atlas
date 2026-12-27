@@ -1,15 +1,19 @@
 // Quadtree terrain: tiles stream in by distance, morph between levels and are shaded with photographed ground.
 import * as THREE from 'three';
-import { U, mat, depthMat } from './gfx.js';
+import { LEAN, U, mat, depthMat } from './gfx.js';
 
 const K = 1.45; // a node splits when closer than K * span
-const HOLES_ = 28; // openings in one tile of land
+// openings in one tile of land: as many as there are. The tile is a board of 128 x 128 squares; each square knows where its own openings begin in the list and how many they are, so a pixel only asks the few that lie near it
+const HN = 128, HW = 256;
+function holeTex(own, X, Z, sp) { const k = HN / sp, at = Array.from({ length: HN * HN }, () => null), c = (v) => Math.max(0, Math.min(HN - 1, Math.floor(v))); let n = 0; for (const b of own) for (let j = c((b[1] - Z) * k), j1 = c((b[3] - Z) * k); j <= j1; j++) for (let i = c((b[0] - X) * k), i1 = c((b[2] - X) * k); i <= i1; i++) { (at[j * HN + i] ||= []).push(b); n++; }
+  const H = Math.ceil((HN * HN + 2 * n) / HW), a = new Float32Array(HW * H * 4); let e = HN * HN; at.forEach((l, i) => { if (!l) return; a[i * 4] = e; a[i * 4 + 1] = l.length; for (const b of l) { /* in the tile's own measure, so that a phone's numbers are fine enough */ a.set([b[0] - X, b[1] - Z, b[2] - X, b[3] - Z, b[4] ?? 1e6, 0, 0, 0], e * 4); e += 2; } });
+  const t = new THREE.DataTexture(a, HW, H, THREE.RGBAFormat, THREE.FloatType); t.needsUpdate = true; return t; }
 const VERT = /* glsl */`
 attribute vec3 aGrid; attribute vec2 aH; uniform vec4 uT; uniform float uRange; varying vec3 vW; varying vec2 vT;
 void main(){ vec2 g=aGrid.xy; vec3 w=vec3(uT.x+g.x*uT.z,aH.x,uT.y+g.y*uT.z); float d=distance(uCam,w); float m=smoothstep(.74,.98,d/uRange); w.y=mix(aH.x,aH.y,m)-aGrid.z*uT.z*.018; vW=w; vT=g; gl_Position=projectionMatrix*viewMatrix*vec4(w,1.); }`;
 const FRAG = /* glsl */`
 #ifdef HOLES
-uniform vec4 uHole[HOLES]; uniform float uHoleY[HOLES];
+uniform highp sampler2D tHole; uniform float uHoleK; vec4 hole(int i){ return texelFetch(tHole,ivec2(i%256,i/256),0); }
 #endif
 varying vec3 vW; varying vec2 vT; uniform vec4 uT; uniform sampler2D tCol,tMat,tNrm,tWave; uniform sampler2DArray tG,tGN; uniform vec3 uMean[8]; uniform float uLayerTint;
 vec3 dn; vec2 gx_,gy_; float lam;
@@ -18,7 +22,7 @@ vec3 one(int L, vec2 p, vec2 dx, vec2 dy, float s, out vec2 n){ vec4 c=textureGr
 vec3 smp(int L, vec2 p, vec2 dx, vec2 dy, float base, out vec2 n){ float l=max(lam,0.),f=fract(l),s=base*exp2(floor(l)); vec2 a,b; vec3 c0=one(L,p,dx,dy,s,a), c1=one(L,mat2(.8,.6,-.6,.8)*p+37.,mat2(.8,.6,-.6,.8)*dx,mat2(.8,.6,-.6,.8)*dy,s*2.,b); f=smoothstep(.25,.75,f); n=mix(a,b*mat2(.8,.6,-.6,.8),f); return mix(c0,c1,f); }
 void main(){
 #ifdef HOLES
-  for(int i=0;i<HOLES;i++){ vec4 b=uHole[i]; if(vW.x>b.x&&vW.z>b.y&&vW.x<b.z&&vW.z<b.w&&vW.y<uHoleY[i]) discard; } // no ground inside a house with a cellar
+  { vec2 q=vW.xz-uT.xy; ivec2 c=clamp(ivec2(floor(q*uHoleK)),0,127); vec4 g=hole(c.y*128+c.x); int e=int(g.x+.5),n=int(g.y+.5); for(int i=0;i<n;i++){ vec4 b=hole(e+i*2); if(q.x>b.x&&q.y>b.y&&q.x<b.z&&q.y<b.w&&vW.y<hole(e+i*2+1).x) discard; } } // no ground inside a house with a cellar
 #endif
   vec3 V=uCam-vW; float d=length(V); V/=d; vec2 uv=vT; vec4 nt=texture2D(tNrm,(uv*128.+.5)/129.); vec3 N; N.xz=(nt.xy*2.-1.)*(1.+.75*smoothstep(9000.,70000.,d)); N.y=sqrt(max(.02,1.-dot(N.xz,N.xz))); float ao=nt.z;
   vec2 cu=(uv*255.+.5)/256.; vec4 col=texture2D(tCol,cu), mt=texture2D(tMat,cu);
@@ -49,7 +53,7 @@ void main(){
 
 export class Terrain {
   constructor(scene, shadowScene, W, base, tex) {
-    this.W = W; this.base = base; this.scene = scene; this.shadow = shadowScene; this.has = new Set(W.tiles); this.tiles = new Map(); this.pending = new Map(); this.queue = []; this.frame = 0; this.maxTiles = 300; this.drawn = [];
+    this.W = W; this.base = base; this.scene = scene; this.shadow = shadowScene; this.has = new Set(W.tiles); this.tiles = new Map(); this.pending = new Map(); this.queue = []; this.frame = 0; this.maxTiles = LEAN ? 130 : 300; this.drawn = [];
     this.grid = { 64: this._grid(64), 128: this._grid(128) };
     this.u = { uT: { value: new THREE.Vector4() }, uRange: { value: 1 }, tCol: { value: null }, tMat: { value: null }, tNrm: { value: null }, tG: { value: tex.ground }, tGN: { value: tex.groundN }, uMean: { value: tex.means }, tWave: { value: tex.wave } };
     this.mat = mat({ vertexShader: VERT, fragmentShader: FRAG, uniforms: this.u }); this.dmat = depthMat({ vertexShader: VERT, uniforms: { uT: this.u.uT, uRange: this.u.uRange }, side: THREE.DoubleSide }); this.holes = [];
@@ -57,7 +61,7 @@ export class Terrain {
   }
   _grid(Q) { const V = Q + 1, a = new Float32Array((V * V + V * 4) * 3), ix = []; let o = 0; for (let j = 0; j < V; j++) for (let i = 0; i < V; i++) { a[o++] = i / Q; a[o++] = j / Q; a[o++] = 0; } for (let e = 0; e < 4; e++) for (let t = 0; t < V; t++) { const s = t / Q; const [x, y] = [[s, 0], [s, 1], [0, s], [1, s]][e]; a[o++] = x; a[o++] = y; a[o++] = 1; } for (let j = 0; j < Q; j++) for (let i = 0; i < Q; i++) { const p = j * V + i; ix.push(p, p + V, p + 1, p + 1, p + V, p + V + 1); } const edge = [(t) => t, (t) => Q * V + t, (t) => t * V, (t) => t * V + Q]; for (let e = 0; e < 4; e++) for (let t = 0; t < Q; t++) { const p = edge[e](t), q = edge[e](t + 1), s = V * V + e * V + t; if (e === 0 || e === 3) ix.push(p, q, s, q, s + 1, s); else ix.push(p, s, q, q, s, s + 1); } return { attr: new THREE.BufferAttribute(a, 3), index: new THREE.BufferAttribute(new Uint32Array(ix), 1) }; }
   // boxes [x0, z0, x1, z1] where the ground is left out
-  setHoles(l) { this.holes = l; const n = HOLES_; this.matH = mat({ vertexShader: VERT, fragmentShader: `#define HOLES ${n}\n` + FRAG, uniforms: { ...this.u, uHole: { value: Array.from({ length: n }, () => new THREE.Vector4()) }, uHoleY: { value: new Array(n).fill(-1e6) } } }); }
+  setHoles(l) { this.holes = l; this.matH = mat({ vertexShader: VERT, fragmentShader: '#define HOLES\n' + FRAG, uniforms: { ...this.u, tHole: { value: null }, uHoleK: { value: 1 } } }); }
   span(l) { return this.W.half * 2 / (1 << l); }
   /** how much of the first view has come, 0 to 1 */
   loaded() { let s = this.tiles.size; for (const q of this.pending.values()) s += (q.got || 0) * .9; return Math.min(1, s / Math.max(12, this.tiles.size + this.pending.size)); }
@@ -67,11 +71,11 @@ export class Terrain {
     const { l, x, z } = q, sp = this.span(l), X = -this.W.half + x * sp, Z = -this.W.half + z * sp; const tx = (d, s, mip) => { const t = new THREE.DataTexture(d, s, s, THREE.RGBAFormat); t.magFilter = THREE.LinearFilter; t.minFilter = mip ? THREE.LinearMipmapLinearFilter : THREE.LinearFilter; t.generateMipmaps = mip; t.anisotropy = mip ? 4 : 1; t.needsUpdate = true; return t; };
     const g = new THREE.BufferGeometry(), G = this.grid[l === this.W.leaf ? 128 : 64]; g.setIndex(G.index); g.setAttribute('aGrid', G.attr); g.setAttribute('aH', new THREE.BufferAttribute(m.a, 2)); const c = new THREE.Vector3(X + sp / 2, (m.mn + m.mx) / 2, Z + sp / 2); g.boundingSphere = new THREE.Sphere(c, Math.hypot(sp, sp, m.mx - m.mn) / 2 + sp * 0.02);
     const t = { k: m.id, l, x, z, X, Z, sp, h: m.h, mn: m.mn, mx: m.mx, col: tx(m.col, 256, true), mat: tx(m.mat, 256, true), nrm: tx(m.nrm, 129, false), cols: m.col, mats: m.mat, used: this.frame }; const bind = (u) => { u.uT.value.set(X, Z, sp, l); u.uRange.value = l === 0 ? 1e9 : K * sp * 2; };
-    const m0 = this.holes.some((b) => b[0] < X + sp && b[2] > X && b[1] < Z + sp && b[3] > Z) ? this.matH : this.mat; t.mesh = new THREE.Mesh(g, m0); t.mesh.matrixAutoUpdate = false; t.mesh.visible = false; const own = m0 === this.matH ? this.holes.filter((b) => b[0] < X + sp && b[2] > X && b[1] < Z + sp && b[3] > Z) : null; const from = new THREE.Vector3(1e9, 0, 0); t.mesh.onBeforeRender = (_r, _s, cam) => { if (own && own.length > HOLES_ && cam?.isPerspectiveCamera && from.distanceToSquared(cam.position) > 36) { /* only so many can be cut at once: the nearest */ from.copy(cam.position); const d = (b) => Math.hypot(Math.max(b[0] - from.x, 0, from.x - b[2]), Math.max(b[1] - from.z, 0, from.z - b[3])); for (const b of own) b.far = d(b); own.sort((p, q) => p.far - q.far); } if (own) for (let i = 0; i < HOLES_; i++) { const b = own[i]; if (b) m0.uniforms.uHole.value[i].set(b[0], b[1], b[2], b[3]); m0.uniforms.uHoleY.value[i] = b ? b[4] ?? 1e6 : -1e6; } bind(this.u); this.u.tCol.value = t.col; this.u.tMat.value = t.mat; this.u.tNrm.value = t.nrm; m0.uniformsNeedUpdate = true; };
+    const m0 = this.holes.some((b) => b[0] < X + sp && b[2] > X && b[1] < Z + sp && b[3] > Z) ? this.matH : this.mat; t.mesh = new THREE.Mesh(g, m0); t.mesh.matrixAutoUpdate = false; t.mesh.visible = false; const own = m0 === this.matH ? this.holes.filter((b) => b[0] < X + sp && b[2] > X && b[1] < Z + sp && b[3] > Z) : null; if (own) t.hol = holeTex(own, X, Z, sp); t.mesh.onBeforeRender = () => { if (own) { m0.uniforms.tHole.value = t.hol; m0.uniforms.uHoleK.value = HN / sp; } bind(this.u); this.u.tCol.value = t.col; this.u.tMat.value = t.mat; this.u.tNrm.value = t.nrm; m0.uniformsNeedUpdate = true; };
     // a picture that found no room on the graphics card shows up as a blank square: make room and send it again
     t.mesh.onAfterRender = (r) => { if (t.sent) return; const gl = r.getContext(); t.sent = 1; let full = false; for (let i = 0; i < 4; i++) { const e = gl.getError(); if (!e || e === gl.CONTEXT_LOST_WEBGL) break; if (e === gl.OUT_OF_MEMORY) full = true; } if (!full || (t.tries = (t.tries || 0) + 1) > 4) return; this.maxTiles = Math.max(120, Math.round(this.maxTiles * .7)); this.crowded = true; for (const q of [t.col, t.mat, t.nrm]) { q.dispose(); q.needsUpdate = true; } t.sent = 0; };
     t.sm = new THREE.Mesh(g, this.dmat); t.sm.matrixAutoUpdate = false; t.sm.visible = false; t.sm.onBeforeRender = () => { bind(this.u); this.dmat.uniformsNeedUpdate = true; }; this.scene.add(t.mesh); this.shadow.add(t.sm); this.tiles.set(m.id, t); this.version = (this.version || 0) + 1; }
-  _drop(t) { this.scene.remove(t.mesh); this.shadow.remove(t.sm); t.mesh.geometry.deleteAttribute('aGrid'); t.mesh.geometry.setIndex(null); t.mesh.geometry.dispose(); t.col.dispose(); t.mat.dispose(); t.nrm.dispose(); this.tiles.delete(t.k); }
+  _drop(t) { this.scene.remove(t.mesh); this.shadow.remove(t.sm); t.mesh.geometry.deleteAttribute('aGrid'); t.mesh.geometry.setIndex(null); t.mesh.geometry.dispose(); t.col.dispose(); t.mat.dispose(); t.nrm.dispose(); t.hol?.dispose(); this.tiles.delete(t.k); }
   update(cam, frustum) { this.frame++; for (const t of this.drawn) { t.mesh.visible = false; t.sm.visible = false; } this.drawn.length = 0; const c = cam.position; const L = this.W.leaf, half = this.W.half; const want = (l, x, z, d) => { const k = `${l}_${x}_${z}`; this._request(k, l, x, z, d / this.span(l)); const q = this.pending.get(k); if (q) q.want = this.frame; };
     const rec = (l, x, z) => { const k = `${l}_${x}_${z}`; const t = this.tiles.get(k); if (!t) return; t.used = this.frame; const sp = t.sp; const dx = Math.max(t.X - c.x, 0, c.x - t.X - sp), dz = Math.max(t.Z - c.z, 0, c.z - t.Z - sp), dy = Math.max(t.mn - c.y, 0, c.y - t.mx); const d = Math.hypot(dx, dy, dz); if (l < L && d < K * sp) { let ok = true; const ch = []; for (let i = 0; i < 4; i++) { const a = x * 2 + (i & 1), b = z * 2 + (i >> 1), q = `${l + 1}_${a}_${b}`; if (!this.has.has(q)) continue; ch.push([a, b]); if (!this.tiles.has(q)) { ok = false; want(l + 1, a, b, d); } } if (ok) { for (const [a, b] of ch) rec(l + 1, a, b); return; } } t.sm.visible = true; t.vis = frustum.intersectsSphere(t.mesh.geometry.boundingSphere); t.mesh.visible = t.vis && !this.below; this.drawn.push(t); };
     if (!this.tiles.has('0_0_0')) want(0, 0, 0, 0); rec(0, 0, 0); this._pump(); if (this.tiles.size > this.maxTiles && (this.crowded || this.frame % 20 === 0)) { this.crowded = false; const old = [...this.tiles.values()].filter((t) => this.frame - t.used > 60 && t.l > 3).sort((a, b) => a.used - b.used); for (const t of old.slice(0, this.tiles.size - this.maxTiles)) this._drop(t); } }

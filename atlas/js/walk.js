@@ -41,6 +41,8 @@ const LINKS = [
 ];
 /** the step to the same spot in the other zone's copy for whoever is past the middle of such a tunnel, or null; low: how far up to look for the cave's air */
 export function pass(a, p, low = 3) { const Z = a.W.zones; if (a.mode !== 'world') return null; for (const l of LINKS) { const A = Z[l.a], B = Z[l.b]; if (!A || !B) continue; for (const back of [false, true]) { const o = back ? B : A, d = back ? l.d : [0, 0, 0], q = [p.x - o.off[0] + d[0], p.z - o.off[1] + d[1], p.y - o.y + d[2]], b = l.box; if (q[0] < b[0] || q[0] > b[1] || q[1] < b[2] || q[1] > b[3] || q[2] < b[4] || q[2] > b[5]) continue; const v = q[l.ax] - l.at; if (back ? v > -6 : v < 6) continue; if (!a.hollow.about(p.x, p.y + low, p.z)) continue; const s = back ? 1 : -1, t = back ? A : B; return { x: t.off[0] - o.off[0] + s * l.d[0], y: t.y - o.y + s * l.d[2], z: t.off[1] - o.off[1] + s * l.d[1] }; } } return null; }
+// a road high on the side of a gorge: there one looks at the road and starts on it, not at the bottom far below
+const HIGH = { eastkarana: [3200, 0, 8340, 3500] };
 export class Walk {
   constructor(app) { this.app = app; this.on = false; this.p = new THREE.Vector3(); this.v = new THREE.Vector3(); this.yaw = 0; this.pitch = 0; this.T = new Float64Array(12 * 512); this.K = new Uint8Array(512); this.n = 0; this.stick = [0, 0]; this.q = new THREE.Vector3(); this.lakes = null; }
 
@@ -73,6 +75,8 @@ export class Walk {
   _trees(p) { const a = this.app; if (!a.plants.group.visible) return; for (const s in TRUNK) { const e = a.plants.meshes[s]; if (!e) continue; const A = e.p.array; for (let i = 0, o = 0; i < e.n; i++, o += 4) { const dx = p.x - A[o], dz = p.z - A[o + 2]; if (dx > 14 || dx < -14 || dz > 14 || dz < -14 || p.y > A[o + 1] + A[o + 3] * .7 || p.y < A[o + 1] - 8) continue; const r = cl(A[o + 3] * TRUNK[s], .3, 13) + .8, l = Math.hypot(dx, dz) || .01; if (l < r) { p.x = A[o] + dx / l * r; p.z = A[o + 2] + dz / l * r; } } } }
   /** the same for an eye that only looks around, on foot or not: how far under the surface it is, or 0 */
   drowned(p) { if (!this.on) this.gather(p.x, p.z, 3); const y = this.water(p); return y > p.y ? Math.min(y - p.y, 1e3) : 0; }
+  /** how high the rock and the road stand at a spot by such a gorge */
+  deck(x, z) { const o = this.app.W?.zones; if (this.on || !o || this.app.mode !== 'world') return NONE; for (const k in HIGH) { const b = HIGH[k], [X, Z] = o[k].off; if (x < X + b[0] || z < Z + b[1] || x > X + b[2] || z > Z + b[3]) continue; if (performance.now() < (this.late || 0)) return NONE; if (!this.gather(x, z, 1)) { this.late = performance.now() + 25; return NONE; } /* the walls are being sorted: not more than a little each frame */ return this.steep(x, z, 1e6); } return NONE; }
   /** something built stands in or over the sea here */
   pier(x, z, g) { this.gather(x, z, 3); return this.over(x, z, g + 3)[0] < 1e5 || this.floor(x, z, 400) > g + 8; }
   /** the surface of the water one stands or swims in, else far down */
