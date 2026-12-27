@@ -1,9 +1,10 @@
 // A sea dragon, as Lord Koi`Doken, Faydedar and Kelorek`Dar: the maw of a deep sea fish with a light on a stalk, a
 // sail along the back, webbed flippers and a long tail that ends in a fin.
-import { dragon, fin } from './dragonkit.mjs';
+import { dragon, fin, longer } from './dragonkit.mjs';
 import { add, sub, mul, norm, lerp, clamp, smooth, fbm, limb, tube, egg, noise } from '../sculpt.mjs';
 
 function anglerHead(B, f, T) {
+  T = longer(T, 1.34, .70); // drawn out to a point like a pike's
   const s = T.s, k = (v) => v * s, c = f.headCell, U = B.piece('head', { cell: c, slot: 'scale', tris: [3600, 760], k: k(.06), soft: k(.05) }), J = B.piece('jaw', { cell: c, slot: 'scale', tris: [1500, 320], k: k(.06), soft: k(.05) }), M = B.piece('mouth', { cell: c * 1.2, slot: 'mouth', tris: [700, 160], k: k(.04), soft: k(.04) }), Th = B.piece('teeth', { cell: c * .5, slot: 'tooth', tris: [2300, 460], k: 0, soft: .02 }), E = B.piece('eyes', { cell: c * .6, slot: 'eye', tris: [160, 50], k: 0 }), S = B.piece('stalk', { cell: c * .7, slot: 'ridge', tris: [320, 90], k: k(.01) }), G = B.piece('light', { cell: c * .7, slot: 'light', tris: [140, 50], k: 0 });
   const g = f.gape, pv = f.jawAt, jr = (p) => { const y = p[1] - pv[1], z = p[2] - pv[2]; return [p[0], pv[1] + y * Math.cos(g) - z * Math.sin(g), pv[2] + y * Math.sin(g) + z * Math.cos(g)]; };
   // skull: a high back, heavy brows, a blunt snout with a hard lip
@@ -17,7 +18,7 @@ function anglerHead(B, f, T) {
   // needles: long, thin, and never two alike
   const on = (L, t) => { const p = clamp(t) * (L.length - 1), i = Math.min(L.length - 2, Math.floor(p)); return lerp(L[i], L[i + 1], p - i); }, hi = [[.272, -.085, -.12], [.265, -.085, .02], [.215, -.06, .22], [.12, -.04, .40], [.018, -.035, .47]], lo = [[.275, -.10, -.12], [.28, -.12, .02], [.235, -.12, .25], [.14, -.10, .46], [.02, -.085, .555]];
   for (const q of [-1, 1]) { for (let i = 0; i < 12; i++) { const a = on(hi, (i + .5) / 12), w = noise(i * 3.1, 1.7, q * 2.2), l = (.10 + .10 * w) * (.75 + .5 * i / 12); Th.add(T.tube([[q * a[0], a[1] + .02, a[2]], [q * (a[0] + .016), a[1] - l * .5, a[2] + .012], [q * (a[0] + .004), a[1] - l, a[2] - .006]], [.0135, .0095, .0012], { n: 5 }), 'head'); } for (let i = 0; i < 13; i++) { const a = on(lo, (i + .5) / 13), w = noise(i * 2.3, 5.1, q * 1.4), l = (.13 + .13 * w) * (.75 + .5 * i / 13); Th.add(T.tube([[a[0], a[1] - .02, a[2]], [a[0] + .018, a[1] + l * .5, a[2] + .010], [a[0] + .002, a[1] + l, a[2] - .016]].map((p) => jr([q * p[0], p[1], p[2]])), [.0150, .0105, .0012], { n: 5 }), 'jaw'); } }
-  S.add(T.tube([[0, .27, -.02], [0, .48, .02], [0, .66, .16], [0, .70, .36], [0, .62, .48]], [.036, .024, .019, .016, .020], { n: 16 }), 'head'); G.add(T.ball([0, .575, .50], .058), 'head', 0);
+  S.add(T.tube([[0, .27, -.02], [0, .46, .06], [0, .58, .22], [0, .54, .38], [0, .44, .46]], [.036, .024, .019, .016, .020], { n: 16 }), 'head'); G.add(T.ball([0, .395, .48], .062), 'head', 0);
   U.uv = J.uv = S.uv = () => [0, 0]; U.paint = J.paint = (p) => { const l = mul(sub(p, T([0, 0, 0])), 1 / s), a = .74 + .5 * fbm(p[0] * .9, p[1] * .9, p[2] * .9), d = smooth(-.05, .28, l[1]); return [a * (1.12 - .42 * d), a * (1.10 - .30 * d), a * (.95 + .25 * d)]; };
 }
 
