@@ -15,5 +15,5 @@ export default () => dragon('wyvern', {
   // the sting
   more: (B, { Cl }) => { Cl.add(tube([[-12.1, 5.1, -24.6], [-13.4, 6.6, -24.4], [-13.7, 8.4, -23.4], [-13.0, 9.9, -21.9]], [.34, .52, .30, .02], { n: 9 }), 'tail6'); },
   // tiger stripes over the back
-  shade: (p, u, v, k) => { const w = noise(p[0] * .5, p[1] * .5, p[2] * .5), s = smooth(.62, .46, v) * smooth(-.1, .45, Math.sin(u * 1.45 + 2.6 * w + .5 * Math.abs(p[0]))), a = k * (1.2 - 1.1 * s); return [a, a * (1 - .08 * s), a * (1 - .10 * s)]; },
+  shade: (p, u, v, k) => { const w = noise(p[0] * .5, p[1] * .5, p[2] * .5), s = smooth(.70, .40, v + .10 * Math.sin(u * 2.6)) * smooth(-.05, .30, Math.sin(u * 3.3 + 3.4 * w + .55 * Math.abs(p[0]))), a = k * (1.2 - 1.14 * s); return [a, a * (1 - .08 * s), a * (1 - .10 * s)]; },
 });

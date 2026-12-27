@@ -12,7 +12,7 @@ wiki we take facts only, each with a link.
 | `named.json` | who, where, what they look like |
 | `facts.json` | hit points, attacks, lore and loot of the named, and the numbers of every item |
 | `facts.js`, `facts.css` | show them in a card, with an item window like the one in the game under the mouse |
-| `item-icons.js` | the pictures in the item window, our own drawings: one for each sort of item, chosen by the name, the skill and the slot. Loaded by `facts.js` |
+| `item-icons.js`, `item-icons.webp` | the pictures in the item window. They look like those of the game, but every one is sculpted and painted by `tools/icons.mjs`. Loaded by `facts.js` |
 | `figures.js` | loads the models, dresses them, picks the level of detail, moves them |
 | `idle.js` | the movements. The word before the dash in the name of a body tells how it moves: `dragon-green` moves as `dragon`. `KIN` says what each kin does when its temper shows |
 | `models/` | the finished models, written by the sculptor |
@@ -45,7 +45,7 @@ wiki we take facts only, each with a link.
 | `zone` | required | short name of the zone, as in `atlas/data/zones.json` |
 | `source` | required | the page that the facts come from |
 | `loc` | | `[first, second]` or `[first, second, height]`, in the order that `/loc` prints them. A list of such spots if there are several |
-| `stand` | | `[first, second]`, for one that wanders: where the map puts it if `loc` is on a steep hill or in a wall. It must be a place near by where it can walk in the game. `loc` stays as the wiki has it |
+| `stand` | | `[first, second]` or `[first, second, height]`, for one that wanders: where the map puts it if `loc` is on a steep hill or in a wall, or if the wiki gives no `loc` at all. It must be a place where it can walk in the game, and `note` says that it roams. `loc` stays as the wiki has it. Give the height where there are floors above each other |
 | `level` | | text, so that `"30-33"` works |
 | `race`, `class` | | as on the wiki |
 | `floor`, `where` | | in words, when there is no exact spot |
@@ -60,12 +60,16 @@ wiki we take facts only, each with a link.
 
 - `size`: how many times larger than the body was sculpted
 - `colors`: a colour per part, for example `{ "scale": "#2a2b1b", "wing": "#4a3324" }`. The parts are the `slots` in the body's file in `tools/bodies/`
-- `stains`: patches of a second colour, `{ "wing": ["#160f08", 0.6] }`, from 0 to 1. On a dragon's `scale` it colours the neck
+- `stains`: patches of a second colour, `{ "wing": ["#160f08", 0.6] }`, from 0 to 1. A third value on a `wing`: `"stripes"` for tiger stripes, `"edge"` to fade into the colour towards the edge.
+  On a dragon's `scale` it colours the neck, on `lava` the cracks in the crust
+- `grain`: how fine the surface of a part is, `{ "skin": 0.75 }`. A higher number is finer
+- `kinds`: another stuff for a part, `{ "eye": "wet" }`. The stuffs are listed as `KIND` in `figures.js`
 - `gear`: loose parts to show, for example `["sword"]`. The `greatdragon` body has a choice of heads: `ringed` (the usual),
   `wide` (Lord Yelinak), `crown` (the red ones), `antler` (Lord Vyemm) and `hook` (Zlandicar). `dragon-green` has a `crest` of
-  hair, `dragon-metal` a `beard` for the black ones
+  hair, `dragon-metal` a `beard` for the black ones. `sarnak` and `efreeti` have horns, clothes and weapons to choose from,
+  `dwarf` an `axe` and a `shield`, `zombie` a `mace`
 - `frost`: from 0 to 1, pale scales with coloured edges, as the ice dragons have
-- `ghost`: `true` for a see-through one, `tone` for the colour of its glow
+- `ghost`: `true` for a see-through one, or from 0 to 1 how much, `tone` for the colour of its glow
 
 ## facts.json
 
@@ -79,7 +83,9 @@ Loaded only when a card needs it. `facts` has one entry per named, under the sam
 | `loot` | `{ "item": …, "rate": … }`. `rate` is the word that the wiki uses, a percentage where it says "always" but means less. What no longer drops is left out. `gives`: what a quest gives for it |
 
 `items` has every item that is named in the loot: `lines` as they stand in the item window, `kind` for the sign beside
-it, and `page` if the wiki page has another name.
+it, `page` if the wiki page has another name, and `pic` for the picture: the number that the game gives it. A new number needs an entry in
+`tools/icons/things.mjs`; run `node atlas/named/tools/icons.mjs`, open `tools/icons/` on a static server, save the sheet as `item-icons.webp` and copy the numbers
+in `tools/icons/order.json` to `ORDER` in `item-icons.js`. Until then the item gets a picture of its sort.
 
 To show it somewhere else:
 
@@ -114,20 +120,31 @@ times in the Temple of Veeshan and 1.5 times for the warders of the Sleeper. Cor
 
 `node atlas/named/tools/build.mjs [body …]` sculpts the bodies and writes `models/`. No packages are needed.
 A body is a file in `tools/bodies/` that puts together soft shapes with `tools/sculpt.mjs`. `dragonkit.mjs` builds
-every dragon, with or without wings, `headkit.mjs` holds the heads, one for each colour, `brutekit.mjs` the giants and `giantkit.mjs` plain people, so a new kin is mostly a list of
+every dragon, with or without wings, `headkit.mjs` holds the heads, one for each colour, `brutekit.mjs` the giants and `giantkit.mjs` plain people, men, women and dwarves. `wearkit.mjs` has clothes for them and `iksarkit.mjs` the head and scales of an iksar, `wingkit.mjs` the wings of birds, bats and insects, so a new kin is mostly a list of
 lengths and colours.
 
 | Body | For |
 | --- | --- |
 | `dragon` | Lord Nagafen and the other red ones: Talendor, Telkorenar, Lord Kreizenn, Nanzata |
 | `dragon-ice`, `dragon-blue`, `dragon-green` | Lady Vox and Gorenaire; Druushk and Lady Nevederia; Wuoshi, Severilous and Hoshkar |
-| `dragon-metal` | the black and the gold ones: Silverwing, Klandicar, Xygoz |
+| `dragon-metal` | the black, the gold and the red ones: Silverwing, Xygoz, Lord Feshlak, Tukaarak the Warder |
+| `dragon-crane` | Klandicar |
 | `dragon-buffalo`, `dragon-stag` | Nexona and Lady Mirenilla; Phara Dar |
 | `greatdragon` | the wiki's "Velious Dragons": Vulak`Aerr, Lord Yelinak, Sontalak and others |
 | `trakanon`, `sleeper` | Trakanon and Kerafyrm |
 | `seadragon` | Faydedar, Kelorek`Dar, Lord Koi`Doken |
 | `wurm`, `wyvern`, `drake` | Dagarn the Destroyer, Ikatiar the Venom, Eashen of the Sky (hangs in the air) |
-| `avatar`, `stormgiant` | The Avatar of War, King Tormax |
+| `avatar`, `stormgiant` | The Avatar of War; King Tormax and Derakor the Vindicator |
+| `avatar` in stone | The Statue of Rallos Zek |
+| `cazic`, `innoruuk`, `tunare` | the gods in their planes |
+| `velketor`, `venril`, `dain`, `maestro`, `kedge` | Velketor the Sorcerer, Venril Sathir, Dain Frostreaver IV, the Maestro of Rancor, Phinigel Autropos |
+| `golem`, `golemsteel` | Fright, Dread and the guardians of the Sleeper's Tomb; Terror |
+| `elemental` | Master Yael and Ixiblat Fer |
+| `efreeti`, `djinn` | Noble Dojorn, the Overseer of Air, The Hand of Veeshan and Lord Doljonijiarnimorinar; the Sister of the Spire |
+| `imp`, `gorgon`, `pegasus`, `spiroc`, `bixie`, `faydrake` | the masters of the islands in the Plane of Sky |
+| `dracolich` | a dracoliche |
+| `sarnak`, `dartain` | the royal house of Chardok; Dartain the Lost |
+| `dwarf`, `gnome`, `ghoul`, `zombie`, `hand`, `beetle` | the named of the Estate of Unrest |
 | `skeleton`, `person` | the undead knight; the man that shows the size in the gallery |
 
 Each model holds three levels of detail:
