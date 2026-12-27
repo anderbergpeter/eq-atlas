@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<!-- Turns icons.png, written by ../icons.mjs, into the small file that the site loads. Open it on a static server and save the link as atlas/named/item-icons.webp. -->
+<meta charset="utf-8"><title>Item pictures</title>
+<body style="background:#222;color:#ddd;font:14px sans-serif"><p><a id="a" download="item-icons.webp" style="color:#fd8">item-icons.webp</a></p>
+<script type="module">
+const i = new Image(); i.src = 'icons.png?' + Date.now(); await i.decode(); const c = document.createElement('canvas'); c.width = i.naturalWidth; c.height = i.naturalHeight; c.getContext('2d').drawImage(i, 0, 0); document.body.append(c);
+document.getElementById('a').href = c.toDataURL('image/webp', .88); document.title = 'ready';
+</script>

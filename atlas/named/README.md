@@ -12,7 +12,7 @@ wiki we take facts only, each with a link.
 | `named.json` | who, where, what they look like |
 | `facts.json` | hit points, attacks, lore and loot of the named, and the numbers of every item |
 | `facts.js`, `facts.css` | show them in a card, with an item window like the one in the game under the mouse |
-| `item-icons.js` | the pictures in the item window, our own drawings: one for each sort of item, chosen by the name, the skill and the slot. Loaded by `facts.js` |
+| `item-icons.js`, `item-icons.webp` | the pictures in the item window. They look like those of the game, but every one is sculpted and painted by `tools/icons.mjs`. Loaded by `facts.js` |
 | `figures.js` | loads the models, dresses them, picks the level of detail, moves them |
 | `idle.js` | the movements. The word before the dash in the name of a body tells how it moves: `dragon-green` moves as `dragon`. `KIN` says what each kin does when its temper shows |
 | `models/` | the finished models, written by the sculptor |
@@ -79,7 +79,9 @@ Loaded only when a card needs it. `facts` has one entry per named, under the sam
 | `loot` | `{ "item": …, "rate": … }`. `rate` is the word that the wiki uses, a percentage where it says "always" but means less. What no longer drops is left out. `gives`: what a quest gives for it |
 
 `items` has every item that is named in the loot: `lines` as they stand in the item window, `kind` for the sign beside
-it, and `page` if the wiki page has another name.
+it, `page` if the wiki page has another name, and `pic` for the picture: the number that the game gives it. A new number needs an entry in
+`tools/icons/things.mjs`; run `node atlas/named/tools/icons.mjs`, open `tools/icons/` on a static server, save the sheet as `item-icons.webp` and copy the numbers
+in `tools/icons/order.json` to `ORDER` in `item-icons.js`. Until then the item gets a picture of its sort.
 
 To show it somewhere else:
 
