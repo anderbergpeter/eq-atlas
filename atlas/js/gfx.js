@@ -1,6 +1,8 @@
 // Shared look: one set of uniforms and one chunk of GLSL give every surface the same sun, sky, haze and shadows.
 import * as THREE from 'three';
 
+/** a phone or a tablet: its browser closes the page when it takes more than about a gigabyte, so everything is kept smaller there */
+export const LEAN = typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches;
 export const U = {
   uCam: { value: new THREE.Vector3() }, uTime: { value: 0 }, uSun: { value: new THREE.Vector3(0.4, 0.7, 0.3).normalize() }, uSunC: { value: new THREE.Color() }, uSkyC: { value: new THREE.Color() }, uHorC: { value: new THREE.Color() }, uGndC: { value: new THREE.Color() },
   uNoise: { value: null }, uShA: { value: null }, uShB: { value: null }, uShC: { value: null }, uShM: { value: [new THREE.Matrix4(), new THREE.Matrix4(), new THREE.Matrix4()] }, uShR: { value: new THREE.Vector3() }, uShOn: { value: 1 },

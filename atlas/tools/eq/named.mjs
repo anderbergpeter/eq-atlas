@@ -4,7 +4,7 @@ import fs from 'node:fs'; import path from 'node:path'; import { loadZone } from
 const ROOT = path.resolve(import.meta.dirname, '../..'), DIR = process.env.NAMED || path.join(ROOT, 'named'), J = JSON.parse(fs.readFileSync(path.join(DIR, 'named.json'))).named;
 const heads = {}, model = (n) => heads[n] ||= (() => { const b = fs.readFileSync(path.join(DIR, 'models', n + '.bin')); return JSON.parse(b.subarray(8, 8 + b.readUInt32LE(4))); })();
 const L = JSON.parse(fs.readFileSync(path.join(ROOT, 'world/_tmp/layout.json'))), by = new Map(), out = {};
-for (const e of J) if (e.model && e.loc && L[e.zone] && fs.existsSync(path.join(DIR, 'models', e.model + '.bin'))) (by.get(e.zone) || by.set(e.zone, []).get(e.zone)).push(e);
+for (const e of J) if (e.model && (e.loc || e.stand) && L[e.zone] && fs.existsSync(path.join(DIR, 'models', e.model + '.bin'))) (by.get(e.zone) || by.set(e.zone, []).get(e.zone)).push(e);
 for (const [z, list] of [...by].sort()) {
   const { meshes } = loadZone(z), T = []; for (const m of meshes) for (let t = 0; t < m.pmat.length; t++) { const mt = m.mats[m.pmat[t]]; if (!mt?.tex || !mt.cls?.k || mt.cls.k === K.WATER || mt.method === 0) continue; for (let q = 0; q < 3; q++) { const i = m.idx[t * 3 + q] * 3; T.push(-m.pos[i + 1], m.pos[i + 2], -m.pos[i]); } }
   const rays = new Rays({ T: Float64Array.from(T), K: new Uint8Array(T.length / 9), n: T.length / 9 }, 10), hit = (o, d, m) => { const r = rays.hit(o, d, m); return rays.t < 0 ? m : r; }, DOWN = [0, -1, 0], UP = [0, 1, 0];
