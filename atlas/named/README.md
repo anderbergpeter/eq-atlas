@@ -13,7 +13,7 @@ wiki we take facts only, each with a link.
 | `facts.json` | hit points, attacks, lore and loot of the named, and the numbers of every item |
 | `facts.js`, `facts.css` | show them in a card, with the item window under the mouse |
 | `figures.js` | loads the models, dresses them, picks the level of detail, moves them |
-| `idle.js` | the movements |
+| `idle.js` | the movements. The word before the dash in the name of a body tells how it moves: `dragon-green` moves as `dragon`. `KIN` says what each kin does when its temper shows |
 | `models/` | the finished models, written by the sculptor |
 | `tools/` | the sculptor and one file per body |
 | `index.html`, `gallery.*` | the gallery |
@@ -44,6 +44,7 @@ wiki we take facts only, each with a link.
 | `zone` | required | short name of the zone, as in `atlas/data/zones.json` |
 | `source` | required | the page that the facts come from |
 | `loc` | | `[first, second]` or `[first, second, height]`, in the order that `/loc` prints them. A list of such spots if there are several |
+| `stand` | | `[first, second]`, for one that wanders: where the map puts it if `loc` is on a steep hill or in a wall. It must be a place near by where it can walk in the game. `loc` stays as the wiki has it |
 | `level` | | text, so that `"30-33"` works |
 | `race`, `class` | | as on the wiki |
 | `floor`, `where` | | in words, when there is no exact spot |

@@ -10,7 +10,7 @@
       "model": "dragon-ice", "look": {"frost": 0.7, "colors": {"scale": "#2f8a9c", "face": "#6fa6ae", "belly": "#3a9fb0", "wing": "#a0bce6", "wbone": "#2f8a92", "horn": "#b0a468", "ridge": "#4a8c98", "claw": "#a3a09a", "eye": "#a80604", "mouth": "#96303c"}, "stains": {"claw": ["#5c060a", 1]}},
       "source": "https://wiki.project1999.com/Lady_Vox" },
     { "id": "gorenaire", "name": "Gorenaire", "zone": "dreadlands",
-      "loc": [484, 3876], "level": "60", "race": "Ice Dragon", "class": "Cleric",
+      "loc": [484, 3876], "stand": [784, 3626], "level": "60", "race": "Ice Dragon", "class": "Cleric",
       "model": "dragon-ice", "look": {"frost": 0.85, "colors": {"scale": "#2f8a9c", "face": "#6fa6ae", "belly": "#3a9fb0", "wing": "#a0bce6", "wbone": "#2f8a92", "horn": "#b0a468", "ridge": "#4a8c98", "claw": "#a3a09a", "eye": "#a80604", "mouth": "#96303c"}},
       "note": "Wanders the Dreadlands, mostly the snowy parts",
       "source": "https://wiki.project1999.com/Gorenaire" },
