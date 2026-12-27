@@ -18,7 +18,7 @@ const front = (v) => { const u = v[1].map((c, i) => c - v[0][i]), w = v[2].map((
  *  { x, z, y } of the zone lines in the zone's own coordinates */
 let ED = null; const lines = (z) => { ED ||= { e: zoneData(path.resolve(import.meta.dirname, '../../data/zones.json')).edges.filter((e) => e.kind === 'line'), L: JSON.parse(fs.readFileSync(path.resolve(DEAD, '../layout.json'))) }; const o = []; for (const e of ED.e) for (const [k, n] of [['a', 'b'], ['b', 'a']]) { const to = e[n]; if (e[k] !== z || e[k + 'x'] == null || !(ED.L[to]?.kind === 'under' || HALL.has(z + to)) || o.some((q) => q.to === to && Math.hypot(q.x - e[k + 'x'], q.z - e[k + 'y']) < 150)) continue; o.push({ x: e[k + 'x'], z: e[k + 'y'], y: e[k + 'z'] || 0, to }); } return o; };
 // towns whose gate lies just where the tunnel to them ends: the tunnel stays a tunnel
-export const HALL = new Set(['skyfireoverthere', 'overthereskyfire', 'everfrosthalas', 'feerrottoggok', 'innothulegrobb', 'gfaydarkcrushbone', 'crushbonegfaydark', 'gfaydarkfelwithea', 'toxpaineel', 'toxerudnext']);
+export const HALL = new Set(['arenalakerathe', 'lakerathearena', 'kaelwakening', 'wakeningkael', 'skyfireoverthere', 'overthereskyfire', 'everfrosthalas', 'feerrottoggok', 'innothulegrobb', 'gfaydarkcrushbone', 'crushbonegfaydark', 'gfaydarkfelwithea', 'toxpaineel', 'toxerudnext']);
 /** buildings one walks through to a zone line; they stand on the land and have an outside of their own */
 const HOUSE = { fieldofbone: ['kurn'] };
 function ways(z, T, { X0, Z0, W, H, top, fill, shut }) { const R = 700, on = new Map(), house = new Set(), bare = new Map(), outs = new Map(), seenBy = [], said = [];

@@ -5,7 +5,7 @@ import { K, G } from './classify.mjs';
 export const CRAG = {
   highpass: { land: /^(dirt|dirt2|dirt3und|rock|grass)\.bmp$/, over: 440, foot: -150, gates: [{ z: -844, d: -1, x: [-112, -98], top: 60 }, { z: 980, d: 1, x: [-98, -84], top: 60 }] },
   // Kael Drakkel: halls and caves in the ice under a mountain. Its two gates turn round a corner and end blind (cut: what lies beyond them)
-  kael: { land: /^snow_/, rock: /^cavesnowwal3\./, soil: /^snow_flo\./, lid: 'snow_flo.bmp', snow: true, over: 440, foot: 60, gates: [{ z: 40, d: -1, x: [599.8, 659.8], y: 120, roof: 99.9, top: 150, far: 500 }, { z: 170, d: -1, x: [-3198.7, -3138.8], y: -400, roof: 99.9, top: 150, far: 500 }], cut: [[662, 960, -80, 230], [-3440, -3201, 70, 290]] },
+  kael: { land: /^snow_/, rock: /^cavesnowwal3\./, soil: /^snow_flo\./, lid: 'snow_flo.bmp', snow: true, over: 440, foot: 60, gates: [{ z: 40, d: -1, x: [599.8, 659.8], y: 120, roof: 99.9, top: 150, far: 500 }, { z: 170, d: -1, x: [-3198.7, -3138.8], y: -400, roof: 99.9, top: 150, join: true /* the Wakening Land's half of the tunnel goes on from here */ }], cut: [[662, 960, -80, 230], [-3440, -3201, 70, 290]] },
 };
 const CELL = 8, LOW = 27, RING = 88, F = 4;
 const tri = (m, t) => [0, 1, 2].map((q) => { const i = m.idx[t * 3 + q] * 3; return [-m.pos[i + 1], m.pos[i + 2], -m.pos[i]]; });
@@ -16,7 +16,7 @@ const noise = (x, y) => { const X = Math.floor(x), Y = Math.floor(y); let u = x 
 const rough = (x, y) => .55 * noise(x / 90, y / 90) + .3 * noise(x / 37 + 5, y / 37) + .15 * noise(x / 15, y / 15 + 9);
 const ss = (a, b, v) => { const t = Math.max(0, Math.min(1, (v - a) / (b - a))); return t * t * (3 - 2 * t); };
 const plans = {}, BROAD = 150; // how far the open land outside a gate reaches to either side
-const beyond = (S, x, z, e = 0) => S.gates.find((g) => (z - g.z) * g.d > e && (z - g.z) * g.d < (g.far || 1e9) && Math.abs(x - (g.x[0] + g.x[1]) / 2) < BROAD);
+const beyond = (S, x, z, e = 0) => S.gates.find((g) => !g.join && (z - g.z) * g.d > e && (z - g.z) * g.d < (g.far || 1e9) && Math.abs(x - (g.x[0] + g.x[1]) / 2) < BROAD);
 /** The ways out bend out of sight and end blind just past the zone line. They are cut off there, and the rock outside gets a face of its own round the opening */
 function gate(g, meshes, host, soil = /^dirt\./) {
   const mid = (g.x[0] + g.x[1]) / 2, side = (p) => (p[2] - g.z) * g.d, Y0 = g.y || 0;
@@ -25,6 +25,7 @@ function gate(g, meshes, host, soil = /^dirt\./) {
       for (let e = 0; e < 3; e++) { const f = (e + 1) % 3; if (d[e] <= .01) out.push(id[e]); if ((d[e] <= .01) !== (d[f] <= .01)) { const k = d[e] / (d[e] - d[f]), a = id[e], b = id[f], mix = (A, s, q) => A[a * s + q] + (A[b * s + q] - A[a * s + q]) * k; for (let q = 0; q < 3; q++) P.push(mix(m.pos, 3, q)); uv.push(mix(m.uv, 2, 0), mix(m.uv, 2, 1)); if (col) col.push(m.col[a]); out.push(P.length / 3 - 1); } }
       idx[t * 3 + 1] = idx[t * 3 + 2] = idx[t * 3]; for (let q = 1; q + 1 < out.length; q++) { idx.push(out[0], out[q], out[q + 1]); pm.push(m.pmat[t]); } }
     if (hit) { m.pos = Float32Array.from(P); m.uv = uv; m.idx = idx; m.pmat = pm; if (col) m.col = col; } }
+  if (g.join) return;
   const [m, mat] = host, n = { ...m, pos: [], uv: [], col: m.col ? [] : m.col, idx: [], pmat: [] }, YS = [-22, -6, 6, 17, 28, 39, 50, ...(g.top > 70 ? [68, 84, g.roof, 116, 133] : []), g.top];
   for (const [a, w] of [[g.x[0], -1], [g.x[1], 1]]) { const N = 20, at = []; for (let i = 0; i <= N; i++) for (let j = 0; j < YS.length; j++) { const x = a + w * i * (BROAD + 14) / N, k = Math.min(1, i / 2), y = YS[j] + (j === YS.length - 1 ? k * 9 * rough(x * 2, g.z) : 0), out = g.d * k * (3 + 4 * rough(x * 2.2, y * 2.4) + (g.top - y) * .1); at.push(n.pos.length / 3); n.pos.push(-(g.z + out), -x, y + Y0); n.uv.push(x / 40, y / 40); if (m.col) n.col.push(m.col[0]); }
     for (let i = 0; i < N; i++) for (let j = 0; j + 1 < YS.length; j++) { const q = [at[i * YS.length + j], at[(i + 1) * YS.length + j], at[(i + 1) * YS.length + j + 1], at[i * YS.length + j + 1]]; for (const f of [[0, 1, 2], [0, 2, 3]]) n.idx.push(...(w * g.d > 0 ? f : [f[0], f[2], f[1]]).map((e) => q[e])), n.pmat.push(mat); } }
