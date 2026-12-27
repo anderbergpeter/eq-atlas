@@ -85,8 +85,11 @@ export class Named {
     const m = mat({ vertexShader: VS, fragmentShader: FS, uniforms, transparent: clear, side: THREE.DoubleSide }); if (clear) m.depthFunc = THREE.LessEqualDepth;
     const gear = [...look.gear || [], ...M.heads && !M.heads.some((h) => look.gear?.includes(h)) ? M.heads.slice(0, 1) : []], geo = M.lods.map((_, l) => this.geometry(M, l, gear)), mesh = new THREE.Mesh(geo[2], m), dm = depthMat({ vertexShader: VS, uniforms, side: THREE.DoubleSide }), sh = new THREE.Mesh(geo[2], dm); let pre = null; if (clear) { const p = depthMat({ vertexShader: VS, uniforms, side: THREE.DoubleSide }); p.colorWrite = false; pre = new THREE.Mesh(geo[2], p); pre.renderOrder = 5; mesh.renderOrder = 6; this.group.add(pre); }
     for (const q of [mesh, sh, pre]) if (q) { q.position.copy(pos); q.rotation.y = yaw; q.scale.setScalar(size); q.frustumCulled = false; q.updateMatrixWorld(); q.matrixAutoUpdate = false; } this.group.add(mesh); this.shade.add(sh);
-    const f = { e, M, rig, mesh, sh, pre, geo, pos: pos.clone(), h: M.height * size, r: M.scale * size, k: 0, lod: -1, seed: (e.id || e.model).split('').reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 997, 7), uniforms }; rig.solve(); this.figures.push(f); return f;
+    const f = { e, M, rig, mesh, sh, pre, geo, pos: pos.clone(), yaw, h: M.height * size, r: M.scale * size, k: 0, lod: -1, seed: (e.id || e.model).split('').reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 997, 7), uniforms }; rig.solve(); this.figures.push(f); return f;
   }
+  /** where to put the camera for a good look at one: in front of it, a little to the side, with all of it in the picture.
+   *  far shortens the way where a wall is near. Gives { eye, target } in the units of its place */
+  front(f, fov = 50, aspect = 1.6, far = Infinity) { const w = (f.M.wide || f.M.scale * .6) * (f.e.look?.size || 1), a = f.yaw + .38, D = Math.min(far, Math.max(f.h * .66, w * .92 / aspect) / Math.tan(fov * Math.PI / 360) + f.h * .25), target = f.pos.clone(); target.y += f.h * .52; return { target, eye: new THREE.Vector3(Math.sin(a), -.06, Math.cos(a)).normalize().multiplyScalar(D).add(target) }; }
   remove(f) { this.figures = this.figures.filter((x) => x !== f); this.group.remove(f.mesh); this.shade.remove(f.sh); if (f.pre) this.group.remove(f.pre); f.mesh.material.dispose(); f.sh.material.dispose(); f.pre?.material.dispose(); }
   /** picks the level of detail, hides what is too small, and moves only what is near AND in view */
   update(cam, t, dt, H = innerHeight, seen) {

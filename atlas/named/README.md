@@ -123,6 +123,8 @@ const f = await N.spawn(list[0], new THREE.Vector3(x, y, z), yaw);
 // every frame; seen(f) is optional and can say that a wall is in the way
 N.update(camera, seconds, dt, innerHeight, seen);
 
+const { eye, target } = N.front(f, camera.fov, camera.aspect); // a good place to look at it from, for a search
+
 N.remove(f);
 ```
 
