@@ -6,16 +6,25 @@ export const headAt = (c, s, tilt = 0, turn = 0, roll = 0) => { const R = (p) =>
 
 /** a living or dead face; o changes its features */
 export function face(P, E, T, o = {}) {
-  const f = { cheek: 1, brow: 1, nose: 1, noseW: 1, jaw: 1, ear: 1, point: .6, eye: .05, open: .016, gaunt: 0, mouth: .008, lip: 1, bone: 'head', jawB: 'jaw', cran: 1, ...o }, b = f.bone, j = f.jawB, s = T.s, k = (x) => x * s;
+  const f = { cheek: 1, brow: 1, nose: 1, noseW: 1, jaw: 1, ear: 1, point: .6, eye: .05, open: .016, gaunt: 0, mouth: .008, lip: 1, slant: 0, maw: 0, bone: 'head', jawB: 'jaw', cran: 1, ...o }, b = f.bone, j = f.jawB, s = T.s, k = (x) => x * s;
   P.add(T.egg([0, .15, -.09], [.30 * f.cran, .34 * f.cran, .385 * f.cran]), b, 0).add(T.egg([0, .15, .07], [.255, .26, .25]), b, k(.1)).add(T.egg([0, -.10, .10], [.21, .27, .215]), b, k(.1));
-  for (const q of [-1, 1]) { P.add(T.limb([q * .215 * f.jaw, -.16, -.03], [q * .10 * f.jaw, -.40, .19], .062, .066), j, k(.09)); P.add(T.egg([q * .175, -.055, .205], [.085, .05 * f.cheek, .085]), b, k(.07)); P.add(T.tube([[q * .035, .055, .315], [q * .12, .085, .31], [q * .21, .045, .225]], .036 * f.brow), b, k(.05)); }
+  for (const q of [-1, 1]) { P.add(T.limb([q * .215 * f.jaw, -.16, -.03], [q * .10 * f.jaw, -.40, .19], .062, .066), j, k(.09)); P.add(T.egg([q * .175, -.055, .205], [.085, .05 * f.cheek, .085]), b, k(.07)); P.add(T.tube([[q * .035, .055 - .05 * f.slant, .315 + .02 * f.slant], [q * .12, .085, .31 + .02 * f.slant], [q * .21, .045 + .06 * f.slant, .225]], .036 * f.brow), b, k(.05)); }
   P.add(T.egg([0, -.405, .205], [.095 * f.jaw, .065, .075]), j, k(.08)).add(T.egg([0, -.25, .2], [.13, .10, .125]), b, k(.07));
   if (f.gaunt) for (const q of [-1, 1]) { P.cut(T.egg([q * .235, -.215, .16], [.075, .11, .10]), k(.10) * f.gaunt); P.cut(T.egg([q * .335, .06, .12], [.06, .12, .12]), k(.10) * f.gaunt); }
-  for (const q of [-1, 1]) { P.cut(T.egg([q * .115, .0, .335], [.082, .056, .075]), k(.05)); P.add(T.ball([q * .112, -.002, .247], f.eye + .013), b, k(.02)); P.cut(T.egg([q * .114, -.004, .325], [.052, f.open, .075]), k(.008)); }
+  for (const q of [-1, 1]) { P.cut(T.egg([q * .115, .0, .335], [.082, .056, .075]), k(.05)); P.add(T.ball([q * .112, -.002, .247], f.eye + .013), b, k(.02)); P.cut(T.egg([q * .114, -.004, .325], [.052, f.open, .075], [q * -.45 * f.slant, 1, 0]), k(.008)); }
   P.add(T.limb([0, .035, .305], [0, -.10, .315 + .075 * f.nose], .026, .036 * f.noseW), b, k(.05)).add(T.ball([0, -.125, .33 + .06 * f.nose], .042 * f.noseW), b, k(.03)); for (const q of [-1, 1]) { P.add(T.egg([q * .043 * f.noseW, -.14, .315 + .03 * f.nose], [.03 * f.noseW, .026, .035]), b, k(.02)); P.cut(T.ball([q * .024 * f.noseW, -.165, .335 + .045 * f.nose], .012 * f.noseW), k(.01)); }
-  P.add(T.tube([[-.095, -.255, .27], [-.04, -.228, .318], [0, -.236, .325], [.04, -.228, .318], [.095, -.255, .27]], .02 * f.lip), b, k(.025)).add(T.tube([[-.09, -.262, .27], [0, -.288, .315], [.09, -.262, .27]], .024 * f.lip), j, k(.025)); P.cut(T.egg([0, -.257, .33], [.092, f.mouth, .10]), k(.012));
+  if (f.maw) snarl(P, f.teeth, T, f); else P.add(T.tube([[-.095, -.255, .27], [-.04, -.228, .318], [0, -.236, .325], [.04, -.228, .318], [.095, -.255, .27]], .02 * f.lip), b, k(.025)).add(T.tube([[-.09, -.262, .27], [0, -.288, .315], [.09, -.262, .27]], .024 * f.lip), j, k(.025)).cut(T.egg([0, -.257, .33], [.092, f.mouth, .10]), k(.012));
   for (const q of [-1, 1]) if (f.ear) { const e = f.ear, L = T.R([q * .5, .25, -1]); P.add(T.tube([[q * .28, -.06, -.03], [q * .325, 0, -.05], [q * (.33 + .05 * e), .06 + .05 * e, -.08], [q * (.33 + .16 * e * f.point), .08 + .22 * e * f.point, -.13 - .05 * e]], [.03 * e, .06 * e, .055 * e, .008], { n: 7, flat: [L, .34] }), b, k(.02)); P.cut(T.egg([q * (.345 + .03 * e), .01 + .02 * e, -.035], [.02, .045 * e, .03 * e]), k(.025)); }
   if (E) for (const q of [-1, 1]) E.add(T.ball([q * .112, -.002, .247], f.eye), b, 0);
+}
+
+/** a mouth torn open, with teeth; maw is how far */
+function snarl(P, Te, T, f) {
+  const k = (x) => x * T.s, m = f.maw, z = (x) => .335 - 2.6 * x * x;
+  P.add(T.tube([[-.145, -.285, .245], [-.085, -.222, .318], [0, -.214, .342], [.085, -.222, .318], [.145, -.285, .245]], .026 * f.lip, { n: 12 }), f.bone, k(.03)).add(T.tube([[-.140, -.300, .245], [-.08, -.275 - m * 1.7, .305], [0, -.275 - m * 1.9, .325], [.08, -.275 - m * 1.7, .305], [.140, -.300, .245]], .030 * f.lip, { n: 12 }), f.jawB, k(.03));
+  for (const q of [-1, 1]) P.add(T.tube([[q * .050, -.115, .345], [q * .115, -.165, .315], [q * .170, -.265, .245]], [.022, .030, .020], { n: 6 }), f.bone, k(.03));
+  P.cut(T.egg([0, -.252 - m, .315], [.118, .018 + m, .105]), k(.012));
+  if (Te) for (let i = 0; i < 9; i++) { const x = (i - 4) * .0255, c = Math.abs(i - 4) === 3 ? f.fang ?? 1.9 : 1, y = -.226 - .9 * x * x; Te.add(T.tube([[x, y, z(x) - .022], [x * 1.02, y - .022 * c, z(x) - .014], [x * .98, y - .040 * c, z(x) - .020]], [.0125, .0105, c > 1 ? .002 : .006], { n: 4 }), f.bone, 0); const d = Math.abs(i - 4) === 3 ? (f.tusk ?? 1.5) : 1, yl = -.285 - m * 1.75 + .5 * x * x; if (i !== 5) Te.add(T.tube([[x, yl, z(x) - .036], [x * 1.02, yl + .022 * d, z(x) - .026], [x, yl + .038 * d, z(x) - .030]], [.0125, .0105, d > 1 ? .002 : .006], { n: 4 }), f.jawB, 0); }
 }
 
 /** a hand from the wrist W: d along the fingers, u towards the thumb, n out of the palm. Returns the finger tips. */

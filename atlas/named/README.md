@@ -56,7 +56,7 @@ wiki we take facts only, each with a link.
 
 - `size`: how many times larger than the body was sculpted
 - `colors`: a colour per part, for example `{ "scale": "#2a2b1b", "wing": "#4a3324" }`. The parts are the `slots` in the body's file in `tools/bodies/`
-- `stains`: patches of a second colour, `{ "wing": ["#160f08", 0.6] }`, from 0 to 1
+- `stains`: patches of a second colour, `{ "wing": ["#160f08", 0.6] }`, from 0 to 1. On a dragon's `scale` it colours the neck
 - `gear`: loose parts to show, for example `["sword"]`
 - `ghost`: `true` for a see-through one, `tone` for the colour of its glow
 
@@ -74,21 +74,22 @@ with `turn` the signs of x and z are the other way round.
 ## Sizes
 
 How large the game shows its dragons and giants is not written down anywhere that we have found, so **the sizes of the
-big ones are estimates** from pictures with players beside them. Corrections are welcome.
+big ones are estimates** from pictures with players beside them. Lord Nagafen is checked against a picture of a raid: about 21 feet to the head.
+Corrections are welcome.
 
 ## Bodies
 
 `node atlas/named/tools/build.mjs [body …]` sculpts the bodies and writes `models/`. No packages are needed.
 A body is a file in `tools/bodies/` that puts together soft shapes with `tools/sculpt.mjs`. `dragonkit.mjs` builds
-every winged dragon and `giantkit.mjs` everything that walks on two strong legs, so a new kin is mostly a list of
+every winged dragon, `brutekit.mjs` the giants and `giantkit.mjs` plain people, so a new kin is mostly a list of
 lengths and colours.
 
 Each model holds three levels of detail:
 
 | Level | Triangles | Used when it stands this tall on the screen |
 | --- | --- | --- |
-| near | 10 000 – 19 000 | over 230 pixels |
-| middle | 2 400 – 5 000 | over 70 pixels |
+| near | 10 000 – 45 000 | over 230 pixels |
+| middle | 2 700 – 9 400 | over 70 pixels |
 | far | 460 – 1 040 | over 7 pixels, below that it is not drawn |
 
 Only those that are near **and** in view move. The rest stand still and cost next to nothing.

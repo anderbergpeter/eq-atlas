@@ -26,7 +26,7 @@ export function dragon(name, o) {
     P.add(limb(X(q, add(f.wing.arm[0], [-.9, -1.0, -.6])), X(q, f.wing.arm[0]), 1.5 * m, 1.0 * m), 'chest', 1.2); P.add(limb(X(q, f.wing.arm[0]), X(q, lerp(f.wing.arm[0], f.wing.arm[1], .55)), 1.02 * m, .62 * m), 'wing' + z, .6);
   });
   const near = (p) => { let b = 1e9, u = 0, C = null, G = null; for (let i = 0; i < line.length - 1; i++) { const d = sub(line[i + 1], line[i]), l = dot(d, d) || 1e-9, t = clamp(dot(sub(p, line[i]), d) / l), c = add(line[i], mul(d, t)), e = len(sub(p, c)); if (e < b) { b = e; u = arc[i] + (arc[i + 1] - arc[i]) * t; C = c; G = d; } } return { b, u, C, G }; };
-  const nose = T([0, 0, .2]); P.uv = (p) => { const { b, u, C, G } = near(p), g = norm(G), up = upOf(g), v = .5 - .5 * dot(norm(sub(p, C)), up); const legs = smooth(f.bellyW * .82, f.bellyW * 1.12, Math.abs(p[0])); return [u, clamp(v * (1 - legs))]; };
+  f.slots.scale.from = +(arc[tl.length + bd.length - 1] - 1).toFixed(1); P.uv = (p) => { const { b, u, C, G } = near(p), g = norm(G), up = upOf(g), v = .5 - .5 * dot(norm(sub(p, C)), up); const legs = smooth(f.bellyW * .82, f.bellyW * 1.12, Math.abs(p[0])); return [u, clamp(v * (1 - legs))]; };
   const uTail = arc[tl.length - 1] * .35; const uv0 = P.uv; P.uv = (p) => { const [u, v] = uv0(p); return [u, v * smooth(uTail * .4, uTail * 1.4, u)]; };
   const Q = f.shade; P.paint = (p, n, c) => { const [u, v] = P.uv(p), a = fbm(p[0] * .22, p[1] * .22, p[2] * .3), dk = 1 - .30 * smooth(.30, .02, v) * (.6 + .8 * a), leg = p[1] < 2.6 ? .78 + .22 * smooth(.4, 2.6, p[1]) : 1; const k = dk * leg * (.86 + .28 * a); return Q ? Q(p, u, v, k) : [k, k, k]; };
   // ---------- the head ----------

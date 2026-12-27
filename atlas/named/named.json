@@ -3,7 +3,7 @@
   "named": [
     { "id": "lord-nagafen", "name": "Lord Nagafen", "zone": "soldungb",
       "loc": [-1395, -871, 85], "level": "55", "race": "Lava Dragon", "class": "Warrior",
-      "model": "dragon",
+      "model": "dragon", "look": { "stains": { "scale": ["#170a16", 0.9] } },
       "source": "https://wiki.project1999.com/Lord_Nagafen" },
     { "id": "lady-vox", "name": "Lady Vox", "zone": "permafrost",
       "loc": [857, -262, 2], "level": "55", "race": "Lava Dragon", "class": "Cleric",
@@ -36,7 +36,7 @@
       "source": "https://wiki.project1999.com/The_Avatar_of_War" },
     { "id": "king-tormax", "name": "King Tormax", "zone": "kael",
       "loc": [-1521, 1700, -199.9], "level": "70", "race": "Storm Giant", "class": "Warrior",
-      "model": "stormgiant", "look": { "size": 3.4, "gear": ["sword"] },
+      "model": "stormgiant", "look": { "size": 3.4, "gear": ["sword", "crown"] },
       "source": "https://wiki.project1999.com/King_Tormax" },
     { "id": "garanel-rucksif", "name": "Garanel Rucksif", "zone": "unrest",
       "loc": [485, 147, -36], "floor": "basement", "level": "35", "race": "Ghost Dwarf", "class": "Warrior",
