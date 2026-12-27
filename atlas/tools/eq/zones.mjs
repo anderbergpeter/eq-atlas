@@ -15,6 +15,12 @@ import { karnor, dreadlands } from './castle.mjs'; import { delve, delved } from
 export const TUNNEL_AT = [304, 2144, 90]; // Unrest's place seen from Cauldron
 /** centre line of the tunnel from the yard of Unrest to the open ground in Cauldron, each half in its own zone's coordinates */
 export const TUNNEL_WAY = { unrest: [[0, 70], [0, 30], [0, -40], [100, -40], [200, -10], [270, -10], [270, -77], [323, -77], [323, -107]], cauldron: [[627, 2005], [697, 2005], [697, 1935], [704, 1900], [690, 1860], [690, 1828], [684, 1800], [680, 1768], [680, 1715]] };
+/** the tunnel to Unrest as it is built, in Unrest's coordinates: [x, z, half its width]. Towards Cauldron it opens as wide as the porch in the rock, as in the game */
+export const BRICKWAY = [...TUNNEL_WAY.unrest.slice(1).map((q) => [...q, 10]), ...[[627, 2005, 10], [697, 2005, 10], [697, 1935, 10], [704, 1900, 10.5], [690, 1860, 12.5], [691, 1826, 15], [686, 1794, 21], [687, 1767, 24.6]].map(([x, z, w]) => [x - 304, z - 2144, w])];
+/** how far a spot lies from its walls (less than nothing inside) */
+export const brickway = (x, z) => { let m = 1e9; for (let i = 1; i < BRICKWAY.length; i++) { const [a, b, u] = BRICKWAY[i - 1], [c, d, v] = BRICKWAY[i], t = Math.max(0, Math.min(1, ((x - a) * (c - a) + (z - b) * (d - b)) / ((c - a) ** 2 + (d - b) ** 2))); m = Math.min(m, Math.hypot(a + (c - a) * t - x, b + (d - b) * t - z) - u - (v - u) * t); } return m; };
+/** where one may go under the hill over it, for data/hollow.json */
+export const brickroom = () => { const s = 4, x = -16, z = -384, w = 108, h = 106, cells = {}; for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) { const X = x + (i + .5) * s, Z = z + (j + .5) * s; if (Z < 32 && Z > -379 && brickway(X, Z) < .5) cells[j * w + i] = [-3, 20]; } return { x, z, s, w, h, cells, holes: [[-10.7, 26, 10.7, 32.2, 120]], gates: [[-60, 20, 60, 80], [330, -420, 440, -340]], mouths: [[0, 30, 90], [383, -376, 90]] }; };
 const inTunnel = (x0, x1, z0, z1) => z1 <= 33 || (x0 >= 240 && z1 <= 201);
 function tunnel(z, meshes) {
   const out = []; for (const m of meshes) { const P = m.pos; let n = null; for (let t = 0; t < m.pmat.length; t++) { const mt = m.mats[m.pmat[t]]; if (!mt?.cls || mt.cls.k === K.SKIP) continue; const v = [0, 1, 2].map((q) => m.idx[t * 3 + q]), X = v.map((i) => -P[i * 3 + 1]), Z = v.map((i) => -P[i * 3]), x0 = Math.min(...X), x1 = Math.max(...X), z0 = Math.min(...Z), z1 = Math.max(...Z); const kill = () => { m.idx[t * 3 + 1] = m.idx[t * 3 + 2] = m.idx[t * 3]; };
