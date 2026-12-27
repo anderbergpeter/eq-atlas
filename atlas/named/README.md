@@ -1,0 +1,132 @@
+# The named of Norrath
+
+Facts and 3D models of the named monsters and people of Project 1999 (Classic, Kunark, Velious).
+Open `atlas/named/` on any static server to look at them: pick a zone and a named, drag to turn.
+
+Everything here is our own work. The bodies are sculpted by the code in `tools/`, the surfaces are worked out in the
+shader and the movements are made up by us. Nothing is copied from the EverQuest client or from the wiki. From the
+wiki we take facts only, each with a link.
+
+| File | What it is |
+| --- | --- |
+| `named.json` | who, where, what they look like |
+| `figures.js` | loads the models, dresses them, picks the level of detail, moves them |
+| `idle.js` | the movements |
+| `models/` | the finished models, written by the sculptor |
+| `tools/` | the sculptor and one file per body |
+| `index.html`, `gallery.*` | the gallery |
+
+## named.json
+
+`{ "version": 1, "named": [ … ] }`, one entry per named:
+
+```json
+{
+  "id": "king-tormax",
+  "name": "King Tormax",
+  "zone": "kael",
+  "loc": [-1521, 1700, -199.9],
+  "level": "70",
+  "race": "Storm Giant",
+  "class": "Warrior",
+  "model": "stormgiant",
+  "look": { "size": 3.4, "gear": ["sword"] },
+  "source": "https://wiki.project1999.com/King_Tormax"
+}
+```
+
+| Field | | Meaning |
+| --- | --- | --- |
+| `id` | required | lower case, unique, words joined with `-` |
+| `name` | required | as the game writes it |
+| `zone` | required | short name of the zone, as in `atlas/data/zones.json` |
+| `source` | required | the page that the facts come from |
+| `loc` | | `[first, second]` or `[first, second, height]`, in the order that `/loc` prints them. A list of such spots if there are several |
+| `level` | | text, so that `"30-33"` works |
+| `race`, `class` | | as on the wiki |
+| `floor`, `where` | | in words, when there is no exact spot |
+| `note` | | one short sentence of our own |
+| `model` | | name of a body in `models/` |
+| `look` | | what sets this one apart from the plain body, see below |
+
+**Leave a field out if you do not know it.** Do not guess, and do not copy sentences from the wiki. An entry without
+`loc` is fine. The heights are measured from the ground of the zone; the wiki does not give them.
+
+`look` can hold:
+
+- `size`: how many times larger than the body was sculpted
+- `colors`: a colour per part, for example `{ "scale": "#2a2b1b", "wing": "#4a3324" }`. The parts are the `slots` in the body's file in `tools/bodies/`
+- `stains`: patches of a second colour, `{ "wing": ["#160f08", 0.6] }`, from 0 to 1. On a dragon's `scale` it colours the neck
+- `gear`: loose parts to show, for example `["sword"]`. The `dragon` body has a choice of horns: `swept` (the usual), `nose`,
+  `short`, `ram`, `bull`, `stag` or `spines`, and `tufts` on the cheeks to go with any of them
+- `frost`: from 0 to 1, pale scales with coloured edges, as the ice dragons have
+- `ghost`: `true` for a see-through one, `tone` for the colour of its glow
+
+### Where a loc is on the map
+
+With `loc` `[a, b, h]` the place inside the zone is `x = -b`, `z = -a`, `y = h`. For the zones that the atlas marks
+with `turn` the signs of x and z are the other way round.
+
+### Adding a named
+
+1. Add an entry to `named.json`. The facts alone are useful; `model` can come later.
+2. If a body fits, name it in `model` and set the colours. The gallery lists every entry that has a finished model.
+3. Send a pull request.
+
+## Sizes
+
+How large the game shows its dragons and giants is not written down anywhere that we have found, so **the sizes of the
+big ones are estimates** from pictures with players beside them. Lord Nagafen is checked against a picture of a raid: about 21 feet to the head.
+The dragons of the old world and Kunark have his size. In Velious the pictures show them larger beside the players: 1.45
+times in the Temple of Veeshan and 1.5 times for the warders of the Sleeper. Corrections are welcome.
+
+## Bodies
+
+`node atlas/named/tools/build.mjs [body …]` sculpts the bodies and writes `models/`. No packages are needed.
+A body is a file in `tools/bodies/` that puts together soft shapes with `tools/sculpt.mjs`. `dragonkit.mjs` builds
+every dragon, with or without wings, `brutekit.mjs` the giants and `giantkit.mjs` plain people, so a new kin is mostly a list of
+lengths and colours.
+
+| Body | For |
+| --- | --- |
+| `dragon` | the dragons of the old world and Kunark, and most of those in Velious |
+| `greatdragon` | the wiki's "Velious Dragons": Vulak`Aerr, Lord Yelinak, Sontalak and others |
+| `trakanon`, `sleeper` | Trakanon and Kerafyrm |
+| `seadragon` | Faydedar, Kelorek`Dar, Lord Koi`Doken |
+| `wurm`, `wyvern`, `drake` | Dagarn the Destroyer, Ikatiar the Venom, Eashen of the Sky (hangs in the air) |
+| `avatar`, `stormgiant` | The Avatar of War, King Tormax |
+| `skeleton`, `person` | the undead knight; the man that shows the size in the gallery |
+
+Each model holds three levels of detail:
+
+| Level | Triangles | Used when it stands this tall on the screen |
+| --- | --- | --- |
+| near | 10 000 – 45 000 | over 230 pixels |
+| middle | 2 700 – 9 400 | over 70 pixels |
+| far | 460 – 1 040 | over 7 pixels, below that it is not drawn |
+
+Only those that are near **and** in view move. The rest stand still and cost next to nothing.
+
+## Using the models on a page
+
+`figures.js` borrows the light, haze and shadows of the atlas, so they are handed to it:
+
+```js
+import { U, mat, depthMat } from './js/gfx.js';
+import { Named } from './named/figures.js';
+
+const N = new Named({ U, mat, depthMat }, './named/');
+scene.add(N.group);          // what is seen
+shadowScene.add(N.shade);    // the same bodies, for the shadow map
+const list = await N.load(); // the entries of named.json
+const f = await N.spawn(list[0], new THREE.Vector3(x, y, z), yaw);
+
+// every frame; seen(f) is optional and can say that a wall is in the way
+N.update(camera, seconds, dt, innerHeight, seen);
+
+const { eye, target } = N.front(f, camera.fov, camera.aspect); // a good place to look at it from, for a search
+
+N.remove(f);
+```
+
+One unit is one foot and the feet stand at `y`.
