@@ -185,6 +185,7 @@ export function loadZone(z, raw) {
   if (z === 'karnor') karnor(meshes); if (z === 'dreadlands') dreadlands(meshes, inst);
   if (TUNNEL[z]) for (const m of meshes) if (!m.tunnel) for (let t = 0; t < m.pmat.length; t++) { const v = [0, 1, 2].map((q) => m.idx[t * 3 + q] * 3), X = v.map((i) => -m.pos[i + 1]), Z = v.map((i) => -m.pos[i]); if (TUNNEL[z](Math.min(...X), Math.max(...X), Math.min(...Z), Math.max(...Z), m.mats[m.pmat[t]]?.tex || '')) for (let q = 1; q < 3; q++) m.idx[t * 3 + q] = m.idx[t * 3]; }
   // walls and boulders the game lets one walk right through, in front of Thurgadin and the Mines of Nurga: here the way stands open
+  /* the ledge before Velketor's door ends in the air a stride short of the hill */ if (z === 'greatdivide') for (const m of meshes) for (let i = 0; i < m.pos.length; i += 3) if (Math.abs(m.pos[i + 2] + 38) < 1.5 && m.pos[i + 1] > 3084 && m.pos[i + 1] < 3093 && m.pos[i] < -6743 && m.pos[i] > -6777) { m.pos[i + 1] = 3064; m.pos[i + 2] = -41; }
   if (z === 'greatdivide') for (const m of meshes) for (let t = 0; t < m.pmat.length; t++) if (m.mats[m.pmat[t]]?.tex === 'icsnow1pass.bmp') m.idx[t * 3 + 1] = m.idx[t * 3 + 2] = m.idx[t * 3];
   if (z === 'frontiermtns') for (let i = inst.length - 1; i >= 0; i--) if (inst[i].name === 'frontrock104a' && Math.hypot(inst[i].x + 2782, inst[i].y + 632) < 4) inst.splice(i, 1);
   if (z === 'butcher') for (let i = inst.length - 1; i >= 0; i--) if (/^btow/.test(inst[i].name)) inst.splice(i, 1); // the leaning rocks that look like giant stumps

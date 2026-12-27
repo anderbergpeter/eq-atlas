@@ -16,7 +16,7 @@ const chamfer = (seed, W, H, cell) => { const d = new Float32Array(W * H); for (
 
 // ---- zone preparation, also used by the tile step
 // zones lying in a basin deep under the sea's level whose lowest ground reaches the zone's edge: at the gates, which passages join to the next one
-const SHUT = new Set(['kael', 'wakening', 'cauldron', 'unrest']);
+const SHUT = new Set(['kael', 'wakening', 'cauldron', 'unrest', 'eastwastes']);
 // zones with dry land lying below the water line: the green lowland between Freeport and the desert
 const DRY = new Set(['nro']);
 // Freeport's sewers run on under the land outside its walls: water with a roof over it is not a pond
