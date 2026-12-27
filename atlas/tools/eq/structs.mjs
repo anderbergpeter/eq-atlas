@@ -38,7 +38,7 @@ const CAST = { westwastes: { doors: [['tfswitch200', 1445, 740, -200, 0], ['tfsw
 const cave = (P, m, t, tex) => { if (!/^(underwater1|agua1)\./.test(tex)) return false; const c = [0, 1, 2].map((e) => (P[m.idx[t * 3] * 3 + e] + P[m.idx[t * 3 + 1] * 3 + e] + P[m.idx[t * 3 + 2] * 3 + e]) / 3); return -c[1] > -140 && c[2] < (tex[0] === 'a' ? -30 : -24.2); };
 // walls one can walk through and floors one falls through: the client marks them face by face. Left alone: railings, curtains, smoke, pools, and the floors of the pyramid
 const TRUE_ = /^(rail|drowod|unbridpl|woodtrim|bridge|gukcurt|smke|b1\.|blood1|fount|cityxwl3|fakewtr|ctpyramidint|charpoop|redagua|velavaf|veelava|lava|underlava|tele1|rea1|cywleav|divtrm|cobaltcicle|drawerbot|gc1|coldmnt|rockfacers|arghona|carnigo|tombplain|stairs)/;
-const feigned = (s, tex, meth) => !TRUE_.test(tex) && (meth === 1 || meth === 7 || meth === 10) && s !== 'thurgadina';
+const feigned = (s, tex, meth) => !TRUE_.test(tex) && (meth === 1 || meth === 7 || meth === 10) && s !== 'thurgadina' && !(s === 'lakerathe' && tex === 'rrock.bmp'); /* there the client changes zones before one comes to the passage's floor; here one walks on */
 /** everything built in a zone, in world coordinates, and the pictures on it. skip(p, model): things the public edition draws itself; skipFace(tex, x, z, y) */
 const turf = (im) => { const d = Uint8ClampedArray.from(im.data); for (let i = 0; i < d.length; i += 4) { const v = (im.data[i] + im.data[i + 1] + im.data[i + 2]) / 300; d[i] = 46 * v; d[i + 1] = 58 * v; d[i + 2] = 20 * v; } return { ...im, data: d }; }; // grown over: on top of the rock in crag.mjs
 export function gather(s, { skip, skipFace, tunnel = true } = {}) {
