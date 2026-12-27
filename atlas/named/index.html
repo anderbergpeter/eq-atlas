@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EQ Atlas · The named of Norrath</title>
+<meta name="description" content="Our own 3D models of the named of Project 1999 EverQuest, to turn round and look at before they move into the atlas.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1l7 7-7 7-7-7z' fill='%23d9b36a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./gallery.css">
+<script type="importmap">{ "imports": { "three": "../../vendor/three/build/three.module.js", "three/addons/": "../../vendor/three/examples/jsm/" } }</script>
+</head>
+<body>
+<div id="view" aria-label="3D view, drag to turn"></div>
+<aside id="side">
+  <header><a href="../" title="Back to the atlas">EQ Atlas</a><h1>The named</h1></header>
+  <label class="pick"><span>Zone</span><select id="zone"></select></label>
+  <div id="list" role="listbox" aria-label="Named"></div>
+</aside>
+<section id="card" aria-live="polite"></section>
+<div id="tools">
+  <button id="b-turn" aria-pressed="false" title="Turn slowly (R)">Turn</button>
+  <button id="b-move" aria-pressed="true" title="Idle movement (M)">Move</button>
+  <button id="b-man" aria-pressed="true" title="A person of 6 feet beside it (P)">6 ft person</button>
+  <button id="b-light" aria-pressed="false" title="Daylight or torchlight (L)">Torchlight</button>
+  <select id="lod" aria-label="Level of detail" title="Level of detail"><option value="">Auto</option><option value="0">Near</option><option value="1">Middle</option><option value="2">Far</option></select>
+</div>
+<div id="say" role="status">Loading …</div>
+<script type="module" src="./gallery.js"></script>
+</body>
+</html>
