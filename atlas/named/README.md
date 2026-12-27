@@ -65,9 +65,10 @@ wiki we take facts only, each with a link.
 - `kinds`: another stuff for a part, `{ "eye": "wet" }`. The stuffs are listed as `KIND` in `figures.js`
 - `gear`: loose parts to show, for example `["sword"]`. The `greatdragon` body has a choice of heads: `ringed` (the usual),
   `wide` (Lord Yelinak), `crown` (the red ones), `antler` (Lord Vyemm) and `hook` (Zlandicar). `dragon-green` has a `crest` of
-  hair, `dragon-metal` a `beard` for the black ones. `sarnak` and `efreeti` have horns, clothes and weapons to choose from
+  hair, `dragon-metal` a `beard` for the black ones. `sarnak` and `efreeti` have horns, clothes and weapons to choose from,
+  `dwarf` an `axe` and a `shield`, `zombie` a `mace`
 - `frost`: from 0 to 1, pale scales with coloured edges, as the ice dragons have
-- `ghost`: `true` for a see-through one, `tone` for the colour of its glow
+- `ghost`: `true` for a see-through one, or from 0 to 1 how much, `tone` for the colour of its glow
 
 ## facts.json
 
@@ -141,6 +142,7 @@ lengths and colours.
 | `imp`, `gorgon`, `pegasus`, `spiroc`, `bixie`, `faydrake` | the masters of the islands in the Plane of Sky |
 | `dracolich` | a dracoliche |
 | `sarnak`, `dartain` | the royal house of Chardok; Dartain the Lost |
+| `dwarf`, `gnome`, `ghoul`, `zombie`, `hand`, `beetle` | the named of the Estate of Unrest |
 | `skeleton`, `person` | the undead knight; the man that shows the size in the gallery |
 
 Each model holds three levels of detail:
