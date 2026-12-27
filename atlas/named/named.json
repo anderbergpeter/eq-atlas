@@ -16,7 +16,7 @@
       "source": "https://wiki.project1999.com/Gorenaire" },
     { "id": "wuoshi", "name": "Wuoshi", "zone": "wakening",
       "loc": [-2924, -3049, -288.3], "level": "64", "race": "Lava Dragon", "class": "Druid",
-      "model": "dragon-green", "look": {"gear": ["crest"], "colors": {"scale": "#33340f", "belly": "#a2905e", "wing": "#7c7024", "wbone": "#2e3212", "horn": "#8d9a90", "ridge": "#2a3010", "claw": "#a8a48c", "tuft": "#2a2c0c", "eye": "#b04a1c", "face": "#33340f"}, "stains": {"wing": ["#140f06", 0.7]}},
+      "model": "dragon-green", "look": {"gear": ["crest"], "colors": {"scale": "#686639", "belly": "#ab8b78", "wing": "#8c6a46", "wbone": "#504c28", "horn": "#9ab69a", "ridge": "#5c6a34", "claw": "#a8a48c", "tuft": "#42562a", "eye": "#b04a1c", "face": "#596635"}, "stains": {"wing": ["#281c10", 0.7]}},
       "note": "Guards the dragon portal",
       "source": "https://wiki.project1999.com/Wuoshi" },
     { "id": "vulak-aerr", "name": "Vulak`Aerr", "zone": "templeveeshan",
