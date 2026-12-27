@@ -15,12 +15,12 @@ const SIGN = {
 const sign = (k) => `<svg viewBox="0 0 16 16" aria-hidden="true"><path d="${SIGN[k] || SIGN.thing}"/></svg>`;
 
 export class Facts {
-  constructor(base = './') { this.base = new URL(base, import.meta.url).href; this.facts = {}; this.items = {}; }
+  constructor(base = './', v = '') { this.v = v; this.base = new URL(base, import.meta.url).href; this.facts = {}; this.items = {}; }
   /** the data and the looks; the same promise however often it is asked for */
   load() {
     return this.ready ||= (async () => {
-      if (!document.querySelector('link[data-nf]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.dataset.nf = ''; l.href = new URL('facts.css', this.base).href; document.head.append(l); }
-      const r = await fetch(new URL('facts.json', this.base)); if (!r.ok) throw new Error('facts.json: ' + r.status);
+      if (!document.querySelector('link[data-nf]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.dataset.nf = ''; l.href = new URL('facts.css' + this.v, this.base).href; document.head.append(l); }
+      const r = await fetch(new URL('facts.json' + this.v, this.base)); if (!r.ok) throw new Error('facts.json: ' + r.status);
       const j = await r.json(); this.facts = j.facts; this.items = j.items; return this;
     })().catch((e) => { this.ready = null; throw e; });
   }
