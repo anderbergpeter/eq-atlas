@@ -13,7 +13,7 @@ export function classify(name, c) {
   if (LAVA.test(n) || (c && c[0] > 190 && c[1] < 70 && c[2] < 40)) return { k: K.LAVA };
   if (WATER.test(n)) return { k: K.WATER };
   const nat = NATURAL_FLOOR.test(n);
-  if (/^(sand)?canwall|^bhwall|^rockywal|^slcavwall/.test(n)) return { k: K.GROUND, t: G.ROCK }; // canyon and cave rock, whatever its name says
+  if (/^(sand)?canwall|^crjr\d|^bhwall|^rockywal|^slcavwall/.test(n)) return { k: K.GROUND, t: G.ROCK }; // canyon and cave rock, whatever its name says
   if (!nat && STRUCT.test(n)) return { k: K.STRUCT };
   const [r, g, b] = c || [80, 80, 50]; const lum = (r + g + b) / 3; const mx = Math.max(r, g, b), sat = mx ? (mx - Math.min(r, g, b)) / mx : 0;
   let t = null;

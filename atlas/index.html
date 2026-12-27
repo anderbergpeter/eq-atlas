@@ -8,7 +8,7 @@
 <meta property="og:title" content="EQ Atlas">
 <meta property="og:description" content="Every zone of Project 1999 EverQuest as one 3D world. Zoom from space down to the grass, walk through the cities and go down into the dungeons.">
 <meta property="og:url" content="https://anderbergpeter.github.io/eq-atlas/">
-<link rel="stylesheet" href="./css/atlas.css?v=5da1661dcd">
+<link rel="stylesheet" href="./css/atlas.css?v=f8a19ab1ba">
 </head>
 <body>
 <div id="view"></div>
@@ -17,7 +17,7 @@
 <header>
   <button id="home" title="Whole world (Esc)">EQ Atlas</button>
   <nav id="conts" aria-label="Continents"></nav>
-  <div id="search"><input id="q" type="text" placeholder="Search zone or place" autocomplete="off" spellcheck="false" aria-label="Search zone or place"><div id="hits"></div></div>
+  <div id="search"><input id="q" type="text" placeholder="Search zone, place or monster" autocomplete="off" spellcheck="false" aria-label="Search zone, place or monster"><div id="hits"></div></div>
 </header>
 
 <aside id="panel" hidden></aside>
@@ -30,6 +30,7 @@
   <label id="tod" title="Time of day"><span id="clock">17:36</span><input id="hour" type="range" min="0" max="24" step="0.1" value="17.6" aria-label="Time of day"></label>
   <label id="trees" title="How many trees are shown (T turns them off and on)"><span>Trees</span><input id="treeamt" type="range" min="0" max="100" step="5" value="100" aria-label="Amount of trees"></label>
   <button id="b-names" aria-pressed="true" title="Names (L)">Names</button>
+  <button id="b-mobs" aria-pressed="true" title="Dragons and other named monsters (B)">Named</button>
   <button id="b-clouds" aria-pressed="true" title="Clouds (M)">Clouds</button>
   <button id="b-walk" aria-pressed="false" title="Land and go on foot (V)">Walk</button>
   <button id="b-fly" aria-pressed="false" title="Fly freely (F)">Fly</button>
@@ -39,7 +40,7 @@
   <button id="compass" title="Turn to north (N)"><i></i></button>
 </footer>
 
-<details id="about"><summary>About · <span id="ver">v0.1.8</span></summary><p>Made by <b>Abacs</b>, who plays on the Blue server in the guild Europa.</p></details>
+<details id="about"><summary>About · <span id="ver">v0.1.9</span></summary><p>Made by <b>Abacs</b>, who plays on the Blue server in the guild Europa.</p></details>
 
 <div id="stick" aria-hidden="true"><i></i></div>
 
@@ -62,6 +63,8 @@
     <dt>F</dt><dd>Fly freely: steer with the mouse and WASD. E or space goes up, Q down, Shift is faster, F ends it</dd>
     <dt>V</dt><dd>Go on foot: you land where you are. WASD walks, the mouse looks, Shift runs, space jumps. In water you swim: Q dives, space rises. Walk through a zone line to enter. V takes off again</dd>
     <dt>Arrow down / up</dt><dd>Floors in a dungeon. Zoom out to leave it</dd>
+    <dt>/</dt><dd>Search for a zone, a place or a named monster, for example Lord Nagafen, or dragon for all of them</dd>
+    <dt>B</dt><dd>Named monsters off and on</dd>
     <dt>T</dt><dd>Trees off and on. The Trees slider sets how many are shown</dd>
     <dt>G</dt><dd>Next graphics step. The Graphics slider goes from very low to very high. Very high needs a strong graphics card</dd>
     <dt>Esc</dt><dd>Back to the whole world</dd>
@@ -72,8 +75,8 @@
 <div id="intro"><h1>EQ Atlas</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
-<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=5da1661dcd","./js/gfx.js":"./js/gfx.js?v=5da1661dcd","./js/hollow.js":"./js/hollow.js?v=5da1661dcd","./js/labels.js":"./js/labels.js?v=5da1661dcd","./js/plants.js":"./js/plants.js?v=5da1661dcd","./js/sky.js":"./js/sky.js?v=5da1661dcd","./js/structs.js":"./js/structs.js?v=5da1661dcd","./js/terrain.js":"./js/terrain.js?v=5da1661dcd","./js/ui.js":"./js/ui.js?v=5da1661dcd","./js/ultra.js":"./js/ultra.js?v=5da1661dcd","./js/walk.js":"./js/walk.js?v=5da1661dcd"}}</script>
-<script>window.V = {"js":"5da1661dcd","data":"aa5b6d9799","tex":"840cd717e1","version":"0.1.8"};</script>
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=f8a19ab1ba","./js/gfx.js":"./js/gfx.js?v=f8a19ab1ba","./js/hollow.js":"./js/hollow.js?v=f8a19ab1ba","./js/labels.js":"./js/labels.js?v=f8a19ab1ba","./js/mobs.js":"./js/mobs.js?v=f8a19ab1ba","./js/plants.js":"./js/plants.js?v=f8a19ab1ba","./js/sky.js":"./js/sky.js?v=f8a19ab1ba","./js/structs.js":"./js/structs.js?v=f8a19ab1ba","./js/terrain.js":"./js/terrain.js?v=f8a19ab1ba","./js/ui.js":"./js/ui.js?v=f8a19ab1ba","./js/ultra.js":"./js/ultra.js?v=f8a19ab1ba","./js/walk.js":"./js/walk.js?v=f8a19ab1ba","./named/figures.js":"./named/figures.js?v=f8a19ab1ba","./named/idle.js":"./named/idle.js?v=f8a19ab1ba"}}</script>
+<script>window.V = {"js":"f8a19ab1ba","data":"6242a5869b","tex":"840cd717e1","version":"0.1.9"};</script>
 <!-- /stamp -->
 <script>
   // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
@@ -81,6 +84,6 @@
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js?v=5da1661dcd" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=f8a19ab1ba" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 </body>
 </html>

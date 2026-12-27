@@ -7,7 +7,7 @@ import fs from 'node:fs'; import path from 'node:path'; import { K } from './cla
 const DEAD = path.resolve(import.meta.dirname, '../../world/_tmp/dead.json'), FLOOR = 5; // FLOOR: laid by hands, not rock
 const C = 4, OUT = 40, NEAR = 24;
 /** done by hand already, or built up of rooms above the ground */
-const NO = /^(freport.|unrest|karnor|highpass|felwithe.|erudnext)$/;
+const NO = /^(freport.|unrest|karnor|highpass|kael|felwithe.|erudnext)$/;
 export const delved = (z, kind) => (kind === 'surface' || z === 'iceclad') && !NO.test(z);
 /** things the finder takes for caves: overhangs at a zone's edge and the like, [x, z] of any spot in them */
 const NOT = { misty: [[-1282, 800]] };

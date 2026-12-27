@@ -1,0 +1,27 @@
+// The named of Norrath in the world: each stands where it stands in the game. A model is fetched when one comes near it or looks it up.
+import * as THREE from 'three';
+import { U, mat, depthMat } from './gfx.js';
+import { Named } from '../named/figures.js';
+const NEAR = 3600, FAR = 4600; // out in the open: how close the camera comes before one is put out, and how far off it is taken in again
+const OWN = new Set(['kael', 'unrest', 'karnor']); // here one stands on a floor, not on the land
+export const plain = (s) => String(s ?? '').toLowerCase().replace(/[`'´’]/g, '');
+export class Mobs {
+  constructor(app) { this.app = app; this.list = []; this.out = new Map(); this.on = true; this.t = 0; try { this.on = localStorage.getItem('norrath-mobs') !== '0'; } catch {} }
+  async load() { const a = this.app, v = '?v=' + (window.V?.js || ''); this.N = new Named({ U, mat, depthMat }, './named/', v); const [l, at] = await Promise.all([this.N.load(), fetch('./data/named.json' + v).then((r) => r.json())]);
+    for (const e of l) { const p = at[e.id], w = a.W.zones[e.zone]; if (!p || !w) continue; const open = w.kind === 'surface' || w.kind === 'ocean'; this.list.push(Object.assign(e, { at: new THREE.Vector3(p[0] + w.off[0], p[1] + w.y, p[2] + w.off[1]), yaw: p[3], room: p[4], tall: p[5], open })); }
+    a.scene.add(this.N.group); a.shadows.scene.add(this.N.shade); a.labels.mobs(this.list); this.ready = true; }
+  find(id) { return this.list.find((e) => e.id === id); }
+  toggle(v) { this.on = v; try { localStorage.setItem('norrath-mobs', v ? 1 : 0); } catch {} if (!v) for (const e of [...this.out.keys()]) this.drop(e); this.app.labels.noMobs = !v; }
+  drop(e) { const f = this.out.get(e); this.out.delete(e); if (f?.mesh) this.N.remove(f); }
+  /** put one out where it stands; gives the figure */
+  async put(e) { const o = this.out.get(e); if (o) return o; const p = this.N.spawn(e, e.at, e.yaw); this.out.set(e, p); try { const f = await p; if (this.out.get(e) === p) this.out.set(e, f); else if (this.out.get(e) !== f) this.N.remove(f); return f; } catch (x) { if (this.out.get(e) === p) this.out.delete(e); throw x; } }
+  here(e) { const a = this.app; return e.open ? a.mode === 'world' && !a.deep : a.mode !== 'world' && (a.only?.has(e.zone) || a.zoneIn === e.zone); }
+  sync(cam) { for (const e of this.list) { const d = e.open ? e.at.distanceTo(cam.position) : 0, f = this.out.get(e); if (f && (!this.here(e) || d > FAR)) this.drop(e); else if (!f && this.on && this.here(e) && d < NEAR) this.put(e).catch(() => {});
+    // out in the open the feet follow the land, which is a little smoother than the game's
+    if (f?.mesh && e.open && !OWN.has(e.zone)) { const g = this.app.terrain.height(e.at.x, e.at.z), y = Math.abs(g - e.at.y) < 40 ? g : e.at.y; if (Math.abs(y - f.pos.y) > .05) { f.pos.y = y; for (const m of [f.mesh, f.sh, f.pre]) if (m) { m.position.y = y; m.updateMatrix(); m.updateMatrixWorld(true); } } } } }
+  update(cam, dt) { if (!this.ready) return; this.t -= dt; if (this.t <= 0) { this.t = .3; this.sync(cam); } this.N.update(cam, U.uTime.value, dt, U.uPx.value || innerHeight, (f) => f.pos.y < U.uClip.value); }
+  /** go and stand in front of one */
+  async go(e) { const a = this.app; if (a.busy) return; if (!this.on) a.ui.bM.click(); a.walk.stop(); a.ui.mob(e); location.hash = e.id; const look = async (dur) => { const f = await this.put(e).catch(() => null); if (!f) return; const { eye, target } = this.N.front(f, a.cam.fov, a.cam.aspect, Math.max(30, e.room - 8)), D = Math.max(22, eye.distanceTo(target)), yaw = e.yaw + .38;
+      if (e.open) return a.rig.fly(target.x, target.z, D, { yaw, tilt: .3, dur, lift: () => f.pos.y + f.h * .52 - Math.min(6, a.rig.D * .12) }); a.rig.floorY = a.rig.T.y = target.y; a.rig.fly(target.x, target.z, D, { yaw, tilt: .05, dur: dur ?? 1.2 }); };
+    if (e.open) return a.world(() => look()); if (a.mode !== 'world' && a.zoneIn === e.zone) return look(); if (a.mode !== 'world') await a.leave(); return a.enter(e.zone, null, () => look(0)); }
+}
