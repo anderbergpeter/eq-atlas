@@ -1,0 +1,9 @@
+// Every ladder of the world, for the walker: data/ladders.json {zone: [[foot x, y, z, top x, y, z], ...]} in the zone's own measure.
+import fs from 'node:fs'; import path from 'node:path'; import v8 from 'node:v8'; import { TMP, EQ } from './zones.mjs'; import { openS3D, parseWLD } from './s3d.mjs';
+const out = {}, LAD = /^ladder/i; let n = 0;
+for (const f of fs.readdirSync(TMP).sort()) { if (!/^[a-z]+\.v8$/.test(f)) continue; const z = f.slice(0, -3), l = (v8.deserialize(fs.readFileSync(path.join(TMP, f))).inst || []).filter((p) => LAD.test(p.n)); if (!l.length) continue;
+  const size = new Map(); for (const g of [z + '_obj', z + '_2_obj']) { try { const a = openS3D(EQ + g + '.s3d'); for (const [k, ms] of parseWLD(a.get(g + '.wld')).actors()) { if (!LAD.test(k) || size.has(k)) continue; const lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9]; for (const m of ms) for (let i = 0; i < m.pos.length; i++) { lo[i % 3] = Math.min(lo[i % 3], m.pos[i]); hi[i % 3] = Math.max(hi[i % 3], m.pos[i]); } size.set(k, [lo, hi]); } } catch { } }
+  for (const p of l) { const b = size.get(p.n); if (!b) { console.log(z, p.n, 'no model'); continue; } const [lo, hi] = b, mx = (lo[0] + hi[0]) / 2, my = (lo[1] + hi[1]) / 2, ry = p.rot[1] * Math.PI / 180, rz = p.rot[2] * Math.PI / 180;
+    const at = (q) => { const x = mx * p.s, y = my * p.s, h = q * p.s, u = x * Math.cos(ry) + h * Math.sin(ry), v = h * Math.cos(ry) - x * Math.sin(ry); return [p.x - (u * Math.sin(rz) + y * Math.cos(rz)), p.y + v, p.z - (u * Math.cos(rz) - y * Math.sin(rz))]; };
+    const a = at(lo[2]), c = at(hi[2]); if (c[1] - a[1] < 5) { console.log(z, p.n, 'lies down'); continue; } (out[z] ??= []).push([...a, ...c].map((v) => +v.toFixed(1))); n++; } }
+fs.writeFileSync(new URL('../../data/ladders.json', import.meta.url), JSON.stringify(out)); console.log(n, 'ladders in', Object.keys(out).length, 'zones');
