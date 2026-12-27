@@ -89,6 +89,7 @@ export function prepZone(s, alone) {
   for (const q of r.inst) { const m = /^freedune([12])$/.exec(q.n); if (!m) continue; const [a, b, h] = m[1] === '1' ? [26.7, 42.8, 2.6] : [22.5, 28.9, 1.9], k = q.s, R = Math.ceil(b * k / CELL), co = Math.cos(q.r * Math.PI / 180), si = Math.sin(q.r * Math.PI / 180), x0 = Math.round((q.x - r.x0) / CELL), z0 = Math.round((q.z - r.z0) / CELL);
     for (let v = -R; v <= R; v++) for (let u = -R; u <= R; u++) { const X = x0 + u, Y = z0 + v, i = Y * W + X; if (X < 0 || Y < 0 || X >= W || Y >= H || cov[i] !== 1 || Math.abs(r.g[i] - q.y) > 6) continue; const dx = r.x0 + X * CELL - q.x, dz = r.z0 + Y * CELL - q.z, e = ((dx * co - dz * si) / (a * k)) ** 2 + ((dx * si + dz * co) / (b * k)) ** 2; if (e < 1) r.g[i] = Math.max(r.g[i], q.y + h * k * (1 - e)); } }
   // sea bottom where the client has none
+  if (r.ledge) for (let i = 0; i < n; i++) if (r.ledge[i] < 1e5) { cov[i] = 1; r.g[i] = r.h[i] = r.ledge[i]; r.face[i] = 1; w[i] = 60; rim[i] = 0; } /* the ravine is drawn as it is */
   const g = r.g; for (let i = 0; i < n; i++) if (cov[i] === 2 && r.h[i] < -1e5) g[i] = Math.min(g[i], r.wat[i] - 40);
   const out = { s, r, l, cov, real, hill: new Set(hill.map((q) => q[0])), w, g, rim, W, H, X0: r.x0 + l.off[0], Z0: r.z0 + l.off[1], dy: l.y };
   if (DUNES.has(s)) { const wet = chamfer((i) => cov[i] === 2 && Math.abs(r.wat[i] + l.y) < 8, W, H, CELL); out.dune = Float32Array.from(din, (d, i) => cov[i] === 1 ? ss(40, 480, d) * ss(80, 800, wet[i]) : 0); }
