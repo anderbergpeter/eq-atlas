@@ -58,7 +58,9 @@ wiki we take facts only, each with a link.
 - `colors`: a colour per part, for example `{ "scale": "#2a2b1b", "wing": "#4a3324" }`. The parts are the `slots` in the body's file in `tools/bodies/`
 - `stains`: patches of a second colour, `{ "wing": ["#160f08", 0.6] }`, from 0 to 1. On a dragon's `scale` it colours the neck
 - `gear`: loose parts to show, for example `["sword"]`. The `dragon` body has a choice of horns: `swept` (the usual), `nose`,
-  `short`, `ram`, `bull`, `stag` or `spines`, and `tufts` on the cheeks to go with any of them
+  `short`, `ram`, `bull`, `buffalo`, `stag` or `spines`, with `tufts` on the cheeks or a `crest` of hair on top to go with any of them.
+  The `greatdragon` body has `ringed` (the usual), `wide` and `crown`. The dragons of the game come in kinds, and each kind has its
+  horns: ice `nose`, blue `spines`, black and gold `ram` and `tufts`, green `bull` and `crest`, red `short`
 - `frost`: from 0 to 1, pale scales with coloured edges, as the ice dragons have
 - `ghost`: `true` for a see-through one, `tone` for the colour of its glow
 
