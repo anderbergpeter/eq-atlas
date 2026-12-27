@@ -18,6 +18,17 @@ export function face(P, E, T, o = {}) {
   if (E) for (const q of [-1, 1]) E.add(T.ball([q * .112, -.002, .247], f.eye), b, 0);
 }
 
+/** the face of a woman: smooth, with a small nose, full lips and a narrow chin */
+export function faceLady(P, E, T, o = {}) {
+  const f = { ear: .7, point: .1, open: .0165, slant: .35, eye: .052, nose: 1, lip: 1, jaw: 1, ...o }, k = (x) => x * T.s;
+  P.add(T.egg([0, .15, -.09], [.285, .325, .37]), 'head', 0).add(T.egg([0, .13, .06], [.235, .24, .235]), 'head', k(.1)).add(T.egg([0, -.06, .07], [.205, .31, .215]), 'head', k(.10)).add(T.egg([0, -.345, .200], [.062, .052, .058]), 'jaw', k(.09));
+  for (const q of [-1, 1]) { P.add(T.limb([q * .165 * f.jaw, -.17, .0], [q * .045, -.345, .185], .055, .050), 'jaw', k(.09)).add(T.egg([q * .125, -.105, .215], [.080, .080, .065]), 'head', k(.08)).add(T.tube([[q * .035, .075, .285], [q * .115, .098, .280], [q * .185, .070 + .04 * f.slant, .205]], .018, { n: 7 }), 'head', k(.05)); }
+  for (const q of [-1, 1]) { P.cut(T.egg([q * .110, .004, .335], [.068, .034, .058]), k(.05)).add(T.ball([q * .106, 0, .232], f.eye + .010), 'head', k(.015)).cut(T.egg([q * .108, -.002, .305], [.050, f.open, .075], [q * -.45 * f.slant, 1, 0]), k(.006)).add(T.tube([[q * .058, .004 - .01 * f.slant, .288], [q * .108, .0245, .297], [q * .160, .008 + .02 * f.slant, .262]], .0085, { n: 9 }), 'head', k(.008)); E.add(T.ball([q * .106, 0, .232], f.eye), 'head', 0); }
+  P.add(T.limb([0, .045, .272], [0, -.095, .305 + .035 * f.nose], .016, .022), 'head', k(.045)).add(T.ball([0, -.112, .312 + .035 * f.nose], .027), 'head', k(.03)); for (const q of [-1, 1]) P.add(T.egg([q * .026, -.122, .315], [.019, .018, .024]), 'head', k(.018)).cut(T.ball([q * .015, -.139, .328], .008), k(.008));
+  P.add(T.tube([[-.070, -.222, .268], [-.028, -.203, .305], [0, -.210, .310], [.028, -.203, .305], [.070, -.222, .268]], .0115 * f.lip, { n: 12 }), 'head', k(.014)).add(T.tube([[-.066, -.228, .268], [0, -.250, .306], [.066, -.228, .268]], .0145 * f.lip, { n: 9 }), 'jaw', k(.014)).cut(T.tube([[-.074, -.222, .285], [-.03, -.222, .322], [0, -.226, .328], [.03, -.222, .322], [.074, -.222, .285]], .0045, { n: 12 }), k(.008));
+  if (f.ear) for (const q of [-1, 1]) { const e = f.ear, L = T.R([q * .5, .25, -1]); P.add(T.tube([[q * .262, -.06, -.03], [q * .305, 0, -.05], [q * (.31 + .05 * e), .06 + .05 * e, -.08], [q * (.31 + .16 * e * f.point), .08 + .22 * e * f.point, -.13 - .05 * e]], [.025 * e, .05 * e, .046 * e, .006], { n: 7, flat: [L, .34] }), 'head', k(.02)).cut(T.egg([q * (.325 + .03 * e), .01 + .02 * e, -.035], [.018, .040 * e, .026 * e]), k(.022)); }
+}
+
 /** a mouth torn open, with teeth; maw is how far */
 function snarl(P, Te, T, f) {
   const k = (x) => x * T.s, m = f.maw, z = (x) => .335 - 2.6 * x * x;
@@ -34,9 +45,9 @@ export function hand(P, W, d, u, n, S, o = {}) {
   for (let i = 0; i < 4; i++) { const v = .125 - i * .083, L = [.95, 1.03, .96, .77][i], sp = (1.5 - i) * f.spread, D = norm(add(d, mul(u, sp))), c = f.curl * (1 + i * .10); const base = at(.44 - (i === 3 ? .05 : i === 0 ? .015 : 0), v * (f.bony ? 1 : .95)), dir = (a) => add(mul(D, Math.cos(a)), mul(n, Math.sin(a))); const A = [c * .42, c * 1.0, c * 1.45]; const p1 = add(base, mul(dir(A[0]), .25 * L * S)), p2 = add(p1, mul(dir(A[1]), .165 * L * S)), p3 = add(p2, mul(dir(A[2]), .115 * L * S)); const r = f.r * S * [.95, 1, .95, .82][i];
     if (f.bony) { P.add(limb(at(.12, v * .75), base, .026 * S, .03 * S), f.bone, .006); for (const [a, b, q] of [[base, p1, .027], [p1, p2, .023], [p2, p3, .019]]) { P.add(limb(a, lerp(a, b, .9), q * S * 1.15, q * S * .85), f.fing, .004); P.add(ball(lerp(a, b, .5), q * S * .3), f.fing, .01); } }
     else { P.add(limb(lerp(at(.2, v * .8), base, .2), base, .055 * r, .056 * r), f.bone, S * .035); P.add(limb(base, p1, .052 * r, .046 * r), f.fing, S * f.k).add(limb(p1, p2, .047 * r, .041 * r), f.fing, S * f.k * .8).add(limb(p2, p3, .042 * r, .033 * r), f.fing, S * f.k * .8); }
-    if (f.nail) { const q = dir(A[2] + .25), b0 = lerp(p2, p3, .75), up = dir(A[2] - Math.PI / 2); f.N.add(limb(add(b0, mul(up, .018 * r)), add(add(p3, mul(up, .012 * r)), mul(q, f.nail * S)), .026 * r, .004, [up, .5]), f.fing, .004); } tips.push(p3); }
+    if (f.nail) { const q = dir(A[2] + .25), b0 = lerp(p2, p3, .75), up = dir(A[2] - Math.PI / 2); f.N.add(limb(add(b0, mul(up, .018 * r)), add(add(p3, mul(up, .012 * r)), mul(q, f.nail * S)), .026 * r * (f.claw || 1), .004, [up, .5]), f.fing, .004); } tips.push(p3); }
   const t0 = at(.10, .13, .02), td = norm(add(add(mul(d, .72), mul(u, f.thumb ?? .62)), mul(n, .28 + f.curl * .22))), td2 = norm(add(td, add(mul(d, .35), mul(n, f.curl * .35)))), t1 = add(t0, mul(td, .22 * S)), t2 = add(t1, mul(td2, .17 * S)), t3 = add(t2, mul(norm(add(td2, mul(n, .1))), .12 * S)), r = f.r * S;
-  if (f.bony) for (const [a, b, q] of [[t0, t1, .032], [t1, t2, .028], [t2, t3, .022]]) P.add(limb(a, lerp(a, b, .9), q * S, q * S * .8), f.bone, .005); else P.add(limb(t0, t1, .068 * r, .055 * r), f.bone, S * .05).add(limb(t1, t2, .054 * r, .047 * r), f.bone, S * .02).add(limb(t2, t3, .047 * r, .035 * r), f.bone, S * .02); if (f.nail) f.N.add(limb(lerp(t2, t3, .7), add(t3, mul(td2, f.nail * S)), .026 * r, .004), f.bone, .004); tips.push(t3); return tips;
+  if (f.bony) for (const [a, b, q] of [[t0, t1, .032], [t1, t2, .028], [t2, t3, .022]]) P.add(limb(a, lerp(a, b, .9), q * S, q * S * .8), f.bone, .005); else P.add(limb(t0, t1, .068 * r, .055 * r), f.bone, S * .05).add(limb(t1, t2, .054 * r, .047 * r), f.bone, S * .02).add(limb(t2, t3, .047 * r, .035 * r), f.bone, S * .02); if (f.nail) f.N.add(limb(lerp(t2, t3, .7), add(t3, mul(td2, f.nail * S)), .026 * r * (f.claw || 1), .004), f.bone, .004); tips.push(t3); return tips;
 }
 
 /** a bare foot under the ankle A, L long, pointing along yaw */

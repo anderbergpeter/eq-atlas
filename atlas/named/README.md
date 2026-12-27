@@ -45,7 +45,7 @@ wiki we take facts only, each with a link.
 | `zone` | required | short name of the zone, as in `atlas/data/zones.json` |
 | `source` | required | the page that the facts come from |
 | `loc` | | `[first, second]` or `[first, second, height]`, in the order that `/loc` prints them. A list of such spots if there are several |
-| `stand` | | `[first, second]`, for one that wanders: where the map puts it if `loc` is on a steep hill or in a wall. It must be a place near by where it can walk in the game. `loc` stays as the wiki has it |
+| `stand` | | `[first, second]` or `[first, second, height]`, for one that wanders: where the map puts it if `loc` is on a steep hill or in a wall, or if the wiki gives no `loc` at all. It must be a place where it can walk in the game, and `note` says that it roams. `loc` stays as the wiki has it. Give the height where there are floors above each other |
 | `level` | | text, so that `"30-33"` works |
 | `race`, `class` | | as on the wiki |
 | `floor`, `where` | | in words, when there is no exact spot |
@@ -61,6 +61,7 @@ wiki we take facts only, each with a link.
 - `size`: how many times larger than the body was sculpted
 - `colors`: a colour per part, for example `{ "scale": "#2a2b1b", "wing": "#4a3324" }`. The parts are the `slots` in the body's file in `tools/bodies/`
 - `stains`: patches of a second colour, `{ "wing": ["#160f08", 0.6] }`, from 0 to 1. On a dragon's `scale` it colours the neck
+- `kinds`: another stuff for a part, `{ "eye": "wet" }`. The stuffs are listed as `KIND` in `figures.js`
 - `gear`: loose parts to show, for example `["sword"]`. The `greatdragon` body has a choice of heads: `ringed` (the usual),
   `wide` (Lord Yelinak), `crown` (the red ones), `antler` (Lord Vyemm) and `hook` (Zlandicar). `dragon-green` has a `crest` of
   hair, `dragon-metal` a `beard` for the black ones
@@ -116,7 +117,7 @@ times in the Temple of Veeshan and 1.5 times for the warders of the Sleeper. Cor
 
 `node atlas/named/tools/build.mjs [body …]` sculpts the bodies and writes `models/`. No packages are needed.
 A body is a file in `tools/bodies/` that puts together soft shapes with `tools/sculpt.mjs`. `dragonkit.mjs` builds
-every dragon, with or without wings, `headkit.mjs` holds the heads, one for each colour, `brutekit.mjs` the giants and `giantkit.mjs` plain people, so a new kin is mostly a list of
+every dragon, with or without wings, `headkit.mjs` holds the heads, one for each colour, `brutekit.mjs` the giants and `giantkit.mjs` plain people, men, women and dwarves. `wearkit.mjs` has clothes for them and `iksarkit.mjs` the head and scales of an iksar, so a new kin is mostly a list of
 lengths and colours.
 
 | Body | For |
@@ -129,7 +130,10 @@ lengths and colours.
 | `trakanon`, `sleeper` | Trakanon and Kerafyrm |
 | `seadragon` | Faydedar, Kelorek`Dar, Lord Koi`Doken |
 | `wurm`, `wyvern`, `drake` | Dagarn the Destroyer, Ikatiar the Venom, Eashen of the Sky (hangs in the air) |
-| `avatar`, `stormgiant` | The Avatar of War, King Tormax |
+| `avatar`, `stormgiant` | The Avatar of War; King Tormax and Derakor the Vindicator |
+| `avatar` in stone | The Statue of Rallos Zek |
+| `cazic`, `innoruuk`, `tunare` | the gods in their planes |
+| `velketor`, `venril`, `dain`, `maestro`, `kedge` | Velketor the Sorcerer, Venril Sathir, Dain Frostreaver IV, the Maestro of Rancor, Phinigel Autropos |
 | `skeleton`, `person` | the undead knight; the man that shows the size in the gallery |
 
 Each model holds three levels of detail:
