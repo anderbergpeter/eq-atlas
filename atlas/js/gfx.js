@@ -4,7 +4,7 @@ import * as THREE from 'three';
 export const U = {
   uCam: { value: new THREE.Vector3() }, uTime: { value: 0 }, uSun: { value: new THREE.Vector3(0.4, 0.7, 0.3).normalize() }, uSunC: { value: new THREE.Color() }, uSkyC: { value: new THREE.Color() }, uHorC: { value: new THREE.Color() }, uGndC: { value: new THREE.Color() },
   uNoise: { value: null }, uShA: { value: null }, uShB: { value: null }, uShC: { value: null }, uShM: { value: [new THREE.Matrix4(), new THREE.Matrix4(), new THREE.Matrix4()] }, uShR: { value: new THREE.Vector3() }, uShOn: { value: 1 },
-  uHaze: { value: 1 }, uCloud: { value: 0.41 }, uIndoor: { value: 0 }, uClip: { value: 1e6 }, uLamp: { value: new THREE.Vector3() }, uLampR: { value: 600 }, uNight: { value: 0 }, uPx: { value: 1000 }, uClear: { value: 0 }, uUltra: { value: 0 }, uWet: { value: 0 }, uFoot: { value: 0 },
+  uHaze: { value: 1 }, uCloud: { value: 0.41 }, uIndoor: { value: 0 }, uClip: { value: 1e6 }, uLamp: { value: new THREE.Vector3() }, uLampR: { value: 600 }, uNight: { value: 0 }, uPx: { value: 1000 }, uClear: { value: 0 }, uUltra: { value: 0 }, uWet: { value: 0 }, uFoot: { value: 0 }, uDep: { value: null }, uDepR: { value: new THREE.Vector4(0, 0, 1, 1) },
 };
 export const CLOUD_Y = 6800;
 
@@ -12,6 +12,9 @@ export const COMMON = /* glsl */`
 precision highp float; precision highp int; precision highp sampler2DArray; precision highp sampler2DShadow; precision highp sampler3D;
 uniform vec3 uCam, uSun, uSunC, uSkyC, uHorC, uGndC, uShR, uLamp; uniform float uTime, uHaze, uCloud, uIndoor, uClip, uLampR, uNight, uShOn, uPx, uClear, uUltra, uWet, uFoot;
 uniform sampler2D uNoise; uniform sampler2DShadow uShA, uShB, uShC; uniform mat4 uShM[3];
+uniform sampler2D uDep; uniform vec4 uDepR;
+// a valley that lies lower than the sea, but that no sea reaches
+bool dry(vec2 p){ vec2 q=(p-uDepR.xy)/uDepR.zw; return q.x>0.&&q.y>0.&&q.x<1.&&q.y<1.&&texture2D(uDep,q).r*255.<1.5; }
 float sat(float x){ return clamp(x,0.,1.); }
 // the surface of the water seen from below: bright, wrinkled, and dark where it is looked at aslant
 vec3 under(vec3 wp){ vec2 p=wp.xz; float a=texture2D(uNoise,p/61.+uTime*.009).r+texture2D(uNoise,p.yx/27.-uTime*.013).g, b=texture2D(uNoise,p/23.-uTime*.017).g+texture2D(uNoise,p.yx/11.+uTime*.021).r, c=.55*sat(1.-abs(a-1.)*3.2)+.6*sat(1.-abs(b-1.)*3.6); float up=abs(normalize(wp-uCam).y); return (vec3(.05,.19,.18)+vec3(.45,.75,.62)*max(c,0.)*max(c,0.)*.55)*mix(.25,1.,smoothstep(.25,.85,up))*dot(uSkyC,vec3(1.1))*mix(.3,1.,sat(uWet*2.5-1.5)); }

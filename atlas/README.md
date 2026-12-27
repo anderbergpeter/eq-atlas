@@ -72,13 +72,15 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 | `surfaces.mjs` | Which of our own materials each surface in the game corresponds to, sorted by hand |
 | `paintworld.mjs`, `means.json` | Our own surfaces in `tex/world.webp` (`node paint.mjs world`) and their mean colours |
 | `rays.mjs` | Rays through a zone: light, shadow and a check for gaps |
+| `water.mjs` | Where the game has water inside its caves (`data/wet/`), so that one can dive through flooded tunnels |
+| `roads.mjs` | The zones' own roads, read from the ground of the game |
 | `labels.mjs` | Place names and zone exits |
 | `../stamp.mjs` | Run before publishing: stamps the program, the data and the textures, so that no browser mixes an old edition with a new one |
 
 **Exactly from the game:** terrain, roads, water, buildings, dungeons and where every tree stands.
 **Replaced:** the trees, the grass and the fine texture of the ground are modern.
 **Invented:** the land between the zones and the distances between the continents. Cities and zones without trees in the game get no invented trees.
-**Changed:** Unrest, Mistmoore and Cazic-Thule are turned half a turn so that they lie beyond their entrances. The outer walls of Mistmoore reach the ground and the crypt lies under a hill, because the game leaves them floating on the outside. North Ro, Oasis and South Ro lie in a straight line along one shore. Highpass Hold keeps Kithicor and East Karana apart instead of lying beneath them, and Paineel is level with Toxxulia.
+**Changed:** Unrest, Mistmoore and Cazic-Thule are turned half a turn so that they lie beyond their entrances. The outer walls of Mistmoore reach the ground and the crypt lies under a hill, because the game leaves them floating on the outside. North Ro, Oasis and South Ro lie in a straight line along one shore. Highpass Hold keeps Kithicor and East Karana apart instead of lying beneath them, and Paineel is level with Toxxulia. The streets of Cazic-Thule run on over its cellars and slime caves.
 
 ## Sources
 

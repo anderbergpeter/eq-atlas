@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Norrath</title>
-<link rel="stylesheet" href="./css/atlas.css?v=45300f87c5">
+<link rel="stylesheet" href="./css/atlas.css?v=551336ab0d">
 </head>
 <body>
 <div id="view"></div>
@@ -66,8 +66,8 @@
 <div id="intro"><h1>Norrath</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
-<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=45300f87c5","./js/gfx.js":"./js/gfx.js?v=45300f87c5","./js/hollow.js":"./js/hollow.js?v=45300f87c5","./js/labels.js":"./js/labels.js?v=45300f87c5","./js/plants.js":"./js/plants.js?v=45300f87c5","./js/sky.js":"./js/sky.js?v=45300f87c5","./js/structs.js":"./js/structs.js?v=45300f87c5","./js/terrain.js":"./js/terrain.js?v=45300f87c5","./js/ui.js":"./js/ui.js?v=45300f87c5","./js/ultra.js":"./js/ultra.js?v=45300f87c5","./js/walk.js":"./js/walk.js?v=45300f87c5"}}</script>
-<script>window.V = {"js":"45300f87c5","data":"c968bc623f","tex":"840cd717e1"};</script>
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=551336ab0d","./js/gfx.js":"./js/gfx.js?v=551336ab0d","./js/hollow.js":"./js/hollow.js?v=551336ab0d","./js/labels.js":"./js/labels.js?v=551336ab0d","./js/plants.js":"./js/plants.js?v=551336ab0d","./js/sky.js":"./js/sky.js?v=551336ab0d","./js/structs.js":"./js/structs.js?v=551336ab0d","./js/terrain.js":"./js/terrain.js?v=551336ab0d","./js/ui.js":"./js/ui.js?v=551336ab0d","./js/ultra.js":"./js/ultra.js?v=551336ab0d","./js/walk.js":"./js/walk.js?v=551336ab0d"}}</script>
+<script>window.V = {"js":"551336ab0d","data":"bbaf7a3a26","tex":"840cd717e1"};</script>
 <!-- /stamp -->
 <script>
   // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
@@ -75,6 +75,6 @@
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js?v=45300f87c5" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=551336ab0d" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 </body>
 </html>

@@ -36,7 +36,7 @@ void main(){ float z=zAt(vUv); vec3 p=rel(vUv,z); float dist=z>=1.?1e6:length(p)
   gl_FragColor=vec4(add,tr); }`;
 const COMP = HEAD + WATER + /* glsl */`uniform sampler2D tG,tA; uniform float uDeep, uSea;
 vec2 prj(vec3 r){ vec4 q=uVP*vec4(r,1.); return q.w<=0.?vec2(-9.):q.xy/q.w*.5+.5; }
-void main(){ vec3 c=texture2D(tC,vUv).rgb; float z=zAt(vUv); vec3 p=rel(vUv,z); float dist=z>=1.?1e6:length(p); vec3 rd=normalize(p); float ws=(uSea>.5&&rd.y<-1e-4&&uCam.y>0.)?uCam.y/-rd.y:1e9; bool sea=ws<dist;
+void main(){ vec3 c=texture2D(tC,vUv).rgb; float z=zAt(vUv); vec3 p=rel(vUv,z); float dist=z>=1.?1e6:length(p); vec3 rd=normalize(p); float ws=(uSea>.5&&rd.y<-1e-4&&uCam.y>0.)?uCam.y/-rd.y:1e9; bool sea=ws<dist&&!dry((uCam+rd*ws).xz);
   if(z<1.&&!sea){ vec4 g=texture2D(tG,vUv); float k=1.-smoothstep(9000.,40000.,dist); float lum=dot(c,vec3(.3,.55,.15)); float ao=mix(1.,g.a,.92*k*(1.-.30*sat(lum*.7))); vec3 al=c/(c+.35); vec3 wp=uCam+p;
     // where a thing meets the ground: a short walk towards the sun in the depth picture
     float cs=1.; if(dist<2600.&&uIndoor<.5&&uDeep<.5){ /* no sun reaches under the ground */ vec3 n=nrm(vUv,p); if(dot(n,uSun)>.02){ float L=dist*.035+1.2,j=ign(gl_FragCoord.xy); for(int i=0;i<14;i++){ float t=(float(i)+j)/14.; vec3 r=p*.9985+n*dist*.0008+uSun*L*t*t; vec2 u=prj(r); if(u.x<0.||u.y<0.||u.x>1.||u.y>1.) break; float s=length(relAt(u)),q=length(r); if(s<q-dist*.0006&&s>q-L*.55){ cs=.0; break; } } cs=mix(cs,1.,smoothstep(1400.,2600.,dist)); } }
