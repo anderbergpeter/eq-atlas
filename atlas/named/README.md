@@ -60,7 +60,8 @@ wiki we take facts only, each with a link.
 
 - `size`: how many times larger than the body was sculpted
 - `colors`: a colour per part, for example `{ "scale": "#2a2b1b", "wing": "#4a3324" }`. The parts are the `slots` in the body's file in `tools/bodies/`
-- `stains`: patches of a second colour, `{ "wing": ["#160f08", 0.6] }`, from 0 to 1. On a dragon's `scale` it colours the neck, on `lava` the cracks in the crust
+- `stains`: patches of a second colour, `{ "wing": ["#160f08", 0.6] }`, from 0 to 1. A third value on a `wing`: `"stripes"` for tiger stripes, `"edge"` to fade into the colour towards the edge.
+  On a dragon's `scale` it colours the neck, on `lava` the cracks in the crust
 - `grain`: how fine the surface of a part is, `{ "skin": 0.75 }`. A higher number is finer
 - `kinds`: another stuff for a part, `{ "eye": "wet" }`. The stuffs are listed as `KIND` in `figures.js`
 - `gear`: loose parts to show, for example `["sword"]`. The `greatdragon` body has a choice of heads: `ringed` (the usual),
@@ -126,7 +127,8 @@ lengths and colours.
 | --- | --- |
 | `dragon` | Lord Nagafen and the other red ones: Talendor, Telkorenar, Lord Kreizenn, Nanzata |
 | `dragon-ice`, `dragon-blue`, `dragon-green` | Lady Vox and Gorenaire; Druushk and Lady Nevederia; Wuoshi, Severilous and Hoshkar |
-| `dragon-metal` | the black and the gold ones: Silverwing, Klandicar, Xygoz |
+| `dragon-metal` | the black, the gold and the red ones: Silverwing, Xygoz, Lord Feshlak, Tukaarak the Warder |
+| `dragon-crane` | Klandicar |
 | `dragon-buffalo`, `dragon-stag` | Nexona and Lady Mirenilla; Phara Dar |
 | `greatdragon` | the wiki's "Velious Dragons": Vulak`Aerr, Lord Yelinak, Sontalak and others |
 | `trakanon`, `sleeper` | Trakanon and Kerafyrm |
