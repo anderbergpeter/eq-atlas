@@ -57,7 +57,8 @@ wiki we take facts only, each with a link.
 - `size`: how many times larger than the body was sculpted
 - `colors`: a colour per part, for example `{ "scale": "#2a2b1b", "wing": "#4a3324" }`. The parts are the `slots` in the body's file in `tools/bodies/`
 - `stains`: patches of a second colour, `{ "wing": ["#160f08", 0.6] }`, from 0 to 1. On a dragon's `scale` it colours the neck
-- `gear`: loose parts to show, for example `["sword"]`
+- `gear`: loose parts to show, for example `["sword"]`. The `dragon` body has a choice of horns: `swept` (the usual),
+  `short`, `ram`, `bull`, `stag` or `spines`, and `tufts` on the cheeks to go with any of them
 - `ghost`: `true` for a see-through one, `tone` for the colour of its glow
 
 ### Where a loc is on the map
@@ -75,14 +76,25 @@ with `turn` the signs of x and z are the other way round.
 
 How large the game shows its dragons and giants is not written down anywhere that we have found, so **the sizes of the
 big ones are estimates** from pictures with players beside them. Lord Nagafen is checked against a picture of a raid: about 21 feet to the head.
-Corrections are welcome.
+The dragons of the old world and Kunark have his size. In Velious the pictures show them larger beside the players: 1.45
+times in the Temple of Veeshan and 1.5 times for the warders of the Sleeper. Corrections are welcome.
 
 ## Bodies
 
 `node atlas/named/tools/build.mjs [body …]` sculpts the bodies and writes `models/`. No packages are needed.
 A body is a file in `tools/bodies/` that puts together soft shapes with `tools/sculpt.mjs`. `dragonkit.mjs` builds
-every winged dragon, `brutekit.mjs` the giants and `giantkit.mjs` plain people, so a new kin is mostly a list of
+every dragon, with or without wings, `brutekit.mjs` the giants and `giantkit.mjs` plain people, so a new kin is mostly a list of
 lengths and colours.
+
+| Body | For |
+| --- | --- |
+| `dragon` | the dragons of the old world and Kunark, and most of those in Velious |
+| `greatdragon` | the wiki's "Velious Dragons": Vulak`Aerr, Lord Yelinak, Sontalak and others |
+| `trakanon`, `sleeper` | Trakanon and Kerafyrm |
+| `seadragon` | Faydedar, Kelorek`Dar, Lord Koi`Doken |
+| `wurm`, `wyvern`, `drake` | Dagarn the Destroyer, Ikatiar the Venom, Eashen of the Sky (hangs in the air) |
+| `avatar`, `stormgiant` | The Avatar of War, King Tormax |
+| `skeleton`, `person` | the undead knight; the man that shows the size in the gallery |
 
 Each model holds three levels of detail:
 

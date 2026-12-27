@@ -13,6 +13,14 @@ export const idle = {
     for (let i = 1; i <= 6; i++) B.r('tail' + i, .012 * S(t * .6 - i * .7), .075 * S(t * .62 - i * .62) + .03 * n, 0);
     both((q, z) => { B.r('wing' + z, .02 * br, q * (.03 * slow(t, .5, 1) + .10 * wing), q * (.045 * br + .30 * wing + .05 * wing * S(t * 5))).r('wfore' + z, 0, q * (.02 * br - .16 * wing), q * (.02 * br + .10 * wing)); for (let i = 1; i <= 4; i++) B.r('wf' + i + z, 0, q * (.015 * S(t * 1.1 - i * .5) + .05 * wing * (i - 2)), q * .03 * S(t * .95 - i * .6)); B.r('fup' + z, .012 * br + .02 * slow(t, .4, q)).r('flo' + z, -.02 * br - .025 * slow(t, .4, q)).r('fft' + z, .008 * br).r('hup' + z, .008 * br).r('hlo' + z, -.012 * br); });
   },
+  /** in the air: the beat of the wings lifts the body, the tail follows */
+  drake(B, t, seed) {
+    const a = t * 3.3 + .5 * S(t * .31), beat = S(a), lift = S(a - 1.9), look = now(t, 9, 3.4, seed), side = S(Math.floor((t + seed) / 9) * 2.7) > 0 ? 1 : -1, cry = now(t, 19, 2.6, 7 + seed);
+    B.t('root', .35 * slow(t, .4), .55 * lift + .5 * slow(t, .27, 2), .3 * slow(t, .33, 1)).r('root', .03 * lift, .06 * slow(t, .3), .03 * slow(t, .44)).r('chest', -.03 * lift).s('chest', .02 * lift, 0, .02 * lift);
+    for (let i = 1; i <= 5; i++) B.r('neck' + i, -.012 * lift + .02 * S(t * .8 - i * .5), .05 * slow(t, .5, i * .4) + .08 * look * side, 0); B.r('head', .03 * lift - .15 * cry, .14 * look * side, .05 * slow(t, .5)).r('jaw', .04 + .40 * cry);
+    for (let i = 1; i <= 6; i++) B.r('tail' + i, .05 * S(a - 1.2 - i * .55), .07 * S(t * .9 - i * .6), 0);
+    both((q, z) => { B.r('wing' + z, 0, q * .05 * beat, q * (.10 + .42 * beat)).r('wfore' + z, 0, q * -.06 * beat, q * .26 * S(a - .7)); for (let i = 1; i <= 4; i++) B.r('wf' + i + z, 0, q * .02 * S(a - i * .3), q * .10 * S(a - 1.1 - i * .12)); B.r('fup' + z, .05 * lift + .04 * slow(t, .7, q)).r('flo' + z, -.08 * lift).r('fft' + z, .06 * lift).r('hup' + z, .06 * S(a - 2.4) + .04 * slow(t, .6, q)).r('hlo' + z, .07 * S(a - 2.9)).r('hft' + z, .08 * S(a - 3.3)); });
+  },
   giant(B, t, seed) { const br = S(t * 1.05), sw = slow(t, .38), look = now(t, 12, 4, seed), side = S(Math.floor((t + seed) / 12) * 2.7) > 0 ? 1 : -1, flex = now(t, 15, 2.6, 6 + seed); B.s('chest', .022 * br, .010 * br, .045 * br).t('root', .10 * sw, .02 * br, 0).r('root', 0, 0, .010 * sw).r('spine', .012 * br, .025 * slow(t, .3), -.012 * sw).r('chest', -.02 * br - .05 * flex, .03 * slow(t, .27, 2), 0).r('neck', .03 * br, .12 * look * side, 0).r('head', .04 * slow(t, .4, 2) + .05 * flex, .28 * look * side + .06 * slow(t, .3), .02 * sw).r('jaw', .02 + .10 * flex); both((q, z) => B.r('uarm' + z, .035 * slow(t, .5, q), 0, q * (.02 * br + .10 * flex)).r('farm' + z, -.05 * slow(t, .55, q + 1) - .28 * flex).r('hand' + z, .05 * slow(t, .6, q)).r('fing' + z, 0, 0, -q * (.08 * slow(t, .8, q) + .35 * flex)).r('thigh' + z, 0, 0, -.010 * sw).r('shin' + z, .006 * sw * q)); },
 };
-idle.greatdragon = idle.sleeper = idle.dragon; idle.avatar = idle.stormgiant = idle.giant;
+idle.greatdragon = idle.sleeper = idle.trakanon = idle.wurm = idle.wyvern = idle.seadragon = idle.dragon; idle.avatar = idle.stormgiant = idle.giant;
