@@ -57,10 +57,9 @@ wiki we take facts only, each with a link.
 - `size`: how many times larger than the body was sculpted
 - `colors`: a colour per part, for example `{ "scale": "#2a2b1b", "wing": "#4a3324" }`. The parts are the `slots` in the body's file in `tools/bodies/`
 - `stains`: patches of a second colour, `{ "wing": ["#160f08", 0.6] }`, from 0 to 1. On a dragon's `scale` it colours the neck
-- `gear`: loose parts to show, for example `["sword"]`. The `dragon` body has a choice of horns: `swept` (the usual), `nose`,
-  `short`, `ram`, `bull`, `buffalo`, `stag` or `spines`, with `tufts` on the cheeks or a `crest` of hair on top to go with any of them.
-  The `greatdragon` body has `ringed` (the usual), `wide` and `crown`. The dragons of the game come in kinds, and each kind has its
-  horns: ice `nose`, blue `spines`, black and gold `ram` and `tufts`, green `bull` and `crest`, red `short`
+- `gear`: loose parts to show, for example `["sword"]`. The `greatdragon` body has a choice of heads: `ringed` (the usual),
+  `wide` (Lord Yelinak), `crown` (the red ones), `antler` (Lord Vyemm) and `hook` (Zlandicar). `dragon-green` has a `crest` of
+  hair, `dragon-metal` a `beard` for the black ones
 - `frost`: from 0 to 1, pale scales with coloured edges, as the ice dragons have
 - `ghost`: `true` for a see-through one, `tone` for the colour of its glow
 
@@ -86,12 +85,15 @@ times in the Temple of Veeshan and 1.5 times for the warders of the Sleeper. Cor
 
 `node atlas/named/tools/build.mjs [body …]` sculpts the bodies and writes `models/`. No packages are needed.
 A body is a file in `tools/bodies/` that puts together soft shapes with `tools/sculpt.mjs`. `dragonkit.mjs` builds
-every dragon, with or without wings, `brutekit.mjs` the giants and `giantkit.mjs` plain people, so a new kin is mostly a list of
+every dragon, with or without wings, `headkit.mjs` holds the heads, one for each colour, `brutekit.mjs` the giants and `giantkit.mjs` plain people, so a new kin is mostly a list of
 lengths and colours.
 
 | Body | For |
 | --- | --- |
-| `dragon` | the dragons of the old world and Kunark, and most of those in Velious |
+| `dragon` | Lord Nagafen and the other red ones: Talendor, Telkorenar, Lord Kreizenn, Nanzata |
+| `dragon-ice`, `dragon-blue`, `dragon-green` | Lady Vox and Gorenaire; Druushk and Lady Nevederia; Wuoshi, Severilous and Hoshkar |
+| `dragon-metal` | the black and the gold ones: Silverwing, Klandicar, Xygoz |
+| `dragon-buffalo`, `dragon-stag` | Nexona and Lady Mirenilla; Phara Dar |
 | `greatdragon` | the wiki's "Velious Dragons": Vulak`Aerr, Lord Yelinak, Sontalak and others |
 | `trakanon`, `sleeper` | Trakanon and Kerafyrm |
 | `seadragon` | Faydedar, Kelorek`Dar, Lord Koi`Doken |
