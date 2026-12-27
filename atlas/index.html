@@ -3,15 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Norrath</title>
-<link rel="stylesheet" href="./css/atlas.css?v=39670e19d0">
+<title>EQ Atlas · Norrath in 3D</title>
+<meta name="description" content="Every zone of Project 1999 EverQuest as one 3D world. Zoom from space down to the grass, walk through the cities and go down into the dungeons.">
+<meta property="og:title" content="EQ Atlas">
+<meta property="og:description" content="Every zone of Project 1999 EverQuest as one 3D world. Zoom from space down to the grass, walk through the cities and go down into the dungeons.">
+<meta property="og:url" content="https://anderbergpeter.github.io/eq-atlas/">
+<link rel="stylesheet" href="./css/atlas.css?v=5da1661dcd">
 </head>
 <body>
 <div id="view"></div>
 <div id="labels"></div>
 
 <header>
-  <button id="home" title="Whole world (Esc)">Norrath</button>
+  <button id="home" title="Whole world (Esc)">EQ Atlas</button>
   <nav id="conts" aria-label="Continents"></nav>
   <div id="search"><input id="q" type="text" placeholder="Search zone or place" autocomplete="off" spellcheck="false" aria-label="Search zone or place"><div id="hits"></div></div>
 </header>
@@ -35,7 +39,7 @@
   <button id="compass" title="Turn to north (N)"><i></i></button>
 </footer>
 
-<details id="about"><summary>About · <span id="ver">v0.1.6</span></summary><p>Made by <b>Abacs</b>, who plays on the Blue server in the guild Europa.</p></details>
+<details id="about"><summary>About · <span id="ver">v0.1.7</span></summary><p>Made by <b>Abacs</b>, who plays on the Blue server in the guild Europa.</p></details>
 
 <div id="stick" aria-hidden="true"><i></i></div>
 
@@ -65,11 +69,11 @@
   <p class="cred">Unofficial fan project, not affiliated with Daybreak Game Company. EverQuest is a trademark of Daybreak. Textures from ambientCG and Poly Haven (CC0).</p>
 </div>
 
-<div id="intro"><h1>Norrath</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
+<div id="intro"><h1>EQ Atlas</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
-<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=39670e19d0","./js/gfx.js":"./js/gfx.js?v=39670e19d0","./js/hollow.js":"./js/hollow.js?v=39670e19d0","./js/labels.js":"./js/labels.js?v=39670e19d0","./js/plants.js":"./js/plants.js?v=39670e19d0","./js/sky.js":"./js/sky.js?v=39670e19d0","./js/structs.js":"./js/structs.js?v=39670e19d0","./js/terrain.js":"./js/terrain.js?v=39670e19d0","./js/ui.js":"./js/ui.js?v=39670e19d0","./js/ultra.js":"./js/ultra.js?v=39670e19d0","./js/walk.js":"./js/walk.js?v=39670e19d0"}}</script>
-<script>window.V = {"js":"39670e19d0","data":"9e6174b519","tex":"840cd717e1","version":"0.1.6"};</script>
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=5da1661dcd","./js/gfx.js":"./js/gfx.js?v=5da1661dcd","./js/hollow.js":"./js/hollow.js?v=5da1661dcd","./js/labels.js":"./js/labels.js?v=5da1661dcd","./js/plants.js":"./js/plants.js?v=5da1661dcd","./js/sky.js":"./js/sky.js?v=5da1661dcd","./js/structs.js":"./js/structs.js?v=5da1661dcd","./js/terrain.js":"./js/terrain.js?v=5da1661dcd","./js/ui.js":"./js/ui.js?v=5da1661dcd","./js/ultra.js":"./js/ultra.js?v=5da1661dcd","./js/walk.js":"./js/walk.js?v=5da1661dcd"}}</script>
+<script>window.V = {"js":"5da1661dcd","data":"9e6174b519","tex":"840cd717e1","version":"0.1.7"};</script>
 <!-- /stamp -->
 <script>
   // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
@@ -77,6 +81,6 @@
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js?v=39670e19d0" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=5da1661dcd" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 </body>
 </html>

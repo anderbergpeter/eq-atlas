@@ -1,4 +1,4 @@
-# Norrath
+# EQ Atlas
 
 The whole Project 1999 world as a single landscape in the browser. Zoom from all five continents down to the
 blades of grass, go down into the dungeons floor by floor, and step through the portals to the planes.
