@@ -17,6 +17,7 @@ It runs in the browser with nothing to install. A computer with a graphics card 
 | V | Land and go on foot |
 | F | Fly freely |
 | / | Search for a zone or a place |
+| P | Named mobs, bosses and ground spawns off and on |
 
 All controls are listed in [`atlas/README.md`](atlas/README.md).
 
