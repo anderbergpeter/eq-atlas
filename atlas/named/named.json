@@ -37,7 +37,7 @@
       "source": "https://wiki.project1999.com/The_Avatar_of_War" },
     { "id": "king-tormax", "name": "King Tormax", "zone": "kael",
       "loc": [-1521, 1700, -199.9], "level": "70", "race": "Storm Giant", "class": "Warrior",
-      "model": "stormgiant", "look": { "size": 3.4, "gear": ["sword", "crown"] },
+      "model": "stormgiant", "look": { "size": 3.4 },
       "source": "https://wiki.project1999.com/King_Tormax" },
     { "id": "trakanon", "name": "Trakanon", "zone": "sebilis",
       "loc": [-2133, -679, -143.9], "level": "65", "race": "Dragon", "class": "Necromancer",

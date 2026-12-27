@@ -6,7 +6,7 @@ export const X = (q, p) => [q * p[0], p[1], p[2]], both = (g) => { g(1, 'L'); g(
 
 export function giant(name, o) {
   const f = { m: 1, w: 1, cell: .034, stance: .52, arm: .30, headS: .92, head: [0, 6.04, .12], tilt: .04, ...o }, m = f.m, w = f.w, sx = .84 * w, ax = f.arm;
-  const J = { hip: [.34 * w, 3.35, 0], knee: [f.stance, 1.88, .10], ankle: [f.stance + .07, .36, -.08], sh: [sx, 5.18, -.03], el: [sx + ax, 4.10, -.10], wr: [sx + ax * 1.35, 3.14, .22] };
+  const J = { hip: [.34 * w, 3.35, 0], knee: [f.stance, 1.88, .10], ankle: [f.stance + .07, .36, -.08], sh: [sx, 5.18, -.03], el: [sx + ax, 4.10, -.10], wr: [sx + ax * 1.35, 3.14, .22], ...f.J };
   const rig = { root: [null, [0, 3.4, 0]], spine: ['root', [0, 3.75, 0]], chest: ['spine', [0, 4.35, -.05]], neck: ['chest', [0, 5.42, -.05]], head: ['neck', [0, 5.72, .02]], jaw: ['head', [0, 5.88, .08]] }; both((q, z) => { rig['uarm' + z] = ['chest', X(q, J.sh)]; rig['farm' + z] = ['uarm' + z, X(q, J.el)]; rig['hand' + z] = ['farm' + z, X(q, J.wr)]; rig['fing' + z] = ['hand' + z, X(q, add(J.wr, [.02, -.32, .10]))]; rig['thigh' + z] = ['root', X(q, J.hip)]; rig['shin' + z] = ['thigh' + z, X(q, J.knee)]; rig['foot' + z] = ['shin' + z, X(q, J.ankle)]; });
   const B = new Body(name, rig, f.slots); B.reach = 7; B.far = .13; B.farTris = 460; B.aoR = .5; B.angle = f.angle ?? .5; B.J = J; const T = B.T = headAt(f.head, f.headS, f.tilt); B.f = f;
   const E = (P, c, r, b, k, F, g = 0) => P.add(egg(c, r.map((v) => v + g), F), b, k);

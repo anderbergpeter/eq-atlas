@@ -30,7 +30,7 @@ varying vec3 vP,vR,vN,vW,vC; varying vec2 vU; varying float vA; flat varying flo
 vec3 wt; vec4 tri(sampler2D t,float s){ vec3 p=vP*s; return texture2D(t,p.zy)*wt.x+texture2D(t,p.xz)*wt.y+texture2D(t,p.xy)*wt.z; }
 float ggx(vec3 n,vec3 v,vec3 l,float r){ vec3 h=normalize(v+l); float a=r*r,d=sat(dot(n,h)); d=d*d*(a*a-1.)+1.; return a*a/(3.1416*d*d)*.25/max(.12,sat(dot(l,h))); }
 void main(){
-  int s=int(vS+.5); vec4 pal=uPal[s],fin=uFin[s],stn=uStn[s]; int k=int(fin.x+.5); float rough=fin.y,g=fin.z,metal=k==4||k==14?1.:0.; vec3 alb=pal.rgb*vC,N=normalize(vN),V=normalize(uCam-vW),em=vec3(0.); float alpha=1.,ao=vA; if((k==8||k==2||fin.w>.5)&&dot(N,V)<0.) N=-N;
+  int s=int(vS+.5); vec4 pal=uPal[s],fin=uFin[s],stn=uStn[s]; int k=int(fin.x+.5); float rough=fin.y,g=fin.z,metal=k==4||k==14?(uIndoor>.5?.45:1.):0.; /* a room has little to mirror: there metal shows its own colour too, or it would be black */ vec3 alb=pal.rgb*vC,N=normalize(vN),V=normalize(uCam-vW),em=vec3(0.); float alpha=1.,ao=vA; if((k==8||k==2||fin.w>.5)&&dot(N,V)<0.) N=-N;
   wt=pow(abs(vR),vec3(4.)); wt/=wt.x+wt.y+wt.z; vec4 a=tri(uNoise,.23*g),b=tri(uNoise,1.7*g); float m=a.r*.6+b.g*.4,h=0.,hk=0.,thin=0.;
   if(k==0||k==13){ vec4 d=tri(uD,1.3*g); h=d.b*.5+d.r*.10; hk=.026/g; alb*=.72+.55*m; alb=mix(alb,alb*vec3(1.25,.72,.62),sat(b.b*1.6-.55)*.45); alb*=.75+.3*d.b; }
   else if(k==1){ vec4 d=tri(uD,.9*g); h=b.r*.6+d.b*.5; hk=.022/g; alb*=.70+.55*m; alb*=.82+.25*d.b; }
