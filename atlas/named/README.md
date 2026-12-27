@@ -120,7 +120,7 @@ times in the Temple of Veeshan and 1.5 times for the warders of the Sleeper. Cor
 
 `node atlas/named/tools/build.mjs [body …]` sculpts the bodies and writes `models/`. No packages are needed.
 A body is a file in `tools/bodies/` that puts together soft shapes with `tools/sculpt.mjs`. `dragonkit.mjs` builds
-every dragon, with or without wings, `headkit.mjs` holds the heads, one for each colour, `brutekit.mjs` the giants and `giantkit.mjs` plain people, men, women and dwarves. `wearkit.mjs` has clothes for them and `iksarkit.mjs` the head and scales of an iksar, `wingkit.mjs` the wings of birds, bats and insects, so a new kin is mostly a list of
+every dragon, with or without wings, `headkit.mjs` holds the heads, one for each colour, `brutekit.mjs` the giants and `giantkit.mjs` plain people, men, women and dwarves. `wearkit.mjs` has clothes for them and `iksarkit.mjs` the head and scales of an iksar, `frogkit.mjs` frogloks, alive and dead, `furkit.mjs` fur, `wingkit.mjs` the wings of birds, bats and insects, so a new kin is mostly a list of
 lengths and colours.
 
 | Body | For |
@@ -145,6 +145,12 @@ lengths and colours.
 | `dracolich` | a dracoliche |
 | `sarnak`, `dartain` | the royal house of Chardok; Dartain the Lost |
 | `dwarf`, `gnome`, `ghoul`, `zombie`, `hand`, `beetle` | the named of the Estate of Unrest |
+| `froglok` | the frogloks of Guk; `gear` mail, leather, sword, scimitar, spear |
+| `froglok-ghoul` | the ghouls of Lower Guk, with the same `gear` |
+| `minotaur`, `evileye`, `spider`, `croc` | the minotaur elder and patriarch, the evil eye, the giant heart spider and the ancient croc of Guk |
+| `drolvarg` | the warlord and the captain of Karnor's Castle |
+| `iksar`, `iksar-flayed`, `skeleton-iksar` | the sentry of Sathir; the undead jailer; the iksar skeletons of Karnor's Castle and Kurn's Tower, `gear` sword, mace |
+| `burynai` | Bargynn; `gear` cap |
 | `skeleton`, `person` | the undead knight; the man that shows the size in the gallery |
 
 Each model holds three levels of detail:
