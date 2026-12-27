@@ -1,49 +1,46 @@
-# Greater Faydark
+# EQ Atlas
 
-En hyllning till EverQuest-zonen Greater Faydark, byggd i Three.js.
-Du utforskar skogen som **Abac**, en male wood elf bard.
+The whole world of EverQuest, as it is on Project 1999, as one 3D map in the browser. Zoom from space down to the
+grass, walk through the cities, go down into the dungeons floor by floor and step through the portals to the planes.
 
-## Norrath Atlas
+**[Open EQ Atlas](https://anderbergpeter.github.io/eq-atlas/)**
 
-I mappen **`atlas/`** finns hela Project 1999-världen som ett enda 3D-landskap, från rymden ner till
-grässtråna. Kör **`Bygg Norrath.bat`** en gång (läser din EverQuest-installation) och sedan
-**`Starta Norrath Atlas.bat`**. Mer i `atlas/README.md`.
+It runs in the browser with nothing to install. A computer with a graphics card gives the best picture. Phones work too.
 
-## Starta
+## Get around
 
-Dubbelklicka på **`Starta Greater Faydark.bat`** — den startar en lokal server
-och öppnar spelet i webbläsaren. (Kräver Python.)
-
-Har du inte Python? Kör i stället `npx serve .` i mappen (kräver Node), eller
-valfri statisk webbserver. Spelet kan inte öppnas direkt från `index.html` —
-det måste serveras över http.
-
-Klicka **Enter Norrath**, klicka sedan i bilden för att fånga musen.
-
-Projektet är helt fristående (Three.js ligger i `vendor/`) — inga
-installationer eller byggsteg behövs.
-
-## Kontroller
-
-| Tangent | Funktion |
+| Input | What it does |
 |---|---|
-| W A S D | Spring |
-| Mus | Titta (klicka för att låsa) |
-| Scroll | Zooma kameran |
-| Space | Hoppa |
-| M | Spela en melodi på lutan |
-| 1 | Selo's Accelerando — trummor + springfart! |
-| H | Visa/dölj hjälpfönstret |
+| Scroll | Zoom toward the pointer |
+| Drag, right-drag | Move, turn and tilt |
+| Click a zone | Levels, ZEM, succor point and a link to the P99 wiki |
+| V | Land and go on foot |
+| F | Fly freely |
+| / | Search for a zone or a place |
 
-## Att se
+All controls are listed in [`atlas/README.md`](atlas/README.md).
 
-- **Kelethin** — trädstaden norrut längs stigen. Ställ dig på hissplattformen
-  så åker den upp av sig själv (precis som... nästan som i originalet).
-  Uppe i staden finns hyddor, lyktor och hängbroar mellan plattformarna.
-- **Orc-lägret** — österut längs stigen. Crushbone-orcher vid en lägereld.
-  En centurion patrullerar.
-- **Wisps** — glödande irrbloss som vandrar i skogen.
-- Självlysande svampar, eldflugor, ljusstrålar genom lövtaket, och en
-  stjärnhimmel högt ovanför kronorna.
+## Help out
 
-Ramla inte ner från Kelethin. Du tar fallskada. Det är en feature.
+Ideas, bugs and patches are welcome.
+
+* Something looks wrong? Press **Feedback** in the atlas. It fills in the place and the view for you.
+* Wishes and bugs go in [Issues](https://github.com/anderbergpeter/eq-atlas/issues).
+* Patches come in as [pull requests](https://github.com/anderbergpeter/eq-atlas/pulls). The code is in `atlas/js/` and the tools that build the world are in `atlas/tools/`.
+
+## Run it yourself
+
+Clone the repo, start a web server in its folder with `python -m http.server 8139` and open
+`http://localhost:8139/atlas/`. On Windows, `Starta Norrath Atlas.bat` does the same.
+
+How the world is measured and built is described in [`atlas/README.md`](atlas/README.md).
+
+## Also in this repo
+
+[`greater-faydark/`](greater-faydark/) is the small game it all started with, where you explore Kelethin as a wood elf
+bard. [Play it here](https://anderbergpeter.github.io/eq-atlas/greater-faydark/).
+
+## About
+
+Made by Abacs, who plays on the Blue server in the guild Europa. This is a fan project with no connection to Daybreak
+or Project 1999. EverQuest belongs to Daybreak Game Company. The public map holds no models or textures from the game client.
