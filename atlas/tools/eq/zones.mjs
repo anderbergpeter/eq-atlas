@@ -1,7 +1,7 @@
 // Step 1: read every zone from the client and rasterise its ground (8 units/cell), in atlas coordinates:
 //   x east, z south, y up  <=>  client mesh (my, mx, mz) with x = -my, z = -mx, y = mz
 import fs from 'node:fs'; import path from 'node:path'; import v8 from 'node:v8'; import zlib from 'node:zlib';
-import { isMainThread, Worker, parentPort, workerData } from 'node:worker_threads'; import os from 'node:os';
+import { mere } from './mere.mjs'; import { isMainThread, Worker, parentPort, workerData } from 'node:worker_threads'; import os from 'node:os';
 import { openS3D, parseWLD } from './s3d.mjs'; import { decode, resize } from './image.mjs'; import { classify, K, G } from './classify.mjs';
 export const EQ = process.env.EQ_DIR || 'C:/Program Files (x86)/Sony/EverQuest/';
 export const CELL = 8;
@@ -54,7 +54,7 @@ export function zoneData(file, joined = true) { const D = JSON.parse(fs.readFile
 // and out in the country these are walls, pillars, floors and roofs somebody built, though they are listed as ground
 const MADE = /^(ektow|hhcarv|efstones|efcol|efrbbt|ersymb|efcm|keedr|erbed|gukw|gukf1|nercling|pier[12]|gh\d|centwl|cenpole|fh(base|front|side)|well\d|chimney|aviflat|mtcling|bbdogmouth|bbnewstone|3stone|bbicon|3sdm|caz|r1\.|ogtofer_wl|pilon|templplain|temptowr|f1arena|coord|sbwarent|crjr1|gibrdg|tusk01|sarsym|jkurcol|jkurplaster|eptomwl|kurplaster|hgatep|kurcol|kerncol|ktowfrd|tombcol|konsym|hswalsym|kurfloorsym|vp01|garf|gob01|bluecol|antlers|coor\.|icsnow1pass|border01|wwentstone|wwcol|wwborder|[wb]chess|[wb]knight|stdwm|ablade|wgnom|wgnohatch|wwspike|horn01|cols\.|vp02|drtooth|templflor|avibranch|kruphse|comcol2|konflor|droflr|j?kurfloor|rygbase)/;
 /** cities where the land only lies under what is built; the pictures that are turf or bare earth there */
-export const ASIS = { cazicthule: /^(grass|1?dirt)/, cabeast: /^(newfloor|grass|dirt|stone31cab)/, cabwest: /^(newfloor|grass|dirt|stone31cab)/ };
+export const ASIS = { crushbone: /^(clovegrass|transdkgrass|grassrock|finedrt|1?dirt)/, cazicthule: /^(grass|1?dirt)/, cabeast: /^(newfloor|grass|dirt|stone31cab)/, cabwest: /^(newfloor|grass|dirt|stone31cab)/ };
 /** of those, where everything below the streets lies under a roof: the land runs on over it at the height of the streets */
 export const OVER = { cazicthule: 20 }; // and so much solid ground between one floor and the ceiling below it is ground, less is a roof. What stands higher than the streets is a building, and its cellars belong to it
 const STAGE = { cabeast: [[395, 680, -1400, -1140], [400, 700, 60, 330]], cabwest: [[-1345, -1080, -900, -640], [-780, -480, 770, 1020]] };
@@ -83,7 +83,17 @@ const NATURE = /rock|rk\d*$|mnt|mount|mtn|cliff|tree|palette|grass|grs|dirt|trun
 function masonry(meshes) { const q = {}; for (const m of meshes) for (let t = 0; t < m.pmat.length; t++) { const mt = m.mats[m.pmat[t]]; if (mt?.cls?.k !== K.GROUND) continue; const P = m.pos, [a, b, c] = [0, 1, 2].map((i) => m.idx[t * 3 + i] * 3); const u = [P[b] - P[a], P[b + 1] - P[a + 1], P[b + 2] - P[a + 2]], w = [P[c] - P[a], P[c + 1] - P[a + 1], P[c + 2] - P[a + 2]]; const x = u[1] * w[2] - u[2] * w[1], y = u[2] * w[0] - u[0] * w[2], z = u[0] * w[1] - u[1] * w[0], A = Math.hypot(x, y, z); if (!A) continue; const e = q[mt.tex] ||= [0, 0]; e[0] += A; if (Math.abs(z) / A < 0.12) e[1] += A; } const set = new Set(); for (const n in q) { const s = n.replace(/\.\w+$/, ''); if (WALLNAME.test(s) || (q[n][1] / q[n][0] > 0.85 && !NATURE.test(s))) set.add(n); } for (const m of meshes) for (const mt of m.mats) if (mt?.cls?.k === K.GROUND && set.has(mt.tex)) mt.cls = { k: K.STRUCT }; }
 // Freeport's cities each carry their own copy of the passages between them. Laid in their true places the copies meet face to
 // face, so North and East leave out whatever West Freeport already has. East stands four units off the grid the zones are laid on.
-const NUDGE = { freporte: 4 }, TWIN = { freportn: [616, -672, [[560, 740, -430, -110], [-20, 170, -380, -90]]], freporte: [560, 528, [[840, 1000, -10, 170], [560, 740, 330, 470]]] };
+/** The passage between Greater Faydark and Crushbone is in both zones, equally wide but not equally long: each keeps its own half, up to a straight stretch
+ *  where walls, floor and roof meet. [x0, x1, z0, z1, y1] of the copy, the line along z, and 1 to keep what lies beyond it */
+const HALF = { gfaydark: [-70, 100, -2760, -2420, 62, -2600, 1], crushbone: [-300, -120, 500, 900, 70, 680, -1] };
+function half(meshes, [x0, x1, z0, z1, y1, at, side]) {
+  for (const m of meshes) { const N = m.pmat.length, add = { pos: [], uv: [], col: [], idx: [], pmat: [], solid: [] }; let n0 = m.pos.length / 3, gone = -1; const cw = m.col ? m.col.length / n0 : 0;
+    for (let t = 0; t < N; t++) { const I = [0, 1, 2].map((q) => m.idx[t * 3 + q]), V = I.map((i) => [-m.pos[i * 3 + 1], m.pos[i * 3 + 2], -m.pos[i * 3]]); if (!V.every((p) => p[0] >= x0 && p[0] <= x1 && p[2] >= z0 && p[2] <= z1 && p[1] <= y1)) continue;
+      const d = V.map((p) => (p[2] - at) * side); if (d.every((v) => v >= 0)) continue; if (gone < 0 && (gone = m.mats.findIndex((q) => q?.gone)) < 0) gone = m.mats.push({ gone: true, cls: { k: K.SKIP } }) - 1; const mat = m.pmat[t]; m.pmat[t] = gone; if (d.every((v) => v <= 0)) continue;
+      const row = (a, w) => [...m[a].slice(w[0] * w[3], w[0] * w[3] + w[3])].map((v, k) => v + (m[a][w[1] * w[3] + k] - v) * w[2]), poly = []; for (let q = 0; q < 3; q++) { const r = (q + 1) % 3; if (d[q] >= 0) poly.push([I[q], I[q], 0]); if (d[q] * d[r] < 0) poly.push([I[q], I[r], d[q] / (d[q] - d[r])]); }
+      const o = n0 + add.pos.length / 3; for (const [a, b, f] of poly) { add.pos.push(...row('pos', [a, b, f, 3])); add.uv.push(...row('uv', [a, b, f, 2])); if (cw) add.col.push(...row('col', [a, b, f, cw])); } for (let k = 1; k < poly.length - 1; k++) { add.idx.push(o, o + k, o + k + 1); add.pmat.push(mat); if (m.solid) add.solid.push(m.solid[t]); } }
+    for (const k of ['pos', 'uv', 'col', 'idx', 'pmat', 'solid']) if (add[k].length) { const a = m[k]; if (Array.isArray(a)) a.push(...add[k]); else { const T = k === 'idx' && a.BYTES_PER_ELEMENT < 4 ? Uint32Array : a.constructor, b = new T(a.length + add[k].length); b.set(a); b.set(add[k], a.length); m[k] = b; } } } }
+const NUDGE = { freporte: [0, 4], felwithea: [-.9, -2.6], felwitheb: [-.9, -2.6], crushbone: [1, 0] /* so that the passage from Greater Faydark goes on without a step */ }, TWIN = { freportn: [616, -672, [[560, 740, -430, -110], [-20, 170, -380, -90]]], freporte: [560, 528, [[840, 1000, -10, 170], [560, 740, 330, 470]]] };
 function twins(z, meshes) { const [ox, oz, boxes] = TWIN[z], at = (m, t, x, w) => [0, 1, 2].map((q) => { const i = m.idx[t * 3 + q] * 3; return [-m.pos[i + 1] + x, m.pos[i + 2], -m.pos[i] + w]; }), near = (v) => boxes.some((b) => v.every((p) => p[0] > b[0] && p[0] < b[1] && p[2] > b[2] && p[2] < b[3])), solid = (m, t) => m.mats[m.pmat[t]]?.cls?.k === K.STRUCT;
   const face = (v) => { const u = v[1].map((c, i) => c - v[0][i]), w = v[2].map((c, i) => c - v[0][i]), n = [u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]], l = Math.hypot(...n); return l < .01 ? null : { v, n: n.map((c) => c / l), d: (n[0] * v[0][0] + n[1] * v[0][1] + n[2] * v[0][2]) / l }; };
   const has = (f, p) => { for (let i = 0; i < 3; i++) { const a = f.v[i], b = f.v[(i + 1) % 3], e = b.map((c, k) => c - a[k]), q = p.map((c, k) => c - a[k]); if ((e[1] * q[2] - e[2] * q[1]) * f.n[0] + (e[2] * q[0] - e[0] * q[2]) * f.n[1] + (e[0] * q[1] - e[1] * q[0]) * f.n[2] < -.8 * Math.hypot(...e)) return false; } return true; };
@@ -135,6 +145,9 @@ export function loadZone(z, raw) {
   if (z === 'kerraridge') for (const m of meshes) for (const mt of m.mats) if (/^lava/.test(mt.tex || '') && mt.cls.k === K.LAVA) mt.cls = /^lava2/.test(mt.tex) ? { k: K.GROUND, t: G.ASH } : { k: K.STRUCT };
   if (z === 'feerrott') for (const m of meshes) for (const mt of m.mats) if (/^thrurock\./.test(mt.tex || '')) mt.cls = { k: K.STRUCT }; /* the false rock at both ends of the way to the Plane of Fear: one walks right through it */
   if (LAID[z]) for (const m of meshes) for (const mt of m.mats) if (mt.cls?.k === K.GROUND && LAID[z].test(mt.tex || '')) mt.cls = { k: K.STRUCT, made: true }; if (/^felwithe/.test(z)) roofed(meshes); if (z === 'felwithea') /* the turf before the castle, where the way in comes out from under the hill */ for (const m of meshes) for (let t = 0; t < m.pmat.length; t++) { const mt = m.mats[m.pmat[t]]; if (mt?.cls?.k !== K.GROUND || ![0, 1, 2].every((q) => { const i = m.idx[t * 3 + q] * 3, x = -m.pos[i + 1], y = -m.pos[i]; return x > -30 && x < 58 && y > -44 && y < 44 && Math.abs(m.pos[i + 2]) < 1.6; })) continue; let j = m.mats.findIndex((q) => q?.under === mt); if (j < 0) j = m.mats.push({ ...mt, under: mt, cls: { k: K.STRUCT, made: true } }) - 1; m.pmat[t] = j; }
+  // the way in from Greater Faydark is in both zones, bend for bend: Greater Faydark's is the one kept, and Felwithe's begins where that one ends
+  if (z === 'felwithea' || z === 'gfaydark') for (const m of meshes) for (let t = 0; t < m.pmat.length; t++) { const v = [0, 1, 2].map((q) => m.idx[t * 3 + q] * 3).map((i) => [-m.pos[i + 1], m.pos[i + 2], -m.pos[i]]); if (z === 'felwithea' ? !v.every((p) => p[0] < -153.8) || v.every((p) => p[0] > -154.1) /* the wall where the two meet is Felwithe's: it leaves the way open */ : !v.every((p) => p[0] > 2693 && p[0] < 2693.5 && p[1] < 60 && p[2] > 1900 && p[2] < 2040)) continue; let k = m.mats.findIndex((q) => q?.gone); if (k < 0) k = m.mats.push({ gone: true, cls: { k: K.SKIP } }) - 1; m.pmat[t] = k; }
+  if (HALF[z]) half(meshes, HALF[z]);
   linings(z, meshes, K, G);
   let inst = []; if (a.has('objects.wld')) inst = parseWLD(a.get('objects.wld')).instances().filter((i, k) => !(k === 0 && i.name === '') );
   // Freeport's floors, roofs and wall tops ("vltflor1", "brownrf1", "freetop1") carry shop names too: only its earth, grass and water beds are land
@@ -155,12 +168,14 @@ export function loadZone(z, raw) {
   if (z === 'lakeofillomen') for (const m of meshes) for (let t = 0; t < m.pmat.length; t++) { if (!/^kurfloor/.test(m.mats[m.pmat[t]]?.tex || '')) continue; const v = [0, 1, 2].map((q) => m.idx[t * 3 + q] * 3), x = v.map((i) => -m.pos[i + 1]), y = v.map((i) => -m.pos[i]); if (Math.min(...x) < 5500 || Math.max(...y) > -5300 || Math.max(Math.max(...x) - Math.min(...x), Math.max(...y) - Math.min(...y)) < 90) continue; let k = m.mats.findIndex((q) => q?.gone); if (k < 0) k = m.mats.push({ gone: true, cls: { k: K.SKIP } }) - 1; m.pmat[t] = k; }
   if (CAP[z]) for (const m of meshes) for (let t = 0; t < m.pmat.length; t++) { const v = [0, 1, 2].map((q) => m.idx[t * 3 + q] * 3); if (!CAP[z].some((b) => v.every((i) => -m.pos[i + 1] > b[0] && -m.pos[i + 1] < b[1] && -m.pos[i] > b[2] && -m.pos[i] < b[3]))) continue; let k = m.mats.findIndex((q) => q?.gone); if (k < 0) k = m.mats.push({ gone: true, cls: { k: K.SKIP } }) - 1; m.pmat[t] = k; }
   if (GUEST[z] && !raw) inst = guests(z, meshes, inst);
+  // the ring of dragons that druids come out at in Cobalt Scar: the game has the server put it there, on the spot the maps name, so the zone's own list lacks it; the lone boulder there makes way
+  if (z === 'cobaltscar') { inst = inst.filter((p) => !(/^cscarrock/.test(p.name) && Math.hypot(-p.y - 1579, -p.x - 1056) < 60)); inst.push({ name: 'dragcircle200', x: -1056, y: -1579, z: 293.6, rot: [0, 0, 180], scale: 1 }); }
   if (z === 'eastkarana') inst = inst.filter((p) => p.name !== 'nb');
   if (CRAG[z]) crag(z, meshes, pushpull, inst);
   // the towers of the City of Mist float in the game, each on its own clod of earth: that earth belongs to the tower, not to the land
   if (z === 'citymist') for (const m of meshes) for (let t = 0; t < m.pmat.length; t++) { const mt = m.mats[m.pmat[t]]; if (mt?.cls?.k !== K.GROUND || Math.min(...[0, 1, 2].map((q) => m.pos[m.idx[t * 3 + q] * 3 + 2])) < 200) continue; let k = m.mats.findIndex((q) => q?.clod === mt.tex); if (k < 0) k = m.mats.push({ ...mt, cls: { k: K.STRUCT }, clod: mt.tex }) - 1; m.pmat[t] = k; }
   if (TURN.has(z)) { for (const p of new Set(meshes.map((m) => m.pos))) for (let i = 0; i < p.length; i += 3) { p[i] = -p[i]; p[i + 1] = -p[i + 1]; } for (const i of inst) { i.x = -i.x; i.y = -i.y; i.rot[2] += 180; } }
-  if (NUDGE[z]) { for (const p of new Set(meshes.map((m) => m.pos))) for (let i = 0; i < p.length; i += 3) p[i] -= NUDGE[z]; for (const i of inst) i.x -= NUDGE[z]; }
+  if (NUDGE[z]) { for (const p of new Set(meshes.map((m) => m.pos))) for (let i = 0; i < p.length; i += 3) { p[i] -= NUDGE[z][1]; p[i + 1] -= NUDGE[z][0]; } for (const i of inst) { i.x -= NUDGE[z][1]; i.y -= NUDGE[z][0]; } }
   if (z === 'skyfire' || z === 'overthere') hall(z, meshes);
   if (TWIN[z]) { const n = twins(z, meshes); if (process.env.SAY) console.log(z, 'doubled faces left out', n); }
   if (z === 'unrest' || z === 'cauldron') tunnel(z, meshes);
@@ -245,7 +260,7 @@ export function raster(z) {
     for (const i of q) if (ledge[i] < 1e5) { h[i] = g2[i] = ledge[i]; top[i] = Math.max(hi[i], ledge[i]); face[i] = 1; cls[i] = ring[i] < 2 ? G.ROCK : 255; /* no grass comes up through the road */ rgb[i * 3] = 112; rgb[i * 3 + 1] = 100; rgb[i * 3 + 2] = 80; } }
   let nG = 0, nUp = 0, nDn = 0; for (let i = 0; i < W * H; i++) { if (h[i] > -1e5) nG++; if (face[i] === 1) nUp++; else if (face[i] === 2) nDn++; }
   const out = { z, x0, z0, W, H, h, g: g2, rgb, cls, wat, top, face, sfl, ledge, water: new Float32Array(water), inst: inst.map((i) => ({ n: i.name, x: -i.y, y: i.z, z: -i.x, r: i.rot[2], rot: i.rot, s: i.scale })), stat: { ground: nG / (W * H), open: nUp / Math.max(1, nUp + nDn) } };
-  return CRAG[z] ? rise(z, out) : out;
+  return CRAG[z] ? rise(z, out) : mere(z, out);
 }
 
 export async function pool(file, jobs, data = {}, n = Math.min(10, os.cpus().length - 2)) { // simple worker pool: worker gets {job}, answers {job,res}
