@@ -44,6 +44,9 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.36 to 0.1.40 | 12-28 about 14:50 to 16:30, with pauses | All 548 named with a roof over them: flown to on a phone, a short and a long drag, camera distance recorded | simulated phone, live (the site changed version during the run) | All figures loaded; 10 were drawn closer after the long drag (QA-049) |
 | 0.1.40 | 12-28 about 16:30 | Those 10 and 8 more named again: camera distance after a long drag, pictures | simulated phone, live | QA-049 fixed; QA-050 found |
 | 0.1.39, 0.1.40 | 12-28 about 16:40 | North Ro, Oasis and South Ro: water, 15 deep hollows on foot, named on the sand, beach from above; East Commons tunnel to North Ro walked both ways | computer, local copy | No fault found: water only as the sea along the coast and the pool of the oasis; one gets out of or swims in every hollow tried; the tunnel walks both ways |
+| 0.1.40 to 0.1.42 | 12-28 about 16:40 to 17:10 | All 548 named with a roof over them: the picture on arrival, looked at one by one; the doubtful ones taken again | simulated phone, live (the site changed version during the run) | Three figures not properly shown (QA-051, QA-052, QA-053); two blank pictures did not come again on 0.1.42 |
+| 0.1.42 | 12-28 about 17:20 | QA-050 again: long drag round Bouncer Fug, Brahhm and the other nine from QA-049 and the list above | simulated phone, live | QA-050 fixed |
+| 0.1.42 | 12-28 about 17:21 | West Cabilis to Warsliks Woods over the square before the city wall, both ways | computer (walk tool), local copy; simulated phone with the touch stick | Gets through both ways, never under the ground; QA-054 fixed. One sharp corner by the wall needs steering round |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -104,7 +107,11 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-047 | Phone: the first drag at Neh`Ashiir pulls the camera from 22 to 12 and the figure is no longer in view | 0.1.33, also in 0.1.32 | fixed | 0.1.35 | building session |
 | QA-048 | The rock walls of the passages between zones can be climbed: in 0.1.34 by walking straight into them; in 0.1.36 mostly by jumping (all nine passages), and between Butcherblock and Greater Faydark also by plain walking | 0.1.34 | fixed (the rock walls; some grass banks can still be walked up) | 0.1.37 | building session |
 | QA-049 | Phone: after a long drag round a named the camera has moved in until only a part of the figure is seen (10 of 548, worst Derakor the Vindicator and the orc warlord) | 0.1.36 | fixed | 0.1.40 | building session |
-| QA-050 | Phone: after a long drag the camera moves farther out: Bouncer Fug (31 to 40) is no longer in view at all, Brahhm (35 to 49) is half behind a slope | 0.1.40 | open | | building session |
+| QA-050 | Phone: after a long drag the camera moves farther out: Bouncer Fug (31 to 40) is no longer in view at all, Brahhm (35 to 49) is half behind a slope | 0.1.40 | fixed | 0.1.41 | building session |
+| QA-051 | Phone: flying to Hand of the Maestro (Plane of Hate) shows only dark red: the camera is inside the hand | 0.1.42 | open | | building session |
+| QA-052 | Marl Kastane (Kerra Isle) stands about 5 ft under the ground of a slope; only head and shoulders stick out | 0.1.42 | open | | building session |
+| QA-053 | Omat Vastsea (Timorous Deep) has the head up in the ceiling; only the body is seen | 0.1.42 | open | | building session |
+| QA-054 | West Cabilis to Warsliks Woods: the way ran in a tunnel under the paved square before the city wall instead of over it | 0.1.40 (reported by the building session) | fixed | 0.1.42 | building session |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
