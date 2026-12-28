@@ -1,5 +1,15 @@
 [
 {
+  "v": "0.1.20",
+  "new": [
+   "Qeynos: one walks straight through the archway between North and South Qeynos, both on one level as in the game, and every way between the city and its sewers leads where it should",
+   "The grotto behind the ivy in the wall of North Qeynos: walk through the leaves and dive down the well to the sewers",
+   "186 more named, 519 in their places: the Planes of Growth and Mischief, Velketor's Labyrinth, the Tower of Frozen Shadow, the Wakening Land, Dragon Necropolis, Siren's Grotto, Crystal Caverns, Chardok, Kedge Keep, the Hole, the City of Mist, Droga, Nurga, Dalnir, the Warrens, the Stonebrunt Mountains, the Swamp of No Hope and Trakanon's Teeth",
+   "The orc fort in the Eastern Wastes has whole roofs under its snow",
+   "The land between the zones stays as it is when a zone elsewhere in the world is put right"
+  ]
+ },
+{
   "v": "0.1.19",
   "new": [
    "Faydwer: the ravines from Greater to Lesser Faydark and on to the Steamfont Mountains are the game's own, bend for bend, and Lesser Faydark, Steamfont, Ak'Anon and Castle Mistmoore lie at the height the game gives them",
