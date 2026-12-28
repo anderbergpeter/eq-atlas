@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.51",
+  "at": "2026-12-28T18:25Z",
+  "new": [
+   "Whoever opened the atlas in the minute a new version went out could be left with parts of the old one for an hour, for example without the box over the graphics slider. No longer"
+  ]
+ },
+ {
   "v": "0.1.50",
   "at": "2026-12-28T18:21Z",
   "new": [
