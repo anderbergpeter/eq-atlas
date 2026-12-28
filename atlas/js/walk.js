@@ -83,6 +83,10 @@ export class Walk {
   /** the same for an eye that only looks around, on foot or not: how far under the surface it is, or 0 */
   drowned(p) { if (!this.on) this.gather(p.x, p.z, 3); const y = this.water(p); return y > p.y ? Math.min(y - p.y, 1e3) : 0; }
   /** how high the rock and the road stand at a spot by such a gorge */
+  /** free flight over a town built above the land: never down through a street, never in under one through a rock */
+  keep(p, o) { const Z = this.app.W?.zones; if (this.on || !Z || this.app.mode !== 'world') return; for (const k in HIGH) { const b = HIGH[k], [X, Y] = Z[k].off; if (p.x < X + b[0] || p.z < Y + b[1] || p.x > X + b[2] || p.z > Y + b[3]) continue;
+      const under = (x, z, y) => { this.gather(x, z, 1); return Math.max(this.steep(x, z, y), this.land(x, z, y)); }; let f = under(p.x, p.z, o.y); if (f !== NONE && f < o.y - 14 && under(o.x, o.z, o.y) > f + 10) f = Math.max(f, under(p.x, p.z, o.y + 2.5)); /* a step up, not a pit */
+      if (f === NONE && under(o.x, o.z, o.y) !== NONE) { const { x, z } = p; p.x = o.x; f = under(o.x, z, o.y); if (f === NONE) { p.x = x; p.z = o.z; f = under(x, o.z, o.y); } if (f === NONE) { p.x = o.x; f = under(o.x, o.z, o.y); } } if (f !== NONE) p.y = Math.max(p.y, Math.min(f + 4, Math.max(o.y, f + 1.5))); return; } }
   deck(x, z) { const o = this.app.W?.zones; if (this.on || !o || this.app.mode !== 'world') return NONE; for (const k in HIGH) { const b = HIGH[k], [X, Z] = o[k].off; if (x < X + b[0] || z < Z + b[1] || x > X + b[2] || z > Z + b[3]) continue; if (performance.now() < (this.late || 0)) return NONE; if (!this.gather(x, z, 1)) { this.late = performance.now() + 25; return NONE; } /* the walls are being sorted: not more than a little each frame */ return this.steep(x, z, 1e6); } return NONE; }
   /** something built stands in or over the sea here */
   pier(x, z, g) { this.gather(x, z, 3); return this.over(x, z, g + 3)[0] < 1e5 || this.floor(x, z, 400) > g + 8; }
