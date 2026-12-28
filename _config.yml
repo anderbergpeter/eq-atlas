@@ -1,0 +1,3 @@
+# GitHub Pages: what stays in the repository and is not part of the site
+exclude:
+  - qa

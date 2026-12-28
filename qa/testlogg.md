@@ -1,0 +1,117 @@
+# EQ Atlas test log
+
+Kept by the QA explorer session. Only what has actually been tested is written here.
+
+- **computer**: Chrome without a window (headless) on a Windows laptop, mouse and keyboard simulated. Most walking tests drive the
+  page's own walking code, not a keyboard.
+- **simulated phone**: the same browser with a phone's screen size and touch. **No test has been made on a real phone**, and none
+  in a visible browser window by hand.
+- Times are local, approximate (when the result was written down, or the testing span). "local copy" means the same code served
+  on the test machine, "live" the published site.
+
+## Tests
+
+| Version | Date and time | What was tested | Device | Result |
+|---|---|---|---|---|
+| 0.1.7 | 12-27 about 20:15 | Velious: passages between zones | computer, local copy | QA-001 to QA-009 found |
+| 0.1.8 | 12-27 about 20:50 to 21:55 | QA-001 to QA-006 again; Crushbone | computer, local copy | QA-001 to QA-006 still there; QA-010 found |
+| 0.1.10 | 12-27 about 21:20 | Frame times with the monsters in the world | computer, local copy | Monsters are cheap; the cost is the world drawn every frame |
+| 0.1.11 | 12-27 about 21:25 to 22:20 | Retest of passages; 41 named searched in a wide and a narrow window | computer, local copy | QA-002, 003, 004, 006 fixed; QA-011 to QA-014 found |
+| 0.1.13 | 12-27 about 22:00 to 22:30 | Retest; every ladder | computer, local copy | QA-001, 004, 010 fixed; QA-012 still there; QA-015 found |
+| 0.1.14 | 12-27 about 22:20 to 22:35 | Places in Kael Drakkel one cannot leave | computer, local copy | QA-016 found |
+| 0.1.15 | 12-27 about 22:35 to 12-28 00:10 | Highpass Hold; zone lines, placement, boss colours | computer, local copy | QA-017 to QA-021 found |
+| 0.1.16 | 12-28 about 00:10 to 01:35 | All 246 entrance signs walked; Kael traps again | computer, local copy | QA-022, QA-023 found; some Kael traps left |
+| 0.1.17 | 12-28 about 01:35 | Retest of traps and boss colours | computer, local copy | One can get out of the traps; most colours changed, Lady Vox not |
+| 0.1.18 | 12-28 about 02:50 to 03:50 | Eleven rebuilt passages both ways; level views at the zone lines | computer, local copy | Passages pass; QA-021 fixed; QA-024, QA-025 found; two joins of QA-018 not moved |
+| 0.1.21 | 12-28 about 08:45 to 08:55 | The whole interface on phone sizes | simulated phone, local copy | QA-026 to QA-031 found |
+| 0.1.21 | 12-28 about 09:35 | Karnor's Castle entrance | computer, local copy | QA-032 found |
+| 0.1.21, 0.1.22 | 12-28 about 09:45 | Data over the net, memory, idle behaviour | computer and simulated phone, live | QA-033 found; stutter not measured |
+| 0.1.22 | 12-28 about 10:05 | Highpass ravine, cave cities, low flight, spawn layer | computer, local copy | QA-024 fixed (Oggok, Grobb, Rivervale); QA-034 to QA-036 found |
+| 0.1.24 | 12-28 about 10:05 to 10:45 | Karnor entrance again; camera at a named; 72 zone joins; clicking a named | computer and simulated phone, local copy | QA-032 fixed (32 of 32 walks); QA-037, QA-038 found; no fault in joins or clicking |
+| 0.1.25 | 12-28 about 11:00 to 11:15 | Camera at a named; zone name button, "Also here", views past walls, low flight | computer and simulated phone, local copy | QA-037, QA-038 fixed; QA-039 found; one marginal spot of QA-034 left |
+| 0.1.27 | 12-28 about 11:20 to 11:30 | Camera at a named: tap, drag, double tap, pinch, mouse wheel | computer and simulated phone, live | QA-037 to QA-039 fixed; QA-040, QA-041 found |
+| 0.1.28 | 12-28 about 11:35 | QA-040 and QA-041 again | simulated phone, live | Both fixed |
+| 0.1.30 | 12-28 about 12:46 | Stalls: flights and walking at normal, 4 and 6 times slower processor; phone size at 4 times; frame rate per graphics level; second visit | computer and simulated phone, live | QA-042 found (walking freezes on slow processors); short freezes while new zones load; no slow second visit |
+| 0.1.31 (phone interface), 0.1.32 (giants, named, idle, walking) | 12-28 about 12:55 to 13:37 | Phone interface, button row, jump, tilt, help; all 55 giants and the 25 moved named pictured; 5 of the moved compared with the P99 wiki; standing idle; walking at 4 times slower processor | simulated phone and computer, local copy and live | QA-026, 027, 028, 030, 033, 042 fixed; QA-043, 044, 045 found; the 25 named are visible and the 5 compared match the wiki; search box has auto-correction off (not tried on a real iPhone) |
+| 0.1.32 | 12-28 about 13:37 | Version list under About (scrolls, shows date and time); camera at 5 named; 22 zone entrance walks | simulated phone and computer, local copy | Pass, apart from the two known Overthere and Frontier Mountains walks (QA-023) and one walk the test tool could not finish (Dreadlands to Firiona Vie) |
+| 0.1.32 | 12-28 about 13:40 | Version list under About in three time zones; Emperor Ganak from three sides | computer and simulated phone, live | All 32 versions dated in the reader's own time zone, nothing outside the box; QA-046 found |
+| 0.1.33 | 12-28 about 14:00 | All see-through named that are placed, while the camera moves; cyclopes, hill, forest, fire and sand giants and other solid figures side by side with 0.1.32; camera at 4 named | simulated phone and computer, live | See-through figures whole and even, colours as announced, solid figures unchanged. The blinking seen on a real iPhone cannot be reproduced here, so it is not confirmed fixed. QA-047 found (older) |
+| 0.1.34 | 12-28 about 14:15 to 14:35 | The three new walled passages walked both ways; 20 entrance walks of the six moved zones; Nektulos and Lavastorm compared from above with 0.1.33; narrow phone button row; camera at 5 named | computer and simulated phone, local copy | The passages walk both ways. Entrances of the moved zones pass, apart from two walks that stopped a few units short of the goal (test tool, not confirmed as faults); lava pools, river and the 3 outdoor named unmoved. QA-044 fixed; QA-048 found |
+| 0.1.36 | 12-28 about 14:35 to 14:45 | Walls of the nine walled passages: walked through both ways, walked and jumped into both walls, 245 drops from above onto walls and brims | computer, local copy | All nine can be walked through and nobody was held fast; the walls can still be climbed (QA-048) |
+| 0.1.36 | 12-28 about 14:45 | Camera at 7 named: arrival and one drag; Emperor Ganak | simulated phone, live; Ganak also on a computer | QA-043, 045, 046, 047 fixed. Warden Bruke, in the open, is still drawn in from 77 to 55 at the first drag, so that his head lies behind the top buttons |
+| 0.1.37 | 12-28 about 15:10 to 15:20 | The nine walled passages again: walked both ways, walked and jumped into both walls, 245 drops from above; search for pits one cannot walk out of inside the nine walled areas (computed from the land with the walker's own rule) | computer, local copy | QA-048 fixed for the rock walls; grass banks gentler than about 50 degrees can still be walked up in 3 passages (Innothule to South Ro, Feerrott to Innothule, Lesser Faydark to Steamfont). Nobody held fast, no pit found |
+| 0.1.38 | 12-28 about 15:30 to 16:10 | Entrance walks between North Ro, Oasis, South Ro, Innothule, Feerrott, Grobb, Oggok, Cazic-Thule, Guk and their neighbours (24 directions, with Guk's entrances and Feerrott to Rathe Mountains) | computer, local copy | No fault: where the test tool's own route stopped short, walking the passage floor or the route that worked before went through |
+| 0.1.36 to 0.1.40 | 12-28 about 14:50 to 16:30, with pauses | All 548 named with a roof over them: flown to on a phone, a short and a long drag, camera distance recorded | simulated phone, live (the site changed version during the run) | All figures loaded; 10 were drawn closer after the long drag (QA-049) |
+| 0.1.40 | 12-28 about 16:30 | Those 10 and 8 more named again: camera distance after a long drag, pictures | simulated phone, live | QA-049 fixed; QA-050 found |
+| 0.1.39, 0.1.40 | 12-28 about 16:40 | North Ro, Oasis and South Ro: water, 15 deep hollows on foot, named on the sand, beach from above; East Commons tunnel to North Ro walked both ways | computer, local copy | No fault found: water only as the sea along the coast and the pool of the oasis; one gets out of or swims in every hollow tried; the tunnel walks both ways |
+| 0.1.40 to 0.1.42 | 12-28 about 16:40 to 17:10 | All 548 named with a roof over them: the picture on arrival, looked at one by one; the doubtful ones taken again | simulated phone, live (the site changed version during the run) | Three figures not properly shown (QA-051, QA-052, QA-053); two blank pictures did not come again on 0.1.42 |
+| 0.1.42 | 12-28 about 17:20 | QA-050 again: long drag round Bouncer Fug, Brahhm and the other nine from QA-049 and the list above | simulated phone, live | QA-050 fixed |
+| 0.1.42 | 12-28 about 17:21 | West Cabilis to Warsliks Woods over the square before the city wall, both ways | computer (walk tool), local copy; simulated phone with the touch stick | Gets through both ways, never under the ground; QA-054 fixed. One sharp corner by the wall needs steering round |
+
+Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
+
+## Faults
+
+"Fixed" means this session has tested it again and seen it gone. A fix that is only reported by the building session stays
+"open" here, with a note. "Fixed in" is the version that carries the fix.
+
+| Id | Fault | Found in | Status | Fixed in | Takes it |
+|---|---|---|---|---|---|
+| QA-001 | Kael Drakkel to Wakening Lands: the gate is a closed stone box | 0.1.7 | fixed | 0.1.13 | building session |
+| QA-002 | Ice bridge Iceclad to Eastern Wastes ends over the sea | 0.1.7 | fixed | 0.1.11 | building session |
+| QA-003 | Tower of Frozen Shadow cannot be entered on foot | 0.1.7 | fixed | 0.1.11 | building session |
+| QA-004 | Skyshrine: the pool at the portal is a trap | 0.1.7 | fixed | 0.1.11 | building session |
+| QA-005 | Plane of Growth: the way back hangs 274 units in the air | 0.1.7 | open (last checked in 0.1.8) | | building session |
+| QA-006 | Ledge before Velketor's door is broken | 0.1.7 | fixed | 0.1.11 | building session |
+| QA-007 | Cobalt Scar: a straight seam across the sea | 0.1.7 | open (not checked since) | | building session |
+| QA-008 | Eastern Wastes to Great Divide: a very long passage | 0.1.7 | open (not checked since) | | building session |
+| QA-009 | Kael: dark boxes and open shells on the ground (suspected) | 0.1.7 | open (not checked since) | | building session |
+| QA-010 | Crushbone: the ladders in the stream cannot be climbed | 0.1.8 | fixed | 0.1.13 | building session |
+| QA-011 | Velketor's ledge: the outer edge throws one up the mountain | 0.1.11 | open (not checked since) | | building session |
+| QA-012 | Way to Kedge Keep is dry and open to the world | 0.1.11 | open (last checked in 0.1.13) | | building session |
+| QA-013 | Narrow window: the card covers the lower part of a named | 0.1.11 | open (not retested as a whole; some still reach behind the card in 0.1.25) | | building session |
+| QA-014 | Veeshan's Peak: Silverwing's feet are under the floor | 0.1.11 | open (not checked since) | | Modelbuilder |
+| QA-015 | 17 ladders do not take one up to a floor | 0.1.13 | open (not checked since) | | building session |
+| QA-016 | Kael: places one cannot get out of | 0.1.14 | open, minor (one can get out by jumping since 0.1.17) | | building session |
+| QA-017 | Highpass Hold in the wrong place, meadow instead of gorges | 0.1.15 | fixed | 0.1.18 | building session |
+| QA-018 | Zone joins misplaced | 0.1.15 | cannot be fixed (at their exact places Misty Thicket would lie over Highpass and Rathe Mountains over South Karana, and no zone may lie over another) | | building session |
+| QA-019 | Boss models with wrong colour or pattern | 0.1.15 | open (most changed in 0.1.17; Lady Vox not; not compared with references again) | | Modelbuilder |
+| QA-020 | At zone lines the game's corridor is gone or filled | 0.1.15 | open (partly better in 0.1.18) | | building session |
+| QA-021 | Wakening Land: the way into Skyshrine does not zone | 0.1.15 | fixed | 0.1.18 | building session |
+| QA-022 | Four pockets one walks into | 0.1.16 | open, minor (one can get out since 0.1.17) | | building session |
+| QA-023 | Zone signs high above the ground | 0.1.16 | open (not checked since) | | building session |
+| QA-024 | Cave cities filled by the land | 0.1.18 | fixed (Oggok, Grobb, Rivervale; Surefall Glade and Halas were only suspected and not rechecked) | 0.1.22 | building session |
+| QA-025 | A flat strip of water over the ground, Beholder's Maze to East Karana | 0.1.18 | open (not checked since) | | building session |
+| QA-026 | Phone: text runs out of the item window | 0.1.21 | fixed | 0.1.22 | building session |
+| QA-027 | Phone held sideways gets the desktop layout | 0.1.21 | fixed | 0.1.22 | building session |
+| QA-028 | Phone: the row of buttons is wider than the screen | 0.1.21 | fixed (at 320 px width see QA-044) | 0.1.29 | building session |
+| QA-029 | Phone: text on top of text | 0.1.21 | open (rest: on a 320 px phone the walking hint lies over a zone card; the cross of a scrolled card lies over its text; held sideways the zone name lies over Help) | | building session |
+| QA-030 | Phone: no jump, no tilt, help lists mouse and keys only | 0.1.21 | fixed | 0.1.29 | building session |
+| QA-031 | The named gallery on a phone | 0.1.21 | open (not retested) | | Modelbuilder |
+| (no id) | An iPhone may enlarge the text (suspected) | 0.1.21 | open (reported fixed in 0.1.22, not tested on an iPhone) | | building session |
+| QA-032 | One falls through the floor in Karnor's Castle entrance | 0.1.21 | fixed | 0.1.23 | building session |
+| QA-033 | A window without focus lowers its own graphics and saves it | 0.1.21 | fixed | 0.1.24 | building session |
+| QA-034 | Oggok: a low flight ends under the city | 0.1.22 | open, marginal (1 spot of 589 checks left in 0.1.25) | | building session |
+| QA-035 | Spawn labels hang in the air where the land is below height 0 | 0.1.22 | open (not retested) | | building session |
+| QA-036 | Gorge walls before Highpass Hold, cosmetic | 0.1.22 | open (not retested) | | building session |
+| QA-037 | First touch or click at a named lifts the camera out of the room | 0.1.24 | fixed | 0.1.25 | building session |
+| QA-038 | Two quick taps or clicks at a named send the camera far away | 0.1.24 | fixed | 0.1.25 | building session |
+| QA-039 | Pinching or scrolling out from a named indoors throws the camera to the surface | 0.1.25 | fixed | 0.1.27 | building session |
+| QA-040 | Cekenar: the first tap moves the camera closer | 0.1.27 | fixed | 0.1.28 | building session |
+| QA-041 | Phone: the note on closing the card is never shown | 0.1.27 | fixed | 0.1.28 | building session |
+| QA-042 | Walking freezes again and again on a slow computer or phone | 0.1.30 | fixed | 0.1.31 | building session |
+| QA-043 | Phone: Warden Bruke is hidden behind a ruin wall on arrival (the giant grew, the camera steps back past the wall) | 0.1.32 (not in 0.1.28) | fixed | 0.1.34 | building session |
+| QA-044 | Phone 320 px wide: the More button is half off the screen | 0.1.31 | fixed | 0.1.34 | building session |
+| QA-045 | Phone: the first drag at Cekenar pulls the camera from 168 to 77, so the dragon suddenly fills the screen | 0.1.32 | fixed | 0.1.35 | building session |
+| QA-046 | A red ledge cuts across Emperor Ganak's chest (Trakanon's Teeth), on computer and phone | 0.1.32 | fixed | 0.1.34 | building session |
+| QA-047 | Phone: the first drag at Neh`Ashiir pulls the camera from 22 to 12 and the figure is no longer in view | 0.1.33, also in 0.1.32 | fixed | 0.1.35 | building session |
+| QA-048 | The rock walls of the passages between zones can be climbed: in 0.1.34 by walking straight into them; in 0.1.36 mostly by jumping (all nine passages), and between Butcherblock and Greater Faydark also by plain walking | 0.1.34 | fixed (the rock walls; some grass banks can still be walked up) | 0.1.37 | building session |
+| QA-049 | Phone: after a long drag round a named the camera has moved in until only a part of the figure is seen (10 of 548, worst Derakor the Vindicator and the orc warlord) | 0.1.36 | fixed | 0.1.40 | building session |
+| QA-050 | Phone: after a long drag the camera moves farther out: Bouncer Fug (31 to 40) is no longer in view at all, Brahhm (35 to 49) is half behind a slope | 0.1.40 | fixed | 0.1.41 | building session |
+| QA-051 | Phone: flying to Hand of the Maestro (Plane of Hate) shows only dark red: the camera is inside the hand | 0.1.42 | open | | building session |
+| QA-052 | Marl Kastane (Kerra Isle) stands about 5 ft under the ground of a slope; only head and shoulders stick out | 0.1.42 | open | | building session |
+| QA-053 | Omat Vastsea (Timorous Deep) has the head up in the ceiling; only the body is seen | 0.1.42 | open | | building session |
+| QA-054 | West Cabilis to Warsliks Woods: the way ran in a tunnel under the paved square before the city wall instead of over it | 0.1.40 (reported by the building session) | fixed | 0.1.42 | building session |
+
+Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
+to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.

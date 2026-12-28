@@ -145,6 +145,7 @@ lengths and colours. In `giantkit.mjs` `slope` says how much the shoulders slope
 | `seadragon` | Faydedar, Kelorek`Dar, Lord Koi`Doken |
 | `wurm`, `wyvern`, `drake` | Dagarn the Destroyer, Mraaka and Blizzent; Ikatiar the Venom, Tsiraka and Yvolcarn; Eashen of the Sky (hangs in the air) and Azureake |
 | `avatar`, `stormgiant` | The Avatar of War; King Tormax, Derakor the Vindicator and the storm giants of Kael Drakkel; `gear` sword |
+| `hillgiant`, `sandgiant` | Timbur the Tiny, Gornit and the Nightfall Giant, `gear` beard, cap; Cazel with headcloth and sash |
 | `frostgiant` | the frost giants of Kael Drakkel and the Great Divide; `gear` studs, sword, beard, moustache |
 | `coldain` | the dwarves of the Icewell Keep; `gear` plate, helm, shield, or coat |
 | `kodiak`, `yakman`, `shardwurm` | Icetooth and Grizznot, bears though the wiki calls them walrus men; Yaka Razorhoof; Shardtooth |
