@@ -209,6 +209,10 @@ lengths and colours. In `giantkit.mjs` `slope` says how much the shoulders slope
 | `iksar`, `iksar-flayed`, `skeleton-iksar` | the sentry of Sathir, the ghosts of the City of Mist and, with `gear` plate, High Scale Kirn and Haggle Baron Dalnir; the undead jailer; the iksar skeletons of Karnor's Castle and Kurn's Tower, `gear` sword, mace |
 | `burynai` | Bargynn; `gear` cap |
 | `skeleton`, `person` | the undead knight; the man that shows the size in the gallery |
+| `skunk`, `scarecrow`, `sphinx`, `bunny`, `horse`, `chest`, `shrieker` | the inhabitants of the Plane of Mischief: Guard Roses, Keel, Ferjeneror, Stomples, a white stallion, the mimics, a puckish mushroom |
+| `halfling-lady` | Peachy D`Vicci and the others; with `gear` blouse (blouse, bodice, skirt) or leather and cap (a jerkin and a pointed cap). A shift is always worn under it |
+| `person-coat` | an elf in a long open coat: the two knights in the maze under the castle of Mischief |
+| `erollisi`, `tribunal`, `solusek` | the gods as puppets on the stage of the Plane of Mischief |
 
 Each model holds three levels of detail:
 
