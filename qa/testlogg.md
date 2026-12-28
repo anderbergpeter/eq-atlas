@@ -31,8 +31,9 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.25 | 12-28 about 11:00 to 11:15 | Camera at a named; zone name button, "Also here", views past walls, low flight | computer and simulated phone, local copy | QA-037, QA-038 fixed; QA-039 found; one marginal spot of QA-034 left |
 | 0.1.27 | 12-28 about 11:20 to 11:30 | Camera at a named: tap, drag, double tap, pinch, mouse wheel | computer and simulated phone, live | QA-037 to QA-039 fixed; QA-040, QA-041 found |
 | 0.1.28 | 12-28 about 11:35 | QA-040 and QA-041 again | simulated phone, live | Both fixed |
+| 0.1.30 | 12-28 about 12:46 | Stalls: flights and walking at normal, 4 and 6 times slower processor; phone size at 4 times; frame rate per graphics level; second visit | computer and simulated phone, live | QA-042 found (walking freezes on slow processors); short freezes while new zones load; no slow second visit |
 
-Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26, 0.1.29, 0.1.30.
+Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26, 0.1.29. 0.1.30 was measured for speed only.
 
 ## Faults
 
@@ -83,6 +84,7 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26, 0.1.2
 | QA-039 | Pinching or scrolling out from a named indoors throws the camera to the surface | 0.1.25 | fixed | 0.1.27 | building session |
 | QA-040 | Cekenar: the first tap moves the camera closer | 0.1.27 | fixed | 0.1.28 | building session |
 | QA-041 | Phone: the note on closing the card is never shown | 0.1.27 | fixed | 0.1.28 | building session |
+| QA-042 | Walking freezes again and again on a slow computer or phone | 0.1.30 | open | | building session |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; this has not been tested.
