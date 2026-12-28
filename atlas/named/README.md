@@ -157,6 +157,10 @@ lengths and colours.
 | `efreeti`, `djinn` | Noble Dojorn, the Overseer of Air, The Hand of Veeshan and Lord Doljonijiarnimorinar; the Sister of the Spire |
 | `imp`, `gorgon`, `pegasus`, `spiroc`, `bixie`, `faydrake` | the masters of the islands in the Plane of Sky |
 | `dracolich` | a dracoliche |
+| `sarnak-warrior` | the captains, foremen and masters of Chardok, The Kly, and The Bridge Keeper in stone; `gear` blade |
+| `mermaid`, `shark` | the kelpmaidens and the sharks of Kedge Keep |
+| `erudite` | the erudites and their ghosts in the Hole, Jelquar the Soulslayer; `gear` hood, skirt, sword, hair |
+| `panda`, `sabertooth`, `snake` | Giang Yin, Snowbeast and Slyder the Ancient of the Stonebrunt Mountains |
 | `sarnak`, `dartain` | the royal house of Chardok; Dartain the Lost |
 | `dwarf`, `gnome`, `ghoul`, `zombie`, `hand`, `beetle` | the named of the Estate of Unrest |
 | `froglok` | the frogloks of Guk; `gear` mail, leather, sword, scimitar, spear |
@@ -165,19 +169,20 @@ lengths and colours.
 | `orc` | the orcs of Clan Crushbone |
 | `gnoll` | the gnolls of Blackburrow and Splitpaw; `gear` scarf, plates |
 | `lizardman` | the Tae Ew of Cazic-Thule; `gear` sword |
-| `ogre` | the ogres of Najena; `gear` spear |
+| `ogre` | the ogres of Najena and Trunt of Nurga; `gear` spear, plate |
 | `ooze`, `devourer` | the living fluids and the toothed worms of the Howling Stones |
 | `gnome-tinker` | a gnome in working clothes |
 | `person-vampire`, `person-vampiress` | the vampires of Castle Mistmoore; `gear` coat or shirt, elf, fangs, sword |
-| `person-knight`, `person-mage`, `person-lady` | people and elves in plate, in a buttoned robe, and in a gown, a red dress or mail; `gear` elf (pointed ears), sword, tabard, gown, sleeves, red, mail, dagger |
+| `person-knight`, `person-mage`, `person-lady` | people and elves in plate, in a buttoned robe, and in a gown, a red dress or mail; `gear` elf (pointed ears), sword, tabard, gown, sleeves, hood, red, mail, dagger |
 | `goblin` | the goblins of Solusek's Eye; `gear` sword |
+| `goblin-kunark` | the goblins of Droga and Nurga; `gear` shell (plates of ridged horn) or paint (a painted mask and cuffs) |
 | `firegiant` | King Tranix and his court in Nagafen's Lair; `gear` skirt, sword |
 | `kobold`, `spider-banded` | the kobolds and the spiders of Nagafen's Lair |
 | `myconid`, `cube`, `beetle-pox` | the myconid spore king, the crypt caretaker and the scarabs of Old Sebilis |
 | `clockwork` | CWG Model EXG |
 | `chokidai` | Hangnail of Karnor's Castle |
 | `drolvarg` | the warlord and the captain of Karnor's Castle |
-| `iksar`, `iksar-flayed`, `skeleton-iksar` | the sentry of Sathir; the undead jailer; the iksar skeletons of Karnor's Castle and Kurn's Tower, `gear` sword, mace |
+| `iksar`, `iksar-flayed`, `skeleton-iksar` | the sentry of Sathir, the ghosts of the City of Mist and, with `gear` plate, High Scale Kirn and Haggle Baron Dalnir; the undead jailer; the iksar skeletons of Karnor's Castle and Kurn's Tower, `gear` sword, mace |
 | `burynai` | Bargynn; `gear` cap |
 | `skeleton`, `person` | the undead knight; the man that shows the size in the gallery |
 
