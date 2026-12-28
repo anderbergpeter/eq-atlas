@@ -73,5 +73,5 @@ body { touch-action: none; overscroll-behavior: none; } #labels, #labels * { tou
 /* a phone held sideways, and a card open while on foot */
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 @media (max-height: 480px) { #help, #say { max-height: calc(100dvh - 140px); overflow: auto; } }
-@media (max-width: 820px), (max-height: 480px) { body:has(#panel:not([hidden])) #note { display: none; } }
+@media (max-width: 820px), (max-height: 480px) { body:has(#panel:not([hidden])) #note { top: 110px; bottom: auto; } /* clear of the card */ body:has(#panel:not([hidden])):has(#storeys:not([hidden])) #note { display: none; } }
 #panel .few { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; cursor: pointer; }

@@ -1,5 +1,11 @@
 [
  {
+  "v": "0.1.28",
+  "new": [
+   "Touching Cekenar no longer pulls the camera up to it, and the note about closing the card shows on phones too"
+  ]
+ },
+ {
   "v": "0.1.27",
   "new": [
    "Zooming out from a monster inside a room or a cave stays in the room instead of throwing you up over the land. Close its card to go on to the map"
