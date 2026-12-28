@@ -180,4 +180,4 @@ idle.griffin = (B, t, seed) => { idle.panther(B, t, seed); const a = glance(t, 2
 /** a centaur: the man of a giant, the horse of a pegasus */
 idle.centaur = (B, t, seed) => { idle.giant(B, t, seed); const br = S(t * 1.1), paw = now(t, 10, 2.6, seed); B.s('barrel', .012 * br, .010 * br, 0); for (let i = 1; i <= 3; i++) B.r('tail' + i, .03 * S(t * .9 - i * .6), .10 * S(t * 1.1 - i * .7), .10 * S(t * 1.1 - i * .7)); B.r('fupL', -.30 * paw, 0, 0).r('floL', .75 * paw * (.7 + .3 * S(t * 5))).r('fftL', .4 * paw); };
 idle.barbarian = idle.person; idle.bear = idle.panda;
-idle.yeti = idle.holgresh || idle.giant;
+idle.bigfoot = idle.yeti = idle.holgresh || idle.giant;
