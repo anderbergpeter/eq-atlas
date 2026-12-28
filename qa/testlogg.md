@@ -63,6 +63,12 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.55 | 12-28 about 20:20 | 53 outdoor entrances on the graphics step Lowest, 24 of them beside Very low | computer (headless), local copy | No opening covered by the coarser land. Without shadows the walls in narrow passages stand in full sun |
 | 0.1.55 | 12-28 about 20:55 | The search for what monsters drop: three words on a wide and a narrow window, and 80 of the spots in open zones | computer and simulated phone, local copy | The lists fit. Nine doubtful spots looked at: marks on roofs over indoor rooms, on a dock or in water. No fault |
 | 0.1.56 | 12-28 about 20:45 | Short walks from where named stand in Kael, Mistmoore and Lower Guk, eight ways each, before and after the update | computer (walk tool), local copy | Same as on 0.1.55; the small differences are as large between two runs of one version. The lighter drawing of Kael was not measured |
+| 0.1.57 | 12-28 about 20:40 | Huts in Rivervale, Qeynos Hills and Misty Thicket, four each, and the hut of Marl Kastane | computer (headless), local copy | No tufts under the roofs looked at and no bare patches in open grass; in the hut of Marl Kastane tufts remain along the walls (QA-064) |
+| 0.1.57 | 12-28 about 20:50 | The sharp picture with a named out of sight behind a wall, and small nudges of the view | computer (headless), local copy | Stays soft where the named cannot be seen (QA-063 fixed); nudges no longer switch it |
+| 0.1.57 | 12-28 about 20:40 | The preview of a shared link | computer, live (page tags and the picture file) | New address and a picture of Trakanon (QA-065 fixed) |
+| 0.1.58 | 12-28 about 21:00 | Weapons in the hand: one named for each of 29 kinds of figure and weapon, two views each | computer (headless), local copy | No weapon goes through a body, floor or wall |
+| 0.1.58 | 12-28 about 21:10 | Kerafyrm from all round, near and further off | computer (headless), local copy | Whole and inside its room, no fault seen |
+| 0.1.59 | 12-28 about 21:20 | The front page with a view in the link, and the note about counting visits | computer, live (the page as fetched, not opened in a browser) | The view is passed on to the atlas and the note is there. That visits are counted was not tested |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -136,10 +142,10 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-060 | Erudin to the Erudin palace: the portal only takes one from some sides (2 of 7 tried); from the others one walks under it | 0.1.43 | fixed | 0.1.54 | building session |
 | QA-061 | Plane of Fear: the hill round the portal can be climbed, so the tunnel can be passed by, and the walking tool goes over the top instead of through | 0.1.43 | open (minor) | | building session |
 | QA-062 | Lake Rathetear, the tower of Lord Bergurgle: through the window one sees the sky and the lake from below, where there should be water or rock | 0.1.46 (reported by the building session) | open | | building session |
-| QA-063 | The sharp picture comes on for one of the named that stands behind a wall and cannot be seen (tried: Derakor, King Tormax, Lady Vox) | 0.1.54 | open (minor) | | building session |
-| QA-064 | Kerra Isle, the hut of Marl Kastane: grass grows up through the floor | 0.1.55 | open (minor) | | building session |
-| QA-065 | A shared link gets a preview that names the old address, and it has no preview picture | 0.1.55 | open (minor) | | building session |
-| QA-066 | Dreadlands, the snow hill behind Gorenaire: a thin straight dark line runs across it (seen on Very high) | 0.1.55 | open (minor) | | building session |
+| QA-063 | The sharp picture comes on for one of the named that stands behind a wall and cannot be seen (tried: Derakor, King Tormax, Lady Vox) | 0.1.54 | fixed | 0.1.57 | building session |
+| QA-064 | Kerra Isle, the hut of Marl Kastane: grass grows up inside it; since 0.1.57 the floor is clear but tufts remain along the walls | 0.1.55 | open (minor) | | building session |
+| QA-065 | A shared link gets a preview that names the old address, and it has no preview picture | 0.1.55 | fixed | 0.1.57 | building session |
+| QA-066 | Dreadlands, the snow hill behind Gorenaire: a thin straight dark line runs across it, from about loc 846, 3786 to 899, 3736 (seen on Very high) | 0.1.55 | open (minor) | | building session |
 | QA-067 | Skyfire Mountains near Talendor: flat black strips lie on the ground (seen on Very high) | 0.1.55 | open (minor) | | building session |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
