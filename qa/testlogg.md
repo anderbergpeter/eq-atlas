@@ -32,8 +32,11 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.27 | 12-28 about 11:20 to 11:30 | Camera at a named: tap, drag, double tap, pinch, mouse wheel | computer and simulated phone, live | QA-037 to QA-039 fixed; QA-040, QA-041 found |
 | 0.1.28 | 12-28 about 11:35 | QA-040 and QA-041 again | simulated phone, live | Both fixed |
 | 0.1.30 | 12-28 about 12:46 | Stalls: flights and walking at normal, 4 and 6 times slower processor; phone size at 4 times; frame rate per graphics level; second visit | computer and simulated phone, live | QA-042 found (walking freezes on slow processors); short freezes while new zones load; no slow second visit |
+| 0.1.31 (phone interface), 0.1.32 (giants, named, idle, walking) | 12-28 about 12:55 to 13:37 | Phone interface, button row, jump, tilt, help; all 55 giants and the 25 moved named pictured; 5 of the moved compared with the P99 wiki; standing idle; walking at 4 times slower processor | simulated phone and computer, local copy and live | QA-026, 027, 028, 030, 033, 042 fixed; QA-043, 044, 045 found; the 25 named are visible and the 5 compared match the wiki; search box has auto-correction off (not tried on a real iPhone) |
+| 0.1.32 | 12-28 about 13:37 | Version list under About (scrolls, shows date and time); camera at 5 named; 22 zone entrance walks | simulated phone and computer, local copy | Pass, apart from the two known Overthere and Frontier Mountains walks (QA-023) and one walk the test tool could not finish (Dreadlands to Firiona Vie) |
+| 0.1.32 | 12-28 about 13:40 | Version list under About in three time zones; Emperor Ganak from three sides | computer and simulated phone, live | All 32 versions dated in the reader's own time zone, nothing outside the box; QA-046 found |
 
-Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26, 0.1.29. 0.1.30 was measured for speed only.
+Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
 ## Faults
 
@@ -59,7 +62,7 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26, 0.1.2
 | QA-015 | 17 ladders do not take one up to a floor | 0.1.13 | open (not checked since) | | building session |
 | QA-016 | Kael: places one cannot get out of | 0.1.14 | open, minor (one can get out by jumping since 0.1.17) | | building session |
 | QA-017 | Highpass Hold in the wrong place, meadow instead of gorges | 0.1.15 | fixed | 0.1.18 | building session |
-| QA-018 | Zone joins misplaced | 0.1.15 | open (two joins not moved in 0.1.18: Lake Rathetear to Rathe Mountains, Misty Thicket to Rivervale) | | building session |
+| QA-018 | Zone joins misplaced | 0.1.15 | cannot be fixed (at their exact places Misty Thicket would lie over Highpass and Rathe Mountains over South Karana, and no zone may lie over another) | | building session |
 | QA-019 | Boss models with wrong colour or pattern | 0.1.15 | open (most changed in 0.1.17; Lady Vox not; not compared with references again) | | Modelbuilder |
 | QA-020 | At zone lines the game's corridor is gone or filled | 0.1.15 | open (partly better in 0.1.18) | | building session |
 | QA-021 | Wakening Land: the way into Skyshrine does not zone | 0.1.15 | fixed | 0.1.18 | building session |
@@ -67,15 +70,15 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26, 0.1.2
 | QA-023 | Zone signs high above the ground | 0.1.16 | open (not checked since) | | building session |
 | QA-024 | Cave cities filled by the land | 0.1.18 | fixed (Oggok, Grobb, Rivervale; Surefall Glade and Halas were only suspected and not rechecked) | 0.1.22 | building session |
 | QA-025 | A flat strip of water over the ground, Beholder's Maze to East Karana | 0.1.18 | open (not checked since) | | building session |
-| QA-026 | Phone: text runs out of the item window | 0.1.21 | open (reported fixed in 0.1.22, not retested) | | building session |
-| QA-027 | Phone held sideways gets the desktop layout | 0.1.21 | open (reported fixed in 0.1.22, not retested) | | building session |
-| QA-028 | Phone: the row of buttons is wider than the screen | 0.1.21 | open (still seen cut off in 0.1.28) | | building session |
-| QA-029 | Phone: text on top of text | 0.1.21 | open (reported partly fixed in 0.1.22, not retested) | | building session |
-| QA-030 | Phone: no jump, no tilt, help lists mouse and keys only | 0.1.21 | open (not retested) | | building session |
+| QA-026 | Phone: text runs out of the item window | 0.1.21 | fixed | 0.1.22 | building session |
+| QA-027 | Phone held sideways gets the desktop layout | 0.1.21 | fixed | 0.1.22 | building session |
+| QA-028 | Phone: the row of buttons is wider than the screen | 0.1.21 | fixed (at 320 px width see QA-044) | 0.1.29 | building session |
+| QA-029 | Phone: text on top of text | 0.1.21 | open (rest: on a 320 px phone the walking hint lies over a zone card; the cross of a scrolled card lies over its text; held sideways the zone name lies over Help) | | building session |
+| QA-030 | Phone: no jump, no tilt, help lists mouse and keys only | 0.1.21 | fixed | 0.1.29 | building session |
 | QA-031 | The named gallery on a phone | 0.1.21 | open (not retested) | | Modelbuilder |
 | (no id) | An iPhone may enlarge the text (suspected) | 0.1.21 | open (reported fixed in 0.1.22, not tested on an iPhone) | | building session |
 | QA-032 | One falls through the floor in Karnor's Castle entrance | 0.1.21 | fixed | 0.1.23 | building session |
-| QA-033 | A window without focus lowers its own graphics and saves it | 0.1.21 | open (reported fixed in 0.1.24, not retested) | | building session |
+| QA-033 | A window without focus lowers its own graphics and saves it | 0.1.21 | fixed | 0.1.24 | building session |
 | QA-034 | Oggok: a low flight ends under the city | 0.1.22 | open, marginal (1 spot of 589 checks left in 0.1.25) | | building session |
 | QA-035 | Spawn labels hang in the air where the land is below height 0 | 0.1.22 | open (not retested) | | building session |
 | QA-036 | Gorge walls before Highpass Hold, cosmetic | 0.1.22 | open (not retested) | | building session |
@@ -84,7 +87,11 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26, 0.1.2
 | QA-039 | Pinching or scrolling out from a named indoors throws the camera to the surface | 0.1.25 | fixed | 0.1.27 | building session |
 | QA-040 | Cekenar: the first tap moves the camera closer | 0.1.27 | fixed | 0.1.28 | building session |
 | QA-041 | Phone: the note on closing the card is never shown | 0.1.27 | fixed | 0.1.28 | building session |
-| QA-042 | Walking freezes again and again on a slow computer or phone | 0.1.30 | open | | building session |
+| QA-042 | Walking freezes again and again on a slow computer or phone | 0.1.30 | fixed | 0.1.31 | building session |
+| QA-043 | Phone: Warden Bruke is hidden behind a ruin wall on arrival (the giant grew, the camera steps back past the wall) | 0.1.32 (not in 0.1.28) | open | | building session |
+| QA-044 | Phone 320 px wide: the More button is half off the screen | 0.1.31 | open | | building session |
+| QA-045 | Phone: the first drag at Cekenar pulls the camera from 168 to 77, so the dragon suddenly fills the screen | 0.1.32 | open | | building session |
+| QA-046 | A red ledge cuts across Emperor Ganak's chest (Trakanon's Teeth), on computer and phone | 0.1.32 | open | | building session |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; this has not been tested.
