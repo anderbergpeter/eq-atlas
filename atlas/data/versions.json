@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.52",
+  "at": "2026-12-28T18:28Z",
+  "new": [
+   "The search knows 2,606 items now, instead of 545: the loot of 792 of the named",
+   "The cards of nearly all the named tell hit points, abilities, how soon they return and what they drop",
+   "97 new pictures of items, and 66 links to the wiki that led nowhere are mended"
+  ]
+ },
+ {
   "v": "0.1.51",
   "at": "2026-12-28T18:25Z",
   "new": [
@@ -18,7 +27,7 @@
   "v": "0.1.49",
   "at": "2026-12-28T18:18Z",
   "new": [
-   "Search for loot: type the name of an item, for example Boots of the Vindicator, and fly to the one who drops it. It covers 545 items from 90 of the named so far, more are on their way",
+   "Search for loot: type the name of an item, for example Boots of the Vindicator, and fly to the one who drops it. It covers 545 items from 65 of the named so far, more are on their way",
    "The arrow keys scroll the list of the search along"
   ]
  },
