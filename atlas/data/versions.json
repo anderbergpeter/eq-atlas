@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.68",
+  "at": "2026-12-28T23:35Z",
+  "new": [
+   "Phones: the page itself needs half the memory it did in 0.1.64. Ground that lies behind one's back is kept coarse until one turns round"
+  ]
+ },
+ {
   "v": "0.1.67",
   "at": "2026-12-28T23:21Z",
   "new": [
