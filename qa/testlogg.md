@@ -41,6 +41,9 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.36 | 12-28 about 14:45 | Camera at 7 named: arrival and one drag; Emperor Ganak | simulated phone, live; Ganak also on a computer | QA-043, 045, 046, 047 fixed. Warden Bruke, in the open, is still drawn in from 77 to 55 at the first drag, so that his head lies behind the top buttons |
 | 0.1.37 | 12-28 about 15:10 to 15:20 | The nine walled passages again: walked both ways, walked and jumped into both walls, 245 drops from above; search for pits one cannot walk out of inside the nine walled areas (computed from the land with the walker's own rule) | computer, local copy | QA-048 fixed for the rock walls; grass banks gentler than about 50 degrees can still be walked up in 3 passages (Innothule to South Ro, Feerrott to Innothule, Lesser Faydark to Steamfont). Nobody held fast, no pit found |
 | 0.1.38 | 12-28 about 15:30 to 16:10 | Entrance walks between North Ro, Oasis, South Ro, Innothule, Feerrott, Grobb, Oggok, Cazic-Thule, Guk and their neighbours (24 directions, with Guk's entrances and Feerrott to Rathe Mountains) | computer, local copy | No fault: where the test tool's own route stopped short, walking the passage floor or the route that worked before went through |
+| 0.1.36 to 0.1.40 | 12-28 about 14:50 to 16:30, with pauses | All 548 named with a roof over them: flown to on a phone, a short and a long drag, camera distance recorded | simulated phone, live (the site changed version during the run) | All figures loaded; 10 were drawn closer after the long drag (QA-049) |
+| 0.1.40 | 12-28 about 16:30 | Those 10 and 8 more named again: camera distance after a long drag, pictures | simulated phone, live | QA-049 fixed; QA-050 found |
+| 0.1.39, 0.1.40 | 12-28 about 16:40 | North Ro, Oasis and South Ro: water, 15 deep hollows on foot, named on the sand, beach from above; East Commons tunnel to North Ro walked both ways | computer, local copy | No fault found: water only as the sea along the coast and the pool of the oasis; one gets out of or swims in every hollow tried; the tunnel walks both ways |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -100,6 +103,8 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-046 | A red ledge cuts across Emperor Ganak's chest (Trakanon's Teeth), on computer and phone | 0.1.32 | fixed | 0.1.34 | building session |
 | QA-047 | Phone: the first drag at Neh`Ashiir pulls the camera from 22 to 12 and the figure is no longer in view | 0.1.33, also in 0.1.32 | fixed | 0.1.35 | building session |
 | QA-048 | The rock walls of the passages between zones can be climbed: in 0.1.34 by walking straight into them; in 0.1.36 mostly by jumping (all nine passages), and between Butcherblock and Greater Faydark also by plain walking | 0.1.34 | fixed (the rock walls; some grass banks can still be walked up) | 0.1.37 | building session |
+| QA-049 | Phone: after a long drag round a named the camera has moved in until only a part of the figure is seen (10 of 548, worst Derakor the Vindicator and the orc warlord) | 0.1.36 | fixed | 0.1.40 | building session |
+| QA-050 | Phone: after a long drag the camera moves farther out: Bouncer Fug (31 to 40) is no longer in view at all, Brahhm (35 to 49) is half behind a slope | 0.1.40 | open | | building session |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
