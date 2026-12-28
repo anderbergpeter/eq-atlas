@@ -1,5 +1,6 @@
 // Parts that several bodies share: faces, hands, feet and the bones of a skeleton.
 import { add, sub, mul, norm, cross, lerp, rotX, rotY, rotZ, ball, egg, box, limb, tube, ring, half, both, frame, smooth, clamp, fbm, noise } from '../sculpt.mjs';
+import { hands } from './gripkit.mjs';
 
 /** places a head: local units where the head is 1 high from chin to crown, looking along z */
 export const headAt = (c, s, tilt = 0, turn = 0, roll = 0) => { const R = (p) => rotY(rotX(rotZ(p, roll), tilt), turn); const T = (p) => add(c, mul(R(p), s)); T.s = s; T.R = R; T.F = (x = [1, 0, 0], y = [0, 1, 0]) => frame(R(y), R(x)); T.egg = (p, r, y) => egg(T(p), mul(r, s), T.F([1, 0, 0], y)); T.ball = (p, r) => ball(T(p), r * s); T.limb = (a, b, ra, rb = ra, flat) => limb(T(a), T(b), ra * s, rb * s, flat && [R(flat[0]), flat[1]]); T.tube = (p, r, o = {}) => tube(p.map(T), typeof r === 'function' ? (t) => r(t) * s : Array.isArray(r) ? r.map((v) => v * s) : r * s, { ...o, flat: o.flat && [R(o.flat[0]), o.flat[1]] }); return T; };
@@ -84,7 +85,7 @@ export function bones(Q, o = {}) {
     // arm
     const A = Q.arms, sh = X(.63, 4.75, -.05), el = X(.80, 3.70, -.10), wr = f.wrist ? f.wrist(q) : X(.86, 2.84, .14); A.add(ball(sh, .073 + g), 'uarm' + z, 0).add(tube([add(sh, [q * .03, .0, 0]), lerp(sh, el, .5), el], [.06 + g, .042 + g, .04 + g, .05 + g], { n: 6 }), 'uarm' + z, .04).add(L(add(el, [q * .06, .01, 0]), add(el, [q * -.07, .01, 0]), .045, .045), 'uarm' + z, .03);
     const ax = norm(sub(wr, el)), sd = [q, 0, .15]; A.add(tube([add(el, [q * .045, -.07, .02]), add(lerp(el, wr, .5), mul(sd, .07)), add(wr, mul(sd, .035))], [.036 + g, .027 + g, .032 + g, .046 + g], { n: 6 }), 'farm' + z, K).add(tube([add(el, [q * -.03, .05, -.06]), add(lerp(el, wr, .5), mul(sd, -.035)), add(wr, mul(sd, -.05))], [.05 + g, .036 + g, .024 + g, .026 + g], { n: 6 }), 'farm' + z, K);
-    if (f.hands) f.tips = hand(A, add(wr, mul(ax, .05)), ax, [q * -.35, .1, 1], [-q, -.05, -.3], .64, { bony: 1, curl: f.curl, bone: 'hand' + z, fing: 'fing' + z }); }
+    if (f.hands) hands(f.B || {}, A, null, q, .64, f.hold, { r: 1, bony: true, w: wr, e: el }, (P) => { f.tips = hand(P, add(wr, mul(ax, .05)), ax, [q * -.35, .1, 1], [-q, -.05, -.3], .64, { bony: 1, curl: f.curl, bone: 'hand' + z, fing: 'fing' + z }); }); }
   Q.legs.add(L([0, 3.33, -.17], [0, 2.95, -.27], .125, .05, [[0, .3, 1], .5]), 'root', .05).add(L([0, 2.93, -.26], [0, 2.82, -.20], .03, .015), 'root', .03).add(ball([0, 2.94, .17], .04 + g), 'root', .02);
   return f;
 }

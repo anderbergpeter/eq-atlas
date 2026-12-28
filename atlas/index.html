@@ -15,7 +15,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The dragon Trakanon in Old Sebilis, as EQ Atlas shows him">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="./css/atlas.css?v=970c80b047">
+<link rel="stylesheet" href="./css/atlas.css?v=6fbad8073c">
 </head>
 <body>
 <div id="view"></div>
@@ -49,7 +49,7 @@
   <button id="b-more" aria-expanded="false" title="Time of day, trees, graphics, help and more">More</button>
 </footer>
 
-<details id="about"><summary>About · <span id="ver">v0.1.57</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p></div></details>
+<details id="about"><summary>About · <span id="ver">v0.1.58</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p></div></details>
 
 <div id="stick" aria-hidden="true"><i></i></div>
 <button id="jump" title="Jump. In water: rise">Jump</button>
@@ -95,8 +95,8 @@
 <div id="intro"><h1>EQ Atlas</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
-<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=970c80b047","./js/gfx.js":"./js/gfx.js?v=970c80b047","./js/hollow.js":"./js/hollow.js?v=970c80b047","./js/labels.js":"./js/labels.js?v=970c80b047","./js/lines.js":"./js/lines.js?v=970c80b047","./js/mobs.js":"./js/mobs.js?v=970c80b047","./js/plants.js":"./js/plants.js?v=970c80b047","./js/sky.js":"./js/sky.js?v=970c80b047","./js/structs.js":"./js/structs.js?v=970c80b047","./js/terrain.js":"./js/terrain.js?v=970c80b047","./js/ui.js":"./js/ui.js?v=970c80b047","./js/ultra.js":"./js/ultra.js?v=970c80b047","./js/walk.js":"./js/walk.js?v=970c80b047","./named/figures.js":"./named/figures.js?v=970c80b047","./named/idle.js":"./named/idle.js?v=970c80b047","./named/facts.js":"./named/facts.js?v=970c80b047"}}</script>
-<script>window.V = {"js":"970c80b047","data":"46d39e6118","tex":"5bbd169e2a","version":"0.1.57"};</script>
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=6fbad8073c","./js/gfx.js":"./js/gfx.js?v=6fbad8073c","./js/hollow.js":"./js/hollow.js?v=6fbad8073c","./js/labels.js":"./js/labels.js?v=6fbad8073c","./js/lines.js":"./js/lines.js?v=6fbad8073c","./js/mobs.js":"./js/mobs.js?v=6fbad8073c","./js/plants.js":"./js/plants.js?v=6fbad8073c","./js/sky.js":"./js/sky.js?v=6fbad8073c","./js/structs.js":"./js/structs.js?v=6fbad8073c","./js/terrain.js":"./js/terrain.js?v=6fbad8073c","./js/ui.js":"./js/ui.js?v=6fbad8073c","./js/ultra.js":"./js/ultra.js?v=6fbad8073c","./js/walk.js":"./js/walk.js?v=6fbad8073c","./named/figures.js":"./named/figures.js?v=6fbad8073c","./named/idle.js":"./named/idle.js?v=6fbad8073c","./named/facts.js":"./named/facts.js?v=6fbad8073c"}}</script>
+<script>window.V = {"js":"6fbad8073c","data":"1ab310ec23","tex":"5bbd169e2a","version":"0.1.58"};</script>
 <!-- /stamp -->
 <script>
   // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
@@ -104,6 +104,6 @@
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js?v=970c80b047" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=6fbad8073c" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 </body>
 </html>
