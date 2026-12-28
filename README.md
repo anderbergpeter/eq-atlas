@@ -3,7 +3,7 @@
 The whole world of EverQuest, as it is on Project 1999, as one 3D map in the browser. Zoom from space down to the
 grass, walk through the cities, go down into the dungeons floor by floor and step through the portals to the planes.
 
-**[Open EQ Atlas](https://anderbergpeter.github.io/eq-atlas/)**
+**[Open EQ Atlas](https://eq-atlas.abacs.workers.dev/)**
 
 It runs in the browser with nothing to install. A computer with a graphics card gives the best picture. Phones work too.
 
@@ -39,7 +39,7 @@ How the world is measured and built is described in [`atlas/README.md`](atlas/RE
 ## Also in this repo
 
 [`greater-faydark/`](greater-faydark/) is the small game it all started with, where you explore Kelethin as a wood elf
-bard. [Play it here](https://anderbergpeter.github.io/eq-atlas/greater-faydark/).
+bard. [Play it here](https://eq-atlas.abacs.workers.dev/greater-faydark/).
 
 ## About
 
