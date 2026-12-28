@@ -13,6 +13,8 @@ export class Hollow {
   // the same, but not closer to a wall than a foot or so
   room(x, y, z) { const r = this.cell(x, y, z); return r && [[1.3, 0], [-1.3, 0], [0, 1.3], [0, -1.3]].every(([a, b]) => this.cell(x + a, y, z + b)) ? r : null; }
   /** under water, in a pond with a way through: how far below its surface, or 0 */
+  /** at the sill of a drowned passage, where the lake outside goes on into it */
+  drowns(x, z) { return this.l.some((g) => g.only && g.wet.some(([a, b, c, d]) => x > a - 4 && x < c + 4 && z > b - 4 && z < d + 4)); }
   wet(p) { for (const g of this.l) for (const [a, b, c, d, y] of g.wet) if (p.x > a && p.x < c && p.z > b && p.z <= d && p.y < y && (g.only ? this.about(p.x, p.y, p.z) : this.ground(p.x, p.z) < y || this.cell(p.x, p.y, p.z))) return y - p.y; return 0; }
   /** below the ground, among walls, and too far in to see out */
   deep(p) { return p.y < this.ground(p.x, p.z) - 1 && !!this.cell(p.x, p.y, p.z) && !this.l.some(({ mouths: m }) => m.some(([x, z, r]) => Math.hypot(p.x - x, p.z - z) < r)) && !this.sight(p); }

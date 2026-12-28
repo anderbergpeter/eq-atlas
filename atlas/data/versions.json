@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.63",
+  "at": "2026-12-28T21:31Z",
+  "new": [
+   "The water no longer blinks away for a moment in the gate of Kedge Keep"
+  ]
+ },
+ {
   "v": "0.1.62",
   "at": "2026-12-28T21:21Z",
   "new": [
