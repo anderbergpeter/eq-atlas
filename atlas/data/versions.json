@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.35",
+  "at": "2026-12-28T13:15Z",
+  "new": [
+   "Turning round one of the named, the camera keeps its distance instead of rushing in at the first touch; under a roof, a wall or a pillar that comes in between is cut away so that the figure stays in sight"
+  ]
+ },
+ {
   "v": "0.1.34",
   "at": "2026-12-28T13:08Z",
   "new": [
