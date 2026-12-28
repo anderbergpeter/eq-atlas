@@ -63,7 +63,7 @@ wiki we take facts only, each with a link.
 - `stains`: patches of a second colour, `{ "wing": ["#160f08", 0.6] }`, from 0 to 1. A third value on a `wing`: `"stripes"` for tiger stripes, `"edge"` to fade into the colour towards the edge.
   On a dragon's `scale` it colours the neck, on `lava` the cracks in the crust
 - `grain`: how fine the surface of a part is, `{ "skin": 0.75 }`. A higher number is finer
-- `kinds`: another stuff for a part, `{ "eye": "wet" }`. The stuffs are listed as `KIND` in `figures.js`
+- `kinds`: another stuff for a part, `{ "eye": "wet" }`. The stuffs are listed as `KIND` in `figures.js`; `jelly` is clear, and shows what is inside it
 - `gear`: loose parts to show, for example `["sword"]`. The `greatdragon` body has a choice of heads: `ringed` (the usual),
   `wide` (Lord Yelinak), `crown` (the red ones), `antler` (Lord Vyemm) and `hook` (Zlandicar). `dragon-green` has a `crest` of
   hair, `dragon-metal` a `beard` for the black ones. `sarnak` and `efreeti` have horns, clothes and weapons to choose from,
@@ -148,6 +148,12 @@ lengths and colours.
 | `froglok` | the frogloks of Guk; `gear` mail, leather, sword, scimitar, spear |
 | `froglok-ghoul` | the ghouls of Lower Guk, with the same `gear` |
 | `minotaur`, `evileye`, `spider`, `croc` | the minotaur elder and patriarch, the evil eye, the giant heart spider and the ancient croc of Guk |
+| `goblin` | the goblins of Solusek's Eye; `gear` sword |
+| `firegiant` | King Tranix and his court in Nagafen's Lair; `gear` skirt, sword |
+| `kobold`, `spider-banded` | the kobolds and the spiders of Nagafen's Lair |
+| `myconid`, `cube`, `beetle-pox` | the myconid spore king, the crypt caretaker and the scarabs of Old Sebilis |
+| `clockwork` | CWG Model EXG |
+| `chokidai` | Hangnail of Karnor's Castle |
 | `drolvarg` | the warlord and the captain of Karnor's Castle |
 | `iksar`, `iksar-flayed`, `skeleton-iksar` | the sentry of Sathir; the undead jailer; the iksar skeletons of Karnor's Castle and Kurn's Tower, `gear` sword, mace |
 | `burynai` | Bargynn; `gear` cap |
