@@ -32,7 +32,8 @@ export class Facts {
     const one = (l) => { const i = this.items[l.item]; if (!i) return ''; return `<li><a href="${esc(wiki(i.page || l.item))}" target="_blank" rel="noopener" data-nf-item="${esc(l.item)}">${sign(i.kind)}<span>${esc(l.item)}</span></a>${l.rate ? `<small>${esc(l.rate)}</small>` : ''}${l.gives ? `<ul>${l.gives.map((x) => one({ item: x })).join('')}</ul>` : ''}</li>`; };
     const L = f.loot || [], spell = (l) => this.items[l.item]?.kind === 'spell', part = (t, l) => l.length ? `<h3>${t}</h3><ul class="nf-loot">${l.map(one).join('')}</ul>` : '';
     return `<div class="nf">${f.lore ? `<p class="nf-lore">${esc(f.lore)}</p>` : ''}<dl>${row('HP', f.hp)}${row('AC', f.ac)}${row('Hits for', f.hits)}${row('Returns', f.respawn)}${row('Abilities', f.does?.join(', '))}${row('Casts', f.casts?.join(', '))}${row('Immune to', f.immune && and(f.immune))}${row('Slow', f.slowable && 'Can be slowed')}</dl>`
-      + (L.some((l) => l.gives) ? `<h3>Drops</h3><p class="nf-hint">Each tear is part of the quests for what stands under it.</p>` + part('', L).replace('<h3></h3>', '') : part('Drops', L.filter((l) => !spell(l))) + part('Spells', L.filter(spell))) + '</div>';
+      + (L.some((l) => l.gives) ? `<h3>Drops</h3><p class="nf-hint">Each tear is part of the quests for what stands under it.</p>` + part('', L).replace('<h3></h3>', '') : part('Drops', L.filter((l) => !spell(l))) + part('Spells', L.filter(spell)))
+      + (f.also ? `<p class="nf-hint">${L.length ? 'Also drops' : 'Drops'} ${esc(and(f.also))}.</p>` : L.length ? '' : '<p class="nf-hint">No loot is known.</p>') + '</div>';
   }
 
   /** the item window: under the mouse or the focus, on a touch screen with a tap */

@@ -83,11 +83,14 @@ Loaded only when a card needs it. `facts` has one entry per named, under the sam
 | `does`, `casts`, `immune` | lists. `slowable`: `true` if the wiki says so |
 | `lore` | a few sentences **in our own words**. Leave it out if the wiki has nothing to tell |
 | `loot` | `{ "item": …, "rate": … }`. `rate` is the word that the wiki uses, a percentage where it says "always" but means less. What no longer drops is left out. `gives`: what a quest gives for it |
+| `also` | what drops without being one named thing, such as "Kunark spells of level 50 and up" |
+
+An entry without `loot` and `also` shows "No loot is known". `loot.json` is for the search: every item that drops, and the ids of those who drop it. Write it anew when `loot` changes.
 
 `items` has every item that is named in the loot: `lines` as they stand in the item window, `kind` for the sign beside
 it, `page` if the wiki page has another name, and `pic` for the picture: the number that the game gives it. A new number needs an entry in
 `tools/icons/things.mjs`; run `node atlas/named/tools/icons.mjs`, open `tools/icons/` on a static server, save the sheet as `item-icons.webp` and copy the numbers
-in `tools/icons/order.json` to `ORDER` in `item-icons.js`. Until then the item gets a picture of its sort.
+in `tools/icons/order.json` to `ORDER` in `item-icons.js`. Until then the item gets the nearest one in `NEAR` there, or a picture of its sort.
 
 To show it somewhere else:
 
