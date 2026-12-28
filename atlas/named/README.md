@@ -149,7 +149,7 @@ lengths and colours.
 | `icekobold`, `gargoyle` | the Icepaw kobolds and the gargoyles of Velketor's Labyrinth |
 | `raptor`, `drixie`, `holgresh` | Rapticor, Lord Prismwing and Grand Vizier Poolakacha`tei of the Wakening Land |
 | `halfling` | Bristlebane and the thieves of the Plane of Mischief; `gear` tunic, bowl (smooth hair), or laced, vest, sash, gloves, hat, mask, short |
-| `flower` | Posie the Librarian |
+| `flower` | Posie the Librarian and the man eating plants of Kunark |
 | `ratman` | the Chetari and the Paebala of the Dragon Necropolis; `gear` vest, hook |
 | `ulthork`, `seahorse` | Ulth the Enraged and Fellspine of the Siren's Grotto |
 | `armor`, `lycanthrope` | Narmak Berreka, a suit of plate with nobody in it, and Xalgoti of the Tower of Frozen Shadow |
@@ -157,20 +157,22 @@ lengths and colours.
 | `efreeti`, `djinn` | Noble Dojorn, the Overseer of Air, The Hand of Veeshan and Lord Doljonijiarnimorinar; the Sister of the Spire |
 | `imp`, `gorgon`, `pegasus`, `spiroc`, `bixie`, `faydrake` | the masters of the islands in the Plane of Sky |
 | `dracolich` | a dracoliche |
+| `leech`, `mosquito` | the leeches and the mosquitoes of the Swamp of No Hope |
+| `cockatrice`, `raptor-kunark` | Stonebeak and Dragontail, Trakanasaurus Rex and Bloodeye of Trakanon's Teeth |
 | `sarnak-warrior` | the captains, foremen and masters of Chardok, The Kly, and The Bridge Keeper in stone; `gear` blade |
 | `mermaid`, `shark` | the kelpmaidens and the sharks of Kedge Keep |
 | `erudite` | the erudites and their ghosts in the Hole, Jelquar the Soulslayer; `gear` hood, skirt, sword, hair |
 | `panda`, `sabertooth`, `snake` | Giang Yin, Snowbeast and Slyder the Ancient of the Stonebrunt Mountains |
 | `sarnak`, `dartain` | the royal house of Chardok; Dartain the Lost |
 | `dwarf`, `gnome`, `ghoul`, `zombie`, `hand`, `beetle` | the named of the Estate of Unrest |
-| `froglok` | the frogloks of Guk; `gear` mail, leather, sword, scimitar, spear |
+| `froglok` | the frogloks of Guk and Kunark; `gear` mail, leather, sword, scimitar, spear |
 | `froglok-ghoul` | the ghouls of Lower Guk, with the same `gear` |
 | `minotaur`, `evileye`, `spider`, `croc` | the minotaur elder and patriarch, the evil eye, the giant heart spider and the ancient croc of Guk |
 | `orc` | the orcs of Clan Crushbone |
 | `gnoll` | the gnolls of Blackburrow and Splitpaw; `gear` scarf, plates |
 | `lizardman` | the Tae Ew of Cazic-Thule; `gear` sword |
 | `ogre` | the ogres of Najena and Trunt of Nurga; `gear` spear, plate |
-| `ooze`, `devourer` | the living fluids and the toothed worms of the Howling Stones |
+| `ooze`, `devourer` | the living fluids and the toothed worms of the Howling Stones, and the devourers of the Swamp of No Hope |
 | `gnome-tinker` | a gnome in working clothes |
 | `person-vampire`, `person-vampiress` | the vampires of Castle Mistmoore; `gear` coat or shirt, elf, fangs, sword |
 | `person-knight`, `person-mage`, `person-lady` | people and elves in plate, in a buttoned robe, and in a gown, a red dress or mail; `gear` elf (pointed ears), sword, tabard, gown, sleeves, hood, red, mail, dagger |
