@@ -39,7 +39,7 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 | L, M, N, H, / | Names, clouds, north up, help, search |
 | Esc | The whole world |
 
-`#gfaydark` in the address opens a zone directly. `?t=18.5` picks the hour. The **Graphics** slider (or G) has five steps from very low to very high. Very high (or `?ultra`) turns on volumetric clouds, sun shafts, reflections, softer shadows and denser grass. It needs a strong graphics card: on a laptop with two, the browser has to be given the strong one in Windows Settings, Display, Graphics.
+`#gfaydark` in the address opens a zone directly. `?t=18.5` picks the hour. The **Graphics** slider (or G) has six steps from lowest to very high. Lowest leaves out shadows and grass and is meant for walking on a computer without a strong graphics card. Very high (or `?ultra`) turns on volumetric clouds, sun shafts, reflections, softer shadows and denser grass. It needs a strong graphics card: on a laptop with two, the browser has to be given the strong one in Windows Settings, Display, Graphics.
 
 ## How the world is built (`tools/eq/`)
 

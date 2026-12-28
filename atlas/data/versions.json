@@ -1,5 +1,15 @@
 [
  {
+  "v": "0.1.47",
+  "at": "2026-12-28T18:01Z",
+  "new": [
+   "A new graphics step, Lowest, below Very low: no shadows, no grass and coarser land, for smooth walking on computers without a strong graphics card",
+   "Plane of Growth, Plane of Hate and Lavastorm: the portals to the Wakening Land, Lavastorm and the Plane of Hate can be walked into, they hung too high",
+   "Erudin: the teleporter to the palace takes one from every side, also when swimming up to it",
+   "Lord Bergurgle is a cleric"
+  ]
+ },
+ {
   "v": "0.1.46",
   "at": "2026-12-28T17:48Z",
   "new": [

@@ -18,4 +18,6 @@ if (L.karnor) { const [x, z] = L.karnor.off, y = L.karnor.y; for (const [n, a, h
 // the Arena was drawn anew: the client marks its way out at the end of the passage in the east wall
 
 const w = exits.find((e) => e.a === 'wakening' && e.b === 'growthplane'); if (w) { w.x = 1000 + L.wakening.off[0]; w.z = -500 + L.wakening.off[1]; }
+// three portals whose height was only a guess hung in the air: down to where one stands
+for (const [p, q, y] of [['growthplane', 'wakening', 3], ['hateplane', 'lavastorm', 3], ['lavastorm', 'hateplane', 55.5]]) for (const e of exits) if (e.a === p && e.b === q) e.y = Math.round(y + L[p].y);
 fs.writeFileSync(path.join(ROOT, 'world/labels.json'), JSON.stringify({ places: out, exits, people })); console.log('places', kept, 'dropped as post-classic or off the ground', dropped, 'exits', exits.length); console.log(out.filter((o) => ['gfaydark', 'commons', 'eastkarana', 'rathemtn', 'dreadlands'].includes(o[6])).map((o) => o[6].slice(0, 5) + ':' + o[0]).join(' | '));
