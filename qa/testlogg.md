@@ -77,6 +77,9 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.64 | 12-28 about 23:22 | Swim from the surface of Dagnor's Cauldron down into Kedge Keep | computer (headless), local copy | Taken in, facing into the keep, stays there |
 | 0.1.64 | 12-28 about 23:39 | Kedge Keep: swimming from the surface of Dagnor's Cauldron in and out again, the view checked every picture frame on the way down; facing after swimming in from three angles; zooming in on the way in and the exit | computer (headless), local copy | In and out works, one faces into the zone and is not taken back; the view never turns dry on the way down |
 | 0.1.64 | 12-28 about 23:39 | Upper and Lower Guk: standing in three pools in each | computer (headless), local copy | The water shows and one swims in it |
+| 0.1.65 | 12-29 about 00:19 | All 40 ways out of dungeons to the open world, each from a freshly loaded page straight in the dungeon; Kurn's Tower also walked out on foot | computer (headless), local copy | All stay outside when walking straight on. Kurn's Tower faces out (QA-070 fixed) |
+| 0.1.65 | 12-29 about 00:19 | Flying between far places and walking in two of them, compared with 0.1.64 | simulated phone in a computer browser (headless), local copy | Ground, grass and houses look the same; memory of the page about 15 % lower. One picture on foot in Qeynos was black once, not seen again in a second round or looking round in eight directions |
+| 0.1.66 | 12-29 about 00:29 | Both ways down to the cavern under Lake Rathetear, the same key presses as before | computer (headless), local copy | Loc 2815, -878: wet all the way. Loc 2614, 1386: the swimmer still gets out and falls under the world (QA-068 stays open) |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -155,9 +158,9 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-065 | A shared link gets a preview that names the old address, and it has no preview picture | 0.1.55 | fixed | 0.1.57 | building session |
 | QA-066 | Dreadlands, the snow hill behind Gorenaire: a thin straight dark line runs across it, from about loc 846, 3786 to 899, 3736 (seen on Very high) | 0.1.55 | fixed | 0.1.60 | building session |
 | QA-067 | Skyfire Mountains near Talendor: flat black strips lie on the ground (seen on Very high) | 0.1.55 | fixed | 0.1.60 | building session |
-| QA-068 | Lake Rathetear, the ways down to the cavern (about loc 2614, 1386 and 2815, -878): a swimmer who dives to the bottom of the way and swims on gets out through its side, is under the world, falls and is set back at the surface (second way) or is dry for a long fall before the water comes back (first way). Seen again in 0.1.64 | 0.1.61 | open (serious) | | building session |
+| QA-068 | Lake Rathetear, the ways down to the cavern (about loc 2614, 1386 and 2815, -878): a swimmer who dives to the bottom of the way and swims on gets out through its side, is under the world, falls and is set back at the surface (second way) or is dry for a long fall before the water comes back (first way). Seen again in 0.1.64. In 0.1.66 the way at loc 2815, -878 holds; the way at loc 2614, 1386 still lets one out | 0.1.61 | open (serious) | | building session |
 | QA-069 | Plane of Mischief, Dinner (about loc 243, 76): the figure stands about 1 unit under the floor, the feet are not seen | 0.1.64 | open (minor) | | named-models session |
-| QA-070 | Kurn's Tower, the east way out: one comes out in Field of Bone facing back into the tower, and holding forward takes one in again after 0.2 s. The measured landing place lies 15 units above the floor and is not used | 0.1.64 | open | | building session |
+| QA-070 | Kurn's Tower, the east way out: one comes out in Field of Bone facing back into the tower, and holding forward takes one in again after 0.2 s. The measured landing place lies 15 units above the floor and is not used | 0.1.64 | fixed | 0.1.65 | building session |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
