@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.50",
+  "at": "2026-12-28T18:21Z",
+  "new": [
+   "Graphics: a box over the slider tells what each step means while one drags it",
+   "Help tells how to let the browser use the strong graphics card, for the highest step"
+  ]
+ },
+ {
   "v": "0.1.49",
   "at": "2026-12-28T18:18Z",
   "new": [
