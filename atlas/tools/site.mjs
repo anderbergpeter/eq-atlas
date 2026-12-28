@@ -13,6 +13,8 @@ if (job === 'build') {
   // in the first minute after an upload the host can answer with the new page but the old program, under the new name. So js and css have no line here: they are asked for anew each time, which is a 304 when unchanged, and a reload puts such a mix right
   // the world is kept for ten minutes and then asked for anew, which costs nothing when it is unchanged. Not for good: the host puts the same line on its 404s, and in the first minute after an upload some of the new files answer 404. The pages and version.json are asked for anew each time
   fs.writeFileSync(path.join(OUT, '_headers'), ['open', 'tex', 'named/models'].map((d) => `/atlas/${d}/*\n  Cache-Control: public, max-age=600, stale-while-revalidate=604800\n`).join('') + '/vendor/*\n  Cache-Control: public, max-age=86400\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n');
+  // the host itself sends the front page on, not the page's own script: so the atlas still sees which site a visitor came from
+  fs.writeFileSync(path.join(OUT, '_redirects'), '/ /atlas/ 302\n');
   fs.writeFileSync(path.join(ROOT, 'wrangler.jsonc'), JSON.stringify({ name: 'eq-atlas', compatibility_date: '2026-12-01', assets: { directory: './dist', html_handling: 'auto-trailing-slash' } }, null, 2) + '\n');
   if (n > 19990) throw new Error('more files than the host takes'); console.log(n, 'files', (bytes / 1e6).toFixed(0), 'MB, largest', (big / 1e6).toFixed(1), 'MB', site || '(address not set)');
 } else if (job === 'moved' || job === 'back') {

@@ -1,5 +1,19 @@
 [
  {
+  "v": "0.1.60",
+  "at": "2026-12-28T20:18Z",
+  "new": [
+   "No more dark strips on the ground in the shade on the highest graphics step, for example by Gorenaire and Talendor"
+  ]
+ },
+ {
+  "v": "0.1.59",
+  "at": "2026-12-28T20:00Z",
+  "new": [
+   "Visits to the page are counted with Cloudflare Web Analytics, without cookies"
+  ]
+ },
+ {
   "v": "0.1.58",
   "at": "2026-12-28T19:54Z",
   "new": [
