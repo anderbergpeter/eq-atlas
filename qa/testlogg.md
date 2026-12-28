@@ -36,6 +36,9 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.32 | 12-28 about 13:37 | Version list under About (scrolls, shows date and time); camera at 5 named; 22 zone entrance walks | simulated phone and computer, local copy | Pass, apart from the two known Overthere and Frontier Mountains walks (QA-023) and one walk the test tool could not finish (Dreadlands to Firiona Vie) |
 | 0.1.32 | 12-28 about 13:40 | Version list under About in three time zones; Emperor Ganak from three sides | computer and simulated phone, live | All 32 versions dated in the reader's own time zone, nothing outside the box; QA-046 found |
 | 0.1.33 | 12-28 about 14:00 | All see-through named that are placed, while the camera moves; cyclopes, hill, forest, fire and sand giants and other solid figures side by side with 0.1.32; camera at 4 named | simulated phone and computer, live | See-through figures whole and even, colours as announced, solid figures unchanged. The blinking seen on a real iPhone cannot be reproduced here, so it is not confirmed fixed. QA-047 found (older) |
+| 0.1.34 | 12-28 about 14:15 to 14:35 | The three new walled passages walked both ways; 20 entrance walks of the six moved zones; Nektulos and Lavastorm compared from above with 0.1.33; narrow phone button row; camera at 5 named | computer and simulated phone, local copy | The passages walk both ways. Entrances of the moved zones pass, apart from two walks that stopped a few units short of the goal (test tool, not confirmed as faults); lava pools, river and the 3 outdoor named unmoved. QA-044 fixed; QA-048 found |
+| 0.1.36 | 12-28 about 14:35 to 14:45 | Walls of the nine walled passages: walked through both ways, walked and jumped into both walls, 245 drops from above onto walls and brims | computer, local copy | All nine can be walked through and nobody was held fast; the walls can still be climbed (QA-048) |
+| 0.1.36 | 12-28 about 14:45 | Camera at 7 named: arrival and one drag; Emperor Ganak | simulated phone, live; Ganak also on a computer | QA-043, 045, 046, 047 fixed. Warden Bruke, in the open, is still drawn in from 77 to 55 at the first drag, so that his head lies behind the top buttons |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -89,11 +92,12 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-040 | Cekenar: the first tap moves the camera closer | 0.1.27 | fixed | 0.1.28 | building session |
 | QA-041 | Phone: the note on closing the card is never shown | 0.1.27 | fixed | 0.1.28 | building session |
 | QA-042 | Walking freezes again and again on a slow computer or phone | 0.1.30 | fixed | 0.1.31 | building session |
-| QA-043 | Phone: Warden Bruke is hidden behind a ruin wall on arrival (the giant grew, the camera steps back past the wall) | 0.1.32 (not in 0.1.28) | open | | building session |
-| QA-044 | Phone 320 px wide: the More button is half off the screen | 0.1.31 | open | | building session |
-| QA-045 | Phone: the first drag at Cekenar pulls the camera from 168 to 77, so the dragon suddenly fills the screen | 0.1.32 | open | | building session |
-| QA-046 | A red ledge cuts across Emperor Ganak's chest (Trakanon's Teeth), on computer and phone | 0.1.32 | open | | building session |
-| QA-047 | Phone: the first drag at Neh`Ashiir pulls the camera from 22 to 12 and the figure is no longer in view | 0.1.33, also in 0.1.32 | open | | building session |
+| QA-043 | Phone: Warden Bruke is hidden behind a ruin wall on arrival (the giant grew, the camera steps back past the wall) | 0.1.32 (not in 0.1.28) | fixed | 0.1.34 | building session |
+| QA-044 | Phone 320 px wide: the More button is half off the screen | 0.1.31 | fixed | 0.1.34 | building session |
+| QA-045 | Phone: the first drag at Cekenar pulls the camera from 168 to 77, so the dragon suddenly fills the screen | 0.1.32 | fixed | 0.1.35 | building session |
+| QA-046 | A red ledge cuts across Emperor Ganak's chest (Trakanon's Teeth), on computer and phone | 0.1.32 | fixed | 0.1.34 | building session |
+| QA-047 | Phone: the first drag at Neh`Ashiir pulls the camera from 22 to 12 and the figure is no longer in view | 0.1.33, also in 0.1.32 | fixed | 0.1.35 | building session |
+| QA-048 | The rock walls of the passages between zones can be climbed: in 0.1.34 by walking straight into them; in 0.1.36 mostly by jumping (all nine passages), and between Butcherblock and Greater Faydark also by plain walking | 0.1.34 | open (partly fixed in 0.1.36) | | building session |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
-to the wiki's places; this has not been tested.
+to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
