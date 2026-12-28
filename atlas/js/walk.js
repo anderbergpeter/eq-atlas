@@ -16,17 +16,17 @@ const TRUNK = { fir: .017, snowfir: .017, oak: .03, jungle: .026, palm: .024, wi
 /** the triangles of one mesh or two, in squares seen from above */
 class Grid {
   constructor(geos, box) {
-    this.g = geos.filter(Boolean).map((g) => { const a = g.getAttribute('aP'), m = g.getAttribute('aM'), il = a.isInterleavedBufferAttribute; return { P: il ? a.data.array : a.array, s: il ? a.data.stride : a.itemSize, o: il ? a.offset : 0, M: m?.array, I: g.index.array, lake: !m }; });
+    this.g = geos.filter(Boolean).map((g) => { const a = g.getAttribute('aP'), m = g.getAttribute('aM'), il = a.isInterleavedBufferAttribute; return { P: il ? a.data.array : a.array, s: il ? a.data.stride : a.itemSize, o: il ? a.offset : 0, M: m?.array, I: g.index.array, lake: !m, of: g }; });
     let n = 0; for (const g of this.g) { g.t0 = n; n += g.I.length / 3; } this.n = n; this.K = new Uint8Array(n); this.seen = new Uint32Array(n); this.tick = 0; this.ready = false;
     this.x = box.min.x - 1; this.z = box.min.z - 1; const w = box.max.x + 1 - this.x, h = box.max.z + 1 - this.z; this.c = Math.max(16, Math.max(w, h) / 500); this.w = Math.ceil(w / this.c); this.h = Math.ceil(h / this.c); this.work = this._build();
   }
   /** go on for some milliseconds; true when done */
   build(ms) { const t = performance.now(); while (!this.ready) { if (this.work.next().done) { this.ready = true; this.work = null; } if (performance.now() - t > ms) break; } return this.ready; }
-  *_build() { const { c, w, h } = this, cnt = new Uint32Array(w * h + 1); let F = null; for (let pass = 0; pass < 2; pass++) { for (const g of this.g) { const { P, s, o, I, M } = g; for (let i = 0, t = g.t0; i < I.length; i += 3, t++) { if (!(t & 8191)) yield; const a = I[i] * s + o, b = I[i + 1] * s + o, d = I[i + 2] * s + o;
+  *_build() { const { c, w, h } = this, cnt = new Uint32Array(w * h + 1); let F = null; for (let pass = 0; pass < 2; pass++) { for (const g of this.g) { const { P, s, o, I, M } = g; const were = g.of.were; for (let j = 0, n = I.length / 3; j < n; j++) { if (!(j & 8191)) yield; const r = were ? were[j] : j, i = r * 3, t = g.t0 + r; const a = I[i] * s + o, b = I[i + 1] * s + o, d = I[i + 2] * s + o;
       if (!pass) { const k = g.lake ? (P[a + 3] < -.2 && P[b + 3] < -.2 && P[d + 3] < -.2 ? 9 : 1) : M[I[i] * 4 + 1]; this.K[t] = k === 1 || k === 2 ? 1 : k === 9 ? 9 : k > 9 ? 10 : 0; /* 9 a flame, 10 a wall or a floor that is none */ } if (this.K[t] === 9) continue;
       const ax = P[a], az = P[a + 2], bx = P[b], bz = P[b + 2], dx = P[d], dz = P[d + 2]; const i0 = this._i(Math.min(ax, bx, dx)), i1 = this._i(Math.max(ax, bx, dx)), j0 = this._j(Math.min(az, bz, dz)), j1 = this._j(Math.max(az, bz, dz)); const big = i1 - i0 > 1 && j1 - j0 > 1;
       for (let j = j0; j <= j1; j++) for (let q = i0; q <= i1; q++) { if (big && this._apart(q, j, ax, az, bx, bz, dx, dz)) continue; const k = j * w + q; if (pass) F[cnt[k]++] = t; else cnt[k + 1]++; } } }
-    if (!pass) { for (let k = 0; k < w * h; k++) cnt[k + 1] += cnt[k]; F = new Uint32Array(cnt[w * h]); } else { cnt.copyWithin(1, 0, w * h); cnt[0] = 0; } } this.S = cnt; this.F = F; }
+    if (!pass) { for (let k = 0; k < w * h; k++) cnt[k + 1] += cnt[k]; F = new Uint32Array(cnt[w * h]); } else { cnt.copyWithin(1, 0, w * h); cnt[0] = 0; } } this.S = cnt; this.F = F; for (const g of this.g) { delete g.of.were; delete g.of; } }
   _i(x) { return cl(Math.floor((x - this.x) / this.c), 0, this.w - 1); } _j(z) { return cl(Math.floor((z - this.z) / this.c), 0, this.h - 1); }
   // no part of the triangle lies in this square
   _apart(q, j, ...p) { const c = this.c, x = this.x + (q + .5) * c, z = this.z + (j + .5) * c, e = c * .5 + .1; for (let i = 0; i < 6; i += 2) { const k = (i + 2) % 6, nx = p[k + 1] - p[i + 1], nz = p[i] - p[k], m = (i + 4) % 6; const s = (x - p[i]) * nx + (z - p[i + 1]) * nz, r = e * (Math.abs(nx) + Math.abs(nz)), o = (p[m] - p[i]) * nx + (p[m + 1] - p[i + 1]) * nz; if (o >= 0 ? s < -r || s > o + r : s > r || s < o - r) return true; } return false; }
