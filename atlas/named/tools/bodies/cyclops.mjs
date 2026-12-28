@@ -4,7 +4,7 @@ import { add, sub, mul, norm, lerp, clamp, smooth, egg, limb, noise } from '../s
 import { big, X, both } from './hillkit.mjs';
 import { fb, wear, flesh } from './wearkit.mjs';
 export default () => {
-  const B = big('cyclops', { hem: 1.40 }), T = B.T, J = B.J, tone = B.S.paint, loc = (p) => mul(sub(p, T([0, 0, 0])), 1 / T.s);
+  const B = big('cyclops', { hem: 1.40, tone: flesh(.74, .46, .04), slots: { skin: { c: '#b6aa2e', kind: 'skin', grain: 1.9 }, vest: { c: '#55702a', kind: 'leather', grain: 1.1 }, dark: { c: '#5e5a42', kind: 'leather', grain: 1.2 }, trousers: { c: '#38231f', kind: 'cloth', grain: 1.4 } } }), T = B.T, J = B.J, tone = B.S.paint, loc = (p) => mul(sub(p, T([0, 0, 0])), 1 / T.s);
   // the collar over the shoulders
   B.D.add((x, y, z) => Math.max(Math.min(B.V.d(x, y, z), B.S.d(x, y, z) - .06) - .045, 4.80 + .16 * smooth(.9, .2, Math.abs(x)) - y, y - 5.30 + (z > 0 ? .42 * Math.max(0, 1 - Math.abs(x) / .4) : 0), Math.abs(x) - 1.40), (x, y) => { const a = smooth(.95, 1.25, Math.abs(x)); return { chest: 1 - a, [x > 0 ? 'uarmL' : 'uarmR']: a }; }, 0);
   const H = B.piece('head', { cell: .0175, slot: 'skin', tris: [8200, 1500], soft: .035 }), E = B.piece('eyes', { cell: .013, slot: 'eye', tris: [700, 140], k: 0 }), Te = B.piece('teeth', { cell: .012, slot: 'teeth', tris: [700, 140], k: 0 });

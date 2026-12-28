@@ -8,7 +8,7 @@
 <meta property="og:title" content="EQ Atlas">
 <meta property="og:description" content="Every zone of Project 1999 EverQuest as one 3D world. Zoom from space down to the grass, walk through the cities and go down into the dungeons.">
 <meta property="og:url" content="https://anderbergpeter.github.io/eq-atlas/">
-<link rel="stylesheet" href="./css/atlas.css?v=63bf571749">
+<link rel="stylesheet" href="./css/atlas.css?v=a445b9cf67">
 </head>
 <body>
 <div id="view"></div>
@@ -42,7 +42,7 @@
   <button id="b-more" aria-expanded="false" title="Time of day, trees, graphics, help and more">More</button>
 </footer>
 
-<details id="about"><summary>About · <span id="ver">v0.1.32</span></summary><div><p>Made by <b>Abacs</b>, who plays on the Blue server in the guild Europa.</p></div></details>
+<details id="about"><summary>About · <span id="ver">v0.1.33</span></summary><div><p>Made by <b>Abacs</b>, who plays on the Blue server in the guild Europa.</p></div></details>
 
 <div id="stick" aria-hidden="true"><i></i></div>
 <button id="jump" title="Jump. In water: rise">Jump</button>
@@ -88,8 +88,8 @@
 <div id="intro"><h1>EQ Atlas</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
-<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=63bf571749","./js/gfx.js":"./js/gfx.js?v=63bf571749","./js/hollow.js":"./js/hollow.js?v=63bf571749","./js/labels.js":"./js/labels.js?v=63bf571749","./js/lines.js":"./js/lines.js?v=63bf571749","./js/mobs.js":"./js/mobs.js?v=63bf571749","./js/plants.js":"./js/plants.js?v=63bf571749","./js/sky.js":"./js/sky.js?v=63bf571749","./js/structs.js":"./js/structs.js?v=63bf571749","./js/terrain.js":"./js/terrain.js?v=63bf571749","./js/ui.js":"./js/ui.js?v=63bf571749","./js/ultra.js":"./js/ultra.js?v=63bf571749","./js/walk.js":"./js/walk.js?v=63bf571749","./named/figures.js":"./named/figures.js?v=63bf571749","./named/idle.js":"./named/idle.js?v=63bf571749","./named/facts.js":"./named/facts.js?v=63bf571749"}}</script>
-<script>window.V = {"js":"63bf571749","data":"fe221409f1","tex":"5bbd169e2a","version":"0.1.32"};</script>
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=a445b9cf67","./js/gfx.js":"./js/gfx.js?v=a445b9cf67","./js/hollow.js":"./js/hollow.js?v=a445b9cf67","./js/labels.js":"./js/labels.js?v=a445b9cf67","./js/lines.js":"./js/lines.js?v=a445b9cf67","./js/mobs.js":"./js/mobs.js?v=a445b9cf67","./js/plants.js":"./js/plants.js?v=a445b9cf67","./js/sky.js":"./js/sky.js?v=a445b9cf67","./js/structs.js":"./js/structs.js?v=a445b9cf67","./js/terrain.js":"./js/terrain.js?v=a445b9cf67","./js/ui.js":"./js/ui.js?v=a445b9cf67","./js/ultra.js":"./js/ultra.js?v=a445b9cf67","./js/walk.js":"./js/walk.js?v=a445b9cf67","./named/figures.js":"./named/figures.js?v=a445b9cf67","./named/idle.js":"./named/idle.js?v=a445b9cf67","./named/facts.js":"./named/facts.js?v=a445b9cf67"}}</script>
+<script>window.V = {"js":"a445b9cf67","data":"c26c7eddff","tex":"5bbd169e2a","version":"0.1.33"};</script>
 <!-- /stamp -->
 <script>
   // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
@@ -97,6 +97,6 @@
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js?v=63bf571749" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=a445b9cf67" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 </body>
 </html>
