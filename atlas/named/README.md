@@ -120,7 +120,7 @@ times in the Temple of Veeshan and 1.5 times for the warders of the Sleeper. Cor
 
 `node atlas/named/tools/build.mjs [body …]` sculpts the bodies and writes `models/`. No packages are needed.
 A body is a file in `tools/bodies/` that puts together soft shapes with `tools/sculpt.mjs`. `dragonkit.mjs` builds
-every dragon, with or without wings, `headkit.mjs` holds the heads, one for each colour, `brutekit.mjs` the giants and `giantkit.mjs` plain people, men, women and dwarves. `wearkit.mjs` has clothes for them and `iksarkit.mjs` the head and scales of an iksar, `frogkit.mjs` frogloks, alive and dead, `furkit.mjs` fur, `wingkit.mjs` the wings of birds, bats and insects, so a new kin is mostly a list of
+every dragon, with or without wings, `headkit.mjs` holds the heads, one for each colour, `brutekit.mjs` the giants and `giantkit.mjs` plain people, men, women and dwarves. `wearkit.mjs` has clothes for them and `iksarkit.mjs` the head and scales of an iksar, `frogkit.mjs` frogloks, alive and dead, `furkit.mjs` fur, `folkkit.mjs` slender men and women with hair, breeches, shoes and clothes that follow the body (`over`), `wingkit.mjs` the wings of birds, bats and insects, so a new kin is mostly a list of
 lengths and colours.
 
 | Body | For |
@@ -148,6 +148,14 @@ lengths and colours.
 | `froglok` | the frogloks of Guk; `gear` mail, leather, sword, scimitar, spear |
 | `froglok-ghoul` | the ghouls of Lower Guk, with the same `gear` |
 | `minotaur`, `evileye`, `spider`, `croc` | the minotaur elder and patriarch, the evil eye, the giant heart spider and the ancient croc of Guk |
+| `orc` | the orcs of Clan Crushbone |
+| `gnoll` | the gnolls of Blackburrow and Splitpaw; `gear` scarf, plates |
+| `lizardman` | the Tae Ew of Cazic-Thule; `gear` sword |
+| `ogre` | the ogres of Najena; `gear` spear |
+| `ooze`, `devourer` | the living fluids and the toothed worms of the Howling Stones |
+| `gnome-tinker` | a gnome in working clothes |
+| `person-vampire`, `person-vampiress` | the vampires of Castle Mistmoore; `gear` coat or shirt, elf, fangs, sword |
+| `person-knight`, `person-mage`, `person-lady` | people and elves in plate, in a buttoned robe, and in a gown, a red dress or mail; `gear` elf (pointed ears), sword, tabard, gown, sleeves, red, mail, dagger |
 | `goblin` | the goblins of Solusek's Eye; `gear` sword |
 | `firegiant` | King Tranix and his court in Nagafen's Lair; `gear` skirt, sword |
 | `kobold`, `spider-banded` | the kobolds and the spiders of Nagafen's Lair |
