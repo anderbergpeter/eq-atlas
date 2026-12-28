@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.56",
+  "at": "2026-12-28T19:29Z",
+  "new": [
+   "Cities, dungeons and planes are quicker to draw: what is out of the picture is left out, and what is near is drawn first. In Kael Drakkel a picture is drawn up to twice as fast, and looks the same",
+   "The sharp picture before one of the named picks the right step at once, without a stall in heavy zones"
+  ]
+ },
+ {
   "v": "0.1.55",
   "at": "2026-12-28T19:00Z",
   "new": [
