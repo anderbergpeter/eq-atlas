@@ -3,9 +3,10 @@
 import { add, sub, mul, norm, lerp, clamp, smooth, ball, egg, limb, tube, ring, frame } from '../sculpt.mjs';
 import { man, sweep, over, X, both } from './folkkit.mjs';
 import { fb, wear, front, line, belt, boots, cuff, robe, folds } from './wearkit.mjs';
+import { ready, sword } from './gripkit.mjs';
 export default () => {
-  const B = man('person-knight', { face: { ear: .85, point: .2, cheek: 1.2, brow: 1.2, slant: .6, jaw: .95, nose: 1.0, noseW: .85, open: .018 }, elf: 1.05, iris: [.62, .10, .08], make: { brows: .3, hollow: .5 }, lip: [.8, .7, .8], slots: {
-    skin: { c: '#1e3450', kind: 'skin', grain: 2.6 }, hair: { c: '#c8ccd2', kind: 'hair' }, plate: { c: '#6e6c48', kind: 'horn', rough: .42, grain: 3 }, greave: { c: '#6e6c48', kind: 'horn', rough: .42, grain: 3 }, edge: { c: '#9a946a', kind: 'horn', rough: .34 }, under: { c: '#1a1a1c', kind: 'mail', grain: 1.2 }, cloth: { c: '#7c1210', kind: 'cloth', grain: 1.6 }, leather: { c: '#2c1c12', kind: 'leather' }, steel: { c: '#a4a8ae', kind: 'horn', rough: .3 } },
+  const B = man('person-knight', { hands: false, face: { ear: .85, point: .2, cheek: 1.2, brow: 1.2, slant: .6, jaw: .95, nose: 1.0, noseW: .85, open: .018 }, elf: 1.05, iris: [.62, .10, .08], make: { brows: .3, hollow: .5 }, lip: [.8, .7, .8], slots: {
+    skin: { c: '#1e3450', kind: 'skin', grain: 2.6 }, hair: { c: '#c8ccd2', kind: 'hair' }, plate: { c: '#6e6c48', kind: 'horn', rough: .42, grain: 3 }, greave: { c: '#6e6c48', kind: 'horn', rough: .42, grain: 3 }, edge: { c: '#9a946a', kind: 'horn', rough: .34 }, under: { c: '#1a1a1c', kind: 'mail', grain: 1.2 }, cloth: { c: '#7c1210', kind: 'cloth', grain: 1.6 }, leather: { c: '#2c1c12', kind: 'leather' }, steel: { c: '#a4a8ae', kind: 'metal', rough: .3 } },
     hide: (p) => p[1] < 5.1 && !(Math.abs(p[0]) > .66 && p[1] < 3.3) }), J = B.J, S = B.S;
   sweep(B, { back: .62, brow: .20, w: .15 });
   const U = B.piece('under', { cell: .030, slot: 'under', tris: [4200, 900], soft: .06 }); B.trunk(U, .024); B.arms(U, .022); B.legs(U, .024); U.keep((x, y, z) => Math.max(y - 5.58, .3 - y, Math.abs(x) > .74 ? 3.32 - y : -1)); U.paint = wear(4, .7, .5);
@@ -20,9 +21,9 @@ export default () => {
   boots(B.gr, B, { top: .80, r: [.150, .150], L: .96, toe: [.135, .090, .22] }); B.gr.paint = P.paint = (p) => { const v = .62 + .70 * fb(p, 4), r = smooth(.55, .75, fb(p, 7, 3)); return [v * (1 - .25 * r), v * (1 - .32 * r), v * (1 - .38 * r)]; };
   for (const pts of [[[-.36, 5.33], [-.20, 5.16], [0, 5.11], [.20, 5.16], [.36, 5.33]], [[-.50, 4.16], [-.25, 4.10], [0, 4.04], [.25, 4.10], [.50, 4.16]], [[-.34, 4.86], [-.12, 4.62], [0, 4.40], [.12, 4.62], [.34, 4.86]]]) E.add(line(P, pts, .020, { k: 5 }), 'chest'); E.paint = wear(6, .8, .5);
   // gauntlets
-  const Ga = B.piece('gauntlets', { cell: .019, slot: 'plate', tris: [3600, 720], soft: .04, k: .02 }); B.hands(Ga, null, .64, 1.18, [.75, 1.0], 0); Ga.paint = wear(8, .55, .8);
+  const Ga = B.piece('gauntlets', { cell: .019, slot: 'plate', tris: [3600, 720], soft: .04, k: .02 }); B.hands(Ga, null, .64, 1.18, [.75, 1.0], 0, { hold: { sword: { h: .036, carry: ready() } } }); both((q, z) => { const e = X(q, J.el), w = X(q, J.wr); Ga.add(limb(lerp(e, w, .84), w, .128, .098), 'farm' + z, .03); }); Ga.paint = wear(8, .55, .8);
   const Le = B.piece('belt', { cell: .017, slot: 'leather', tris: [1400, 280], k: 0 }); belt(Le, 3.62, .525, .060, .030, .90); E.add(ring([0, 3.60, .515], [0, 0, 1], .075, .020), 'root');
   const Ta = B.piece('tabard', { cell: .022, slot: 'cloth', tris: [2200, 440], soft: .07, part: 'tabard' }); robe(Ta, { y1: 3.60, y0: 1.60, w: [.54, .64], d: [.52, .60], th: .020, folds: .03, n: 13 }); Ta.keep((x, y, z) => Math.abs(x) - .25 - .04 * smooth(3.4, 1.8, y)); Ta.paint = folds(17, .62, .6, .30);
-  { const w = X(-1, J.wr), d = norm(sub(w, X(-1, J.el))), g = add(w, add(mul(d, .28), [.03, 0, .04])), a = norm([-.12, .42, .90]), at = (u) => add(g, mul(a, u)), Sw = B.piece('blade', { cell: .013, slot: 'steel', tris: [1200, 240], k: 0, part: 'sword' }), G = B.piece('grip', { cell: .014, slot: 'leather', tris: [300, 80], k: 0, part: 'sword' }); Sw.add(limb(at(.17), at(2.3), .066, .016, [[1, 0, 0], .28]), 'handR').add(limb(add(at(.16), [0, -.20, .09]), add(at(.16), [0, .20, -.09]), .030), 'handR').add(ball(at(-.25), .055), 'handR'); G.add(limb(at(-.22), at(.14), .036), 'handR'); Sw.paint = wear(5, .8, .5); }
+  sword(B, B.grip.swordR, { L: 2.35, w: .068, guard: .22, tip: .30 });
   return B;
 };

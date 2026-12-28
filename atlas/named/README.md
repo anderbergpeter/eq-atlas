@@ -141,6 +141,10 @@ the named are larger than their race. The sizes were checked against pictures wi
 A body is a file in `tools/bodies/` that puts together soft shapes with `tools/sculpt.mjs`. `dragonkit.mjs` builds
 every dragon, with or without wings, `headkit.mjs` holds the heads, one for each colour, `brutekit.mjs` the giants and `giantkit.mjs` plain people, men, women and dwarves. `wearkit.mjs` has clothes for them and `iksarkit.mjs` the head and scales of an iksar, `frogkit.mjs` frogloks, alive and dead, `furkit.mjs` fur, `beastkit.mjs` four-legged beasts with paws and a coat, `folkkit.mjs` slender men and women with hair, breeches, shoes and clothes that follow the body (`over`), `wingkit.mjs` the wings of birds, bats and insects, so a new kin is mostly a list of
 lengths and colours. In `giantkit.mjs` `slope` says how much the shoulders slope (0 for beasts with arms of their own) and `full` how broad a woman's ribs and shoulders are (less for fairies).
+`gripkit.mjs` makes a hand hold something: `hands` takes `hold`, a list of gear with the thickness of the handle and the way it
+should point, closes the fingers round it and leaves the grip in `B.grip`; `sword` and `blade` are then built on that grip, never
+on the wrist. A piece with the part `!sword` (or `!sword|spear`) is shown only when that gear is not in the look: that is the
+empty hand. `carry` raises the arm as long as the thing is held.
 
 | Body | For |
 | --- | --- |
@@ -150,7 +154,8 @@ lengths and colours. In `giantkit.mjs` `slope` says how much the shoulders slope
 | `dragon-crane` | Klandicar |
 | `dragon-buffalo`, `dragon-stag` | Nexona and Lady Mirenilla; Phara Dar |
 | `greatdragon` | the wiki's "Velious Dragons": Vulak`Aerr, Lord Yelinak, Sontalak and others |
-| `trakanon`, `sleeper` | Trakanon and Kerafyrm |
+| `trakanon` | Trakanon |
+| `sleeper` | Kerafyrm, a body of light with a long neck, a beak and a golden crest; `stain` on stuff of the kind `energy` draws threads round a body and streaks on a wing |
 | `seadragon` | Faydedar, Kelorek`Dar, Lord Koi`Doken |
 | `wurm`, `wyvern`, `drake` | Dagarn the Destroyer, Mraaka and Blizzent; Ikatiar the Venom, Tsiraka and Yvolcarn; Eashen of the Sky (hangs in the air) and Azureake |
 | `avatar`, `stormgiant` | The Avatar of War; King Tormax, Derakor the Vindicator and the storm giants of Kael Drakkel; `gear` sword |
