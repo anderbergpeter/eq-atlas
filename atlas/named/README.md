@@ -113,6 +113,11 @@ with `turn` the signs of x and z are the other way round.
 
 ## Sizes
 
+The figures of the game are made about 6 feet high, whatever they are, and shown larger or smaller by a size that each spawn has: a man is 6, a
+minotaur 9, a drolvarg 11, a dragon of the old world 21. So **the height in the game is the height of the figure times the size, divided by 6**. That
+gives Lord Nagafen the 21 feet that a picture of a raid shows. The usual size of each race is in the
+[table of EQEmu](https://github.com/EQEmu/Server/blob/master/common/races.cpp); one of the named can be larger than its race.
+
 How large the game shows its dragons and giants is not written down anywhere that we have found, so **the sizes of the
 big ones are estimates** from pictures with players beside them. Lord Nagafen is checked against a picture of a raid: about 21 feet to the head.
 The dragons of the old world and Kunark have his size. In Velious the pictures show them larger beside the players: 1.45
