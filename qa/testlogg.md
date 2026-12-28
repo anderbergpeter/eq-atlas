@@ -49,6 +49,8 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.42 | 12-28 about 17:21 | West Cabilis to Warsliks Woods over the square before the city wall, both ways | computer (walk tool), local copy; simulated phone with the touch stick | Gets through both ways, never under the ground; QA-054 fixed. One sharp corner by the wall needs steering round |
 | 0.1.43 | 12-28 about 17:20 to 17:55 | The winding tunnel between the Burning Wood and the Frontier Mountains: walked by path finding and along its middle line | computer (walk tool), local copy | The walker is thrown up onto the mountain near the Frontier end (QA-056) |
 | 0.1.43 | 12-28 about 18:00 to 18:30 | The way to the Plane of Fear portal in the Feerrott, from both sides, with pictures; hidden walls there and in Guk walked with and without the rule that holds ravine walls. Earlier entrance walks had left out every portal, so this way had never been walked | computer (walk tool), local copy | Walk-through walls hold the walker (QA-057) |
+| 0.1.43 | 12-28 about 18:30 to 19:00 | Every portal: walked at from up to eight sides; one hidden wall in each of 45 zones, from both sides, with and without the ravine rule | computer (walk tool), local copy | QA-057 to QA-061. Freeport to the Plane of Sky is left out by the code and was not expected to work |
+| 0.1.45 | 12-28 about 19:00 | The whole way to the Plane of Fear on foot, from the Feerrott to the portal and out again | computer (walk tool), live | Gets through both ways, without going over the hill |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -116,7 +118,11 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-054 | West Cabilis to Warsliks Woods: the way ran in a tunnel under the paved square before the city wall instead of over it | 0.1.40 (reported by the building session) | fixed | 0.1.42 | building session |
 | QA-055 | Cabilis: from inside the city one could not walk out through any of the four gates; the passage behind each was closed all round. Earlier walks had started outside the wall | 0.1.43 and earlier (reported by the building session) | open, repair said to be in 0.1.44 | | building session |
 | QA-056 | Burning Wood to Frontier Mountains tunnel: near the Frontier end the walker was moved about 310 units up, out onto the mountain | 0.1.43 | open, repair said to be in 0.1.44 | | building session |
-| QA-057 | Walls one should walk through hold the walker. Plane of Fear: from the portal one stops dead at the false rock, and both false rocks look solid. Guk: held from both sides. Since 0.1.36, when the walls of the ravines were made to hold | 0.1.36 to 0.1.43 (found by the user) | open | | building session |
+| QA-057 | Walls one should walk through hold the walker. Way to the Plane of Fear: the outer false rock holds one coming from the Feerrott, the inner one holds one coming from the portal, so the tunnel cannot be walked. Same in hidden walls in 27 of 39 zones tried (one wall per zone), among them Guk, Befallen, Najena and North Freeport. Since 0.1.36, when the walls of the ravines were made to hold | 0.1.36 to 0.1.43 (found by the user) | Plane of Fear way fixed; the other walls not yet retested | 0.1.45 | building session |
+| QA-058 | Plane of Growth to the Wakening Land: the portal hangs about 270 units above the ground and cannot be walked into | 0.1.43 | open | | building session |
+| QA-059 | Lavastorm to the Plane of Hate: the portal hangs about 33 units above the ground; walking under it does nothing | 0.1.43 | open | | building session |
+| QA-060 | Erudin to the Erudin palace: the portal only takes one from some sides (2 of 7 tried); from the others one walks under it | 0.1.43 | open | | building session |
+| QA-061 | Plane of Fear: the hill round the portal can be climbed, so the tunnel can be passed by, and the walking tool goes over the top instead of through | 0.1.43 | open (minor) | | building session |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
