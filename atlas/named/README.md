@@ -120,12 +120,12 @@ times in the Temple of Veeshan and 1.5 times for the warders of the Sleeper. Cor
 
 `node atlas/named/tools/build.mjs [body …]` sculpts the bodies and writes `models/`. No packages are needed.
 A body is a file in `tools/bodies/` that puts together soft shapes with `tools/sculpt.mjs`. `dragonkit.mjs` builds
-every dragon, with or without wings, `headkit.mjs` holds the heads, one for each colour, `brutekit.mjs` the giants and `giantkit.mjs` plain people, men, women and dwarves. `wearkit.mjs` has clothes for them and `iksarkit.mjs` the head and scales of an iksar, `frogkit.mjs` frogloks, alive and dead, `furkit.mjs` fur, `folkkit.mjs` slender men and women with hair, breeches, shoes and clothes that follow the body (`over`), `wingkit.mjs` the wings of birds, bats and insects, so a new kin is mostly a list of
+every dragon, with or without wings, `headkit.mjs` holds the heads, one for each colour, `brutekit.mjs` the giants and `giantkit.mjs` plain people, men, women and dwarves. `wearkit.mjs` has clothes for them and `iksarkit.mjs` the head and scales of an iksar, `frogkit.mjs` frogloks, alive and dead, `furkit.mjs` fur, `beastkit.mjs` four-legged beasts with paws and a coat, `folkkit.mjs` slender men and women with hair, breeches, shoes and clothes that follow the body (`over`), `wingkit.mjs` the wings of birds, bats and insects, so a new kin is mostly a list of
 lengths and colours.
 
 | Body | For |
 | --- | --- |
-| `dragon` | Lord Nagafen and the other red ones: Talendor, Telkorenar, Lord Kreizenn, Nanzata |
+| `dragon` | Lord Nagafen and the other red ones: Talendor, Telkorenar, Lord Kreizenn, Nanzata; the other dragons of the Western Wastes use this body and the ones below |
 | `dragon-ice`, `dragon-blue`, `dragon-green` | Lady Vox and Gorenaire; Druushk and Lady Nevederia; Wuoshi, Severilous and Hoshkar |
 | `dragon-metal` | the black, the gold and the red ones: Silverwing, Xygoz, Lord Feshlak, Tukaarak the Warder |
 | `dragon-crane` | Klandicar |
@@ -133,8 +133,13 @@ lengths and colours.
 | `greatdragon` | the wiki's "Velious Dragons": Vulak`Aerr, Lord Yelinak, Sontalak and others |
 | `trakanon`, `sleeper` | Trakanon and Kerafyrm |
 | `seadragon` | Faydedar, Kelorek`Dar, Lord Koi`Doken |
-| `wurm`, `wyvern`, `drake` | Dagarn the Destroyer, Ikatiar the Venom, Eashen of the Sky (hangs in the air) |
-| `avatar`, `stormgiant` | The Avatar of War; King Tormax and Derakor the Vindicator |
+| `wurm`, `wyvern`, `drake` | Dagarn the Destroyer, Mraaka and Blizzent; Ikatiar the Venom, Tsiraka and Yvolcarn; Eashen of the Sky (hangs in the air) and Azureake |
+| `avatar`, `stormgiant` | The Avatar of War; King Tormax, Derakor the Vindicator and the storm giants of Kael Drakkel; `gear` sword |
+| `frostgiant` | the frost giants of Kael Drakkel and the Great Divide; `gear` studs, sword, beard, moustache |
+| `coldain` | the dwarves of the Icewell Keep; `gear` plate, helm, shield, or coat |
+| `kodiak`, `yakman`, `shardwurm` | Icetooth and Grizznot, bears though the wiki calls them walrus men; Yaka Razorhoof; Shardtooth |
+| `orc-rygorr` | the orcs of Ry`Gorr in the Eastern Wastes |
+| `wolf`, `panther`, `mammoth`, `brontotherium`, `turtle` | Icehackle; Midnight; Tantor; Strong Horn; Lodizal |
 | `avatar` in stone | The Statue of Rallos Zek |
 | `cazic`, `innoruuk`, `tunare` | the gods in their planes |
 | `velketor`, `venril`, `dain`, `maestro`, `kedge` | Velketor the Sorcerer, Venril Sathir, Dain Frostreaver IV, the Maestro of Rancor, Phinigel Autropos |
