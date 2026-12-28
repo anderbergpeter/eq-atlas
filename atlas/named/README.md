@@ -62,7 +62,8 @@ wiki we take facts only, each with a link.
 - `colors`: a colour per part, for example `{ "scale": "#2a2b1b", "wing": "#4a3324" }`. The parts are the `slots` in the body's file in `tools/bodies/`
 - `stains`: patches of a second colour, `{ "wing": ["#160f08", 0.6] }`, from 0 to 1. A third value on a `wing`: `"stripes"` for tiger stripes, `"edge"` to fade into the colour towards the edge.
   On a dragon's `scale` it colours the neck, on `lava` the cracks in the crust
-- `grain`: how fine the surface of a part is, `{ "skin": 0.75 }`. A higher number is finer
+- `grain`: how fine the surface of a part is, `{ "skin": 0.75 }`. A higher number is finer.
+  On `hair` it also sets the kind: up to about 2 long strands, as in hair and beards, above that short tufts of fur
 - `kinds`: another stuff for a part, `{ "eye": "wet" }`. The stuffs are listed as `KIND` in `figures.js`; `jelly` is clear, and shows what is inside it
 - `gear`: loose parts to show, for example `["sword"]`. The `greatdragon` body has a choice of heads: `ringed` (the usual),
   `wide` (Lord Yelinak), `crown` (the red ones), `antler` (Lord Vyemm) and `hook` (Zlandicar). `dragon-green` has a `crest` of
@@ -143,7 +144,15 @@ lengths and colours.
 | `avatar` in stone | The Statue of Rallos Zek |
 | `cazic`, `innoruuk`, `tunare` | the gods in their planes |
 | `velketor`, `venril`, `dain`, `maestro`, `kedge` | Velketor the Sorcerer, Venril Sathir, Dain Frostreaver IV, the Maestro of Rancor, Phinigel Autropos |
-| `golem`, `golemsteel` | Fright, Dread and the guardians of the Sleeper's Tomb; Terror |
+| `golem`, `golemsteel` | Fright, Dread and the guardians of the Sleeper's Tomb; Terror; the Failed Experiment, `gear` breeches; Kerdelb; The Head Usher |
+| `treant`, `satyr`, `unicorn`, `totem`, `brownie` | Fayl Everstrong and the other treants, Prince Thirneg, Galiel Spirithoof, Undogo Digolo and Ordro of the Plane of Growth; Lithiniath |
+| `icekobold`, `gargoyle` | the Icepaw kobolds and the gargoyles of Velketor's Labyrinth |
+| `raptor`, `drixie`, `holgresh` | Rapticor, Lord Prismwing and Grand Vizier Poolakacha`tei of the Wakening Land |
+| `halfling` | Bristlebane and the thieves of the Plane of Mischief; `gear` tunic, bowl (smooth hair), or laced, vest, sash, gloves, hat, mask, short |
+| `flower` | Posie the Librarian |
+| `ratman` | the Chetari and the Paebala of the Dragon Necropolis; `gear` vest, hook |
+| `ulthork`, `seahorse` | Ulth the Enraged and Fellspine of the Siren's Grotto |
+| `armor`, `lycanthrope` | Narmak Berreka, a suit of plate with nobody in it, and Xalgoti of the Tower of Frozen Shadow |
 | `elemental` | Master Yael and Ixiblat Fer |
 | `efreeti`, `djinn` | Noble Dojorn, the Overseer of Air, The Hand of Veeshan and Lord Doljonijiarnimorinar; the Sister of the Spire |
 | `imp`, `gorgon`, `pegasus`, `spiroc`, `bixie`, `faydrake` | the masters of the islands in the Plane of Sky |

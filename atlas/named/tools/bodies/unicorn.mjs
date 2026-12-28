@@ -1,0 +1,9 @@
+// A unicorn, as Galiel Spirithoof and Lithiniath: the horse of the pegasus without wings, with a long twisted horn on the brow.
+import pegasus from './pegasus.mjs';
+import { add, sub, mul, norm, lerp, clamp, smooth, tube, noise } from '../sculpt.mjs';
+export default () => {
+  const B = pegasus(); B.name = 'unicorn'; B.pieces = B.pieces.filter((p) => p.name !== 'wings'); delete B.slots.feather; B.slots.coat = { c: '#1f1a11', kind: 'skin', grain: 2.2 }; B.slots.mane = { c: '#17130f', kind: 'hair', grain: 1.9 }; B.slots.horn = { c: '#d8a83c', kind: 'horn' }; B.si = new Map(Object.keys(B.slots).map((s, i) => [s, i])); for (const p of B.pieces) if (p.name === 'body') { p.tris = [12500, 2600]; p.paint = (q, n) => { const a = .72 + .4 * noise(q[0] * 2, q[1] * 2, q[2] * 2), u = n ? smooth(.1, .9, n[1]) : 0, m = smooth(3.45, 3.75, q[2]) * smooth(5.4, 5.7, q[1]), l = smooth(2.2, .8, q[1]); return [a * (1 + 1.5 * u) * (1 - .5 * m) * (1 - .4 * l), a * (1 + 1.2 * u) * (1 - .5 * m) * (1 - .4 * l), a * (1 + .5 * u) * (1 - .5 * m) * (1 - .4 * l)]; }; }
+  const h0 = [0, 6.66, 2.66], h1 = [0, 5.80, 3.72], hd = norm(sub(h1, h0)), up = norm([0, hd[2], -hd[1]]), c = add(lerp(h0, h1, .20), mul(up, .20)), d = norm(add(mul(up, 1), mul(hd, .42))), L = 1.65, s = norm([1, 0, 0]), t = [0, d[2], -d[1]];
+  const N = B.piece('horn', { cell: .015, slot: 'horn', tris: [1900, 380], soft: .03, k: .012 }); for (let k = 0; k < 2; k++) N.add(tube(Array.from({ length: 34 }, (_, i) => { const u = i / 33, a = u * 26 + k * Math.PI, r = .040 * (1 - u); return add(add(c, mul(d, u * L)), add(mul(s, Math.cos(a) * r), mul(t, Math.sin(a) * r))); }), (u) => .066 * (1 - u) + .004), 'head'); N.paint = (p) => { const u = sub(p, c), k = clamp((u[0] * d[0] + u[1] * d[1] + u[2] * d[2]) / L), v = .75 + .4 * noise(p[0] * 9, p[1] * 9, p[2] * 9); return [v * (.85 + .3 * k), v * (.80 + .35 * k), v * (.7 + .5 * k)]; };
+  return B;
+};

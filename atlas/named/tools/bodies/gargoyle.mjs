@@ -1,0 +1,7 @@
+// A gargoyle of Velketor's Labyrinth, as Keljemor and Tijoely: the winged fiend of the imp, bare, with long horns, all of ice with a cold light in it.
+import imp from './imp.mjs';
+import { tube } from '../sculpt.mjs';
+export default () => {
+  const B = imp(), T = B.T; B.name = 'gargoyle'; B.pieces = B.pieces.filter((p) => !['cloth', 'silver', 'bands', 'claws', 'teeth'].includes(p.name)); const ice = (g) => ({ c: '#4a5cc8', kind: 'energy', grain: g }); B.slots = { skin: ice(1.5), eye: { c: '#e4f0ff', kind: 'glow' }, horn: ice(1.2), wing: ice(1.1) }; B.si = new Map(Object.keys(B.slots).map((s, i) => [s, i])); for (const p of B.pieces) if (p.name === 'body') p.hide = null; const base = (p) => { const v = .75 + .4 * Math.sin(p[1] * 2.2 + p[0]) * .5; return [v, v, v * 1.05]; }; for (const p of B.pieces) if (p.name !== 'eyes') p.paint = base;
+  const N = B.piece('horns', { cell: .015, slot: 'horn', tris: [1900, 380], k: .01 }); for (const q of [-1, 1]) { N.add(T.tube([[q * .16, .34, .10], [q * .30, .58, .10], [q * .40, .84, -.02], [q * .38, 1.12, -.20]], [.085, .070, .045, .006], { n: 16 }), 'head'); for (const [z, b] of [['L', 1], ['R', -1]]) if (b === q) for (let i = 0; i < 4; i++) { const w = B.J.wr, c = [q * (w[0] + .10 - .05 * i), w[1] - .72, w[2] + .42 - .13 * i]; N.add(tube([c, [c[0], c[1] - .20, c[2] + .02], [c[0] - q * .06, c[1] - .36, c[2] + .10]], [.055, .040, .005], { n: 6 }), 'fing' + z); } } N.paint = () => [1.3, 1.3, 1.35]; return B;
+};

@@ -28,6 +28,8 @@ const FS = /* glsl */`
 uniform sampler2D uD; uniform vec4 uPal[${MAXS}],uFin[${MAXS}],uStn[${MAXS}]; uniform vec3 uTone; uniform float uGhost,uSelf,uGain;
 varying vec3 vP,vR,vN,vW,vC; varying vec2 vU; varying float vA; flat varying float vS;
 vec3 wt; vec4 tri(sampler2D t,float s){ vec3 p=vP*s; return texture2D(t,p.zy)*wt.x+texture2D(t,p.xz)*wt.y+texture2D(t,p.xy)*wt.z; }
+float hs(vec2 p){ vec3 q=fract(vec3(p.xyx)*.1031); q+=dot(q,q.yzx+33.33); return fract((q.x+q.y)*q.z); }
+float vn(vec2 p){ vec2 i=floor(p),f=fract(p); f=f*f*(3.-2.*f); return mix(mix(hs(i),hs(i+vec2(1.,0.)),f.x),mix(hs(i+vec2(0.,1.)),hs(i+vec2(1.,1.)),f.x),f.y); }
 float ggx(vec3 n,vec3 v,vec3 l,float r){ vec3 h=normalize(v+l); float a=r*r,d=sat(dot(n,h)); d=d*d*(a*a-1.)+1.; return a*a/(3.1416*d*d)*.25/max(.12,sat(dot(l,h))); }
 void main(){
   int s=int(vS+.5); vec4 pal=uPal[s],fin=uFin[s],stn=uStn[s]; int k=int(fin.x+.5); float rough=fin.y,g=fin.z,metal=k==4||k==14?(uIndoor>.5?.45:1.):0.; /* a room has little to mirror: there metal shows its own colour too, or it would be black */ vec3 alb=pal.rgb*vC,N=normalize(vN),V=normalize(uCam-vW),em=vec3(0.); float alpha=1.,ao=vA; if((k==8||k==2||fin.w>.5)&&dot(N,V)<0.) N=-N;
@@ -38,7 +40,7 @@ void main(){
   else if(k==3){ vec4 d=tri(uD,1.6*g); h=d.r*.35+d.b*.4; hk=.022/g; alb*=.60+.7*m; alb=mix(alb,alb*1.7+.02,sat(b.r*1.5-.62)*.5); rough+=.2*(b.g-.5); }
   else if(k==4){ vec4 d=tri(uD,.8*g); h=d.b*.35+b.g*.4; hk=.012/g; rough=sat(rough+.35*(b.r-.5)+.15*(d.b-.5)); alb*=.72+.45*m; }
   else if(k==14){ vec2 q=(wt.x>.5?vP.zy:wt.y>.5?vP.xz:vP.xy)*15.*g; q.x+=.5*mod(floor(q.y*2.),2.); vec2 r=fract(q*vec2(1.,2.))-.5; float o=abs(length(r)-.32); h=1.-smoothstep(.0,.16,o); hk=.010/g; float fa=sat(1.6-fwidth(q.x)*2.2); h=mix(.55,h,fa); alb*=.40+.85*h; ao*=.72+.28*h; }
-  else if(k==5){ float w=tri(uNoise,.6*g).r*.35; vec2 q=vec2(vU.x*9.+w*2.,vU.y*.35); float st=texture2D(uNoise,q*vec2(.35,.05)*g).g*.6+texture2D(uNoise,q*vec2(1.1,.09)*g).r*.4; h=st; hk=.10/g; alb*=.45+1.05*st; rough=.6; }
+  else if(k==5){ /* hair: strands worked out here, since a picture with 256 greys shows steps when it is drawn out so far */ float X=vU.x*9.*g,Y=vU.y*g; X+=.9*vn(vec2(vU.x*5.,vU.y*1.3+3.)); if(g>2.2){ /* fur: short tufts that lie over each other */ Y*=4.5; X=X*.62+.7*vn(vec2(vU.x*7.+9.,vU.y*6.)); } vec2 f0=vec2(X*2.2,Y*.35),f1=vec2(X*6.,Y*.55+7.),f2=vec2(X*14.,Y*.8+3.); vec3 aw=1.-smoothstep(vec3(.35),vec3(1.1),vec3(fwidth(f0.x),fwidth(f1.x),fwidth(f2.x))); float s0=mix(.5,vn(f0),aw.x),s1=mix(.5,vn(f1),aw.y),s2=mix(.5,vn(f2),aw.z),st=s0*.40+s1*.36+s2*.24; h=s1*.6+s2*.3+s0*.6; hk=.030/g*aw.y; alb*=.30+1.35*st*(.82+.36*m); rough=.55; }
   else if(k==6){ vec4 d=tri(uD,.42*g),e=tri(uD,1.1*g); h=d.r+e.r*.22; hk=.030/g; float c=smoothstep(.12,.70,d.r); alb*=(.34+.72*c)*(.70+.36*d.g+.3*m); alb=mix(alb,alb*1.5,sat(a.g*1.5-.6)*.5); ao*=.55+.45*c; rough+=.45*(1.-c)-.08*d.g;
     if(pal.a>0.) alb=mix(alb,vec3(.42,.68,.74)*(.55+.6*d.g+.25*m)*(.35+.65*vC),pal.a*smoothstep(.52,1.,d.r)); // frost: pale scales with coloured edges
     if(stn.a>0.) alb=mix(alb,stn.rgb*(.45+.9*m)*(.4+.75*c),stn.a*smoothstep(fin.w,fin.w+3.5,vU.x+2.*a.r)); // a neck of another colour
