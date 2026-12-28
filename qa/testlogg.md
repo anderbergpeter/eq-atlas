@@ -1,0 +1,88 @@
+# EQ Atlas test log
+
+Kept by the QA explorer session. Only what has actually been tested is written here.
+
+- **computer**: Chrome without a window (headless) on a Windows laptop, mouse and keyboard simulated. Most walking tests drive the
+  page's own walking code, not a keyboard.
+- **simulated phone**: the same browser with a phone's screen size and touch. **No test has been made on a real phone**, and none
+  in a visible browser window by hand.
+- Times are local, approximate (when the result was written down, or the testing span). "local copy" means the same code served
+  on the test machine, "live" the published site.
+
+## Tests
+
+| Version | Date and time | What was tested | Device | Result |
+|---|---|---|---|---|
+| 0.1.7 | 12-27 about 20:15 | Velious: passages between zones | computer, local copy | QA-001 to QA-009 found |
+| 0.1.8 | 12-27 about 20:50 to 21:55 | QA-001 to QA-006 again; Crushbone | computer, local copy | QA-001 to QA-006 still there; QA-010 found |
+| 0.1.10 | 12-27 about 21:20 | Frame times with the monsters in the world | computer, local copy | Monsters are cheap; the cost is the world drawn every frame |
+| 0.1.11 | 12-27 about 21:25 to 22:20 | Retest of passages; 41 named searched in a wide and a narrow window | computer, local copy | QA-002, 003, 004, 006 fixed; QA-011 to QA-014 found |
+| 0.1.13 | 12-27 about 22:00 to 22:30 | Retest; every ladder | computer, local copy | QA-001, 004, 010 fixed; QA-012 still there; QA-015 found |
+| 0.1.14 | 12-27 about 22:20 to 22:35 | Places in Kael Drakkel one cannot leave | computer, local copy | QA-016 found |
+| 0.1.15 | 12-27 about 22:35 to 12-28 00:10 | Highpass Hold; zone lines, placement, boss colours | computer, local copy | QA-017 to QA-021 found |
+| 0.1.16 | 12-28 about 00:10 to 01:35 | All 246 entrance signs walked; Kael traps again | computer, local copy | QA-022, QA-023 found; some Kael traps left |
+| 0.1.17 | 12-28 about 01:35 | Retest of traps and boss colours | computer, local copy | One can get out of the traps; most colours changed, Lady Vox not |
+| 0.1.18 | 12-28 about 02:50 to 03:50 | Eleven rebuilt passages both ways; level views at the zone lines | computer, local copy | Passages pass; QA-021 fixed; QA-024, QA-025 found; two joins of QA-018 not moved |
+| 0.1.21 | 12-28 about 08:45 to 08:55 | The whole interface on phone sizes | simulated phone, local copy | QA-026 to QA-031 found |
+| 0.1.21 | 12-28 about 09:35 | Karnor's Castle entrance | computer, local copy | QA-032 found |
+| 0.1.21, 0.1.22 | 12-28 about 09:45 | Data over the net, memory, idle behaviour | computer and simulated phone, live | QA-033 found; stutter not measured |
+| 0.1.22 | 12-28 about 10:05 | Highpass ravine, cave cities, low flight, spawn layer | computer, local copy | QA-024 fixed (Oggok, Grobb, Rivervale); QA-034 to QA-036 found |
+| 0.1.24 | 12-28 about 10:05 to 10:45 | Karnor entrance again; camera at a named; 72 zone joins; clicking a named | computer and simulated phone, local copy | QA-032 fixed (32 of 32 walks); QA-037, QA-038 found; no fault in joins or clicking |
+| 0.1.25 | 12-28 about 11:00 to 11:15 | Camera at a named; zone name button, "Also here", views past walls, low flight | computer and simulated phone, local copy | QA-037, QA-038 fixed; QA-039 found; one marginal spot of QA-034 left |
+| 0.1.27 | 12-28 about 11:20 to 11:30 | Camera at a named: tap, drag, double tap, pinch, mouse wheel | computer and simulated phone, live | QA-037 to QA-039 fixed; QA-040, QA-041 found |
+| 0.1.28 | 12-28 about 11:35 | QA-040 and QA-041 again | simulated phone, live | Both fixed |
+
+Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26, 0.1.29, 0.1.30.
+
+## Faults
+
+"Fixed" means this session has tested it again and seen it gone. A fix that is only reported by the building session stays
+"open" here, with a note. "Fixed in" is the version that carries the fix.
+
+| Id | Fault | Found in | Status | Fixed in | Takes it |
+|---|---|---|---|---|---|
+| QA-001 | Kael Drakkel to Wakening Lands: the gate is a closed stone box | 0.1.7 | fixed | 0.1.13 | building session |
+| QA-002 | Ice bridge Iceclad to Eastern Wastes ends over the sea | 0.1.7 | fixed | 0.1.11 | building session |
+| QA-003 | Tower of Frozen Shadow cannot be entered on foot | 0.1.7 | fixed | 0.1.11 | building session |
+| QA-004 | Skyshrine: the pool at the portal is a trap | 0.1.7 | fixed | 0.1.11 | building session |
+| QA-005 | Plane of Growth: the way back hangs 274 units in the air | 0.1.7 | open (last checked in 0.1.8) | | building session |
+| QA-006 | Ledge before Velketor's door is broken | 0.1.7 | fixed | 0.1.11 | building session |
+| QA-007 | Cobalt Scar: a straight seam across the sea | 0.1.7 | open (not checked since) | | building session |
+| QA-008 | Eastern Wastes to Great Divide: a very long passage | 0.1.7 | open (not checked since) | | building session |
+| QA-009 | Kael: dark boxes and open shells on the ground (suspected) | 0.1.7 | open (not checked since) | | building session |
+| QA-010 | Crushbone: the ladders in the stream cannot be climbed | 0.1.8 | fixed | 0.1.13 | building session |
+| QA-011 | Velketor's ledge: the outer edge throws one up the mountain | 0.1.11 | open (not checked since) | | building session |
+| QA-012 | Way to Kedge Keep is dry and open to the world | 0.1.11 | open (last checked in 0.1.13) | | building session |
+| QA-013 | Narrow window: the card covers the lower part of a named | 0.1.11 | open (not retested as a whole; some still reach behind the card in 0.1.25) | | building session |
+| QA-014 | Veeshan's Peak: Silverwing's feet are under the floor | 0.1.11 | open (not checked since) | | Modelbuilder |
+| QA-015 | 17 ladders do not take one up to a floor | 0.1.13 | open (not checked since) | | building session |
+| QA-016 | Kael: places one cannot get out of | 0.1.14 | open, minor (one can get out by jumping since 0.1.17) | | building session |
+| QA-017 | Highpass Hold in the wrong place, meadow instead of gorges | 0.1.15 | fixed | 0.1.18 | building session |
+| QA-018 | Zone joins misplaced | 0.1.15 | open (two joins not moved in 0.1.18: Lake Rathetear to Rathe Mountains, Misty Thicket to Rivervale) | | building session |
+| QA-019 | Boss models with wrong colour or pattern | 0.1.15 | open (most changed in 0.1.17; Lady Vox not; not compared with references again) | | Modelbuilder |
+| QA-020 | At zone lines the game's corridor is gone or filled | 0.1.15 | open (partly better in 0.1.18) | | building session |
+| QA-021 | Wakening Land: the way into Skyshrine does not zone | 0.1.15 | fixed | 0.1.18 | building session |
+| QA-022 | Four pockets one walks into | 0.1.16 | open, minor (one can get out since 0.1.17) | | building session |
+| QA-023 | Zone signs high above the ground | 0.1.16 | open (not checked since) | | building session |
+| QA-024 | Cave cities filled by the land | 0.1.18 | fixed (Oggok, Grobb, Rivervale; Surefall Glade and Halas were only suspected and not rechecked) | 0.1.22 | building session |
+| QA-025 | A flat strip of water over the ground, Beholder's Maze to East Karana | 0.1.18 | open (not checked since) | | building session |
+| QA-026 | Phone: text runs out of the item window | 0.1.21 | open (reported fixed in 0.1.22, not retested) | | building session |
+| QA-027 | Phone held sideways gets the desktop layout | 0.1.21 | open (reported fixed in 0.1.22, not retested) | | building session |
+| QA-028 | Phone: the row of buttons is wider than the screen | 0.1.21 | open (still seen cut off in 0.1.28) | | building session |
+| QA-029 | Phone: text on top of text | 0.1.21 | open (reported partly fixed in 0.1.22, not retested) | | building session |
+| QA-030 | Phone: no jump, no tilt, help lists mouse and keys only | 0.1.21 | open (not retested) | | building session |
+| QA-031 | The named gallery on a phone | 0.1.21 | open (not retested) | | Modelbuilder |
+| (no id) | An iPhone may enlarge the text (suspected) | 0.1.21 | open (reported fixed in 0.1.22, not tested on an iPhone) | | building session |
+| QA-032 | One falls through the floor in Karnor's Castle entrance | 0.1.21 | fixed | 0.1.23 | building session |
+| QA-033 | A window without focus lowers its own graphics and saves it | 0.1.21 | open (reported fixed in 0.1.24, not retested) | | building session |
+| QA-034 | Oggok: a low flight ends under the city | 0.1.22 | open, marginal (1 spot of 589 checks left in 0.1.25) | | building session |
+| QA-035 | Spawn labels hang in the air where the land is below height 0 | 0.1.22 | open (not retested) | | building session |
+| QA-036 | Gorge walls before Highpass Hold, cosmetic | 0.1.22 | open (not retested) | | building session |
+| QA-037 | First touch or click at a named lifts the camera out of the room | 0.1.24 | fixed | 0.1.25 | building session |
+| QA-038 | Two quick taps or clicks at a named send the camera far away | 0.1.24 | fixed | 0.1.25 | building session |
+| QA-039 | Pinching or scrolling out from a named indoors throws the camera to the surface | 0.1.25 | fixed | 0.1.27 | building session |
+| QA-040 | Cekenar: the first tap moves the camera closer | 0.1.27 | fixed | 0.1.28 | building session |
+| QA-041 | Phone: the note on closing the card is never shown | 0.1.27 | fixed | 0.1.28 | building session |
+
+Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
+to the wiki's places; this has not been tested.
