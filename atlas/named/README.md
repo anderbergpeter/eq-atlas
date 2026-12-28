@@ -14,7 +14,7 @@ wiki we take facts only, each with a link.
 | `facts.js`, `facts.css` | show them in a card, with an item window like the one in the game under the mouse |
 | `item-icons.js`, `item-icons.webp` | the pictures in the item window. They look like those of the game, but every one is sculpted and painted by `tools/icons.mjs`. Loaded by `facts.js` |
 | `figures.js` | loads the models, dresses them, picks the level of detail, moves them |
-| `idle.js` | the movements. The word before the dash in the name of a body tells how it moves: `dragon-green` moves as `dragon`. `KIN` says what each kin does when its temper shows |
+| `idle.js` | the movements. The word before the dash in the name of a body tells how it moves: `dragon-green` moves as `dragon`, unless `idle` has a movement under the full name, as `sarnak-golem`. `KIN` says what each kin does when its temper shows |
 | `models/` | the finished models, written by the sculptor |
 | `tools/` | the sculptor and one file per body |
 | `index.html`, `gallery.*` | the gallery |
@@ -45,7 +45,7 @@ wiki we take facts only, each with a link.
 | `zone` | required | short name of the zone, as in `atlas/data/zones.json` |
 | `source` | required | the page that the facts come from |
 | `loc` | | `[first, second]` or `[first, second, height]`, in the order that `/loc` prints them. A list of such spots if there are several |
-| `stand` | | `[first, second]` or `[first, second, height]`, for one that wanders: where the map puts it if `loc` is on a steep hill or in a wall, or if the wiki gives no `loc` at all. It must be a place where it can walk in the game, and `note` says that it roams. `loc` stays as the wiki has it. Give the height where there are floors above each other |
+| `stand` | | `[first, second]` or `[first, second, height]`, for one that wanders: where the map puts it if `loc` is on a steep hill or in a wall, or if the wiki gives no `loc` at all. Also for one that comes at the very spot of another: then it stands beside it. It must be a place where it can walk in the game, and `note` says that it roams. `loc` stays as the wiki has it. Give the height where there are floors above each other |
 | `level` | | text, so that `"30-33"` works |
 | `race`, `class` | | as on the wiki |
 | `floor`, `where` | | in words, when there is no exact spot |
@@ -122,7 +122,7 @@ times in the Temple of Veeshan and 1.5 times for the warders of the Sleeper. Cor
 `node atlas/named/tools/build.mjs [body …]` sculpts the bodies and writes `models/`. No packages are needed.
 A body is a file in `tools/bodies/` that puts together soft shapes with `tools/sculpt.mjs`. `dragonkit.mjs` builds
 every dragon, with or without wings, `headkit.mjs` holds the heads, one for each colour, `brutekit.mjs` the giants and `giantkit.mjs` plain people, men, women and dwarves. `wearkit.mjs` has clothes for them and `iksarkit.mjs` the head and scales of an iksar, `frogkit.mjs` frogloks, alive and dead, `furkit.mjs` fur, `beastkit.mjs` four-legged beasts with paws and a coat, `folkkit.mjs` slender men and women with hair, breeches, shoes and clothes that follow the body (`over`), `wingkit.mjs` the wings of birds, bats and insects, so a new kin is mostly a list of
-lengths and colours.
+lengths and colours. In `giantkit.mjs` `slope` says how much the shoulders slope (0 for beasts with arms of their own) and `full` how broad a woman's ribs and shoulders are (less for fairies).
 
 | Body | For |
 | --- | --- |
@@ -165,9 +165,11 @@ lengths and colours.
 | `gorilla`, `yeti` | The Tangrin and, with raw patches (`rot`), Gullerback; Halara |
 | `griffin`, `centaur`, `aviak`, `bear` | Callowwing, Kroldir Thunderhoof, Knari Morawk, Iceberg and Bristletoe |
 | `fairy` | Mina Glimmerwing (with the gear `gown`) and Whimsy Larktwitter |
-| `barbarian`, `person-ranger`, `gnome-mage` | Martar and Karg IceBear, Marik Clubthorn and Brother Qwinn; Holly Windstalker and Atwin Keladryn; Jennus Lyklobar; the barbarian's `gear` axes, vest and kilt |
+| `barbarian`, `person-ranger`, `gnome-mage` | Martar and Karg IceBear, Marik Clubthorn and Brother Qwinn; Holly Windstalker and Atwin Keladryn; Jennus Lyklobar; the barbarian's `gear` axes, vest, kilt, and for Hadden tartan, woad (the blue paint) and pole |
 | `troll`, `mummy` | Lynuga and Gharg Oberbord; Rahotep |
-| `sarnak-warrior` | the captains, foremen and masters of Chardok, The Kly, and The Bridge Keeper in stone; `gear` blade |
+| `sarnak-warrior` | the captains, foremen and masters of Chardok, The Kly; `gear` blade |
+| `sarnak-golem` | Construct of Sathir and The Bridge Keeper |
+| `hand-iksar` | Hangnail of Karnor's Castle: a hand taller than a man, with a ring and a spiked dome over the wrist |
 | `mermaid`, `shark` | the kelpmaidens and the sharks of Kedge Keep |
 | `erudite` | the erudites and their ghosts in the Hole, Jelquar the Soulslayer; `gear` hood, skirt, sword, hair |
 | `panda`, `sabertooth`, `snake` | Giang Yin, Snowbeast and Slyder the Ancient of the Stonebrunt Mountains |
@@ -192,7 +194,7 @@ lengths and colours.
 | `kobold`, `spider-banded` | the kobolds and the spiders of Nagafen's Lair |
 | `myconid`, `cube`, `beetle-pox` | the myconid spore king, the crypt caretaker and the scarabs of Old Sebilis |
 | `clockwork` | CWG Model EXG |
-| `chokidai` | Hangnail of Karnor's Castle |
+| `chokidai` | Deathfang of Chardok |
 | `drolvarg` | the warlord and the captain of Karnor's Castle |
 | `iksar`, `iksar-flayed`, `skeleton-iksar` | the sentry of Sathir, the ghosts of the City of Mist and, with `gear` plate, High Scale Kirn and Haggle Baron Dalnir; the undead jailer; the iksar skeletons of Karnor's Castle and Kurn's Tower, `gear` sword, mace |
 | `burynai` | Bargynn; `gear` cap |
@@ -226,6 +228,7 @@ const f = await N.spawn(list[0], new THREE.Vector3(x, y, z), yaw);
 N.update(camera, seconds, dt, innerHeight, seen);
 
 const { eye, target } = N.front(f, camera.fov, camera.aspect); // a good place to look at it from, for a search
+const hit = N.pick(ray, touch ? 14 : 4, wall); // which figure lies under the pointer: { f, e, d } or null; wall is how far off something else stops the ray
 
 N.remove(f);
 ```

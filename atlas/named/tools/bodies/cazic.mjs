@@ -6,7 +6,7 @@ import { headAt, hand } from './parts.mjs';
 import { fb, wear } from './wearkit.mjs';
 export default () => {
   const S2 = (q) => [[q * .62, 3.96, .10], [q * 1.10, 3.62, .28], [q * 1.16, 3.06, .74]];
-  const B = brute('cazic', { head: [0, 5.42, 1.06], headS: 1.22, tilt: .72, J: { hip: [.46, 2.62, 0], knee: [.74, 1.55, .28], ankle: [.86, .42, -.06], sh: [1.34, 4.94, .05], el: [2.10, 3.66, .02], wr: [2.14, 2.60, .60] },
+  const B = brute('cazic', { slope: 0, head: [0, 5.42, 1.06], headS: 1.22, tilt: .72, J: { hip: [.46, 2.62, 0], knee: [.74, 1.55, .28], ankle: [.86, .42, -.06], sh: [1.34, 4.94, .05], el: [2.10, 3.66, .02], wr: [2.14, 2.60, .60] },
     rig: Object.fromEntries([[1, 'L'], [-1, 'R']].flatMap(([q, z]) => { const [s, e, w] = S2(q); return [['suarm' + z, ['spine', s]], ['sfarm' + z, ['suarm' + z, e]], ['shand' + z, ['sfarm' + z, w]]]; })),
     slots: { skin: { c: '#372413', kind: 'skin', grain: 1.5 }, nail: { c: '#2c1a10', kind: 'horn', grain: 1 }, hide: { c: '#3e200c', kind: 'leather', grain: 1.4 }, eye: { c: '#e8b43a', kind: 'glow' }, spike: { c: '#24120a', kind: 'horn', grain: 1 } } }), T = B.T, J = B.J;
   // the flesh runs in cords, as roots do

@@ -4,7 +4,7 @@ import { add, sub, mul, norm, lerp, clamp, smooth, ball, box, egg, limb, tube, f
 import { giant, X, both } from './giantkit.mjs';
 import { fb } from './wearkit.mjs';
 export default () => {
-  const B = giant('totem', { m: .8, w: .95, stance: .50, arm: .30, head: [0, 6.10, .10], headS: 1, slots: { wood: { c: '#3e3526', kind: 'skin', grain: 2.6 }, dark: { c: '#2c1f1c', kind: 'skin', grain: 2.6 }, band: { c: '#2a2138', kind: 'skin', grain: 2 }, eye: { c: '#9a7ae0', kind: 'glow' } } }), T = B.T, J = B.J;
+  const B = giant('totem', { slope: 0, m: .8, w: .95, stance: .50, arm: .30, head: [0, 6.10, .10], headS: 1, slots: { wood: { c: '#3e3526', kind: 'skin', grain: 2.6 }, dark: { c: '#2c1f1c', kind: 'skin', grain: 2.6 }, band: { c: '#2a2138', kind: 'skin', grain: 2 }, eye: { c: '#9a7ae0', kind: 'glow' } } }), T = B.T, J = B.J;
   // carving: a spiral round c on the front, cut to depth
   const spiral = (x, y, c, R, n = 3.2) => { const u = x - c[0], v = y - c[1], r = Math.hypot(u, v); if (r > R) return 0; const a = Math.atan2(v, u) * (c[0] < 0 ? -1 : 1) / 6.2832, f = (r / R * n - a + 9) % 1; return smooth(.30, .10, Math.abs(f - .5)) * smooth(R, R * .88, r); };
   const cuts = (x, y, z) => { let d = 0; if (z > .05 && y > 3.3 && y < 5.4) { d = Math.max(spiral(x, y, [.36, 4.94], .33), spiral(x, y, [-.36, 4.94], .33), spiral(x, y, [0, 4.08], .36, 3.6)); d = Math.max(d, smooth(.022, .008, Math.abs(Math.abs(y - 4.52) - .05 - .04 * Math.cos(x * 9))) * smooth(.8, .7, Math.abs(x))); } if (Math.abs(x) > .78 && y > 3.0) d = Math.max(d, smooth(.03, .010, Math.abs(((y * 2.6 + Math.abs(Math.sin(Math.atan2(z, Math.abs(x) - 1) * 2)) * .4) % 1) - .5) * .4)); return d; };

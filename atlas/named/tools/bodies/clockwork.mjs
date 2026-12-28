@@ -4,7 +4,7 @@ import { add, sub, mul, norm, lerp, clamp, smooth, ball, egg, box, limb, tube, r
 import { giant, X, both } from './giantkit.mjs';
 import { fb, wear } from './wearkit.mjs';
 export default () => {
-  const B = giant('clockwork', { m: .72, w: .92, drop: 1.10, headS: 2.05, head: [0, 5.30, .10], tilt: .03, J: { hip: [.36, 2.28, 0], knee: [.50, 1.32, .10], ankle: [.56, .38, -.04], sh: [.94, 3.98, -.02], el: [1.34, 3.12, -.06], wr: [1.46, 2.38, .28] }, slots: {
+  const B = giant('clockwork', { slope: 0, m: .72, w: .92, drop: 1.10, headS: 2.05, head: [0, 5.30, .10], tilt: .03, J: { hip: [.36, 2.28, 0], knee: [.50, 1.32, .10], ankle: [.56, .38, -.04], sh: [.94, 3.98, -.02], el: [1.34, 3.12, -.06], wr: [1.46, 2.38, .28] }, slots: {
     plate: { c: '#1c2418', kind: 'horn', rough: .38, grain: .6, stain: ['#3a2412', .5] }, brass: { c: '#4a3c20', kind: 'horn', rough: .32 }, joint: { c: '#121513', kind: 'leather', grain: 2 }, lamp: { c: '#7ff2ff', kind: 'glow' } } }), T = B.T, J = B.J; B.reach = 8;
   const P = B.piece('plates', { cell: .027, slot: 'plate', tris: [11500, 2300], soft: .03, k: .0 }), R = B.piece('rivets', { cell: .018, slot: 'brass', tris: [5200, 900], k: 0 }), D = B.piece('joints', { cell: .034, slot: 'joint', tris: [2800, 600], soft: .04, k: .04 });
   const riv = (c, n, b, r = .036) => R.add(egg(add(c, mul(n, .004)), [r, r * .6, r], frame(n)), b);

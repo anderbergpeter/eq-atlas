@@ -6,7 +6,7 @@ import { fb, wear, front, belt, boots, cuff, robe, folds } from './wearkit.mjs';
 export default () => {
   const B = man('person-vampire', { face: { ear: .85, point: .2, cheek: 1.35, brow: 1.35, slant: .75, jaw: .92, nose: 1.05, noseW: .85, gaunt: .55, open: .019 }, fangs: true, elf: 1.0, iris: [.32, .10, .06], white: [.9, .84, .74], make: { hollow: .70, brows: .5 }, lip: [.62, .34, .38], slots: {
     skin: { c: '#a3a9b8', kind: 'skin', grain: 2.6 }, hair: { c: '#c4c8ce', kind: 'hair' }, coat: { c: '#4a2412', kind: 'leather', grain: 1.4 }, trim: { c: '#7a3c16', kind: 'leather', grain: 1.4 }, dark: { c: '#121318', kind: 'cloth', grain: 1.4 }, pale: { c: '#8e8e92', kind: 'cloth' }, boot: { c: '#a4480e', kind: 'leather', grain: 1.6 }, metal: { c: '#a8acb2', kind: 'horn', rough: .32 } },
-    hide: (p) => p[1] < 3.0 && Math.abs(p[0]) < .75 }), J = B.J, S = B.S;
+    hide: (p) => p[1] < 3.0 && Math.abs(p[0]) < .66 }), J = B.J, S = B.S;
   sweep(B, { back: 0, brow: .20 });
   breeches(B, 'dark', { t: .47 }); const Se = B.piece('seams', { cell: .014, slot: 'pale', tris: [1200, 240], k: 0 }); both((q, z) => { const h = X(q, J.hip), k = X(q, J.knee), a = X(q, J.ankle); Se.add(tube([add(h, [q * .30, .15, .02]), add(lerp(h, k, .5), [q * .285, 0, .06]), add(k, [q * .19, 0, .02])], .022, { n: 8 }), 'thigh' + z).add(tube([add(k, [q * .19, 0, .02]), add(lerp(k, a, .3), [q * .18, 0, -.05])], .021, { n: 6 }), 'shin' + z); });
   const Bo = B.piece('boots', { cell: .021, slot: 'boot', tris: [3400, 700], soft: .05, k: .04 }); boots(Bo, B, { top: .42, r: [.205, .125], L: .95, toe: [.135, .085, .22] }); Bo.paint = wear(5, .62, .7); both((q, z) => { const k = X(q, J.knee), a = X(q, J.ankle); cuff(Bo, k, a, .38, .50, .222, .212, 'shin' + z, .01); });
