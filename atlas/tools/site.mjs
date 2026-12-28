@@ -10,8 +10,8 @@ if (job === 'build') {
   fs.rmSync(OUT, { recursive: true, force: true }); let bytes = 0, big = 0, n = 0;
   for (const f of files) { const a = path.join(ROOT, f), b = path.join(OUT, f), s = fs.statSync(a).size; if (s > 25 * 1024 * 1024) throw new Error(f + ' is larger than the host takes (25 MiB)'); fs.mkdirSync(path.dirname(b), { recursive: true });
     if (f.endsWith('.html')) { let t = fs.readFileSync(a, 'utf8').replace(MARK, ''); if (site) t = t.replaceAll(OLD, site); fs.writeFileSync(b, t); } else try { fs.linkSync(a, b); } catch { fs.copyFileSync(a, b); } bytes += s; big = Math.max(big, s); n++; }
-  // what carries its version in the address may be kept for good; the pages and version.json are asked for anew each time
-  fs.writeFileSync(path.join(OUT, '_headers'), ['open', 'tex', 'named/models', 'js', 'css'].map((d) => `/atlas/${d}/*\n  Cache-Control: public, max-age=31536000, immutable\n`).join('') + '/vendor/*\n  Cache-Control: public, max-age=86400\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n');
+  // kept for an hour and then asked for anew, which costs nothing when it is unchanged. Not for good: the host puts the same line on its 404s, and in the first minute after an upload some of the new files answer 404. The pages and version.json are asked for anew each time
+  fs.writeFileSync(path.join(OUT, '_headers'), ['open', 'tex', 'named/models', 'js', 'css'].map((d) => `/atlas/${d}/*\n  Cache-Control: public, max-age=3600, stale-while-revalidate=604800\n`).join('') + '/vendor/*\n  Cache-Control: public, max-age=86400\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n');
   fs.writeFileSync(path.join(ROOT, 'wrangler.jsonc'), JSON.stringify({ name: 'eq-atlas', compatibility_date: '2026-12-01', assets: { directory: './dist', html_handling: 'auto-trailing-slash' } }, null, 2) + '\n');
   if (n > 19990) throw new Error('more files than the host takes'); console.log(n, 'files', (bytes / 1e6).toFixed(0), 'MB, largest', (big / 1e6).toFixed(1), 'MB', site || '(address not set)');
 } else if (job === 'moved' || job === 'back') {
