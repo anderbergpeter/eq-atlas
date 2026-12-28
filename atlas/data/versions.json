@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.25",
+  "new": [
+   "New looks: the Avatar of War in gold, stronger frogloks and ghouls of Guk, taller minotaurs, and wings that fold and open",
+   "Flying low over Oggok, Grobb and Rivervale no longer takes you under the streets",
+   "Spawn names lie on the ground also in deep valleys, as in The Wakening Land and Kael Drakkel",
+   "Hadden and his campfire stand on dry land, and the gorge before Highpass Hold has lost its green teeth"
+  ]
+ },
+ {
   "v": "0.1.24",
   "new": [
    "Click or tap one of the named to open its facts, also inside dungeons and while walking",
