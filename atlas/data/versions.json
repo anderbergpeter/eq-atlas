@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.53",
+  "at": "2026-12-28T18:47Z",
+  "new": [
+   "On the low graphics steps the picture turns sharp when one stands still and looks at one of the named. As soon as one moves it is as before, so walking stays as smooth"
+  ]
+ },
+ {
   "v": "0.1.52",
   "at": "2026-12-28T18:28Z",
   "new": [
