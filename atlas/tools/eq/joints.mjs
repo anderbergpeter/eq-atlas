@@ -16,10 +16,12 @@ export const JOINTS = [
   { a: 'qeytoqrg', b: 'qrg', d: [28.57, -6.59, -5813.27], y: [-40, 60], A: [box(-225, -50, -5250, -5200)], B: [box(-225, -50, -5200, -5120)] },
   { a: 'everfrost', b: 'halas', d: [-448.31, 0, -4432.19], y: [-40, 80], A: [box(-560, -330, -3880, -3748)], B: [box(-480, -330, -3748, -3620)] },
   { a: 'beholder', b: 'eastkarana', d: [-1640.92, 21, 4763.79], y: [-120, 300], A: [box(-200, 900, 1180, 2700)], B: [box(-60, 1200, -1200, 1180)] },
+  { a: 'gfaydark', b: 'lfaydark', sky: true, d: [-86.25, 0, 4806.94], y: [-60, 175], A: [box(985, 1180, 2630, 2800)], B: [box(985, 1180, 2496, 2630)] },
+  { a: 'lfaydark', b: 'steamfont', sky: true, K: [box(2090, 2196, -1230, -860)], d: [4397.38, 108.47, -334.31], y: [-60, 260], A: [box(2196, 2400, -1240, -860)], B: [box(1980, 2196, -1240, -860)] },
   { a: 'lakerathe', b: 'southkarana', d: [0, 0, -12944], y: [-60, 110], A: [box(-1400, -1100, -4600, -4376)], B: [box(-1360, -1080, -4376, -3960)] },
 ];
 /** the pieces a zone leaves out: {p: its outline, y: [from, to]} in its own coordinates */
-export const left = (z) => JOINTS.flatMap((j) => j.a === z ? j.A.map((p) => ({ p, y: j.y })) : j.b === z ? j.B.map((p) => ({ p: p.map(([x, k]) => [x - j.d[0], k - j.d[2]]), y: j.y.map((v) => v - j.d[1]) })) : []);
+export const left = (z) => JOINTS.flatMap((j) => j.a === z ? j.A.map((p) => ({ p, y: j.y, soft: soft(j) })) : j.b === z ? j.B.map((p) => ({ p: p.map(([x, k]) => [x - j.d[0], k - j.d[2]]), y: j.y.map((v) => v - j.d[1]), soft: soft(j) })) : []); const soft = (j) => j.sky && ![j.a, j.b].some((z) => z === 'highpass' || z === 'eastkarana');
 /** open to the sky, and so narrow that the land is too coarse for them: the pieces a zone keeps, drawn face by face as the client has them. K: when a keeps less than all that b leaves out; Kb: what of b's own way goes on like that */
 export const gorges = (z) => JOINTS.filter((j) => j.sky).flatMap((j) => j.a === z ? (j.K || j.B).map((p) => ({ p, y: j.y })) : j.b === z ? [...j.A, ...(j.Kb || [])].map((p) => ({ p: p.map(([x, k]) => [x - j.d[0], k - j.d[2]]), y: j.y.map((v) => v - j.d[1]) })) : []);
 /** does a spot lie on the line where the neighbour's half goes on? */
@@ -27,9 +29,9 @@ export const seam = (z, x, k) => (seams[z] ||= left(z).map((c) => sides(c.p))).s
 const sides = (p) => { let A = 0; for (let i = 0; i < p.length; i++) { const [a, b] = [p[i], p[(i + 1) % p.length]]; A += a[0] * b[1] - b[0] * a[1]; } const w = Math.sign(A); return p.map((a, i) => { const b = p[(i + 1) % p.length], l = Math.hypot(b[0] - a[0], b[1] - a[1]), nx = -(b[1] - a[1]) / l * w, nz = (b[0] - a[0]) / l * w; return [nx, nz, -(nx * a[0] + nz * a[1])]; }); };
 export const within = (c, x, y, z) => { c.s ||= sides(c.p); return y > c.y[0] && y < c.y[1] && c.s.every(([a, b, d]) => a * x + b * z + d >= 0); };
 /** takes those pieces out of the zone's surfaces, cutting the triangles that reach over the edge. high: at any height */
-export function cut(z, meshes, inst, SKIP, high) {
+export function cut(z, meshes, inst, SKIP, high, N = [0, 0]) {
   const L = left(z); if (!L.length) return; for (const c of L) {
-    c.s = sides(c.p); const x0 = Math.min(...c.p.map((p) => p[0])), x1 = Math.max(...c.p.map((p) => p[0])), z0 = Math.min(...c.p.map((p) => p[1])), z1 = Math.max(...c.p.map((p) => p[1]));
+    if (N[0] || N[1]) c.p = c.p.map(([x, k]) => [x + N[0], k + N[1]]); c.s = sides(c.p); if (high && c.soft) c.s = c.s.map(([a, b, d]) => [a, b, d - 14]); /* the brims of both go a little way over each other, or a slit is left */ const x0 = Math.min(...c.p.map((p) => p[0])), x1 = Math.max(...c.p.map((p) => p[0])), z0 = Math.min(...c.p.map((p) => p[1])), z1 = Math.max(...c.p.map((p) => p[1]));
     for (const m of meshes) { const N = m.pmat.length, n0 = m.pos.length / 3, cw = m.col ? m.col.length / n0 : 0, add = { pos: [], uv: [], col: [], idx: [], pmat: [], solid: [] }; let gone = -1;
       for (let t = 0; t < N; t++) { if (m.mats[m.pmat[t]]?.gone) continue; const I = [0, 1, 2].map((q) => m.idx[t * 3 + q]), V = I.map((i) => [-m.pos[i * 3 + 1], m.pos[i * 3 + 2], -m.pos[i * 3]]); if (V.every((p) => p[0] <= x0) || V.every((p) => p[0] >= x1) || V.every((p) => p[2] <= z0) || V.every((p) => p[2] >= z1) || (!high && V.some((p) => p[1] < c.y[0] || p[1] > c.y[1]))) continue;
         // corners are written as shares of the three old ones
@@ -39,3 +41,8 @@ export function cut(z, meshes, inst, SKIP, high) {
       for (const k of ['pos', 'uv', 'col', 'idx', 'pmat', 'solid']) if (add[k].length) { const a = m[k]; if (Array.isArray(a)) a.push(...add[k]); else { const T = k === 'idx' && a.BYTES_PER_ELEMENT < 4 ? Uint32Array : a.constructor, b = new T(a.length + add[k].length); b.set(a); b.set(add[k], a.length); m[k] = b; } } }
     for (let i = inst.length - 1; i >= 0; i--) if (within(c, -inst[i].y, inst[i].z + 2, -inst[i].x)) inst.splice(i, 1); }
 }
+/** A ravine between two hills is a piece of the land: is this spot (own coordinates) on one, on its walls or on the brim above it? {to: the neighbour, w: 0 in one's own land, .5 on the line} */
+const RIM = 120, away = (p, x, k) => { p.s ||= sides(p); if (p.s.every(([a, b, d]) => a * x + b * k + d >= 0)) return 0; let m = 1e9; p.forEach((a, i) => { const b = p[(i + 1) % p.length], ux = b[0] - a[0], uz = b[1] - a[1], t = Math.max(0, Math.min(1, ((x - a[0]) * ux + (k - a[1]) * uz) / (ux * ux + uz * uz))); m = Math.min(m, Math.hypot(x - a[0] - ux * t, k - a[1] - uz * t)); }); return m; };
+const MADE = new Set(['highpass', 'eastkarana']); // crag.mjs draws these
+export const lands = (z) => JOINTS.some((j) => j.sky && (j.a === z || j.b === z) && !MADE.has(j.a) && !MADE.has(j.b));
+export function land(z, x, y, k) { let r = null, best = RIM; for (const j of JOINTS) { if (!j.sky || j.a !== z && j.b !== z || MADE.has(j.a) || MADE.has(j.b)) continue; const o = j.a === z ? [0, 0, 0] : j.d, X = x + o[0], Y = y + o[1], Z = k + o[2]; if (Y < j.y[0] - 40 || Y > j.y[1] + 40) continue; const d = Math.min(...[...(j.a === z ? j.B : [...j.A, ...(j.Kb || [])])].map((p) => away(p, X, Z))); if (d > best) continue; best = d; const s = Math.min(...(j.a === z ? j.A : j.B).map((p) => away(p, X, Z))); r = { to: j.a === z ? j.b : j.a, w: .5 * Math.max(0, 1 - s / 90) }; } return r; }
