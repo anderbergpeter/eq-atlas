@@ -165,7 +165,7 @@ lengths and colours.
 | `gorilla`, `yeti` | The Tangrin and, with raw patches (`rot`), Gullerback; Halara |
 | `griffin`, `centaur`, `aviak`, `bear` | Callowwing, Kroldir Thunderhoof, Knari Morawk, Iceberg and Bristletoe |
 | `fairy` | Mina Glimmerwing (with the gear `gown`) and Whimsy Larktwitter |
-| `barbarian`, `person-ranger`, `gnome-mage` | Martar and Karg IceBear, Marik Clubthorn and Brother Qwinn; Holly Windstalker and Atwin Keladryn; Jennus Lyklobar |
+| `barbarian`, `person-ranger`, `gnome-mage` | Martar and Karg IceBear, Marik Clubthorn and Brother Qwinn; Holly Windstalker and Atwin Keladryn; Jennus Lyklobar; the barbarian's `gear` axes, vest and kilt |
 | `troll`, `mummy` | Lynuga and Gharg Oberbord; Rahotep |
 | `sarnak-warrior` | the captains, foremen and masters of Chardok, The Kly, and The Bridge Keeper in stone; `gear` blade |
 | `mermaid`, `shark` | the kelpmaidens and the sharks of Kedge Keep |
@@ -181,7 +181,9 @@ lengths and colours.
 | `lizardman` | the Tae Ew of Cazic-Thule; `gear` sword |
 | `ogre` | the ogres of Najena and Trunt of Nurga; `gear` spear, plate |
 | `ooze`, `devourer` | the living fluids and the toothed worms of the Howling Stones, and the devourers of the Swamp of No Hope |
-| `gnome-tinker` | a gnome in working clothes |
+| `gnome-tinker` | a gnome in working clothes; the plain `gnome` with `gear` buns is a lady |
+| `kerran`, `basilisk`, `rat` | Shazda Kaekwon; Petrifin of the Rathe Mountains; Flotsam and Jetsam of Dagnor's Cauldron |
+| `armadillo`, `wasp` | Dunedigger of the Northern Desert of Ro; Crookstinger of the Lesser Faydark |
 | `person-vampire`, `person-vampiress` | the vampires of Castle Mistmoore; `gear` coat or shirt, elf, fangs, sword |
 | `person-knight`, `person-mage`, `person-lady` | people and elves in plate, in a buttoned robe, and in a gown, a red dress or mail; `gear` elf (pointed ears), sword, tabard, gown, sleeves, hood, red, mail, dagger |
 | `goblin` | the goblins of Solusek's Eye; `gear` sword |
