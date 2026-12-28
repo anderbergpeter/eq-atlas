@@ -1,5 +1,11 @@
 [
  {
+  "v": "0.1.31",
+  "new": [
+   "On phones the keyboard no longer corrects what you type in the search box"
+  ]
+ },
+ {
   "v": "0.1.30",
   "new": [
    "25 monsters moved to where the P99 wiki has them, among them the dragons Glati, Honvar, Onava, Uiliak and Myga in Western Wastes, Narandi the Wretched, Phurzikon, Gullerback, Giang Yin and Grachnist the Destroyer"
