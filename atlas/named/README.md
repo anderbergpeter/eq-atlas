@@ -118,8 +118,12 @@ minotaur 9, a drolvarg 11, a dragon of the old world 21. So **the height in the 
 gives Lord Nagafen the 21 feet that a picture of a raid shows. The usual size of each race is in the
 [table of EQEmu](https://github.com/EQEmu/Server/blob/master/common/races.cpp); one of the named can be larger than its race.
 
-How large the game shows its dragons and giants is not written down anywhere that we have found, so **the sizes of the
-big ones are estimates** from pictures with players beside them. Lord Nagafen is checked against a picture of a raid: about 21 feet to the head.
+The giants have the usual size of their race in that table: 21 for the giants of the hills, the desert and the fire and for the cyclopes, 20 for storm giants, 22 for
+frost giants and 27 for forest giants, so 22 to 30 feet. Pictures with players beside Cazel, a sand giant, Dlammaz Stormslayer and King Tranix agree. King Tormax is
+as tall as his guards in the picture of his hall.
+
+How large the game shows its dragons is not written down anywhere that we have found, so **the sizes of the dragons
+are estimates** from pictures with players beside them. Lord Nagafen is checked against a picture of a raid: about 21 feet to the head.
 The dragons of the old world and Kunark have his size. In Velious the pictures show them larger beside the players: 1.45
 times in the Temple of Veeshan and 1.5 times for the warders of the Sleeper. Corrections are welcome.
 
@@ -142,6 +146,7 @@ lengths and colours. In `giantkit.mjs` `slope` says how much the shoulders slope
 | `seadragon` | Faydedar, Kelorek`Dar, Lord Koi`Doken |
 | `wurm`, `wyvern`, `drake` | Dagarn the Destroyer, Mraaka and Blizzent; Ikatiar the Venom, Tsiraka and Yvolcarn; Eashen of the Sky (hangs in the air) and Azureake |
 | `avatar`, `stormgiant` | The Avatar of War; King Tormax, Derakor the Vindicator and the storm giants of Kael Drakkel; `gear` sword |
+| `hillgiant`, `sandgiant` | Timbur the Tiny, Gornit and the Nightfall Giant, `gear` beard, cap; Cazel with headcloth and sash |
 | `frostgiant` | the frost giants of Kael Drakkel and the Great Divide; `gear` studs, sword, beard, moustache |
 | `coldain` | the dwarves of the Icewell Keep; `gear` plate, helm, shield, or coat |
 | `kodiak`, `yakman`, `shardwurm` | Icetooth and Grizznot, bears though the wiki calls them walrus men; Yaka Razorhoof; Shardtooth |
