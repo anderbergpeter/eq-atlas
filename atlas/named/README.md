@@ -15,6 +15,7 @@ wiki we take facts only, each with a link.
 | `item-icons.js`, `item-icons.webp` | the pictures in the item window. They look like those of the game, but every one is sculpted and painted by `tools/icons.mjs`. Loaded by `facts.js` |
 | `figures.js` | loads the models, dresses them, picks the level of detail, moves them |
 | `idle.js` | the movements. The word before the dash in the name of a body tells how it moves: `dragon-green` moves as `dragon`, unless `idle` has a movement under the full name, as `sarnak-golem`. `KIN` says what each kin does when its temper shows |
+| `wings.js` | how wings fold and open: worked out from the body itself, for those that stand on the ground |
 | `models/` | the finished models, written by the sculptor |
 | `tools/` | the sculptor and one file per body |
 | `index.html`, `gallery.*` | the gallery |
@@ -64,7 +65,7 @@ wiki we take facts only, each with a link.
   On a dragon's `scale` it colours the neck, on `lava` the cracks in the crust
 - `grain`: how fine the surface of a part is, `{ "skin": 0.75 }`. A higher number is finer.
   On `hair` it also sets the kind: up to about 2 long strands, as in hair and beards, above that short tufts of fur
-- `kinds`: another stuff for a part, `{ "eye": "wet" }`. The stuffs are listed as `KIND` in `figures.js`; `jelly` is clear, and shows what is inside it
+- `kinds`: another stuff for a part, `{ "eye": "wet" }`. The stuffs are listed as `KIND` in `figures.js`; `jelly` is clear, and shows what is inside it; `ember` is glowing hide under a net of black
 - `gear`: loose parts to show, for example `["sword"]`. The `greatdragon` body has a choice of heads: `ringed` (the usual),
   `wide` (Lord Yelinak), `crown` (the red ones), `antler` (Lord Vyemm) and `hook` (Zlandicar). `dragon-green` has a `crest` of
   hair, `dragon-metal` a `beard` for the black ones. `sarnak` and `efreeti` have horns, clothes and weapons to choose from,

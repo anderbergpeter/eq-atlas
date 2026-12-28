@@ -5,8 +5,9 @@
 //   every frame: N.update(camera, seconds, dt, screenHeight)
 import * as THREE from 'three';
 import { idle } from './idle.js';
+import { wingPoses } from './wings.js';
 
-const KIND = { skin: 0, bone: 1, cloth: 2, leather: 3, metal: 4, hair: 5, scale: 6, belly: 7, wing: 8, horn: 9, glow: 10, energy: 11, lava: 12, wet: 13, mail: 14, jelly: 15 };
+const KIND = { skin: 0, bone: 1, cloth: 2, leather: 3, metal: 4, hair: 5, scale: 6, belly: 7, wing: 8, horn: 9, glow: 10, energy: 11, lava: 12, wet: 13, mail: 14, jelly: 15, ember: 16 };
 const ROUGH = [.62, .7, .95, .6, .34, .7, .56, .55, .78, .38, 1, .5, .55, .22, .4, .10], MAXB = 42, MAXS = 14;
 /** how tall on the screen, in pixels, a figure must be to get the full mesh, the middle one, the plain one, and to move */
 export const LEVELS = { full: 230, mid: 70, far: 7, move: 48, reach: 900 };
@@ -53,11 +54,12 @@ void main(){
   else if(k==10){ em=pal.rgb*vC*3.2; }
   else if(k==11){ vec3 p=vP*g; float t=uTime*.05; float r1=1.-abs(tri(uNoise,.10*g).r*2.-1.+.35*(texture2D(uNoise,vP.zy*.06*g+t).g-.5)),r2=1.-abs(tri(uNoise,.27*g).g*2.-1.+.5*(texture2D(uNoise,vP.xy*.13*g-t*1.6).r-.5)),r3=1.-abs(tri(uNoise,.62*g).b*2.-1.); float l=pow(sat(r1),26.)*1.5+pow(sat(r2),20.)*.95+pow(sat(r3),14.)*.30; float fr=pow(1.-sat(dot(N,V)),2.5); em=(pal.rgb*(.16+.55*fr)+mix(pal.rgb,vec3(1.),.55*sat(l))*l*(fin.w>.5?1.1:2.0))*vC; alb*=.10; alpha=fin.w>.5?sat(.05+l*.85+fr*.2):sat(.74+l*.9+fr*.5); rough=.3; }
   else if(k==12){ vec4 d=tri(uD,.22*g); float c=smoothstep(.10,.62,d.r+.35*(b.r-.5)),bu=sat(vU.y); vec3 hot=mix(vec3(1.,.13,.02),vec3(1.,.48,.07),sat(b.r*1.3-.1)); vec4 e=tri(uD,1.1*g); h=mix(e.b*.5,c*1.1,bu); hk=.05/g; float ti=pow(1.-abs(tri(uNoise,.12*g).g*2.-1.),9.); alb*=(.45+.85*m)*(.55+.65*e.b)*(1.-.88*smoothstep(.25,.60,ti)); alb=mix(alb,vec3(.018,.012,.010),bu*c*(1.-stn.a)); if(stn.a>0.) hot=mix(hot,stn.rgb*(.7+.6*b.r),stn.a); /* a stain on lava: cracks of that colour in a crust that keeps its own */ em=hot*bu*(1.-c)*(.75+.25*sin(uTime*1.3+a.r*9.))*1.6; ao=mix(ao,1.,bu*.5*(1.-c)); }
+  else if(k==16){ /* glowing hide under a net of black, as on a giraffe; vU.y: how much of the net there is */ vec4 d=tri(uD,.22*g),e=tri(uD,1.1*g); float bu=sat(vU.y),c=smoothstep(.34,.58,d.r+.45*(b.r-.5)+.34*(a.g-.5)); vec3 hot=mix(alb*vec3(.55,.34,.30),alb*vec3(1.10,1.35,1.20),smoothstep(.45,.95,d.r+.4*(b.g-.5))); alb=mix(alb*(.72+.5*m),mix(vec3(.020,.012,.009),hot,c),bu); em=alb*c*.16; h=mix(b.g*.5,c*.8+e.b*.2,bu); hk=.030/g; rough=mix(rough,.62,bu*(1.-c)); }
   if(k!=6&&k!=8&&k!=9&&k!=10&&k!=11&&k!=12&&stn.a>0.){ float st=smoothstep(.60-.22*stn.a,.74,a.b*.55+b.a*.35+(1.-ao)*.35); alb=mix(alb,stn.rgb*(.5+.8*m),st*sat(stn.a*1.3)); rough=mix(rough,.8,st*.6); }
-  alb=mix(vec3(dot(alb,vec3(.3,.55,.15))),alb,.82); vec3 dp=fwidth(vP); float px=length(dp)*g; hk*=1.-smoothstep(.05,.42,px*(k==6||k==8||k==7?4.5:k==12?3.:k==0||k==2||k==3||k==13?6.5:12.)); if(bk>0.) N=bump(vW,N,hb,bk*(1.-smoothstep(.10,.60,px*1.7))*uGain*uSelf); if(hk>0.) N=bump(vW,N,h,hk*uGain*uSelf);
+  alb=mix(vec3(dot(alb,vec3(.3,.55,.15))),alb,.82); vec3 dp=fwidth(vP); float px=length(dp)*g; hk*=1.-smoothstep(.05,.42,px*(k==6||k==8||k==7?4.5:k==12||k==16?3.:k==0||k==2||k==3||k==13?6.5:12.)); if(bk>0.) N=bump(vW,N,hb,bk*(1.-smoothstep(.10,.60,px*1.7))*uGain*uSelf); if(hk>0.) N=bump(vW,N,h,hk*uGain*uSelf);
   float sh=shadowAt(vW,normalize(vN)); vec3 L=uSun,lc=uSunC*sh; vec3 col; float nv=sat(dot(N,V)); vec3 F0=mix(vec3(.04),alb,metal),F=F0+(1.-F0)*pow(1.-nv,5.)*(1.-rough*.75);
   if(uIndoor>.5){ vec3 l=uLamp-vW; float d=length(l); L=l/d; lc=vec3(1.,.83,.62)*2.6/(1.+d*d/(uLampR*uLampR*.16)); }
-  float nl=dot(N,L),wr=k==0||k==12||k==13?sat((nl+(k==12?.28:.15))/(k==12?1.28:1.15)):sat(nl); vec3 am=uIndoor>.5?vec3(.30,.32,.38)*(.55+.45*N.y)*ao*2.:ambient(N,ao);
+  float nl=dot(N,L),wr=k==0||k==12||k==13||k==16?sat((nl+(k==12?.28:.15))/(k==12?1.28:1.15)):sat(nl); vec3 am=uIndoor>.5?vec3(.30,.32,.38)*(.55+.45*N.y)*ao*2.:ambient(N,ao);
   col=alb*(1.-metal)*(lc*wr+am); if(k==0||k==13) col+=alb*vec3(.55,.12,.06)*lc*sat(.45-abs(nl))*.55; if(thin>.5){ float bk=sat(-dot(N,L)); col+=alb*vec3(1.35,.95,.7)*lc*bk*.62; }
   vec3 R=reflect(-V,N); vec3 env=uIndoor>.5?am*.8:mix(uGndC*1.3,skyCol(vec3(R.x,max(R.y,.02),R.z)),smoothstep(-.25,.25,R.y))*mix(1.,.55,rough); float spo=sat(1.35-rough); col+=F*lc*sat(nl)*ggx(N,V,L,max(rough,.12))+F*env*ao*ao*spo*(1.-rough*.55)*(metal>.5?1.:.85); col+=em;
   if(k==15){ if(!gl_FrontFacing) discard; float fr=pow(1.-sat(dot(normalize(vN),V)),2.); alpha*=mix(.50,.90,fr)*(.85+.3*m); } /* clear slime: what is inside shows through */
@@ -66,7 +68,7 @@ void main(){
 const lin = (c) => { const q = new THREE.Color(c); return [q.r, q.g, q.b]; };
 
 class Rig {
-  constructor(bones, kin) { this.b = bones; this.kin = kin; /* 'dragon-green' moves as 'dragon' */ const n = bones.length; this.ix = new Map(bones.map((b, i) => [b.n, i])); this.R = new Float32Array(n * 3); this.T = new Float32Array(n * 3); this.S = new Float32Array(n * 3).fill(1); this.w = new Float32Array(n * 12); this.u = Array.from({ length: MAXB * 3 }, (_, i) => new THREE.Vector4(i % 3 === 0 ? 1 : 0, i % 3 === 1 ? 1 : 0, i % 3 === 2 ? 1 : 0, 0)); this.k = 1; }
+  constructor(bones, kin, wings) { this.b = bones; this.kin = kin; this.wings = wings; /* 'dragon-green' moves as 'dragon' */ const n = bones.length; this.ix = new Map(bones.map((b, i) => [b.n, i])); this.R = new Float32Array(n * 3); this.T = new Float32Array(n * 3); this.S = new Float32Array(n * 3).fill(1); this.w = new Float32Array(n * 12); this.u = Array.from({ length: MAXB * 3 }, (_, i) => new THREE.Vector4(i % 3 === 0 ? 1 : 0, i % 3 === 1 ? 1 : 0, i % 3 === 2 ? 1 : 0, 0)); this.k = 1; }
   zero() { this.R.fill(0); this.T.fill(0); this.S.fill(1); }
   /** turn a bone about the axes of the resting body (radians); bones that a body lacks are passed over */
   r(n, x = 0, y = 0, z = 0) { const i = this.ix.get(n); if (i === undefined) return this; this.R[i * 3] += x * this.k; this.R[i * 3 + 1] += y * this.k; this.R[i * 3 + 2] += z * this.k; return this; }
@@ -84,7 +86,7 @@ export class Named {
   geometry(M, l, gear) { const L = M.lods[l], key = gear.join(); if (!L.geo.has(key)) { const g = new THREE.BufferGeometry(); for (const k in L.at) g.setAttribute(k, L.at[k]); g.setAttribute('position', L.at.aP); const on = Object.entries(L.parts).filter(([k]) => k === 'body' || gear.includes(k)).map(([, [a, n]]) => L.ix.subarray(a, a + n)); const I = new Uint16Array(on.reduce((a, b) => a + b.length, 0)); let o = 0; for (const a of on) { I.set(a, o); o += a.length; } g.setIndex(new THREE.BufferAttribute(I, 1)); g.boundingSphere = new THREE.Sphere(new THREE.Vector3(), 1e6); L.geo.set(key, g); } return L.geo.get(key); }
   /** one named at a place; e is an entry of named.json (or anything with model and look) */
   async spawn(e, pos = new THREE.Vector3(), yaw = 0) {
-    const M = await this.model(e.model), look = e.look || {}, rig = new Rig(M.bones, idle[M.name] ? M.name : M.name.split('-')[0]), pal = [], fin = [], stn = [], names = Object.keys(M.slots); let clear = !!look.ghost, jelly = false;
+    const M = await this.model(e.model), look = e.look || {}, rig = new Rig(M.bones, idle[M.name] ? M.name : M.name.split('-')[0], M.wings === undefined ? M.wings = wingPoses(M) : M.wings), pal = [], fin = [], stn = [], names = Object.keys(M.slots); let clear = !!look.ghost, jelly = false;
     for (let i = 0; i < MAXS; i++) { const n = names[i], s = n ? M.slots[n] : { c: '#888', kind: 'skin' }, c = lin(look.colors?.[n] || s.like && look.colors?.[s.like] || s.c), k = KIND[look.kinds?.[n] || s.kind] ?? 0, st = look.stains?.[n] || s.stain; pal.push(new THREE.Vector4(...c, look.frost && n !== 'wbone' ? look.frost : 0)); fin.push(new THREE.Vector4(k, s.rough ?? ROUGH[k], (look.grain?.[n] ?? s.grain ?? 1), s.thin ? 1 : s.holes || s.from || 0)); stn.push(st ? new THREE.Vector4(...lin(st[0]), st[1] + (st[2] === 'edge' ? 2 : st[2] ? 1 : 0)) : new THREE.Vector4(0, 0, 0, 0)); if (k === 11 || k === 15) clear = true; if (k === 15) jelly = true; }
     const { mat, depthMat } = this.g, size = look.size || 1, uniforms = { uB: { value: rig.u }, uQ: { value: M.scale }, uD: { value: detailTex() }, uPal: { value: pal }, uFin: { value: fin }, uStn: { value: stn }, uTone: { value: new THREE.Vector3(...lin(look.tone || '#9fc6ff')) }, uGhost: { value: +(look.ghost || 0) }, uSelf: { value: size }, uGain: { value: 1 } };
     const m = mat({ vertexShader: VS, fragmentShader: FS, uniforms, transparent: clear, side: THREE.DoubleSide }); if (clear) m.depthFunc = THREE.LessEqualDepth;
