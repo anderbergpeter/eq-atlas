@@ -8,7 +8,7 @@
 <meta property="og:title" content="EQ Atlas">
 <meta property="og:description" content="Every zone of Project 1999 EverQuest as one 3D world. Zoom from space down to the grass, walk through the cities and go down into the dungeons.">
 <meta property="og:url" content="https://anderbergpeter.github.io/eq-atlas/">
-<link rel="stylesheet" href="./css/atlas.css?v=5ed87c6c5c">
+<link rel="stylesheet" href="./css/atlas.css?v=b39fb7ecca">
 </head>
 <body>
 <div id="view"></div>
@@ -41,7 +41,7 @@
   <button id="compass" title="Turn to north (N)"><i></i></button>
 </footer>
 
-<details id="about"><summary>About · <span id="ver">v0.1.21</span></summary><div><p>Made by <b>Abacs</b>, who plays on the Blue server in the guild Europa.</p></div></details>
+<details id="about"><summary>About · <span id="ver">v0.1.22</span></summary><div><p>Made by <b>Abacs</b>, who plays on the Blue server in the guild Europa.</p></div></details>
 
 <div id="stick" aria-hidden="true"><i></i></div>
 
@@ -77,8 +77,8 @@
 <div id="intro"><h1>EQ Atlas</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
-<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=5ed87c6c5c","./js/gfx.js":"./js/gfx.js?v=5ed87c6c5c","./js/hollow.js":"./js/hollow.js?v=5ed87c6c5c","./js/labels.js":"./js/labels.js?v=5ed87c6c5c","./js/mobs.js":"./js/mobs.js?v=5ed87c6c5c","./js/plants.js":"./js/plants.js?v=5ed87c6c5c","./js/sky.js":"./js/sky.js?v=5ed87c6c5c","./js/structs.js":"./js/structs.js?v=5ed87c6c5c","./js/terrain.js":"./js/terrain.js?v=5ed87c6c5c","./js/ui.js":"./js/ui.js?v=5ed87c6c5c","./js/ultra.js":"./js/ultra.js?v=5ed87c6c5c","./js/walk.js":"./js/walk.js?v=5ed87c6c5c","./named/figures.js":"./named/figures.js?v=5ed87c6c5c","./named/idle.js":"./named/idle.js?v=5ed87c6c5c","./named/facts.js":"./named/facts.js?v=5ed87c6c5c"}}</script>
-<script>window.V = {"js":"5ed87c6c5c","data":"0fd7d75c9d","tex":"840cd717e1","version":"0.1.21"};</script>
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=b39fb7ecca","./js/gfx.js":"./js/gfx.js?v=b39fb7ecca","./js/hollow.js":"./js/hollow.js?v=b39fb7ecca","./js/labels.js":"./js/labels.js?v=b39fb7ecca","./js/mobs.js":"./js/mobs.js?v=b39fb7ecca","./js/plants.js":"./js/plants.js?v=b39fb7ecca","./js/sky.js":"./js/sky.js?v=b39fb7ecca","./js/structs.js":"./js/structs.js?v=b39fb7ecca","./js/terrain.js":"./js/terrain.js?v=b39fb7ecca","./js/ui.js":"./js/ui.js?v=b39fb7ecca","./js/ultra.js":"./js/ultra.js?v=b39fb7ecca","./js/walk.js":"./js/walk.js?v=b39fb7ecca","./named/figures.js":"./named/figures.js?v=b39fb7ecca","./named/idle.js":"./named/idle.js?v=b39fb7ecca","./named/facts.js":"./named/facts.js?v=b39fb7ecca"}}</script>
+<script>window.V = {"js":"b39fb7ecca","data":"755c399b57","tex":"840cd717e1","version":"0.1.22"};</script>
 <!-- /stamp -->
 <script>
   // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
@@ -86,6 +86,6 @@
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js?v=5ed87c6c5c" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=b39fb7ecca" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 </body>
 </html>

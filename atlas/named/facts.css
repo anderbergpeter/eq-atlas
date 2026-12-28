@@ -16,6 +16,6 @@
 .nf-bar button { position: relative; cursor: pointer; } .nf-bar button::after { content: ""; position: absolute; inset: -12px -8px -12px -14px; }
 .nf-win { overflow: hidden; padding: 9px 9px 11px; border: 1px solid #000; box-shadow: 0 0 0 1px #57575a, inset 0 0 14px #000; overflow-wrap: break-word;
   background: radial-gradient(90px 50px at 18% 30%, rgba(255, 255, 255, .045), transparent), radial-gradient(120px 60px at 72% 74%, rgba(255, 255, 255, .05), transparent), radial-gradient(70px 90px at 88% 20%, rgba(255, 255, 255, .035), transparent), radial-gradient(110px 40px at 40% 92%, rgba(255, 255, 255, .035), transparent), #040404; }
-.nf-win span { white-space: nowrap; } .nf-win a { display: inline-block; margin-top: 6px; padding: 5px 0; color: #9cc4ff; }
+.nf-win span { display: inline-block; max-width: 100%; } .nf-win a { display: inline-block; margin-top: 6px; padding: 5px 0; color: #9cc4ff; }
 .nf-win .nf-icon { float: right; display: block; width: 56px; height: 56px; margin: 0 14px 4px 12px; }
 @media (pointer: coarse) { .nf li a { padding: 8px 4px; } }
