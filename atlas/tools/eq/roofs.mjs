@@ -2,7 +2,7 @@
 // node atlas/tools/eq/roofs.mjs
 import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib'; import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..'), J = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8'));
-const W = J('open/world.json').zones, S = 3, GW = 11137, GX = -89088, GZ = -45056, LOW = 4, HIGH = 30;
+const W = J('open/world.json').zones, S = 3, GW = 11137, GX = -89088, GZ = -45056, LOW = .8, HIGH = 34;
 const hb = fs.readFileSync(path.join(ROOT, 'world/_tmp/h16.bin')), H = new Float32Array(hb.buffer, hb.byteOffset, hb.byteLength / 4);
 const land = (x, z) => { const u = (x - GX) / 16, v = (z - GZ) / 16, a = Math.floor(u), b = Math.floor(v), f = u - a, g = v - b, i = b * GW + a; return (H[i] * (1 - f) + H[i + 1] * f) * (1 - g) + (H[i + GW] * (1 - f) + H[i + GW + 1] * f) * g; };
 const read = (z) => { const b = zlib.gunzipSync(fs.readFileSync(path.join(ROOT, 'open/s', z + '.bin'))), hl = b.readUInt32LE(0), h = JSON.parse(b.subarray(8, 8 + hl).toString()), D = h.fine ? 64 : 16, T = []; let o = 8 + hl;

@@ -2,9 +2,10 @@
 import { add, sub, mul, norm, lerp, clamp, smooth, egg, limb, tube, ring } from '../sculpt.mjs';
 import { man, sweep, over, X, both } from './folkkit.mjs';
 import { fb, wear, front, belt, boots, robe, folds, sleeve, creases } from './wearkit.mjs';
+import { ROBED } from './stancekit.mjs';
 export default () => {
-  const B = man('person-mage', { face: { ear: .85, point: .2, cheek: 1.2, brow: 1.1, slant: .5, jaw: .88, nose: 1.0, noseW: .82, gaunt: .4, open: .018 }, elf: 1.05, iris: [.62, .10, .08], make: { brows: .3, hollow: .5 }, lip: [.8, .7, .8], curl: [.35, .45], J: { el: [.90, 4.14, -.06], wr: Object.assign([1.06, 3.34, .46], { R: [-1.06, 3.34, .46] }) }, slots: {
-    skin: { c: '#24425e', kind: 'skin', grain: 2.6 }, hair: { c: '#a8a294', kind: 'hair' }, robe: { c: '#14142c', kind: 'cloth', grain: 1.7 }, trim: { c: '#8c0e10', kind: 'cloth', grain: 1.7 }, sash: { c: '#8c0e10', kind: 'cloth', grain: 1.4 }, leather: { c: '#15110f', kind: 'leather' }, gold: { c: '#a87c2c', kind: 'horn', rough: .4 } },
+  const B = man('person-mage', { pose: ROBED, face: { ear: .85, point: .2, cheek: 1.2, brow: 1.1, slant: .5, jaw: .88, nose: 1.0, noseW: .82, gaunt: .4, open: .018 }, elf: 1.05, iris: [.62, .10, .08], make: { brows: .3, hollow: .5 }, lip: [.8, .7, .8], curl: [.35, .45], J: { el: [.90, 4.14, -.06], wr: Object.assign([1.06, 3.34, .46], { R: [-1.06, 3.34, .46] }) }, slots: {
+    skin: { c: '#24425e', kind: 'flesh', grain: 2.6 }, hair: { c: '#a8a294', kind: 'hair' }, robe: { c: '#14142c', kind: 'cloth', grain: 1.7 }, trim: { c: '#8c0e10', kind: 'cloth', grain: 1.7 }, sash: { c: '#8c0e10', kind: 'cloth', grain: 1.4 }, leather: { c: '#15110f', kind: 'leather' }, gold: { c: '#a87c2c', kind: 'horn', rough: .4 } },
     hide: (p) => p[1] < 5.1 && !(Math.abs(p[0]) > .79 && p[1] < 3.7) }), J = B.J;
   sweep(B, { back: 0, brow: .24 });
   const R = B.piece('robe', { cell: .027, slot: 'robe', tris: [7600, 1500], soft: .07 }); over(R, B.S, .050, (x, y, z) => Math.max(2.9 - y, y - 5.60 + (z > 0 ? 1.2 * Math.max(0, .15 - Math.abs(x)) : 0), Math.abs(x) > .74 ? 4.0 - y : -1)); robe(R, { y1: 3.92, y0: .10, w: [.48, .80], d: [.38, .68], z: -.02, folds: .045, n: 11, th: .024 }); both((q, z) => { const s = X(q, J.sh), e = X(q, J.el), w = X(q, J.wr); R.add(limb(add(s, [q * -.05, .02, 0]), e, .235, .200), 'uarm' + z, .10); sleeve(R, lerp(s, e, .80), lerp(e, w, .86), .200, .285, 'farm' + z, .020, .10); }); R.paint = folds(11, .62, .62, .32); R.uv = (p) => [Math.atan2(p[0], p[2]) * 1.2, p[1]];

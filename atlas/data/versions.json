@@ -1,5 +1,15 @@
 [
  {
+  "v": "0.1.61",
+  "at": "2026-12-28T20:57Z",
+  "new": [
+   "People, orcs, goblins, kobolds, giants, ogres, trolls and dwarves among the named are made anew, closer to the old game",
+   "The great cavern under Lake Rathetear can be swum through: Lord Bergurgle's tower stands in it, with a way in at both ends",
+   "The hut of Marl Kastane on Kerra Isle stands on the ground again",
+   "No more pale line at eye level in Dagnor's Cauldron and other places that lie below the sea"
+  ]
+ },
+ {
   "v": "0.1.60",
   "at": "2026-12-28T20:18Z",
   "new": [

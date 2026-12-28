@@ -4,8 +4,9 @@ import { add, sub, mul, norm, lerp, clamp, smooth, ball, egg, limb, tube, ring, 
 import { lady, sweep, slippers, over, X, both } from './folkkit.mjs';
 import { fb, wear, front, line, belt, robe, folds, cuff, sleeve, creases } from './wearkit.mjs';
 import { ready, sword } from './gripkit.mjs';
+import { DRESS } from './stancekit.mjs';
 export default () => {
-  const B = lady('person-lady', { hold: { dagger: { h: .027, carry: ready(-.3) } }, face: { ear: .75, point: .2, slant: .5, lip: 1.05 }, elf: 1.0, iris: [.20, .36, .46], make: { hollow: .16 }, lip: [.92, .34, .42], slots: {
+  const B = lady('person-lady', { pose: DRESS, hold: { dagger: { h: .027, carry: ready(-.3) } }, face: { ear: .75, point: .2, slant: .5, lip: 1.05 }, elf: 1.0, iris: [.20, .36, .46], make: { hollow: .16 }, lip: [.92, .34, .42], slots: {
     skin: { c: '#1f4664', kind: 'skin', grain: 2.6 }, hair: { c: '#cdc6a8', kind: 'hair' }, gown: { c: '#26233a', kind: 'cloth', grain: 1.6 }, top: { c: '#26233a', kind: 'cloth', grain: 1.6 }, red: { c: '#8e1410', kind: 'cloth', grain: 1.6 }, gold: { c: '#c09436', kind: 'horn', rough: .36 }, mail: { c: '#7c8088', kind: 'scale', grain: 2.6 }, plate: { c: '#6e6a5c', kind: 'horn', rough: .36 }, leather: { c: '#2a1a12', kind: 'leather' }, steel: { c: '#a4a8ae', kind: 'metal', rough: .3 } } }), J = B.J, S = B.S; S.hide = (p) => p[1] > 4.44 && p[1] < 4.76 && Math.abs(p[0]) < .30; // under all of the dresses
   sweep(B, { back: .95, brow: .22, w: .17 });
   slippers(B, 'leather');

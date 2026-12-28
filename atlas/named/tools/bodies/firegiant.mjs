@@ -1,6 +1,7 @@
 // A fire giant, as King Tranix and his court in Nagafen's Lair: a block of a man, as broad at the waist as at the breast, on short thick legs, with great
 // fists and splayed feet; a wide pleated turban over the brow, black brows that stand out like horns, a moustache that hangs past the mouth, and only a
 // knotted green cloth round the hips. gear: `sword`.
+import { BRUTE } from './stancekit.mjs';
 import { add, sub, mul, norm, lerp, clamp, smooth, ball, egg, limb, tube, frame, noise } from '../sculpt.mjs';
 import { giant, X, both } from './giantkit.mjs';
 import { over } from './folkkit.mjs';
@@ -8,8 +9,8 @@ import { face } from './parts.mjs';
 import { fb, wear, faceTone } from './wearkit.mjs';
 import { ready, sword } from './gripkit.mjs';
 export default () => {
-  const B = giant('firegiant', { m: 1.30, w: 1.22, headS: 1.36, head: [0, 5.60, .34], tilt: .06, drop: .42, J: { hip: [.50, 2.92, 0], knee: [.70, 1.66, .14], ankle: [.80, .42, -.06], sh: [1.24, 4.80, .0], el: [1.66, 3.80, -.06], wr: [1.84, 2.94, .34] }, slots: {
-    skin: { c: '#54322b', kind: 'skin', grain: 2 }, turban: { c: '#a69c7a', kind: 'cloth', grain: 1.6 }, cap: { c: '#5a1a12', kind: 'cloth', grain: 1.6 }, beard: { c: '#121010', kind: 'hair' }, eye: { c: '#ffc21e', kind: 'glow' }, cloth: { c: '#4a5016', kind: 'cloth', grain: 1.4 }, belt: { c: '#2a1a12', kind: 'leather' }, metal: { c: '#8a8d92', kind: 'metal', rough: .35 }, nail: { c: '#3a2218', kind: 'horn' } } }), T = B.T, J = B.J; B.reach = 8;
+  const B = giant('firegiant', { pose: BRUTE, m: 1.30, w: 1.22, headS: 1.36, head: [0, 5.60, .34], tilt: .06, drop: .42, J: { hip: [.50, 2.92, 0], knee: [.70, 1.66, .14], ankle: [.80, .42, -.06], sh: [1.24, 4.80, .0], el: [1.66, 3.80, -.06], wr: [1.84, 2.94, .34] }, slots: {
+    skin: { c: '#54322b', kind: 'flesh', grain: 2 }, turban: { c: '#a69c7a', kind: 'cloth', grain: 1.6 }, cap: { c: '#5a1a12', kind: 'cloth', grain: 1.6 }, beard: { c: '#121010', kind: 'hair' }, eye: { c: '#ffc21e', kind: 'glow' }, cloth: { c: '#4a5016', kind: 'cloth', grain: 1.4 }, belt: { c: '#2a1a12', kind: 'leather' }, metal: { c: '#8a8d92', kind: 'metal', rough: .35 }, nail: { c: '#3a2218', kind: 'horn' } } }), T = B.T, J = B.J; B.reach = 8;
   const S = B.piece('body', { cell: .034, slot: 'skin', tris: [13500, 2800], soft: .05, k: .05 }), N = B.piece('nails', { cell: .020, slot: 'nail', tris: [1200, 260], k: 0 }); B.trunk(S, .05); B.arms(S, .09); B.legs(S, .10); B.hands(S, N, 1.30, 1.62, [1.70, 1.70], 0, { fist: true, hold: { sword: { h: .062, want: [.06, .60, .80], carry: ready() } } }); B.feet(S, N, 1.74, 1.46); N.paint = () => [1, 1, 1];
   // the trunk: ribs, belly and hips in one broad block, and a heavy breast that hangs a little over it
   S.add(egg([0, 3.62, .10], [1.02, .74, .66]), 'spine', .20).add(egg([0, 3.10, .04], [.96, .48, .60]), 'root', .20).add(egg([0, 3.42, .34], [.70, .52, .44]), 'spine', .22).cut(egg([0, 3.36, .80], [.045, .055, .07]), .04).add(limb([0, 4.86, .06], [0, 5.40, .24], .46, .42), 'neck', .14);
