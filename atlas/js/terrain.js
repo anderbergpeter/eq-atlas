@@ -53,7 +53,7 @@ void main(){
 
 export class Terrain {
   constructor(scene, shadowScene, W, base, tex) {
-    this.W = W; this.base = base; this.scene = scene; this.shadow = shadowScene; this.has = new Set(W.tiles); this.tiles = new Map(); this.pending = new Map(); this.queue = []; this.frame = 0; this.maxTiles = LEAN ? 130 : 300; this.drawn = [];
+    this.W = W; this.base = base; this.scene = scene; this.shadow = shadowScene; this.has = new Set(W.tiles); this.tiles = new Map(); this.pending = new Map(); this.failed = new Map(); this.queue = []; this.frame = 0; this.maxTiles = LEAN ? 130 : 300; this.drawn = [];
     this.grid = { 64: this._grid(64), 128: this._grid(128) };
     this.u = { uT: { value: new THREE.Vector4() }, uRange: { value: 1 }, tCol: { value: null }, tMat: { value: null }, tNrm: { value: null }, tG: { value: tex.ground }, tGN: { value: tex.groundN }, uMean: { value: tex.means }, tWave: { value: tex.wave } };
     this.mat = mat({ vertexShader: VERT, fragmentShader: FRAG, uniforms: this.u }); this.dmat = depthMat({ vertexShader: VERT, uniforms: { uT: this.u.uT, uRange: this.u.uRange }, side: THREE.DoubleSide }); this.holes = [];
@@ -65,9 +65,9 @@ export class Terrain {
   span(l) { return this.W.half * 2 / (1 << l); }
   /** how much of the first view has come, 0 to 1 */
   loaded() { let s = this.tiles.size; for (const q of this.pending.values()) s += (q.got || 0) * .9; return Math.min(1, s / Math.max(12, this.tiles.size + this.pending.size)); }
-  _request(k, l, x, z, pr) { if (this.pending.has(k)) { this.pending.get(k).pr = pr; return; } const q = { k, l, x, z, pr, id: ++this.n }; this.pending.set(k, q); this.queue.push(q); }
+  _request(k, l, x, z, pr) { if (this.pending.has(k)) { this.pending.get(k).pr = pr; return; } if (this.failed.get(k)?.until > performance.now()) return; const q = { k, l, x, z, pr, id: ++this.n }; this.pending.set(k, q); this.queue.push(q); }
   _pump() { if (!this.queue.length) return; this.queue.sort((a, b) => a.pr - b.pr); for (const w of this.workers) while (w.busy < 2 && this.queue.length) { const q = this.queue.shift(); if (this.frame - (q.want ?? this.frame) > 90 && q.l > 2) { this.pending.delete(q.k); continue; } w.busy++; w.postMessage({ id: q.k, url: new URL(`${this.base}t/${q.k}.bin${window.V?.data ? '?v=' + window.V.data : ''}`, location.href).href, span: this.span(q.l), hmin: this.W.hmin, hstep: this.W.hstep, fine: q.l === this.W.leaf }); } }
-  _loaded(m) { const q = this.pending.get(m.id); this.pending.delete(m.id); if (!q || m.err) { if (m.err) this.has.delete(m.id); return; }
+  _loaded(m) { const q = this.pending.get(m.id); this.pending.delete(m.id); if (m.err) { /* it did not come: the coarser ground stays in its place, and it is asked for again in a while */ const n = (this.failed.get(m.id)?.n || 0) + 1; this.failed.set(m.id, { n, until: performance.now() + Math.min(20000, 200 * 2 ** n) }); return; } this.failed.delete(m.id); if (!q) return;
     const { l, x, z } = q, sp = this.span(l), X = -this.W.half + x * sp, Z = -this.W.half + z * sp; const tx = (d, s, mip) => { const t = new THREE.DataTexture(d, s, s, THREE.RGBAFormat); t.magFilter = THREE.LinearFilter; t.minFilter = mip ? THREE.LinearMipmapLinearFilter : THREE.LinearFilter; t.generateMipmaps = mip; t.anisotropy = mip ? 4 : 1; t.needsUpdate = true; return t; };
     const g = new THREE.BufferGeometry(), G = this.grid[l === this.W.leaf ? 128 : 64]; g.setIndex(G.index); g.setAttribute('aGrid', G.attr); g.setAttribute('aH', new THREE.BufferAttribute(m.a, 2)); const c = new THREE.Vector3(X + sp / 2, (m.mn + m.mx) / 2, Z + sp / 2); g.boundingSphere = new THREE.Sphere(c, Math.hypot(sp, sp, m.mx - m.mn) / 2 + sp * 0.02);
     const t = { k: m.id, l, x, z, X, Z, sp, h: m.h, mn: m.mn, mx: m.mx, col: tx(m.col, 256, true), mat: tx(m.mat, 256, true), nrm: tx(m.nrm, 129, false), cols: m.col, mats: m.mat, used: this.frame }; const bind = (u) => { u.uT.value.set(X, Z, sp, l); u.uRange.value = l === 0 ? 1e9 : K * sp * 2; };
