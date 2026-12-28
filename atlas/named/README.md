@@ -146,6 +146,8 @@ lengths and colours. In `giantkit.mjs` `slope` says how much the shoulders slope
 `parts.mjs` has three faces of people: `faceMan` (through `manFace` in `folkkit.mjs` for any body), `faceLady`, and `faceBrute` for orcs, goblins, ogres and
 trolls. The colour of the eyes is the slot `iris` where a body has one. `person` has the gear `vest` and `beard`.
 
+`teethkit.mjs` sets teeth all round a jaw: `teethRound` looks up the skin of the snout and roots each tooth in it, along the sides and round the tip. `horsekit.mjs` builds horses,
+standing with a foreleg lifted or rearing (`rear`), with mane and tail blown by `wind`; `neck: false` leaves room for the man of a centaur.
 `gripkit.mjs` makes a hand hold something: `hands` takes `hold`, a list of gear with the thickness of the handle and the way it
 should point, closes the fingers round it and leaves the grip in `B.grip`; `sword` and `blade` are then built on that grip, never
 on the wrist. A piece with the part `!sword` (or `!sword|spear`) is shown only when that gear is not in the look: that is the
