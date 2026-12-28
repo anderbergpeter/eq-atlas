@@ -113,15 +113,18 @@ with `turn` the signs of x and z are the other way round.
 
 ## Sizes
 
-The figures of the game are made about 6 feet high, whatever they are, and shown larger or smaller by a size that each spawn has: a man is 6, a
-minotaur 9, a drolvarg 11, a dragon of the old world 21. So **the height in the game is the height of the figure times the size, divided by 6**. That
-gives Lord Nagafen the 21 feet that a picture of a raid shows. The usual size of each race is in the
-[table of EQEmu](https://github.com/EQEmu/Server/blob/master/common/races.cpp); one of the named can be larger than its race.
+A spawn of the game has a size, and the client draws its figure at **size / 5** of the figure's own measure. Most figures are 6 to 7 feet at that
+measure, so a man (size 6) is 8 feet high in the world of the game, a gnome (3) 4, an ogre (9) 11.5, a hill giant (24) 32, King Tormax (25) 33 and
+Allizewsaur (35) about 60. The rule was found by others ([zonewright](https://github.com/rbraunm/zonewright)) and holds here: spawns stand
+3.125 × size / 5 over their floor, and the rooms of the zones are just high enough for those who live in them.
 
-How large the game shows its dragons and giants is not written down anywhere that we have found, so **the sizes of the
-big ones are estimates** from pictures with players beside them. Lord Nagafen is checked against a picture of a raid: about 21 feet to the head.
-The dragons of the old world and Kunark have his size. In Velious the pictures show them larger beside the players: 1.45
-times in the Temple of Veeshan and 1.5 times for the warders of the Sleeper. Corrections are welcome.
+The dragons of the old kind, the wurms and the shade of Jaled Dar have one size whatever their spawn says: 80 feet long and 36 high for the
+dragons, which is also how high over the floor they are set.
+
+`look.size` is how many times larger than its sculpted body one is shown. The sculpted bodies are not all equally high, so to set it:
+the client figure's height × size / 5, divided by the height of our body (`height` in the head of the `.bin`). For long and low beasts the length says
+more than the height. The usual size of each race is in the [table of EQEmu](https://github.com/EQEmu/Server/blob/master/common/races.cpp); many of
+the named are larger than their race. The sizes were checked against pictures with players beside them. Corrections are welcome.
 
 ## Bodies
 
