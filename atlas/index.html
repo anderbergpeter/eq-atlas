@@ -8,7 +8,7 @@
 <meta property="og:title" content="EQ Atlas">
 <meta property="og:description" content="Every zone of Project 1999 EverQuest as one 3D world. Zoom from space down to the grass, walk through the cities and go down into the dungeons.">
 <meta property="og:url" content="https://anderbergpeter.github.io/eq-atlas/">
-<link rel="stylesheet" href="./css/atlas.css?v=714dfe8f17">
+<link rel="stylesheet" href="./css/atlas.css?v=5ed87c6c5c">
 </head>
 <body>
 <div id="view"></div>
@@ -31,6 +31,7 @@
   <label id="trees" title="How many trees are shown (T turns them off and on)"><span>Trees</span><input id="treeamt" type="range" min="0" max="100" step="5" value="100" aria-label="Amount of trees"></label>
   <button id="b-names" aria-pressed="true" title="Names (L)">Names</button>
   <button id="b-mobs" aria-pressed="true" title="Dragons and other named monsters (B)">Named</button>
+  <button id="b-spawns" aria-pressed="false" title="Named mobs, bosses and ground spawns (P)">Spawns</button>
   <button id="b-clouds" aria-pressed="true" title="Clouds (M)">Clouds</button>
   <button id="b-walk" aria-pressed="false" title="Land and go on foot (V)">Walk</button>
   <button id="b-fly" aria-pressed="false" title="Fly freely (F)">Fly</button>
@@ -66,6 +67,7 @@
     <dt>/</dt><dd>Search for a zone, a place or a named monster, for example Lord Nagafen, or dragon for all of them</dd>
     <dt>B</dt><dd>Named monsters off and on</dd>
     <dt>T</dt><dd>Trees off and on. The Trees slider sets how many are shown</dd>
+    <dt>P</dt><dd>Named mobs, bosses and ground spawns off and on</dd>
     <dt>G</dt><dd>Next graphics step. The Graphics slider goes from very low to very high. Very high needs a strong graphics card</dd>
     <dt>Esc</dt><dd>Back to the whole world</dd>
   </dl>
@@ -75,8 +77,8 @@
 <div id="intro"><h1>EQ Atlas</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
-<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=714dfe8f17","./js/gfx.js":"./js/gfx.js?v=714dfe8f17","./js/hollow.js":"./js/hollow.js?v=714dfe8f17","./js/labels.js":"./js/labels.js?v=714dfe8f17","./js/mobs.js":"./js/mobs.js?v=714dfe8f17","./js/plants.js":"./js/plants.js?v=714dfe8f17","./js/sky.js":"./js/sky.js?v=714dfe8f17","./js/structs.js":"./js/structs.js?v=714dfe8f17","./js/terrain.js":"./js/terrain.js?v=714dfe8f17","./js/ui.js":"./js/ui.js?v=714dfe8f17","./js/ultra.js":"./js/ultra.js?v=714dfe8f17","./js/walk.js":"./js/walk.js?v=714dfe8f17","./named/figures.js":"./named/figures.js?v=714dfe8f17","./named/idle.js":"./named/idle.js?v=714dfe8f17","./named/facts.js":"./named/facts.js?v=714dfe8f17"}}</script>
-<script>window.V = {"js":"714dfe8f17","data":"9a900aa8b0","tex":"840cd717e1","version":"0.1.21"};</script>
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=5ed87c6c5c","./js/gfx.js":"./js/gfx.js?v=5ed87c6c5c","./js/hollow.js":"./js/hollow.js?v=5ed87c6c5c","./js/labels.js":"./js/labels.js?v=5ed87c6c5c","./js/mobs.js":"./js/mobs.js?v=5ed87c6c5c","./js/plants.js":"./js/plants.js?v=5ed87c6c5c","./js/sky.js":"./js/sky.js?v=5ed87c6c5c","./js/structs.js":"./js/structs.js?v=5ed87c6c5c","./js/terrain.js":"./js/terrain.js?v=5ed87c6c5c","./js/ui.js":"./js/ui.js?v=5ed87c6c5c","./js/ultra.js":"./js/ultra.js?v=5ed87c6c5c","./js/walk.js":"./js/walk.js?v=5ed87c6c5c","./named/figures.js":"./named/figures.js?v=5ed87c6c5c","./named/idle.js":"./named/idle.js?v=5ed87c6c5c","./named/facts.js":"./named/facts.js?v=5ed87c6c5c"}}</script>
+<script>window.V = {"js":"5ed87c6c5c","data":"0fd7d75c9d","tex":"840cd717e1","version":"0.1.21"};</script>
 <!-- /stamp -->
 <script>
   // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
@@ -84,6 +86,6 @@
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js?v=714dfe8f17" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=5ed87c6c5c" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 </body>
 </html>
