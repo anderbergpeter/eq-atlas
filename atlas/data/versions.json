@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.55",
+  "at": "2026-12-28T19:00Z",
+  "new": [
+   "The search also finds what the monsters without a figure drop: 2,976 more items, each with who drops it, the zone and the loc where the wiki has one. A choice flies to that loc and marks it, or opens the zone where there is no loc or it is a dungeon",
+   "Boogoog stands in the Frontier Mountains, with the Mosscovered Twig"
+  ]
+ },
+ {
   "v": "0.1.54",
   "at": "2026-12-28T18:52Z",
   "new": [

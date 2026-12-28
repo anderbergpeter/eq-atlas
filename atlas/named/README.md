@@ -10,6 +10,7 @@ wiki we take facts only, each with a link.
 | File | What it is |
 | --- | --- |
 | `named.json` | who, where, what they look like |
+| `drops.json` | what all other monsters drop, for the search |
 | `facts.json` | hit points, attacks, lore and loot of the named, and the numbers of every item |
 | `facts.js`, `facts.css` | show them in a card, with an item window like the one in the game under the mouse |
 | `item-icons.js`, `item-icons.webp` | the pictures in the item window. They look like those of the game, but every one is sculpted and painted by `tools/icons.mjs`. Loaded by `facts.js` |
@@ -82,10 +83,12 @@ Loaded only when a card needs it. `facts` has one entry per named, under the sam
 | `hp`, `ac`, `hits`, `respawn` | text, as on the wiki. "not certain" or "about" where the wiki is not sure |
 | `does`, `casts`, `immune` | lists. `slowable`: `true` if the wiki says so |
 | `lore` | a few sentences **in our own words**. Leave it out if the wiki has nothing to tell |
-| `loot` | `{ "item": …, "rate": … }`. `rate` is the word that the wiki uses, a percentage where it says "always" but means less. What no longer drops is left out. `gives`: what a quest gives for it |
+| `loot` | `{ "item": …, "rate": … }`. `rate` is the word that the wiki uses, a percentage where it says "always" but means less. What no longer drops says so ("No longer drops"), as the Manastone and the Mosscovered Twig. `gives`: what a quest gives for it |
 | `also` | what drops without being one named thing, such as "Kunark spells of level 50 and up" |
 
 An entry without `loot` and `also` shows "No loot is known". `loot.json` is for the search: every item that drops, and the ids of those who drop it. Write it anew when `loot` changes.
+
+`drops.json` is the rest of the loot, for the search: what drops only from monsters that have no figure here. `who` is a list of `[name, zone, first, second]`, the last two the /loc on the wiki where it gives one that lies in the zone. An empty name means that the wiki only says the zone. A plain text instead of a list is the id of one of the named, for what only the page of the item tells. `drops` is `{ item: [places in who, …] }`. No item is in both files.
 
 `items` has every item that is named in the loot: `lines` as they stand in the item window, `kind` for the sign beside
 it, `page` if the wiki page has another name, and `pic` for the picture: the number that the game gives it. A new number needs an entry in
@@ -178,7 +181,7 @@ lengths and colours. In `giantkit.mjs` `slope` says how much the shoulders slope
 | `leech`, `mosquito` | the leeches and the mosquitoes of the Swamp of No Hope |
 | `cockatrice`, `raptor-kunark` | Stonebeak and Dragontail, Trakanasaurus Rex and Bloodeye of Trakanon's Teeth |
 | `cyclops`, `hillgiant`, `forestgiant` | Mroon and Oculys Ogrefiend; Timbur the Tiny and Cazel; Gorgul Paclock. The first two share `hillkit.mjs` |
-| `gorilla`, `yeti` | The Tangrin and, with raw patches (`rot`), Gullerback; Halara |
+| `gorilla`, `yeti`, `bigfoot` | The Tangrin and, with raw patches (`rot`), Gullerback; Halara; Boogoog |
 | `griffin`, `centaur`, `aviak`, `bear` | Callowwing, Kroldir Thunderhoof, Knari Morawk, Iceberg and Bristletoe |
 | `fairy` | Mina Glimmerwing (with the gear `gown`) and Whimsy Larktwitter |
 | `barbarian`, `person-ranger`, `gnome-mage` | Martar and Karg IceBear, Marik Clubthorn and Brother Qwinn; Holly Windstalker and Atwin Keladryn; Jennus Lyklobar; the barbarian's `gear` axes, vest, kilt, and for Hadden tartan, woad (the blue paint) and pole |
