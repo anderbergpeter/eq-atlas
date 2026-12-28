@@ -88,7 +88,8 @@
 "bazzt-zzzt": {"hp":"32,000","ac":"428","hits":"120 to 859","respawn":"Triggered","does":["Cazic Touch","Deadly Poison"],"lore":"The queen of the bees on the sixth island. She comes when the last of a long line of her bees is dead."},
 "sister-of-the-spire": {"hp":"20,750","ac":"471","hits":"200","respawn":"Triggered","does":["Entomb"],"lore":"She waits in the temple of the seventh island, but only for those who have spoken the right words backwards to Sirran."},
 "the-hand-of-veeshan": {"hp":"32,000","ac":"428","hits":"145 to 868","respawn":"When the Overseer of Air dies","does":["Death Touch"],"casts":["Efreeti Fire","Soul Devour"],"lore":"The last of the three efreeti, who comes to the eighth island when the Overseer of Air has fallen."},
-"eye-of-veeshan": {"hp":"32,000","ac":"474","hits":"200","does":["Summon","Cazic Touch","Enrage"],"lore":"The guardian of the highest island in the Plane of Sky. It does not attack anyone who leaves it in peace."}
+"eye-of-veeshan": {"hp":"32,000","ac":"474","hits":"200","does":["Summon","Cazic Touch","Enrage"],"lore":"The guardian of the highest island in the Plane of Sky. It does not attack anyone who leaves it in peace."},
+"hadden": {"hp":"1,250","ac":"201","hits":"11 to 56","respawn":"5 to 6 hours","lore":"A barbarian who fishes by the water in the Qeynos Hills. He is known for one thing: the earring that lets its wearer breathe under water, which he may or may not have on him.","loot":[{"item":"Fishbone Earring","rate":"Rare"},{"item":"Fishing Pole","rate":"Common"},{"item":"Flame of Vox","rate":"Rare"}]}
 },
 "items": {
 "Abashi`s Rod of Disempowerment": {"kind":"blunt","pic":602,"lines":["MAGIC ITEM LORE ITEM NO DROP","Slot: PRIMARY","Skill: 2H Blunt Atk Delay: 30","DMG: 40","STR: +15  DEX: +15  STA: +15  INT: +15  AGI: +15  HP: +100  MANA: +50","SV FIRE: +15  SV DISEASE: +15  SV COLD: +15  SV MAGIC: +15  SV POISON: +15","Effect: Abolish Enchantment (Any Slot/Can Equip, Casting Time: 3 s) at Level 55","WT: 2.5  Size: TINY","Class: MNK NEC","Race: ALL"]},
@@ -254,10 +255,13 @@
 "Feeliux`s Cord of Velocity": {"kind":"armor","pic":572,"lines":["MAGIC ITEM LORE ITEM NO DROP","Slot: WAIST","AC: 30","STR: +25  DEX: +25  STA: +20  AGI: +25  HP: +100","Haste: +41%","WT: 0.0  Size: TINY","Class: WAR PAL RNG SHD MNK BRD ROG","Race: ALL"]},
 "Feverblade - Bane of the Shissar": {"kind":"blade","pic":592,"lines":["MAGIC ITEM LORE ITEM NO DROP","Slot: PRIMARY SECONDARY","Skill: Piercing Atk Delay: 18","DMG: 11","Effect: Sebilite Pox (Combat, Casting Time: Instant) at Level 50","WT: 2.2  Size: MEDIUM","Class: WAR SHD BRD ROG","Race: ALL"]},
 "First Brood Talisman": {"kind":"jewel","pic":752,"lines":["MAGIC ITEM LORE ITEM NO DROP","Slot: NECK","AC: 15","STR: +5  DEX: +5  STA: +5  CHA: +5  WIS: +5  INT: +5  AGI: +5  HP: +50  MANA: +50","SV FIRE: +7  SV DISEASE: +7  SV COLD: +7  SV MAGIC: +7  SV POISON: +7","WT: 0.0  Size: TINY","Class: ALL","Race: ALL"]},
+"Fishbone Earring": {"kind":"jewel","pic":522,"lines":["MAGIC ITEM LORE ITEM","Slot: EAR","DEX: +3","Effect: Enduring Breath (Worn)","WT: 0.1  Size: TINY","Class: ALL","Race: ALL"]},
+"Fishing Pole": {"kind":"thing","pic":749,"lines":["Slot: PRIMARY","WT: 1.0  Size: TINY","Class: ALL","Race: ALL","Used for fishing."]},
 "Fist of Lightning": {"kind":"blunt","pic":971,"lines":["MAGIC ITEM LORE ITEM NO DROP","Slot: SECONDARY","Skill: 1H Blunt Atk Delay: 18","DMG: 15","Haste: +41%","STR: +8  DEX: +8  AGI: +8","SV MAGIC: +10","WT: 0.0  Size: TINY","Class: MNK","Race: HUM BAR TRL OGR IKS"]},
 "Fist of Nature": {"kind":"blunt","pic":518,"lines":["MAGIC ITEM LORE ITEM NO DROP","Slot: PRIMARY SECONDARY","Skill: 1H Blunt  Atk Delay: 18","DMG: 15  AC: 15","STR: +5  STA: +15  HP: +100","SV FIRE: +10  SV DISEASE: +7  SV COLD: +10  SV MAGIC: +10  SV POISON: +7","Effect: Engulfing Roots (Combat, Casting Time: Instant)","WT: 0.6  Size: TINY","Class: MNK","Race: HUM BAR TRL OGR IKS"]},
 "Flame Etched Short Sword": {"kind":"blade","pic":847,"lines":["MAGIC ITEM LORE ITEM NO DROP","Slot: PRIMARY SECONDARY","Skill: Piercing Atk Delay: 17","DMG: 12  AC: 25","SV FIRE: +10  SV MAGIC: +10","WT: 3.5  Size: TINY","Class: ROG","Race: ALL"]},
 "Flame Kissed Tear": {"kind":"thing","pic":734,"lines":["MAGIC ITEM NO DROP","WT: 0.0  Size: TINY","Class: ALL","Race: ALL"]},
+"Flame of Vox": {"kind":"thing","pic":706,"lines":["WT: 0.1  Size: TINY","Class: ALL","Race: ALL"]},
 "Flawed Chrysolite": {"kind":"thing","pic":957,"lines":["MAGIC ITEM","WT: 0.1  Size: TINY","Class: ALL","Race: ALL"]},
 "Flawed Flame Emerald": {"kind":"thing","pic":962,"lines":["MAGIC ITEM","WT: 0.1  Size: TINY","Class: ALL","Race: ALL"]},
 "Flawed Flame Opal": {"kind":"thing","pic":960,"lines":["MAGIC ITEM","WT: 0.1  Size: TINY","Class: ALL","Race: ALL"]},

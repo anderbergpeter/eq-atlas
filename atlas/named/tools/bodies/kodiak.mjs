@@ -5,7 +5,7 @@ import { giant, X, both } from './giantkit.mjs';
 import { headAt, hand } from './parts.mjs';
 import { fb, wear } from './wearkit.mjs';
 export default () => {
-  const B = giant('kodiak', { m: 1.5, w: 1.3, drop: 1.0, headS: 1.75, head: [0, 4.92, .92], tilt: .14, J: { hip: [.56, 2.30, 0], knee: [.80, 1.34, .18], ankle: [.84, .40, -.06], sh: [1.62, 4.42, .06], el: [2.30, 3.16, -.02], wr: Object.assign([2.40, 1.98, .58], { R: [-2.42, 2.04, .70] }) }, slots: {
+  const B = giant('kodiak', { slope: 0, m: 1.5, w: 1.3, drop: 1.0, headS: 1.75, head: [0, 4.92, .92], tilt: .14, J: { hip: [.56, 2.30, 0], knee: [.80, 1.34, .18], ankle: [.84, .40, -.06], sh: [1.62, 4.42, .06], el: [2.30, 3.16, -.02], wr: Object.assign([2.40, 1.98, .58], { R: [-2.42, 2.04, .70] }) }, slots: {
     hide: { c: '#3c2a22', kind: 'hair', grain: 3 }, claw: { c: '#1e1a1a', kind: 'horn' }, tusk: { c: '#d0c6aa', kind: 'bone' }, gum: { c: '#7a1f1e', kind: 'wet' }, eye: { c: '#140e0a', kind: 'wet' }, long: { c: '#c8c4b8', kind: 'horn', rough: .4 }, chest: { c: '#6a5248', kind: 'hair', grain: 3 } } }), T = B.T, J = B.J;
   const S = B.piece('body', { cell: .042, slot: 'hide', tris: [16500, 3200], soft: .08, k: .09 }), C = B.piece('claws', { cell: .024, slot: 'claw', tris: [1900, 360], k: 0 });
   S.add(egg([0, 2.62, -.02], [.92, .74, .70]), 'root', 0).add(egg([0, 3.30, .02], [1.12, .90, .82]), 'spine', .3).add(egg([0, 4.20, -.06], [1.38, .98, .86]), 'chest', .3).add(egg([0, 4.86, -.22], [.92, .56, .66]), 'chest', .3); for (const q of [-1, 1]) S.add(egg([q * .62, 3.95, .52], [.62, .46, .34], frame([q * .25, 1, -.2])), 'chest', .14).add(egg([q * .95, 3.55, -.22], [.42, .85, .52]), 'chest', .2).add(limb([q * .35, 5.10, -.18], [q * 1.55, 4.72, -.04], .42, .44), 'chest', .25);
