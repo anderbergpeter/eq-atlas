@@ -46,7 +46,7 @@ wiki we take facts only, each with a link.
 | `zone` | required | short name of the zone, as in `atlas/data/zones.json` |
 | `source` | required | the page that the facts come from |
 | `loc` | | `[first, second]` or `[first, second, height]`, in the order that `/loc` prints them. A list of such spots if there are several |
-| `stand` | | `[first, second]` or `[first, second, height]`, for one that wanders: where the map puts it if `loc` is on a steep hill or in a wall, or if the wiki gives no `loc` at all. Also for one that comes at the very spot of another: then it stands beside it. It must be a place where it can walk in the game, and `note` says that it roams. `loc` stays as the wiki has it. Give the height where there are floors above each other |
+| `stand` | | `[first, second]` or `[first, second, height]`, for one that wanders: where the map puts it if `loc` is on a steep hill or in a wall, or if the wiki gives no `loc` at all. Also for one that comes at the very spot of another: then it stands beside it. It must be a place where it can walk in the game, and `note` says that it roams. `loc` stays as the wiki has it, unless it lies outside the zone. Give the height where there are floors above each other |
 | `level` | | text, so that `"30-33"` works |
 | `race`, `class` | | as on the wiki |
 | `floor`, `where` | | in words, when there is no exact spot |
