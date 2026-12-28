@@ -38,7 +38,6 @@ class Grid {
 // second's; ax: which way the tunnel runs (0 east, 1 south); at: where one passes over; box: x, z, height in the first zone, round a spot the tunnel goes by only once.
 const LINKS = [
   { a: 'warslikswood', b: 'lakeofillomen', d: [0, 7986.53, 2.47], ax: 0, at: -1100, box: [-1135, -1010, 3670, 3772, -150, 110] },
-  { a: 'burningwood', b: 'frontiermtns', d: [8918.89, 466.02, 434.11], ax: 1, at: 2925, box: [4840, 4980, 2880, 2990, -80, 70] },
   { a: 'dreadlands', b: 'firiona', d: [12094.97, 23.63, 218.13], ax: 1, at: -290, box: [6060, 6240, -420, -150, 90, 240] },
   { a: 'trakanon', b: 'swampofnohope', d: [-8985.07, 203.22, -363.29], ax: 1, at: -1697, box: [-4660, -4360, -1900, -1500, -363, -103] },
 ];
