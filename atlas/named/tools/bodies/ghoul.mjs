@@ -6,7 +6,7 @@ import { face, hand, foot } from './parts.mjs';
 import { fb } from './wearkit.mjs';
 export default () => {
   const B = giant('ghoul', { m: .20, w: .80, drop: .42, headS: .98, head: [0, 5.02, .98], tilt: .10, J: { hip: [.33, 2.92, -.10], knee: [.66, 1.74, .42], ankle: [.72, .36, -.16], sh: [.76, 4.62, .42], el: [1.30, 3.62, .16], wr: [1.40, 2.62, .70] }, slots: {
-    skin: { c: '#6b542c', kind: 'skin', grain: 2.4 }, shirt: { c: '#24333f', kind: 'cloth', grain: 1.6 }, eyes: { c: '#ffd24a', kind: 'glow' }, teeth: { c: '#a89a6c', kind: 'bone' }, nail: { c: '#3a2c1c', kind: 'horn' } } }), T = B.T, J = B.J;
+    skin: { c: '#6b542c', kind: 'skin', grain: 2.4 }, shirt: { c: '#24333f', kind: 'cloth', grain: 1.6 }, eyes: { c: '#ffd24a', kind: 'glow' }, teeth: { c: '#a89a6c', kind: 'bone' }, nail: { c: '#3a2c1c', kind: 'horn' }, steel: { c: '#9a90a0', kind: 'horn', rough: .24, grain: .5 }, hilt: { c: '#7c1210', kind: 'leather' } } }), T = B.T, J = B.J;
   // it leans forward: everything above the hips is pushed out in front
   const lean = (y) => .52 * smooth(2.7, 4.9, y) ** 1.15, bent = (P) => ({ add(f, b, k) { P.add((x, y, z) => f(x, y, z - lean(y)), b, k); return this; } });
   const S = B.piece('body', { cell: .029, slot: 'skin', tris: [10500, 2300], soft: .06, k: .05 }); B.trunk(bent(S), 0); B.arms(S, -.015, true); B.legs(S, -.01, true); S.add(tube([[0, 4.55, .42], [0, 4.86, .62], [0, 4.92, .88]], [.24, .175, .16], { n: 7 }), 'neck', .12);
@@ -20,5 +20,7 @@ export default () => {
   // ---------- the head ----------
   const H = B.piece('head', { cell: .0145, slot: 'skin', tris: [6400, 1150], soft: .03 }), E = B.piece('eyes', { cell: .010, slot: 'eyes', tris: [600, 100], k: 0 }), Te = B.piece('teeth', { cell: .009, slot: 'teeth', tris: [1300, 240], k: 0 }); face(H, E, T, { brow: 1.75, jaw: 1.0, cheek: 1.5, nose: .35, noseW: 1.2, ear: .95, point: .7, open: .030, slant: .8, eye: .046, lip: .7, cran: .96, gaunt: 1, maw: .030, teeth: Te, fang: 1.6, tusk: 1.2 });
   H.paint = (p) => { const l = mul(sub(p, T([0, 0, 0])), 1 / T.s), v = .62 + .7 * fb(p, 5), h = Math.exp(-(((Math.abs(l[0]) - .112) / .085) ** 2) - ((l[1] + .01) / .075) ** 2) * smooth(.1, .25, l[2]), m = Math.exp(-((l[0] / .13) ** 4) - ((l[1] + .28) / .085) ** 2) * smooth(.15, .28, l[2]), r = smooth(.50, .70, noise(p[0] * 6, p[1] * 2.4, p[2] * 6)), k = 1 - .62 * h; return [v * k * (1 - .25 * m), v * k * (1 - .62 * m) * (1 - .30 * r), v * k * (1 - .62 * m) * (1 - .35 * r)]; }; E.paint = () => [1, 1, 1]; Te.paint = () => [1, 1, 1];
+  // the broad blade of the Lord of Ire
+  { const w = X(-1, J.wr), d = norm(sub(w, X(-1, J.el))), g = add(w, add(mul(d, .28), [.03, 0, .04])), u = norm([-.05, .55, .83]), n = [0, -.83, .55], at = (t, b = 0) => add(g, add(mul(u, t), mul(n, b))), W = B.piece('blade', { cell: .017, slot: 'steel', tris: [1300, 260], k: .006, part: 'sword' }), G = B.piece('hilt', { cell: .017, slot: 'hilt', tris: [600, 130], k: .01, part: 'sword' }); W.add(tube([at(.24), at(1.0, .02), at(1.9, .03), at(2.6, -.03), at(3.0, -.12)], [.095, .125, .135, .100, .005], { n: 22, flat: [[1, 0, 0], .20] }), 'handR'); W.paint = () => [1, 1, 1]; G.add(limb(at(-.30), at(.24), .040), 'handR').add(tube([at(.20, -.24), at(.25, 0), at(.20, .24)], .042, { n: 8 }), 'handR').add(ball(at(-.33), .062), 'handR'); G.paint = () => [1, 1, 1]; }
   return B;
 };

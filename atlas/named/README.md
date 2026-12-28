@@ -144,7 +144,7 @@ lengths and colours.
 | `avatar` in stone | The Statue of Rallos Zek |
 | `cazic`, `innoruuk`, `tunare` | the gods in their planes |
 | `velketor`, `venril`, `dain`, `maestro`, `kedge` | Velketor the Sorcerer, Venril Sathir, Dain Frostreaver IV, the Maestro of Rancor, Phinigel Autropos |
-| `golem`, `golemsteel` | Fright, Dread and the guardians of the Sleeper's Tomb; Terror; the Failed Experiment, `gear` breeches; Kerdelb; The Head Usher |
+| `golem`, `golemsteel` | Fright, Dread and the guardians of the Sleeper's Tomb; Terror; the Failed Experiment, `gear` breeches; the Master of Spite, `gear` sword; Kerdelb; The Head Usher |
 | `treant`, `satyr`, `unicorn`, `totem`, `brownie` | Fayl Everstrong and the other treants, Prince Thirneg, Galiel Spirithoof, Undogo Digolo and Ordro of the Plane of Growth; Lithiniath |
 | `icekobold`, `gargoyle` | the Icepaw kobolds and the gargoyles of Velketor's Labyrinth |
 | `raptor`, `drixie`, `holgresh` | Rapticor, Lord Prismwing and Grand Vizier Poolakacha`tei of the Wakening Land |
@@ -157,6 +157,8 @@ lengths and colours.
 | `efreeti`, `djinn` | Noble Dojorn, the Overseer of Air, The Hand of Veeshan and Lord Doljonijiarnimorinar; the Sister of the Spire |
 | `imp`, `gorgon`, `pegasus`, `spiroc`, `bixie`, `faydrake` | the masters of the islands in the Plane of Sky |
 | `dracolich` | a dracoliche |
+| `spectre` | the Lord of Loathing, `gear` scythe |
+| `lich`, `xalgoz` | Drusella Sathir, whose bones hang loose in the air; Xalgoz |
 | `leech`, `mosquito` | the leeches and the mosquitoes of the Swamp of No Hope |
 | `cockatrice`, `raptor-kunark` | Stonebeak and Dragontail, Trakanasaurus Rex and Bloodeye of Trakanon's Teeth |
 | `cyclops`, `hillgiant`, `forestgiant` | Mroon and Oculys Ogrefiend; Timbur the Tiny and Cazel; Gorgul Paclock. The first two share `hillkit.mjs` |
@@ -170,7 +172,7 @@ lengths and colours.
 | `erudite` | the erudites and their ghosts in the Hole, Jelquar the Soulslayer; `gear` hood, skirt, sword, hair |
 | `panda`, `sabertooth`, `snake` | Giang Yin, Snowbeast and Slyder the Ancient of the Stonebrunt Mountains |
 | `sarnak`, `dartain` | the royal house of Chardok; Dartain the Lost |
-| `dwarf`, `gnome`, `ghoul`, `zombie`, `hand`, `beetle` | the named of the Estate of Unrest |
+| `dwarf`, `gnome`, `ghoul`, `zombie`, `hand`, `beetle` | the named of the Estate of Unrest; `ghoul` with `gear` sword is the Lord of Ire |
 | `froglok` | the frogloks of Guk and Kunark; `gear` mail, leather, sword, scimitar, spear |
 | `froglok-ghoul` | the ghouls of Lower Guk, with the same `gear` |
 | `minotaur`, `evileye`, `spider`, `croc` | the minotaur elder and patriarch, the evil eye, the giant heart spider and the ancient croc of Guk |
