@@ -6,8 +6,8 @@
 import * as THREE from 'three';
 import { idle } from './idle.js';
 
-const KIND = { skin: 0, bone: 1, cloth: 2, leather: 3, metal: 4, hair: 5, scale: 6, belly: 7, wing: 8, horn: 9, glow: 10, energy: 11, lava: 12, wet: 13, mail: 14 };
-const ROUGH = [.62, .7, .95, .6, .34, .7, .56, .55, .78, .38, 1, .5, .55, .22, .4], MAXB = 42, MAXS = 14;
+const KIND = { skin: 0, bone: 1, cloth: 2, leather: 3, metal: 4, hair: 5, scale: 6, belly: 7, wing: 8, horn: 9, glow: 10, energy: 11, lava: 12, wet: 13, mail: 14, jelly: 15 };
+const ROUGH = [.62, .7, .95, .6, .34, .7, .56, .55, .78, .38, 1, .5, .55, .22, .4, .10], MAXB = 42, MAXS = 14;
 /** how tall on the screen, in pixels, a figure must be to get the full mesh, the middle one, the plain one, and to move */
 export const LEVELS = { full: 230, mid: 70, far: 7, move: 48, reach: 900 };
 
@@ -58,6 +58,7 @@ void main(){
   float nl=dot(N,L),wr=k==0||k==12||k==13?sat((nl+.28)/1.28):sat(nl); vec3 am=uIndoor>.5?vec3(.30,.32,.38)*(.55+.45*N.y)*ao*2.:ambient(N,ao);
   col=alb*(1.-metal)*(lc*wr+am); if(k==0||k==13) col+=alb*vec3(.55,.12,.06)*lc*sat(.45-abs(nl))*.55; if(thin>.5){ float bk=sat(-dot(N,L)); col+=alb*vec3(1.35,.95,.7)*lc*bk*.62; }
   vec3 R=reflect(-V,N); vec3 env=uIndoor>.5?am*.8:mix(uGndC*1.3,skyCol(vec3(R.x,max(R.y,.02),R.z)),smoothstep(-.25,.25,R.y))*mix(1.,.55,rough); float spo=sat(1.35-rough); col+=F*lc*sat(nl)*ggx(N,V,L,max(rough,.12))+F*env*ao*ao*spo*(1.-rough*.55)*(metal>.5?1.:.85); col+=em;
+  if(k==15){ if(!gl_FrontFacing) discard; float fr=pow(1.-sat(dot(normalize(vN),V)),2.); alpha*=mix(.50,.90,fr)*(.85+.3*m); } /* clear slime: what is inside shows through */
   if(uGhost>0.){ float fr=pow(1.-sat(dot(normalize(vN),V)),1.6); col=mix(col,vec3(dot(col,vec3(.4)))*vec3(.8,.95,1.15),.35*uGhost)+uTone*fr*.5*uGhost; alpha*=mix(1.,mix(.34,.85,fr),uGhost); }
   gl_FragColor=vec4(aerial(col,vW),alpha); }`;
 const lin = (c) => { const q = new THREE.Color(c); return [q.r, q.g, q.b]; };
@@ -81,11 +82,11 @@ export class Named {
   geometry(M, l, gear) { const L = M.lods[l], key = gear.join(); if (!L.geo.has(key)) { const g = new THREE.BufferGeometry(); for (const k in L.at) g.setAttribute(k, L.at[k]); g.setAttribute('position', L.at.aP); const on = Object.entries(L.parts).filter(([k]) => k === 'body' || gear.includes(k)).map(([, [a, n]]) => L.ix.subarray(a, a + n)); const I = new Uint16Array(on.reduce((a, b) => a + b.length, 0)); let o = 0; for (const a of on) { I.set(a, o); o += a.length; } g.setIndex(new THREE.BufferAttribute(I, 1)); g.boundingSphere = new THREE.Sphere(new THREE.Vector3(), 1e6); L.geo.set(key, g); } return L.geo.get(key); }
   /** one named at a place; e is an entry of named.json (or anything with model and look) */
   async spawn(e, pos = new THREE.Vector3(), yaw = 0) {
-    const M = await this.model(e.model), look = e.look || {}, rig = new Rig(M.bones, M.name.split('-')[0]), pal = [], fin = [], stn = [], names = Object.keys(M.slots); let clear = !!look.ghost;
-    for (let i = 0; i < MAXS; i++) { const n = names[i], s = n ? M.slots[n] : { c: '#888', kind: 'skin' }, c = lin(look.colors?.[n] || s.like && look.colors?.[s.like] || s.c), k = KIND[look.kinds?.[n] || s.kind] ?? 0, st = look.stains?.[n] || s.stain; pal.push(new THREE.Vector4(...c, look.frost && n !== 'wbone' ? look.frost : 0)); fin.push(new THREE.Vector4(k, s.rough ?? ROUGH[k], (look.grain?.[n] ?? s.grain ?? 1), s.thin ? 1 : s.holes || s.from || 0)); stn.push(st ? new THREE.Vector4(...lin(st[0]), st[1] + (st[2] === 'edge' ? 2 : st[2] ? 1 : 0)) : new THREE.Vector4(0, 0, 0, 0)); if (k === 11) clear = true; }
+    const M = await this.model(e.model), look = e.look || {}, rig = new Rig(M.bones, M.name.split('-')[0]), pal = [], fin = [], stn = [], names = Object.keys(M.slots); let clear = !!look.ghost, jelly = false;
+    for (let i = 0; i < MAXS; i++) { const n = names[i], s = n ? M.slots[n] : { c: '#888', kind: 'skin' }, c = lin(look.colors?.[n] || s.like && look.colors?.[s.like] || s.c), k = KIND[look.kinds?.[n] || s.kind] ?? 0, st = look.stains?.[n] || s.stain; pal.push(new THREE.Vector4(...c, look.frost && n !== 'wbone' ? look.frost : 0)); fin.push(new THREE.Vector4(k, s.rough ?? ROUGH[k], (look.grain?.[n] ?? s.grain ?? 1), s.thin ? 1 : s.holes || s.from || 0)); stn.push(st ? new THREE.Vector4(...lin(st[0]), st[1] + (st[2] === 'edge' ? 2 : st[2] ? 1 : 0)) : new THREE.Vector4(0, 0, 0, 0)); if (k === 11 || k === 15) clear = true; if (k === 15) jelly = true; }
     const { mat, depthMat } = this.g, size = look.size || 1, uniforms = { uB: { value: rig.u }, uQ: { value: M.scale }, uD: { value: detailTex() }, uPal: { value: pal }, uFin: { value: fin }, uStn: { value: stn }, uTone: { value: new THREE.Vector3(...lin(look.tone || '#9fc6ff')) }, uGhost: { value: +(look.ghost || 0) }, uSelf: { value: size }, uGain: { value: 1 } };
     const m = mat({ vertexShader: VS, fragmentShader: FS, uniforms, transparent: clear, side: THREE.DoubleSide }); if (clear) m.depthFunc = THREE.LessEqualDepth;
-    const gear = [...look.gear || [], ...M.heads && !M.heads.some((h) => look.gear?.includes(h)) ? M.heads.slice(0, 1) : []], geo = M.lods.map((_, l) => this.geometry(M, l, gear)), mesh = new THREE.Mesh(geo[2], m), dm = depthMat({ vertexShader: VS, uniforms, side: THREE.DoubleSide }), sh = new THREE.Mesh(geo[2], dm); let pre = null; if (clear) { const p = depthMat({ vertexShader: VS, uniforms, side: THREE.DoubleSide }); p.colorWrite = false; pre = new THREE.Mesh(geo[2], p); pre.renderOrder = 5; mesh.renderOrder = 6; this.group.add(pre); }
+    const gear = [...look.gear || [], ...M.heads && !M.heads.some((h) => look.gear?.includes(h)) ? M.heads.slice(0, 1) : []], geo = M.lods.map((_, l) => this.geometry(M, l, gear)), mesh = new THREE.Mesh(geo[2], m), dm = depthMat({ vertexShader: VS, uniforms, side: THREE.DoubleSide }), sh = new THREE.Mesh(geo[2], dm); let pre = null; if (jelly) mesh.renderOrder = 6; if (clear && !jelly) { const p = depthMat({ vertexShader: VS, uniforms, side: THREE.DoubleSide }); p.colorWrite = false; pre = new THREE.Mesh(geo[2], p); pre.renderOrder = 5; mesh.renderOrder = 6; this.group.add(pre); }
     for (const q of [mesh, sh, pre]) if (q) { q.position.copy(pos); q.rotation.y = yaw; q.scale.setScalar(size); q.frustumCulled = false; q.updateMatrixWorld(); q.matrixAutoUpdate = false; } this.group.add(mesh); this.shade.add(sh);
     const f = { e, M, rig, mesh, sh, pre, geo, pos: pos.clone(), yaw, h: M.height * size, r: M.scale * size, k: 0, lod: -1, seed: (e.id || e.model).split('').reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 997, 7), uniforms }; rig.solve(); this.figures.push(f); return f;
   }
