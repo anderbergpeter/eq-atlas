@@ -1,0 +1,21 @@
+// A cyclops of the Karanas and the Rathe Mountains, as Mroon and Oculys Ogrefiend: a giant with yellow skin, a head that rises to a point over one
+// great green eye, a green jerkin over his paunch with a leather collar, torn brown trousers and wraps on his arms.
+import { add, sub, mul, norm, lerp, clamp, smooth, egg, limb, noise } from '../sculpt.mjs';
+import { big, X, both } from './hillkit.mjs';
+import { fb, wear, flesh } from './wearkit.mjs';
+export default () => {
+  const B = big('cyclops', { hem: 1.40 }), T = B.T, J = B.J, tone = B.S.paint, loc = (p) => mul(sub(p, T([0, 0, 0])), 1 / T.s);
+  // the collar over the shoulders
+  B.D.add((x, y, z) => Math.max(Math.min(B.V.d(x, y, z), B.S.d(x, y, z) - .06) - .045, 4.80 + .16 * smooth(.9, .2, Math.abs(x)) - y, y - 5.30 + (z > 0 ? .42 * Math.max(0, 1 - Math.abs(x) / .4) : 0), Math.abs(x) - 1.40), (x, y) => { const a = smooth(.95, 1.25, Math.abs(x)); return { chest: 1 - a, [x > 0 ? 'uarmL' : 'uarmR']: a }; }, 0);
+  const H = B.piece('head', { cell: .0175, slot: 'skin', tris: [8200, 1500], soft: .035 }), E = B.piece('eyes', { cell: .013, slot: 'eye', tris: [700, 140], k: 0 }), Te = B.piece('teeth', { cell: .012, slot: 'teeth', tris: [700, 140], k: 0 });
+  H.add(T.egg([0, .13, -.08], [.310, .330, .365]), 'head', 0).add(T.limb([0, .28, -.03], [0, .60, -.10], .235, .060), 'head', .10).add(T.egg([0, -.12, .06], [.255, .24, .235]), 'head', .10).add(limb([0, 4.95, .06], T([0, -.12, -.10]), .40, .34), 'neck', .12);
+  // the jaw, broad and heavy, under a thick mouth with an underbite
+  H.add(T.limb([-.17, -.345, .12], [.17, -.345, .12], .115, .115), 'jaw', .07).add(T.egg([0, -.375, .235], [.150, .085, .085]), 'jaw', .06).add(T.limb([-.10, -.215, .245], [.10, -.215, .245], .060, .060), 'head', .06).add(T.limb([-.095, -.300, .285], [.095, -.300, .285], .038, .038), 'jaw', .03).cut(T.egg([0, -.262, .34], [.150, .010, .12]), .012);
+  for (const q of [-1, 1]) { H.add(T.egg([q * .235, -.13, .10], [.095, .10, .11]), 'head', .06).add(T.egg([q * .060, -.125, .345], [.044, .034, .042]), 'head', .02).cut(T.ball([q * .040, -.150, .385], .018), .01); H.add(T.tube([[q * .28, -.06, -.04], [q * .36, .02, -.06], [q * .44, .13, -.11]], [.055, .085, .014], { n: 9, flat: [T.R([q * .5, .25, -1]), .36] }), 'head', .03).cut(T.egg([q * .365, .02, -.030], [.030, .055, .035]), .02); Te.add(T.tube([[q * .085, -.300, .318], [q * .090, -.245, .338], [q * .088, -.185, .335]], [.024, .020, .003], { n: 7 }), 'jaw'); }
+  H.add(T.limb([0, -.03, .310], [0, -.115, .375], .040, .055), 'head', .04);
+  // the one eye in its socket, under a brow bent like a bow
+  H.cut(T.egg([0, .105, .345], [.150, .105, .12]), .05).add(T.ball([0, .105, .195], .138), 'head', .02).cut(T.egg([0, .105, .360], [.112, .062, .15]), .012); H.add(T.tube([[-.25, .09, .175], [-.165, .205, .285], [0, .255, .325], [.165, .205, .285], [.25, .09, .175]], [.040, .062, .066, .062, .040], { n: 16 }), 'head', .05).add(T.tube([[-.165, .045, .260], [0, -.005, .318], [.165, .045, .260]], [.026, .034, .026], { n: 10 }), 'head', .04); for (let i = 0; i < 3; i++) H.cut(T.tube([[-.14 + .03 * i, .31 + .055 * i, .245 - .045 * i], [0, .335 + .055 * i, .285 - .050 * i], [.14 - .03 * i, .31 + .055 * i, .245 - .045 * i]], .008, { n: 10 }), .02);
+  E.add(T.ball([0, .105, .200], .125), 'head'); E.paint = (p) => { const l = loc(p), d = Math.hypot(l[0], l[1] - .098), v = Math.hypot(l[0] * 1.0, l[1] - .1); return d < .022 ? [.02, .02, .02] : d < .054 ? [.10 + .12 * noise(Math.atan2(l[0], l[1] - .098) * 6, 1, 1), .34 + .2 * noise(Math.atan2(l[0], l[1] - .098) * 6, 1, 1), .16] : d < .061 ? [.08, .12, .06] : [.95, .86 - 1.4 * Math.max(0, v - .07), .70 - 2.0 * Math.max(0, v - .07)]; }; Te.paint = wear(8, .8, .3);
+  H.paint = (p) => { const l = loc(p), c = tone(p), s = Math.exp(-((l[0] / .17) ** 4) - (((l[1] - .10) / .10) ** 4)) * smooth(.1, .22, l[2]), m = Math.exp(-((l[0] / .14) ** 6) - (((l[1] + .262) / .014) ** 2)) * smooth(.1, .2, l[2]), r = Math.exp(-((l[0] / .13) ** 4) - (((l[1] + .28) / .045) ** 2)) * smooth(.1, .2, l[2]); return [c[0] * (1 - .40 * s) * (1 - .7 * m), c[1] * (1 - .52 * s) * (1 - .7 * m) * (1 - .22 * r), c[2] * (1 - .45 * s) * (1 - .7 * m)]; };
+  return B;
+};

@@ -68,7 +68,7 @@ wiki we take facts only, each with a link.
 - `gear`: loose parts to show, for example `["sword"]`. The `greatdragon` body has a choice of heads: `ringed` (the usual),
   `wide` (Lord Yelinak), `crown` (the red ones), `antler` (Lord Vyemm) and `hook` (Zlandicar). `dragon-green` has a `crest` of
   hair, `dragon-metal` a `beard` for the black ones. `sarnak` and `efreeti` have horns, clothes and weapons to choose from,
-  `dwarf` an `axe` and a `shield`, `zombie` a `mace`
+  `dwarf` an `axe` and a `shield`, `zombie` a `mace`, `ogre` the `skull` breastplate of the bouncers, `troll` a suit of `plate` or a `top`, `hillgiant` a `cap`
 - `frost`: from 0 to 1, pale scales with coloured edges, as the ice dragons have
 - `ghost`: `true` for a see-through one, or from 0 to 1 how much, `tone` for the colour of its glow
 
@@ -159,6 +159,12 @@ lengths and colours.
 | `dracolich` | a dracoliche |
 | `leech`, `mosquito` | the leeches and the mosquitoes of the Swamp of No Hope |
 | `cockatrice`, `raptor-kunark` | Stonebeak and Dragontail, Trakanasaurus Rex and Bloodeye of Trakanon's Teeth |
+| `cyclops`, `hillgiant`, `forestgiant` | Mroon and Oculys Ogrefiend; Timbur the Tiny and Cazel; Gorgul Paclock. The first two share `hillkit.mjs` |
+| `gorilla`, `yeti` | The Tangrin and, with raw patches (`rot`), Gullerback; Halara |
+| `griffin`, `centaur`, `aviak`, `bear` | Callowwing, Kroldir Thunderhoof, Knari Morawk, Iceberg and Bristletoe |
+| `fairy` | Mina Glimmerwing (with the gear `gown`) and Whimsy Larktwitter |
+| `barbarian`, `person-ranger`, `gnome-mage` | Martar and Karg IceBear, Marik Clubthorn and Brother Qwinn; Holly Windstalker and Atwin Keladryn; Jennus Lyklobar |
+| `troll`, `mummy` | Lynuga and Gharg Oberbord; Rahotep |
 | `sarnak-warrior` | the captains, foremen and masters of Chardok, The Kly, and The Bridge Keeper in stone; `gear` blade |
 | `mermaid`, `shark` | the kelpmaidens and the sharks of Kedge Keep |
 | `erudite` | the erudites and their ghosts in the Hole, Jelquar the Soulslayer; `gear` hood, skirt, sword, hair |
