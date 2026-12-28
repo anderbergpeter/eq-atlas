@@ -16,7 +16,7 @@ It runs in the browser with nothing to install. A computer with a graphics card 
 | Click a zone | Levels, ZEM, succor point and a link to the P99 wiki |
 | V | Land and go on foot |
 | F | Fly freely |
-| / | Search for a zone or a place |
+| / | Search for a zone, a place, a named monster or its loot |
 | P | Named mobs, bosses and ground spawns off and on |
 
 All controls are listed in [`atlas/README.md`](atlas/README.md).
@@ -43,5 +43,5 @@ bard. [Play it here](https://eq-atlas.abacs.workers.dev/greater-faydark/).
 
 ## About
 
-Made by Abacs, who plays on the Blue server in the guild Europa. This is a fan project with no connection to Daybreak
+Made by Abacs, Blue server - Europa. This is a fan project with no connection to Daybreak
 or Project 1999. EverQuest belongs to Daybreak Game Company. The public map holds no models or textures from the game client.
