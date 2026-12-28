@@ -105,6 +105,9 @@ A click on an item opens the wiki in a new tab. On a touch screen the first tap 
 With `loc` `[a, b, h]` the place inside the zone is `x = -b`, `z = -a`, `y = h`. For the zones that the atlas marks
 with `turn` the signs of x and z are the other way round.
 
+Places come from the P99 wiki. Seventeen in the Plane of Mischief have no usable spot there; theirs come from the database of
+[EQMacEmu](https://github.com/SecretsOTheP/EQMacEmu), a server of the same age.
+
 ### Adding a named
 
 1. Add an entry to `named.json`. The facts alone are useful; `model` can come later.
