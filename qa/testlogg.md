@@ -39,6 +39,7 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.34 | 12-28 about 14:15 to 14:35 | The three new walled passages walked both ways; 20 entrance walks of the six moved zones; Nektulos and Lavastorm compared from above with 0.1.33; narrow phone button row; camera at 5 named | computer and simulated phone, local copy | The passages walk both ways. Entrances of the moved zones pass, apart from two walks that stopped a few units short of the goal (test tool, not confirmed as faults); lava pools, river and the 3 outdoor named unmoved. QA-044 fixed; QA-048 found |
 | 0.1.36 | 12-28 about 14:35 to 14:45 | Walls of the nine walled passages: walked through both ways, walked and jumped into both walls, 245 drops from above onto walls and brims | computer, local copy | All nine can be walked through and nobody was held fast; the walls can still be climbed (QA-048) |
 | 0.1.36 | 12-28 about 14:45 | Camera at 7 named: arrival and one drag; Emperor Ganak | simulated phone, live; Ganak also on a computer | QA-043, 045, 046, 047 fixed. Warden Bruke, in the open, is still drawn in from 77 to 55 at the first drag, so that his head lies behind the top buttons |
+| 0.1.37 | 12-28 about 15:10 to 15:20 | The nine walled passages again: walked both ways, walked and jumped into both walls, 245 drops from above; search for pits one cannot walk out of inside the nine walled areas (computed from the land with the walker's own rule) | computer, local copy | QA-048 fixed for the rock walls; grass banks gentler than about 50 degrees can still be walked up in 3 passages (Innothule to South Ro, Feerrott to Innothule, Lesser Faydark to Steamfont). Nobody held fast, no pit found |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -97,7 +98,7 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-045 | Phone: the first drag at Cekenar pulls the camera from 168 to 77, so the dragon suddenly fills the screen | 0.1.32 | fixed | 0.1.35 | building session |
 | QA-046 | A red ledge cuts across Emperor Ganak's chest (Trakanon's Teeth), on computer and phone | 0.1.32 | fixed | 0.1.34 | building session |
 | QA-047 | Phone: the first drag at Neh`Ashiir pulls the camera from 22 to 12 and the figure is no longer in view | 0.1.33, also in 0.1.32 | fixed | 0.1.35 | building session |
-| QA-048 | The rock walls of the passages between zones can be climbed: in 0.1.34 by walking straight into them; in 0.1.36 mostly by jumping (all nine passages), and between Butcherblock and Greater Faydark also by plain walking | 0.1.34 | open (partly fixed in 0.1.36) | | building session |
+| QA-048 | The rock walls of the passages between zones can be climbed: in 0.1.34 by walking straight into them; in 0.1.36 mostly by jumping (all nine passages), and between Butcherblock and Greater Faydark also by plain walking | 0.1.34 | fixed (the rock walls; some grass banks can still be walked up) | 0.1.37 | building session |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
