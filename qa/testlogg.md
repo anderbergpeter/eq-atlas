@@ -69,6 +69,7 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.58 | 12-28 about 21:00 | Weapons in the hand: one named for each of 29 kinds of figure and weapon, two views each | computer (headless), local copy | No weapon goes through a body, floor or wall |
 | 0.1.58 | 12-28 about 21:10 | Kerafyrm from all round, near and further off | computer (headless), local copy | Whole and inside its room, no fault seen |
 | 0.1.59 | 12-28 about 21:20 | The front page with a view in the link, and the note about counting visits | computer, live (the page as fetched, not opened in a browser) | The view is passed on to the atlas and the note is there. That visits are counted was not tested |
+| 0.1.60 | 12-28 about 21:30 | Ground on Very high in a low evening and morning sun, nine places, side by side with the version before | computer (headless), local copy | The dark strips are gone (QA-066, QA-067 fixed); sunlit places and cast shadows as before |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -145,8 +146,8 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-063 | The sharp picture comes on for one of the named that stands behind a wall and cannot be seen (tried: Derakor, King Tormax, Lady Vox) | 0.1.54 | fixed | 0.1.57 | building session |
 | QA-064 | Kerra Isle, the hut of Marl Kastane: grass grows up inside it; since 0.1.57 the floor is clear but tufts remain along the walls | 0.1.55 | open (minor) | | building session |
 | QA-065 | A shared link gets a preview that names the old address, and it has no preview picture | 0.1.55 | fixed | 0.1.57 | building session |
-| QA-066 | Dreadlands, the snow hill behind Gorenaire: a thin straight dark line runs across it, from about loc 846, 3786 to 899, 3736 (seen on Very high) | 0.1.55 | open (minor) | | building session |
-| QA-067 | Skyfire Mountains near Talendor: flat black strips lie on the ground (seen on Very high) | 0.1.55 | open (minor) | | building session |
+| QA-066 | Dreadlands, the snow hill behind Gorenaire: a thin straight dark line runs across it, from about loc 846, 3786 to 899, 3736 (seen on Very high) | 0.1.55 | fixed | 0.1.60 | building session |
+| QA-067 | Skyfire Mountains near Talendor: flat black strips lie on the ground (seen on Very high) | 0.1.55 | fixed | 0.1.60 | building session |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
