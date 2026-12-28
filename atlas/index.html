@@ -8,7 +8,7 @@
 <meta property="og:title" content="EQ Atlas">
 <meta property="og:description" content="Every zone of Project 1999 EverQuest as one 3D world. Zoom from space down to the grass, walk through the cities and go down into the dungeons.">
 <meta property="og:url" content="https://anderbergpeter.github.io/eq-atlas/">
-<link rel="stylesheet" href="./css/atlas.css?v=b30ada35c4">
+<link rel="stylesheet" href="./css/atlas.css?v=788ba8c1c2">
 </head>
 <body>
 <div id="view"></div>
@@ -88,8 +88,8 @@
 <div id="intro"><h1>EQ Atlas</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
-<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=b30ada35c4","./js/gfx.js":"./js/gfx.js?v=b30ada35c4","./js/hollow.js":"./js/hollow.js?v=b30ada35c4","./js/labels.js":"./js/labels.js?v=b30ada35c4","./js/lines.js":"./js/lines.js?v=b30ada35c4","./js/mobs.js":"./js/mobs.js?v=b30ada35c4","./js/plants.js":"./js/plants.js?v=b30ada35c4","./js/sky.js":"./js/sky.js?v=b30ada35c4","./js/structs.js":"./js/structs.js?v=b30ada35c4","./js/terrain.js":"./js/terrain.js?v=b30ada35c4","./js/ui.js":"./js/ui.js?v=b30ada35c4","./js/ultra.js":"./js/ultra.js?v=b30ada35c4","./js/walk.js":"./js/walk.js?v=b30ada35c4","./named/figures.js":"./named/figures.js?v=b30ada35c4","./named/idle.js":"./named/idle.js?v=b30ada35c4","./named/facts.js":"./named/facts.js?v=b30ada35c4"}}</script>
-<script>window.V = {"js":"b30ada35c4","data":"1ecbfbbc9f","tex":"5bbd169e2a","version":"0.1.31"};</script>
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=788ba8c1c2","./js/gfx.js":"./js/gfx.js?v=788ba8c1c2","./js/hollow.js":"./js/hollow.js?v=788ba8c1c2","./js/labels.js":"./js/labels.js?v=788ba8c1c2","./js/lines.js":"./js/lines.js?v=788ba8c1c2","./js/mobs.js":"./js/mobs.js?v=788ba8c1c2","./js/plants.js":"./js/plants.js?v=788ba8c1c2","./js/sky.js":"./js/sky.js?v=788ba8c1c2","./js/structs.js":"./js/structs.js?v=788ba8c1c2","./js/terrain.js":"./js/terrain.js?v=788ba8c1c2","./js/ui.js":"./js/ui.js?v=788ba8c1c2","./js/ultra.js":"./js/ultra.js?v=788ba8c1c2","./js/walk.js":"./js/walk.js?v=788ba8c1c2","./named/figures.js":"./named/figures.js?v=788ba8c1c2","./named/idle.js":"./named/idle.js?v=788ba8c1c2","./named/facts.js":"./named/facts.js?v=788ba8c1c2"}}</script>
+<script>window.V = {"js":"788ba8c1c2","data":"5da9457ddb","tex":"5bbd169e2a","version":"0.1.31"};</script>
 <!-- /stamp -->
 <script>
   // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
@@ -97,6 +97,6 @@
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js?v=b30ada35c4" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=788ba8c1c2" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 </body>
 </html>

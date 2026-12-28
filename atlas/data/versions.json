@@ -2,7 +2,8 @@
  {
   "v": "0.1.31",
   "new": [
-   "On phones the keyboard no longer corrects what you type in the search box"
+   "On phones the keyboard no longer corrects what you type in the search box",
+   "Walking on a slow computer or phone no longer stalls every few steps"
   ]
  },
  {
