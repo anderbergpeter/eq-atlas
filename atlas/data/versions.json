@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.37",
+  "at": "2026-12-28T14:05Z",
+  "new": [
+   "The rock walls of the nine ravines between zones can no longer be climbed by jumping or by walking at them askew; along them and down is always free"
+  ]
+ },
+ {
   "v": "0.1.36",
   "at": "2026-12-28T13:27Z",
   "new": [
