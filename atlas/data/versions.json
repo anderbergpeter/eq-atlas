@@ -1,5 +1,11 @@
 [
  {
+  "v": "0.1.23",
+  "new": [
+   "Karnor's Castle: the floor and walls of the way in are whole again, nobody falls through the world there"
+  ]
+ },
+ {
   "v": "0.1.22",
   "new": [
    "Spawns: a layer of named, bosses and ground spawns, 210 places where things lie on the ground among them. The button Spawns or the key P turns it on; made by sadsfae",

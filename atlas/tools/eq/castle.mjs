@@ -39,6 +39,9 @@ export function karnor(meshes) { const O = [0, 0, 0], host = {};
     as(m, t, tex === 'bwground1' && y1 > -35 && y0 > -30 ? { cls: { k: K.GROUND, t: 3 }, paved: 1 } : { cls: { k: K.STRUCT } });
     if (tex === 'kurfloor3' && n[1] > .9 && y1 < 1) host.floor ||= [m, m.pmat[t], v]; if (tex === 'outsidewall2' && y1 > 100) { if (n[2] > .9) host.n ||= [m, m.pmat[t], v]; if (n[2] < -.9) host.s ||= [m, m.pmat[t], v]; if (n[0] > .9) host.w ||= [m, m.pmat[t], v]; }
     // the hall stands outside already; its passage goes on through the wall to it
+    // but not what reaches past the end of the hall: there the floor went missing, and one fell through. The sides and the ledge over them carry on to the hall
+    if (x1 <= -272 && x1 > -284.5 && tex === 'kurfloor3' && n[1] > .9 && y1 < 1) return [clip(v, 0, OUT[0] - .1, 1)]; // edge to edge with the paving of the hall
+    if (x1 <= -272 && x1 > -274 && (tex === 'kurwal3a' && Math.abs(n[2]) > .9 || tex === 'kurfloor3' && n[1] > .9)) { const uv = picture(v); return [v.map((q) => q[0] > -279 ? q : [-284.5, q[1], q[2], ...uv([-284.5, q[1], q[2]]), q[5]])]; }
     if (x1 <= -272) return null; if (x0 < -272) { let p = v; if (tex === 'kurwalliz2p' && Math.abs(n[2]) > .9 && x0 > -274) { const uv = picture(v); p = v.map((q) => q[0] > -272 ? q : [-284.5, q[1], q[2], ...uv([-284.5, q[1], q[2]]), q[5]]); } return [clip(p, 0, -284.5, 1)]; }
     const top = tex === 'outsidewall2' ? WALL : x0 > -60 && !/^kur/.test(tex) ? x1 < 116 ? GATE : KEEP : 1e9; if (y0 >= top - .01) return y1 > top + .01 || top < 1e9 ? null : undefined; if (y1 > top + .01) return [clip(v, 1, top, -1)]; });
   lay(meshes, O, host.floor, roof([HOUSE], GATE), [0, 1, 0]); lay(meshes, O, host.floor, roof([FRONT], KEEP), [0, 1, 0]);
