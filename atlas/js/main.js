@@ -72,8 +72,8 @@ class App {
   /** on the low steps the picture is as sharp as on medium while one stands still and looks at one of the named, and as before from the first movement on. dt: seconds since the last picture */
   _focus(dt) { const c = this.cam, s = this.calm ||= { t: 0, p: c.position.clone(), q: c.quaternion.clone(), can: new Map(), gaps: [], was: [], last: 0 }, now = performance.now(), gap = now - s.last, pace = !document.hidden && !this.rest?.idle; s.last = now;
     if (pace && !this.sharp) { s.was.push(gap); if (s.was.length > 24) s.was.shift(); }
-    if (this.busy || c.position.distanceToSquared(s.p) > 1e-4 || Math.abs(c.quaternion.dot(s.q)) < 1 - 1e-9) { s.t = 0; for (const [k, v] of s.can) if (now - v[1] > 120000) s.can.delete(k); /* it may have been slow only because things were loading */ } else s.t += dt; s.p.copy(c.position); s.q.copy(c.quaternion);
-    const e = s.t > .5 && this.quality < 2 && !LEAN && this.mobs.seen(c, this.fr), key = e && this.level + e.zone; let want = 0;
+    if (this.busy || c.position.distanceToSquared(s.p) > 1e-4 || Math.abs(c.quaternion.dot(s.q)) < 1 - 1e-9) { s.t = 0; this.mobs.forget?.(); this.mobs.hid?.clear(); for (const [k, v] of s.can) if (now - v[1] > 120000) s.can.delete(k); /* it may have been slow only because things were loading */ } else s.t += dt; s.p.copy(c.position); s.q.copy(c.quaternion);
+    let e = s.t > .4 && this.quality < 2 && !LEAN && this.mobs.seen(c, this.fr); if (e && !(this.mobs.clear(e) && s.t > .5)) e = null; const key = e && this.level + e.zone; let want = 0;
     if (e) { if (!s.can.has(key)) { /* from the pace so far: full costs about twice as much, half once and a half */ const m = s.was.slice().sort((a, b) => a - b).slice(4, 18), a = m.reduce((x, y) => x + y, 0) / (m.length || 1); s.can.set(key, [a > 40 ? 0 : a > 21 ? .5 : 1, now]); } want = s.can.get(key)[0]; }
     if (want !== (this.sharp || 0)) { this.sharp = want; s.gaps.length = 0; if (want && this.rest) { this.rest.t = now; this.rest.idle = false; } /* at full pace while it is timed */ return this._size(); }
     // still too much for this computer? Then half of it in this zone, or none
