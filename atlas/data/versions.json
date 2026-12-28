@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.65",
+  "at": "2026-12-28T22:54Z",
+  "new": [
+   "Phones: the atlas needs about a third less memory. The page closed itself on an iPhone when one picked Doom in Trakanon's Teeth",
+   "Floors and walls that one fell or walked through are solid again in 24 zones, among them Great Divide, Field of Bone, Dreadlands and Firiona Vie. The tunnel from The Warrens to Stonebrunt is open",
+   "Kurn's Tower: one comes out looking away from the tower, and is not taken in again"
+  ]
+ },
+ {
   "v": "0.1.64",
   "at": "2026-12-28T22:01Z",
   "new": [
