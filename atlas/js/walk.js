@@ -56,6 +56,13 @@ export class Walk {
   floor(x, z, top) { let b = NONE; for (let i = 0, o = 0; i < this.n; i++, o += 12) { if (this.K[i] || Math.abs(this.T[o + 10]) < FLAT) continue; const y = this._y(o, x, z); if (y <= top && y > b) b = y; } return b; }
   /** the highest solid thing at or below top, however steep; this.si is where it lies */
   steep(x, z, top) { let b = NONE; for (let i = 0, o = 0; i < this.n; i++, o += 12) { if (this.K[i] || Math.abs(this.T[o + 10]) < .12) continue; const y = this._y(o, x, z); if (y <= top && y > b) { b = y; this.si = o; } } return b; }
+  /** is the way free along a ray, as far as `far`? Counts what the picture shows: from above, ceilings and the backs of walls are left out indoors */
+  async sees(ray, far) { const a = this.app, o = ray.origin, d = ray.direction, w = a.mode === 'world', cut = !w && !a.rig.foot, clip = U.uClip.value, t0 = performance.now(), S = 10, R = S / 2 + 1;
+    for (let s = 0; s < far; s += S) { const m = Math.min(far, s + S), x = o.x + d.x * (s + S / 2), z = o.z + d.z * (s + S / 2); while (!this.gather(x, z, R)) { if (performance.now() - t0 > 2500) return false; await new Promise((r) => setTimeout(r)); }
+      for (let i = 0, k = 0; i < this.n; i++, k += 12) { if (this.K[i]) continue; const T = this.T, nx = T[k + 9], ny = T[k + 10], nz = T[k + 11], q = nx * d.x + ny * d.y + nz * d.z; if (Math.abs(q) < 1e-5) continue; const t = (nx * (T[k] - o.x) + ny * (T[k + 1] - o.y) + nz * (T[k + 2] - o.z)) / q; if (t < .05 || t < s - .01 || t > m) continue;
+        const X = o.x + d.x * t, Y = o.y + d.y * t, Z = o.z + d.z * t; if (Y > clip || (cut && ((ny < -.35 && o.y > Y - 4) || (q > 0 && o.y > Y + 30)))) continue; let inside = true; for (let e = 0; e < 3 && inside; e++) { const i0 = k + e * 3, i1 = k + (e + 1) % 3 * 3, ex = T[i1] - T[i0], ey = T[i1 + 1] - T[i0 + 1], ez = T[i1 + 2] - T[i0 + 2], px = X - T[i0], py = Y - T[i0 + 1], pz = Z - T[i0 + 2]; if ((ey * pz - ez * py) * nx + (ez * px - ex * pz) * ny + (ex * py - ey * px) * nz < 0) inside = false; } if (inside) return false; }
+      if (w) for (const t of [s, s + S / 2]) { if (t > far) break; const X = o.x + d.x * t, Y = o.y + d.y * t, Z = o.z + d.z * t; if (Y < a.terrain.height(X, Z) - 1 && !a.hollow.about(X, Y, Z)) return false; } }
+    return true; }
   /** nothing at all to come down on: the outside of the world */
   empty(x, z, top) { return this.steep(x, z, top) === NONE && this.land(x, z, top) === NONE; }
   /** the nearest thing overhead: [height, is it water] */

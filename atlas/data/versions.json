@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.24",
+  "new": [
+   "Click or tap one of the named to open its facts, also inside dungeons and while walking",
+   "Better figures: calmer people with natural shoulders, drolvargs in full size, Hangnail as a giant hand, sarnak golems, new fire giants, and Hadden in Qeynos Hills",
+   "A window left open in the background no longer lowers its own graphics"
+  ]
+ },
+ {
   "v": "0.1.23",
   "new": [
    "Karnor's Castle: the floor and walls of the way in are whole again, nobody falls through the world there"
