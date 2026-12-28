@@ -22,12 +22,12 @@ let detail; function detailTex() {
 
 const VS = /* glsl */`
 attribute vec4 aP,aC,aB,aW; attribute vec3 aN; attribute vec2 aU; uniform vec4 uB[${MAXB * 3}]; uniform float uQ;
-varying vec3 vP,vR,vN,vW,vC; varying vec2 vU; varying float vA; flat varying float vS;
+varying vec3 vP,vR,vN,vW,vC,vQ; varying vec2 vU; varying float vA; flat varying float vS;
 void main(){ vec3 p=aP.xyz*uQ; vec4 a=vec4(0.),b=vec4(0.),c=vec4(0.); for(int i=0;i<4;i++){ int k=int(aB[i]+.5)*3; float w=aW[i]; a+=uB[k]*w; b+=uB[k+1]*w; c+=uB[k+2]*w; }
-  vec4 q=vec4(p,1.); vec4 w=modelMatrix*vec4(dot(a,q),dot(b,q),dot(c,q),1.); vN=normalize(mat3(modelMatrix)*vec3(dot(a.xyz,aN),dot(b.xyz,aN),dot(c.xyz,aN))); vP=p; vR=aN; vW=w.xyz; vC=aC.rgb*2.; vA=aC.a; vU=aU; vS=floor(aP.w*32767.+.5); gl_Position=projectionMatrix*viewMatrix*w; }`;
+  vec4 q=vec4(p,1.); vec3 o=vec3(dot(a,q),dot(b,q),dot(c,q)); vec4 w=modelMatrix*vec4(o,1.); vQ=mat3(modelMatrix)*o; /* the same without the way out from the middle of the world: there a number is too coarse for the relief close by */ vN=normalize(mat3(modelMatrix)*vec3(dot(a.xyz,aN),dot(b.xyz,aN),dot(c.xyz,aN))); vP=p; vR=aN; vW=w.xyz; vC=aC.rgb*2.; vA=aC.a; vU=aU; vS=floor(aP.w*32767.+.5); gl_Position=projectionMatrix*viewMatrix*w; }`;
 const FS = /* glsl */`
 uniform sampler2D uD; uniform vec4 uPal[${MAXS}],uFin[${MAXS}],uStn[${MAXS}]; uniform vec3 uTone; uniform float uGhost,uSelf,uGain;
-varying vec3 vP,vR,vN,vW,vC; varying vec2 vU; varying float vA; flat varying float vS;
+varying vec3 vP,vR,vN,vW,vC,vQ; varying vec2 vU; varying float vA; flat varying float vS;
 vec3 wt; vec4 tri(sampler2D t,float s){ vec3 p=vP*s; return texture2D(t,p.zy)*wt.x+texture2D(t,p.xz)*wt.y+texture2D(t,p.xy)*wt.z; }
 float hs(vec2 p){ vec3 q=fract(vec3(p.xyx)*.1031); q+=dot(q,q.yzx+33.33); return fract((q.x+q.y)*q.z); }
 float vn(vec2 p){ vec2 i=floor(p),f=fract(p); f=f*f*(3.-2.*f); return mix(mix(hs(i),hs(i+vec2(1.,0.)),f.x),mix(hs(i+vec2(0.,1.)),hs(i+vec2(1.,1.)),f.x),f.y); }
@@ -56,7 +56,7 @@ void main(){
   else if(k==12){ vec4 d=tri(uD,.22*g); float c=smoothstep(.10,.62,d.r+.35*(b.r-.5)),bu=sat(vU.y); vec3 hot=mix(vec3(1.,.13,.02),vec3(1.,.48,.07),sat(b.r*1.3-.1)); vec4 e=tri(uD,1.1*g); h=mix(e.b*.5,c*1.1,bu); hk=.05/g; float ti=pow(1.-abs(tri(uNoise,.12*g).g*2.-1.),9.); alb*=(.45+.85*m)*(.55+.65*e.b)*(1.-.88*smoothstep(.25,.60,ti)); alb=mix(alb,vec3(.018,.012,.010),bu*c*(1.-stn.a)); if(stn.a>0.) hot=mix(hot,stn.rgb*(.7+.6*b.r),stn.a); /* a stain on lava: cracks of that colour in a crust that keeps its own */ em=hot*bu*(1.-c)*(.75+.25*sin(uTime*1.3+a.r*9.))*1.6; ao=mix(ao,1.,bu*.5*(1.-c)); }
   else if(k==16){ /* glowing hide under a net of black, as on a giraffe; vU.y: how much of the net there is */ vec4 d=tri(uD,.22*g),e=tri(uD,1.1*g); float bu=sat(vU.y),c=smoothstep(.34,.58,d.r+.45*(b.r-.5)+.34*(a.g-.5)); vec3 hot=mix(alb*vec3(.55,.34,.30),alb*vec3(1.10,1.35,1.20),smoothstep(.45,.95,d.r+.4*(b.g-.5))); alb=mix(alb*(.72+.5*m),mix(vec3(.020,.012,.009),hot,c),bu); em=alb*c*.16; h=mix(b.g*.5,c*.8+e.b*.2,bu); hk=.030/g; rough=mix(rough,.62,bu*(1.-c)); }
   if(k!=6&&k!=8&&k!=9&&k!=10&&k!=11&&k!=12&&stn.a>0.){ float st=smoothstep(.60-.22*stn.a,.74,a.b*.55+b.a*.35+(1.-ao)*.35); alb=mix(alb,stn.rgb*(.5+.8*m),st*sat(stn.a*1.3)); rough=mix(rough,.8,st*.6); }
-  alb=mix(vec3(dot(alb,vec3(.3,.55,.15))),alb,.82); vec3 dp=fwidth(vP); float px=length(dp)*g; hk*=1.-smoothstep(.05,.42,px*(k==6||k==8||k==7?4.5:k==12||k==16?3.:k==0||k==2||k==3||k==13?6.5:12.)); if(bk>0.) N=bump(vW,N,hb,bk*(1.-smoothstep(.10,.60,px*1.7))*uGain*uSelf); if(hk>0.) N=bump(vW,N,h,hk*uGain*uSelf);
+  alb=mix(vec3(dot(alb,vec3(.3,.55,.15))),alb,.82); vec3 dp=fwidth(vP); float px=length(dp)*g; hk*=1.-smoothstep(.05,.42,px*(k==6||k==8||k==7?4.5:k==12||k==16?3.:k==0||k==2||k==3||k==13?6.5:12.)); if(bk>0.) N=bump(vQ,N,hb,bk*(1.-smoothstep(.10,.60,px*1.7))*uGain*uSelf); if(hk>0.) N=bump(vQ,N,h,hk*uGain*uSelf);
   float sh=shadowAt(vW,normalize(vN)); vec3 L=uSun,lc=uSunC*sh; vec3 col; float nv=sat(dot(N,V)); vec3 F0=mix(vec3(.04),alb,metal),F=F0+(1.-F0)*pow(1.-nv,5.)*(1.-rough*.75);
   if(uIndoor>.5){ vec3 l=uLamp-vW; float d=length(l); L=l/d; lc=vec3(1.,.83,.62)*2.6/(1.+d*d/(uLampR*uLampR*.16)); }
   float nl=dot(N,L),wr=k==0||k==12||k==13||k==16?sat((nl+(k==12?.28:.15))/(k==12?1.28:1.15)):sat(nl); vec3 am=uIndoor>.5?vec3(.30,.32,.38)*(.55+.45*N.y)*ao*2.:ambient(N,ao);
