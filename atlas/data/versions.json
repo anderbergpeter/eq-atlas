@@ -1,6 +1,14 @@
 [
  {
+  "v": "0.1.32",
+  "at": "2026-12-28T11:53Z",
+  "new": [
+   "The list of versions under About tells the date and time each one came out"
+  ]
+ },
+ {
   "v": "0.1.31",
+  "at": "2026-12-28T11:50Z",
   "new": [
    "On phones the keyboard no longer corrects what you type in the search box",
    "Walking on a slow computer or phone no longer stalls every few steps"
@@ -8,12 +16,14 @@
  },
  {
   "v": "0.1.30",
+  "at": "2026-12-28T11:18Z",
   "new": [
    "25 monsters moved to where the P99 wiki has them, among them the dragons Glati, Honvar, Onava, Uiliak and Myga in Western Wastes, Narandi the Wretched, Phurzikon, Gullerback, Giang Yin and Grachnist the Destroyer"
   ]
  },
  {
   "v": "0.1.29",
+  "at": "2026-12-28T11:08Z",
   "new": [
    "Giants as big as in the game: hill, sand, fire, frost, storm and forest giants and the cyclopes are now 22 to 30 feet tall",
    "Cazel is a sand giant with headcloth and striped sash, and Timbur the Tiny, Gornit and the Nightfall Giant have the golden jerkin, red beard and blue cap of the hill giants",
@@ -24,18 +34,21 @@
  },
  {
   "v": "0.1.28",
+  "at": "2026-12-28T10:35Z",
   "new": [
    "Touching Cekenar no longer pulls the camera up to it, and the note about closing the card shows on phones too"
   ]
  },
  {
   "v": "0.1.27",
+  "at": "2026-12-28T10:17Z",
   "new": [
    "Zooming out from a monster inside a room or a cave stays in the room instead of throwing you up over the land. Close its card to go on to the map"
   ]
  },
  {
   "v": "0.1.26",
+  "at": "2026-12-28T10:04Z",
   "new": [
    "The women of Norrath are slimmer, with fairer faces: Princess Lenia, Najena, Tunare, Holly Windstalker, the mermaids of Kedge Keep and more",
    "No more specks on faces and clothes when you stand close to someone"
@@ -43,6 +56,7 @@
  },
  {
   "v": "0.1.25",
+  "at": "2026-12-28T09:57Z",
   "new": [
    "New looks: the Avatar of War in gold, stronger frogloks and ghouls of Guk, taller minotaurs, wings that fold and open, and bosses as big as they are in the game",
    "The name of the zone is now at the top left. Press it for facts about the zone and everyone named who lives there, and press one of them to fly there",
@@ -56,6 +70,7 @@
  },
  {
   "v": "0.1.24",
+  "at": "2026-12-28T09:03Z",
   "new": [
    "Click or tap one of the named to open its facts, also inside dungeons and while walking",
    "Better figures: calmer people with natural shoulders, drolvargs in full size, Hangnail as a giant hand, sarnak golems, new fire giants, and Hadden in Qeynos Hills",
@@ -64,12 +79,14 @@
  },
  {
   "v": "0.1.23",
+  "at": "2026-12-28T08:52Z",
   "new": [
    "Karnor's Castle: the floor and walls of the way in are whole again, nobody falls through the world there"
   ]
  },
  {
   "v": "0.1.22",
+  "at": "2026-12-28T08:43Z",
   "new": [
    "Spawns: a layer of named, bosses and ground spawns, 210 places where things lie on the ground among them. The button Spawns or the key P turns it on; made by sadsfae",
    "Oggok, Grobb and Rivervale: the caves and rooms inside them are open, and one walks on their own floors",
@@ -79,8 +96,9 @@
    "On a phone: long lines in the item window stay inside it, and held sideways every button can be reached"
   ]
  },
-{
+ {
   "v": "0.1.21",
+  "at": "2026-12-28T07:09Z",
   "new": [
    "288 more named, 807 in their places: the people of the epic quests, the plains, the forests, the seas, the towns, the minis of Hate and Fear, the lava dragons and the Halls of Testing",
    "Timorous Deep: the island with the oasis has risen out of the sea again, with its beach, its pond and the bar on the pier",
@@ -89,8 +107,9 @@
    "Going to a named, one looks from a side where no wall or pillar stands in between"
   ]
  },
-{
+ {
   "v": "0.1.20",
+  "at": "2026-12-28T06:09Z",
   "new": [
    "Qeynos: one walks straight through the archway between North and South Qeynos, both on one level as in the game, and every way between the city and its sewers leads where it should",
    "The grotto behind the ivy in the wall of North Qeynos: walk through the leaves and dive down the well to the sewers",
@@ -99,8 +118,9 @@
    "The land between the zones stays as it is when a zone elsewhere in the world is put right"
   ]
  },
-{
+ {
   "v": "0.1.19",
+  "at": "2026-12-28T03:32Z",
   "new": [
    "Faydwer: the ravines from Greater to Lesser Faydark and on to the Steamfont Mountains are the game's own, bend for bend, and Lesser Faydark, Steamfont, Ak'Anon and Castle Mistmoore lie at the height the game gives them",
    "The ravines between two zones are part of the land now: the same grass and rock as the hills round them, running over from one zone into the next, with no slits at the zone line and nothing hanging out over the way",
@@ -108,23 +128,165 @@
    "The named that live in caves and cellars are seen when one goes to them"
   ]
  },
- {"v": "0.1.18", "new": ["The zones of Antonica lie where the game has them against one another, and the ways between them are the game's own: Kithicor to Commonlands and Highpass, Highpass to East Karana, Innothule to the Feerrott and South Ro, Nektulos to Lavastorm, and the tunnels to Rivervale, Oggok, Grobb, Halas and Surefall Glade", "167 more named stand in their places, 256 in all: Guk, Old Sebilis, Karnor's Castle, Kurn's Tower, Kaesora, both parts of Solusek's Eye, Crushbone, Castle Mistmoore, Najena, Befallen, Blackburrow, Splitpaw, Permafrost, Runnyeye, Cazic-Thule and the Howling Stones", "The way into Skyshrine from the Wakening Land works on foot, and the sewers of Qeynos lead to the right places again", "Going to a named, one always ends up in front of it, also on a phone and never behind a wall", "A dungeon opened straight from a link is no longer black", "Where the connection fails for a moment, the ground no longer stays away"]},
-{"v": "0.1.17", "new": ["48 more named stand in their places, among them Cazic Thule, Innoruuk, Tunare, the masters of the Plane of Sky, the golems of Fear, the royals of Chardok and the ghosts of Unrest", "King Tormax, Faydedar, Nexona and many of the dragons are made anew after the game", "Every item has a picture of its own", "On foot nobody stays stuck: whoever ends up in a hole with no way out is set back on the way", "One jumps a little higher, and no longer into walls"]},
-{"v": "0.1.16", "new": ["Kael Drakkel is entered as in the game: a wall with a gate in the Eastern Wastes and a tunnel of ice through the mountain; no green on its ground any more", "The road from Highpass Hold into East Karana runs along a deep gorge between steep cliffs", "The door of the Temple of Veeshan is whole again, and every way into every zone is now compared with the last version before a new one goes out", "The dragon in the ring of Cobalt Scar looks the right way, and the tunnel into Siren's Grotto is clean", "The middle of the Wakening Land is forest floor again, not a white field", "Phones need less than half the memory, so the page no longer closes at Wuoshi"]},
-{"v": "0.1.15", "new": ["Antonica is one land, as on the map of the game: high mountains in the middle instead of a sea, and a wide valley from the Rathe Mountains to the Feerrott", "The dragons look about, beat their wings and roar", "Items are shown in a window like the one in the game"]},
-{"v": "0.1.14", "new": ["About shows what is new in each version", "The way from Dagnor's Cauldron into the Estate of Unrest is one clean opening in the rock"]},
-{"v": "0.1.13", "new": ["Every named has a card with its story, its numbers and its loot; point at an item to see its stats", "Ladders can be climbed on foot", "The search list is as wide as its field", "The page rests when nothing moves"]},
-{"v": "0.1.12", "new": ["Kael Drakkel and the Wakening Land share one tunnel, with no zoning", "The Arena and Lake Rathetear share one tunnel too", "The valley before Kael is dry"]},
-{"v": "0.1.11", "new": ["The dragons have the heads they have in the game", "The way into the Tower of Frozen Shadow and to Velketor's Labyrinth"]},
-{"v": "0.1.10", "new": ["The whole dragon stays in view on a slope"]},
-{"v": "0.1.9", "new": ["Dragons and other named stand in the world, and the search finds them", "Kael Drakkel lies inside its mountain", "Ways on foot from Butcherblock to Dagnor's Cauldron, from Lake Rathetear to the Rathe Mountains and over the ice bridge to Iceclad"]},
-{"v": "0.1.8", "new": ["The rock wall of the Ro deserts is one mountain to walk on", "Castle Mistmoore's bridge, the gate of Felwithe and the way into Crushbone", "The dragon ring in Cobalt Scar and the lake above the fall in East Karana"]},
-{"v": "0.1.7", "new": ["New name: EQ Atlas"]},
-{"v": "0.1.6", "new": ["The back door of the Estate of Unrest is clear"]},
-{"v": "0.1.5", "new": ["The passages, cellars and wells under Qeynos"]},
-{"v": "0.1.4", "new": ["On phones the floor buttons no longer cover the card of a zone"]},
-{"v": "0.1.3", "new": ["Every door leads somewhere and back", "Ways from Paineel to the Warrens and the Hole"]},
-{"v": "0.1.2", "new": ["The gate of Felwithe, missing floors in Qeynos and the City of Mist, open cave mouths"]},
-{"v": "0.1.1", "new": ["The tunnel to the Plane of Fear and the pass to Highpass Hold"]},
-{"v": "0.1", "new": ["Every zone in its right place"]}
+ {
+  "v": "0.1.18",
+  "at": "2026-12-28T01:43Z",
+  "new": [
+   "The zones of Antonica lie where the game has them against one another, and the ways between them are the game's own: Kithicor to Commonlands and Highpass, Highpass to East Karana, Innothule to the Feerrott and South Ro, Nektulos to Lavastorm, and the tunnels to Rivervale, Oggok, Grobb, Halas and Surefall Glade",
+   "167 more named stand in their places, 256 in all: Guk, Old Sebilis, Karnor's Castle, Kurn's Tower, Kaesora, both parts of Solusek's Eye, Crushbone, Castle Mistmoore, Najena, Befallen, Blackburrow, Splitpaw, Permafrost, Runnyeye, Cazic-Thule and the Howling Stones",
+   "The way into Skyshrine from the Wakening Land works on foot, and the sewers of Qeynos lead to the right places again",
+   "Going to a named, one always ends up in front of it, also on a phone and never behind a wall",
+   "A dungeon opened straight from a link is no longer black",
+   "Where the connection fails for a moment, the ground no longer stays away"
+  ]
+ },
+ {
+  "v": "0.1.17",
+  "at": "2026-12-27T23:33Z",
+  "new": [
+   "48 more named stand in their places, among them Cazic Thule, Innoruuk, Tunare, the masters of the Plane of Sky, the golems of Fear, the royals of Chardok and the ghosts of Unrest",
+   "King Tormax, Faydedar, Nexona and many of the dragons are made anew after the game",
+   "Every item has a picture of its own",
+   "On foot nobody stays stuck: whoever ends up in a hole with no way out is set back on the way",
+   "One jumps a little higher, and no longer into walls"
+  ]
+ },
+ {
+  "v": "0.1.16",
+  "at": "2026-12-27T23:10Z",
+  "new": [
+   "Kael Drakkel is entered as in the game: a wall with a gate in the Eastern Wastes and a tunnel of ice through the mountain; no green on its ground any more",
+   "The road from Highpass Hold into East Karana runs along a deep gorge between steep cliffs",
+   "The door of the Temple of Veeshan is whole again, and every way into every zone is now compared with the last version before a new one goes out",
+   "The dragon in the ring of Cobalt Scar looks the right way, and the tunnel into Siren's Grotto is clean",
+   "The middle of the Wakening Land is forest floor again, not a white field",
+   "Phones need less than half the memory, so the page no longer closes at Wuoshi"
+  ]
+ },
+ {
+  "v": "0.1.15",
+  "at": "2026-12-27T21:24Z",
+  "new": [
+   "Antonica is one land, as on the map of the game: high mountains in the middle instead of a sea, and a wide valley from the Rathe Mountains to the Feerrott",
+   "The dragons look about, beat their wings and roar",
+   "Items are shown in a window like the one in the game"
+  ]
+ },
+ {
+  "v": "0.1.14",
+  "at": "2026-12-27T21:08Z",
+  "new": [
+   "About shows what is new in each version",
+   "The way from Dagnor's Cauldron into the Estate of Unrest is one clean opening in the rock"
+  ]
+ },
+ {
+  "v": "0.1.13",
+  "at": "2026-12-27T20:44Z",
+  "new": [
+   "Every named has a card with its story, its numbers and its loot; point at an item to see its stats",
+   "Ladders can be climbed on foot",
+   "The search list is as wide as its field",
+   "The page rests when nothing moves"
+  ]
+ },
+ {
+  "v": "0.1.12",
+  "at": "2026-12-27T20:32Z",
+  "new": [
+   "Kael Drakkel and the Wakening Land share one tunnel, with no zoning",
+   "The Arena and Lake Rathetear share one tunnel too",
+   "The valley before Kael is dry"
+  ]
+ },
+ {
+  "v": "0.1.11",
+  "at": "2026-12-27T20:21Z",
+  "new": [
+   "The dragons have the heads they have in the game",
+   "The way into the Tower of Frozen Shadow and to Velketor's Labyrinth"
+  ]
+ },
+ {
+  "v": "0.1.10",
+  "at": "2026-12-27T19:59Z",
+  "new": [
+   "The whole dragon stays in view on a slope"
+  ]
+ },
+ {
+  "v": "0.1.9",
+  "at": "2026-12-27T19:56Z",
+  "new": [
+   "Dragons and other named stand in the world, and the search finds them",
+   "Kael Drakkel lies inside its mountain",
+   "Ways on foot from Butcherblock to Dagnor's Cauldron, from Lake Rathetear to the Rathe Mountains and over the ice bridge to Iceclad"
+  ]
+ },
+ {
+  "v": "0.1.8",
+  "at": "2026-12-27T19:12Z",
+  "new": [
+   "The rock wall of the Ro deserts is one mountain to walk on",
+   "Castle Mistmoore's bridge, the gate of Felwithe and the way into Crushbone",
+   "The dragon ring in Cobalt Scar and the lake above the fall in East Karana"
+  ]
+ },
+ {
+  "v": "0.1.7",
+  "at": "2026-12-27T18:15Z",
+  "new": [
+   "New name: EQ Atlas"
+  ]
+ },
+ {
+  "v": "0.1.6",
+  "at": "2026-12-27T18:07Z",
+  "new": [
+   "The back door of the Estate of Unrest is clear"
+  ]
+ },
+ {
+  "v": "0.1.5",
+  "at": "2026-12-27T18:02Z",
+  "new": [
+   "The passages, cellars and wells under Qeynos"
+  ]
+ },
+ {
+  "v": "0.1.4",
+  "at": "2026-12-27T17:13Z",
+  "new": [
+   "On phones the floor buttons no longer cover the card of a zone"
+  ]
+ },
+ {
+  "v": "0.1.3",
+  "at": "2026-12-27T17:00Z",
+  "new": [
+   "Every door leads somewhere and back",
+   "Ways from Paineel to the Warrens and the Hole"
+  ]
+ },
+ {
+  "v": "0.1.2",
+  "at": "2026-12-27T16:30Z",
+  "new": [
+   "The gate of Felwithe, missing floors in Qeynos and the City of Mist, open cave mouths"
+  ]
+ },
+ {
+  "v": "0.1.1",
+  "at": "2026-12-27T15:43Z",
+  "new": [
+   "The tunnel to the Plane of Fear and the pass to Highpass Hold"
+  ]
+ },
+ {
+  "v": "0.1",
+  "at": "2026-12-27T14:28Z",
+  "new": [
+   "Every zone in its right place"
+  ]
+ }
 ]
