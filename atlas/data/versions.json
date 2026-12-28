@@ -2,10 +2,14 @@
  {
   "v": "0.1.25",
   "new": [
-   "New looks: the Avatar of War in gold, stronger frogloks and ghouls of Guk, taller minotaurs, and wings that fold and open",
+   "New looks: the Avatar of War in gold, stronger frogloks and ghouls of Guk, taller minotaurs, wings that fold and open, and bosses as big as they are in the game",
+   "The name of the zone is now at the top left. Press it for facts about the zone and everyone named who lives there, and press one of them to fly there",
+   "The card of a monster also lists the others in its zone",
+   "Dragging or tapping twice in front of a monster no longer sends you away from it",
    "Flying low over Oggok, Grobb and Rivervale no longer takes you under the streets",
    "Spawn names lie on the ground also in deep valleys, as in The Wakening Land and Kael Drakkel",
-   "Hadden and his campfire stand on dry land, and the gorge before Highpass Hold has lost its green teeth"
+   "Hadden and his campfire stand on dry land, and the gorge before Highpass Hold has lost its green teeth",
+   "New things to read while the world loads"
   ]
  },
  {
