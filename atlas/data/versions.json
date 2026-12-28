@@ -1,5 +1,21 @@
 [
  {
+  "v": "0.1.50",
+  "at": "2026-12-28T18:21Z",
+  "new": [
+   "Graphics: a box over the slider tells what each step means while one drags it",
+   "Help tells how to let the browser use the strong graphics card, for the highest step"
+  ]
+ },
+ {
+  "v": "0.1.49",
+  "at": "2026-12-28T18:18Z",
+  "new": [
+   "Search for loot: type the name of an item, for example Boots of the Vindicator, and fly to the one who drops it. It covers 545 items from 90 of the named so far, more are on their way",
+   "The arrow keys scroll the list of the search along"
+  ]
+ },
+ {
   "v": "0.1.48",
   "at": "2026-12-28T18:11Z",
   "new": [
