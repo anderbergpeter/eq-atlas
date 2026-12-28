@@ -2,6 +2,7 @@
 // its own. Here are the build (classic) and the heads. Measures in a head: its length is 1, z forward, the eyes near z .1.
 import { dragon, hornsOf, eyesOf, fin } from './dragonkit.mjs';
 import { mul, sub, smooth, fbm } from '../sculpt.mjs';
+import { teethRound } from './teethkit.mjs';
 
 export const classic = (name, { slots, ...o }) => dragon(name, {
   slots: { scale: { c: '#4d120e', kind: 'scale', grain: .22 }, belly: { c: '#63402a', kind: 'belly', grain: 1.7 }, wing: { c: '#43100e', kind: 'wing', grain: .5 }, horn: { c: '#cfc3a6', kind: 'horn', grain: .8 }, claw: { c: '#d8d0ba', kind: 'horn', grain: .3 }, ridge: { c: '#3c0d10', kind: 'horn', grain: .4 }, mouth: { c: '#8e2a26', kind: 'wet' }, tooth: { c: '#e4dcc4', kind: 'horn', grain: .2, rough: .3 }, eye: { c: '#ffc23a', kind: 'glow' }, face: { c: '#4d120e', kind: 'scale', grain: .22, like: 'scale' }, wbone: { c: '#4d120e', kind: 'scale', grain: .22, like: 'scale' }, tuft: { c: '#d9d0bc', kind: 'hair', grain: .8 }, ...slots },
@@ -20,7 +21,7 @@ export const classic = (name, { slots, ...o }) => dragon(name, {
 // ---------- tools for a head ----------
 function start(B, f, T, o = {}) {
   const hs = T.s, k = (v) => v * hs, C = f.headCell, P = (n, x) => B.piece(n, { cell: C, slot: 'face', k: k(.05), soft: k(.04), ...x });
-  const H = { T, k, U: P('head', { tris: o.tris || [3200, 700] }), J: P('jaw', { tris: [1000, 220] }), M: P('mouth', { slot: 'mouth', tris: [420, 110], k: k(.03) }), Th: P('teeth', { cell: C * .5, slot: 'tooth', tris: o.teeth || [700, 160], k: 0, soft: .02 }), E: P('eyes', { cell: C * .6, slot: 'eye', tris: [120, 40], k: 0 }) };
+  const H = { T, k, U: P('head', { tris: o.tris || [3200, 700] }), J: P('jaw', { tris: [1000, 220] }), M: P('mouth', { slot: 'mouth', tris: [420, 110], k: k(.03) }), Th: P('teeth', { cell: C * .5, slot: 'tooth', tris: o.teeth || [1500, 300], k: 0, soft: .02 }), E: P('eyes', { cell: C * .6, slot: 'eye', tris: [120, 40], k: 0 }) };
   const jo = f.gape ?? .16, pv = o.hinge || [0, -.09, -.17]; H.jr = (p) => { const y = p[1] - pv[1], z = p[2] - pv[2]; return [p[0], pv[1] + y * Math.cos(jo) - z * Math.sin(jo), pv[2] + y * Math.sin(jo) + z * Math.cos(jo)]; };
   H.S = (g) => { for (const q of [-1, 1]) g((p) => [q * p[0], p[1], p[2]], q); };
   // tube, egg and ball on both sides of the skull
@@ -30,6 +31,8 @@ function start(B, f, T, o = {}) {
   H.eye = (c, r, tilt) => eyesOf(H, c, r, tilt);
   /** a tooth from a, l long; up: in the lower jaw */
   H.tooth = (a, l, r, up, lean = 0) => H.S((X, q) => { const s = up ? 1 : -1, p = [[a[0], a[1] - s * .02, a[2]], [a[0] + lean * .5 + .006, a[1] + s * l * .5, a[2] + .008], [a[0] + lean, a[1] + s * l, a[2] - .010]].map((v) => up ? H.jr(X(v)) : X(v)); H.Th.add(T.tube(p, [r, r * .75, .0012], { n: 5 }), up ? 'jaw' : 'head'); });
+  /** the teeth round the tip of the snout: up, lo: [y, z] inside the upper and the lower jaw */
+  H.front = (up, lo, l, r) => { const o = { T, front: 6, r }; teethRound(H.Th, { ...o, of: [H.U], bone: 'head', from: up, to: up, len: (t, i) => l * (1 + .25 * (i % 2)) }); teethRound(H.Th, { ...o, of: [H.J], map: H.jr, bone: 'jaw', up: 1, from: lo, to: lo, r: r * .9, len: (t, i) => l * .85 * (1 + .25 * (i % 2)) }); };
   const paint = (p) => { const l = mul(sub(p, T([0, 0, 0])), 1 / hs), a = fbm(p[0] * 1.1, p[1] * 1.1, p[2] * 1.1), kk = (.72 + .5 * a) * (1 - .26 * smooth(.04, .20, l[1])); return f.face ? f.face(l, kk) : [kk, kk, kk]; }; H.U.paint = H.J.paint = paint; H.U.uv = H.J.uv = () => [0, 0]; H.U.focus = (p) => { const l = mul(sub(p, T([0, 0, 0])), 1 / hs); return 1 + 2.5 * smooth(-.05, .15, l[2]); };
   return H;
 }
@@ -46,7 +49,7 @@ function metalHead(B, f, T) {
   nose(H, [.048, .022, .365], .036); U.cut(T.egg([0, -.125, .16], [.10, .045, .22]), k(.03)); H.eye([.122, .070, .150], .034, .55);
   H.jt([[.17, -.12, -.16], [.15, -.16, .0], [.10, -.155, .16], [0, -.155, .29]], [.05, .05, .042, .044], .035, 10); J.add(T.egg(H.jr([0, -.175, .08]), [.10, .035, .20]), 'jaw', k(.06)).cut(T.egg(H.jr([0, -.115, .10]), [.075, .035, .18]), k(.02));
   M.add(T.tube([[0, -.13, -.08], [0, -.125, .10], [0, -.115, .25]].map(H.jr), [.06, .058, .02], { n: 8, flat: [[0, 1, 0], .42] }), 'jaw', 0).add(T.egg([0, -.092, .14], [.10, .022, .20]), 'head', 0).add(T.egg([0, -.11, -.13], [.13, .07, .07]), 'head', k(.03));
-  H.tooth([.088, -.095, .315], .215, .020, false, .018); for (const [x, z, l] of [[.030, .372, .035], [.062, .355, .045], [.112, .22, .05], [.122, .14, .04]]) H.tooth([x, -.105, z], l, .010); for (const [x, z] of [[.025, .315], [.058, .295], [.085, .24]]) H.tooth([x, -.130, z], .05, .010, true);
+  H.tooth([.088, -.095, .315], .215, .020, false, .018); for (const [x, z, l] of [[.030, .372, .035], [.062, .355, .045], [.112, .22, .05], [.122, .14, .04]]) H.tooth([x, -.105, z], l, .010); for (const [x, z] of [[.025, .315], [.058, .295], [.085, .24]]) H.tooth([x, -.130, z], .05, .010, true); H.front([-.085, .29], [-.150, .27], .050, .011);
   // the fins at the cheeks
   H.S((X, q) => { const w = [['head', 1]]; fin(B, 'fan', [[-.02, .075, .035, .30], [-.045, .055, .10, .36], [-.075, .035, .14, .345], [-.105, .015, .155, .30], [-.13, -.005, .15, .22]].map(([y0, , , l], i) => { const a = .16 - i * .30; return { p: [T(X([.19, y0, -.02 + .012 * i])), T(X([.19 + l * .62 * Math.cos(a), y0 + l * .5 * Math.sin(a) + .01, -.07 - .01 * i])), T(X([.19 + l * 1.25 * Math.cos(a), y0 + l * 1.25 * Math.sin(a), -.15 - .01 * i]))], w }; }), { scallop: .42 }); });
   hornsOf(B, f, T, H.jr);
@@ -66,7 +69,7 @@ function redHead(B, f, T) {
   t([[.075, .015, .20], [.080, .0, .30], [.075, -.015, .40]], [.030, .026, .024], .03, 6); nose(H, [.048, .004, .505], .034); U.cut(T.egg([0, -.128, .22], [.080, .045, .32]), k(.03)); H.eye([.112, .064, .150], .033, .85);
   H.jt([[.15, -.10, -.17], [.135, -.140, .0], [.098, -.140, .22], [0, -.140, .465]], [.050, .050, .038, .040], .035, 10); J.add(T.egg(H.jr([0, -.168, .14]), [.088, .030, .30]), 'jaw', k(.05)).cut(T.egg(H.jr([0, -.110, .18]), [.062, .030, .26]), k(.02));
   M.add(T.tube([[0, -.12, -.10], [0, -.115, .12], [0, -.105, .37]].map(H.jr), [.055, .050, .014], { n: 8, flat: [[0, 1, 0], .42] }), 'jaw', 0).add(T.egg([0, -.092, .20], [.082, .020, .30]), 'head', 0).add(T.egg([0, -.10, -.15], [.12, .07, .07]), 'head', k(.03));
-  for (let i = 0; i < 10; i++) { const u = i / 9; H.tooth([.118 - .082 * u * u, -.104, .02 + .50 * u], i === 7 ? .085 : .040, i === 7 ? .013 : .009); if (i < 9) H.tooth([.100 - .070 * u * u, -.124, .02 + .42 * u], .038, .008, true); }
+  for (let i = 0; i < 10; i++) { const u = i / 9; H.tooth([.118 - .082 * u * u, -.104, .02 + .50 * u], i === 7 ? .085 : .040, i === 7 ? .013 : .009); if (i < 9) H.tooth([.100 - .070 * u * u, -.124, .02 + .42 * u], .038, .008, true); } H.front([-.070, .46], [-.140, .445], .046, .0105);
   hornsOf(B, f, T, H.jr);
 }
 
@@ -97,7 +100,7 @@ function iceHead(B, f, T) {
   nose(H, [.040, -.030, .535], .026); U.cut(T.egg([0, -.130, .20], [.080, .045, .32]), k(.03)); H.eye([.122, .022, .110], .032, .35);
   H.jt([[.145, -.095, -.17], [.130, -.140, .0], [.095, -.140, .22], [0, -.135, .46]], [.048, .048, .036, .034], .035, 10); J.add(T.egg(H.jr([0, -.165, .13]), [.085, .028, .29]), 'jaw', k(.05)).cut(T.egg(H.jr([0, -.108, .18]), [.062, .030, .26]), k(.02));
   M.add(T.tube([[0, -.12, -.10], [0, -.112, .10], [0, -.100, .37]].map(H.jr), [.055, .050, .012], { n: 8, flat: [[0, 1, 0], .42] }), 'jaw', 0).add(T.egg([0, -.092, .20], [.080, .020, .30]), 'head', 0).add(T.egg([0, -.10, -.15], [.12, .07, .07]), 'head', k(.03));
-  for (let i = 0; i < 9; i++) { const u = i / 8; H.tooth([.115 - .080 * u * u, -.108, .02 + .50 * u], i === 7 ? .16 : i === 5 ? .09 : .045, i === 7 ? .015 : .010); if (i < 8) H.tooth([.10 - .072 * u * u, -.122, .02 + .42 * u], i === 6 ? .10 : .042, i === 6 ? .013 : .009, true); }
+  for (let i = 0; i < 9; i++) { const u = i / 8; H.tooth([.115 - .080 * u * u, -.108, .02 + .50 * u], i === 7 ? .16 : i === 5 ? .09 : .045, i === 7 ? .015 : .010); if (i < 8) H.tooth([.10 - .072 * u * u, -.122, .02 + .42 * u], i === 6 ? .10 : .042, i === 6 ? .013 : .009, true); } H.front([-.080, .49], [-.135, .44], .044, .010);
   hornsOf(B, f, T, H.jr);
 }
 

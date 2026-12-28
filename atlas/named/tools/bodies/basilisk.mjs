@@ -1,6 +1,7 @@
 // A basilisk, as Petrifin of the Rathe Mountains: a long low lizard blotched and banded in ochre and black, with a blunt head and two low ribbed fins side by side on the back.
 import croc from './croc.mjs';
 import { add, sub, mul, norm, lerp, clamp, smooth, ball, egg, limb, tube, frame, fbm, noise } from '../sculpt.mjs';
+import { teethRound } from './teethkit.mjs';
 export default () => {
   const B = croc(); B.name = 'basilisk'; B.slots = { scale: { c: '#7a4a1c', kind: 'scale', grain: 2.0 }, belly: { c: '#a08058', kind: 'skin' }, mouth: { c: '#7a2c2c', kind: 'wet' }, tooth: { c: '#d0c4a4', kind: 'bone' }, eye: { c: '#e0a020', kind: 'wet' }, claw: { c: '#1c1612', kind: 'horn' }, sail: { c: '#8a6a4c', kind: 'wing', grain: 2.0 } }; B.si = new Map(Object.keys(B.slots).map((s, i) => [s, i])); B.pieces = B.pieces.filter((p) => !['mouth', 'teeth', 'eyes'].includes(p.name)); const by = (n) => B.pieces.find((p) => p.name === n), S = by('body'); S.p = S.p.filter((q) => q.op !== 1 && q.bone !== 'head' && q.bone !== 'jaw');
   // a short wedge of a head on a thinner neck
@@ -13,6 +14,6 @@ export default () => {
     for (let i = 0; i < N; i++) { const s = i / (N - 1) * .96 + .02, h = hi(s) * 1.05, b = [q * x0, yb(s), z0 + (z1 - z0) * s], at = (t) => add(b, [U[0] * h * t, U[1] * h * t, -.62 * h * t]); L.add(tube([at(-.1), at(.5), at(1)], [.052, .034, .012], { n: 10 }), bone, .012); } }
   L.paint = (p) => { const y = clamp((p[1] - 1.35) / .8), v = .62 + .6 * fbm(p[0] * 4, p[1] * 4, p[2] * 4); return [v * (.75 + .5 * y), v * (.72 + .6 * y), v * (.7 + .8 * y)]; };
   const M = B.piece('mouth', { cell: .034, slot: 'mouth', tris: [600, 140], k: .02 }); M.add(limb([0, 1.055, 2.45], [0, 1.02, 3.10], .25, .12, [[0, 1, 0], .16]), 'head').add(limb([0, .955, 2.45], [0, .94, 3.05], .25, .11, [[0, 1, 0], .16]), 'jaw'); M.paint = () => [1, 1, 1];
-  const Te = B.piece('teeth', { cell: .012, slot: 'tooth', tris: [1200, 240], k: 0 }); for (const q of [-1, 1]) for (let i = 0; i < 9; i++) { const z = 2.62 + i * .066, x = .275 - .105 * (i / 8); Te.add(limb([q * x, 1.03, z], [q * (x + .01), .965, z + .01], .017, .002), 'head').add(limb([q * (x - .02), .955, z + .03], [q * (x - .01), 1.01, z + .035], .015, .002), 'jaw'); } Te.paint = () => [1, 1, 1];
+  const Te = B.piece('teeth', { cell: .012, slot: 'tooth', tris: [2400, 440], k: 0 }); teethRound(Te, { of: [S], bone: 'head', from: [1.055, 2.62], to: [1.055, 3.12], side: 7, front: 8, len: (t, i) => .062 + .030 * (i % 2), r: .018 }); teethRound(Te, { of: [S], bone: 'jaw', up: 1, from: [.955, 2.65], to: [.945, 3.05], side: 7, front: 6, len: (t, i) => .052 + .022 * (i % 2), r: .016 }); Te.paint = () => [1, 1, 1];
   const E = B.piece('eyes', { cell: .012, slot: 'eye', tris: [420, 90], k: 0 }); for (const q of [-1, 1]) E.add(ball([q * .270, 1.315, 2.60], .080), 'head'); E.paint = (p) => Math.abs(p[2] - 2.615) < .013 ? [.03, .03, .03] : [1, 1, 1]; return B;
 };
