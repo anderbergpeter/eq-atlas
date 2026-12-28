@@ -68,7 +68,7 @@ wiki we take facts only, each with a link.
 - `gear`: loose parts to show, for example `["sword"]`. The `greatdragon` body has a choice of heads: `ringed` (the usual),
   `wide` (Lord Yelinak), `crown` (the red ones), `antler` (Lord Vyemm) and `hook` (Zlandicar). `dragon-green` has a `crest` of
   hair, `dragon-metal` a `beard` for the black ones. `sarnak` and `efreeti` have horns, clothes and weapons to choose from,
-  `dwarf` an `axe` and a `shield`, `zombie` a `mace`
+  `dwarf` an `axe` and a `shield`, `zombie` a `mace`, `ogre` the `skull` breastplate of the bouncers, `troll` a suit of `plate` or a `top`, `hillgiant` a `cap`
 - `frost`: from 0 to 1, pale scales with coloured edges, as the ice dragons have
 - `ghost`: `true` for a see-through one, or from 0 to 1 how much, `tone` for the colour of its glow
 
@@ -144,7 +144,7 @@ lengths and colours.
 | `avatar` in stone | The Statue of Rallos Zek |
 | `cazic`, `innoruuk`, `tunare` | the gods in their planes |
 | `velketor`, `venril`, `dain`, `maestro`, `kedge` | Velketor the Sorcerer, Venril Sathir, Dain Frostreaver IV, the Maestro of Rancor, Phinigel Autropos |
-| `golem`, `golemsteel` | Fright, Dread and the guardians of the Sleeper's Tomb; Terror; the Failed Experiment, `gear` breeches; Kerdelb; The Head Usher |
+| `golem`, `golemsteel` | Fright, Dread and the guardians of the Sleeper's Tomb; Terror; the Failed Experiment, `gear` breeches; the Master of Spite, `gear` sword; Kerdelb; The Head Usher |
 | `treant`, `satyr`, `unicorn`, `totem`, `brownie` | Fayl Everstrong and the other treants, Prince Thirneg, Galiel Spirithoof, Undogo Digolo and Ordro of the Plane of Growth; Lithiniath |
 | `icekobold`, `gargoyle` | the Icepaw kobolds and the gargoyles of Velketor's Labyrinth |
 | `raptor`, `drixie`, `holgresh` | Rapticor, Lord Prismwing and Grand Vizier Poolakacha`tei of the Wakening Land |
@@ -157,14 +157,22 @@ lengths and colours.
 | `efreeti`, `djinn` | Noble Dojorn, the Overseer of Air, The Hand of Veeshan and Lord Doljonijiarnimorinar; the Sister of the Spire |
 | `imp`, `gorgon`, `pegasus`, `spiroc`, `bixie`, `faydrake` | the masters of the islands in the Plane of Sky |
 | `dracolich` | a dracoliche |
+| `spectre` | the Lord of Loathing, `gear` scythe |
+| `lich`, `xalgoz` | Drusella Sathir, whose bones hang loose in the air; Xalgoz |
 | `leech`, `mosquito` | the leeches and the mosquitoes of the Swamp of No Hope |
 | `cockatrice`, `raptor-kunark` | Stonebeak and Dragontail, Trakanasaurus Rex and Bloodeye of Trakanon's Teeth |
+| `cyclops`, `hillgiant`, `forestgiant` | Mroon and Oculys Ogrefiend; Timbur the Tiny and Cazel; Gorgul Paclock. The first two share `hillkit.mjs` |
+| `gorilla`, `yeti` | The Tangrin and, with raw patches (`rot`), Gullerback; Halara |
+| `griffin`, `centaur`, `aviak`, `bear` | Callowwing, Kroldir Thunderhoof, Knari Morawk, Iceberg and Bristletoe |
+| `fairy` | Mina Glimmerwing (with the gear `gown`) and Whimsy Larktwitter |
+| `barbarian`, `person-ranger`, `gnome-mage` | Martar and Karg IceBear, Marik Clubthorn and Brother Qwinn; Holly Windstalker and Atwin Keladryn; Jennus Lyklobar; the barbarian's `gear` axes, vest and kilt |
+| `troll`, `mummy` | Lynuga and Gharg Oberbord; Rahotep |
 | `sarnak-warrior` | the captains, foremen and masters of Chardok, The Kly, and The Bridge Keeper in stone; `gear` blade |
 | `mermaid`, `shark` | the kelpmaidens and the sharks of Kedge Keep |
 | `erudite` | the erudites and their ghosts in the Hole, Jelquar the Soulslayer; `gear` hood, skirt, sword, hair |
 | `panda`, `sabertooth`, `snake` | Giang Yin, Snowbeast and Slyder the Ancient of the Stonebrunt Mountains |
 | `sarnak`, `dartain` | the royal house of Chardok; Dartain the Lost |
-| `dwarf`, `gnome`, `ghoul`, `zombie`, `hand`, `beetle` | the named of the Estate of Unrest |
+| `dwarf`, `gnome`, `ghoul`, `zombie`, `hand`, `beetle` | the named of the Estate of Unrest; `ghoul` with `gear` sword is the Lord of Ire |
 | `froglok` | the frogloks of Guk and Kunark; `gear` mail, leather, sword, scimitar, spear |
 | `froglok-ghoul` | the ghouls of Lower Guk, with the same `gear` |
 | `minotaur`, `evileye`, `spider`, `croc` | the minotaur elder and patriarch, the evil eye, the giant heart spider and the ancient croc of Guk |
@@ -173,7 +181,9 @@ lengths and colours.
 | `lizardman` | the Tae Ew of Cazic-Thule; `gear` sword |
 | `ogre` | the ogres of Najena and Trunt of Nurga; `gear` spear, plate |
 | `ooze`, `devourer` | the living fluids and the toothed worms of the Howling Stones, and the devourers of the Swamp of No Hope |
-| `gnome-tinker` | a gnome in working clothes |
+| `gnome-tinker` | a gnome in working clothes; the plain `gnome` with `gear` buns is a lady |
+| `kerran`, `basilisk`, `rat` | Shazda Kaekwon; Petrifin of the Rathe Mountains; Flotsam and Jetsam of Dagnor's Cauldron |
+| `armadillo`, `wasp` | Dunedigger of the Northern Desert of Ro; Crookstinger of the Lesser Faydark |
 | `person-vampire`, `person-vampiress` | the vampires of Castle Mistmoore; `gear` coat or shirt, elf, fangs, sword |
 | `person-knight`, `person-mage`, `person-lady` | people and elves in plate, in a buttoned robe, and in a gown, a red dress or mail; `gear` elf (pointed ears), sword, tabard, gown, sleeves, hood, red, mail, dagger |
 | `goblin` | the goblins of Solusek's Eye; `gear` sword |
