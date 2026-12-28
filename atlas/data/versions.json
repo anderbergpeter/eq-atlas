@@ -1,4 +1,15 @@
 [
+ {
+  "v": "0.1.22",
+  "new": [
+   "Spawns: a layer of named, bosses and ground spawns, 210 places where things lie on the ground among them. The button Spawns or the key P turns it on; made by sadsfae",
+   "Oggok, Grobb and Rivervale: the caves and rooms inside them are open, and one walks on their own floors",
+   "The gorge between East Karana and Highpass Hold has its whole wall, with no hole out of the world",
+   "The Feerrott and Toxxulia Forest: the green sheets that hung in the air are gone",
+   "Named stand on the floor: on the rug and not in it, the dragons of Western Wastes up in their nests, and nobody floats at the stones in Qeynos Hills",
+   "On a phone: long lines in the item window stay inside it, and held sideways every button can be reached"
+  ]
+ },
 {
   "v": "0.1.21",
   "new": [

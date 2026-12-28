@@ -1,0 +1,41 @@
+name: Checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check JavaScript syntax
+        run: |
+          set -euo pipefail
+          while IFS= read -r -d '' f; do
+            node --input-type=module --check < "$f"
+          done < <(find . -path ./.git -prune -o -type f \( -name '*.js' -o -name '*.mjs' \) -print0)
+      - name: Validate JSON
+        run: |
+          node - <<'NODE'
+          const fs = require('node:fs');
+          const { execFileSync } = require('node:child_process');
+          const files = execFileSync('find', ['.', '-path', './.git', '-prune', '-o', '-type', 'f', '-name', '*.json', '-print'], { encoding: 'utf8' }).split('\n').filter(Boolean);
+          let bad = 0;
+          for (const f of files) {
+            try {
+              JSON.parse(fs.readFileSync(f, 'utf8'));
+            } catch (e) {
+              console.error(`${f}: ${e.message}`);
+              bad++;
+            }
+          }
+          if (bad) process.exit(1);
+          console.log(`Checked ${files.length} JSON files`);
+          NODE

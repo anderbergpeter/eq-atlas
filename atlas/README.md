@@ -35,6 +35,7 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 | V, the Walk button | Go on foot at natural size: mouse and WASD, Shift runs, space jumps. Floors, stairs and walls are solid. In water you swim: look down or press Q to dive, space to rise. V takes off again |
 | Arrow down / up | Go down into the nearest dungeon, change floor |
 | T, the Trees slider | Trees off and on, or how many are shown |
+| P | Named mobs, bosses and ground spawns off and on |
 | L, M, N, H, / | Names, clouds, north up, help, search |
 | Esc | The whole world |
 
@@ -92,6 +93,7 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 - Zone lines: EQEmu/PEQ via [solenum/Everparser](https://github.com/solenum/Everparser).
 - Place names: Brewall's maps via [devin-hart/nox-maps](https://github.com/devin-hart/nox-maps).
 - Zone info: [wiki.project1999.com](https://wiki.project1999.com).
+- Named mobs and ground spawns: [wiki.project1999.com](https://wiki.project1999.com) (notable NPC lists, raid encounters and item pages) and Brewall's maps.
 - Ground, bark, leaves and building materials in `tex/`: [Poly Haven](https://polyhaven.com) and [ambientCG](https://ambientcg.com), CC0.
 
 Unofficial fan project, not affiliated with Daybreak Game Company. EverQuest is a trademark of Daybreak.
