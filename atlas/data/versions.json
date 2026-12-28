@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.69",
+  "at": "2026-12-28T23:49Z",
+  "new": [
+   "Lake Rathetear: one no longer swims out through the side of the ways down to the cavern and falls under the world",
+   "Swimming close over a sloping bottom no longer drops one out of the water for a moment"
+  ]
+ },
+ {
   "v": "0.1.68",
   "at": "2026-12-28T23:35Z",
   "new": [
