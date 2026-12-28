@@ -66,7 +66,7 @@ wiki we take facts only, each with a link.
   On a dragon's `scale` it colours the neck, on `lava` the cracks in the crust
 - `grain`: how fine the surface of a part is, `{ "skin": 0.75 }`. A higher number is finer.
   On `hair` it also sets the kind: up to about 2 long strands, as in hair and beards, above that short tufts of fur
-- `kinds`: another stuff for a part, `{ "eye": "wet" }`. The stuffs are listed as `KIND` in `figures.js`; `jelly` is clear, and shows what is inside it; `ember` is glowing hide under a net of black
+- `kinds`: another stuff for a part, `{ "eye": "wet" }`. The stuffs are listed as `KIND` in `figures.js`; `jelly` is clear, and shows what is inside it; `ember` is glowing hide under a net of black; `flesh` is the skin of people, with fine pores; `spirit` is a body of light with streams of white, a little see-through, as the golems of the Sleeper's Tomb
 - `gear`: loose parts to show, for example `["sword"]`. The `greatdragon` body has a choice of heads: `ringed` (the usual),
   `wide` (Lord Yelinak), `crown` (the red ones), `antler` (Lord Vyemm) and `hook` (Zlandicar). `dragon-green` has a `crest` of
   hair, `dragon-metal` a `beard` for the black ones. `sarnak` and `efreeti` have horns, clothes and weapons to choose from,
@@ -141,6 +141,11 @@ the named are larger than their race. The sizes were checked against pictures wi
 A body is a file in `tools/bodies/` that puts together soft shapes with `tools/sculpt.mjs`. `dragonkit.mjs` builds
 every dragon, with or without wings, `headkit.mjs` holds the heads, one for each colour, `brutekit.mjs` the giants and `giantkit.mjs` plain people, men, women and dwarves. `wearkit.mjs` has clothes for them and `iksarkit.mjs` the head and scales of an iksar, `frogkit.mjs` frogloks, alive and dead, `furkit.mjs` fur, `beastkit.mjs` four-legged beasts with paws and a coat, `folkkit.mjs` slender men and women with hair, breeches, shoes and clothes that follow the body (`over`), `wingkit.mjs` the wings of birds, bats and insects, so a new kin is mostly a list of
 lengths and colours. In `giantkit.mjs` `slope` says how much the shoulders slope (0 for beasts with arms of their own) and `full` how broad a woman's ribs and shoulders are (less for fairies).
+`stancekit.mjs` gives a body its stance: `pose` in the options of `giant`, `brute`, `man` or `lady` (`EASY`, `READY`, `GRACE`, `DRESS`, `ROBED`,
+`BRUTE`, `CROUCH`, or your own) turns the bones when the model is built, with the feet kept on the ground. Sculpt the body upright; whatever it wears follows.
+`parts.mjs` has three faces of people: `faceMan` (through `manFace` in `folkkit.mjs` for any body), `faceLady`, and `faceBrute` for orcs, goblins, ogres and
+trolls. The colour of the eyes is the slot `iris` where a body has one. `person` has the gear `vest` and `beard`.
+
 `gripkit.mjs` makes a hand hold something: `hands` takes `hold`, a list of gear with the thickness of the handle and the way it
 should point, closes the fingers round it and leaves the grip in `B.grip`; `sword` and `blade` are then built on that grip, never
 on the wrist. A piece with the part `!sword` (or `!sword|spear`) is shown only when that gear is not in the look: that is the

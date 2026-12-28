@@ -8,13 +8,13 @@ const back = (p, [x, y, z]) => rotX(rotY(rotZ(p, -z), -y), -x); // undoes the tu
  *  carry: how the upper arm and the forearm are turned while it is held, [u, f] in radians; want is meant in that pose. */
 export function grip(B, q, S, o = {}) {
   const f = { r: 1, h: .036, want: [q * .10, .60, .80], carry: null, lean: .42, palm: [-q, -.05, -.25], ...o }, z = q > 0 ? 'L' : 'R', w = f.w || X(q, B.J.wr), e = f.e || X(q, B.J.el), fd = norm(sub(w, e));
-  let a = norm(f.want); if (f.carry) a = back(back(a, f.carry[0]), f.carry[1]);
+  let a = norm(f.want); if (f.carry) a = back(back(a, f.carry[0]), f.carry[1]); if (B.stood) a = B.stood.back('hand' + z, a); // and the pose that the body stands in
   // a wrist bends only so far: the handle never comes closer to the line of the forearm than this
   const s = dot(a, fd), k = clamp(s, -f.lean, f.lean), p = norm(sub(a, mul(fd, s))); a = norm(add(mul(p, Math.sqrt(1 - k * k)), mul(fd, k)));
   const d = norm(sub(fd, mul(a, dot(fd, a)))); let n = cross(a, d); if (dot(n, f.palm) < 0) n = mul(n, -1);
   const r = f.r, hs = f.h / S, W = add(w, mul(fd, .05 * S)), cn = (f.bony ? .03 : .052 * r) + hs, cd = f.bony ? .40 : .37, at = (x, y, t = 0) => add(W, mul(add(add(mul(d, x), mul(a, y)), mul(n, t)), S)), c = at(cd, 0, cn), half = S * (f.bony ? .16 : .135 + .058 * r);
   const G = { c, a, b: mul(d, -1), n, d, h: f.h, S, q, z, bone: 'hand' + z, half, part: f.part, at: (t, b = 0, m = 0) => add(c, add(add(mul(a, t), mul(d, -b)), mul(n, m))) };
-  { const [U, F] = f.carry || [[0, 0, 0], [0, 0, 0]], sh = f.s || (B.J && X(q, B.J.sh)) || e, turn = (p, o, r) => add(o, rotZ(rotY(rotX(sub(p, o), r[0]), r[1]), r[2])); G.world = (p) => turn(turn(p, e, F), sh, U); }
+  { const [U, F] = f.carry || [[0, 0, 0], [0, 0, 0]], sh = f.s || (B.J && X(q, B.J.sh)) || e, turn = (p, o, r) => add(o, rotZ(rotY(rotX(sub(p, o), r[0]), r[1]), r[2])); const st = B.stood, on = (n, p) => st ? st.point(n + z, p) : p, e1 = on('farm', e), s1 = on('uarm', sh); G.world = (p) => turn(turn(on('hand', p), e1, F), s1, U); }
   G.loc = (x, y, zz) => { const v = [x - c[0], y - c[1], zz - c[2]]; return [dot(v, a), -dot(v, d), dot(v, n)]; };
   G.draw = (P, N, g = {}) => { const H = G.bone, m = { nail: g.nail || 0, claw: g.claw || 1 }, T = (R, x, y, v) => at(cd + x * R, v, cn + y * R);
     if (f.bony) for (let i = 0; i < 7; i++) P.add(ball(at(.02 + .06 * (i & 1), -.09 + .03 * i, .01 * (i % 3 - 1)), .042 * S), H, .01);

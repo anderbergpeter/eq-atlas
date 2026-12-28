@@ -3,6 +3,7 @@
 import { Body, add, sub, mul, norm, lerp, clamp, smooth, ball, egg, limb, tube, frame } from '../sculpt.mjs';
 import { headAt, hand, foot } from './parts.mjs';
 import { hands } from './gripkit.mjs';
+import { stand } from './stancekit.mjs';
 export const X = (q, p) => [q * p[0], p[1], p[2]], both = (g) => { g(1, 'L'); g(-1, 'R'); };
 
 export function brute(name, o) {
@@ -10,7 +11,7 @@ export function brute(name, o) {
   const J = { hip: [.42, 3.05, 0], knee: [.74, 1.78, .30], ankle: [.90, .44, -.10], sh: [1.08, 5.06, .02], el: [1.62, 4.00, -.22], wr: [1.78, 3.04, .40], ...f.J }, sl = f.slope ?? 1; /* the shoulders slope: the arms a little closer and lower than the joints say */ if (sl) { const dx = J.sh[0] * .05 * sl, mv = (p, dy) => { const n = [p[0] - dx, p[1] - dy * sl, p[2]]; if (p.R) n.R = [p.R[0] + dx, p.R[1] - dy * sl, p.R[2]]; return n; }; J.sh = mv(J.sh, .07); J.el = mv(J.el, .03); J.wr = mv(J.wr, 0); }
   const rig = { root: [null, [0, 3.2, 0]], spine: ['root', [0, 3.6, 0]], chest: ['spine', [0, 4.2, 0]], neck: ['chest', [0, 5.20, .10]], head: ['neck', [0, 5.55, .42]], jaw: ['head', add(f.head, [0, -.10, -.02])] };
   both((q, z) => { rig['uarm' + z] = ['chest', X(q, J.sh)]; rig['farm' + z] = ['uarm' + z, X(q, J.el)]; rig['hand' + z] = ['farm' + z, X(q, J.wr)]; rig['fing' + z] = ['hand' + z, X(q, add(J.wr, [.02, -.36, .18]))]; rig['thigh' + z] = ['root', X(q, J.hip)]; rig['shin' + z] = ['thigh' + z, X(q, J.knee)]; rig['foot' + z] = ['shin' + z, X(q, J.ankle)]; });
-  Object.assign(rig, f.rig); const B = new Body(name, rig, f.slots); B.reach = 7; B.far = .13; B.farTris = 520; B.aoR = .55; B.angle = f.angle ?? .42; B.J = J; B.f = f; B.T = headAt(f.head, f.headS, f.tilt);
+  Object.assign(rig, f.rig); const B = new Body(name, rig, f.slots); B.reach = 7; B.far = .13; B.farTris = 520; B.aoR = .55; B.angle = f.angle ?? .42; B.J = J; if (f.pose) B.stood = stand(B.bones, f.pose); B.f = f; B.T = headAt(f.head, f.headS, f.tilt);
   const E = (P, c, r, b, k, F, g = 0) => P.add(egg(c, r.map((v) => v + g), F), b, k);
   /** g grows the flesh, which makes things to wear that fit; bare: with the small muscles */
   B.trunk = (P, g = 0, bare = true) => {

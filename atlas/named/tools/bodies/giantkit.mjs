@@ -3,6 +3,7 @@
 import { Body, add, sub, mul, norm, lerp, clamp, smooth, ball, egg, box, limb, tube, half, frame, fbm, noise } from '../sculpt.mjs';
 import { headAt, face, hand, foot } from './parts.mjs';
 import { hands } from './gripkit.mjs';
+import { stand } from './stancekit.mjs';
 export const X = (q, p) => q < 0 && p.R ? p.R : [q * p[0], p[1], p[2]], both = (g) => { g(1, 'L'); g(-1, 'R'); };
 
 export function giant(name, o) {
@@ -13,7 +14,7 @@ export function giant(name, o) {
   // a woman's frame: ribs, waist and shoulders of a trained body; full: how much of it, less for the fairies
   const fu = f.lady ? f.full ?? 1 : 0; if (fu) { const mv = (p, dx) => { const n = [p[0] + dx, p[1], p[2]]; if (p.R) n.R = [p.R[0] - dx, p.R[1], p.R[2]]; return n; }; J.sh = mv(J.sh, .105 * fu); J.el = mv(J.el, .115 * fu); J.wr = mv(J.wr, .100 * fu); J.hip = mv(J.hip, .015 * fu); }
   const d0 = f.drop || 0, rig = { root: [null, [0, 3.4 - d0, 0]], spine: ['root', [0, 3.75 - d0, 0]], chest: ['spine', [0, 4.35 - d0, -.05]], neck: ['chest', [0, 5.42 - d0, -.05]], head: ['neck', [0, 5.72 - d0, .02]], jaw: ['head', [0, 5.88 - d0, .08]] }; both((q, z) => { rig['uarm' + z] = ['chest', X(q, J.sh)]; rig['farm' + z] = ['uarm' + z, X(q, J.el)]; rig['hand' + z] = ['farm' + z, X(q, J.wr)]; rig['fing' + z] = ['hand' + z, add(X(q, J.wr), [q * .02, -.32, .10])]; rig['thigh' + z] = ['root', X(q, J.hip)]; rig['shin' + z] = ['thigh' + z, X(q, J.knee)]; rig['foot' + z] = ['shin' + z, X(q, J.ankle)]; });
-  Object.assign(rig, f.rig); const B = new Body(name, rig, f.slots); B.reach = 7; B.far = .13; B.farTris = 460; B.aoR = .5; B.angle = f.angle ?? .5; B.J = J; const T = B.T = headAt(f.head, f.headS, f.tilt); B.f = f;
+  Object.assign(rig, f.rig); const B = new Body(name, rig, f.slots); B.reach = 7; B.far = .13; B.farTris = 460; B.aoR = .5; B.angle = f.angle ?? .5; B.J = J; if (f.pose) B.stood = stand(B.bones, f.pose); const T = B.T = headAt(f.head, f.headS, f.tilt); B.f = f;
   const dr = f.drop || 0, low = (h) => (P, ...a) => { if (!dr) return h(P, ...a); const Q = { add: (fn, b, k) => { P.add((x, y, z) => fn(x, y + dr, z), b, k); return Q; } }; h(Q, ...a); return P; };
   const E = (P, c, r, b, k, F, g = 0) => P.add(egg(c, r.map((v) => v + g), F), b, k);
   /** the flesh of trunk, arms and legs; g grows it, which makes clothes that fit */

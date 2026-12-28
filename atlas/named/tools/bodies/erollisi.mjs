@@ -2,8 +2,9 @@
 import { lady, over, sweep, X, both } from './folkkit.mjs';
 import { add, sub, mul, norm, lerp, clamp, smooth, egg, limb, tube, noise } from '../sculpt.mjs';
 import { fb, wear, folds, robe, boots } from './wearkit.mjs';
+import { DRESS } from './stancekit.mjs';
 export default () => {
-  const B = lady('erollisi', { slots: { skin: { c: '#96684c', kind: 'skin', grain: 2.6 }, hair: { c: '#8a5c18', kind: 'hair', grain: 1.6 }, dress: { c: '#a8a6a2', kind: 'cloth', grain: 1.8 }, glove: { c: '#9c9a96', kind: 'leather', grain: 1.8 }, gold: { c: '#94702c', kind: 'horn', rough: .32 } } }), T = B.T, J = B.J, S = B.S;
+  const B = lady('erollisi', { pose: DRESS, slots: { skin: { c: '#96684c', kind: 'skin', grain: 2.6 }, hair: { c: '#8a5c18', kind: 'hair', grain: 1.6 }, dress: { c: '#a8a6a2', kind: 'cloth', grain: 1.8 }, glove: { c: '#9c9a96', kind: 'leather', grain: 1.8 }, gold: { c: '#94702c', kind: 'horn', rough: .32 } } }), T = B.T, J = B.J, S = B.S;
   const D = B.piece('dress', { cell: .021, slot: 'dress', tris: [7600, 1500], soft: .06 }); over(D, S, .036, (x, y, z) => Math.max(3.3 - y, y - 4.86 - .06 * Math.cos(x * 9) * (z > 0 ? 1 : 0), Math.abs(x) - .50)); robe(D, { y1: 4.00, y0: 2.45, w: [.39, .66], d: [.32, .58], z: 0, folds: .030, n: 21, th: .024, from: 3.3, to: 2.2 }); D.paint = folds(21, .78, .34, .22);
   const Be = B.piece('belt', { cell: .020, slot: 'gold', tris: [1400, 300], soft: .04 }); over(Be, S, .066, (x, y) => Math.max(Math.abs(y - 4.02) - .045, Math.abs(x) - .5)); Be.add(egg([0, 4.02, .315], [.075, .075, .035]), 'spine', .01); Be.paint = wear(5, .7, .6);
   const G = B.piece('gloves', { cell: .019, slot: 'glove', tris: [5200, 1000], soft: .05 }), up = (x, y) => y - (J.sh[1] + (J.el[1] - J.sh[1]) * .62) - .02 * Math.sin(x * 20); G.add((x, y, z) => { const d = S.d(x, y, z) - .020; return d > .3 ? d : Math.max(d, up(x, y), .46 + .20 * smooth(3.4, 3.0, y) - Math.abs(x)); }, (x, y, z) => Object.fromEntries(S.skin(x, y, z).w), 0); G.paint = wear(4, .8, .35);
