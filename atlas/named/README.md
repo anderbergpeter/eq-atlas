@@ -67,7 +67,7 @@ wiki we take facts only, each with a link.
   On a dragon's `scale` it colours the neck, on `lava` the cracks in the crust
 - `grain`: how fine the surface of a part is, `{ "skin": 0.75 }`. A higher number is finer.
   On `hair` it also sets the kind: up to about 2 long strands, as in hair and beards, above that short tufts of fur
-- `kinds`: another stuff for a part, `{ "eye": "wet" }`. The stuffs are listed as `KIND` in `figures.js`; `jelly` is clear, and shows what is inside it; `ember` is glowing hide under a net of black; `flesh` is the skin of people, with fine pores; `spirit` is a body of light with streams of white, a little see-through, as the golems of the Sleeper's Tomb
+- `kinds`: another stuff for a part, `{ "eye": "wet" }`. The stuffs are listed as `KIND` in `figures.js`; `jelly` is clear, and shows what is inside it; `ember` is glowing hide under a net of black; `flesh` is the skin of people, with fine pores; `spirit` is a body of light with streams of white, a little see-through, as the golems of the Sleeper's Tomb; `crystal` is clear ice with clouds in it, for bodies cut in flat sides whose `uv` runs from -1 to 1 over every side, as the spiders of Velketor's Labyrinth
 - `gear`: loose parts to show, for example `["sword"]`. The `greatdragon` body has a choice of heads: `ringed` (the usual),
   `wide` (Lord Yelinak), `crown` (the red ones), `antler` (Lord Vyemm) and `hook` (Zlandicar). `dragon-green` has a `crest` of
   hair, `dragon-metal` a `beard` for the black ones. `sarnak` and `efreeti` have horns, clothes and weapons to choose from,
@@ -224,6 +224,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `goblin-kunark` | the goblins of Droga and Nurga; `gear` shell (plates of ridged horn) or paint (a painted mask and cuffs) |
 | `firegiant` | King Tranix and his court in Nagafen's Lair; `gear` skirt, sword |
 | `kobold`, `spider-banded` | the kobolds and the spiders of Nagafen's Lair |
+| `spider-crystal` | the spiders of Velketor's Labyrinth, clear ice with clouds in it. Built of flat sheets, not of soft volumes |
 | `myconid`, `cube`, `beetle-pox` | the myconid spore king, the crypt caretaker and the scarabs of Old Sebilis |
 | `clockwork` | CWG Model EXG |
 | `chokidai` | Deathfang of Chardok |
