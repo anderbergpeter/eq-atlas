@@ -22,7 +22,7 @@
    {"do": "Give the food to Iceberg", "at": [["Iceberg", "everfrost", [2859, -1620]]], "give": ["Lion Delight"], "get": ["Sweaty Shirt"], "note": "The polar bear that follows Tundra Jack. Jack starts at the mark and runs fast south over the hills."}
   ] },
   { "title": "The hunt", "steps": [
-   {"do": "Give the shirt to Frostbite", "at": [["Frostbite", "qey2hh1", [-3532, -2236]]], "give": ["Sweaty Shirt"], "get": ["Frostbite leads the way"], "note": "In the fishing village. The dog waits until the murderer is there, then walks fast. Follow him, help him when he fights, and take care not to hit him."},
+   {"do": "Give the shirt to Frostbite", "at": [["Frostbite", "qey2hh1", [-3532, -2236]]], "give": ["Sweaty Shirt"], "note": "In the fishing village. You get nothing back. The dog waits until the murderer is there, then walks fast and leads the way. Follow him, help him when he fights, and take care not to hit him."},
    {"do": "Kill Basil or Paglan", "at": [["Basil", "qey2hh1", [0, -8500]], ["Paglan", "qey2hh1", [0, -8500]]], "get": ["Barbarian Head"], "note": "The dog leads you to one of them. Basil is level 20 and comes most often. Paglan is level 24, much tougher, and gives the better sword.", "unsure": "The wiki turns the two numbers of the loc around for Paglan, but says that both come at the same hill."},
    {"do": "Give the head to Renth McLanis", "at": [["Renth McLanis", "halas", [367, -278]]], "give": ["Barbarian Head"], "get": ["Langseax", "Langseax of the Wolves"], "note": "Basil's head gives the Langseax, Paglan's the Langseax of the Wolves and 4 platinum."}
   ] }

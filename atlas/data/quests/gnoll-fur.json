@@ -20,7 +20,7 @@
    {"do": "Sew four patches into one in [Halas]", "at": [["", "halas"]], "give": ["Patch of Gnoll Fur"], "get": ["Gnoll Fur Patch"], "note": "In a sewing kit, wherever you are. Do it 16 times."},
    {"do": "Sew four of those together in [Halas]", "at": [["", "halas"]], "give": ["Gnoll Fur Patch"], "get": ["Gnoll Fur Patch Quarter"], "note": "Do it four times."},
    {"do": "Sew the four quarters together in [Halas]", "at": [["", "halas"]], "give": ["Gnoll Fur Patch Quarter"], "get": ["Patched Gnoll Fur Bundle"], "note": "The tailoring is trivial at about 31. You can stop here and wear it."},
-   {"do": "Give the bundle to Ysanna MacGibbon", "at": [["Ysanna MacGibbon", "halas", [183, 155]]], "give": ["Patched Gnoll Fur Bundle"], "get": ["Fang of the Wolf"], "optional": true, "note": "Only one at a time, more are lost. You also get about 1 platinum. You also get experience and a better name in Halas."}
+   {"do": "Give the bundle to Ysanna MacGibbon", "at": [["Ysanna MacGibbon", "halas", [183, 155]]], "give": ["Patched Gnoll Fur Bundle"], "get": ["Fang of the Wolf"], "optional": true, "note": "Only one at a time, more are lost. You also get about 1 platinum, experience and a better name in Halas."}
   ] }
  ]
 }
