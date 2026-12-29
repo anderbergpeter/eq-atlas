@@ -1,0 +1,34 @@
+// A werewolf, as Grimtooth and those of Castle Mistmoore: the lean body of the gnoll without clothes and far heavier in chest, shoulders and arms, black
+// shaggy fur with a mane round the neck, bare tan skin over the belly and on the inside of the arms, a wolf's head with small ears, long claws.
+import gnoll from './gnoll.mjs';
+import { add, sub, lerp, smooth, egg, tube, frame, noise } from '../sculpt.mjs';
+import { X, both } from './giantkit.mjs';
+import { pelt } from './beastkit.mjs';
+export default () => {
+  const B = gnoll(), T = B.T, J = B.J, by = (n) => B.pieces.find((p) => p.name === n), F = by('body'), H = by('head'), C = by('claws'); B.name = 'werewolf'; B.pieces = B.pieces.filter((p) => ['body', 'claws', 'head', 'eyes', 'nose', 'teeth'].includes(p.name));
+  B.slots = { fur: { c: '#211e1d', kind: 'hair', grain: 3.4 }, skin: { c: '#5e4a35', kind: 'skin', grain: 2.2 }, claw: { c: '#8a7450', kind: 'horn' }, eye: { c: '#b4c040', kind: 'wet' }, nose: { c: '#100e0e', kind: 'wet' }, teeth: { c: '#d0c6a4', kind: 'bone' } }; B.si = new Map(Object.keys(B.slots).map((s, i) => [s, i]));
+  // no tail to speak of, and small ears far back in the mane
+  const tail = F.p.findIndex((q) => q.bone === 'root' && q.f(0, 1.9, -.7) < 0 && q.f(0, 3.6, 0) > .3); if (tail >= 0) F.p.splice(tail, 1);
+  H.p.filter((q) => q.op === 0 && q.f(...T([.21, .60, -.142])) < .02 || q.op === 0 && q.f(...T([-.21, .60, -.142])) < .02).forEach((q) => { const s = q.f(...T([.21, .60, -.142])) < .02 ? 1 : -1; q.f = T.tube([[s * .175, .24, -.12], [s * .215, .36, -.16], [s * .235, .46, -.21]], [.100, .075, .010], { n: 12 }); });
+  H.p.filter((q) => q.op === 1 && (q.f(...T([.205, .46, -.075])) < 0 || q.f(...T([-.205, .46, -.075])) < 0)).forEach((q) => { const s = q.f(...T([.205, .46, -.075])) < 0 ? 1 : -1; q.f = T.tube([[s * .195, .29, -.045], [s * .220, .37, -.095]], [.045, .010], { n: 6 }); });
+  // the heavy chest, the shoulders and the arms
+  F.add(egg([0, 4.36, .10], [.80, .62, .54]), 'chest', .22).add(egg([0, 3.55, .06], [.56, .62, .42]), 'spine', .20).add(tube([[0, 4.80, -.16], [0, 5.16, -.06], [0, 5.46, .10]], [.48, .42, .34], { n: 7 }), 'neck', .16);
+  both((q, z) => { const s = X(q, J.sh), e = X(q, J.el), w = X(q, J.wr), h = X(q, J.hip), k = X(q, J.knee); F.add(egg(add(s, [q * .04, .02, 0]), [.44, .44, .42]), 'uarm' + z, .16).add(egg(add(lerp(s, e, .55), [0, 0, .06]), [.28, .48, .29], frame(sub(s, e))), 'uarm' + z, .12).add(egg(add(lerp(e, w, .32), [q * .03, 0, 0]), [.255, .44, .25], frame(sub(e, w))), 'farm' + z, .12).add(egg(add(lerp(h, k, .36), [q * .06, 0, .06]), [.36, .66, .39], frame(sub(h, k))), 'thigh' + z, .14); C.warp = undefined; });
+  // tufts: a mane round the neck and over the shoulder blades, at the elbows, the thighs and the heels
+  const tuft = (p, d, l, w, bone) => F.add(tube([sub(p, d.map((v) => v * .10)), add(p, d.map((v) => v * l * .5)), add(add(p, d.map((v) => v * l)), [0, -.10 * l, 0])], [w, w * .72, .008], { n: 7 }), bone, .035);
+  for (let r = 0; r < 4; r++) for (let i = 0; i < 11; i++) { const t = (i + (r & 1) * .5) / 11 * Math.PI * 2, c = Math.cos(t), sn = Math.sin(t), y = 5.42 - .24 * r, R = .34 + .11 * r, l = .30 + .16 * noise(i * 3.1, r * 2.7, 1); tuft([sn * R, y, .16 - .10 * r + c * R * .86], [sn * .62, -.72, c * .62], l, .10, r < 2 ? 'neck' : 'chest'); }
+  for (let r = 0; r < 4; r++) for (let i = -2; i <= 2; i++) tuft([i * .17, 4.86 - .30 * r, -.40 - .02 * r], [i * .10, -.75, -.62], .30 + .10 * ((i + r) & 1), .10, 'chest');
+  both((q, z) => { const s = X(q, J.sh), e = X(q, J.el), w = X(q, J.wr), h = X(q, J.hip), k = X(q, J.knee), a = X(q, J.ankle); for (let i = 0; i < 6; i++) { const t = i / 5; tuft(add(lerp(s, e, .10 + .75 * t), [q * .26, 0, -.12]), [q * .55, -.80, -.30], .26, .085, 'uarm' + z); tuft(add(lerp(e, w, .05 + .62 * t), [q * .12, 0, -.18]), [q * .30, -.55, -.75], .34 - .10 * t, .080, 'farm' + z); tuft(add(lerp(h, k, .15 + .75 * t), [q * .30, 0, -.10 + .12 * (i & 1)]), [q * .45, -.85, -.20], .28, .085, 'thigh' + z); tuft(add(lerp(k, a, .10 + .70 * t), [q * .02, 0, -.17]), [q * .10, -.80, -.55], .30, .070, 'shin' + z); } });
+  F.cell = .027; F.tris = [24000, 4600];
+  // the bare skin: the belly with its muscles, narrow at the groin, and the inside of the arms, the edges ragged with fur
+  const rag = (x, y, z) => .20 * (noise(x * 10, y * 4, z * 10) - .5), belly = (x, y, z) => Math.max(Math.abs(x) - (.16 + .30 * smooth(3.0, 3.9, y) + .10 * smooth(3.9, 4.3, y)), y - 4.52 + .5 * Math.abs(x), 3.02 - y, .05 - z) + rag(x, y, 1), arm = (x, y, z) => { const q = x > 0 ? 1 : -1, s = X(q, J.sh), e = X(q, J.el), w = X(q, J.wr), a = egg(add(lerp(s, e, .74), [q * -.02, 0, .24]), [.20, .40, .22], frame(sub(s, e))), b = egg(add(lerp(e, w, .30), [q * -.10, 0, .20]), [.16, .34, .20], frame(sub(e, w))); return Math.min(a(x, y, z), b(x, y, z)) + rag(x, y, z) * .6; };
+  const bare = (x, y, z) => Math.min(belly(x, y, z), arm(x, y, z)), cut = (x, y, z) => { const a = Math.abs(x), g = (v, w) => Math.exp(-((v / w) ** 2)); return z < 0 || y > 4.4 || a > .8 ? 0 : .040 * g(a, .035) * smooth(4.3, 4.0, y) + .034 * smooth(.42, .30, a) * (g(y - 3.94, .030) + g(y - 3.66, .030) + g(y - 3.38, .030)) + .034 * g(a - .36 - .06 * (y - 3.6), .04) * smooth(3.1, 3.4, y) * smooth(4.0, 3.8, y) + .045 * g(y - 4.06 - .25 * a * a, .035); };
+  pelt(F, .085, { s: 8, lo: .40, hi: 1.25, calm: (x, y, z) => smooth(-.02, .10, bare(x, y, z)) * (.45 + .55 * smooth(1.0, 2.2, y)) * (1 + .5 * smooth(4.6, 5.0, y)), tone: (p, c) => { const k = 1 + .9 * smooth(.60, .85, noise(p[0] * 3, p[1] * 2, p[2] * 3)); return [c[0] * k, c[1] * k * .95, c[2] * k * .88]; } });
+  const coat = F.warp; F.warp = (x, y, z, d) => coat(x, y, z, d) + (Math.abs(d) < .2 ? .050 * smooth(.0, -.10, bare(x, y, z)) : 0);
+  const S = B.piece('skin', { cell: .024, slot: 'skin', tris: [6400, 1300], soft: .05, k: 0 }); S.add((x, y, z) => { const b = bare(x, y, z); return b > .3 ? b : Math.max(b * .8, F.d(x, y, z) - .006 - .062 * smooth(.0, -.10, b)); }, (x, y, z) => Object.fromEntries(F.skin(x, y, z).w), 0); S.warp = (x, y, z, d) => Math.abs(d) < .1 ? cut(x, y, z) : 0;
+  S.paint = (p) => { const e = smooth(-.01, -.10, bare(...p)), v = (.10 + .90 * e) * (.82 + .30 * noise(p[0] * 7, p[1] * 7, p[2] * 7)) * (1 - 9 * Math.min(.06, cut(...p))); return [v, v * .97, v * .94]; };
+  // the muzzle and the brow are nearly bare and brown
+  pelt(H, .040, { s: 11, y: .5, z: .35, lo: .42, hi: 1.05, calm: (x, y, z) => smooth(.30, .05, (z - T([0, 0, 0])[2]) / T.s) * .9 + .1 });
+  const hp = H.paint; H.paint = (p) => { const c = hp(p), l = sub(p, T([0, 0, 0])).map((v) => v / T.s), t = smooth(.08, .22, l[2]) * smooth(.24, .14, l[1]) * smooth(.24, .16, Math.abs(l[0])) * (.6 + .5 * noise(p[0] * 12, p[1] * 12, p[2] * 12)); return lerp(c, [c[0] * 4.2, c[1] * 3.0, c[2] * 2.1], Math.min(1, t)); };
+  return B;
+};
