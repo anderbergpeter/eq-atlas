@@ -104,6 +104,9 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.84 | 12-29 about 09:00 to 09:21 | The open place under Erudin's city wall, compared with the game's own shapes; the tunnel to Toxxulia and the stairs walked again | computer (headless), local copy | The rock over the hall is missing (QA-081); tunnel, stairs and lower plate work. The round of 0.1.77 walked here but did not look from above |
 | 0.1.84, 0.1.85 | 12-29 about 09:25 to 10:00 | Cabilis, the tunnel between East and West: compared with the game's own shapes and zone lines; ledges walked and water swum in both directions, on both sides of each white sheet | computer (headless), local copy | the tunnel is shut (QA-082) |
 | 0.1.85 | 12-29 about 09:50 to 10:05 | Velketor's Labyrinth: the four passable walls in the game's files, walked and jumped from both sides | computer (headless), local copy | three are shut (QA-083), the one behind the throne is passed |
+| 0.1.83, 0.1.84 | 12-29 about 08:30 to 09:00 | The old open faults QA-008, 011, 012, 016, 022 and 036 tried again | computer (headless), local copy | 012 and 016 gone; 008, 011, 022 still there; 036 nearly gone |
+| 0.1.85 | 12-29 about 09:56 to 10:07 | The trap at Solusek's Eye; Cabilis: the gate towards Lake of Ill Omen, the ramps up out of the canals | computer (headless), local copy | one is now moved back inside (QA-022 fixed); no road to the lake found (QA-084); the ramps tried carry one up |
+| 0.1.86 | 12-29 about 10:07 to 10:10 | The hall under Erudin: from above, to and from the city, the tunnel to Toxxulia, eighteen tries to walk out on to the hill. The way to Velketor's door in the Great Divide, five lines there and the way back | computer (headless), local copy | QA-081 and QA-011 fixed; a little south or north of the door's line one stops at a rock face, not held |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -121,21 +124,21 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-005 | Plane of Growth: the way back hangs 274 units in the air (same as QA-058) | 0.1.7 | fixed | 0.1.54 | building session |
 | QA-006 | Ledge before Velketor's door is broken | 0.1.7 | fixed | 0.1.11 | building session |
 | QA-007 | Cobalt Scar: a straight seam across the sea | 0.1.7 | open (not checked since) | | building session |
-| QA-008 | Eastern Wastes to Great Divide: a very long passage | 0.1.7 | open (not checked since) | | building session |
+| QA-008 | Eastern Wastes to Great Divide: a very long passage | 0.1.7 | open (still there in 0.1.84) | | building session |
 | QA-009 | Kael: dark boxes and open shells on the ground (suspected) | 0.1.7 | open (not checked since) | | building session |
 | QA-010 | Crushbone: the ladders in the stream cannot be climbed | 0.1.8 | fixed | 0.1.13 | building session |
-| QA-011 | Velketor's ledge: the outer edge throws one up the mountain | 0.1.11 | open (not checked since) | | building session |
-| QA-012 | Way to Kedge Keep is dry and open to the world | 0.1.11 | open (last checked in 0.1.13) | | building session |
+| QA-011 | Velketor's ledge: the outer edge throws one up the mountain. On 0.1.84: walking west along loc -6776 from x 2990, at x 3151 one is thrown up 226 | 0.1.11 | fixed | 0.1.86 | building session |
+| QA-012 | Way to Kedge Keep is dry and open to the world | 0.1.11 | fixed | 0.1.83 or earlier | building session |
 | QA-013 | Narrow window: the card covers the lower part of a named | 0.1.11 | open (not retested as a whole; some still reach behind the card in 0.1.25) | | building session |
 | QA-014 | Veeshan's Peak: Silverwing's feet are under the floor | 0.1.11 | open (not checked since) | | Modelbuilder |
 | QA-015 | 17 ladders do not take one up to a floor | 0.1.13 | open (not checked since) | | building session |
-| QA-016 | Kael: places one cannot get out of | 0.1.14 | open, minor (one can get out by jumping since 0.1.17) | | building session |
+| QA-016 | Kael: places one cannot get out of | 0.1.14 | fixed | 0.1.83 or earlier | building session |
 | QA-017 | Highpass Hold in the wrong place, meadow instead of gorges | 0.1.15 | fixed | 0.1.18 | building session |
 | QA-018 | Zone joins misplaced | 0.1.15 | cannot be fixed (at their exact places Misty Thicket would lie over Highpass and Rathe Mountains over South Karana, and no zone may lie over another) | | building session |
 | QA-019 | Boss models with wrong colour or pattern | 0.1.15 | open (most changed in 0.1.17; Lady Vox not; not compared with references again) | | Modelbuilder |
 | QA-020 | At zone lines the game's corridor is gone or filled | 0.1.15 | open (partly better in 0.1.18) | | building session |
 | QA-021 | Wakening Land: the way into Skyshrine does not zone | 0.1.15 | fixed | 0.1.18 | building session |
-| QA-022 | Four pockets one walks into | 0.1.16 | open, minor (one can get out since 0.1.17) | | building session |
+| QA-022 | Four pockets one walks into. On 0.1.85 one is moved from the Solusek's Eye pocket (loc about -457, -544) back inside. Nurga and Qeynos are gone. The Crystal Caverns niche still holds someone put there, but was not reached on foot | 0.1.16 | fixed | 0.1.85 | building session |
 | QA-023 | Zone signs high above the ground | 0.1.16 | fixed | 0.1.76 | building session |
 | QA-024 | Cave cities filled by the land | 0.1.18 | fixed (Oggok, Grobb, Rivervale; Surefall Glade and Halas were only suspected and not rechecked) | 0.1.22 | building session |
 | QA-025 | A flat strip of water over the ground, Beholder's Maze to East Karana | 0.1.18 | fixed | 0.1.76 | building session |
@@ -150,7 +153,7 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-033 | A window without focus lowers its own graphics and saves it | 0.1.21 | fixed | 0.1.24 | building session |
 | QA-034 | Oggok: a low flight ends under the city | 0.1.22 | open, marginal (1 spot of 589 checks left in 0.1.25) | | building session |
 | QA-035 | Spawn labels hang in the air where the land is below height 0 | 0.1.22 | open (not retested) | | building session |
-| QA-036 | Gorge walls before Highpass Hold, cosmetic | 0.1.22 | open (not retested) | | building session |
+| QA-036 | Gorge walls before Highpass Hold, cosmetic | 0.1.22 | open, minor (nearly gone in 0.1.84: a grass wedge and tan patches at loc about 861, 168) | | building session |
 | QA-037 | First touch or click at a named lifts the camera out of the room | 0.1.24 | fixed | 0.1.25 | building session |
 | QA-038 | Two quick taps or clicks at a named send the camera far away | 0.1.24 | fixed | 0.1.25 | building session |
 | QA-039 | Pinching or scrolling out from a named indoors throws the camera to the surface | 0.1.25 | fixed | 0.1.27 | building session |
@@ -195,9 +198,10 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-078 | Gerot Kastane (Paineel, loc 798, 670) stands in mid-air about 90 under the ground, with no floor below | 0.1.64 (still 0.1.77) | fixed | 0.1.80 | named-models session |
 | QA-079 | West Cabilis, a gap behind the rock walls (loc 562, 1001): one can walk into it, and there is a pale opening low in the wall (only looks) | 0.1.78 | fixed | 0.1.82 | building session |
 | QA-080 | Phone: going from Dain Frostreaver IV (Icewell Keep) to Kelorek`Dar (Cobalt Scar) ends above the sea, looking at the water, and the dragon is not seen. Picked first he shows | 0.1.78 (still 0.1.80) | fixed | 0.1.82 | building session |
-| QA-081 | Erudin, under the city wall south of the Vasty Deep Inn (loc about -1330, -240): the rock over the stair hall is gone. The hall floor lies open to the sky, the wall hangs in the air over it, and one can walk straight out of the hall on to the hill. In the game this is solid rock with stairs going into a cave mouth. The tunnel to Toxxulia itself walks both ways | 0.1.84 (seen by a user) | open | | building session |
-| QA-082 | Cabilis: the canal tunnel between East and West Cabilis is shut by white sheets. Each of the two zones carries a copy of the other past its zone line, ending in a sheet (the game's holo texture), and the atlas draws both zones whole. At loc about 0, 98 a sheet fills the whole tunnel: walkers on the ledges and swimmers stop dead at it, from both sides, and the sign to West Cabilis stands just before it. At loc about 14, 406 a second one fills the water. Between them the two copies lie on top of each other (striped walls). The game's zone line is at x -294 (loc about -60, 294). Either side of each sheet the way walks and swims well both directions | 0.1.84 (seen by a user), still in 0.1.85 | open | | building session |
+| QA-081 | Erudin, under the city wall south of the Vasty Deep Inn (loc about -1330, -240): the rock over the stair hall is gone. The hall floor lies open to the sky, the wall hangs in the air over it, and one can walk straight out of the hall on to the hill. In the game this is solid rock with stairs going into a cave mouth. The tunnel to Toxxulia itself walks both ways | 0.1.84 (seen by a user) | fixed | 0.1.86 | building session |
+| QA-082 | Cabilis: the canal tunnel between East and West Cabilis is shut by white sheets. Each of the two zones carries a copy of the other past its zone line, ending in a sheet (the game's holo texture), and the atlas draws both zones whole. At loc about 0, 98 a sheet fills the whole tunnel: walkers on the ledges and swimmers stop dead at it, from both sides, and the sign to West Cabilis stands just before it. At loc about 14, 406 a second one fills the water. Between them the two copies lie on top of each other (striped walls). The game's zone line is at x -294 (loc about -60, 294). Either side of each sheet the way walks and swims well both directions. Whoever gets into the water between the sheets cannot get out: tried at six spots, towards both walls, and there is no ramp there | 0.1.84 (seen by a user), still in 0.1.85 | open | | building session |
 | QA-083 | Velketor's Labyrinth: the three fake walls cannot be walked through from either side (loc about 424, -170 on the uppermost level; 526, -157; and 378, -367). In the game every face of them is marked passable. Each is a placed object of its own (velkwall202, 203, 200) standing in a passable opening, and the atlas lets one through the zone's own passable faces but not an object's. With the objects' upright faces ignored (a trial in the test page only) all three are walked both ways | 0.1.85 (seen by a user) | open | | building session |
+| QA-084 | West Cabilis, the gate to Lake of Ill Omen: past the gate's angled passage (outer end about loc -894, 779) there is only a pit with rock walls and no road on to the lake. The walking tool did not find a way from there to the lake's own Cabilis gate, and on the way east through the city a walker stops at about loc -721, 519 | 0.1.85 | open (to be judged by the building session) | | building session |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
