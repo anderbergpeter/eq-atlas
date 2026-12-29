@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.106",
+  "at": "2026-12-29T20:36Z",
+  "new": [
+   "On a phone, Quests is found behind More",
+   "Four steps in the class epics are clearer",
+   "The cards of the Plane of Fear, Toxxulia Forest and Steamfont no longer begin with stray code"
+  ]
+ },
+ {
   "v": "0.1.105",
   "at": "2026-12-29T20:29Z",
   "new": [
