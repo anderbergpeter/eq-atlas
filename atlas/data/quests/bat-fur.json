@@ -1,0 +1,21 @@
+{
+ "id": "bat-fur",
+ "name": "Bat Fur",
+ "also": ["Caleah Herblender"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "2+",
+ "era": "Classic",
+ "start": ["Caleah Herblender", "qeynos"],
+ "rewards": ["Experience and coin"],
+ "source": "https://wiki.project1999.com/Bat_Fur_Quest",
+ "checked": "2026-12-29",
+ "about": "Caleah Herblender in the Herb Jar needs odds and ends from the animals outside the north gate. Worth it only for the first levels.",
+ "parts": [
+  { "title": "The herbs", "steps": [
+   {"do": "Kill bats, rats and fire beetles outside the north gate for two bat furs, rat whiskers and a fire beetle eye.", "at": [["", "qeytoqrg"]], "get": ["Bat Fur", "Rat Whiskers", "Fire Beetle Eye"]},
+   {"do": "Give them to Caleah Herblender in this order: bat fur, bat fur, rat whiskers, fire beetle eye.", "at": [["Caleah Herblender", "qeynos", [304, -555]]], "say": ["Hail, Caleah Herblender", "What bat fur?"], "give": ["Bat Fur", "Rat Whiskers", "Fire Beetle Eye"], "get": ["Experience and coin"], "note": "She must be at least indifferent to you."}
+  ] }
+ ],
+ "unsure": "The wiki says that the hand-in does not always work, and that other mixtures have worked now and then."
+}

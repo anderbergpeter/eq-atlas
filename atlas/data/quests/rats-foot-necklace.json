@@ -1,0 +1,21 @@
+{
+ "id": "rats-foot-necklace",
+ "name": "Rat's Foot Necklace",
+ "also": ["Menkes Tabolet"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Menkes Tabolet", "qeynos"],
+ "rewards": ["Rat's Foot Necklace"],
+ "source": "https://wiki.project1999.com/Rat's_Foot_Necklace_Quest",
+ "checked": "2026-12-29",
+ "about": "Menkes Tabolet makes a lucky necklace from a rat's foot, and wants a drink for his trouble.",
+ "parts": [
+  { "title": "The trade", "steps": [
+   {"do": "Kill rats for a foot and for whiskers.", "at": [["a large rat", "qeytoqrg"], ["a giant rat", "qeytoqrg"]], "get": ["Rat Foot", "Rat Whiskers"]},
+   {"do": "Buy a Honey Mead. The inns of Qeynos have it.", "at": [["McNeal Jocub", "qeynos", [-244, -261]], ["Earron Huntlan", "qeynos", [254, -191]], ["Tubal Weaver", "qeynos2", [217, 94]]], "get": ["Honey Mead"]},
+   {"do": "Give Menkes Tabolet the foot, the whiskers and a Honey Mead.", "at": [["Menkes Tabolet", "qeynos", [-237, -300]]], "say": ["Hail, Menkes Tabolet", "I want a lucky rat's foot necklace."], "give": ["Rat Foot", "Rat Whiskers", "Honey Mead"], "get": ["Rat's Foot Necklace"], "note": "He roams the south of the city: behind Fish's Ale, along the docks to the Lion's Mane, and by the Grounds of Fate."}
+  ] }
+ ]
+}

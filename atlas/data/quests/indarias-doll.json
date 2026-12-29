@@ -1,0 +1,20 @@
+{
+ "id": "indarias-doll",
+ "name": "Indaria's Doll",
+ "also": ["Indaria", "Velvet Choker"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "15",
+ "era": "Classic",
+ "start": ["Indaria", "qeynos"],
+ "rewards": ["Velvet Choker"],
+ "source": "https://wiki.project1999.com/Indaria's_Doll",
+ "checked": "2026-12-29",
+ "about": "Indaria, behind the bank of Qeynos, says very little. A doll from the belly of a shark tells the rest of her story.",
+ "parts": [
+  { "title": "The doll", "steps": [
+   {"do": "Kill sharks until one has a doll.", "at": [["a shark", "qcat"], ["a shark", "qeynos"], ["a shark", "erudnext"], ["a shark", "freporte"]], "get": ["A Doll"], "note": "The ones in the sewers of Qeynos are level 13 to 17. Bring water breathing."},
+   {"do": "Give the doll to Indaria in the Office of the People.", "at": [["Indaria", "qeynos", [312, -488]]], "say": ["Hail, Indaria"], "give": ["A Doll"], "get": ["Velvet Choker"]}
+  ] }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "rat-fur-cap",
+ "name": "Rat Fur Cap",
+ "also": ["Menkes Tabolet"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Menkes Tabolet", "qeynos"],
+ "rewards": ["Rat Fur Cap"],
+ "source": "https://wiki.project1999.com/Rat_Fur_Cap_Quest",
+ "checked": "2026-12-29",
+ "about": "Menkes Tabolet sews caps from the rats that plague Qeynos. A first hat for a new adventurer.",
+ "parts": [
+  { "title": "The trade", "steps": [
+   {"do": "Kill giant rats for two pieces of fur.", "at": [["a giant rat", "qeytoqrg"], ["a giant rat", "qcat"]], "get": ["Piece of Rat Fur"]},
+   {"do": "Give Menkes Tabolet two pieces of rat fur and 3 gold.", "at": [["Menkes Tabolet", "qeynos", [-237, -300]]], "say": ["Hail, Menkes Tabolet", "I want a rat fur cap."], "give": ["Piece of Rat Fur"], "get": ["Rat Fur Cap"], "note": "He roams the south of the city: behind Fish's Ale, along the docks to the Lion's Mane, and by the Grounds of Fate."}
+  ] }
+ ]
+}

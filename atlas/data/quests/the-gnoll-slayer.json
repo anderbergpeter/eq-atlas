@@ -1,0 +1,21 @@
+{
+ "id": "the-gnoll-slayer",
+ "name": "The Gnoll Slayer",
+ "also": ["Marton Sayer", "Lord Elgnub", "Baby Joseph Sayer"],
+ "kind": "quest",
+ "classes": ["Bard", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Warrior"],
+ "level": "30",
+ "era": "Classic",
+ "start": ["Marton Sayer", "qeytoqrg"],
+ "rewards": ["Gnoll Slayer"],
+ "source": "https://wiki.project1999.com/The_Gnoll_Slayer",
+ "checked": "2026-12-29",
+ "about": "The gnolls have taken the baby of Marton Sayer. Bring little Joseph home to the cottage in Qeynos Hills and you get the sword that Marton no longer needs.",
+ "parts": [
+  { "title": "The baby", "steps": [
+   {"do": "Hear what is wanted. Can be skipped.", "at": [["Marton Sayer", "qeytoqrg", [1381, 278]]], "say": ["Hail, Marton Sayer", "What powerful dog?", "What is Gnoll Slayer?"], "optional": true},
+   {"do": "Kill Lord Elgnub, level 21 to 23, on the second level of Blackburrow. He is not always there.", "at": [["Lord Elgnub", "blackburrow", [196, 146]]], "get": ["Baby Joseph Sayer"]},
+   {"do": "Bring the baby to Marton Sayer.", "at": [["Marton Sayer", "qeytoqrg", [1381, 278]]], "give": ["Baby Joseph Sayer"], "get": ["Gnoll Slayer"], "note": "With a platinum or two."}
+  ] }
+ ]
+}

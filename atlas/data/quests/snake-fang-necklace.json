@@ -1,0 +1,20 @@
+{
+ "id": "snake-fang-necklace",
+ "name": "Snake Fang Necklace",
+ "also": ["Menkes Tabolet"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Menkes Tabolet", "qeynos"],
+ "rewards": ["Snake Fang Necklace"],
+ "source": "https://wiki.project1999.com/Snake_Fang_Necklace_Quest",
+ "checked": "2026-12-29",
+ "about": "Menkes Tabolet strings the fangs of moss snakes into a necklace for a new adventurer.",
+ "parts": [
+  { "title": "The trade", "steps": [
+   {"do": "Kill moss snakes outside the north gate for three fangs.", "at": [["a moss snake", "qeytoqrg"]], "get": ["Snake Fang"]},
+   {"do": "Give Menkes Tabolet three snake fangs and 2 gold.", "at": [["Menkes Tabolet", "qeynos", [-237, -300]]], "say": ["Hail, Menkes Tabolet", "I want a snake fang necklace"], "give": ["Snake Fang"], "get": ["Snake Fang Necklace"], "note": "He roams the south of the city: behind Fish's Ale, along the docks to the Lion's Mane, and by the Grounds of Fate."}
+  ] }
+ ]
+}
