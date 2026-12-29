@@ -1,5 +1,15 @@
 [
  {
+  "v": "0.1.76",
+  "at": "2026-12-29T05:07Z",
+  "new": [
+   "Where two zones overlap, the zone name and the loc on the screen now follow the ground one stands on. Before, large parts of the Lake of Ill Omen were called Frontier Mountains, for example.",
+   "Stonebrunt Mountains: the brook runs all the way down the sand hill to the sea.",
+   "Swamp of No Hope: a waterfall that was missing is back.",
+   "A sheet of water that stuck out of a hillside by the Field of Bone is gone, and so is one that lay across the way from the Gorge of King Xorbb to East Karana."
+  ]
+ },
+ {
   "v": "0.1.75",
   "at": "2026-12-29T04:36Z",
   "new": [

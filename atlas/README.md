@@ -59,6 +59,7 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 | `crag.mjs` | The mountain around High Pass Hold |
 | `tiles.mjs` | Terrain tiles in eight levels, lakes and all the trees |
 | `shores.mjs` | Edges of lakes and brooks at eight feet, as the zones have them |
+| `whose.mjs` | Whose country every spot is, where the rectangles of two zones overlap: the zone name and the loc on the screen go by it |
 | `streets.mjs` | Cuts the land away where it came up through the lanes of Rivervale; run after `open.mjs` |
 | `caps.mjs` | Takes out the blank wall a corridor of the game ends at behind its zone line, where the neighbour's half goes on (Oggok to the Feerrott); run after `open.mjs` |
 | `structs.mjs`, `webp.mjs` | Cities, buildings, dungeons and planes |

@@ -1,6 +1,6 @@
 // Step 4b: the edges of lakes and streams. The grid of the water is 32 feet, and tiles.mjs spreads it a step or two past the real water,
 // so that it runs in under the shore. Where the land beside it lies lower, as along a brook down a hillside or outside the wall of a basin,
-// that rim would hang in the air with square corners. There the squares are cut in sixteen, and each small one follows the water of the zone itself.
+// that rim would hang in the air with square corners. There, and where a brook runs down a slope, the squares are cut in sixteen, and each small one follows the water of the zone itself.
 import fs from 'node:fs'; import path from 'node:path'; import v8 from 'node:v8'; import zlib from 'node:zlib'; import { writeSafe } from './write.mjs';
 const ROOT = path.resolve(import.meta.dirname, '../..'), OUT = path.join(ROOT, process.env.NORRATH_OPEN === '1' ? 'open' : 'world'), TMP = path.join(ROOT, 'world/_tmp');
 const { GX0, GZ0, GW } = JSON.parse(fs.readFileSync(path.join(TMP, 'compose.json'))), L = JSON.parse(fs.readFileSync(path.join(TMP, 'layout.json')));
@@ -13,7 +13,7 @@ const real16 = (x, z) => { const a = Math.round((x - GX0) / 16), b = Math.round(
 // 1. the squares that touch a rim over lower land
 const chunks = W.lakes.map(([o, nv, ni]) => ({ v: new Float32Array(ab, o, nv * 4).slice(), I: new Uint32Array(ab, o + nv * 16, ni) }));
 const cells = new Map(); for (const c of chunks) for (let t = 0; t < c.I.length; t += 6) { const q = [c.I[t], c.I[t + 2], c.I[t + 1], c.I[t + 5]].map((i) => ({ x: c.v[i * 4], y: c.v[i * 4 + 1], z: c.v[i * 4 + 2], w: c.v[i * 4 + 3] })); /* nw ne sw se */
-  const fine = q.some((p) => { const o = at(p.x, p.z); return p.w > -.2 && Math.max(lake[o], lake[o + 1], lake[o + GW]) < -1e5; }); cells.set(id(q[0].x, q[0].z), { q, c, t, fine }); }
+  const fine = q.some((p) => { const o = at(p.x, p.z); return p.w > -.2 && Math.max(lake[o], lake[o + 1], lake[o + GW]) < -1e5; }) || /* and where it runs down a slope: a square of 32 feet lies partly in the ground there */ Math.max(...q.map((p) => p.y)) - Math.min(...q.map((p) => p.y)) > 5; cells.set(id(q[0].x, q[0].z), { q, c, t, fine }); }
 const cut = [...cells.values()].filter((c) => c.fine), small = new Map();
 for (const c of cut) for (let b = -1; b <= 5; b++) for (let a = -1; a <= 5; a++) { const x = c.q[0].x + a * F, z = c.q[0].z + b * F, k = id(x, z); if (!small.has(k)) small.set(k, { x, z, y: null, from: (c.q[0].y + c.q[1].y + c.q[2].y + c.q[3].y) / 4 }); }
 // 2. where the zones themselves have water, and how high
