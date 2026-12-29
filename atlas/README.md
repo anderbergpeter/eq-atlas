@@ -58,6 +58,7 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 | `delve.mjs` | Caves and tunnels under the open land: finds them, draws their rock, and opens the land at their mouths |
 | `crag.mjs` | The mountain around High Pass Hold |
 | `tiles.mjs` | Terrain tiles in eight levels, lakes and all the trees |
+| `shores.mjs` | Edges of lakes and brooks at eight feet, as the zones have them |
 | `structs.mjs`, `webp.mjs` | Cities, buildings, dungeons and planes |
 | `seat.mjs` | Sets buildings and objects down on the finished ground |
 | `clear.mjs` | Removes trees that grow through buildings |
