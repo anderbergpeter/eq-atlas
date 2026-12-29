@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.104",
+  "at": "2026-12-29T20:22Z",
+  "new": [
+   "Shopkeepers in the whole world: 1,239 of them in their shops, with what they sell and what it costs. The Shops button hides them",
+   "Search for an item to find who sells it. Zones and named come before shopkeepers in the list",
+   "64 more are not shown yet, most of them in Paineel and East Freeport: their rooms are not in the map"
+  ]
+ },
+ {
   "v": "0.1.103",
   "at": "2026-12-29T20:17Z",
   "new": [
