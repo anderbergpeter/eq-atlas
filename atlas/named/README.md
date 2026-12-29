@@ -112,7 +112,8 @@ A click on an item opens the wiki in a new tab. On a touch screen the first tap 
 ## Nobody stands under the world
 
 `node atlas/named/tools/stand.mjs http://127.0.0.1:<port>/atlas/` opens the atlas, puts every named and every shopkeeper where the atlas itself puts it, and measures the
-ground, the floors and the roofs that are drawn there. It takes about a minute and a half. A figure is wrong when it
+ground, the floors and the roofs that are drawn there. Nothing is drawn meanwhile, so that
+it takes about a minute for all 2,500, and it looks at every one of them each time. A figure is wrong when it
 
 - has no ground under its feet, or stands on the land with the upper side of a floor over its head
 - has the ground or a floor going through its body, or stands in a room that is full of earth
