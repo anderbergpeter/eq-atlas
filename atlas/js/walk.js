@@ -3,7 +3,7 @@
 import * as THREE from 'three';
 import { U } from './gfx.js';
 
-const cl = THREE.MathUtils.clamp, NONE = -1e9, SUNK = { highpass: [-583, -904, 280, 1040] };
+const cl = THREE.MathUtils.clamp, NONE = -1e9, SUNK = { highpass: [-583, -904, 280, 1040] }, PAVED = ['rivervale', 'grobb', 'oggok', 'crushbone', 'cazicthule', 'cabeast', 'cabwest'];
 const EYE = 5.5, VIEW = 9, TALL = 6.3, LOW = 4, R = 1.1; // feet: eyes when swimming, where one looks from on foot, height, how low one can duck, half a body's width
 const CLIMB = 5.6; // the steps of a stair are mostly four or five feet high here
 const STEP = 2.8, PACE = 56, RUN = 2.3, SWIM = 15, G = 62, JUMP = 28, FLOAT = 4.6, FOV = 62;
@@ -70,7 +70,9 @@ export class Walk {
   /** the nearest thing overhead: [height, is it water] */
   over(x, z, y, water) { let b = 1e9, w = false; for (let i = 0, o = 0; i < this.n; i++, o += 12) { if ((this.K[i] && !water) || this.K[i] === 10 || Math.abs(this.T[o + 10]) < .15) continue; const h = this._y(o, x, z); if (h > y && h < b) { b = h; w = this.K[i] === 1; } } return [b, w]; }
   /** the ground itself, unless there is a room dug into it here */
-  land(x, z, y) { const a = this.app; if (a.mode !== 'world') return NONE; const h = a.land(x, z); for (const b of a.terrain.holes) if (x > b[0] && x < b[2] && z > b[1] && z < b[3] && h < (b[4] ?? 1e6)) return NONE; if (y != null && y < h - 1 && a.hollow.about(x, y + 1.5, z)) return NONE; return this.sunk(x, z) && this.floor(x, z, h + 18) > h + .2 ? NONE : h; }
+  land(x, z, y) { const a = this.app; if (a.mode !== 'world') return NONE; const h = a.land(x, z); for (const b of a.terrain.holesAt(x, z)) if (x > b[0] && x < b[2] && z > b[1] && z < b[3] && h < (b[4] ?? 1e6)) return NONE; if (y != null && y < h - 1 && a.hollow.about(x, y + 1.5, z)) return NONE; return (this.sunk(x, z) && this.floor(x, z, h + 18) > h + .2) || this.paved(x, z, h) ? NONE : h; }
+  /** in a town that has streets of its own: does one lie close over the land here, with nothing but earth between? A bridge has an underside, and under it one may walk */
+  paved(x, z, h) { const a = this.app; for (const k of PAVED) { const I = a.SI[k]; if (!I || x < I.min[0] || x > I.max[0] || z < I.min[2] || z > I.max[2] || !a.structs.live.has(k)) continue; let up = 1e9, down = 1e9; for (let i = 0, o = 0; i < this.n; i++, o += 12) { const n = this.T[o + 10]; if (this.K[i] || Math.abs(n) < FLAT) continue; const y = this._y(o, x, z); if (!(y > h + .2) || y > h + 18) continue; if (n > 0) up = Math.min(up, y); else down = Math.min(down, y); } return up < down - .01 && up < 1e9; } return false; }
   /** a town with streets of its own above the land: there the land under them is no ground */
   sunk(x, z) { const o = this.app.W.zones; for (const k in SUNK) { const b = SUNK[k], [X, Z] = o[k].off; if (x > X + b[0] && z > Z + b[1] && x < X + b[2] && z < Z + b[3]) return true; } return false; }
   // under a pair of feet: five spots, so that no crack is fallen into

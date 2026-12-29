@@ -59,6 +59,7 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 | `crag.mjs` | The mountain around High Pass Hold |
 | `tiles.mjs` | Terrain tiles in eight levels, lakes and all the trees |
 | `shores.mjs` | Edges of lakes and brooks at eight feet, as the zones have them |
+| `streets.mjs` | Cuts the land away where it came up through the lanes of Rivervale; run after `open.mjs` |
 | `structs.mjs`, `webp.mjs` | Cities, buildings, dungeons and planes |
 | `seat.mjs` | Sets buildings and objects down on the finished ground |
 | `clear.mjs` | Removes trees that grow through buildings |

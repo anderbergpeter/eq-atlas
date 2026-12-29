@@ -5,6 +5,7 @@ import { LEAN, U, free, mat, depthMat } from './gfx.js';
 const K = 1.45; // a node splits when closer than K * span; Terrain.k is this, or less on the lowest graphics
 // openings in one tile of land: as many as there are. The tile is a board of 128 x 128 squares; each square knows where its own openings begin in the list and how many they are, so a pixel only asks the few that lie near it
 const HN = 128, HW = 256;
+const NOHOLES = [];
 function holeTex(own, X, Z, sp) { const k = HN / sp, at = Array.from({ length: HN * HN }, () => null), c = (v) => Math.max(0, Math.min(HN - 1, Math.floor(v))); let n = 0; for (const b of own) for (let j = c((b[1] - Z) * k), j1 = c((b[3] - Z) * k); j <= j1; j++) for (let i = c((b[0] - X) * k), i1 = c((b[2] - X) * k); i <= i1; i++) { (at[j * HN + i] ||= []).push(b); n++; }
   const H = Math.ceil((HN * HN + 2 * n) / HW), a = new Float32Array(HW * H * 4); let e = HN * HN; at.forEach((l, i) => { if (!l) return; a[i * 4] = e; a[i * 4 + 1] = l.length; for (const b of l) { /* in the tile's own measure, so that a phone's numbers are fine enough */ a.set([b[0] - X, b[1] - Z, b[2] - X, b[3] - Z, b[4] ?? 1e6, 0, 0, 0], e * 4); e += 2; } });
   const t = new THREE.DataTexture(a, HW, H, THREE.RGBAFormat, THREE.FloatType); t.needsUpdate = true; return t; }
@@ -61,7 +62,9 @@ export class Terrain {
   }
   _grid(Q) { const V = Q + 1, a = new Float32Array((V * V + V * 4) * 3), ix = []; let o = 0; for (let j = 0; j < V; j++) for (let i = 0; i < V; i++) { a[o++] = i / Q; a[o++] = j / Q; a[o++] = 0; } for (let e = 0; e < 4; e++) for (let t = 0; t < V; t++) { const s = t / Q; const [x, y] = [[s, 0], [s, 1], [0, s], [1, s]][e]; a[o++] = x; a[o++] = y; a[o++] = 1; } for (let j = 0; j < Q; j++) for (let i = 0; i < Q; i++) { const p = j * V + i; ix.push(p, p + V, p + 1, p + 1, p + V, p + V + 1); } const edge = [(t) => t, (t) => Q * V + t, (t) => t * V, (t) => t * V + Q]; for (let e = 0; e < 4; e++) for (let t = 0; t < Q; t++) { const p = edge[e](t), q = edge[e](t + 1), s = V * V + e * V + t; if (e === 0 || e === 3) ix.push(p, q, s, q, s + 1, s); else ix.push(p, s, q, q, s, s + 1); } return { attr: new THREE.BufferAttribute(a, 3), index: new THREE.BufferAttribute(new Uint32Array(ix), 1) }; }
   // boxes [x0, z0, x1, z1] where the ground is left out
-  setHoles(l) { this.holes = l; this.matH = mat({ vertexShader: VERT, fragmentShader: '#define HOLES\n' + FRAG, uniforms: { ...this.u, tHole: { value: null }, uHoleK: { value: 1 } } }); }
+  /** the boxes cut out of the land that touch the square a spot lies in */
+  holesAt(x, z) { return this.hq?.get(Math.floor(x / 128) + ',' + Math.floor(z / 128)) || NOHOLES; }
+  setHoles(l) { this.holes = l; this.hq = new Map(); for (const b of l) for (let j = Math.floor(b[1] / 128); j <= Math.floor(b[3] / 128); j++) for (let i = Math.floor(b[0] / 128); i <= Math.floor(b[2] / 128); i++) { const k = i + ',' + j; (this.hq.get(k) || this.hq.set(k, []).get(k)).push(b); } this.matH = mat({ vertexShader: VERT, fragmentShader: '#define HOLES\n' + FRAG, uniforms: { ...this.u, tHole: { value: null }, uHoleK: { value: 1 } } }); }
   span(l) { return this.W.half * 2 / (1 << l); }
   /** how much of the first view has come, 0 to 1 */
   loaded() { let s = this.tiles.size; for (const q of this.pending.values()) s += (q.got || 0) * .9; return Math.min(1, s / Math.max(12, this.tiles.size + this.pending.size)); }
