@@ -13,16 +13,16 @@
  "about": "Dark elves have been seen at the Hogcaller's Inn, and somebody there gets letters from them. The Steel Warriors want to know who, since the militia will not look into it.",
  "parts": [
   { "title": "The letter", "steps": [
-   {"do": "Offer your help to Plagus Ladeson in the bunker.", "at": [["Plagus Ladeson", "freportw", [-234, 77]]], "say": ["Hail, Plagus Ladeson", "I am a new warrior.", "I seek deeds"], "note": "He must be at least amiable to you.", "optional": true},
-   {"do": "Buy a White Wine from Swin Blackeye.", "at": [["Swin Blackeye", "freportw", [-158, -527]]], "get": ["White Wine"]},
-   {"do": "Tell Lady Shae who sent you and give her the wine.", "at": [["Lady Shae", "freportw", [-143, -451]]], "say": ["Hail, Lady Shae", "The Steel Warriors sent me."], "give": ["White Wine"], "get": ["What she knows"]},
-   {"do": "Kill Shintl Lowbrew, a halfling in the middle room on the right upstairs.", "at": [["Shintl Lowbrew", "freportw", [-107, -448]]], "get": ["Halfling Head", "Hog Key No 2", "Sealed Letter"], "note": "She has the letter if she has already fetched her mail. Otherwise the innkeeper has it."},
-   {"do": "If she had no letter, show her key to Swin Blackeye.", "at": [["Swin Blackeye", "freportw", [-158, -527]]], "say": ["I need the mail for room two"], "give": ["Hog Key No 2"], "get": ["Sealed Letter"], "optional": true}
+   {"do": "Talk to Plagus Ladeson", "at": [["Plagus Ladeson", "freportw", [-234, 77]]], "say": ["Hail, Plagus Ladeson", "I am a new warrior.", "I seek deeds"], "note": "In the bunker. Offer your help. He must be at least amiable to you.", "optional": true},
+   {"do": "Buy a White Wine from Swin Blackeye", "at": [["Swin Blackeye", "freportw", [-158, -527]]], "get": ["White Wine"]},
+   {"do": "Give the wine to Lady Shae", "note": "Tell her first who sent you.", "at": [["Lady Shae", "freportw", [-143, -451]]], "say": ["Hail, Lady Shae", "The Steel Warriors sent me."], "give": ["White Wine"], "get": ["What she knows"]},
+   {"do": "Kill Shintl Lowbrew", "at": [["Shintl Lowbrew", "freportw", [-107, -448]]], "get": ["Halfling Head", "Hog Key No 2", "Sealed Letter"], "note": "A halfling in the middle room on the right upstairs. She has the letter if she has already fetched her mail. Otherwise the innkeeper has it."},
+   {"do": "Show the key to Swin Blackeye", "note": "If Shintl Lowbrew had no letter.", "at": [["Swin Blackeye", "freportw", [-158, -527]]], "say": ["I need the mail for room two"], "give": ["Hog Key No 2"], "get": ["Sealed Letter"], "optional": true}
   ] },
   { "title": "The two heads", "steps": [
-   {"do": "Give the letter to Toala Nehron on the top floor of the arena.", "at": [["Toala Nehron", "freportw", [-247, -193]]], "give": ["Sealed Letter"], "get": ["Toala's Box for heads"]},
-   {"do": "Kill the courier Hollish Tnoops, a dark elf of level 14 outside the city wall.", "at": [["Hollish Tnoops", "freportw", [-554, 704]]], "get": ["Hollish's head"]},
-   {"do": "Put both heads in the box and combine. Give it to Toala Nehron.", "at": [["Toala Nehron", "freportw", [-247, -193]]], "give": ["Toala's Box for heads", "Halfling Head", "Hollish's head"], "get": ["Experience and coin"]}
+   {"do": "Give the letter to Toala Nehron", "note": "On the top floor of the arena.", "at": [["Toala Nehron", "freportw", [-247, -193]]], "give": ["Sealed Letter"], "get": ["Toala's Box for heads"]},
+   {"do": "Kill Hollish Tnoops", "note": "A courier, a dark elf of level 14 outside the city wall.", "at": [["Hollish Tnoops", "freportw", [-554, 704]]], "get": ["Hollish's head"]},
+   {"do": "Give the full box to Toala Nehron", "note": "Put both heads in it and combine first.", "at": [["Toala Nehron", "freportw", [-247, -193]]], "give": ["Toala's Box for heads", "Halfling Head", "Hollish's head"], "get": ["Experience and coin"]}
   ] }
  ],
  "unsure": "The wiki does not give the name of the courier's head."

@@ -13,9 +13,9 @@
  "about": "Palon Deskeb wants a live Marr Minnow for the water under the academy. They swim by the Hall of Truth, where the knights do not like people who catch them.",
  "parts": [
   { "title": "The minnow", "steps": [
-   {"do": "Offer to get the minnow and take the jar. He is on the second floor of the academy.", "at": [["Palon Deskeb", "freportw", [110, -774]]], "say": ["Hail, Palon Deskeb", "What Marr Minnows?", "I will get the minnow"], "get": ["A Jar of Liquid"], "unsure": "He does not give the jar to everybody. The wiki says that amiable was not enough, and that work for Tara Neklene helps."},
-   {"do": "Give the jar to a minnow in the water by the Hall of Truth. It does not always work.", "at": [["a minnow", "freportn", [230, -25]]], "give": ["A Jar of Liquid"], "get": ["Fish in a Jar"]},
-   {"do": "Bring the fish to Palon Deskeb.", "at": [["Palon Deskeb", "freportw", [110, -774]]], "give": ["Fish in a Jar"], "get": ["A small thing and some coin"]}
+   {"do": "Run to Palon Deskeb", "note": "Offer to get the minnow and take the jar. He is on the second floor of the academy.", "at": [["Palon Deskeb", "freportw", [110, -774]]], "say": ["Hail, Palon Deskeb", "What Marr Minnows?", "I will get the minnow"], "get": ["A Jar of Liquid"], "unsure": "He does not give the jar to everybody. The wiki says that amiable was not enough, and that work for Tara Neklene helps."},
+   {"do": "Give the jar to a minnow", "note": "In the water by the Hall of Truth. It does not always work.", "at": [["a minnow", "freportn", [230, -25]]], "give": ["A Jar of Liquid"], "get": ["Fish in a Jar"]},
+   {"do": "Give the fish to Palon Deskeb", "at": [["Palon Deskeb", "freportw", [110, -774]]], "give": ["Fish in a Jar"], "get": ["A small thing and some coin"]}
   ] }
  ]
 }

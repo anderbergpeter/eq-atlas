@@ -13,9 +13,9 @@
  "about": "Two halflings from Rivervale, brother and sister, live in the same city and have not yet met. Carry their post through Freeport.",
  "parts": [
   { "title": "The post", "steps": [
-   {"do": "Ask Gren Frikniller about his sister. He guards the thieves' guild.", "at": [["Gren Frikniller", "freporte", [-87, -624]]], "say": ["Who is your sister?"], "get": ["A letter to Falia"]},
-   {"do": "Give the letter to Falia Frikniller.", "at": [["Falia Frikniller", "freportn", [-107, 78]]], "say": ["Hail, Falia Frikniller"], "give": ["A letter to Falia"], "get": ["Broken Heirloom Necklace"]},
-   {"do": "Bring the necklace to Gren Frikniller.", "at": [["Gren Frikniller", "freporte", [-87, -624]]], "give": ["Broken Heirloom Necklace"], "get": ["Experience and coin"], "note": "About 1 silver."}
+   {"do": "Talk to Gren Frikniller", "note": "Ask about his sister. He guards the thieves' guild.", "at": [["Gren Frikniller", "freporte", [-87, -624]]], "say": ["Who is your sister?"], "get": ["A letter to Falia"]},
+   {"do": "Give the letter to Falia Frikniller", "at": [["Falia Frikniller", "freportn", [-107, 78]]], "say": ["Hail, Falia Frikniller"], "give": ["A letter to Falia"], "get": ["Broken Heirloom Necklace"]},
+   {"do": "Give the necklace to Gren Frikniller", "at": [["Gren Frikniller", "freporte", [-87, -624]]], "give": ["Broken Heirloom Necklace"], "get": ["Experience and coin"], "note": "About 1 silver."}
   ] }
  ]
 }

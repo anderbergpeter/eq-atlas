@@ -13,10 +13,10 @@
  "about": "Wolten Grafe of the Temple of Thunder sends new helpers out against the undead with a box to fill with bones.",
  "parts": [
   { "title": "The box", "steps": [
-   {"do": "Offer Wolten Grafe your help and take the box.", "at": [["Wolten Grafe", "qeynos", [-189, -553]]], "say": ["Hail, Wolten Grafe", "I wish to join the cause.", "I will crush the undead."], "get": ["Box For Bones"]},
-   {"do": "Kill skeletons for six bone chips, the ordinary kind.", "at": [["a decaying skeleton", "qeytoqrg"]], "get": ["Bone Chips"]},
-   {"do": "Put one bone chip in each of the six places in the box and combine. It can be done anywhere.", "at": [["", "qeynos"]], "give": ["Box For Bones", "Bone Chips"], "get": ["Box of Bones"]},
-   {"do": "Give the full box to Wolten Grafe.", "at": [["Wolten Grafe", "qeynos", [-189, -553]]], "give": ["Box of Bones"], "get": ["Water Flask and Loaf of Bread"], "note": "With some experience and 2 silver."}
+   {"do": "Run to Wolten Grafe", "note": "Offer your help and take the box.", "at": [["Wolten Grafe", "qeynos", [-189, -553]]], "say": ["Hail, Wolten Grafe", "I wish to join the cause.", "I will crush the undead."], "get": ["Box For Bones"]},
+   {"do": "Kill [skeletons] for six bone chips", "note": "The ordinary kind.", "at": [["a decaying skeleton", "qeytoqrg"]], "get": ["Bone Chips"]},
+   {"do": "Combine the six bone chips in the box", "note": "One in each place. It can be done anywhere.", "at": [["", "qeynos"]], "give": ["Box For Bones", "Bone Chips"], "get": ["Box of Bones"]},
+   {"do": "Give the full box to Wolten Grafe", "at": [["Wolten Grafe", "qeynos", [-189, -553]]], "give": ["Box of Bones"], "get": ["Water Flask and Loaf of Bread"], "note": "You also get some experience and 2 silver."}
   ] }
  ],
  "unsure": "The wiki says that being indifferent to him is not enough, but that it was on the Green server in 2020."

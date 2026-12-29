@@ -13,17 +13,17 @@
  "about": "Two prisoners in the slave house of Crushbone, a dwarven smith and an elven priest, want to see their jailers dead. Everything happens inside Crushbone, but the emperor and his warlord need a group at the right level.",
  "parts": [
   { "title": "The smith", "steps": [
-   {"do": "Kill the orc taskmaster for the earring. Can be skipped: it leads up to the quest, and gives experience.", "at": [["orc taskmaster", "crushbone", [245, -152]]], "get": ["Brass Earring"], "optional": true},
-   {"do": "Give the earring to the dwarven smith, in the middle stall of the slave house.", "at": [["a dwarven smith", "crushbone", [58, 761]]], "give": ["Brass Earring"], "get": ["Unfinished Blade Mold"], "optional": true},
-   {"do": "Kill the orc trainer for the shield. He is an uncommon spawn.", "at": [["orc trainer", "crushbone", [-161, 112]]], "get": ["Shiny Brass Shield"], "optional": true},
-   {"do": "Give the shield to the dwarven smith.", "at": [["a dwarven smith", "crushbone", [58, 761]]], "give": ["Shiny Brass Shield"], "get": ["Unfinished Sledge Mold"], "optional": true},
-   {"do": "Kill Emperor Crush in the castle, in an alcove behind the throne room.", "at": [["Emperor Crush", "crushbone", [86, -74]]], "get": ["Dwarven Ringmail Tunic"], "note": "An orc oracle often stands in his place. Nine minutes between them."},
-   {"do": "Give the ringmail to the dwarven smith.", "at": [["a dwarven smith", "crushbone", [58, 761]]], "say": ["What about ringmail?"], "give": ["Dwarven Ringmail Tunic"], "get": ["Dwarven Mace"]}
+   {"do": "Kill the orc taskmaster", "note": "For the earring. Can be skipped: it leads up to the quest, and gives experience.", "at": [["orc taskmaster", "crushbone", [245, -152]]], "get": ["Brass Earring"], "optional": true},
+   {"do": "Give the earring to the dwarven smith", "note": "In the middle stall of the slave house.", "at": [["a dwarven smith", "crushbone", [58, 761]]], "give": ["Brass Earring"], "get": ["Unfinished Blade Mold"], "optional": true},
+   {"do": "Kill the orc trainer", "note": "For the shield. He is an uncommon spawn.", "at": [["orc trainer", "crushbone", [-161, 112]]], "get": ["Shiny Brass Shield"], "optional": true},
+   {"do": "Give the shield to the dwarven smith", "at": [["a dwarven smith", "crushbone", [58, 761]]], "give": ["Shiny Brass Shield"], "get": ["Unfinished Sledge Mold"], "optional": true},
+   {"do": "Kill Emperor Crush", "at": [["Emperor Crush", "crushbone", [86, -74]]], "get": ["Dwarven Ringmail Tunic"], "note": "In the castle, in an alcove behind the throne room. An orc oracle often stands in his place. Nine minutes between them."},
+   {"do": "Give the ringmail to the dwarven smith", "at": [["a dwarven smith", "crushbone", [58, 761]]], "say": ["What about ringmail?"], "give": ["Dwarven Ringmail Tunic"], "get": ["Dwarven Mace"]}
   ] },
   { "title": "The priest", "steps": [
-   {"do": "Kill the orc warlord. He goes between the round table outside the castle and the throne.", "at": [["orc warlord", "crushbone", [192, -22]]], "get": ["Bracers of Battle"], "note": "An orc emissary often walks in his place. Nine minutes between them."},
-   {"do": "Tell the elven priest about the king and give him the bracers. He is in the last stall on the left of the slave house.", "at": [["an elven priest", "crushbone", [84, 744]]], "say": ["Hail, an elven priest", "The king is dead"], "give": ["Bracers of Battle"], "get": ["Prayer Cloth of Tunare"]},
-   {"do": "Give the mace and the prayer cloth to the elven priest.", "at": [["an elven priest", "crushbone", [84, 744]]], "give": ["Dwarven Mace", "Prayer Cloth of Tunare"], "get": ["Screaming Mace"]}
+   {"do": "Kill the orc warlord", "at": [["orc warlord", "crushbone", [192, -22]]], "get": ["Bracers of Battle"], "note": "He goes between the round table outside the castle and the throne. An orc emissary often walks in his place. Nine minutes between them."},
+   {"do": "Give the bracers to the elven priest", "note": "Tell about the king first. He is in the last stall on the left of the slave house.", "at": [["an elven priest", "crushbone", [84, 744]]], "say": ["Hail, an elven priest", "The king is dead"], "give": ["Bracers of Battle"], "get": ["Prayer Cloth of Tunare"]},
+   {"do": "Give the mace and the prayer cloth to the elven priest", "at": [["an elven priest", "crushbone", [84, 744]]], "give": ["Dwarven Mace", "Prayer Cloth of Tunare"], "get": ["Screaming Mace"]}
   ] }
  ]
 }

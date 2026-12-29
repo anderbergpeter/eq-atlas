@@ -13,9 +13,9 @@
  "about": "Theron Rolius makes shields of shark skin for the Knights of Truth. The small reef sharks will do. You get a shield, but no experience.",
  "parts": [
   { "title": "The skins", "steps": [
-   {"do": "Offer to hunt and take the sack.", "at": [["Theron Rolius", "freportn", [239, -142]]], "say": ["Hail, Theron Rolius", "I will assist in other areas.", "What reef sharks?", "I will hunt the reef sharks."], "get": ["A large sack"]},
-   {"do": "Kill sharks for two skins. Any shark will do, and reef sharks are the weakest at level 4.", "at": [["a reef shark", "oot", [241, -8397]], ["a reef shark", "oot", [153, -8183]], ["a reef shark", "oot", [-2137, 7576]], ["a shark", "freporte", [-403, -1153]]], "get": ["Shark Skin"]},
-   {"do": "Put both skins in the sack, combine, and give it to Theron Rolius in the Hall of Truth.", "at": [["Theron Rolius", "freportn", [239, -142]]], "give": ["A large sack", "Shark Skin"], "get": ["Sharkskin Shield"]}
+   {"do": "Run to Theron Rolius", "note": "Offer to hunt and take the sack.", "at": [["Theron Rolius", "freportn", [239, -142]]], "say": ["Hail, Theron Rolius", "I will assist in other areas.", "What reef sharks?", "I will hunt the reef sharks."], "get": ["A large sack"]},
+   {"do": "Kill sharks for two skins", "note": "Any shark will do, and reef sharks are the weakest at level 4.", "at": [["a reef shark", "oot", [241, -8397]], ["a reef shark", "oot", [153, -8183]], ["a reef shark", "oot", [-2137, 7576]], ["a shark", "freporte", [-403, -1153]]], "get": ["Shark Skin"]},
+   {"do": "Give the full sack to Theron Rolius", "note": "In the Hall of Truth. Put both skins in it and combine first.", "at": [["Theron Rolius", "freportn", [239, -142]]], "give": ["A large sack", "Shark Skin"], "get": ["Sharkskin Shield"]}
   ] }
  ]
 }

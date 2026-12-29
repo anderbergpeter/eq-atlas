@@ -13,11 +13,11 @@
  "about": "Both sides in Freeport pay for the belts of the Deathfist orcs: the Steel Warriors and the militia. It can be done over and over, and is one of the best known ways to the first levels there.",
  "parts": [
   { "title": "The belts", "steps": [
-   {"do": "Kill orc centurions, apprentices, oracles or legionnaires for their belts. Ordinary orc pawns have none.", "at": [["orc centurion", "ecommons"], ["orc centurion", "commons"], ["orc centurion", "nro"]], "get": ["Deathfist Slashed Belt"]}
+   {"do": "Kill [orc centurions], apprentices, oracles or legionnaires", "note": "For their belts. Ordinary orc pawns have none.", "at": [["orc centurion", "ecommons"], ["orc centurion", "commons"], ["orc centurion", "nro"]], "get": ["Deathfist Slashed Belt"]}
   ] },
   { "title": "Choose who to give them to", "steps": [
-   {"do": "For good characters: give two belts to Cain Darkmoore of the Steel Warriors.", "at": [["Cain Darkmoore", "freportw", [-321, -42]]], "say": ["Hail, Cain Darkmoore", "What is Clan Deathfist?"], "give": ["Deathfist Slashed Belt"], "get": ["Experience and coin"], "note": "Give exactly two at a time. With four, two of them are lost.", "optional": true},
-   {"do": "For evil characters: give the belts to Captain Hazran on the balcony of the militia house.", "at": [["Captain Hazran", "freportw", [-133, -34]]], "say": ["Hail, Captain Hazran", "What is Clan Deathfist?"], "give": ["Deathfist Slashed Belt"], "get": ["Experience and coin"], "note": "He takes from one to four at a time.", "optional": true}
+   {"do": "Give two belts to Cain Darkmoore", "at": [["Cain Darkmoore", "freportw", [-321, -42]]], "say": ["Hail, Cain Darkmoore", "What is Clan Deathfist?"], "give": ["Deathfist Slashed Belt"], "get": ["Experience and coin"], "note": "For good characters. In the guild of the Steel Warriors. Give exactly two at a time. With four, two of them are lost.", "optional": true},
+   {"do": "Give the belts to Captain Hazran", "at": [["Captain Hazran", "freportw", [-133, -34]]], "say": ["Hail, Captain Hazran", "What is Clan Deathfist?"], "give": ["Deathfist Slashed Belt"], "get": ["Experience and coin"], "note": "For evil characters. On the balcony of the militia house. He takes from one to four at a time.", "optional": true}
   ] }
  ]
 }

@@ -13,9 +13,9 @@
  "about": "Menkes Tabolet makes a lucky necklace from a rat's foot, and wants a drink for his trouble.",
  "parts": [
   { "title": "The trade", "steps": [
-   {"do": "Kill rats for a foot and for whiskers.", "at": [["a large rat", "qeytoqrg"], ["a giant rat", "qeytoqrg"]], "get": ["Rat Foot", "Rat Whiskers"]},
-   {"do": "Buy a Honey Mead. The inns of Qeynos have it.", "at": [["McNeal Jocub", "qeynos", [-244, -261]], ["Earron Huntlan", "qeynos", [254, -191]], ["Tubal Weaver", "qeynos2", [217, 94]]], "get": ["Honey Mead"]},
-   {"do": "Give Menkes Tabolet the foot, the whiskers and a Honey Mead.", "at": [["Menkes Tabolet", "qeynos", [-237, -300]]], "say": ["Hail, Menkes Tabolet", "I want a lucky rat's foot necklace."], "give": ["Rat Foot", "Rat Whiskers", "Honey Mead"], "get": ["Rat's Foot Necklace"], "note": "He roams the south of the city: behind Fish's Ale, along the docks to the Lion's Mane, and by the Grounds of Fate."}
+   {"do": "Kill a large rat or a giant rat", "note": "For a foot and for whiskers.", "at": [["a large rat", "qeytoqrg"], ["a giant rat", "qeytoqrg"]], "get": ["Rat Foot", "Rat Whiskers"]},
+   {"do": "Buy a Honey Mead from McNeal Jocub, Earron Huntlan or Tubal Weaver", "note": "The inns of Qeynos have it.", "at": [["McNeal Jocub", "qeynos", [-244, -261]], ["Earron Huntlan", "qeynos", [254, -191]], ["Tubal Weaver", "qeynos2", [217, 94]]], "get": ["Honey Mead"]},
+   {"do": "Give the foot, the whiskers and a Honey Mead to Menkes Tabolet", "at": [["Menkes Tabolet", "qeynos", [-237, -300]]], "say": ["Hail, Menkes Tabolet", "I want a lucky rat's foot necklace."], "give": ["Rat Foot", "Rat Whiskers", "Honey Mead"], "get": ["Rat's Foot Necklace"], "note": "He roams the south of the city: behind Fish's Ale, along the docks to the Lion's Mane, and by the Grounds of Fate."}
   ] }
  ]
 }

@@ -13,8 +13,8 @@
  "about": "Pandos Flintside guards Lady Shae in the Hogcaller's Inn and can be bought with a muffin. Many use it to mend a bad name in Freeport: it takes hundreds of them.",
  "parts": [
   { "title": "The muffins", "steps": [
-   {"do": "Buy muffins at the bakery of Pincia Brownloe.", "at": [["Pincia Brownloe", "freportw", [-276, -698]]], "get": ["Muffin"]},
-   {"do": "Give a muffin to Pandos Flintside.", "at": [["Pandos Flintside", "freportw", [-204, -497]]], "say": ["Hail, Pandos Flintside"], "give": ["Muffin"], "get": ["Experience and a better name"], "note": "He attacks those with a very bad name, and hits hard. If you tell him where the muffins came from, he leaves for a while."}
+   {"do": "Buy muffins from Pincia Brownloe", "note": "At the bakery.", "at": [["Pincia Brownloe", "freportw", [-276, -698]]], "get": ["Muffin"]},
+   {"do": "Give a muffin to Pandos Flintside", "at": [["Pandos Flintside", "freportw", [-204, -497]]], "say": ["Hail, Pandos Flintside"], "give": ["Muffin"], "get": ["Experience and a better name"], "note": "He attacks those with a very bad name, and hits hard. If you tell him where the muffins came from, he leaves for a while."}
   ] }
  ]
 }

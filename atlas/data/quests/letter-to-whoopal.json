@@ -13,8 +13,8 @@
  "about": "Wallin Slyfoot has a letter for a halfling in the dark forest of Nektulos and no time to go there. A short errand, but dark elves live in that forest.",
  "parts": [
   { "title": "The letter", "steps": [
-   {"do": "Offer to help Wallin Slyfoot.", "at": [["Wallin Slyfoot", "commons", [185, 3371]]], "say": ["Hail, Wallin Slyfoot", "Yes, I will assist you"], "get": ["Leatherfoot Raider Orders"]},
-   {"do": "Give the letter to Master Whoopal.", "at": [["Master Whoopal", "nektulos", [-929, 1238]]], "give": ["Leatherfoot Raider Orders"], "get": ["Experience and coin"], "note": "He is not always there. He pays 1 silver."}
+   {"do": "Run to Wallin Slyfoot", "note": "Offer your help.", "at": [["Wallin Slyfoot", "commons", [185, 3371]]], "say": ["Hail, Wallin Slyfoot", "Yes, I will assist you"], "get": ["Leatherfoot Raider Orders"]},
+   {"do": "Give the letter to Master Whoopal", "at": [["Master Whoopal", "nektulos", [-929, 1238]]], "give": ["Leatherfoot Raider Orders"], "get": ["Experience and coin"], "note": "He is not always there. He pays 1 silver."}
   ] }
  ]
 }

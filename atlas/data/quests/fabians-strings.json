@@ -13,13 +13,13 @@
  "about": "The bard Fabian in Freeport has heavy fingers and breaks his strings. The shop that makes them is in Qeynos, and what they are made of he had better not know.",
  "parts": [
   { "title": "The broken string", "steps": [
-   {"do": "Give Fabian 2 gold and hear what he needs.", "at": [["Fabian", "freporte", [132, -797]]], "say": ["Hail, Fabian"], "note": "The gold by itself already gives a better name with those he is friends with.", "optional": true},
-   {"do": "Ask Sansa Nusk at the bards' guild in South Qeynos what the strings are made of.", "at": [["Sansa Nusk", "qeynos", [557, -146]]], "say": ["Hail, Sansa Nusk", "Who is Fabian?", "What special things?", "Where do I get troll guts?"], "optional": true}
+   {"do": "Give Fabian 2 gold", "at": [["Fabian", "freporte", [132, -797]]], "say": ["Hail, Fabian"], "note": "Also hear what he needs. The gold by itself already gives a better name with those he is friends with.", "optional": true},
+   {"do": "Talk to Sansa Nusk", "note": "At the bards' guild in South Qeynos. Ask what the strings are made of.", "at": [["Sansa Nusk", "qeynos", [557, -146]]], "say": ["Hail, Sansa Nusk", "Who is Fabian?", "What special things?", "Where do I get troll guts?"], "optional": true}
   ] },
   { "title": "The strings", "steps": [
-   {"do": "Kill the troll Zahal the Vile, level 30.", "at": [["Zahal the Vile", "northkarana", [1237, -2023]]], "get": ["Bag of Troll Guts"]},
-   {"do": "Give the guts to Sansa Nusk.", "at": [["Sansa Nusk", "qeynos", [557, -146]]], "give": ["Bag of Troll Guts"], "get": ["Lute Strings"]},
-   {"do": "Give the strings to Fabian.", "at": [["Fabian", "freporte", [132, -797]]], "give": ["Lute Strings"], "get": ["Experience and coin"], "note": "About 2 platinum."}
+   {"do": "Kill Zahal the Vile", "note": "A troll, level 30.", "at": [["Zahal the Vile", "northkarana", [1237, -2023]]], "get": ["Bag of Troll Guts"]},
+   {"do": "Give the guts to Sansa Nusk", "at": [["Sansa Nusk", "qeynos", [557, -146]]], "give": ["Bag of Troll Guts"], "get": ["Lute Strings"]},
+   {"do": "Give the strings to Fabian", "at": [["Fabian", "freporte", [132, -797]]], "give": ["Lute Strings"], "get": ["Experience and coin"], "note": "About 2 platinum."}
   ] }
  ],
  "unsure": "The wiki gives two places for Fabian in East Freeport: 132, -797 and 14, -749."
