@@ -109,6 +109,19 @@ F.wire(card);                                  // the item window. F.hide() when
 
 A click on an item opens the wiki in a new tab. On a touch screen the first tap opens the item window, which has the link.
 
+## Nobody stands under the world
+
+`node atlas/named/tools/stand.mjs http://127.0.0.1:<port>/atlas/` opens the atlas, puts every named and every shopkeeper where the atlas itself puts it, and measures the
+ground, the floors and the roofs that are drawn there. It takes about a minute and a half. A figure is wrong when it
+
+- has no ground under its feet, or stands on the land with the upper side of a floor over its head
+- has the ground or a floor going through its body
+- stands in a pit: lower than in the game, with the floors beside it up where they belong
+
+Exit code 0 means that all stand right. With 1 somebody does not, with 2 somebody could not be seen: in both cases nothing is published. `PLACES=file` tries the places of a new
+`data/named.json` first. `SINK=6` lowers everybody by six feet, as a test of the test: it then has to find nearly all of them. `tools/stand-seen.json` holds the few
+that were looked at by eye and are right all the same; each is tied to its height, so it is asked about again as soon as it moves.
+
 ## vendors.json and goods.json
 
 An entry of `vendors` is like one of `named.json` (`id`, `name`, `zone`, `loc`, `face`, `level`, `race`, `source`, `model`, `look`), and has `class: "Merchant"`,
