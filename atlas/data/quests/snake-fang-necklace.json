@@ -13,7 +13,7 @@
  "about": "Menkes Tabolet strings the fangs of moss snakes into a necklace for a new adventurer.",
  "parts": [
   { "title": "The trade", "steps": [
-   {"do": "Kill moss snakes outside the north gate for three fangs.", "at": [["a moss snake", "qeytoqrg"]], "get": ["Snake Fang"]},
+   {"do": "Kill moss snakes outside the north gate for three fangs.", "at": [["a moss snake", "qeytoqrg"]], "get": ["Snake Fang"], "unsure": "The wiki says the snakes are in the newbie area, but its page for moss snakes does not name Qeynos Hills."},
    {"do": "Give Menkes Tabolet three snake fangs and 2 gold.", "at": [["Menkes Tabolet", "qeynos", [-237, -300]]], "say": ["Hail, Menkes Tabolet", "I want a snake fang necklace"], "give": ["Snake Fang"], "get": ["Snake Fang Necklace"], "note": "He roams the south of the city: behind Fish's Ale, along the docks to the Lion's Mane, and by the Grounds of Fate."}
   ] }
  ]

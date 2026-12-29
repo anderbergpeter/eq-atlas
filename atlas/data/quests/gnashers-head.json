@@ -10,11 +10,11 @@
  "rewards": ["Medal of Merit", "Raw-hide armor"],
  "source": "https://wiki.project1999.com/Gnasher's_Head",
  "checked": "2026-12-29",
- "about": "The gnolls of Blackburrow are about to make a pact with somebody in Qeynos. Larsk Juton in Surefall Glade wants the meeting stopped, and the note it was about.",
+ "about": "There is talk of a pact between the gnolls of Blackburrow and a merchant in Qeynos. Larsk Juton in Surefall Glade wants their meeting stopped, and any proof of who the merchant is.",
  "parts": [
   { "title": "The meeting", "steps": [
    {"do": "Hear what is wanted. Can be skipped.", "at": [["Larsk Juton", "qrg", [244, -18]]], "say": ["Hail, Larsk Juton", "What are Sabertooths?", "What pact?", "I will halt this meeting."], "optional": true},
-   {"do": "Kill the gnoll Gnasher Furgutt, level 10 or 11, who paces outside Blackburrow. Take his head and, if he has it, the note.", "at": [["Gnasher Furgutt", "qeytoqrg", [1091, 518]]], "get": ["Gnoll Head", "A tattered note"]},
+   {"do": "Kill the gnoll Gnasher Furgutt, level 10 or 11, who paces outside Blackburrow. Look for him in the evening and at night. Take his head and, if he has it, the note.", "at": [["Gnasher Furgutt", "qeytoqrg", [1091, 518]]], "get": ["Gnoll Head", "A tattered note"]},
    {"do": "Give the head to Larsk Juton.", "at": [["Larsk Juton", "qrg", [244, -18]]], "give": ["Gnoll Head"], "get": ["Raw-hide armor"], "note": "One piece at random, and some coin."}
   ] },
   { "title": "The note", "steps": [

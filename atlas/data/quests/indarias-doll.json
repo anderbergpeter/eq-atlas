@@ -10,7 +10,7 @@
  "rewards": ["Velvet Choker"],
  "source": "https://wiki.project1999.com/Indaria's_Doll",
  "checked": "2026-12-29",
- "about": "Indaria, behind the bank of Qeynos, says very little. A doll from the belly of a shark tells the rest of her story.",
+ "about": "Indaria, behind the bank of Qeynos, is looking for her daughter. A doll from the belly of a shark tells what became of the girl.",
  "parts": [
   { "title": "The doll", "steps": [
    {"do": "Kill sharks until one has a doll.", "at": [["a shark", "qcat"], ["a shark", "qeynos"], ["a shark", "erudnext"], ["a shark", "freporte"]], "get": ["A Doll"], "note": "The ones in the sewers of Qeynos are level 13 to 17. Bring water breathing."},

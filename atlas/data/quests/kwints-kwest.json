@@ -10,7 +10,7 @@
  "rewards": ["Coin"],
  "source": "https://wiki.project1999.com/Kwint's_Kwest",
  "checked": "2026-12-29",
- "about": "Guard Kwint is thirsty and may not leave his post. A short errand inside the walls of Qeynos, good as a very first quest.",
+ "about": "Guard Kwint sends newcomers to the Lion's Mane, and gets a free drink for each one who says so. A short errand inside the walls of Qeynos, good as a very first quest.",
  "parts": [
   { "title": "The ale", "steps": [
    {"do": "Hail Guard Kwint, who walks a round in the city.", "at": [["Guard Kwint", "qeynos", [183, -66]]], "say": ["Hail, Guard Kwint"], "optional": true},

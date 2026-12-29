@@ -10,7 +10,7 @@
  "rewards": ["Karana's Tear"],
  "source": "https://wiki.project1999.com/Tesch_Val_Scrolls",
  "checked": "2026-12-29",
- "about": "Edvard Tommels collects the history of the gnolls of Splitpaw, which they write on their own skins. There are four volumes. Known for good experience between level 20 and 40.",
+ "about": "Edvard Tommels collects the writings of the gnolls of Splitpaw and wants to make books of them. There are four volumes, written on skins. Known for good experience between level 20 and 40.",
  "parts": [
   { "title": "The scrolls", "steps": [
    {"do": "Hear what is wanted. Can be skipped.", "at": [["Edvard Tommels", "qeynos", [375, -499]]], "say": ["Hail, Edvard Tommels", "Tesch Val scrolls?"], "optional": true},

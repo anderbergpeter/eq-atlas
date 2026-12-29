@@ -10,7 +10,7 @@
  "rewards": ["Thunder Staff"],
  "source": "https://wiki.project1999.com/Drosco_the_Zombie_(good)",
  "checked": "2026-12-29",
- "about": "Drosco once served the Temple of Thunder. Now he is a zombie in the sewers under Qeynos, and Wolten Grafe wants his medallion back.",
+ "about": "Drosco went under cover among the Bloodsabers for the Temple of Thunder, and was found out. Now he is a zombie in the sewers under Qeynos. Wolten Grafe gives a staff for proof of what became of him.",
  "parts": [
   { "title": "Drosco", "steps": [
    {"do": "Take the mission from Wolten Grafe. He must like you at least warmly.", "at": [["Wolten Grafe", "qeynos", [-189, -553]]], "say": ["Hail, Wolten Grafe", "I wish to join the cause.", "What dangerous mission?"], "get": ["Tattered Note"], "optional": true},

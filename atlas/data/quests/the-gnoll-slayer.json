@@ -10,7 +10,7 @@
  "rewards": ["Gnoll Slayer"],
  "source": "https://wiki.project1999.com/The_Gnoll_Slayer",
  "checked": "2026-12-29",
- "about": "The gnolls have taken the baby of Marton Sayer. Bring little Joseph home to the cottage in Qeynos Hills and you get the sword that Marton no longer needs.",
+ "about": "The gnolls have taken the baby of Marton Sayer. Bring little Joseph home to the cottage in Qeynos Hills and Marton gives you the sword of his family.",
  "parts": [
   { "title": "The baby", "steps": [
    {"do": "Hear what is wanted. Can be skipped.", "at": [["Marton Sayer", "qeytoqrg", [1381, 278]]], "say": ["Hail, Marton Sayer", "What powerful dog?", "What is Gnoll Slayer?"], "optional": true},

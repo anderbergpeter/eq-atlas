@@ -10,7 +10,7 @@
  "rewards": ["Spell: Endure Disease"],
  "source": "https://wiki.project1999.com/Rabid_Grizzlies",
  "checked": "2026-12-29",
- "about": "The bears have caught the same rabies as the wolves. Priestess Caulria pays for the hides with a spell scroll, coin and experience, and it can be done over and over.",
+ "about": "There are bears with rabies too. Priestess Caulria pays for the hides with a spell scroll, coin and experience, and it can be done over and over.",
  "parts": [
   { "title": "The hides", "steps": [
    {"do": "Kill rabid grizzlies, level 7 to 10, for a putrid hide.", "at": [["a rabid grizzly", "qeytoqrg"], ["a rabid grizzly", "qey2hh1"], ["a rabid grizzly", "northkarana"]], "get": ["Putrid Bear Hide"]},

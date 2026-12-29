@@ -10,7 +10,7 @@
  "rewards": ["Experience and a cure for disease"],
  "source": "https://wiki.project1999.com/Rabid_Wolves",
  "checked": "2026-12-29",
- "about": "The wolves around Qeynos have caught rabies, and Priestess Caulria wants their pelts to study. Good experience for a new adventurer, and it can be done over and over.",
+ "about": "The wolves around Qeynos have rabies, and Priestess Caulria of the Temple of Life rewards those who rid the land of them. Good experience for a new adventurer, and it can be done over and over.",
  "parts": [
   { "title": "The pelts", "steps": [
    {"do": "Kill rabid wolves for their pelts. Their bite makes you ill.", "at": [["a rabid wolf", "qeytoqrg"], ["a rabid wolf", "qey2hh1"], ["a rabid wolf", "northkarana"], ["a rabid wolf", "eastkarana"]], "get": ["Diseased Wolf Pelt"]},
