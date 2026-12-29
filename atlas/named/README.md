@@ -12,7 +12,7 @@ wiki we take facts only, each with a link.
 | `named.json` | who, where, what they look like |
 | `drops.json` | what all other monsters drop, for the search |
 | `facts.json` | hit points, attacks, lore and loot of the named, and the numbers of every item |
-| `vendors.json` | those who keep a shop: where they stand, how they look, what they always have for sale. A trial with South Qeynos so far |
+| `vendors.json` | those who keep a shop: where they stand, how they look, what they always have for sale: 1303 of them in 77 zones |
 | `goods.json` | the prices, and the numbers of the goods that are not in `facts.json`. Loaded when a shop is opened or searched, not before |
 | `facts.js`, `facts.css` | show them in a card, with an item window like the one in the game under the mouse |
 | `item-icons.js`, `item-icons.webp` | the pictures in the item window. They look like those of the game, but every one is sculpted and painted by `tools/icons.mjs`. Loaded by `facts.js` |
@@ -73,7 +73,7 @@ wiki we take facts only, each with a link.
 - `gear`: loose parts to show, for example `["sword"]`. The `greatdragon` body has a choice of heads: `ringed` (the usual),
   `wide` (Lord Yelinak), `crown` (the red ones), `antler` (Lord Vyemm) and `hook` (Zlandicar). `dragon-green` has a `crest` of
   hair, `dragon-metal` a `beard` for the black ones. `sarnak` and `efreeti` have horns, clothes and weapons to choose from,
-  `dwarf` an `axe` and a `shield`, `zombie` a `mace`, `ogre` the `skull` breastplate of the bouncers, `troll` a suit of `plate` or a `top`, `hillgiant` a `cap`
+  `dwarf` an `axe`, a `shield` and a vest that is `plain` instead of red, `zombie` a `mace`, `ogre` the `skull` breastplate of the bouncers, `troll` a suit of `plate` or a `top`, `hillgiant` a `cap`
 - `frost`: from 0 to 1, pale scales with coloured edges, as the ice dragons have
 - `ghost`: `true` for a see-through one, or from 0 to 1 how much, `tone` for the colour of its glow
 
@@ -115,7 +115,8 @@ A click on an item opens the wiki in a new tab. On a touch screen the first tap 
 ground, the floors and the roofs that are drawn there. It takes about a minute and a half. A figure is wrong when it
 
 - has no ground under its feet, or stands on the land with the upper side of a floor over its head
-- has the ground or a floor going through its body
+- has the ground or a floor going through its body, or stands in a room that is full of earth
+- is a shopkeeper that stands on a roof, a counter or a table, while the floor that the game's own list has it on is a few steps away: give it a `stand` there
 - stands in a pit: lower than in the game, with the floors beside it up where they belong
 
 Exit code 0 means that all stand right. With 1 somebody does not, with 2 somebody could not be seen: in both cases nothing is published. `PLACES=file` tries the places of a new
@@ -131,16 +132,20 @@ the right place and size in the lists, and for this test having been run before 
 
 ## vendors.json and goods.json
 
-An entry of `vendors` is like one of `named.json` (`id`, `name`, `zone`, `loc`, `face`, `level`, `race`, `source`, `model`, `look`), and has `class: "Merchant"`,
-`where` (the name of the shop on the wiki's map of the city), `note`, and `sells`: the names of the goods; the card puts the cheapest first. `stand` is there for two that
-have the same loc in the game, so that one does not stand inside the other; the card still shows `loc`. The `sells` list holds what a shop never runs out of.
+An entry of `vendors` is like one of `named.json` (`id`, `name`, `zone`, `loc`, `face`, `level`, `race`, `model`, `look`), and has `class: "Merchant"`. It may have `where` (the
+name of the shop on the wiki's map of the city), `note`, and `page`: the title of its page on the wiki, when that is not its name, or `""` when it has none. `stand` is where the figure
+stands when that is not `loc`: a step aside from another one with the same loc, or out of a counter or a stair; the card still shows `loc`. `unbuilt: true` marks those whose room
+is not in the atlas yet, or is full of earth there: they are in the list, but on no map and not in the test. Take the mark away when the room is there.
+
+What is for sale is kept once and shared, since many shops sell the same: `goods` holds all names, `stocks` lists of numbers in `goods`, and `stock` of a vendor is the number of its
+list. `F.vendors()` unfolds that: every entry gets `sells` (the names, the cheapest first), `where`, `source` and `shop: true`. A list holds what a shop never runs out of.
 
 `goods.json` has `items`, the same as in `facts.json`, `prices` in copper (1 platinum = 1000), and `reckoned`: the goods for which the wiki has no price. For
 those the price is the one of the open EQEmu database times 1.05, which is what the wiki has for 219 of 230 ordinary goods; the card says "about". A price is
 the best that one gets, with high charisma and good faction. Without an entry in `prices` the card says that it is not known.
 
 Something is on a list when two of these three agree: the page of the vendor on the P99 wiki, "sold by" on the page of the item, and the database. Places
-and facings are those of the database, but for five in the market tents, who stand where the wiki has them.
+and facings are those of the database, but for some twenty, who stand where the wiki has them. Left out are those that the database has and P99 has not, such as what came with later expansions.
 
 ```js
 const F = new Facts(); await F.load();
@@ -264,8 +269,11 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `armadillo`, `wasp` | Dunedigger of the Northern Desert of Ro; Crookstinger of the Lesser Faydark |
 | `person-vampire`, `person-vampiress` | the vampires of Castle Mistmoore; `gear` coat or shirt, elf, fangs, sword |
 | `person-knight`, `person-mage`, `person-lady` | people and elves in plate, in a buttoned robe, and in a gown, a red dress or mail; `gear` elf (pointed ears), sword, tabard, gown, sleeves, hood, red, mail, dagger |
-| `townsman` | the men who keep a shop, a man of 8.0 at `size` 1.24; `gear` tunic or shirt, apron (crest), vest, jerkin, scroll, cord, sash, cuffs, knee or long (breeches), shoes, boots, gaiters, straps, hair short, bowl or mane, beard, tache, goatee, patch, axe, bow, shield |
-| `townswoman` | the women who keep a shop, 8.0 at `size` 1.29; `gear` blouse, bodice, skirt, apron, sash, buckle, drape, jacket, ends (of the sash), corset, collar, breeches, hair long or bob (fringe), diadem, choker, flute |
+| `townsman` | the men who keep a shop, a man of 8.0 at `size` 1.24; `gear` tunic or shirt, apron (crest), vest, jerkin, scroll, cord, sash, cuffs, knee or long (breeches), shoes, boots, gaiters, straps, hair short, bowl or mane, `elf` ears, `bare` breast, beard, tache, goatee, patch, axe, bow, shield |
+| `townswoman` | the women who keep a shop, 8.0 at `size` 1.29; `gear` blouse, bodice, skirt, apron, sash, buckle, drape, jacket, ends (of the sash), corset, collar, breeches, hair long or bob (fringe), diadem, choker, flute, `elf` ears |
+| `shortman`, `shortwoman` | the same clothes on dwarves and coldain, 5.5 at `size` .93; the men have a `longbeard` too |
+| `ogress`, `trollwoman` | the women of Oggok and Grobb, with a bust, a top and a skirt or overalls |
+| `othmir` | the otters of Cobalt Scar in their white hooded coats |
 | `goblin` | the goblins of Solusek's Eye; `gear` sword |
 | `goblin-kunark` | the goblins of Droga and Nurga; `gear` shell (plates of ridged horn) or paint (a painted mask and cuffs) |
 | `firegiant` | King Tranix and his court in Nagafen's Lair; `gear` skirt, sword |
@@ -275,7 +283,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `clockwork` | CWG Model EXG |
 | `chokidai` | Deathfang of Chardok |
 | `drolvarg` | the warlord and the captain of Karnor's Castle |
-| `iksar`, `iksar-flayed`, `skeleton-iksar` | the sentry of Sathir, the ghosts of the City of Mist and, with `gear` plate, High Scale Kirn and Haggle Baron Dalnir; the undead jailer; the iksar skeletons of Karnor's Castle and Kurn's Tower, `gear` sword, mace |
+| `iksar`, `iksar-flayed`, `skeleton-iksar` | the sentry of Sathir, the ghosts of the City of Mist and, with `gear` plate, High Scale Kirn and Haggle Baron Dalnir, and with `vest` and `trousers` the shopkeepers of Cabilis; the undead jailer; the iksar skeletons of Karnor's Castle and Kurn's Tower, `gear` sword, mace |
 | `burynai` | Bargynn; `gear` cap |
 | `skeleton`, `person` | the undead knight; the man that shows the size in the gallery |
 | `skunk`, `scarecrow`, `sphinx`, `bunny`, `horse`, `chest`, `shrieker` | the inhabitants of the Plane of Mischief: Guard Roses, Keel, Ferjeneror, Stomples, a white stallion, the mimics, a puckish mushroom |

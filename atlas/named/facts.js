@@ -27,7 +27,7 @@ export class Facts {
   }
   has(id) { return id in this.facts; }
   /** those who keep a shop, in the same form as the named; `sells` is what they always have. Read once, however often it is asked for */
-  vendors() { return this.keepers ||= this.read('vendors.json').then((j) => j.vendors.map((e) => Object.assign(e, { shop: true }))).catch((e) => { this.keepers = null; throw e; }); }
+  vendors() { return this.keepers ||= this.read('vendors.json').then((j) => { /* many shops share a stock, and it is one list for all of them */ const S = j.stocks.map((l) => l.map((i) => j.goods[i])); return j.vendors.map((e) => Object.assign(e, { shop: true, where: e.where || '', sells: S[e.stock], source: wiki(e.page === '' ? 'Category:Merchants' : e.page || e.name) })); }).catch((e) => { this.keepers = null; throw e; }); }
   /** what the goods cost and what their item windows say; wanted before shop() is drawn */
   goods() { return this.stock ||= Promise.all([this.load(), this.read('goods.json')]).then(([, j]) => { for (const n in j.items) this.items[n] ||= j.items[n]; this.prices = j.prices; this.reckoned = new Set(j.reckoned); return j; }).catch((e) => { this.stock = null; throw e; }); }
   async read(file) { const r = await fetch(new URL(file + this.v, this.base)); if (!r.ok) throw new Error(file + ': ' + r.status); return r.json(); }

@@ -1,16 +1,18 @@
 // The women who keep the shops of Qeynos. They share a face; what they wear is gear: `blouse` (off the shoulders, with long sleeves), `bodice` (laced over the
 // blouse, with a cap on each shoulder), `skirt` (long and narrow), `apron` (white, over the skirt), `sash` (a broad band round the waist), `buckle`, `drape` (gilt
 // round the hips), `jacket` (with a collar and long sleeves), `ends` (the ends of the sash), `corset` over a `collar` of white linen, `breeches` to below the knee;
-// hair: `long`, `bob`, `fringe`; `diadem`, `choker`; in the hand `flute`.
+// hair: `long`, `bob`, `fringe`; `diadem`, `choker`; in the hand `flute`. `elf` puts points on the ears, `bare` is for those who go without shoes.
 import { add, sub, mul, dot, norm, lerp, clamp, smooth, ball, egg, limb, tube, ring, frame, noise } from '../sculpt.mjs';
 import { lady, sweep, slippers, breeches, over, X, both } from './folkkit.mjs';
 import { fb, wear, front, line, belt, robe, folds, cuff, creases, curl } from './wearkit.mjs';
 import { ready } from './gripkit.mjs';
 import { DRESS } from './stancekit.mjs';
-export default () => {
-  const B = lady('townswoman', { pose: DRESS, hold: { flute: { h: .020, side: 1, want: [.35, 1, .35], carry: [[.02, 0, .06], [-.35, 0, 0]] } }, full: .62, face: { ear: .62, point: 0, slant: .30, lip: 1.05 }, iris: [.26, .36, .40], make: { hollow: .14 }, slots: {
+/** o: what is another in the body, the face and the joints */
+export const townswoman = (name, o = {}) => {
+  const B = lady(name, { elf: 1, pose: o.pose || DRESS, hold: { flute: { h: .020, side: 1, want: [.35, 1, .35], carry: [[.02, 0, .06], [-.35, 0, 0]] } }, full: .62, body: o.body, J: o.J, face: { ear: .62, point: 0, slant: .30, lip: 1.05, ...o.face }, iris: [.26, .36, .40], make: { hollow: .14 }, slots: {
     skin: { c: '#9a7460', kind: 'skin', grain: 2.6 }, hair: { c: '#241812', kind: 'hair' }, blouse: { c: '#9aa8ae', kind: 'cloth', grain: 1.8 }, bodice: { c: '#1c4026', kind: 'cloth', grain: 1.8 }, lace: { c: '#17120e', kind: 'leather', grain: 2 }, skirt: { c: '#4a3c60', kind: 'cloth', grain: 1.7 }, apron: { c: '#a8a498', kind: 'cloth', grain: 1.7 }, sash: { c: '#38442a', kind: 'cloth', grain: 1.8 }, trim: { c: '#b09a68', kind: 'cloth', grain: 1.7 }, breeches: { c: '#4a2e20', kind: 'cloth', grain: 1.8 }, shoe: { c: '#1a1e1c', kind: 'leather', grain: 3 }, gold: { c: '#c09436', kind: 'metal', rough: .34 }, iris: { c: '#5c7a68', kind: 'wet' } } }), T = B.T, J = B.J, S = B.S;
   const wt = (x, y) => { const t = smooth(3.4, 2.0, y) * .8, s = clamp(x + .5); return { root: 1 - t, shinL: t * s, shinR: t * (1 - s) }; }, arm = (x, y, z) => { if (Math.abs(x) < .26) return -1; let t = 0; for (const [b, w] of S.skin(x, y, z).w) if (/arm|hand/.test(b)) t += w; return (t - .5) * .3; };
+  { const F = B.piece('feet', { cell: .016, slot: 'skin', tris: [2600, 500], soft: .05, k: .04, part: 'bare' }); B.feet(F, null, .88, .90); both((q, z) => { const k = X(q, J.knee), a = X(q, J.ankle); F.add(limb(lerp(k, a, .60), a, .105, .082), 'shin' + z, .05); }); F.keep((x, y) => -y, 0); F.paint = S.paint; F.uv = S.uv; }
   // ---------- hair ----------
   const long = sweep(B, { back: .95, w: .17, brow: .24 }); long.name = 'hair-long'; long.part = 'long';
   const bob = sweep(B, { back: 0, brow: .24, full: 1.03 }); bob.name = 'hair-bob'; bob.part = 'bob'; bob.tris = [4200, 760]; for (let i = 0; i < 19; i++) { const a = (i / 18 * 2 - 1) * 2.25, x = Math.sin(a), z = -Math.cos(a), j = noise(i * 3.7, 1, 2); bob.add(T.tube([[x * .24, .22, -.10 + z * .30], [x * .345, .06, -.10 + z * .36], [x * .365, -.16, -.10 + z * .37], [x * .345, -.36 - .03 * j, -.10 + z * .345], [x * .285, -.45 - .03 * j, -.10 + z * .28]], [.05, .075, .078, .062, .014], { n: 14 }), 'head', .03); }
@@ -47,4 +49,5 @@ export default () => {
   { const G = B.grip.fluteL, F = B.piece('flute', { cell: .011, slot: 'lace', tris: [900, 180], k: 0, part: 'flute' }); F.add(limb(G.at(-.42), G.at(.92), .026, .023), G.bone).add(limb(G.at(.88), G.at(.95), .030), G.bone).add(limb(G.at(-.42), G.at(-.36), .031), G.bone).add(limb(G.at(.30), G.at(.33), .029), G.bone); F.paint = (p) => { const [u, b, n] = G.loc(...p); let v = .7 + .5 * noise(p[0] * 7, p[1] * 7, p[2] * 7); for (let i = 0; i < 6; i++) if (Math.hypot(u - .42 - i * .072, b - .02) < .013) v = .15; return [v, v * .97, v * .92]; }; }
   return B;
 };
+export default () => townswoman('townswoman');
 const lerp1 = (a, b, t) => a + (b - a) * t;
