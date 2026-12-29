@@ -1,0 +1,21 @@
+{
+ "id": "mammoth-calf-hides",
+ "name": "Mammoth Calf Hides",
+ "also": ["Cappi McTarnigal", "Black Wolf", "White Rose"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Cappi McTarnigal", "halas"],
+ "rewards": ["Black Wolf Armplates", "Black Wolf Boots", "Black Wolf Bracers", "Black Wolf Cape", "Black Wolf Collar", "Black Wolf Crown", "Black Wolf Gloves", "Black Wolf Legplates", "Black Wolf Mail", "Black Wolf Mask", "Black Wolf Pauldrons", "Black Wolf Waistband"],
+ "source": "https://wiki.project1999.com/Mammoth_Calf_Hides",
+ "checked": "2026-12-29",
+ "about": "The caravan of the White Rose is going north, and its beasts need cover from the wind. Four hides of mammoth calves earn a young rogue of Halas a piece of the Black Wolf armor.",
+ "parts": [
+  { "title": "The hides", "steps": [
+   {"do": "Talk to Cappi McTarnigal", "at": [["Cappi McTarnigal", "halas", [205, 172]]], "say": ["Hail, Cappi McTarnigal", "I am a member of the white rose."], "optional": true, "note": "On the upper floor of the bank. If the rogues trust you too little, you get no task and no reward."},
+   {"do": "Kill [wooly mammoth calves] for four hides", "at": [["a wooly mammoth calf", "everfrost", [-1144, -5060]], ["a wooly mammoth calf", "everfrost", [1252, -5909]]], "get": ["Mammoth Calf Hide"], "note": "Level 10 to 14, in the far east. The herd helps its young, so take care."},
+   {"do": "Give the four hides to Cappi McTarnigal", "at": [["Cappi McTarnigal", "halas", [205, 172]]], "give": ["Mammoth Calf Hide"], "get": ["Black Wolf Armplates", "Black Wolf Boots", "Black Wolf Bracers", "Black Wolf Cape", "Black Wolf Collar", "Black Wolf Crown", "Black Wolf Gloves", "Black Wolf Legplates", "Black Wolf Mail", "Black Wolf Mask", "Black Wolf Pauldrons", "Black Wolf Waistband"], "note": "You get one piece. Do it again for more."}
+  ] }
+ ]
+}

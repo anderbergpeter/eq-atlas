@@ -1,0 +1,31 @@
+{
+ "id": "langseax",
+ "name": "Langseax",
+ "also": ["Renth McLanis", "Langseax of the Wolves", "Basil", "Paglan", "Frostbite", "Iceberg", "Tundra Jack", "Sweaty Shirt"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Renth McLanis", "halas"],
+ "rewards": ["Langseax", "Langseax of the Wolves"],
+ "source": "https://wiki.project1999.com/Langseax_Quest",
+ "checked": "2026-12-29",
+ "about": "Someone has been murdered, and the warriors of Halas want the killer. A bear has to be tricked out of a shirt, and a dog has to follow the smell of it. One of two killers waits at the end, and the harder one gives the better sword.",
+ "parts": [
+  { "title": "The crime", "steps": [
+   {"do": "Talk to Renth McLanis", "at": [["Renth McLanis", "halas", [367, -278]]], "say": ["Hail, Renth McLanis", "What dangerous matter?"], "optional": true, "note": "In McDaniels Smokes & Spirits. Say yes to hunting the murderer. Renth must like you at least a little (amiable)."},
+   {"do": "Talk to Dok", "at": [["Dok", "halas", [212, 275]]], "say": ["Hail, Dok", "Where is the sweaty shirt?"], "optional": true, "note": "In Dok's Cigars. Dok sold the shirt to Tundra Jack."},
+   {"do": "Talk to Ulrich McMannus", "at": [["Ulrich McMannus", "qey2hh1", [-3793, -2353]]], "say": ["Hail, Ulrich McMannus"], "optional": true, "note": "In the fishing village. Ulrich tells that the dog Frostbite can follow a smell."}
+  ] },
+  { "title": "The shirt", "steps": [
+   {"do": "Get a Lion Delight from Teria O`Danos", "at": [["Teria O`Danos", "halas", [-6, -33]]], "get": ["Lion Delight"], "note": "Do the quest Lion Meat Shipment. Lay the food deep in your bags, or you eat it."},
+   {"do": "Give the food to Iceberg", "at": [["Iceberg", "everfrost", [2859, -1620]]], "give": ["Lion Delight"], "get": ["Sweaty Shirt"], "note": "The polar bear that follows Tundra Jack. Jack starts at the mark and runs fast south over the hills."}
+  ] },
+  { "title": "The hunt", "steps": [
+   {"do": "Give the shirt to Frostbite", "at": [["Frostbite", "qey2hh1", [-3532, -2236]]], "give": ["Sweaty Shirt"], "get": ["Frostbite leads the way"], "note": "In the fishing village. The dog waits until the murderer is there, then walks fast. Follow him, help him when he fights, and take care not to hit him."},
+   {"do": "Kill Basil or Paglan", "at": [["Basil", "qey2hh1", [0, -8500]], ["Paglan", "qey2hh1", [0, -8500]]], "get": ["Barbarian Head"], "note": "The dog leads you to one of them. Basil is level 20 and comes most often. Paglan is level 24, much tougher, and gives the better sword.", "unsure": "The wiki turns the two numbers of the loc around for Paglan, but says that both come at the same hill."},
+   {"do": "Give the head to Renth McLanis", "at": [["Renth McLanis", "halas", [367, -278]]], "give": ["Barbarian Head"], "get": ["Langseax", "Langseax of the Wolves"], "note": "Basil's head gives the Langseax, Paglan's the Langseax of the Wolves and 4 platinum."}
+  ] }
+ ],
+ "unsure": "The wiki's newest log says that you lose standing with the warriors, shamans and merchants of Halas when you hand in the head, while older notes say something else. The killing also costs you standing with the Rogues of the White Rose, and the banker in Halas is one of them."
+}

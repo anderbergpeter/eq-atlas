@@ -1,0 +1,20 @@
+{
+ "id": "tribunal-healing",
+ "name": "Tribunal Healing",
+ "also": ["Waltor Felligan", "bind wounds", "healer"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Waltor Felligan", "halas"],
+ "rewards": ["Healing cast on you"],
+ "source": "https://wiki.project1999.com/Tribunal_Healing",
+ "checked": "2026-12-29",
+ "about": "Waltor Felligan is the healer of Halas. For ten gold to the Tribunal your wounds are gone.",
+ "parts": [
+  { "title": "The healer", "steps": [
+   {"do": "Talk to Waltor Felligan", "at": [["Waltor Felligan", "halas", [288, 374]]], "say": ["Hail, Waltor Felligan", "Please bind wounds"], "optional": true, "note": "Outside the guild of the shamans."},
+   {"do": "Give ten gold to Waltor Felligan", "at": [["Waltor Felligan", "halas", [288, 374]]], "give": ["10 gold"], "get": ["Healing cast on you"]}
+  ] }
+ ]
+}

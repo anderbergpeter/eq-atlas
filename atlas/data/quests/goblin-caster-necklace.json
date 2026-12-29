@@ -1,0 +1,22 @@
+{
+ "id": "goblin-caster-necklace",
+ "name": "Goblin Caster Necklace",
+ "also": ["Shamus Felligan", "Caster Beads", "Gavel of Justice"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Shamus Felligan", "halas"],
+ "rewards": ["Gavel of Justice"],
+ "source": "https://wiki.project1999.com/Goblin_Caster_Necklace",
+ "checked": "2026-12-29",
+ "about": "The shamans of Halas want the glowing beads of the goblin casters. They are rare, but the young shaman who finds them gets a hammer that gives mana.",
+ "parts": [
+  { "title": "The beads", "steps": [
+   {"do": "Talk to Shamus Felligan", "at": [["Shamus Felligan", "halas", [333, 358]]], "say": ["Hail, Shamus Felligan", "I will hunt the goblin casters"], "optional": true, "note": "Outside the guild of the shamans. Shamus must like you at least a little (amiable)."},
+   {"do": "Kill goblin casters", "at": [["a goblin caster", "everfrost", [-990, -1575]]], "get": ["Shattered Caster Beads", "Caster Beads"], "note": "Level 2 to 4, at the two igloos, together with goblin scouts. About every fourth goblin there is a caster, one caster in ten has broken beads, and whole ones are rarer still."},
+   {"do": "Give broken beads to Shamus Felligan", "at": [["Shamus Felligan", "halas", [333, 358]]], "give": ["Shattered Caster Beads"], "get": ["Coin and a small thing"], "optional": true, "note": "Not what the shamans are looking for, but it gives experience and a better name with them."},
+   {"do": "Give the whole beads to Shamus Felligan", "at": [["Shamus Felligan", "halas", [333, 358]]], "give": ["Caster Beads"], "get": ["Gavel of Justice"], "note": "You also get experience and a better name in Halas."}
+  ] }
+ ]
+}

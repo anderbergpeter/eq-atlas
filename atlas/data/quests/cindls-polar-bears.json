@@ -1,0 +1,21 @@
+{
+ "id": "cindls-polar-bears",
+ "name": "Cindl's Polar Bear Collection",
+ "also": ["Cindl", "Polar Bear Skin", "Mac's Kilts"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "3+",
+ "era": "Classic",
+ "start": ["Cindl", "halas"],
+ "rewards": ["Large Tattered Belt", "Large Tattered Gloves", "Large Tattered Gorget", "Large Tattered Mask", "Large Tattered Shoulderpads", "Large Tattered Skullcap", "Large Tattered Wristbands", "Large Patchwork Boots", "Large Patchwork Cloak", "Large Patchwork Pants", "Large Patchwork Sleeves", "Large Patchwork Tunic", "Large Raw-Hide Leggings"],
+ "source": "https://wiki.project1999.com/Cindl's_Polar_Bear_Collection",
+ "checked": "2026-12-29",
+ "about": "Cindl works with leather in Mac's Kilts in Halas, and pays for every polar bear skin with a piece of used armor. That way a young barbarian can put a whole suit together.",
+ "parts": [
+  { "title": "The skins", "steps": [
+   {"do": "Talk to Cindl", "at": [["Cindl", "halas", [270, -171]]], "say": ["Hail, Cindl", "What extra hides?"], "optional": true, "note": "In Mac's Kilts."},
+   {"do": "Kill polar bear cubs", "at": [["a polar bear cub", "everfrost", [1265, 634]], ["a polar bear", "everfrost", [1225, -3233]]], "get": ["Polar Bear Skin"], "note": "They are common in the snow near Halas."},
+   {"do": "Give the skin to Cindl", "at": [["Cindl", "halas", [270, -171]]], "give": ["Polar Bear Skin"], "get": ["Large Tattered Belt", "Large Tattered Gloves", "Large Tattered Gorget", "Large Tattered Mask", "Large Tattered Shoulderpads", "Large Tattered Skullcap", "Large Tattered Wristbands", "Large Patchwork Boots", "Large Patchwork Cloak", "Large Patchwork Pants", "Large Patchwork Sleeves", "Large Patchwork Tunic", "Large Raw-Hide Leggings"], "note": "One of these pieces, and a gold piece. You also get experience and a better name in Halas."}
+  ] }
+ ]
+}

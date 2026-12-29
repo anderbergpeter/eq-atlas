@@ -1,0 +1,25 @@
+{
+ "id": "magic-elixir",
+ "name": "Magic Elixir for the Warriors",
+ "also": ["Dargon McPherson", "Talin ODonal", "Bryndin McMill", "Arnis McLish", "Megan OReilly", "Snowflake", "Elixir"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Dargon McPherson", "halas"],
+ "rewards": ["Copper Band", "Lapis Lazuli", "Turquoise", "Tattered Cloth Sandal", "Large Patchwork Pants", "Leather Boots", "Rusty Axe"],
+ "source": "https://wiki.project1999.com/Magic_Elixir_for_the_Warriors",
+ "checked": "2026-12-29",
+ "about": "Four young warriors of Halas are freezing out in Everfrost. Dargon McPherson has an elixir that warms, and the bottle must go round to all of them. A long walk, and experience at every stop.",
+ "parts": [
+  { "title": "The bottle", "steps": [
+   {"do": "Talk to Dargon McPherson", "at": [["Dargon McPherson", "halas", [471, -450]]], "say": ["Hail, Dargon McPherson", "I am a warrior o' the Wolves.", "I will deliver an elixir to young warriors."], "get": ["Full Bottle of Elixir"], "note": "The last line gets you the bottle."},
+   {"do": "Give the bottle to Talin O`Donal", "at": [["Talin O`Donal", "everfrost", [3611, 671]]], "give": ["Full Bottle of Elixir"], "get": ["One Quarter of Elixir"], "note": "In the tunnel just outside Halas. You get the bottle back three quarters full, whatever its name says."},
+   {"do": "Give the bottle to Bryndin McMill", "at": [["Bryndin McMill", "everfrost", [2041, -1149]]], "give": ["One Quarter of Elixir"], "get": ["One Half of Elixir"], "note": "Down the ramp and east, by a tree, with the dog Snowflake."},
+   {"do": "Give the bottle to Arnis McLish", "at": [["Arnis McLish", "everfrost", [-1599, -168]]], "give": ["One Half of Elixir"], "get": ["One Quarter of Elixir"], "note": "Near the ramp to Blackburrow, in the southwest. Arnis runs back and forth to keep warm, so wait if there is nobody."},
+   {"do": "Ask the dog Snowflake about Megan", "at": [["Snowflake", "everfrost", [2021, -1161]]], "say": ["Hail, Snowflake", "Where is Megan?"], "optional": true, "note": "Follow the dog east to the tower, or go there yourself."},
+   {"do": "Give the bottle to Megan OReilly", "at": [["Megan OReilly", "everfrost", [2025, -3795]]], "give": ["One Quarter of Elixir"], "get": ["Empty Bottle of Elixir"], "note": "At the northern tower. Megan walks to the river and back, so you may have to wait."},
+   {"do": "Give the empty bottle to Dargon McPherson", "at": [["Dargon McPherson", "halas", [471, -450]]], "give": ["Empty Bottle of Elixir"], "get": ["Copper Band", "Lapis Lazuli", "Turquoise", "Tattered Cloth Sandal", "Large Patchwork Pants", "Leather Boots", "Rusty Axe"], "note": "You get one thing at random, and a few copper. You also get experience and a better name in Halas."}
+  ] }
+ ]
+}

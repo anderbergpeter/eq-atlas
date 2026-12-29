@@ -1,0 +1,22 @@
+{
+ "id": "ice-goblin-necklaces",
+ "name": "Ice Goblin Necklaces",
+ "also": ["Lysbith McNaff", "Goblin Ice Necklace", "ice goblin"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "2+",
+ "era": "Classic",
+ "start": ["Lysbith McNaff", "halas"],
+ "rewards": ["Small Lantern", "A ration, torch or water flask"],
+ "source": "https://wiki.project1999.com/Ice_Goblin_Necklaces",
+ "checked": "2026-12-29",
+ "about": "Ice goblins rob those who travel through Everfrost, and at times they come inside the walls of Halas. Lysbith McNaff sends the youngest warriors out with a bag to fill with necklaces.",
+ "parts": [
+  { "title": "The bag", "steps": [
+   {"do": "Talk to Lysbith McNaff", "at": [["Lysbith McNaff", "halas", [567, -411]]], "say": ["Hail, Lysbith McNaff", "I serve Halas.", "What ice goblins?", "I will protect the pass."], "get": ["Empty Bag"], "note": "In the Pit of Doom. The last line gets you the bag."},
+   {"do": "Kill ice goblin whelps", "at": [["ice goblin whelp", "everfrost", [2583, 297]], ["ice goblin scout", "everfrost", [1709, -239]]], "get": ["Goblin Ice Necklace"], "note": "Level 1 to 3, all along the canyon outside Halas. Go on until the bag is full.", "unsure": "The quest page says six necklaces, but the page of the bag gives it only four places."},
+   {"do": "Combine the necklaces in the bag in [Everfrost Peaks]", "at": [["", "everfrost"]], "give": ["Empty Bag", "Goblin Ice Necklace"], "get": ["Bag of Ice Necklaces"], "note": "Fill every place and press Combine."},
+   {"do": "Give the full bag to Lysbith McNaff", "at": [["Lysbith McNaff", "halas", [567, -411]]], "give": ["Bag of Ice Necklaces"], "get": ["Small Lantern", "A ration, torch or water flask"], "note": "One of these at random, and 3 gold. You also get experience and a better name in Halas."}
+  ] }
+ ]
+}

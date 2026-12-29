@@ -1,0 +1,21 @@
+{
+ "id": "head-of-granin",
+ "name": "Head of Granin O'Gill",
+ "also": ["Margyn McCann", "Granin O'Gill", "Spirit of Bear"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Margyn McCann", "halas"],
+ "rewards": ["Spell: Spirit of Bear"],
+ "source": "https://wiki.project1999.com/Head_of_Granin_O'Gill",
+ "checked": "2026-12-29",
+ "about": "Granin O'Gill was one of the shamans of Halas until he cursed the Tribunal and fled into the snow. Margyn McCann wants his head, and pays with a spell.",
+ "parts": [
+  { "title": "The fugitive", "steps": [
+   {"do": "Talk to Margyn McCann", "at": [["Margyn McCann", "halas", [334, 485]]], "say": ["Hail, Margyn McCann", "I will apprehend the fugitives", "I am a young shaman"], "optional": true, "note": "In the guild of the shamans."},
+   {"do": "Kill Granin O'Gill", "at": [["Granin O'Gill", "everfrost", [460, -5415]]], "get": ["Barbarian Head"], "note": "He casts spells and hits for up to 20. He walks from the great statue east of the frozen river and far west over the snow."},
+   {"do": "Give the head to Margyn McCann", "at": [["Margyn McCann", "halas", [334, 485]]], "give": ["Barbarian Head"], "get": ["Spell: Spirit of Bear"], "note": "You also get 4 gold. You also get experience and a better name in Halas.", "unsure": "The wiki says in one place that you get this spell, in another a random spell for shamans."}
+  ] }
+ ]
+}

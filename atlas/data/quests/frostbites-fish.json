@@ -1,0 +1,21 @@
+{
+ "id": "frostbites-fish",
+ "name": "Frostbite's Fish",
+ "also": ["Enic Ruklin", "Frostbite", "Koalindl Fish", "Rodcet Nife", "Temple of Life"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "3+",
+ "era": "Classic",
+ "start": ["Enic Ruklin", "qeynos2"],
+ "rewards": ["Prayer Beads", "Band of Rodcet Nife"],
+ "source": "https://wiki.project1999.com/Frostbite's_Fish",
+ "checked": "2026-12-29",
+ "about": "A dog from the fishing village has eaten one of the holy fish of the Temple of Life in Qeynos. Enic Ruklin must account for every fish, even a dead one, and the temple will like you much better for it.",
+ "parts": [
+  { "title": "The fish", "steps": [
+   {"do": "Talk to Enic Ruklin", "at": [["Enic Ruklin", "qeynos2", [-34, -375]]], "say": ["Hail, Enic Ruklin", "What problem?", "What about Frostbite?"], "optional": true, "note": "By the pool in the Temple of Life. Enic must like you at least a little (amiable)."},
+   {"do": "Kill Frostbite", "at": [["Frostbite", "qey2hh1", [-3532, -2236]]], "get": ["Koalindl Fish"], "note": "Level 10 to 12, in the fishing village. About one time in four he has the fish. Ulrich McMannus attacks if he sees it, and Halas will like you less.", "unsure": "There is a way without killing: a Regurgitonic from Ak'Anon makes the dog cough up the fish, but it does not work every time."},
+   {"do": "Give the fish to Enic Ruklin", "at": [["Enic Ruklin", "qeynos2", [-34, -375]]], "give": ["Koalindl Fish"], "get": ["Prayer Beads", "Band of Rodcet Nife"], "note": "You get one of the two, most often the beads. You also get experience and a much better name with the Priests of Life."}
+  ] }
+ ]
+}

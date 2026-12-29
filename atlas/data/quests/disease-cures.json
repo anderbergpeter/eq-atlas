@@ -1,0 +1,21 @@
+{
+ "id": "disease-cures",
+ "name": "Disease Cures",
+ "also": ["Waltor Felligan", "Wooly Fungus", "cure disease", "healer"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Waltor Felligan", "halas"],
+ "rewards": ["Cure Disease cast on you"],
+ "source": "https://wiki.project1999.com/Disease_Cures",
+ "checked": "2026-12-29",
+ "about": "If you have caught a disease, the healer of Halas can drive it out. It costs two pieces of wooly fungus.",
+ "parts": [
+  { "title": "The cure", "steps": [
+   {"do": "Talk to Waltor Felligan", "at": [["Waltor Felligan", "halas", [288, 374]]], "say": ["Hail, Waltor Felligan", "Please cure disease."], "optional": true, "note": "Outside the guild of the shamans."},
+   {"do": "Kill wooly spiderlings for two fungus", "at": [["a wooly spiderling", "everfrost"]], "get": ["Wooly Fungus"], "note": "Level 1 to 3, near Halas."},
+   {"do": "Give the two fungus to Waltor Felligan", "at": [["Waltor Felligan", "halas", [288, 374]]], "give": ["Wooly Fungus"], "get": ["Cure Disease cast on you"]}
+  ] }
+ ]
+}
