@@ -36,7 +36,7 @@ export const wrong = (r) => { const land = r.land !== null && !r.hole ? r.land :
   const cut = r.l.find((h) => h > step && h < r.tall * .9); if (cut) return `a floor goes through the body, ${cut.toFixed(1)} over its feet`;
   if (land !== null && land > .6 && land < r.tall && !r.cellar) return `the ground reaches ${land.toFixed(1)} over its feet`;
   if (land !== null && land > .6 && !r.cellar && land < (up.length ? up[0] : 60)) return `its room is full of earth: the land lies ${land.toFixed(1)} over its feet, with no ceiling in between`;
-  if (!r.built && r.open && r.top && r.top[1] > .7 && r.top[0] < 60) return `under the floor: it stands on the land, and the first thing over its head is the upper side of a floor, ${r.top[0].toFixed(1)} up`;
+  if (!r.built && r.open && r.top && r.top[1] > .35 && r.top[0] < 60) return `under the floor: it stands on the land, and the first thing over its head is the upper side of a floor, ${r.top[0].toFixed(1)} up`;
   if (!r.built && r.open && r.game > 1.5 && r.beside) return `in a pit: it stands ${r.game.toFixed(1)} lower than in the game, and the floors beside it are up there`;
   if (r.lifted) return `up on something: it stands ${r.lifted} higher than in the game, and the floor that it belongs on is a few steps away`;
   return null; };
