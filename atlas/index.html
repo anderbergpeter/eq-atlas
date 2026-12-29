@@ -19,7 +19,7 @@
   // the first word with the graphics card can take half a second, and nothing on the page answers meanwhile. A worker says it now, while the rest is on its way. js/gfx.js, contact(), waits for it. Not on a phone: a second context is memory it may not have
   if (typeof OffscreenCanvas !== 'undefined' && !matchMedia('(pointer: coarse)').matches) try { const u = URL.createObjectURL(new Blob(["const g=new OffscreenCanvas(1,1).getContext('webgl2',{alpha:true,depth:true,stencil:false,antialias:false,powerPreference:'high-performance'});if(g){g.getExtension('EXT_color_buffer_float');g.getParameter(g.VERSION)}postMessage(1);onmessage=()=>{g&&g.getExtension('WEBGL_lose_context')?.loseContext();close()}"], { type: 'text/javascript' })), w = new Worker(u), p = new Promise((k) => { w.onmessage = w.onerror = k; setTimeout(k, 4000); }); window.hello = async () => { await p; URL.revokeObjectURL(u); setTimeout(() => w.postMessage(0), 1500); setTimeout(() => w.terminate(), 3500); }; } catch {}
 </script>
-<link rel="stylesheet" href="./css/atlas.css?v=cc49f50435">
+<link rel="stylesheet" href="./css/atlas.css?v=b96dfb9549">
 </head>
 <body>
 <div id="view"></div>
@@ -45,7 +45,6 @@
   <button id="b-shops" aria-pressed="true" title="Shopkeepers and what they sell (O)">Shops</button>
   <button id="b-spawns" aria-pressed="false" title="Named mobs, bosses and ground spawns (P)">Spawns</button>
   <button id="b-clouds" aria-pressed="true" title="Clouds (M)">Clouds</button>
-  <button id="b-veils" aria-pressed="false" title="Show the hidden walls one can walk through (K)">Hidden walls</button>
   <button id="b-walk" aria-pressed="false" title="Land and go on foot (V)">Walk</button>
   <button id="b-fly" aria-pressed="false" title="Fly freely (F)">Fly</button>
   <label id="gfx"><span>Graphics</span><input id="gfxlev" type="range" min="-1" max="4" step="1" value="2" aria-label="Graphics" aria-describedby="gfxtip"><output id="gfxname">Medium</output><div id="gfxtip" role="tooltip" hidden></div></label>
@@ -55,12 +54,13 @@
   <button id="b-more" aria-expanded="false" title="Time of day, trees, graphics, help and more">More</button>
 </footer>
 
-<details id="about"><summary>About · <span id="ver">v0.1.100</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p><p class="fine">Visits are counted with Cloudflare Web Analytics, without cookies</p></div></details>
+<details id="about"><summary>About · <span id="ver">v0.1.101</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p><p class="fine">Visits are counted with Cloudflare Web Analytics, without cookies</p></div></details>
 
 <div id="stick" aria-hidden="true"><i></i></div>
 <button id="jump" title="Jump. In water: rise">Jump</button>
 
 <div id="note" role="status" hidden></div>
+<button id="ask" title="Open the card of the one in front of you (E)" hidden><kbd>E</kbd><span></span></button>
 
 <form id="say" hidden>
   <label for="saytext">What could be better here?</label>
@@ -74,7 +74,7 @@
     <dt>One finger</dt><dd>Move the map. A tap on a zone, a sign or a monster tells about it, two quick taps zoom in</dd>
     <dt>Two fingers</dt><dd>Pinch to zoom, from the whole world down to the grass. Twist to turn, slide both up or down to tilt</dd>
     <dt>At a monster</dt><dd>One finger turns you round it, two bring it closer. Close the card to go on over the map</dd>
-    <dt>Walk</dt><dd>You land where you are. The stick walks, a finger on the picture looks around, Jump jumps and rises in water. Walk through a zone line to enter. Walk again takes off</dd>
+    <dt>Walk</dt><dd>You land where you are. The stick walks, a finger on the picture looks around, Jump jumps and rises in water. In front of someone a sign with the name opens the card. Walk through a zone line to enter. Walk again takes off</dd>
     <dt>Floors</dt><dd>The buttons at the right in a dungeon. Zoom out to leave it</dd>
     <dt>Search</dt><dd>A zone, a place, a named monster, or an item and who drops it, for example Lord Nagafen, Cloak of Flames, or dragon for all of them</dd>
     <dt>More</dt><dd>Time of day, trees, clouds, shops, graphics and feedback. Lower graphics if it is slow</dd>
@@ -86,13 +86,13 @@
     <dt>Click</dt><dd>Zone info. Double-click zooms in</dd>
     <dt>W A S D, Q E</dt><dd>Move and turn</dd>
     <dt>F</dt><dd>Fly freely: steer with the mouse and WASD. E or space goes up, Q down, Shift is faster, F ends it</dd>
-    <dt>V</dt><dd>Go on foot: you land where you are. WASD walks, the mouse looks, Shift runs, space jumps. In water you swim: Q dives, space rises. Walk through a zone line to enter. V takes off again</dd>
+    <dt>V</dt><dd>Go on foot: you land where you are. WASD walks, the mouse looks, Shift runs, space jumps. E opens the card of the one in front of you, with what it sells or drops, and closes it again. In water you swim: Q dives, space rises. Walk through a zone line to enter. V takes off again</dd>
     <dt>Arrow down / up</dt><dd>Floors in a dungeon. Zoom out to leave it</dd>
     <dt>/</dt><dd>Search for a zone, a place, a named monster, a shopkeeper, or an item and who drops or sells it, for example Lord Nagafen, Cloak of Flames, or dragon for all of them</dd>
     <dt>B</dt><dd>Named monsters off and on</dd>
     <dt>T</dt><dd>Trees off and on. The Trees slider sets how many are shown</dd>
     <dt>P</dt><dd>Named mobs, bosses and ground spawns off and on</dd>
-    <dt>K</dt><dd>Hidden walls: the ones that one can walk through shimmer</dd><dt>O</dt><dd>Shopkeepers off and on. So far those of South Qeynos</dd>
+    <dt>O</dt><dd>Shopkeepers off and on. So far those of South Qeynos</dd>
     <dt>G</dt><dd>Next graphics step. The Graphics slider goes from lowest to very high. Lowest has no shadows and no grass and runs most smoothly on foot. Very high needs a real graphics card, and a browser that uses it: on a Windows computer with two of them, choose High performance for your browser under Settings, System, Display, Graphics, and start it again</dd>
     <dt>Esc</dt><dd>Back to the whole world</dd>
   </dl>
@@ -102,8 +102,8 @@
 <div id="intro"><h1>EQ Atlas</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
-<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=cc49f50435","./js/gfx.js":"./js/gfx.js?v=cc49f50435","./js/hollow.js":"./js/hollow.js?v=cc49f50435","./js/labels.js":"./js/labels.js?v=cc49f50435","./js/lines.js":"./js/lines.js?v=cc49f50435","./js/mobs.js":"./js/mobs.js?v=cc49f50435","./js/paint.js":"./js/paint.js?v=cc49f50435","./js/plants.js":"./js/plants.js?v=cc49f50435","./js/sky.js":"./js/sky.js?v=cc49f50435","./js/structs.js":"./js/structs.js?v=cc49f50435","./js/terrain.js":"./js/terrain.js?v=cc49f50435","./js/ui.js":"./js/ui.js?v=cc49f50435","./js/ultra.js":"./js/ultra.js?v=cc49f50435","./js/walk.js":"./js/walk.js?v=cc49f50435","./named/figures.js":"./named/figures.js?v=cc49f50435","./named/idle.js":"./named/idle.js?v=cc49f50435","./named/facts.js":"./named/facts.js?v=cc49f50435"}}</script>
-<script>window.V = {"js":"cc49f50435","data":"74c2900a26","tex":"5bbd169e2a","version":"0.1.100"};</script>
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=b96dfb9549","./js/gfx.js":"./js/gfx.js?v=b96dfb9549","./js/hollow.js":"./js/hollow.js?v=b96dfb9549","./js/labels.js":"./js/labels.js?v=b96dfb9549","./js/lines.js":"./js/lines.js?v=b96dfb9549","./js/mobs.js":"./js/mobs.js?v=b96dfb9549","./js/paint.js":"./js/paint.js?v=b96dfb9549","./js/plants.js":"./js/plants.js?v=b96dfb9549","./js/sky.js":"./js/sky.js?v=b96dfb9549","./js/structs.js":"./js/structs.js?v=b96dfb9549","./js/terrain.js":"./js/terrain.js?v=b96dfb9549","./js/ui.js":"./js/ui.js?v=b96dfb9549","./js/ultra.js":"./js/ultra.js?v=b96dfb9549","./js/walk.js":"./js/walk.js?v=b96dfb9549","./named/figures.js":"./named/figures.js?v=b96dfb9549","./named/idle.js":"./named/idle.js?v=b96dfb9549","./named/facts.js":"./named/facts.js?v=b96dfb9549"}}</script>
+<script>window.V = {"js":"b96dfb9549","data":"e9dc479d63","tex":"5bbd169e2a","version":"0.1.101"};</script>
 <!-- /stamp -->
 <script>
   // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
@@ -111,7 +111,7 @@
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js?v=cc49f50435" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=b96dfb9549" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 <script id="count">
   // visits are counted on the public address only, and not those of our own test browsers; after the page has loaded, so that it holds nothing up
   // whoever made the page opens it once with ?mine in each browser, and is not counted there from then on; ?mine=0 takes it back. Nothing is kept in the browser of anybody else

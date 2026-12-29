@@ -33,13 +33,13 @@ export async function known(r) { for (const p of [...r.info.programs]) { try { p
 export const U = {
   uCam: { value: new THREE.Vector3() }, uTime: { value: 0 }, uSun: { value: new THREE.Vector3(0.4, 0.7, 0.3).normalize() }, uSunC: { value: new THREE.Color() }, uSkyC: { value: new THREE.Color() }, uHorC: { value: new THREE.Color() }, uGndC: { value: new THREE.Color() },
   uNoise: { value: null }, uShA: { value: null }, uShB: { value: null }, uShC: { value: null }, uShM: { value: [new THREE.Matrix4(), new THREE.Matrix4(), new THREE.Matrix4()] }, uShR: { value: new THREE.Vector3() }, uShOn: { value: 1 },
-  uHaze: { value: 1 }, uCloud: { value: 0.41 }, uIndoor: { value: 0 }, uClip: { value: 1e6 }, uLamp: { value: new THREE.Vector3() }, uLampR: { value: 600 }, uNight: { value: 0 }, uPx: { value: 1000 }, uClear: { value: 0 }, uUltra: { value: 0 }, uBare: { value: 0 }, uShowV: { value: 0 }, uWet: { value: 0 }, uFoot: { value: 0 }, uDep: { value: null }, uDepR: { value: new THREE.Vector4(0, 0, 1, 1) },
+  uHaze: { value: 1 }, uCloud: { value: 0.41 }, uIndoor: { value: 0 }, uClip: { value: 1e6 }, uLamp: { value: new THREE.Vector3() }, uLampR: { value: 600 }, uNight: { value: 0 }, uPx: { value: 1000 }, uClear: { value: 0 }, uUltra: { value: 0 }, uBare: { value: 0 }, uShowV: { value: 0 }, uSight: { value: 0 }, uWet: { value: 0 }, uFoot: { value: 0 }, uDep: { value: null }, uDepR: { value: new THREE.Vector4(0, 0, 1, 1) },
 };
 export const CLOUD_Y = 6800;
 
 export const COMMON = /* glsl */`
 precision highp float; precision highp int; precision highp sampler2DArray; precision highp sampler2DShadow; precision highp sampler3D;
-uniform vec3 uCam, uSun, uSunC, uSkyC, uHorC, uGndC, uShR, uLamp; uniform float uTime, uHaze, uCloud, uIndoor, uClip, uLampR, uNight, uShOn, uPx, uClear, uUltra, uBare, uShowV, uWet, uFoot;
+uniform vec3 uCam, uSun, uSunC, uSkyC, uHorC, uGndC, uShR, uLamp; uniform float uTime, uHaze, uCloud, uIndoor, uClip, uLampR, uNight, uShOn, uPx, uClear, uUltra, uBare, uShowV, uWet, uFoot, uSight;
 uniform sampler2D uNoise; uniform sampler2DShadow uShA, uShB, uShC; uniform mat4 uShM[3];
 uniform sampler2D uDep; uniform vec4 uDepR;
 // a valley that lies lower than the sea, but that no sea reaches
@@ -64,7 +64,9 @@ vec3 aerial(vec3 c, vec3 wp){
   vec3 v=wp-uCam; float d=length(v); const float H=5200.; float a=exp(-max(uCam.y,0.)/H), b=exp(-max(wp.y,0.)/H); float m=(min(uCam.y,0.)-min(wp.y,0.))/H; /* below the sea's level, as in Dagnor's Cauldron, the air is as thick as at it */ float dy=(wp.y-uCam.y)/H;
   float k=abs(dy)>.001 ? (a-b-m)/dy : a; float od=d*abs(k)*2.05e-5*uHaze;
   vec3 dir=v/d; float dn=sat(-dir.y); vec3 sc=mix(skyCol(normalize(vec3(dir.x,max(dir.y,.02),dir.z))),uSkyC*.27+uHorC*.03,smoothstep(.03,.55,dn));
-  vec3 T=exp(-od*vec3(.75,1.,1.42)); return c*T+sc*(1.-T);
+  vec3 T=exp(-od*vec3(.75,1.,1.42)); c=c*T+sc*(1.-T);
+  if(uSight>0.) /* on foot: a haze closes the view where nothing more is loaded. The clouds stay above it */ c=mix(c,skyCol(normalize(vec3(dir.x,max(dir.y,0.),dir.z))),smoothstep(.45,.95,length(v.xz)/uSight)*(1.-smoothstep(5600.,6400.,wp.y)));
+  return c;
 }
 float cloudN(vec2 p){ vec2 w=vec2(uTime*14.,uTime*5.); p+=w; const mat2 A=mat2(.799,.602,-.602,.799),B=mat2(.36,.933,-.933,.36); vec2 q=(texture2D(uNoise,A*p/31000.+.2).ab-.5)*7000.; return texture2D(uNoise,(p+q)/83000.).r*.60+texture2D(uNoise,A*(p+q*.6)/21000.+.37).g*.25+texture2D(uNoise,B*(p+w*.3)/5600.+.71).b*.15; }
 float cloudAt(vec2 p){ return smoothstep(1.-uCloud,1.-uCloud+.13,cloudN(p)); }

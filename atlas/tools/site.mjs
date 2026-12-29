@@ -6,6 +6,8 @@ import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } 
 const ROOT = path.join(import.meta.dirname, '../..'), OUT = path.join(ROOT, 'dist'), OLD = 'https://anderbergpeter.github.io/eq-atlas', [, , job, to] = process.argv;
 const site = to && new URL(to).href.replace(/\/$/, ''), PAGES = ['index.html', 'atlas/index.html', 'greater-faydark/index.html'], MARK = /<script data-moved>.*?<\/script>\r?\n?/s;
 if (job === 'build') {
+  // nothing goes out in which somebody may stand under the world: the receipt of the test has to fit these very files
+  try { console.log(execFileSync(process.execPath, [path.join(ROOT, 'atlas/named/tools/stand.mjs'), '--check'], { encoding: 'utf8' }).trim()); } catch (e) { console.error(e.stdout || e.message); process.exit(1); }
   const files = execFileSync('git', ['ls-files', '-z', 'index.html', 'atlas', 'vendor', 'greater-faydark'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 26 }).split('\0').filter((f) => f && !/^atlas\/(tools|named\/tools|world)\//.test(f) && !/\.(md|bat)$/i.test(f));
   fs.rmSync(OUT, { recursive: true, force: true }); let bytes = 0, big = 0, n = 0;
   for (const f of files) { const a = path.join(ROOT, f), b = path.join(OUT, f), s = fs.statSync(a).size; if (s > 25 * 1024 * 1024) throw new Error(f + ' is larger than the host takes (25 MiB)'); fs.mkdirSync(path.dirname(b), { recursive: true });
