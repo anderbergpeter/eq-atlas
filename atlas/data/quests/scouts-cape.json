@@ -1,0 +1,21 @@
+{
+ "id": "scouts-cape",
+ "name": "Scouts Cape",
+ "also": ["Geeda", "Kelynn", "Scouts of Tunare", "Useless Token"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Geeda", "gfaydark"],
+ "rewards": ["Scouts Cape"],
+ "source": "https://wiki.project1999.com/Scouts_Cape_Quest",
+ "checked": "2026-12-29",
+ "about": "The Scouts of Tunare have a spy among the slaves of Crushbone. Bring back what Kelynn has found out, and you wear the cape of the scouts. The first of three quests for the rogues of Kelethin.",
+ "parts": [
+  { "title": "The spy", "steps": [
+   {"do": "Talk to Geeda", "at": [["Geeda", "gfaydark", [-566, -145]]], "say": ["Hail, Geeda", "What Crushbone Citadel", "I will assist the scouts", "I have contributed to the Scouts' cause"], "get": ["Useless Token"], "note": "Behind the guild of the rogues. They must like you well, so do other work for them first."},
+   {"do": "Give the token to Kelynn", "at": [["Kelynn", "crushbone", [3, 387]]], "give": ["Useless Token"], "get": ["Sealed Note"], "note": "In the slave mines, where other slaves or an orc slaver can stand instead. A new one comes every 10 minutes."},
+   {"do": "Give the note to Geeda", "at": [["Geeda", "gfaydark", [-566, -145]]], "give": ["Sealed Note"], "get": ["Scouts Cape"]}
+  ] }
+ ]
+}

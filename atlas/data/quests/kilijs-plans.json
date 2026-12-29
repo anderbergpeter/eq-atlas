@@ -1,0 +1,22 @@
+{
+ "id": "kilijs-plans",
+ "name": "Kilij's Plans",
+ "also": ["Bilrio Surecut", "Sandgiant Husam", "Brazen Brass Kilij", "Enchanted Gold Bar"],
+ "kind": "quest",
+ "classes": ["Warrior", "Bard", "Rogue"],
+ "level": "26+",
+ "era": "Classic",
+ "start": ["Bilrio Surecut", "gfaydark"],
+ "rewards": ["Brazen Brass Kilij"],
+ "source": "https://wiki.project1999.com/Kilij's_Plans",
+ "checked": "2026-12-29",
+ "about": "Bilrio Surecut in Kelethin knows how to forge the brass blade of the old legends, but not without the plans. A giant in the southern desert has kept them since the war against the undead.",
+ "parts": [
+  { "title": "The blade", "steps": [
+   {"do": "Talk to Bilrio Surecut", "at": [["Bilrio Surecut", "gfaydark", [-649, 386]]], "say": ["Hail, Bilrio Surecut", "What unusual weapons?", "What brazen brass kilij?", "What legend of Husam?"], "optional": true, "note": "On the same platform as the guild of the druids."},
+   {"do": "Kill Sandgiant Husam", "at": [["Sandgiant Husam", "sro", [651, 449]], ["Sandgiant Husam", "sro", [-47, 1393]], ["Sandgiant Husam", "sro", [145, 3]]], "get": ["Kilij Plans"], "note": "Level 29 and rare. The giant comes in one of these places, instead of a skeleton."},
+   {"do": "Get three Enchanted Gold Bars from an enchanter in [Greater Faydark]", "at": [["", "gfaydark"]], "get": ["Enchanted Gold Bar"], "note": "Any enchanter among the players, wherever you are."},
+   {"do": "Give the plans and the three bars to Bilrio Surecut", "at": [["Bilrio Surecut", "gfaydark", [-649, 386]]], "give": ["Kilij Plans", "Enchanted Gold Bar"], "get": ["Brazen Brass Kilij"]}
+  ] }
+ ]
+}

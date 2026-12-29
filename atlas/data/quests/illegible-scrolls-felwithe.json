@@ -1,0 +1,21 @@
+{
+ "id": "illegible-scrolls-felwithe",
+ "name": "Illegible Scrolls (Felwithe)",
+ "also": ["General Jyleel", "Illegible Scroll", "orc oracle"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "9+",
+ "era": "Classic",
+ "start": ["General Jyleel", "felwithea"],
+ "rewards": ["Lockpicks", "Large Lantern", "Mead", "Iron Ration"],
+ "source": "https://wiki.project1999.com/Illegible_Scrolls_(Felwithe)",
+ "checked": "2026-12-29",
+ "about": "The oracles of the Crushbone orcs carry scrolls that nobody can read. General Jyleel gathers them in Felwithe.",
+ "parts": [
+  { "title": "The scrolls", "steps": [
+   {"do": "Talk to General Jyleel", "at": [["General Jyleel", "felwithea", [17, -198]]], "say": ["Hail, General Jyleel", "I follow Tunare", "I will assist the defenders"], "optional": true, "note": "Down in the guild of the paladins. If the general distrusts you, the scroll is lost."},
+   {"do": "Kill orc oracles", "at": [["orc oracle", "crushbone"], ["orc oracle", "gfaydark"], ["orc oracle", "butcher"]], "get": ["Illegible Scroll"], "note": "Level 9. They blind you and heal themselves."},
+   {"do": "Give the scroll to General Jyleel", "at": [["General Jyleel", "felwithea", [17, -198]]], "give": ["Illegible Scroll"], "get": ["Lockpicks", "Large Lantern", "Mead", "Iron Ration"], "note": "One of these at random, and 2 silver. You also get experience and a better name in Felwithe."}
+  ] }
+ ]
+}

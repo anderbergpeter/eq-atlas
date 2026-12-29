@@ -1,0 +1,20 @@
+{
+ "id": "going-postal-felwithe",
+ "name": "Going Postal (Felwithe to Kelethin)",
+ "also": ["Tacar Tissleplay", "Jakum Webdancer", "League of Antonican Bards", "mail"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Tacar Tissleplay", "felwithea"],
+ "rewards": ["1 to 11 gold"],
+ "source": "https://wiki.project1999.com/Going_Postal_(Felwithe_to_Kelethin)",
+ "checked": "2026-12-29",
+ "about": "The bards of Norrath run the mail with the help of travelers. A letter from Felwithe to Kelethin is one of the shortest ways there are, and gives a beginner a good piece of experience.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Talk to Tacar Tissleplay", "at": [["Tacar Tissleplay", "felwithea", [-90, -326]]], "say": ["Hail, Tacar Tissleplay", "What mail", "I am interested", "I will deliver mail to Kelethin"], "get": ["A Bardic Letter (Kelethin)"], "note": "Outside Faydark's Bane."},
+   {"do": "Give the letter to Jakum Webdancer", "at": [["Jakum Webdancer", "gfaydark", [-230, 265]]], "give": ["A Bardic Letter (Kelethin)"], "get": ["1 to 11 gold"], "note": "In the guild of the bards. You also get experience."}
+  ] }
+ ]
+}

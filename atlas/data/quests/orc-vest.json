@@ -1,0 +1,25 @@
+{
+ "id": "orc-vest",
+ "name": "Orc Vest",
+ "also": ["Linadian", "Banded Orc Vest", "Crushbone Shoulderpads", "Deathfist Shoulderpads", "Legionnaire Shoulderpads"],
+ "kind": "quest",
+ "classes": ["Warrior", "Cleric", "Paladin", "Ranger", "Shadow Knight", "Bard", "Rogue", "Shaman"],
+ "level": "12+",
+ "era": "Classic",
+ "start": ["Linadian", "gfaydark"],
+ "rewards": ["Banded Orc Vest"],
+ "source": "https://wiki.project1999.com/Orc_Vest",
+ "checked": "2026-12-29",
+ "about": "Linadian sews a vest of what the orcs wear. There is one Linadian in Kelethin and one in West Freeport, and both take the things of either clan, as long as they are not mixed.",
+ "parts": [
+  { "title": "From one clan", "steps": [
+   {"do": "Talk to Linadian", "at": [["Linadian", "gfaydark", [-142, -545]], ["Linadian", "freportw", [56, -299]]], "say": ["Hail, Linadian", "What banded orc vests"], "optional": true, "note": "Linadian must not dislike you (indifferent)."},
+   {"do": "Kill orc legionnaires for two shoulderpads", "at": [["orc legionnaire", "crushbone"], ["orc legionnaire", "commons"]], "get": ["Crushbone Shoulderpads", "Deathfist Shoulderpads"], "note": "Level 12 to 13 in Crushbone. Those in the Commonlands are Deathfist."},
+   {"do": "Kill orc centurions for a belt", "at": [["orc centurion", "crushbone", [-118, 47]], ["orc centurion", "gfaydark", [-1522, 2372]], ["orc centurion", "commons"], ["orc centurion", "ecommons"]], "get": ["Crushbone Belt", "Deathfist Slashed Belt"], "note": "From the same clan as the shoulderpads."}
+  ] },
+  { "title": "Choose which clan", "steps": [
+   {"do": "Give the Crushbone things to Linadian", "at": [["Linadian", "gfaydark", [-142, -545]], ["Linadian", "freportw", [56, -299]]], "give": ["Crushbone Shoulderpads", "Crushbone Belt"], "get": ["Banded Orc Vest"], "optional": "one", "note": "Two shoulderpads, one belt and 10 gold in the same trade."},
+   {"do": "Give the Deathfist things to Linadian", "at": [["Linadian", "freportw", [56, -299]], ["Linadian", "gfaydark", [-142, -545]]], "give": ["Deathfist Shoulderpads", "Deathfist Slashed Belt"], "get": ["Banded Orc Vest"], "optional": "one", "note": "Two shoulderpads, one belt and 10 gold in the same trade."}
+  ] }
+ ]
+}

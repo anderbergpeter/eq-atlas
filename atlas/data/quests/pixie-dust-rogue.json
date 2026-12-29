@@ -1,0 +1,22 @@
+{
+ "id": "pixie-dust-rogue",
+ "name": "Pixie Dust (Rogues)",
+ "also": ["Expin", "Scouts of Tunare", "pixie trickster"],
+ "kind": "quest",
+ "classes": ["Warrior", "Cleric", "Paladin", "Ranger", "Shadow Knight", "Druid", "Monk", "Bard", "Rogue", "Shaman"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Expin", "gfaydark"],
+ "rewards": ["Patchwork Tunic"],
+ "source": "https://wiki.project1999.com/Pixie_Dust_(Kelethin_Rogue)",
+ "checked": "2026-12-29",
+ "about": "The rogues of Kelethin want the same pixie dust as the rangers, and pay for it with a tunic. Together the two quests give most of a first suit of armor.",
+ "parts": [
+  { "title": "The pouch", "steps": [
+   {"do": "Talk to Expin", "at": [["Expin", "gfaydark", [-553, -157]]], "say": ["Hail, Expin", "I am a new scout of Kelethin"], "get": ["Empty Pouch"], "note": "In the guild of the rogues. The last line gets you the pouch."},
+   {"do": "Kill pixie tricksters for six dust", "at": [["a pixie trickster", "gfaydark", [-1400, -1000]], ["a pixie trickster", "gfaydark", [767, 1551]], ["a pixie trickster", "lfaydark"]], "get": ["Pixie Dust"], "note": "Level 2, most of them near Felwithe. The other pixies come to help, and the guards do not help you."},
+   {"do": "Combine the dust in the pouch in [Greater Faydark]", "at": [["", "gfaydark"]], "give": ["Empty Pouch", "Pixie Dust"], "get": ["Pouch of Pixie Dust"], "note": "All six at once, unstacked."},
+   {"do": "Give the full pouch to Expin", "at": [["Expin", "gfaydark", [-553, -157]]], "give": ["Pouch of Pixie Dust"], "get": ["Patchwork Tunic"], "note": "You also get 6 silver. You also get experience and a better name in Kelethin."}
+  ] }
+ ]
+}

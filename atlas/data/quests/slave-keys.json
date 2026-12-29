@@ -1,0 +1,25 @@
+{
+ "id": "slave-keys",
+ "name": "Slave Keys",
+ "also": ["Retlon Brenclog", "Shackle Key", "orc slaver", "elven slave", "dwarven slave"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Retlon Brenclog", "crushbone"],
+ "rewards": ["Coin and experience"],
+ "source": "https://wiki.project1999.com/Slave_Keys",
+ "checked": "2026-12-29",
+ "about": "The slaves of Crushbone sit in chains, and their guards have the keys. Every key has a number and fits only one sort of slave.",
+ "parts": [
+  { "title": "The keys", "steps": [
+   {"do": "Kill orc slavers", "at": [["orc slaver", "crushbone", [67, 415]], ["orc slaver", "crushbone", [42, 428]], ["orc slaver", "crushbone", [206, -135]]], "get": ["Shackle Key 15", "Shackle Key 16", "Shackle Key 17", "Shackle Key 18", "Shackle Key 19", "Shackle Key 20", "Shackle Key 21"], "note": "Level 10 to 12. Three are in and by the slave caves, to the left from the way in, and two at the camp of the taskmaster to the right. Keys 22 to 24 fit nobody."}
+  ] },
+  { "title": "Choose the slave that the key fits", "steps": [
+   {"do": "Give key 15 to Retlon Brenclog", "at": [["Retlon Brenclog", "crushbone", [274, -136]]], "give": ["Shackle Key 15"], "get": ["Coin and experience"], "optional": "one", "note": "A gnome. You get about 2 gold."},
+   {"do": "Give key 16 or 17 to a dwarven slave", "at": [["a dwarven slave", "crushbone", [103, 398]]], "give": ["Shackle Key 16", "Shackle Key 17"], "get": ["Coin and experience"], "optional": "one", "note": "Key 16 is for the men, 17 for the women. If you give a slave a copper piece, you are told which key it is."},
+   {"do": "Give key 18, 19, 20 or 21 to an elven slave", "at": [["an elven slave", "crushbone", [3, 387]], ["an elven slave", "crushbone", [116, -257]]], "give": ["Shackle Key 18", "Shackle Key 19", "Shackle Key 20", "Shackle Key 21"], "get": ["Coin and experience"], "optional": "one", "note": "Wood elves: 18 for the men, 19 for the women. High elves: 20 for the men, 21 for the women, who pay best with 2 platinum."}
+  ] }
+ ],
+ "unsure": "One note on the wiki says that the reward was wrong when it was tried on P99. The slaves must not hate you (dubious or better)."
+}
