@@ -1,5 +1,15 @@
 [
  {
+  "v": "0.1.91",
+  "at": "2026-12-29T11:21Z",
+  "new": [
+   "The cave of the holgresh in The Wakening Land is there, with Grand Vizier Poolakacha`tei in it: he stood inside the mountain, and a touch on a phone put one on its top",
+   "When the browser has switched off 3D graphics the page says so in plain words and tells what to do",
+   "The graphics level is chosen anew when it had been lowered by the page itself, or when the computer now uses another graphics card",
+   "A piece of wall across the way in Oggok, back by mistake since 0.1.88, is gone again"
+  ]
+ },
+ {
   "v": "0.1.90",
   "at": "2026-12-29T10:31Z",
   "new": [
