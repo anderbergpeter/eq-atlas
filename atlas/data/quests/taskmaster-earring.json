@@ -1,0 +1,28 @@
+{
+ "id": "taskmaster-earring",
+ "name": "Taskmaster Earring",
+ "also": ["orc taskmaster", "Brass Earring", "elven slave", "dwarven slave", "Merchant Nildar", "Guard Settine", "Gossamer Robe"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "14+",
+ "era": "Classic",
+ "start": ["an elven slave", "crushbone"],
+ "rewards": ["Gossamer Robe", "Silver Amber Ring", "Bronze Two Handed Battle Axe", "Dwarven Axe", "Targ Shield"],
+ "source": "https://wiki.project1999.com/Taskmaster_Earring",
+ "checked": "2026-12-29",
+ "about": "When the orc taskmaster is dead, the slaves of Crushbone can slip away. Show one of them the earring as proof, and you get a message to somebody at home. Whom it is for depends on which slave you choose.",
+ "parts": [
+  { "title": "The earring", "steps": [
+   {"do": "Kill the orc taskmaster", "at": [["orc taskmaster", "crushbone", [245, -152]]], "get": ["Brass Earring"], "note": "Level 14. The earring does not always come."},
+   {"do": "Give the earring to [an elven slave] or [a dwarven slave|2]", "at": [["an elven slave", "crushbone", [3, 387]], ["an elven slave", "crushbone", [116, -257]], ["a dwarven slave", "crushbone", [103, 398]]], "give": ["Brass Earring"], "get": ["A message to somebody at home"], "note": "High elf women give the way to the robe, high elf men to the ring, dwarf men to an axe, dwarf women to a shield. The slave must not hate you (dubious or better)."}
+  ] },
+  { "title": "Choose the one that the message is for", "steps": [
+   {"do": "Give the drawing to Niola Impholder", "at": [["Niola Impholder", "felwitheb", [795, -599]]], "give": ["A Torn Drawing"], "get": ["Gossamer Robe"], "optional": "one", "note": "From a high elf woman. In the guild of the magicians."},
+   {"do": "Give the ragged note to Guard Settine", "at": [["Guard Settine", "felwithea", [-24, -163]]], "give": ["A Ragged Cloth Note"], "get": ["Silver Amber Ring"], "optional": "one", "note": "From a high elf man. On the bridge near the way in."},
+   {"do": "Give the rune to Guard Haldin", "at": [["Guard Haldin", "butcher", [-137, 137]]], "give": ["A Worn Rune"], "get": ["Bronze Two Handed Battle Axe", "Dwarven Axe"], "optional": "one", "note": "From a dwarf man. By a guard house on the road from Kaladim. You get one of the two."},
+   {"do": "Give the carving to Kalameky Darkfoam", "at": [["Kalameky Darkfoam", "kaladima", [173, 389]]], "give": ["A Small Wood Carving"], "get": ["Targ Shield"], "optional": "one", "note": "From a dwarf woman. In the shop Tanned Assets."},
+   {"do": "Give the tattered note to Merchant Nildar", "at": [["Merchant Nildar", "gfaydark", [867, 205]]], "give": ["A Tattered Cloth Note"], "get": ["A small thing"], "optional": "one", "note": "From a wood elf man.", "unsure": "The wiki does not say what you get."},
+   {"do": "Give the wedding cloth to Merchant Iludarae", "at": [["Merchant Iludarae", "gfaydark", [-29, -149]]], "give": ["A Faded Wedding Cloth"], "get": ["A small thing"], "optional": "one", "note": "From a wood elf woman.", "unsure": "The wiki does not say what you get."}
+  ] }
+ ]
+}

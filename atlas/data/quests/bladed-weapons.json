@@ -1,0 +1,21 @@
+{
+ "id": "bladed-weapons",
+ "name": "Bladed Weapons",
+ "also": ["Heartwood Master", "Soldiers of Tunare", "rusty swords"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Heartwood Master", "gfaydark"],
+ "rewards": ["Tarnished Scimitar", "Worn Great Staff"],
+ "source": "https://wiki.project1999.com/Bladed_Weapons",
+ "checked": "2026-12-29",
+ "about": "Druids may not use most blades, so the Heartwood Master in Kelethin takes rusty swords out of the world, four sorts at a time. The merchants by the lifts often have them all, and it still pays.",
+ "parts": [
+  { "title": "Four swords", "steps": [
+   {"do": "Talk to the Heartwood Master", "at": [["Heartwood Master", "gfaydark", [-631, 217]]], "say": ["Hail, Heartwood Master", "What errands"], "optional": true, "note": "In the guild of the druids. The master must like you at least a little (amiable)."},
+   {"do": "Kill [orcs and skeletons] for the four swords", "at": [["orc pawn", "gfaydark"], ["orc centurion", "gfaydark", [-1522, 2372]], ["a decaying skeleton", "gfaydark"]], "get": ["Rusty Short Sword", "Rusty Long Sword", "Rusty Broad Sword", "Rusty Bastard Sword"], "note": "Or buy them from the merchants at the lifts, where others have sold theirs."},
+   {"do": "Give the four swords to the Heartwood Master", "at": [["Heartwood Master", "gfaydark", [-631, 217]]], "give": ["Rusty Short Sword", "Rusty Long Sword", "Rusty Broad Sword", "Rusty Bastard Sword"], "get": ["Tarnished Scimitar", "Worn Great Staff"], "note": "You get one of the two, and 6 gold. You also get experience and a better name in Kelethin."}
+  ] }
+ ]
+}

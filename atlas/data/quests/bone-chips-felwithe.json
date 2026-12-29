@@ -1,0 +1,21 @@
+{
+ "id": "bone-chips-felwithe",
+ "name": "Bone Chips (Felwithe)",
+ "also": ["Yeolarn Bronzeleaf", "Bone Chips", "Clerics of Tunare"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Yeolarn Bronzeleaf", "felwithea"],
+ "rewards": ["Spell: Strike", "Fine Steel Short Sword"],
+ "source": "https://wiki.project1999.com/Bone_Chips_Felwithe",
+ "checked": "2026-12-29",
+ "about": "The dead walk right outside the gates of Felwithe. The clerics count the bones that you bring back, four at a time. It can be done over and over, also by others who want a better name in the city.",
+ "parts": [
+  { "title": "The bones", "steps": [
+   {"do": "Talk to Yeolarn Bronzeleaf", "at": [["Yeolarn Bronzeleaf", "felwithea", [13, -435]]], "say": ["Hail, Yeolarn Bronzeleaf", "I will help protect the Mother"], "optional": true, "note": "In the guild of the clerics. It works also when they distrust you a little (apprehensive)."},
+   {"do": "Kill decaying skeletons for four bone chips", "at": [["a decaying skeleton", "gfaydark"]], "get": ["Bone Chips"], "note": "Many players sell them too."},
+   {"do": "Give the four bone chips to Yeolarn Bronzeleaf", "at": [["Yeolarn Bronzeleaf", "felwithea", [13, -435]]], "give": ["Bone Chips"], "get": ["Spell: Strike", "Fine Steel Short Sword"], "note": "Unstacked. You get one of the two, almost surely the spell. You also get experience and a better name in Felwithe."}
+  ] }
+ ]
+}

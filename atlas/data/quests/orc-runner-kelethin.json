@@ -1,0 +1,22 @@
+{
+ "id": "orc-runner-kelethin",
+ "name": "Orc Runner (Kelethin)",
+ "also": ["Dill Fireshine", "Runner Pouch", "A Sealed Letter", "orc runner"],
+ "kind": "quest",
+ "classes": ["Warrior", "Paladin", "Ranger", "Shadow Knight", "Bard", "Rogue", "Shaman"],
+ "level": "8+",
+ "era": "Classic",
+ "start": ["Dill Fireshine", "gfaydark"],
+ "rewards": ["Longbow", "Tarnished Bastard Sword", "Rusty Two Handed Sword", "Rusty Short Sword", "Rusty Spear"],
+ "source": "https://wiki.project1999.com/Orc_Runner_(Kelethin)",
+ "checked": "2026-12-29",
+ "about": "Somebody is helping the orcs of Crushbone, and their runners carry the letters. The rangers of Kelethin want the pouch and the letter. It goes on from the Orc Hatchets.",
+ "parts": [
+  { "title": "The runner", "steps": [
+   {"do": "Talk to Dill Fireshine", "at": [["Dill Fireshine", "gfaydark", [-433, 524]]], "say": ["What Crushbone allies", "I will intercept the Crushbone runners"], "optional": true, "note": "In the guild of the rangers."},
+   {"do": "Kill the orc runner", "at": [["orc runner", "butcher", [-1121, -2843]]], "get": ["Runner Pouch", "A Sealed Letter"], "note": "Level 7. Starts near the border to Greater Faydark about every 23 minutes and runs west on the road until the dwarf guards stop it. Pouch and letter do not always come together."},
+   {"do": "Give the pouch to Dill Fireshine", "at": [["Dill Fireshine", "gfaydark", [-433, 524]]], "give": ["Runner Pouch"], "get": ["Longbow", "Tarnished Bastard Sword", "Rusty Two Handed Sword", "Rusty Short Sword", "Rusty Spear"], "note": "One of these at random, and some coin. You also get experience and a better name in Kelethin."},
+   {"do": "Give the letter to Dill Fireshine", "at": [["Dill Fireshine", "gfaydark", [-433, 524]]], "give": ["A Sealed Letter"], "get": ["Coin"], "note": "About 1 platinum. General Jyleel in Felwithe takes the letter too, and paladins need it there for the Falchion.", "optional": true}
+  ] }
+ ]
+}

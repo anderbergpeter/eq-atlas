@@ -4,7 +4,7 @@
 //   node atlas/tools/quests.mjs --who      who takes part but has no figure in the map, for whoever makes the figures
 // A quest: { id, name, also? (other names the search knows), kind, classes, level, era, start: [who, zone], rewards, source, checked, about, parts: [{ title, steps }], unsure? }
 // do is a few words with the name in them: "Run to Konia Swiftfoot". The name becomes the link that flies there; where the words are others, put them in brackets: [the skeleton], or [the skeleton|1] for the second "at". All else goes in note.
-// A step:  { do, at: [[who, zone, [loc, loc]?], …], say?, give?, get?, note?, unsure?, optional? }. More than one "at" means any one of them. An empty who means the zone itself. The loc is as /loc says it, north first.
+// A step:  { do, at: [[who, zone, [loc, loc]?], …], say?, give?, get?, note?, unsure?, optional? }. More than one "at" means any one of them. optional: true, or "one" where only one of several steps is needed. An empty who means the zone itself. The loc is as /loc says it, north first.
 import fs from 'node:fs'; import path from 'node:path';
 const ROOT = path.join(import.meta.dirname, '..'), J = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8')), plain = (s) => String(s ?? '').toLowerCase().replace(/[`'´’]/g, '');
 const Z = J('data/zones.json').zones, AT = J('data/named.json'), who = new Map(), bad = [], warn = [], miss = new Map(), out = [];

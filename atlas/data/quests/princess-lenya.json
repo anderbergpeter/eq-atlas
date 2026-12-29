@@ -1,0 +1,42 @@
+{
+ "id": "princess-lenya",
+ "name": "Princess Lenya",
+ "also": ["Tynkale", "Tolon Nurbyte", "Tearon Bleanix", "Mistress Anna", "Marlin Shirtov", "Jojongua", "royal fish", "Silent Watch Shield"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "40+",
+ "era": "Classic",
+ "start": ["Tynkale", "felwithea"],
+ "rewards": ["Silent Watch Shield"],
+ "source": "https://wiki.project1999.com/Princess_Lenya_(Quest)",
+ "checked": "2026-12-29",
+ "about": "The daughter of the king of Felwithe was taken on her way to Qeynos. The trail goes through a locked suite in High Keep and a room above an inn, and ends with a fish in Lake Rathetear.",
+ "parts": [
+  { "title": "The Silent Watch", "steps": [
+   {"do": "Talk to Tynkale", "at": [["Tynkale", "felwithea", [11, -328]]], "say": ["Hail, Tynkale", "I can be of service to the Clerics of Tunare.", "I am a veteran of the good fight."], "optional": true, "note": "In the guild of the paladins. The clerics must not dislike you, and later you need them to like you a little (amiable)."},
+   {"do": "Kill Jojongua", "at": [["Jojongua", "innothule", [1832, 12]]], "get": ["Very Large Pelt"], "note": "Level 18, a very large kobold by the tower of the undead. Kill the undead and the kobold there until it comes."},
+   {"do": "Give the pelt to Tynkale", "at": [["Tynkale", "felwithea", [11, -328]]], "give": ["Very Large Pelt"]},
+   {"do": "Talk to Inkeeper Freegraze", "at": [["Inkeeper Freegraze", "felwithea", [147, -374]]], "say": ["Hail, Inkeeper Freegraze", "Where is Tolon Nurbyte?"], "note": "In the Traveler's Home. Then Tolon is upstairs."},
+   {"do": "Talk to Tolon Nurbyte", "at": [["Tolon Nurbyte", "felwithea", [155, -350]]], "say": ["Hail, Tolon Nurbyte", "The glory of the Mother shines bright.", "I accept the mission."], "optional": true, "note": "Last door to the right on the second floor. Never say that you wish to leave, or he attacks."}
+  ] },
+  { "title": "High Keep", "steps": [
+   {"do": "Get the suite key from Treasurer Lynn", "at": [["Treasurer Lynn", "highkeep", [-69, -374]]], "get": ["Highkeep Royal Suite"], "note": "Do the quest Lottery Ticket. Keep the key, you must give it away at the end."},
+   {"do": "Talk to Tearon Bleanix", "at": [["Tearon Bleanix", "highkeep", [15, 50]]], "say": ["Hail, Tearon Bleanix", "Who is Princess Lenya Thex?", "All is not bright above the clouds"], "get": ["Tearon's Bracer"], "note": "In the royal suite, behind the locked door."},
+   {"do": "Talk to Mistress Anna", "at": [["Mistress Anna", "highkeep", [-78, -87]]], "say": ["Hail, Mistress Anna", "Who is Princess Lenya?", "I was sent by someone else"], "optional": true, "note": "On the fourth level."},
+   {"do": "Kill Tyrana Slil", "at": [["Tyrana Slil", "highkeep", [90, -209]]], "get": ["Fish Food Vial", "Torn Parchment"], "note": "Level 32, on the fourth level. She calls the guards."}
+  ] },
+  { "title": "The food and the key", "steps": [
+   {"do": "Kill [faeries] for three Fairy Dust", "at": [["a faerie guard", "gfaydark"], ["a faerie", "lfaydark"]], "get": ["Fairy Dust"], "note": "Most kinds of faeries in the two forests of Faydark can have it."},
+   {"do": "Kill a sand giant", "at": [["a sand giant", "oasis"], ["a sand giant", "nro"], ["a sand giant", "sro"]], "get": ["Sand of Ro"]},
+   {"do": "Combine the dust and the sand in the vial in [Lake Rathetear]", "at": [["", "lakerathe"]], "give": ["Fish Food Vial", "Fairy Dust", "Sand of Ro"], "get": ["Fish Food"], "note": "Three dust, unstacked, and one sand."},
+   {"do": "Buy a Silk Evening Tunic from Iala Lenard", "at": [["Iala Lenard", "qeynos", [177, -148]]], "get": ["Silk Evening Tunic"]},
+   {"do": "Give the tunic to Marlin Shirtov", "at": [["Marlin Shirtov", "highpass", [396, -231]]], "say": ["Hail, Marlin Shirtov", "Who is Princess Lenya Thex?"], "give": ["Silk Evening Tunic"], "get": ["Brass Key"], "note": "In room six at Rooster's, from 9 in the evening. You need not kill the locksmith, whatever Anna says."}
+  ] },
+  { "title": "The princess", "steps": [
+   {"do": "Give the food to a royal fish", "at": [["a royal fish", "lakerathe", [3777, 2185]], ["a royal fish", "lakerathe", [2487, 870]]], "say": ["Hail, a royal fish"], "give": ["Fish Food"], "note": "It turns into the princess. Never kill the fish: nearly every high elf in the world would hate you."},
+   {"do": "Give the key and the bracer to Princess Lenya Thex", "at": [["Princess Lenya Thex", "lakerathe", [3777, 2185]], ["Princess Lenya Thex", "lakerathe", [2487, 870]]], "say": ["Hail, Princess Lenya Thex"], "give": ["Brass Key", "Tearon's Bracer"], "get": ["Royal Amulet of Thex"], "note": "Where the fish was."},
+   {"do": "Give the amulet and the suite key to Tearon Bleanix", "at": [["Tearon Bleanix", "highkeep", [15, 50]]], "give": ["Royal Amulet of Thex", "Highkeep Royal Suite"], "get": ["Silent Watch Shield"], "note": "Step out into the hallway while the trade is open, or you are locked in without a key."}
+  ] }
+ ],
+ "unsure": "The wiki says that the answers of Tolon Nurbyte may be wrong on P99. The quest works all the same."
+}

@@ -1,0 +1,37 @@
+{
+ "id": "call-of-flame",
+ "name": "Call of Flame",
+ "also": ["Lily Ashwood", "Devin Ashwood", "Ganelorn Oast", "Vance Bearstalker", "Vampire Teeth", "Electrum-Bladed Wakizashi"],
+ "kind": "quest",
+ "classes": ["Ranger"],
+ "level": "50+",
+ "era": "Classic",
+ "start": ["Lily Ashwood", "gfaydark"],
+ "rewards": ["Spell: Call of Flame"],
+ "source": "https://wiki.project1999.com/Call_of_Flame_Quest",
+ "checked": "2026-12-29",
+ "about": "Ganelorn Oast is the only ranger who throws fire, and teaches it to nobody who has not earned it. A love letter opens the door. After it come some of the hardest dungeons of the old world, and a poacher.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Talk to Devin Ashwood", "at": [["Devin Ashwood", "gfaydark", [-2, 395]]], "say": ["Hail, Devin Ashwood", "Who is Ganelorn Oast?", "How do I call upon the flames?", "I want to learn"], "optional": true},
+   {"do": "Talk to Lily Ashwood", "at": [["Lily Ashwood", "gfaydark", [-5, 411]]], "say": ["Hail, Lily Ashwood", "I am a ranger", "I will take him the letter"], "get": ["Love Letter (Sealed)"], "note": "Lily stands next to Devin. Only rangers of level 50 and up get the letter."},
+   {"do": "Give the letter to Ganelorn Oast", "at": [["Ganelorn Oast", "eastkarana", [-3459, -1785]]], "say": ["Hail, Ganelorn Oast", "Will you teach me the call of flames?"], "give": ["Love Letter (Sealed)"], "get": ["Albino Rattlesnake Eggs"], "note": "Near the barbarian village."}
+  ] },
+  { "title": "Errands for a forester", "steps": [
+   {"do": "Give the eggs to Kithicor", "at": [["Kithicor", "kithicor", [-571, 1962]]], "give": ["Albino Rattlesnake Eggs"], "get": ["Symbol of Achievement"], "note": "The master of the rangers in the forest of the same name."},
+   {"do": "Give the symbol to Ganelorn Oast", "at": [["Ganelorn Oast", "eastkarana", [-3459, -1785]]], "give": ["Symbol of Achievement"], "get": ["Note of Credit"]},
+   {"do": "Give the note to Aanina Rockfinder", "at": [["Aanina Rockfinder", "kaladimb", [401, -156]]], "give": ["Note of Credit"], "get": ["Gift"]}
+  ] },
+  { "title": "Three things for the pupil", "steps": [
+   {"do": "Kill imp protectors", "at": [["imp protector", "soldungb"]], "get": ["Burnt Sash"], "note": "Level 44 to 48, on the way to the efreeti. They see you from far away, and fire does nothing to them."},
+   {"do": "Kill the reanimated hand", "at": [["a reanimated hand", "gukbottom", [1126, -688]]], "get": ["Adamantite Band"], "note": "Level 39 to 41, at the top of a water shaft."},
+   {"do": "Kill Maid Issis and Butler Syncall", "at": [["Maid Issis", "mistmoore", [-339, -67]], ["Butler Syncall", "mistmoore", [-315, -112]]], "get": ["Maid Issis Fang", "Butler Syncalls Fang"], "note": "You need the fang of each. They are rare, about one time in twenty."},
+   {"do": "Give both fangs to an avenging caitiff", "at": [["an avenging caitiff", "mistmoore", [-75, 320]]], "give": ["Maid Issis Fang", "Butler Syncalls Fang"], "get": ["Electrum-Bladed Wakizashi"], "note": "In the tunnel under the crypt."}
+  ] },
+  { "title": "The poacher", "steps": [
+   {"do": "Give the four things to Ganelorn Oast", "at": [["Ganelorn Oast", "eastkarana", [-3459, -1785]]], "give": ["Gift", "Burnt Sash", "Adamantite Band", "Electrum-Bladed Wakizashi"], "note": "All four in the same trade. Then the poacher Vance Bearstalker appears."},
+   {"do": "Kill Vance Bearstalker", "at": [["Vance Bearstalker", "eastkarana", [-2713, -801]]], "get": ["Poacher's Head"], "note": "Level 53, and calls for help. Vance starts to walk at once."},
+   {"do": "Give the head to Ganelorn Oast", "at": [["Ganelorn Oast", "eastkarana", [-3459, -1785]]], "give": ["Poacher's Head"], "get": ["Spell: Call of Flame"]}
+  ] }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "trueshot-longbow",
+ "name": "Trueshot Longbow",
+ "also": ["Maesyn Trueshot", "Trantor Everhot", "Jyle Windshot", "Treant Bow Staff", "Faydark's Champions"],
+ "kind": "quest",
+ "classes": ["Ranger"],
+ "level": "8+",
+ "era": "Classic",
+ "start": ["Maesyn Trueshot", "gfaydark"],
+ "rewards": ["Trueshot Longbow"],
+ "source": "https://wiki.project1999.com/Trueshot_Longbow_Quest",
+ "checked": "2026-12-29",
+ "about": "The bow of the rangers of Kelethin. The staff of it comes from Maesyn Trueshot, against materials from three lands. The bow you must make yourself, and that takes a master.",
+ "parts": [
+  { "title": "The pack", "steps": [
+   {"do": "Talk to Maesyn Trueshot", "at": [["Maesyn Trueshot", "gfaydark", [-461, 523]]], "say": ["Hail, Maesyn Trueshot", "What Trueshot longbows?", "I will gather materials."], "get": ["Material Pack"], "note": "In the guild of the rangers in Kelethin. Maesyn must like you at least a little (amiable), or you get no pack. Collect two each of the wire and the servo, since the bow itself needs one more."}
+  ] },
+  { "title": "Four materials", "steps": [
+   {"do": "Buy Tumpy Tonics from Tumpy Irontoe", "at": [["Tumpy Irontoe", "kaladima", [178, 313]]], "get": ["Tumpy Tonic"], "note": "Take four. Brewers can also make them."},
+   {"do": "Give two tonics to Trantor Everhot", "at": [["Trantor Everhot", "kaladimb", [493, -205]]], "say": ["Hail, Trantor Everhot", "What dwarven wire?"], "give": ["Tumpy Tonic"], "get": ["Dwarven Wire"], "note": "Unstacked. Do it twice for two spools."},
+   {"do": "Buy a Small Lantern from [Innkeep Harold]", "at": [["Innkeep Harold", "ecommons", [-186, 117]], ["Innkeep Palola", "freportn", [-186, -62]]], "get": ["Small Lantern"], "note": "Many merchants have them."},
+   {"do": "Give the lantern to Jyle Windshot", "at": [["Jyle Windshot", "freportw", [-160, -532]]], "say": ["Hail, Jyle Windshot", "I am looking for treant wood."], "give": ["Small Lantern"], "get": ["Wooden Shards", "A Wooden Heart"], "note": "Upstairs in the Hogcallers' Inn. Only one lantern at a time. Most often you get the shards. If you get the heart, keep it for the Rain Caller. There is another Jyle in East Freeport, who is no help here."},
+   {"do": "Kill widow hatchlings", "at": [["a widow hatchling", "gfaydark"]], "get": ["Spiderling Silk"], "note": "Most spiderlings in the world have it too."},
+   {"do": "Kill rogue clockworks for two servos", "at": [["rogue clockwork", "steamfont", [-264, 246]]], "get": ["Micro Servo"], "note": "Level 3 to 9."},
+   {"do": "Combine the four in the pack in [Greater Faydark]", "at": [["", "gfaydark"]], "give": ["Material Pack", "Dwarven Wire", "Wooden Shards", "Spiderling Silk", "Micro Servo"], "get": ["Pack of Materials"], "note": "One of each, wherever you are."}
+  ] },
+  { "title": "The bow", "steps": [
+   {"do": "Give the full pack to Maesyn Trueshot", "at": [["Maesyn Trueshot", "gfaydark", [-461, 523]]], "say": ["What correct components?"], "give": ["Pack of Materials"], "get": ["Treant Bow Staff"], "note": "You also get 6 gold."},
+   {"do": "Make the bow in [Greater Faydark]", "at": [["", "gfaydark"]], "give": ["Treant Bow Staff", "Dwarven Wire", "Micro Servo", "Planing Tool"], "get": ["Trueshot Longbow"], "note": "In a fletching kit. It is trivial at 235, and if it fails the materials are gone. Merchants with things for bow makers have the planing tool."}
+  ] }
+ ]
+}

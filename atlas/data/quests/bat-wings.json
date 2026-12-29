@@ -1,0 +1,21 @@
+{
+ "id": "bat-wings",
+ "name": "Bat Wings",
+ "also": ["Niola Impholder", "Keepers of the Art", "Bat Wing"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Niola Impholder", "felwitheb"],
+ "rewards": ["Spell: Flare", "Spell: Shield of Fire"],
+ "source": "https://wiki.project1999.com/Bat_Wings",
+ "checked": "2026-12-29",
+ "about": "The magicians of Felwithe always need wings of bats for their spells. Four of them give a young magician a scroll, and anyone a better name with the Keepers of the Art.",
+ "parts": [
+  { "title": "The wings", "steps": [
+   {"do": "Talk to Niola Impholder", "at": [["Niola Impholder", "felwitheb", [795, -599]]], "say": ["Hail, Niola Impholder", "I will fetch components"], "optional": true, "note": "In the guild of the magicians."},
+   {"do": "Kill bats for four wings", "at": [["a bat", "gfaydark"]], "get": ["Bat Wing"]},
+   {"do": "Give the four wings to Niola Impholder", "at": [["Niola Impholder", "felwitheb", [795, -599]]], "give": ["Bat Wing"], "get": ["Spell: Flare", "Spell: Shield of Fire"], "note": "Unstacked. You get one of the two. You also get experience and a better name in Felwithe."}
+  ] }
+ ]
+}

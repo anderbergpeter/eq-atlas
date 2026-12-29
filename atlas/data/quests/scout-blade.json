@@ -1,0 +1,24 @@
+{
+ "id": "scout-blade",
+ "name": "Scout Blade",
+ "also": ["Laren", "Fenn Kaedrick", "Xentil Herkanon", "Rodrick Marslett", "Scouts of Tunare"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "16+",
+ "era": "Classic",
+ "start": ["Laren", "gfaydark"],
+ "rewards": ["Scouts Blade"],
+ "source": "https://wiki.project1999.com/Scout_Blade",
+ "checked": "2026-12-29",
+ "about": "The smith of the scouts is dead, and the one who betrayed them hides in High Keep. A hired blade on the roof knows more. The second of three quests for the rogues of Kelethin.",
+ "parts": [
+  { "title": "The craftsman", "steps": [
+   {"do": "Talk to Laren", "at": [["Laren", "gfaydark", [-361, -333]]], "say": ["Hail, Laren", "The Scout Blade", "How do I avenge the craftsman"], "get": ["Useless Token"], "note": "In the small house across from the guild of the rogues."},
+   {"do": "Talk to Jail Clerk Maryl", "at": [["Jail Clerk Maryl", "highkeep", [3, -364]]], "say": ["Hail, Jail Clerk Maryl", "Where is Fenn Kaedrick?"], "optional": true, "note": "In the cellar."},
+   {"do": "Talk to Rodrick Marslett", "at": [["Rodrick Marslett", "highkeep", [145, -309]]], "say": ["Hail, Rodrick Marslett", "Where is Fenn Kaedrick"], "note": "In a cell next to the torture room. When you have asked, Fenn appears on the roof."},
+   {"do": "Give the token to Fenn Kaedrick", "at": [["Fenn Kaedrick", "highkeep", [21, -81]]], "give": ["Useless Token"], "note": "On the roof. Jump up from the railing of a balcony on the fourth floor. You get nothing back but the name Xentil Herkanon."},
+   {"do": "Kill Xentil Herkanon", "at": [["Xentil Herkanon", "highkeep", [-81, -250]]], "get": ["Half Elf Head"], "note": "Level 16, on the main floor, with two bodyguards who are much stronger. The thieves of Qeynos will like you less."},
+   {"do": "Give the head to Laren", "at": [["Laren", "gfaydark", [-361, -333]]], "give": ["Half Elf Head"], "get": ["Scouts Blade"]}
+  ] }
+ ]
+}

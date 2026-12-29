@@ -16,7 +16,7 @@
    {"do": "Talk to Teria O`Danos", "at": [["Teria O`Danos", "halas", [-6, -33]]], "say": ["Hail, Teria O`Danos", "what lion roast?", "I will pick up your lion meat shipment."], "optional": true},
    {"do": "Talk to Einhorst McMannus", "at": [["Einhorst McMannus", "qey2hh1", [-3803, -2096]]], "say": ["Hail, Einhorst McMannus", "I am here to pick up the lion meat shipment for Halas."], "optional": true, "note": "In the fishing village of Clan McMannus. The way goes through Blackburrow and Qeynos Hills."},
    {"do": "Talk to Misla McMannus", "at": [["Misla McMannus", "qey2hh1", [-4023, -2344]]], "say": ["Hail, Misla McMannus", "I am here to pick up the lion meat shipment for Halas."], "get": ["Lion Meat Shipment"], "note": "In the same village."},
-   {"do": "Give the meat to Teria O`Danos", "at": [["Teria O`Danos", "halas", [-6, -33]]], "give": ["Lion Meat Shipment"], "get": ["Lion Delight"], "note": "You also get 3 gold. You also get experience and a better name in Halas. Lay the food deep in your bags, or you eat it."}
+   {"do": "Give the meat to Teria O`Danos", "at": [["Teria O`Danos", "halas", [-6, -33]]], "give": ["Lion Meat Shipment"], "get": ["Lion Delight"], "note": "You also get 3 gold, experience and a better name in Halas. Lay the food deep in your bags, or you eat it."}
   ] }
  ]
 }

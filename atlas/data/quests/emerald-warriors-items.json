@@ -1,0 +1,24 @@
+{
+ "id": "emerald-warriors-items",
+ "name": "Emerald Warriors' Items",
+ "also": ["Regren", "Emerald Warriors", "Ruined Wolf Pelt", "Spiderling Eye"],
+ "kind": "quest",
+ "classes": ["Warrior", "Cleric", "Paladin", "Ranger", "Shadow Knight", "Druid", "Monk", "Bard", "Rogue", "Shaman"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Regren", "gfaydark"],
+ "rewards": ["Tarnished Two Handed Sword", "Tarnished Two Handed Battle Axe", "Tarnished Broad Sword", "Tarnished Spear", "Rusty Mace"],
+ "source": "https://wiki.project1999.com/Emerald_Warriors'_Items",
+ "checked": "2026-12-29",
+ "about": "The first test of the warriors in Kelethin: one thing each from a wolf, a bat, a skeleton and a spider, all from the forest floor below. The reward is a used weapon.",
+ "parts": [
+  { "title": "The test", "steps": [
+   {"do": "Talk to Regren", "at": [["Regren", "gfaydark", [352, 269]]], "say": ["Hail, Regren"], "optional": true, "note": "In the guild of the warriors. Regren must like you at least a little (amiable)."},
+   {"do": "Kill a black wolf", "at": [["a black wolf", "gfaydark"]], "get": ["Ruined Wolf Pelt"]},
+   {"do": "Kill a bat", "at": [["a bat", "gfaydark"]], "get": ["Bat Fur"]},
+   {"do": "Kill a decaying skeleton", "at": [["a decaying skeleton", "gfaydark"]], "get": ["Bone Chips"]},
+   {"do": "Kill a widow hatchling", "at": [["a widow hatchling", "gfaydark"]], "get": ["Spiderling Eye"]},
+   {"do": "Give the four things to Regren", "at": [["Regren", "gfaydark", [352, 269]]], "give": ["Ruined Wolf Pelt", "Bat Fur", "Bone Chips", "Spiderling Eye"], "get": ["Tarnished Two Handed Sword", "Tarnished Two Handed Battle Axe", "Tarnished Broad Sword", "Tarnished Spear", "Rusty Mace"], "note": "One rusty or tarnished weapon out of 21 sorts. These are five of them. You also get experience and a better name in Kelethin."}
+  ] }
+ ]
+}
