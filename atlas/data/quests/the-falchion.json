@@ -1,0 +1,23 @@
+{
+ "id": "the-falchion",
+ "name": "The Falchion",
+ "also": ["General Jyleel", "Ambassador D'Vinn", "The Prophet", "Brawn", "Falchion of the Koada'Vie"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "22+",
+ "era": "Classic",
+ "start": ["General Jyleel", "felwithea"],
+ "rewards": ["Falchion of the Koada'Vie"],
+ "source": "https://wiki.project1999.com/The_Falchion",
+ "checked": "2026-12-29",
+ "about": "The dark elves stand behind the orcs of Crushbone. The general of Felwithe wants the heart of their ambassador, the head of the orc prophet and the crate with their supplies. It goes on from the Orc Runner.",
+ "parts": [
+  { "title": "Three proofs", "steps": [
+   {"do": "Talk to General Jyleel", "at": [["General Jyleel", "felwithea", [17, -198]]], "say": ["Hail, General Jyleel", "I am a faithful paladin of this court"], "optional": true, "note": "Down in the guild of the paladins. The court must like you well (kindly)."},
+   {"do": "Kill Ambassador D'Vinn", "at": [["Ambassador D'Vinn", "crushbone", [76, -72]]], "get": ["Black Heart"], "note": "Level 20, and stronger than that. In the castle, beside the throne."},
+   {"do": "Kill The Prophet", "at": [["The Prophet", "crushbone", [86, -62]]], "get": ["Blue Orc Head"], "note": "Level 17, near Emperor Crush."},
+   {"do": "Kill Brawn", "at": [["Brawn", "oot", [209, 9413]]], "get": ["Large Locked Crate"], "note": "Level 22, on the first rocks after Freeport, together with sirens."},
+   {"do": "Give the three things to General Jyleel", "at": [["General Jyleel", "felwithea", [17, -198]]], "give": ["Black Heart", "Blue Orc Head", "Large Locked Crate"], "get": ["Falchion of the Koada'Vie"], "note": "You also get experience and a better name in Felwithe."}
+  ] }
+ ]
+}

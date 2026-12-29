@@ -1,0 +1,24 @@
+{
+ "id": "bandit-sisters",
+ "name": "Bandit Sisters",
+ "also": ["Tynkale", "a drunkard", "Tandan Nybright", "Nybright sisters", "Wino", "Elven Wine", "Dull Pearl Necklace"],
+ "kind": "quest",
+ "classes": ["Warrior", "Cleric", "Paladin", "Ranger", "Shadow Knight", "Druid", "Monk", "Bard", "Rogue", "Shaman"],
+ "level": "12+",
+ "era": "Classic",
+ "start": ["Tynkale", "felwithea"],
+ "rewards": ["Targ Shield", "Bearskin Gloves", "Leather Belt", "Leather Leggings", "Leather Shoulderpads"],
+ "source": "https://wiki.project1999.com/Bandit_Sisters",
+ "checked": "2026-12-29",
+ "about": "Four sisters rob travelers near Castle Mistmoore. Their father was once a paladin of Felwithe, and now drinks on the platforms of Kelethin. He wants it to end.",
+ "parts": [
+  { "title": "The father", "steps": [
+   {"do": "Talk to Tynkale", "at": [["Tynkale", "felwithea", [11, -328]]], "say": ["Hail, Tynkale", "I can be of service to the Clerics of Tunare", "I am new to Felwithe"], "optional": true, "note": "In the guild of the paladins."},
+   {"do": "Talk to a drunkard", "at": [["a drunkard", "gfaydark", [431, 390]]], "say": ["Hail, Tandan Nybright", "What shocking experience", "I will hunt the Nybright Sisters"], "optional": true, "note": "He walks between three platforms. An Elven Wine from a barkeep makes him talk too, if you do not know his name."}
+  ] },
+  { "title": "The sisters", "steps": [
+   {"do": "Kill [Jayla], [Kayla|1], [Shayla|2] and [Tayla|3] Nybright", "at": [["Jayla Nybright", "lfaydark", [-781, 2704]], ["Kayla Nybright", "lfaydark", [-724, 2649]], ["Shayla Nybright", "lfaydark", [-808, 2658]], ["Tayla Nybright", "lfaydark", [-813, 2714]]], "get": ["Dull Pearl Necklace"], "note": "Level 12, all in one camp near the way in to Mistmoore. Each can have a necklace of her own, but not always, and you need all four."},
+   {"do": "Give the four necklaces to a drunkard", "at": [["a drunkard", "gfaydark", [431, 390]]], "give": ["Dull Pearl Necklace"], "get": ["Targ Shield", "Bearskin Gloves", "Leather Belt", "Leather Leggings", "Leather Shoulderpads"], "note": "One old piece of armor, these or a small leather one. You also get experience."}
+  ] }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "orc-runner-felwithe",
+ "name": "Orc Runner (Felwithe)",
+ "also": ["General Jyleel", "Runner Pouch", "A Sealed Letter", "orc runner"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "8+",
+ "era": "Classic",
+ "start": ["General Jyleel", "felwithea"],
+ "rewards": ["Bandages", "A ration or water flask"],
+ "source": "https://wiki.project1999.com/Orc_Runner_(Felwithe)",
+ "checked": "2026-12-29",
+ "about": "The orcs of Crushbone send messages over the sea, and Felwithe wants to know why. Catch the runner on the road through Butcherblock. For paladins it leads on to the Falchion.",
+ "parts": [
+  { "title": "The runner", "steps": [
+   {"do": "Talk to General Jyleel", "at": [["General Jyleel", "felwithea", [17, -198]]], "say": ["Hail, General Jyleel", "I follow Tunare", "I will assist the defenders", "What Crushbone runners"], "optional": true, "note": "Down in the guild of the paladins. The general must like you at least a little (amiable)."},
+   {"do": "Kill the orc runner", "at": [["orc runner", "butcher", [-1121, -2843]]], "get": ["Runner Pouch", "A Sealed Letter"], "note": "Level 7. Starts near the border to Greater Faydark about every 23 minutes and runs west on the road until the dwarf guards stop it. Pouch and letter do not always come together."},
+   {"do": "Give the pouch to General Jyleel", "at": [["General Jyleel", "felwithea", [17, -198]]], "give": ["Runner Pouch"], "get": ["Bandages", "A ration or water flask"], "note": "One small thing, and about 2 gold. You also get experience and a better name in Felwithe."},
+   {"do": "Give the letter to General Jyleel", "at": [["General Jyleel", "felwithea", [17, -198]]], "give": ["A Sealed Letter"], "get": ["Coin"], "note": "About 2 gold. Now the general speaks of the Falchion."}
+  ] }
+ ]
+}

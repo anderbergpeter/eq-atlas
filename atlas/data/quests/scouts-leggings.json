@@ -1,0 +1,22 @@
+{
+ "id": "scouts-leggings",
+ "name": "Scouts Leggings",
+ "also": ["Tylfon", "Faldor Hendrys", "Elmion Hendrys", "Silvermesh Leggings", "Gem of Tunare"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Tylfon", "gfaydark"],
+ "rewards": ["Silvermesh Leggings"],
+ "source": "https://wiki.project1999.com/Scouts_Leggings",
+ "checked": "2026-12-29",
+ "about": "A former scout has stolen the green gem that lightning once split out of a great tree. Faldor Hendrys has fled to Qeynos with it. The last of three quests for the rogues of Kelethin.",
+ "parts": [
+  { "title": "The gem", "steps": [
+   {"do": "Talk to Tylfon", "at": [["Tylfon", "gfaydark", [-508, -219]]], "say": ["Hail, Tylfon", "What are scout silvermesh leggings?", "I am willing to earn the leggings."], "optional": true, "note": "In the guild of the rogues."},
+   {"do": "Talk to Elmion Hendrys", "at": [["Elmion Hendrys", "cauldron", [445, 90]]], "say": ["Hail, Elmion Hendrys", "Where is Faldor Hendrys?"], "optional": true, "note": "Faldor's brother."},
+   {"do": "Kill Faldor Hendrys", "at": [["Faldor Hendrys", "qeynos2", [-85, -134]]], "get": ["Emerald Shard"], "note": "Level 18. Comes to the Crow's pub every two hours, walks out to Qeynos Hills and is gone after some 3 minutes. Rogues can also pick the gem from his pocket."},
+   {"do": "Give the shard to Tylfon", "at": [["Tylfon", "gfaydark", [-508, -219]]], "give": ["Emerald Shard"], "get": ["Silvermesh Leggings"]}
+  ] }
+ ]
+}

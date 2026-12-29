@@ -1,0 +1,21 @@
+{
+ "id": "tunare-scouts-dagger",
+ "name": "Tunare Scouts Dagger",
+ "also": ["Tylfon", "Rusty Dagger", "Scouts of Tunare"],
+ "kind": "quest",
+ "classes": ["Rogue", "Warrior", "Bard", "Ranger", "Shadow Knight", "Enchanter", "Magician", "Necromancer", "Wizard"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Tylfon", "gfaydark"],
+ "rewards": ["Tarnished Dagger"],
+ "source": "https://wiki.project1999.com/Tunare_Scouts_Dagger",
+ "checked": "2026-12-29",
+ "about": "Tylfon of the rogues in Kelethin gives a first lesson in business: two rusty daggers and two gold pieces against one that is a little better.",
+ "parts": [
+  { "title": "The lesson", "steps": [
+   {"do": "Talk to Tylfon", "at": [["Tylfon", "gfaydark", [-508, -219]]], "say": ["Hail, Tylfon", "I dare"], "optional": true, "note": "In the guild of the rogues."},
+   {"do": "Kill decaying skeletons for two daggers", "at": [["a decaying skeleton", "gfaydark"], ["orc pawn", "gfaydark"]], "get": ["Rusty Dagger"], "note": "Orc pawns can have them too."},
+   {"do": "Give the two daggers to Tylfon", "at": [["Tylfon", "gfaydark", [-508, -219]]], "give": ["Rusty Dagger"], "get": ["Tarnished Dagger"], "note": "Put 2 gold in the same trade. You also get 5 silver."}
+  ] }
+ ]
+}

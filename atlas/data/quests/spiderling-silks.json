@@ -1,0 +1,21 @@
+{
+ "id": "spiderling-silks",
+ "name": "Spiderling Silks",
+ "also": ["Sylia Windlehands", "Songweavers", "Hand Drum", "lute strings"],
+ "kind": "quest",
+ "classes": ["Bard"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Sylia Windlehands", "gfaydark"],
+ "rewards": ["Hand Drum"],
+ "source": "https://wiki.project1999.com/Spiderling_Silks",
+ "checked": "2026-12-29",
+ "about": "The lutes of the Songweavers in Kelethin have worn strings. Four pieces of silk from the small spiders below give a young bard a first drum.",
+ "parts": [
+  { "title": "The silk", "steps": [
+   {"do": "Talk to Sylia Windlehands", "at": [["Sylia Windlehands", "gfaydark", [-253, 242]]], "say": ["Hail, Sylia Windlehands", "I will fetch spiderling silk"], "optional": true, "note": "In the guild of the bards. Sylia must like you at least a little (amiable)."},
+   {"do": "Kill widow hatchlings for four silk", "at": [["a widow hatchling", "gfaydark"]], "get": ["Spiderling Silk"]},
+   {"do": "Give the four silk to Sylia Windlehands", "at": [["Sylia Windlehands", "gfaydark", [-253, 242]]], "give": ["Spiderling Silk"], "get": ["Hand Drum"], "note": "Unstacked. You also get 1 gold. You also get experience and a better name in Kelethin."}
+  ] }
+ ]
+}

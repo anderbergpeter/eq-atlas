@@ -1,0 +1,21 @@
+{
+ "id": "orc-hatchets",
+ "name": "Orc Hatchets",
+ "also": ["Dill Fireshine", "Orc Hatchet", "Faydark's Champions"],
+ "kind": "quest",
+ "classes": ["Warrior", "Paladin", "Ranger", "Shadow Knight", "Druid", "Bard", "Rogue", "Shaman"],
+ "level": "2+",
+ "era": "Classic",
+ "start": ["Dill Fireshine", "gfaydark"],
+ "rewards": ["Tarnished Scimitar", "Tarnished Bastard Sword", "Rusty Two Handed Sword", "Rusty Short Sword", "Rusty Spear"],
+ "source": "https://wiki.project1999.com/Orc_Hatchets",
+ "checked": "2026-12-29",
+ "about": "The orcs of Crushbone chop at the great trees that carry Kelethin. The rangers pay for every two hatchets that are taken from them.",
+ "parts": [
+  { "title": "The hatchets", "steps": [
+   {"do": "Talk to Dill Fireshine", "at": [["Dill Fireshine", "gfaydark", [-433, 524]]], "say": ["Hail, Dill Fireshine", "What blue meanies", "Who are the orc saboteurs", "I will hunt the orc pawns"], "optional": true, "note": "In the guild of the rangers. Dill must like you at least a little (amiable)."},
+   {"do": "Kill orc pawns for two hatchets", "at": [["orc pawn", "gfaydark"], ["orc hatchetman", "gfaydark", [-1347, 1524]]], "get": ["Orc Hatchet"], "note": "Level 1 to 2, all over the forest. The hatchetmen are rare."},
+   {"do": "Give the two hatchets to Dill Fireshine", "at": [["Dill Fireshine", "gfaydark", [-433, 524]]], "give": ["Orc Hatchet"], "get": ["Tarnished Scimitar", "Tarnished Bastard Sword", "Rusty Two Handed Sword", "Rusty Short Sword", "Rusty Spear"], "note": "One of these weapons, and a few copper. You also get experience and a better name in Kelethin."}
+  ] }
+ ]
+}

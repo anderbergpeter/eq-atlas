@@ -1,0 +1,22 @@
+{
+ "id": "shark-meat",
+ "name": "Shark Meat",
+ "also": ["Gallin Woodwind", "Cast-Iron Rapier", "Emerald Warriors"],
+ "kind": "quest",
+ "classes": ["Warrior", "Ranger", "Shadow Knight", "Bard", "Rogue"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Gallin Woodwind", "gfaydark"],
+ "rewards": ["Cast-Iron Rapier"],
+ "source": "https://wiki.project1999.com/Shark_Meat_Quest",
+ "checked": "2026-12-29",
+ "about": "Kelethin needs meat, and Gallin Woodwind thinks that enough hunters are after the wolves. Yours is the ocean and its sharks, for a good first piercing blade.",
+ "parts": [
+  { "title": "The hunt", "steps": [
+   {"do": "Talk to Gallin Woodwind", "at": [["Gallin Woodwind", "gfaydark", [326, 274]]], "say": ["Hail, Gallin Woodwind", "I will hunt for meat"], "get": ["Pack for Shark"], "note": "Outside the guild of the warriors."},
+   {"do": "Kill sharks for four pieces of meat", "at": [["a reef shark", "oot", [153, -8183]], ["a reef shark", "oot", [241, -8397]], ["a shark", "oot"], ["a shark", "freporte", [-403, -1153]]], "get": ["Shark Meat"], "note": "The reef sharks are level 4."},
+   {"do": "Combine the meat in the pack in [Ocean of Tears]", "at": [["", "oot"]], "give": ["Pack for Shark", "Shark Meat"], "get": ["Pack of Meat"], "note": "All four at once."},
+   {"do": "Give the full pack to Gallin Woodwind", "at": [["Gallin Woodwind", "gfaydark", [326, 274]]], "give": ["Pack of Meat"], "get": ["Cast-Iron Rapier"], "note": "You also get 7 gold. You also get experience and a better name in Kelethin."}
+  ] }
+ ]
+}

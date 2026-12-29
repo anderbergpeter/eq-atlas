@@ -1,0 +1,21 @@
+{
+ "id": "black-wolf-skin",
+ "name": "Black Wolf Skin",
+ "also": ["Tarker Blazetoss", "Numbing Cold", "Keepers of the Art"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Tarker Blazetoss", "felwitheb"],
+ "rewards": ["Spell: Numbing Cold", "Copper Band", "Worn Great Staff", "Rusty Dagger", "Bandages"],
+ "source": "https://wiki.project1999.com/Black_Wolf_Skin_Quest",
+ "checked": "2026-12-29",
+ "about": "A wizard in Felwithe needs the skin of a black wolf for his magic. The wolves are everywhere in the forest outside.",
+ "parts": [
+  { "title": "The skin", "steps": [
+   {"do": "Talk to Tarker Blazetoss", "at": [["Tarker Blazetoss", "felwitheb", [507, -409]]], "say": ["Hail, Tarker Blazetoss", "I can perform a task"], "optional": true, "note": "In the guild of the wizards. Tarker must like you at least a little (amiable)."},
+   {"do": "Kill [black wolves]", "at": [["a black wolf", "gfaydark"]], "get": ["Black Wolf Skin"], "note": "Level 1, and faster than you."},
+   {"do": "Give the skin to Tarker Blazetoss", "at": [["Tarker Blazetoss", "felwitheb", [507, -409]]], "give": ["Black Wolf Skin"], "get": ["Spell: Numbing Cold", "Copper Band", "Worn Great Staff", "Rusty Dagger", "Bandages"], "note": "Only one at a time, more are lost. You get one of these. You also get experience and a better name in Felwithe."}
+  ] }
+ ]
+}

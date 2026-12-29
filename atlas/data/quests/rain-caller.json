@@ -1,0 +1,38 @@
+{
+ "id": "rain-caller",
+ "name": "Rain Caller",
+ "also": ["Kinool Goldsinger", "Princess Joleena", "Sanfyrd Featherhead", "Ping Fuzzlecutter", "Mane Attraction", "Trueshot Longbow", "toupee"],
+ "kind": "quest",
+ "classes": ["Ranger"],
+ "level": "35+",
+ "era": "Classic",
+ "start": ["Kinool Goldsinger", "felwitheb"],
+ "rewards": ["Rain Caller", "Mane Attraction"],
+ "source": "https://wiki.project1999.com/Rain_Caller_Quest",
+ "checked": "2026-12-29",
+ "about": "An enchanter in Felwithe can put a spell on a Trueshot Longbow, but only with gold dust from the fairies. Their princess gives none, because a bald gnome stole one of her wings. So it begins with a toupee.",
+ "parts": [
+  { "title": "What is missing", "steps": [
+   {"do": "Get the bow from Maesyn Trueshot", "at": [["Maesyn Trueshot", "gfaydark", [-461, 523]]], "get": ["Trueshot Longbow"], "note": "Do the quest Trueshot Longbow, or buy the bow from another player."},
+   {"do": "Talk to Kinool Goldsinger", "at": [["Kinool Goldsinger", "felwitheb", [556, -839]]], "say": ["Where can I get an Enchanted Bow?", "What is the Rain Caller?", "What deal with the fairie folk?"], "optional": true, "note": "In the guild of the enchanters."},
+   {"do": "Talk to Princess Joleena", "at": [["Princess Joleena", "lfaydark", [1094, 3618]]], "say": ["Hail, Princess Joleena", "I want fairie gold dust.", "Who snatched your wing?"], "optional": true, "note": "The princess appears at 8 in the morning or 8 in the evening. Otherwise a guard stands there."}
+  ] },
+  { "title": "The hair tonic", "steps": [
+   {"do": "Talk to Sanfyrd Featherhead", "at": [["Sanfyrd Featherhead", "akanon", [2020, -231]]], "say": ["Hail, Sanfyrd Featherhead", "Do you know where Princess Joleena's wing is?", "I am your friend.", "I will fetch the hair tonic."], "get": ["Crate for Tonics"]},
+   {"do": "Buy ten tonics from Ping Fuzzlecutter", "at": [["Ping Fuzzlecutter", "freportw", [-269, 535]]], "get": ["Fuzzlecutter Formula 5000"], "note": "Outside the west gate."},
+   {"do": "Combine the ten in the crate in [West Freeport]", "at": [["", "freportw"]], "give": ["Crate for Tonics", "Fuzzlecutter Formula 5000"], "get": ["Crate of Tonic"]},
+   {"do": "Give small lanterns to Jyle Windshot", "at": [["Jyle Windshot", "freportw", [-160, -532]]], "give": ["Small Lantern"], "get": ["A Wooden Heart"], "note": "Upstairs in the Hogcallers' Inn. One lantern at a time until the heart comes, about one time in ten. Many merchants sell lanterns. Treants in South Karana can have the heart too, but rangers should not kill treants."},
+   {"do": "Give the crate to Sanfyrd Featherhead", "at": [["Sanfyrd Featherhead", "akanon", [2020, -231]]], "give": ["Crate of Tonic"], "get": ["Tattered Toupee"]}
+  ] },
+  { "title": "The toupee", "steps": [
+   {"do": "Kill hulking gorillas for two clumps of hair", "at": [["a hulking gorilla", "cazicthule", [671, -280]]], "get": ["Clump of Gorilla Hair"], "note": "Level 24 to 28. Two stand here, between the maze and the pyramid."},
+   {"do": "Kill the golden haired mermaid", "at": [["a golden haired mermaid", "kedge", [-178, -32]]], "get": ["Lock of Hair"], "note": "Level 40, under water. Often another mermaid or a piranha is there instead."},
+   {"do": "Give the toupee and the hair to Ping Fuzzlecutter", "at": [["Ping Fuzzlecutter", "freportw", [-269, 535]]], "say": ["Can you repair the toupee?", "I want you to make the Mane Attraction."], "give": ["Tattered Toupee", "Clump of Gorilla Hair", "Lock of Hair"], "get": ["Mane Attraction"], "note": "All in the same trade, with two clumps from the gorillas."},
+   {"do": "Give the new toupee to Sanfyrd Featherhead", "at": [["Sanfyrd Featherhead", "akanon", [2020, -231]]], "give": ["Mane Attraction"], "get": ["A Glimmering Fairie Wing"], "note": "You can keep it and wear it, but then there is no bow."}
+  ] },
+  { "title": "The bow", "steps": [
+   {"do": "Give the wing to Princess Joleena", "at": [["Princess Joleena", "lfaydark", [1094, 3618]]], "give": ["A Glimmering Fairie Wing"], "get": ["Pouch of Gold Dust"]},
+   {"do": "Give the dust, the heart and the bow to Kinool Goldsinger", "at": [["Kinool Goldsinger", "felwitheb", [556, -839]]], "give": ["Pouch of Gold Dust", "A Wooden Heart", "Trueshot Longbow"], "get": ["Rain Caller"], "note": "Put 3000 gold pieces in the same trade. It must be gold, not platinum."}
+  ] }
+ ]
+}
