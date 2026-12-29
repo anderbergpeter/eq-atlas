@@ -13,8 +13,8 @@
  "about": "Chesgard Sydwen of the Temple of Thunder pays well for the sashes of the bandits on the plains. It can be done over and over, and the weapons can be sold.",
  "parts": [
   { "title": "The sashes", "steps": [
-   {"do": "Kill bandits, brigands, highwaymen and raiders for their sashes.", "at": [["a bandit", "qey2hh1"], ["a brigand", "qey2hh1", [167, -6696]], ["a highwayman", "eastkarana", [-2335, -3737]]], "get": ["Bandit Sash"]},
-   {"do": "Give the sashes to Chesgard Sydwen. Each one is paid by itself.", "at": [["Chesgard Sydwen", "qeynos", [-282, -495]]], "give": ["Bandit Sash"], "get": ["A bronze weapon"], "note": "Usually a weapon at random and 4 to 15 gold. Every sash makes the Bloodsabers in the sewers of Qeynos hate you more."}
+   {"do": "Kill bandits, brigands, highwaymen and raiders", "note": "For their sashes.", "at": [["a bandit", "qey2hh1"], ["a brigand", "qey2hh1", [167, -6696]], ["a highwayman", "eastkarana", [-2335, -3737]]], "get": ["Bandit Sash"]},
+   {"do": "Give the sashes to Chesgard Sydwen", "at": [["Chesgard Sydwen", "qeynos", [-282, -495]]], "give": ["Bandit Sash"], "get": ["A bronze weapon"], "note": "Each one is paid by itself. Usually a weapon at random and 4 to 15 gold. Every sash makes the Bloodsabers in the sewers of Qeynos hate you more."}
   ] }
  ]
 }

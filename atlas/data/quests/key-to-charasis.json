@@ -13,10 +13,10 @@
  "about": "The froglok Dugroz once ran away from a necromancer with a key in his pocket. For two things he needs for his own magic he gives it away. It opens Charasis, also called the Howling Stones.",
  "parts": [
   { "title": "The key", "steps": [
-   {"do": "Ask Dugroz about the keys. Can be skipped. He sits in a tunnel to the right in the great cave towards Trakanon's Teeth, a little above the ground: take the left fork.", "at": [["Dugroz", "swampofnohope", [411, -4023]]], "say": ["Hail, Dugroz", "What work for them?", "How did you escape?", "What keys?", "What small favor?"], "optional": true, "note": "The way into the tunnel is at 1193, -3696."},
-   {"do": "Kill the vampire Xalgoz, level 40, at the bottom of Kaesora. He does not always have a fang.", "at": [["Xalgoz", "kaesora", [-112, 560]]], "get": ["Xalgozian Fang"], "note": "He or another comes every 30 minutes."},
-   {"do": "Kill the Chancellor of Di`Zok, a level 40 sarnak shaman at the back of the sarnak fort.", "at": [["Chancellor of Di`Zok", "lakeofillomen", [-2514, 5015]]], "get": ["Jade Chokidai Prod"], "note": "He is back after two hours and does not always have it."},
-   {"do": "Give both to Dugroz, and not to his pet, which sits close to him.", "at": [["Dugroz", "swampofnohope", [411, -4023]]], "give": ["Xalgozian Fang", "Jade Chokidai Prod"], "get": ["Key to Charasis"]}
+   {"do": "Talk to Dugroz", "at": [["Dugroz", "swampofnohope", [411, -4023]]], "say": ["Hail, Dugroz", "What work for them?", "How did you escape?", "What keys?", "What small favor?"], "optional": true, "note": "Ask about the keys. Can be skipped. He sits in a tunnel to the right in the great cave towards Trakanon's Teeth, a little above the ground: take the left fork. The way into the tunnel is at 1193, -3696."},
+   {"do": "Kill Xalgoz", "at": [["Xalgoz", "kaesora", [-112, 560]]], "get": ["Xalgozian Fang"], "note": "A vampire, level 40, at the bottom of Kaesora. He does not always have a fang. He or another comes every 30 minutes."},
+   {"do": "Kill the Chancellor of Di`Zok", "at": [["Chancellor of Di`Zok", "lakeofillomen", [-2514, 5015]]], "get": ["Jade Chokidai Prod"], "note": "A level 40 sarnak shaman at the back of the sarnak fort. He is back after two hours and does not always have it."},
+   {"do": "Give both to Dugroz", "note": "Not to his pet, which sits close to him.", "at": [["Dugroz", "swampofnohope", [411, -4023]]], "give": ["Xalgozian Fang", "Jade Chokidai Prod"], "get": ["Key to Charasis"]}
   ] }
  ]
 }

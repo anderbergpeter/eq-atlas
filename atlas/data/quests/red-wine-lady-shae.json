@@ -13,8 +13,8 @@
  "about": "Lady Shae sits in the Hogcaller's Inn and is tired of snobs. Buy her some wine and she tells you about Antonius Bayle of Qeynos.",
  "parts": [
   { "title": "The wine", "steps": [
-   {"do": "Buy four Red Wine from Swin Blackeye, the keeper of the inn.", "at": [["Swin Blackeye", "freportw", [-158, -527]]], "get": ["Red Wine"]},
-   {"do": "Give all four to Lady Shae upstairs.", "at": [["Lady Shae", "freportw", [-143, -451]]], "say": ["Hail, Lady Shae", "I have no house."], "give": ["Red Wine"], "get": ["Experience and a better name"]}
+   {"do": "Buy four Red Wine from Swin Blackeye", "note": "The keeper of the inn.", "at": [["Swin Blackeye", "freportw", [-158, -527]]], "get": ["Red Wine"]},
+   {"do": "Give all four to Lady Shae upstairs", "at": [["Lady Shae", "freportw", [-143, -451]]], "say": ["Hail, Lady Shae", "I have no house."], "give": ["Red Wine"], "get": ["Experience and a better name"]}
   ] }
  ]
 }

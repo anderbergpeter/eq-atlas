@@ -13,13 +13,13 @@
  "about": "The fisherman Faren has lost his tackle box in the harbor. What he gives for it starts a mean little errand between two families of Qeynos, and ends in the sewers.",
  "parts": [
   { "title": "Faren's tackle box", "steps": [
-   {"do": "Ask Faren on the docks about his bait.", "at": [["Faren", "qeynos", [-173, 120]]], "say": ["Hail, Faren", "What bait?", "What happened to your tacklebox?"], "optional": true},
-   {"do": "Dive into the water just to the right of the dock and pick up the tackle box. It looks like a small bag.", "at": [["", "qeynos"]], "get": ["Wooden Fishing Tackle"], "unsure": "The wiki gives no loc for the box."},
-   {"do": "Give the box to Faren.", "at": [["Faren", "qeynos", [-173, 120]]], "give": ["Wooden Fishing Tackle"], "get": ["Hurrieta's Tunic"]}
+   {"do": "Talk to Faren", "note": "On the docks. Ask about his bait.", "at": [["Faren", "qeynos", [-173, 120]]], "say": ["Hail, Faren", "What bait?", "What happened to your tacklebox?"], "optional": true},
+   {"do": "Pick up the tackle box", "note": "Dive into the water just to the right of the dock. It looks like a small bag.", "at": [["", "qeynos"]], "get": ["Wooden Fishing Tackle"], "unsure": "The wiki gives no loc for the box."},
+   {"do": "Give the box to Faren", "at": [["Faren", "qeynos", [-173, 120]]], "give": ["Wooden Fishing Tackle"], "get": ["Hurrieta's Tunic"]}
   ] },
   { "title": "The tunic", "steps": [
-   {"do": "Give the tunic to Ton Firepride, who cannot stand the Ironforge family.", "at": [["Ton Firepride", "qeynos", [173, -327]]], "give": ["Hurrieta's Tunic"], "get": ["Hurrieta's Bloody Dress"]},
-   {"do": "Give the dress to Garuc Anehm in the sewers. The Bloodsabers live down there and attack those they dislike.", "at": [["Garuc Anehm", "qcat", [357, -655]]], "give": ["Hurrieta's Bloody Dress"], "get": ["Rat Shaped Ring"], "note": "You get the ring or a piece of patchwork armor, with experience and coin."}
+   {"do": "Give the tunic to Ton Firepride", "at": [["Ton Firepride", "qeynos", [173, -327]]], "give": ["Hurrieta's Tunic"], "get": ["Hurrieta's Bloody Dress"]},
+   {"do": "Give the dress to Garuc Anehm in the sewers", "at": [["Garuc Anehm", "qcat", [357, -655]]], "give": ["Hurrieta's Bloody Dress"], "get": ["Rat Shaped Ring"], "note": "The Bloodsabers live down there and attack those they dislike. You get the ring or a piece of patchwork armor, with experience and coin."}
   ] }
  ]
 }

@@ -13,9 +13,9 @@
  "about": "The Hall of Truth is at war with the Freeport Militia. Jemoz Lerkarson rewards clerics for the helms of its guards.",
  "parts": [
   { "title": "The helms", "steps": [
-   {"do": "Hear what is wanted. Can be skipped.", "at": [["Jemoz Lerkarson", "freportn", [60, 350]]], "say": ["Hail, Jemoz Lerkarson", "I am devoted to truth.", "I will crush the Freeport Militia."], "optional": true},
-   {"do": "Kill guards of the militia for a damaged helm. Every kill makes the militia hate you more.", "at": [["a militia guard", "freportw"], ["Guard Chirven", "freporte"], ["Guard Drazden", "freporte"]], "get": ["Damaged Militia Helm"]},
-   {"do": "Give the helm to Jemoz Lerkarson.", "at": [["Jemoz Lerkarson", "freportn", [60, 350]]], "give": ["Damaged Militia Helm"], "get": ["A cleric spell and a small healing"], "note": "The spell is one at random. The experience is very small."}
+   {"do": "Talk to Jemoz Lerkarson", "at": [["Jemoz Lerkarson", "freportn", [60, 350]]], "say": ["Hail, Jemoz Lerkarson", "I am devoted to truth.", "I will crush the Freeport Militia."], "optional": true},
+   {"do": "Kill a militia guard, Guard Chirven or Guard Drazden", "note": "For a damaged helm. Every kill makes the militia hate you more.", "at": [["a militia guard", "freportw"], ["Guard Chirven", "freporte"], ["Guard Drazden", "freporte"]], "get": ["Damaged Militia Helm"]},
+   {"do": "Give the helm to Jemoz Lerkarson", "at": [["Jemoz Lerkarson", "freportn", [60, 350]]], "give": ["Damaged Militia Helm"], "get": ["A cleric spell and a small healing"], "note": "The spell is one at random. The experience is very small."}
   ] }
  ]
 }

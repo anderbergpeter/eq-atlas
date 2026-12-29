@@ -13,9 +13,9 @@
  "about": "Piranhas eat the holy minnows around the Hall of Truth. Celsar Vestagon wants them gone. For good characters on their first levels.",
  "parts": [
   { "title": "The fish", "steps": [
-   {"do": "Offer to help and take the sack.", "at": [["Celsar Vestagon", "freportn", [75, 348]]], "say": ["Hail, Celsar Vestagon", "I will eradicate the piranha!"], "get": ["Empty Fish Sack"]},
-   {"do": "Kill piranhas, level 2, in the water around the Hall of Truth for four fresh ones.", "at": [["a piranha", "freportn", [230, -25]], ["a piranha", "qrg"]], "get": ["Fresh Piranha"], "note": "The kills in North Freeport change what others think of you. Those in Surefall Glade do not."},
-   {"do": "Put the four in the sack, combine, and give it to Celsar Vestagon.", "at": [["Celsar Vestagon", "freportn", [75, 348]]], "give": ["Empty Fish Sack", "Fresh Piranha"], "get": ["Copper, and now and then a cleric spell or a potion"]}
+   {"do": "Run to Celsar Vestagon", "note": "Offer to help and take the sack.", "at": [["Celsar Vestagon", "freportn", [75, 348]]], "say": ["Hail, Celsar Vestagon", "I will eradicate the piranha!"], "get": ["Empty Fish Sack"]},
+   {"do": "Kill piranhas", "at": [["a piranha", "freportn", [230, -25]], ["a piranha", "qrg"]], "get": ["Fresh Piranha"], "note": "Level 2, in the water around the Hall of Truth, for four fresh ones. The kills in North Freeport change what others think of you. Those in Surefall Glade do not."},
+   {"do": "Give the full sack to Celsar Vestagon", "note": "Put the four in it and combine first.", "at": [["Celsar Vestagon", "freportn", [75, 348]]], "give": ["Empty Fish Sack", "Fresh Piranha"], "get": ["Copper, and now and then a cleric spell or a potion"]}
   ] }
  ]
 }

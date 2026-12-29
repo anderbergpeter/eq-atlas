@@ -13,9 +13,9 @@
  "about": "Lysbith McNaff of the warriors' guild in Halas pays for gnoll fangs, three at a time. A good way through the first levels in the north, and it can be done over and over.",
  "parts": [
   { "title": "The fangs", "steps": [
-   {"do": "Hear what she wants. Can be skipped.", "at": [["Lysbith McNaff", "halas", [567, -411]]], "say": ["Hail, Lysbith McNaff", "I serve Halas", "What gnoll bounty?"], "optional": true, "note": "Those whom the warriors of Halas dislike must take care: they attack."},
-   {"do": "Kill gnolls for three fangs. Any gnoll in these two zones can have one.", "at": [["a gnoll", "blackburrow"], ["", "everfrost"]], "get": ["Gnoll Fang"]},
-   {"do": "Give the three fangs to Lysbith McNaff, unstacked.", "at": [["Lysbith McNaff", "halas", [567, -411]]], "give": ["Gnoll Fang"], "get": ["A ration, water flask or torch"], "note": "You also get 2 to 5 gold, experience, and a better name in Halas and with the Steel Warriors."}
+   {"do": "Talk to Lysbith McNaff", "at": [["Lysbith McNaff", "halas", [567, -411]]], "say": ["Hail, Lysbith McNaff", "I serve Halas", "What gnoll bounty?"], "optional": true, "note": "Those whom the warriors of Halas dislike must take care: they attack."},
+   {"do": "Kill gnolls for three fangs", "note": "Any gnoll in these two zones can have one.", "at": [["a gnoll", "blackburrow"], ["", "everfrost"]], "get": ["Gnoll Fang"]},
+   {"do": "Give the three fangs to Lysbith McNaff", "at": [["Lysbith McNaff", "halas", [567, -411]]], "give": ["Gnoll Fang"], "get": ["A ration, water flask or torch"], "note": "Unstacked. You also get 2 to 5 gold, experience, and a better name in Halas and with the Steel Warriors."}
   ] }
  ]
 }

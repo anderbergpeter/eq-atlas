@@ -13,8 +13,8 @@
  "about": "Lashun Novashine of the Temple of Life takes the bones of the undead. It pays in a good name with the Priests of Life, which paladins need for SoulFire.",
  "parts": [
   { "title": "The bones", "steps": [
-   {"do": "Kill skeletons for two bone chips.", "at": [["a decaying skeleton", "qeytoqrg"]], "get": ["Bone Chips"]},
-   {"do": "Give Lashun Novashine exactly two bone chips, unstacked. More than two are wasted.", "at": [["Lashun Novashine", "qeynos2", [243, 313]]], "say": ["Hail, Lashun Novashine"], "give": ["Bone Chips"], "get": ["A small healing"], "note": "He stands by the big pool at the temple, or in front of the monks, about 20 minutes at each place, and goes for a walk outside the gate between them. 2 gold instead of bones works too."}
+   {"do": "Kill [skeletons] for two bone chips", "at": [["a decaying skeleton", "qeytoqrg"]], "get": ["Bone Chips"]},
+   {"do": "Give two bone chips to Lashun Novashine", "at": [["Lashun Novashine", "qeynos2", [243, 313]]], "say": ["Hail, Lashun Novashine"], "give": ["Bone Chips"], "get": ["A small healing"], "note": "Exactly two, unstacked. More than two are wasted. He stands by the big pool at the temple, or in front of the monks, about 20 minutes at each place, and goes for a walk outside the gate between them. 2 gold instead of bones works too."}
   ] }
  ]
 }

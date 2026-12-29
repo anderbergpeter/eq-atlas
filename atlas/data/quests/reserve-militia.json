@@ -13,8 +13,8 @@
  "about": "Join the reserve of the Freeport Militia and wear its tunic. The militia serves Sir Lucan, so the Knights of Truth in the north of the city will not cheer.",
  "parts": [
   { "title": "The tunic", "steps": [
-   {"do": "Get a Militia Armory Token from Guard Valon. That is the quest Cutthroat Rings.", "at": [["Guard Valon", "commons", [-13, 69]]], "get": ["Militia Armory Token"]},
-   {"do": "Give the token to Armorer Dellin, upstairs in the militia house.", "at": [["Armorer Dellin", "freportw", [-87, -135]]], "say": ["Hail, Armorer Dellin"], "give": ["Militia Armory Token"], "get": ["Reserve Militia Tunic"]}
+   {"do": "Get a Militia Armory Token from Guard Valon", "note": "That is the quest Cutthroat Rings.", "at": [["Guard Valon", "commons", [-13, 69]]], "get": ["Militia Armory Token"]},
+   {"do": "Give the token to Armorer Dellin", "note": "Upstairs in the militia house.", "at": [["Armorer Dellin", "freportw", [-87, -135]]], "say": ["Hail, Armorer Dellin"], "give": ["Militia Armory Token"], "get": ["Reserve Militia Tunic"]}
   ] }
  ],
  "unsure": "The wiki names it a quest for melee classes without saying which."

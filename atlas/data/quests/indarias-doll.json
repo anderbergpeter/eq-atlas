@@ -13,8 +13,8 @@
  "about": "Indaria, behind the bank of Qeynos, is looking for her daughter. A doll from the belly of a shark tells what became of the girl.",
  "parts": [
   { "title": "The doll", "steps": [
-   {"do": "Kill sharks until one has a doll.", "at": [["a shark", "qcat"], ["a shark", "qeynos"], ["a shark", "erudnext"], ["a shark", "freporte"]], "get": ["A Doll"], "note": "The ones in the sewers of Qeynos are level 13 to 17. Bring water breathing."},
-   {"do": "Give the doll to Indaria in the Office of the People.", "at": [["Indaria", "qeynos", [312, -488]]], "say": ["Hail, Indaria"], "give": ["A Doll"], "get": ["Velvet Choker"]}
+   {"do": "Kill sharks", "at": [["a shark", "qcat"], ["a shark", "qeynos"], ["a shark", "erudnext"], ["a shark", "freporte"]], "get": ["A Doll"], "note": "Until one has a doll. The ones in the sewers of Qeynos are level 13 to 17. Bring water breathing."},
+   {"do": "Give the doll to Indaria", "note": "In the Office of the People.", "at": [["Indaria", "qeynos", [312, -488]]], "say": ["Hail, Indaria"], "give": ["A Doll"], "get": ["Velvet Choker"]}
   ] }
  ]
 }

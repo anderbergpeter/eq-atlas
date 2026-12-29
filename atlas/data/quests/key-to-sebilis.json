@@ -13,9 +13,9 @@
  "about": "Two frogloks in the jungle of Trakanon's Teeth each carry a medallion. The ghost of Emperor Ganak trades them for the idol that lets you into Old Sebilis. You must be level 5 to enter.",
  "parts": [
   { "title": "The idol", "steps": [
-   {"do": "Kill the froglok forager, level 45. It walks in the jungle, and somebody who can track is a great help.", "at": [["froglok forager", "trakanon"]], "get": ["Medallion of the Kunzar"], "note": "The forager and the hunter take turns, so stay near when you have had one of them."},
-   {"do": "Kill the froglok hunter, level 45.", "at": [["froglok hunter", "trakanon"]], "get": ["Medallion of the Nathsar"], "note": "It always has the medallion."},
-   {"do": "Give both medallions to Emperor Ganak. He floats above a red throne, in a hall at the end of a passage into the rock, not far south of the way from the Swamp of No Hope.", "at": [["Emperor Ganak", "trakanon", [-3333, 2648]]], "give": ["Medallion of the Kunzar", "Medallion of the Nathsar"], "get": ["Trakanon Idol"]}
+   {"do": "Kill the froglok forager", "at": [["froglok forager", "trakanon"]], "get": ["Medallion of the Kunzar"], "note": "Level 45. It walks in the jungle, and somebody who can track is a great help. The forager and the hunter take turns, so stay near when you have had one of them."},
+   {"do": "Kill the froglok hunter", "at": [["froglok hunter", "trakanon"]], "get": ["Medallion of the Nathsar"], "note": "Level 45. It always has the medallion."},
+   {"do": "Give both medallions to Emperor Ganak", "note": "He floats above a red throne, in a hall at the end of a passage into the rock, not far south of the way from the Swamp of No Hope.", "at": [["Emperor Ganak", "trakanon", [-3333, 2648]]], "give": ["Medallion of the Kunzar", "Medallion of the Nathsar"], "get": ["Trakanon Idol"]}
   ] }
  ],
  "unsure": "The wiki gives many places for the forager and none for the hunter, so the steps only lead to the zone."

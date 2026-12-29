@@ -13,9 +13,9 @@
  "about": "Canloe Nusback of the warriors' guild in Kaladim pays for the belts of Crushbone orcs. One of the best known ways to the first levels on Faydwer: it can be done over and over, and gives experience every time.",
  "parts": [
   { "title": "The belts", "steps": [
-   {"do": "Hear what he wants. Can be skipped.", "at": [["Canloe Nusback", "kaladima", [-16, 536]]], "say": ["Hail, Canloe Nusback", "I am ready to serve Kaladim", "What Crushbone orcs"], "optional": true},
-   {"do": "Kill orc centurions for their belts.", "at": [["orc centurion", "crushbone"], ["orc centurion", "gfaydark"], ["orc centurion", "lfaydark"], ["orc centurion", "butcher"]], "get": ["Crushbone Belt"], "note": "Players sell the belts too."},
-   {"do": "Give the belts to Canloe Nusback in the warriors' guild.", "at": [["Canloe Nusback", "kaladima", [-16, 536]]], "give": ["Crushbone Belt"], "get": ["A piece of small patchwork or tattered armor"], "note": "He takes one at a time and gives some coins, experience and one of twelve pieces at random. Wait if somebody else is handing in just then: belts can be lost. It helps with the dwarves of Kaladim and hurts with the Craknek Warriors of Oggok."}
+   {"do": "Talk to Canloe Nusback", "at": [["Canloe Nusback", "kaladima", [-16, 536]]], "say": ["Hail, Canloe Nusback", "I am ready to serve Kaladim", "What Crushbone orcs"], "optional": true},
+   {"do": "Kill orc centurions", "at": [["orc centurion", "crushbone"], ["orc centurion", "gfaydark"], ["orc centurion", "lfaydark"], ["orc centurion", "butcher"]], "get": ["Crushbone Belt"], "note": "For their belts. Players sell the belts too."},
+   {"do": "Give the belts to Canloe Nusback", "at": [["Canloe Nusback", "kaladima", [-16, 536]]], "give": ["Crushbone Belt"], "get": ["A piece of small patchwork or tattered armor"], "note": "In the warriors' guild. He takes one at a time and gives some coins, experience and one of twelve pieces at random. Wait if somebody else is handing in just then: belts can be lost. It helps with the dwarves of Kaladim and hurts with the Craknek Warriors of Oggok."}
   ] }
  ],
  "unsure": "The wiki names nine classes that the armor is for, but its notes tell of enchanters and magicians who got the experience as well."

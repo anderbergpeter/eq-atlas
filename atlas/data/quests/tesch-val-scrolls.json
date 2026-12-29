@@ -13,9 +13,9 @@
  "about": "Edvard Tommels collects the writings of the gnolls of Splitpaw and wants to make books of them. There are four volumes, written on skins. Known for good experience between level 20 and 40.",
  "parts": [
   { "title": "The scrolls", "steps": [
-   {"do": "Hear what is wanted. Can be skipped.", "at": [["Edvard Tommels", "qeynos", [375, -499]]], "say": ["Hail, Edvard Tommels", "Tesch Val scrolls?"], "optional": true},
-   {"do": "Kill the gnolls in Splitpaw Lair, or outside its entrance, for the skins. You can carry one of each volume.", "at": [["a Rosch Val gnoll", "paw", [457, -88]], ["Tesch Val Deval`Nmak", "paw", [1445, 90]], ["a Tesch Val gnoll", "paw"], ["a Tesch Val gnoll", "southkarana"]], "get": ["Tanned Split Paw Skin"], "note": "Identify them to see which volume it is. The gnolls inside are level 34 to 39."},
-   {"do": "Give the skins to Edvard Tommels in the yellow house beside the bank, one at a time.", "at": [["Edvard Tommels", "qeynos", [375, -499]]], "give": ["Tanned Split Paw Skin"], "get": ["Karana's Tear"]}
+   {"do": "Talk to Edvard Tommels", "at": [["Edvard Tommels", "qeynos", [375, -499]]], "say": ["Hail, Edvard Tommels", "Tesch Val scrolls?"], "optional": true},
+   {"do": "Kill a Rosch Val gnoll, Tesch Val Deval`Nmak or a Tesch Val gnoll", "at": [["a Rosch Val gnoll", "paw", [457, -88]], ["Tesch Val Deval`Nmak", "paw", [1445, 90]], ["a Tesch Val gnoll", "paw"], ["a Tesch Val gnoll", "southkarana"]], "get": ["Tanned Split Paw Skin"], "note": "In Splitpaw Lair or outside its entrance, for the skins. You can carry one of each volume. Identify them to see which volume it is. The gnolls inside are level 34 to 39."},
+   {"do": "Give the skins to Edvard Tommels", "note": "One at a time. In the yellow house beside the bank.", "at": [["Edvard Tommels", "qeynos", [375, -499]]], "give": ["Tanned Split Paw Skin"], "get": ["Karana's Tear"]}
   ] }
  ],
  "unsure": "The page of the quest names Karana's Tear as the reward but does not say which volume gives it, or how often. The experience has been changed more than once."

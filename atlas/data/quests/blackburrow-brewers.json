@@ -13,9 +13,9 @@
  "about": "The gnolls brew their stout at the bottom of Blackburrow. Larsk Juton gives a cloak for three casks of it. The brewers are rare, so this takes patience.",
  "parts": [
   { "title": "The casks", "steps": [
-   {"do": "Hear about it from Larsk Juton. He speaks of the brewers now and then when he gets Gnasher's head.", "at": [["Larsk Juton", "qrg", [244, -18]]], "say": ["I will assist in the extermination of the gnoll brewers.", "What is the Cloak of Jaggedpine?"], "optional": true},
-   {"do": "Kill gnoll brewers and master brewers until you have three casks. They stand among the barrels at the lowest level.", "at": [["Master Brewer", "blackburrow", [50, 385]], ["a gnoll brewer", "blackburrow", [50, 385]]], "get": ["Blackburrow Cask"], "note": "Somebody comes every 22 minutes, most often a gnoll guardsman. A brewer has one cask and a master brewer two, but not always."},
-   {"do": "Give the three casks to Larsk Juton.", "at": [["Larsk Juton", "qrg", [244, -18]]], "give": ["Blackburrow Cask"], "get": ["Cloak of Jaggedpine"]}
+   {"do": "Talk to Larsk Juton", "note": "He speaks of the brewers now and then when he gets Gnasher's head.", "at": [["Larsk Juton", "qrg", [244, -18]]], "say": ["I will assist in the extermination of the gnoll brewers.", "What is the Cloak of Jaggedpine?"], "optional": true},
+   {"do": "Kill gnoll brewers and master brewers", "at": [["Master Brewer", "blackburrow", [50, 385]], ["a gnoll brewer", "blackburrow", [50, 385]]], "get": ["Blackburrow Cask"], "note": "Until you have three casks. They stand among the barrels at the lowest level. Somebody comes every 22 minutes, most often a gnoll guardsman. A brewer has one cask and a master brewer two, but not always."},
+   {"do": "Give the three casks to Larsk Juton", "at": [["Larsk Juton", "qrg", [244, -18]]], "give": ["Blackburrow Cask"], "get": ["Cloak of Jaggedpine"]}
   ] }
  ]
 }

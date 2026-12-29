@@ -13,18 +13,18 @@
  "about": "Clawfist, a cat man, once learned the ways of the Ashen Order in Freeport and was banished by his own people. Help him gather what is left of his friend Thipt, and the order gives a monk its gloves.",
  "parts": [
   { "title": "The token", "steps": [
-   {"do": "Tell Puab Closk at the top of the Ashen Order's house who you are.", "at": [["Puab Closk", "freportw", [-241, -794]]], "say": ["Hail, Puab Closk", "What treant fist", "I am a monk of great skill", "Who is Clawfist"], "get": ["Puab's Token"]},
-   {"do": "Give the token to the banished kerran in the basement of the temple on Kerra Isle, behind the throne.", "at": [["a banished kerran", "kerraridge", [463, 487]]], "say": ["Hail, a banished kerran", "Puab sent me"], "give": ["Puab's Token"], "get": ["Box With Pawprints"]}
+   {"do": "Run to Puab Closk", "note": "At the top of the house of the Ashen Order. Say who you are.", "at": [["Puab Closk", "freportw", [-241, -794]]], "say": ["Hail, Puab Closk", "What treant fist", "I am a monk of great skill", "Who is Clawfist"], "get": ["Puab's Token"]},
+   {"do": "Give the token to the banished kerran", "note": "In the basement of the temple on Kerra Isle, behind the throne.", "at": [["a banished kerran", "kerraridge", [463, 487]]], "say": ["Hail, a banished kerran", "Puab sent me"], "give": ["Puab's Token"], "get": ["Box With Pawprints"]}
   ] },
   { "title": "What is left of Thipt", "steps": [
-   {"do": "Kill the goblin alchemist in Misty Thicket, in the goblin camp south of the way to Runnyeye.", "at": [["a goblin alchemist", "misty", [-885, 1115]]], "get": ["Ribcage Chest Armor"], "note": "He is rare. Kill the goblins that come in his place, about seven minutes apart."},
-   {"do": "Kill the goblin alchemist at the fork in the gorge outside Runnyeye.", "at": [["a goblin alchemist", "beholder", [705, -1794]]], "get": ["Humerus Handled Mace"], "note": "He is rare too, and comes 72 minutes apart at the most often."},
-   {"do": "Kill a Pickclaw mindripper in Runnyeye.", "at": [["a Pickclaw mindripper", "runnyeye"]], "get": ["Cat Skull Cap"]},
-   {"do": "Kill a Pickclaw bonemender in Runnyeye.", "at": [["a Pickclaw bonemender", "runnyeye"]], "get": ["Fractured Femur"]}
+   {"do": "Kill the goblin alchemist", "at": [["a goblin alchemist", "misty", [-885, 1115]]], "get": ["Ribcage Chest Armor"], "note": "In Misty Thicket, in the goblin camp south of the way to Runnyeye. He is rare. Kill the goblins that come in his place, about seven minutes apart."},
+   {"do": "Kill the goblin alchemist", "at": [["a goblin alchemist", "beholder", [705, -1794]]], "get": ["Humerus Handled Mace"], "note": "At the fork in the gorge outside Runnyeye. He is rare too, and comes 72 minutes apart at the most often."},
+   {"do": "Kill a Pickclaw mindripper in Runnyeye", "at": [["a Pickclaw mindripper", "runnyeye"]], "get": ["Cat Skull Cap"]},
+   {"do": "Kill a Pickclaw bonemender in Runnyeye", "at": [["a Pickclaw bonemender", "runnyeye"]], "get": ["Fractured Femur"]}
   ] },
   { "title": "The gloves", "steps": [
-   {"do": "Put all four in the box, combine, and give it to the banished kerran.", "at": [["a banished kerran", "kerraridge", [463, 487]]], "give": ["Box With Pawprints", "Ribcage Chest Armor", "Humerus Handled Mace", "Cat Skull Cap", "Fractured Femur"], "get": ["Tattered Parchment"]},
-   {"do": "Bring the parchment to Puab Closk.", "at": [["Puab Closk", "freportw", [-241, -794]]], "give": ["Tattered Parchment"], "get": ["Treant Fists"]}
+   {"do": "Give the full box to the banished kerran", "note": "Put all four in it and combine first.", "at": [["a banished kerran", "kerraridge", [463, 487]]], "give": ["Box With Pawprints", "Ribcage Chest Armor", "Humerus Handled Mace", "Cat Skull Cap", "Fractured Femur"], "get": ["Tattered Parchment"]},
+   {"do": "Give the parchment to Puab Closk", "at": [["Puab Closk", "freportw", [-241, -794]]], "give": ["Tattered Parchment"], "get": ["Treant Fists"]}
   ] }
  ]
 }

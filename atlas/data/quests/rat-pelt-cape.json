@@ -13,8 +13,8 @@
  "about": "Menkes Tabolet makes a small cape out of three rat pelts. A first cloak for a new adventurer.",
  "parts": [
   { "title": "The trade", "steps": [
-   {"do": "Kill giant rats for three pelts.", "at": [["a giant rat", "qeytoqrg"], ["a giant rat", "qcat"]], "get": ["Giant Rat Pelt"]},
-   {"do": "Give Menkes Tabolet three giant rat pelts and 4 gold.", "at": [["Menkes Tabolet", "qeynos", [-237, -300]]], "say": ["Hail, Menkes Tabolet", "I want a rat pelt cape"], "give": ["Giant Rat Pelt"], "get": ["Rat Pelt Cape"], "note": "He roams the south of the city: behind Fish's Ale, along the docks to the Lion's Mane, and by the Grounds of Fate."}
+   {"do": "Kill giant rats for three pelts", "at": [["a giant rat", "qeytoqrg"], ["a giant rat", "qcat"]], "get": ["Giant Rat Pelt"]},
+   {"do": "Give three giant rat pelts and 4 gold to Menkes Tabolet", "at": [["Menkes Tabolet", "qeynos", [-237, -300]]], "say": ["Hail, Menkes Tabolet", "I want a rat pelt cape"], "give": ["Giant Rat Pelt"], "get": ["Rat Pelt Cape"], "note": "He roams the south of the city: behind Fish's Ale, along the docks to the Lion's Mane, and by the Grounds of Fate."}
   ] }
  ]
 }
