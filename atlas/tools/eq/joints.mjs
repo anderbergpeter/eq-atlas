@@ -18,6 +18,8 @@ export const JOINTS = [
   /* far: laid corner on corner Lesser Faydark and Mistmoore would lie over Dagnor's Cauldron. So each zone keeps all of the winding way as it has it, and passes.mjs leads on from the one to the other */
   { a: 'butcher', b: 'gfaydark', sky: true, far: true, d: [5768.47, 0, -331.21], y: [-20, 165], A: [], B: [], K: [box(2990, 3245, 1080, 1360)], Kb: [box(2995, 3245, 1080, 1360)] },
   { a: 'burningwood', b: 'frontiermtns', d: [8918.89, 434.11, 466.02], y: [-80, 60], A: [[[4545, 2600], [4680, 2600], [4680, 2800], [4572, 2800], [4545, 2740]], box(4680, 5160, 2600, 3130)], B: [box(4545, 4685, 2800, 2995)] /* zones.mjs has it go downhill */ },
+  { a: 'tox', b: 'erudnext', d: [-481.5, -.5, -4111], y: [-70, 20], A: [box(-345, -180, -2645, -2555)], B: [box(-345, -150, -2555, -2480)] /* zones.mjs has it go downhill */ },
+  { a: 'tox', b: 'paineel', d: [532.5, -45, 3518], y: [-70, 20], A: [box(270, 480, 2622, 2720)], B: [box(270, 520, 2480, 2622)] /* the city lies further south, zones.mjs has the tunnel run on to it */ },
   { a: 'qeytoqrg', b: 'qrg', d: [28.57, -6.59, -5813.27], y: [-40, 60], A: [box(-225, -50, -5250, -5200)], B: [box(-225, -50, -5200, -5120)] },
   { a: 'everfrost', b: 'halas', d: [-448.31, 0, -4432.19], y: [-40, 80], A: [box(-560, -330, -3880, -3748)], B: [box(-480, -330, -3748, -3620)] },
   { a: 'beholder', b: 'eastkarana', d: [-1640.92, 21, 4763.79], y: [-120, 300], A: [box(-200, 900, 1180, 2700)], B: [box(-60, 1200, -1200, 1180)] },

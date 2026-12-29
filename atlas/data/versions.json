@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.75",
+  "at": "2026-12-29T04:36Z",
+  "new": [
+   "Toxxulia Forest and Erudin: the tunnel between them can be walked the whole way. It slopes down to the hall under the city, and the two teleporter plates there work as in the game: one up to the city, one back down.",
+   "Toxxulia Forest and Paineel: Paineel lay on top of the forest. It has moved to its right place south of it, and the tunnel now leads all the way to its door.",
+   "The hall under Erudin has its rock walls."
+  ]
+ },
+ {
   "v": "0.1.74",
   "at": "2026-12-29T04:11Z",
   "new": [
