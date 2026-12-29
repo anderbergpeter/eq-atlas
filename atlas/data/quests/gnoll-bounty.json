@@ -1,0 +1,21 @@
+{
+ "id": "gnoll-bounty",
+ "name": "Gnoll Bounty",
+ "also": ["Lysbith McNaff", "Gnoll Fang", "gnoll fangs"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Lysbith McNaff", "halas"],
+ "rewards": ["A ration, water flask or torch"],
+ "source": "https://wiki.project1999.com/Gnoll_Bounty",
+ "checked": "2026-12-29",
+ "about": "Lysbith McNaff of the warriors' guild in Halas pays for gnoll fangs, three at a time. A good way through the first levels in the north, and it can be done over and over.",
+ "parts": [
+  { "title": "The fangs", "steps": [
+   {"do": "Hear what she wants. Can be skipped.", "at": [["Lysbith McNaff", "halas", [567, -411]]], "say": ["Hail, Lysbith McNaff", "I serve Halas", "What gnoll bounty?"], "optional": true, "note": "Those whom the warriors of Halas dislike must take care: they attack."},
+   {"do": "Kill gnolls for three fangs. Any gnoll in these two zones can have one.", "at": [["a gnoll", "blackburrow"], ["", "everfrost"]], "get": ["Gnoll Fang"]},
+   {"do": "Give the three fangs to Lysbith McNaff, unstacked.", "at": [["Lysbith McNaff", "halas", [567, -411]]], "give": ["Gnoll Fang"], "get": ["A ration, water flask or torch"], "note": "You also get 2 to 5 gold, experience, and a better name in Halas and with the Steel Warriors."}
+  ] }
+ ]
+}

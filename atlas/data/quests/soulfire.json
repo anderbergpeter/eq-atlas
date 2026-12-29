@@ -1,0 +1,42 @@
+{
+ "id": "soulfire",
+ "name": "SoulFire",
+ "also": ["Zimel's Blades", "Soul Fire"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "Any, 50 for the fights",
+ "era": "Classic",
+ "start": ["Kalatrina Plossen", "freportn"],
+ "rewards": ["SoulFire"],
+ "source": "https://wiki.project1999.com/Zimel's_Blades_(SoulFire)",
+ "checked": "2026-12-29",
+ "about": "A holy sword from the days of Zimel's Blades in Freeport, made for paladins. Anybody can do the quest, but the sword has no charges for other classes. A paladin needs it for the Fiery Avenger, and so for the Paladin Epic. The note, the testimony, and the hilt and sword can be done in any order. Two of the last steps want a good name with the Knights of Truth and the Priests of Life.",
+ "parts": [
+  { "title": "The start", "steps": [
+   {"do": "The story begins with Kalatrina Plossen. You can skip it and start with the note.", "at": [["Kalatrina Plossen", "freportn", [185, -46]]], "say": ["Hail, Kalatrina Plossen"], "optional": true}
+  ] },
+  { "title": "The note", "steps": [
+   {"do": "Buy four Drom's Champagne in the Seafarer's Roost by the docks.", "at": [["Gregor Nasin", "freporte", [-238, -835]], ["Henna Treghost", "freporte", [-246, -874]]], "get": ["Drom's Champagne"]},
+   {"do": "Give the four bottles, unstacked, to the beggar Tykar Renlin in the same bar. He is an uncommon spawn.", "at": [["Tykar Renlin", "freporte", [-236, -855]]], "give": ["Drom's Champagne"], "get": ["Bunker Cell #1"], "note": "The guests of the bar change at 6 in the morning and 8 in the evening, game time."},
+   {"do": "Give the blanket Bunker Cell #1, a Bog Juice and an Edible Goo to a prisoner in a cell of the small prison at the arena.", "at": [["a prisoner", "freportw", [-175, -275]]], "give": ["Bunker Cell #1", "Bog Juice", "Edible Goo"], "get": ["H. K. 102"], "note": "Make these two or buy them from players. Bog Juice is brewed from a Bottle, Snake Scales and a Water Flask, Edible Goo is baked from a Fire Beetle Eye and Rat Ears."},
+   {"do": "Give the key to Bank Clerk Jaylin in the basement of the keep.", "at": [["Bank Clerk Jaylin", "highkeep", [-29, -338]]], "give": ["H. K. 102"], "get": ["Sealed Note"]}
+  ] },
+  { "title": "The testimony", "steps": [
+   {"do": "Give a medium Cloth Shirt to Altunic Jartin. His hut is across the road from the last inn before West Commonlands, but he wanders.", "at": [["Altunic Jartin", "ecommons", [-115, 4734]]], "give": ["Cloth Shirt"], "get": ["Token of Generosity"], "note": "Merchants sell the shirt, among them Peron ThreadSpinner in West Commonlands."},
+   {"do": "Kill giant spiders of any kind for a venom sac.", "at": [["a large spider", "butcher"], ["a crag spider", "eastkarana"], ["a giant wooly spider", "everfrost"]], "get": ["A Spider Venom Sac"]},
+   {"do": "Give the sac to Merko Quetalis in the courtyard of the Hall of Truth.", "at": [["Merko Quetalis", "freportn", [214, -188]]], "give": ["A Spider Venom Sac"], "get": ["Token of Bravery"]},
+   {"do": "Give both tokens to Merko Quetalis. Guard Willia appears in the sewer by the moat.", "at": [["Merko Quetalis", "freportn", [214, -188]]], "give": ["Token of Generosity", "Token of Bravery"]},
+   {"do": "Hurry along the moat into the sewer and kill Guard Willia, level 6, before she runs away.", "at": [["Guard Willia", "freportn", [132, -257]]], "get": ["Token of Truth"]},
+   {"do": "Bring the token to Merko Quetalis.", "at": [["Merko Quetalis", "freportn", [214, -188]]], "give": ["Token of Truth"], "get": ["Testimony"]}
+  ] },
+  { "title": "Hilt and sword", "steps": [
+   {"do": "Kill the troll Xicotl, a rare spawn in the pool room of the castle.", "at": [["Xicotl", "mistmoore", [-191, 92]]], "get": ["Glowing Sword Hilt"]},
+   {"do": "Kill Sir Lucan D`Lere. He rises at once as a skeleton: kill that one too and take what it carries.", "at": [["Sir Lucan D`Lere", "freportw", [29, -178]]], "get": ["Testimony of Truth"]},
+   {"do": "Give the testimony of Lucan to Valeron Dushire on the balcony of the Hall of Truth.", "at": [["Valeron Dushire", "freportn", [229, -183]]], "give": ["Testimony of Truth"], "get": ["Brilliant Sword of Faith"], "note": "Needs a high warmly with the Knights of Truth."}
+  ] },
+  { "title": "Brother Hayle", "steps": [
+   {"do": "Give the sealed note, alone, to Brother Hayle at the far end of the jail cells. He hands it back opened.", "at": [["Brother Hayle", "paw", [382, 329]]], "give": ["Sealed Note"], "get": ["Note"], "note": "Needs a high warmly with the Priests of Life."},
+   {"do": "Give him the opened note with the testimony, the hilt and the sword.", "at": [["Brother Hayle", "paw", [382, 329]]], "give": ["Note", "Testimony", "Glowing Sword Hilt", "Brilliant Sword of Faith"], "get": ["SoulFire"]}
+  ] }
+ ]
+}
