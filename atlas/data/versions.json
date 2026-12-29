@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.77",
+  "at": "2026-12-29T05:35Z",
+  "new": [
+   "The main entrance of the Lost Temple of Cazic-Thule is open: up the stairs in the Feerrott and through the winding passage. A wall stood across it.",
+   "Grass and rock no longer stick into that passage, nor into the building on the hillside in Firiona Vie."
+  ]
+ },
+ {
   "v": "0.1.76",
   "at": "2026-12-29T05:07Z",
   "new": [

@@ -3,6 +3,7 @@
 // a, b: the zones; d: the place of b less that of a (x, y, z); y: the heights the passage lies between; in the coordinates of a:
 // A: what a leaves out, B: what b leaves out, each a convex piece seen from above
 const box = (x0, x1, z0, z1) => [[x0, z0], [x1, z0], [x1, z1], [x0, z1]];
+import { TURN } from './zones.mjs';
 export const JOINTS = [
   { a: 'kithicor', b: 'commons', sky: true, Kb: [box(1040, 1310, -1720, -1545), box(1190, 1310, -1545, -1480)], d: [5321.83, 0, -587.97], y: [-120, 90], A: [box(1040, 1190, -1545, -1472)], B: [box(976, 1190, -1472, -1170), box(976, 1048, -1580, -1472)] },
   { a: 'kithicor', b: 'highpass', sky: true, K: [box(-4995, -4860, -557, -466)], d: [-4801.4, 689.93, -1545.4], y: [670, 790], A: [box(-5010, -4870, -650, -557)], B: [] /* crag.mjs */ },
@@ -12,6 +13,8 @@ export const JOINTS = [
   { a: 'feerrott', b: 'innothule', sky: true, d: [5029.8, 0, 0], y: [-110, 110], A: [box(3126, 3320, 850, 1210)], B: [box(2970, 3126, 880, 1210)] },
   { a: 'innothule', b: 'grobb', d: [666.11, -35, 2614.47], y: [-70, 20], A: [box(590, 690, 2690, 2751)], B: [box(590, 690, 2751, 2890)] },
   { a: 'feerrott', b: 'oggok', d: [-905, 57, -2072], y: [30, 130], A: [box(-935, -770, -1760, -1676)], B: [box(-935, -770, -1676, -1603)] },
+  // The Temple of Cazic-Thule: the winding passages of the two files lie side by side, with floor and ceiling at one height, but each has a wall where the other goes on. Only that wall goes.
+  { a: 'feerrott', b: 'cazicthule', d: [152, 47.9, 1496], y: [40, 62], A: [box(69, 73, 1498.7, 1518.7)], B: [box(67, 69, 1498.7, 1518.5)] },
   { a: 'nektulos', b: 'lavastorm', sky: true, d: [-491.35, 0, -5226.23], y: [-120, 130], A: [box(-740, -190, -3420, -3100)], B: [box(-740, -190, -3100, -2790)] },
   { a: 'ecommons', b: 'nektulos', sky: true, d: [-1289.22, 0, -4253.06], y: [-60, 215], A: [box(-900, -540, -1920, -1535)], B: [box(-1010, -540, -1535, -1255)] },
   { a: 'butcher', b: 'cauldron', sky: true, d: [599.16, -469.34, 5801.12], y: [-20, 165], A: [box(225, 385, 2944, 3030)], B: [box(170, 525, 2800, 2944)] },
@@ -37,7 +40,7 @@ const sides = (p) => { let A = 0; for (let i = 0; i < p.length; i++) { const [a,
 export const within = (c, x, y, z) => { c.s ||= sides(c.p); return y > c.y[0] && y < c.y[1] && c.s.every(([a, b, d]) => a * x + b * z + d >= 0); };
 /** takes those pieces out of the zone's surfaces, cutting the triangles that reach over the edge. high: at any height */
 export function cut(z, meshes, inst, SKIP, high, N = [0, 0]) {
-  const L = left(z); if (!L.length) return; for (const c of L) {
+  const L = left(z); if (!L.length) return; if (TURN.has(z)) /* it is cut before it is turned */ for (const c of L) c.p = c.p.map(([x, k]) => [-x, -k]); for (const c of L) {
     if (N[0] || N[1]) c.p = c.p.map(([x, k]) => [x + N[0], k + N[1]]); c.s = sides(c.p); if (high && c.soft) c.s = c.s.map(([a, b, d]) => [a, b, d - 14]); /* the brims of both go a little way over each other, or a slit is left */ const x0 = Math.min(...c.p.map((p) => p[0])), x1 = Math.max(...c.p.map((p) => p[0])), z0 = Math.min(...c.p.map((p) => p[1])), z1 = Math.max(...c.p.map((p) => p[1]));
     for (const m of meshes) { const N = m.pmat.length, n0 = m.pos.length / 3, cw = m.col ? m.col.length / n0 : 0, add = { pos: [], uv: [], col: [], idx: [], pmat: [], solid: [] }; let gone = -1;
       for (let t = 0; t < N; t++) { if (m.mats[m.pmat[t]]?.gone) continue; const I = [0, 1, 2].map((q) => m.idx[t * 3 + q]), V = I.map((i) => [-m.pos[i * 3 + 1], m.pos[i * 3 + 2], -m.pos[i * 3]]); if (V.every((p) => p[0] <= x0) || V.every((p) => p[0] >= x1) || V.every((p) => p[2] <= z0) || V.every((p) => p[2] >= z1) || (!high && V.some((p) => p[1] < c.y[0] || p[1] > c.y[1]))) continue;
