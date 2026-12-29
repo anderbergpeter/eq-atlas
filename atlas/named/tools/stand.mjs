@@ -1,11 +1,20 @@
 // Nobody may stand under the world. Every figure is put where the atlas itself puts it, and what is drawn under its feet, over its head and round about is measured.
 //   node atlas/named/tools/stand.mjs <address of the atlas> [browsers, 6] [only zone,zone]
+//   node atlas/named/tools/stand.mjs --check     has the test been passed with exactly these files? No browser needed, for the check on GitHub
 // Exit code 0: all stand right. 1: somebody does not, and nothing may be published. 2: it could not look at everybody, which counts the same.
 // The atlas has to be served from this machine. PORT=9760 is the first port of the browsers, RAW=file writes all that was measured,
 // PLACES=file takes the places from a new data/named.json that is not in the atlas yet,
 // SINK=6 lowers every figure by that much first: a test of the test, which then has to find nearly all of them.
-import fs from 'node:fs'; import path from 'node:path'; import { launch } from '../../tools/cdp.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import { launch } from '../../tools/cdp.mjs';
 const [,, A = 'http://127.0.0.1:8143/atlas/', parts = '6', only] = process.argv, N = +parts, PORT = +(process.env.PORT || 9760), SINK = +(process.env.SINK || 0), HERE = import.meta.dirname;
+// The receipt: when all of them stand right, a print of everything that decides where they stand is written to stand-passed.json. Change the land, a building, a place, a
+// figure or the program, and it no longer fits. Not in it: the version, the news and the texts of the page, so the test comes before stamp.mjs.
+const ROOT = path.join(HERE, '../..'), PASS = path.join(HERE, 'stand-passed.json'), walk = (d) => fs.readdirSync(path.join(ROOT, d), { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(d + '/' + e.name) : [d + '/' + e.name]);
+const files = () => [...walk('js'), ...walk('open'), ...walk('data'), ...walk('named/models'), ...fs.readdirSync(path.join(ROOT, 'named')).filter((f) => /\.(js|json)$/.test(f)).map((f) => 'named/' + f), 'named/tools/stand.mjs', 'named/tools/stand-seen.json'].filter((f) => f !== 'data/versions.json').sort();
+const body = (f, b = fs.readFileSync(path.join(ROOT, f))) => /\.(m?js|json)$/.test(f) ? Buffer.from(b.toString().replace(/\r/g, '')) : b, print = () => { const h = crypto.createHash('sha256'); for (const f of files()) h.update(f).update('\0').update(crypto.createHash('sha256').update(body(f)).digest()); return h.digest('hex').slice(0, 20); };
+if (A === '--check') { const now = print(), p = fs.existsSync(PASS) ? JSON.parse(fs.readFileSync(PASS, 'utf8')) : {}; const good = p.print === now; console.log(good ? `Passed: all ${p.figures} figures stand right in this version` : `Nobody has checked that all figures stand right in this version (${p.print ? 'something was changed after the last test' : 'no receipt'}). Run: node atlas/named/tools/stand.mjs <address>`); process.exit(good ? 0 : 1); }
+// the atlas at that address has to be this one, and not another copy
+const START = print(); for (const f of files().filter((f) => /\.(js|json)$/.test(f) && !f.startsWith('named/tools'))) { const q = await fetch(A + f).catch(() => null); if (!q?.ok || !body(f, Buffer.from(await q.arrayBuffer())).equals(body(f))) { console.log(`${A} is not this atlas: ${f} differs`); process.exit(2); } }
 // looked at by eye and found right, though the numbers say otherwise: id -> [height it was seen at, why]. When the height changes, it has to be looked at again
 const SEEN = JSON.parse(fs.readFileSync(path.join(HERE, 'stand-seen.json')));
 
@@ -38,3 +47,4 @@ const D = path.join(HERE, '..'), lists = [...JSON.parse(fs.readFileSync(path.joi
 const bad = R.filter((r) => r.ok).map((r) => [r, wrong(r)]).filter(([r, w]) => w && !(SEEN[r.id] && Math.abs(SEEN[r.id][0] - r.y) < .3)).sort(([p], [q]) => p.zone < q.zone ? -1 : p.zone > q.zone ? 1 : 0);
 for (const [r, w] of bad.slice(0, SINK ? 5 : 1e3)) console.log(`WRONG  ${r.zone.padEnd(14)} ${r.id.padEnd(28)} y ${String(r.y).padStart(8)}  ${w}`); for (const r of blind) console.log('NOT SEEN', r.id, r.err || ''); if (gone.length) console.log('NO PLACE', gone.map((e) => e.id).join(' '));
 console.log(`${R.length} figures looked at in ${((Date.now() - t0) / 1000).toFixed(0)} s, ${bad.length} stand wrong, ${blind.length} could not be seen, ${gone.length} have no place`); process.exitCode = blind.length || !R.length ? 2 : bad.length || gone.length ? 1 : 0;
+if (!process.exitCode && !only && !SINK && !process.env.PLACES) { if (print() !== START) { console.log('Files were changed while it was looking: no receipt, run it again'); process.exitCode = 2; } else { fs.writeFileSync(PASS, JSON.stringify({ print: START, figures: R.length }) + '\n'); console.log('Receipt written: stand-passed.json'); } }

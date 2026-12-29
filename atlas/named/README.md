@@ -122,6 +122,13 @@ Exit code 0 means that all stand right. With 1 somebody does not, with 2 somebod
 `data/named.json` first. `SINK=6` lowers everybody by six feet, as a test of the test: it then has to find nearly all of them. `tools/stand-seen.json` holds the few
 that were looked at by eye and are right all the same; each is tied to its height, so it is asked about again as soon as it moves.
 
+When everybody stands right it leaves a receipt, `tools/stand-passed.json`: a print of the land, the buildings, the places, the figures and the program it looked at.
+`node atlas/named/tools/stand.mjs --check` tells in two seconds, without a browser, whether that receipt fits the files as they are now. Any change to them makes it void.
+The order before publishing is: build, `named.mjs`, this test, `stamp.mjs`, commit the receipt along with the rest.
+
+Who answers for what: whoever builds and publishes the world answers for nobody standing under it, in every version that goes out. Whoever makes the figures answers for
+the right place and size in the lists, and for this test having been run before anything is handed over.
+
 ## vendors.json and goods.json
 
 An entry of `vendors` is like one of `named.json` (`id`, `name`, `zone`, `loc`, `face`, `level`, `race`, `source`, `model`, `look`), and has `class: "Merchant"`,
