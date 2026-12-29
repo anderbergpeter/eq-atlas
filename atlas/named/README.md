@@ -209,6 +209,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `ulthork`, `seahorse` | Ulth the Enraged and Fellspine of the Siren's Grotto |
 | `armor`, `lycanthrope` | Narmak Berreka, a suit of plate with nobody in it, and Xalgoti of the Tower of Frozen Shadow |
 | `elemental` | Master Yael and Ixiblat Fer |
+| `djarn` | Efreeti Lord Djarn and the reckless efreeti: they hang in the air inside their own model, so the map still puts y = 0 on the floor |
 | `efreeti`, `djinn` | Noble Dojorn, the Overseer of Air, The Hand of Veeshan and Lord Doljonijiarnimorinar; the Sister of the Spire |
 | `imp`, `gorgon`, `pegasus`, `spiroc`, `bixie`, `faydrake` | the masters of the islands in the Plane of Sky |
 | `dracolich` | a dracoliche |

@@ -184,3 +184,5 @@ idle.griffin = (B, t, seed) => { idle.panther(B, t, seed); const a = glance(t, 2
 idle.centaur = (B, t, seed) => { idle.giant(B, t, seed); const br = S(t * 1.1), paw = now(t, 10, 2.6, seed); B.s('barrel', .012 * br, .010 * br, 0); for (let i = 1; i <= 3; i++) B.r('tail' + i, .03 * S(t * .9 - i * .6), .10 * S(t * 1.1 - i * .7), .10 * S(t * 1.1 - i * .7)); B.r('fupL', -.30 * paw, 0, 0).r('floL', .75 * paw * (.7 + .3 * S(t * 5))).r('fftL', .4 * paw); };
 idle.barbarian = idle.person; idle.bear = idle.panda;
 idle.bigfoot = idle.yeti = idle.holgresh || idle.giant;
+// an efreeti that hangs in the air: it rises and sinks, and the legs trail after
+idle.djarn = (B, t, seed) => { idle.giant(B, t, seed); const a = t * 1.1; B.t('root', .06 * slow(t, .33), .15 * S(a), .05 * slow(t, .27, 2)).r('root', .03 * S(a - .6), .05 * slow(t, .3), .03 * slow(t, .41, 1)); both((q, z) => B.r('thigh' + z, .07 * S(a - 1.1 + q * .5), 0, q * .02 * S(a)).r('shin' + z, .09 + .09 * S(a - 1.7 + q * .5), 0, 0).r('foot' + z, .10 * S(a - 2.2 + q * .5), 0, 0)); };
