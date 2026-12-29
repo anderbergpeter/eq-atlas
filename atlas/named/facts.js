@@ -20,7 +20,7 @@ export class Facts {
   load() {
     return this.ready ||= (async () => {
       if (!document.querySelector('link[data-nf]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.dataset.nf = ''; l.href = new URL('facts.css' + this.v, this.base).href; document.head.append(l); }
-      const [r, m] = await Promise.all([fetch(new URL('facts.json' + this.v, this.base)), import(new URL('item-icons.js' + this.v, import.meta.url).href)]); this.icon = m.icon; if (!r.ok) throw new Error('facts.json: ' + r.status);
+      const [r, m] = await Promise.all([fetch(new URL('facts.json' + this.v, this.base)), (async () => { /* a browser never asks again for a module that failed to come once, unless the address is another */ for (let k = 0; ; k++) try { return await import(new URL('item-icons.js' + this.v + (k ? (this.v ? '&' : '?') + 'again=' + k + (this.n = (this.n || 0) + 1) : ''), import.meta.url).href); } catch (e) { if (k > 3) throw e; await new Promise((q) => setTimeout(q, 300 * 2 ** k)); } })()]); this.icon = m.icon; if (!r.ok) throw new Error('facts.json: ' + r.status);
       const j = await r.json(); this.facts = j.facts; this.items = j.items; return this;
     })().catch((e) => { this.ready = null; throw e; });
   }

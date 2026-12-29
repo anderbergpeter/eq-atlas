@@ -3,9 +3,15 @@ import * as THREE from 'three';
 
 /** a phone or a tablet: its browser closes the page when it takes more than about a gigabyte, so everything is kept smaller there */
 export const LEAN = typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches;
-const SH = LEAN ? 1280 : 2048; // the side of a shadow picture: three of them took fifty megabytes
+/** Did the phone close the page last time? While the page is open it leaves a mark, and takes it away when it is closed as it should be. A mark still there means that it was shut down:
+ *  then everything is kept smaller for a week, one step at a time. LIGHT: 0, 1 or 2 */
+export const SHUT = LEAN ? (() => { try { const m = localStorage.getItem('norrath-open'); localStorage.removeItem('norrath-open'); const q = m && JSON.parse(m); return q && Date.now() - q.at < 864e5 ? q : null; } catch { return null; } })() : null;
+export const LIGHT = LEAN ? (() => { try { const o = JSON.parse(localStorage.getItem('norrath-light') || 'null'); let n = o && Date.now() - o.at < 6048e5 ? o.n : 0; if (SHUT) { n = Math.min(2, n + 1); localStorage.setItem('norrath-light', JSON.stringify({ n, at: Date.now() })); localStorage.setItem('norrath-shut', JSON.stringify(SHUT)); } return n; } catch { return 0; } })() : 0;
+const SH = LEAN ? [1280, 1024, 768][LIGHT] : 2048; // the side of a shadow picture: three of them took fifty megabytes
 /** lets go of the memory of arrays nobody needs any more, now and not when the browser gets round to it: a phone closes the page before that */
-export function free(...l) { for (const a of l) { const b = a?.buffer ?? a; try { b?.transfer?.(0); } catch {} } }
+export function free(...l) { for (const a of l) { const b = a?.buffer ?? a; try { if (!b) continue; if (b.transfer) b.transfer(0); else structuredClone(b, { transfer: [b] }); } catch {} } }
+/** a phone's net drops out for a second now and then: whatever is asked for is asked for again, or the named, their loot or a city would be missing until the page is opened anew */
+if (typeof window !== 'undefined' && !window.fetch.again) { const F = window.fetch.bind(window), G = async (u, o) => { for (let k = 0; ; k++) { let r, e; try { r = await F(u, o); } catch (x) { e = x; } if (r && r.status < 500 && r.status !== 429 || k > 4 || o?.signal?.aborted || o?.method && o.method !== 'GET') { if (e) throw e; return r; } await new Promise((q) => setTimeout(q, 300 * 2 ** k)); } }; G.again = true; window.fetch = G; }
 export const U = {
   uCam: { value: new THREE.Vector3() }, uTime: { value: 0 }, uSun: { value: new THREE.Vector3(0.4, 0.7, 0.3).normalize() }, uSunC: { value: new THREE.Color() }, uSkyC: { value: new THREE.Color() }, uHorC: { value: new THREE.Color() }, uGndC: { value: new THREE.Color() },
   uNoise: { value: null }, uShA: { value: null }, uShB: { value: null }, uShC: { value: null }, uShM: { value: [new THREE.Matrix4(), new THREE.Matrix4(), new THREE.Matrix4()] }, uShR: { value: new THREE.Vector3() }, uShOn: { value: 1 },

@@ -1,10 +1,10 @@
 // Vegetation. Near trees are real meshes built from photographed twigs; everything further away is an
 // impostor (the same tree pre-rendered from 64 directions), so every tree in Norrath can be drawn at once.
 import * as THREE from 'three';
-import { LEAN, U, free, mat, depthMat } from './gfx.js';
+import { LEAN, LIGHT, U, free, mat, depthMat } from './gfx.js';
 
 const CARD = { fir: 0, oak: 1, jungle: 2, palm: 3, willow: 4, dead: 5, fern: 6, shrub: 7 }; const BARK = { fir: 8, oak: 9, palm: 10 };
-const FR = 8, FRPX = LEAN ? 80 : 160; // impostor frames per axis, pixels per frame
+const FR = 8, FRPX = LEAN ? [80, 56, 40][LIGHT] : 160; // impostor frames per axis, pixels per frame
 export const IMP = ['fir', 'snowfir', 'oak', 'jungle', 'palm', 'willow', 'dead', 'cactus', 'pine', 'cedar', 'blue', 'rowan'];
 const RAD = { fir: 0.56, snowfir: 0.56, oak: 0.70, jungle: 0.72, palm: 0.70, willow: 0.72, dead: 0.62, cactus: 0.56, pine: 0.58, cedar: 0.62, blue: 0.58, rowan: 0.70 };
 

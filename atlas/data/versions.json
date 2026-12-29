@@ -1,5 +1,16 @@
 [
  {
+  "v": "0.1.85",
+  "at": "2026-12-29T08:27Z",
+  "new": [
+   "Phones: flying from one named to the next takes much less memory. The land now uses the same room over and over, and only the ground where one is going is fetched in full",
+   "Phones: should the phone close the page all the same, it notices at the next start and runs in a lighter form for a week",
+   "The named, their loot and the cities come even if the net drops out for a moment. Before, one miss left them out until the page was opened anew",
+   "Plane of Hate and other planes on a phone: the names of those who live there are seen in the view from above",
+   "Caves: whoever gets stuck outside the walls is put back on a floor inside, for example at the entrance to Solusek's Eye"
+  ]
+ },
+ {
   "v": "0.1.84",
   "at": "2026-12-29T07:35Z",
   "new": [
