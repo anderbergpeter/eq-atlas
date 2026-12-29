@@ -48,6 +48,7 @@ wiki we take facts only, each with a link.
 | `source` | required | the page that the facts come from |
 | `loc` | | `[first, second]` or `[first, second, height]`, in the order that `/loc` prints them. A list of such spots if there are several |
 | `stand` | | `[first, second]` or `[first, second, height]`, for one that wanders: where the map puts it if `loc` is on a steep hill or in a wall, or if the wiki gives no `loc` at all. Also for one that comes at the very spot of another: then it stands beside it. It must be a place where it can walk in the game, and `note` says that it roams. `loc` stays as the wiki has it, unless it lies outside the zone. Give the height where there are floors above each other |
+| `face` | | the way it looks, in radians: 0 is towards smaller first numbers of `/loc`, 1.57 towards smaller second ones, 3.14 and 4.71 the other way. For one before a throne, with its back to it; `stand` puts it in the middle of the throne then. Without it the map turns it to where there is most room to look at it from |
 | `level` | | text, so that `"30-33"` works |
 | `race`, `class` | | as on the wiki |
 | `floor`, `where` | | in words, when there is no exact spot |
