@@ -1,0 +1,20 @@
+{
+ "id": "rabid-wolves",
+ "name": "Rabid Wolves",
+ "also": ["Priestess Caulria", "Diseased Wolf Pelt"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "4+",
+ "era": "Classic",
+ "start": ["Priestess Caulria", "qeynos2"],
+ "rewards": ["Experience and a cure for disease"],
+ "source": "https://wiki.project1999.com/Rabid_Wolves",
+ "checked": "2026-12-29",
+ "about": "The wolves around Qeynos have rabies, and Priestess Caulria of the Temple of Life rewards those who rid the land of them. Good experience for a new adventurer, and it can be done over and over.",
+ "parts": [
+  { "title": "The pelts", "steps": [
+   {"do": "Kill rabid wolves for their pelts. Their bite makes you ill.", "at": [["a rabid wolf", "qeytoqrg"], ["a rabid wolf", "qey2hh1"], ["a rabid wolf", "northkarana"], ["a rabid wolf", "eastkarana"]], "get": ["Diseased Wolf Pelt"]},
+   {"do": "Give a pelt to Priestess Caulria.", "at": [["Priestess Caulria", "qeynos2", [-133, -604]]], "give": ["Diseased Wolf Pelt"], "get": ["Experience and a cure for disease"], "note": "Go up in the rings of purple light by the Temple of Life: she is in the room high above."}
+  ] }
+ ]
+}

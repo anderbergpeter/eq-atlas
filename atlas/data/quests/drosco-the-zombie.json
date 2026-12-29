@@ -1,0 +1,22 @@
+{
+ "id": "drosco-the-zombie",
+ "name": "Drosco the Zombie",
+ "also": ["Wolten Grafe", "Thunder Staff", "Order of Thunder"],
+ "kind": "quest",
+ "classes": ["Cleric", "Paladin"],
+ "level": "8+",
+ "era": "Classic",
+ "start": ["Wolten Grafe", "qeynos"],
+ "rewards": ["Thunder Staff"],
+ "source": "https://wiki.project1999.com/Drosco_the_Zombie_(good)",
+ "checked": "2026-12-29",
+ "about": "Drosco went under cover among the Bloodsabers for the Temple of Thunder, and was found out. Now he is a zombie in the sewers under Qeynos. Wolten Grafe gives a staff for proof of what became of him.",
+ "parts": [
+  { "title": "Drosco", "steps": [
+   {"do": "Take the mission from Wolten Grafe. He must like you at least warmly.", "at": [["Wolten Grafe", "qeynos", [-189, -553]]], "say": ["Hail, Wolten Grafe", "I wish to join the cause.", "What dangerous mission?"], "get": ["Tattered Note"], "optional": true},
+   {"do": "Kill Drosco, level 8 to 10, until he has the medallion. It is rare, and he is back after 20 minutes.", "at": [["Drosco", "qcat", [412, -24]]], "get": ["A Sealed Letter", "Order of Thunder"]},
+   {"do": "Give any letters he had to Wolten Grafe for experience.", "at": [["Wolten Grafe", "qeynos", [-189, -553]]], "give": ["A Sealed Letter"], "get": ["Experience and coin"], "optional": true},
+   {"do": "Give the medallion to Wolten Grafe.", "at": [["Wolten Grafe", "qeynos", [-189, -553]]], "give": ["Order of Thunder"], "get": ["Thunder Staff"]}
+  ] }
+ ]
+}

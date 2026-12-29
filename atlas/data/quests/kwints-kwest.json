@@ -1,0 +1,22 @@
+{
+ "id": "kwints-kwest",
+ "name": "Kwint's Kwest",
+ "also": ["Guard Kwint", "Earron Huntlan"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Guard Kwint", "qeynos"],
+ "rewards": ["Coin"],
+ "source": "https://wiki.project1999.com/Kwint's_Kwest",
+ "checked": "2026-12-29",
+ "about": "Guard Kwint sends newcomers to the Lion's Mane, and gets a free drink for each one who says so. A short errand inside the walls of Qeynos, good as a very first quest.",
+ "parts": [
+  { "title": "The ale", "steps": [
+   {"do": "Hail Guard Kwint, who walks a round in the city.", "at": [["Guard Kwint", "qeynos", [183, -66]]], "say": ["Hail, Guard Kwint"], "optional": true},
+   {"do": "Tell Earron Huntlan in the Lion's Mane who sent you.", "at": [["Earron Huntlan", "qeynos", [254, -191]]], "say": ["Kwint sent me."], "get": ["A note for a free ale"]},
+   {"do": "Give the note to Guard Kwint.", "at": [["Guard Kwint", "qeynos", [183, -66]]], "give": ["A note for a free ale"], "get": ["Coin"], "note": "And a better name in Qeynos."}
+  ] }
+ ],
+ "unsure": "The wiki gives two places for the guard, -12, -265 and 183, -66."
+}

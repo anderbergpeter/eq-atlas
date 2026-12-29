@@ -1,0 +1,22 @@
+{
+ "id": "meronas-brother",
+ "name": "Merona's Brother",
+ "also": ["Merona Castekin", "Ronn Castekin", "Band of Tunare", "Ring of Pine"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "4+",
+ "era": "Classic",
+ "start": ["Merona Castekin", "qrg"],
+ "rewards": ["Band of Tunare", "Ring of Pine"],
+ "source": "https://wiki.project1999.com/Merona's_Brother",
+ "checked": "2026-12-29",
+ "about": "Merona Castekin in Surefall Glade has not heard from her brother Ronn since he went to Qeynos. What is left of him is in the sewers.",
+ "parts": [
+  { "title": "The brother", "steps": [
+   {"do": "Hear what is wanted. Can be skipped.", "at": [["Merona Castekin", "qrg", [139, -106]]], "say": ["Hail, Merona Castekin", "Who is your brother?"], "optional": true},
+   {"do": "Ask Sneed Galliway in North Qeynos where Ronn went.", "at": [["Sneed Galliway", "qeynos2", [132, 240]]], "say": ["Hail, Sneed Galliway", "Where is Ronn Castekin?"], "optional": true},
+   {"do": "Kill the skeleton Ronn Castekin in the sewers, near the way in from the pond by the monks of the Silent Fist.", "at": [["Ronn Castekin", "qcat", [860, 43]]], "get": ["Torn Parchment"]},
+   {"do": "Bring the parchment to Merona Castekin.", "at": [["Merona Castekin", "qrg", [139, -106]]], "give": ["Torn Parchment"], "get": ["Band of Tunare", "Ring of Pine"], "note": "You get one thing at random: most often food or a bandage, with luck one of the two rings. It can be done again."}
+  ] }
+ ]
+}

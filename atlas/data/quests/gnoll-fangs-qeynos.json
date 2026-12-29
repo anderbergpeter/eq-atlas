@@ -1,0 +1,23 @@
+{
+ "id": "gnoll-fangs-qeynos",
+ "name": "Gnoll Fangs in Qeynos",
+ "also": ["Moonstones Quest", "Captain Tillin", "Gnoll Fang", "McNeal Jocub"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "4+",
+ "era": "Classic",
+ "start": ["Captain Tillin", "qeynos"],
+ "rewards": ["Moonstone", "Black Burrow Stout"],
+ "source": "https://wiki.project1999.com/Moonstones_Quest",
+ "checked": "2026-12-29",
+ "about": "Captain Tillin of the Qeynos guards pays for the fangs of the Blackburrow gnolls. Handing them in is one of the quickest ways through the first levels in Qeynos, and it can be done over and over.",
+ "parts": [
+  { "title": "The fangs", "steps": [
+   {"do": "Kill gnolls of any kind for their fangs.", "at": [["a gnoll", "blackburrow"]], "get": ["Gnoll Fang"]},
+   {"do": "Give a fang to Captain Tillin in the arena.", "at": [["Captain Tillin", "qeynos", [37, -512]]], "give": ["Gnoll Fang"], "get": ["Moonstone"], "note": "He also gives experience, most of it before level 15. He takes the fangs even from those he does not trust."}
+  ] },
+  { "title": "The moonstones", "steps": [
+   {"do": "Give moonstones to McNeal Jocub in Fish's Ale, up to four at a time. Next to no experience: a shop pays about as well.", "at": [["McNeal Jocub", "qeynos", [-244, -261]]], "say": ["Hail, McNeal Jocub", "Running low on what?"], "give": ["Moonstone"], "get": ["Black Burrow Stout"], "optional": true}
+  ] }
+ ]
+}

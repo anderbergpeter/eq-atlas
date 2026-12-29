@@ -1,0 +1,20 @@
+{
+ "id": "rabid-grizzlies",
+ "name": "Rabid Grizzlies",
+ "also": ["Priestess Caulria", "Putrid Bear Hide"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "8+",
+ "era": "Classic",
+ "start": ["Priestess Caulria", "qeynos2"],
+ "rewards": ["Spell: Endure Disease"],
+ "source": "https://wiki.project1999.com/Rabid_Grizzlies",
+ "checked": "2026-12-29",
+ "about": "There are bears with rabies too. Priestess Caulria pays for the hides with a spell scroll, coin and experience, and it can be done over and over.",
+ "parts": [
+  { "title": "The hides", "steps": [
+   {"do": "Kill rabid grizzlies, level 7 to 10, for a putrid hide.", "at": [["a rabid grizzly", "qeytoqrg"], ["a rabid grizzly", "qey2hh1"], ["a rabid grizzly", "northkarana"]], "get": ["Putrid Bear Hide"]},
+   {"do": "Give the hide to Priestess Caulria.", "at": [["Priestess Caulria", "qeynos2", [-133, -604]]], "give": ["Putrid Bear Hide"], "get": ["Spell: Endure Disease"], "note": "Go up in the rings of purple light by the Temple of Life: she is in the room high above. You also get about 2 platinum and are cured of disease."}
+  ] }
+ ]
+}

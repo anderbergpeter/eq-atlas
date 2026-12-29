@@ -1,0 +1,20 @@
+{
+ "id": "bone-chips-qeynos",
+ "name": "Bone Chips for the Temple of Life",
+ "also": ["Lashun Novashine", "Bone Chips Qeynos"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Lashun Novashine", "qeynos2"],
+ "rewards": ["A small healing"],
+ "source": "https://wiki.project1999.com/Bone_Chips_Qeynos",
+ "checked": "2026-12-29",
+ "about": "Lashun Novashine of the Temple of Life takes the bones of the undead. It pays in a good name with the Priests of Life, which paladins need for SoulFire.",
+ "parts": [
+  { "title": "The bones", "steps": [
+   {"do": "Kill skeletons for two bone chips.", "at": [["a decaying skeleton", "qeytoqrg"]], "get": ["Bone Chips"]},
+   {"do": "Give Lashun Novashine exactly two bone chips, unstacked. More than two are wasted.", "at": [["Lashun Novashine", "qeynos2", [243, 313]]], "say": ["Hail, Lashun Novashine"], "give": ["Bone Chips"], "get": ["A small healing"], "note": "He stands by the big pool at the temple, or in front of the monks, about 20 minutes at each place, and goes for a walk outside the gate between them. 2 gold instead of bones works too."}
+  ] }
+ ]
+}
