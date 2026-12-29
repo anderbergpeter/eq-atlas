@@ -1,5 +1,6 @@
 // Shared look: one set of uniforms and one chunk of GLSL give every surface the same sun, sky, haze and shadows.
 import * as THREE from 'three';
+import { noise, waves } from './paint.js';
 
 /** a phone or a tablet: its browser closes the page when it takes more than about a gigabyte, so everything is kept smaller there */
 export const LEAN = typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches;
@@ -77,19 +78,21 @@ vec3 leafLit(vec3 alb, vec3 n, vec3 wp, float ao, float sh, vec3 v){
 }
 `;
 
-export const mat = (o) => { const m = new THREE.ShaderMaterial({ ...o, uniforms: { ...U, ...(o.uniforms || {}) }, vertexShader: COMMON + o.vertexShader, fragmentShader: '#define FRAG\n' + COMMON + o.fragmentShader }); m.toneMapped = false; return m; };
+/** Every surface is drawn by a program of its own, and a graphics card needs from a tenth of a second up to two seconds to build one. Built when
+ * the first thing with that surface came into view, it held everything up: a tap was answered seconds later. So each is asked for ahead of time,
+ * all at once and beside the rest, and whoever is about to draw waits for them behind the loading bar */
+let made = [], asked = null;
+export async function warm(r, more) { if (more) { made ||= []; more(); } if (!made) return; asked ||= new THREE.Scene(); const s = new THREE.Scene(); const l = made; made = more ? null : []; for (const m of l) { const q = new THREE.Mesh(new THREE.BufferGeometry(), m); q.frustumCulled = false; s.add(q); } if (!s.children.length) return; asked.children.push(...s.children); /* kept: a program nobody uses is thrown away */ const old = r.getRenderTarget(); warm.rt ||= new THREE.WebGLRenderTarget(4, 4); r.setRenderTarget(warm.rt); const done = r.compileAsync(s, new THREE.Camera()); r.setRenderTarget(old); await Promise.race([done, new Promise((k) => setTimeout(k, 12000))]); }
+/** from now on only what is named by warm(r, more) */
+warm.done = () => { made = null; };
+export const mat = (o) => { const m = new THREE.ShaderMaterial({ ...o, uniforms: { ...U, ...(o.uniforms || {}) }, vertexShader: COMMON + o.vertexShader, fragmentShader: '#define FRAG\n' + COMMON + o.fragmentShader }); m.toneMapped = false; if (made) made.push(m); return m; };
 export const depthMat = (o) => mat({ ...o, fragmentShader: o.fragmentShader || 'void main(){ gl_FragColor=vec4(1.); }' });
 
 // ---------- tiling noise + water normals ----------
-export function makeNoise(size = 512) { // tiling gradient noise, four independent channels
-  const d = new Uint8Array(size * size * 4); const fade = (t) => t * t * t * (t * (t * 6 - 15) + 10);
-  for (let c = 0; c < 4; c++) { const f = new Float32Array(size * size); let amp = 1; for (let o = 0; o < 6; o++) { const n = 4 << o; const g = new Float32Array(n * n * 2); let r = 97 + c * 131 + o * 17; for (let i = 0; i < n * n; i++) { r = (r * 16807) % 2147483647; const a = r / 2147483647 * 6.2831853; g[i * 2] = Math.cos(a); g[i * 2 + 1] = Math.sin(a); } for (let y = 0; y < size; y++) { const fy = y / size * n, Y = fy | 0, v = fy - Y, Y1 = (Y + 1) % n, fv = fade(v); for (let x = 0; x < size; x++) { const fx = x / size * n, X = fx | 0, u = fx - X, X1 = (X + 1) % n, fu = fade(u); const i0 = (Y * n + X) * 2, i1 = (Y * n + X1) * 2, i2 = (Y1 * n + X) * 2, i3 = (Y1 * n + X1) * 2; const p0 = g[i0] * u + g[i0 + 1] * v, p1 = g[i1] * (u - 1) + g[i1 + 1] * v, p2 = g[i2] * u + g[i2 + 1] * (v - 1), p3 = g[i3] * (u - 1) + g[i3 + 1] * (v - 1); const a = p0 + (p1 - p0) * fu, b = p2 + (p3 - p2) * fu; f[y * size + x] += (a + (b - a) * fv) * amp; } } amp *= 0.56; } let m = 0; for (const v of f) m += v * v; m = Math.sqrt(m / f.length); for (let i = 0; i < f.length; i++) d[i * 4 + c] = Math.max(0, Math.min(255, 127.5 + f[i] / m * 46)); }
+export function makeNoise(size = 512, d = noise(size)) { // tiling gradient noise, four independent channels: worked out in paint.js
   const t = new THREE.DataTexture(d, size, size, THREE.RGBAFormat); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.needsUpdate = true; return t;
 }
-export function makeWaves(size = 256) {
-  const h = new Float32Array(size * size), gx = new Float32Array(size * size), gy = new Float32Array(size * size); let r = 4711; const R = () => (r = (r * 16807) % 2147483647) / 2147483647;
-  for (let k = 0; k < 72; k++) { const m = 2 + Math.pow(R(), 1.6) * 26, a = (R() - 0.5) * 2.6 + 0.6; const kx = Math.round(Math.cos(a) * m), ky = Math.round(Math.sin(a) * m); const l = Math.hypot(kx, ky); if (l < 1.5) continue; const A = Math.pow(l, -1.35), ph = R() * 6.283; for (let y = 0; y < size; y++) for (let x = 0; x < size; x++) { const p = (kx * x + ky * y) / size * 6.283185 + ph; const s = Math.sin(p), c = Math.cos(p); const i = y * size + x; h[i] += A * s; gx[i] += A * kx * c; gy[i] += A * ky * c; } }
-  let mg = 0; for (let i = 0; i < h.length; i++) mg = Math.max(mg, Math.abs(gx[i]), Math.abs(gy[i])); const d = new Uint8Array(size * size * 4); for (let i = 0; i < h.length; i++) { d[i * 4] = 127.5 + gx[i] / mg * 127; d[i * 4 + 1] = 127.5 + gy[i] / mg * 127; d[i * 4 + 2] = Math.max(0, Math.min(255, 127 + h[i] * 60)); d[i * 4 + 3] = 255; }
+export function makeWaves(size = 256, d = waves(size)) {
   const t = new THREE.DataTexture(d, size, size, THREE.RGBAFormat); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.anisotropy = 8; t.needsUpdate = true; return t;
 }
 

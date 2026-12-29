@@ -5,7 +5,7 @@
 //   every frame: N.update(camera, seconds, dt, screenHeight)
 import * as THREE from 'three';
 import { idle } from './idle.js';
-import { wingPoses } from './wings.js';
+import { wingPoses } from './wings.js'; import { paint, painted, relief } from '../js/paint.js';
 
 const KIND = { skin: 0, bone: 1, cloth: 2, leather: 3, metal: 4, hair: 5, scale: 6, belly: 7, wing: 8, horn: 9, glow: 10, energy: 11, lava: 12, wet: 13, mail: 14, jelly: 15, ember: 16, flesh: 17, spirit: 18 };
 const ROUGH = [.62, .7, .95, .6, .34, .7, .56, .55, .78, .38, 1, .5, .55, .22, .4, .10, .6, .54, .42], MAXB = 42, MAXS = 14;
@@ -13,11 +13,8 @@ const ROUGH = [.62, .7, .95, .6, .34, .7, .56, .55, .78, .38, 1, .5, .55, .22, .
 export const LEVELS = { full: 230, mid: 70, far: 7, move: 48, reach: 900 };
 
 // ---------- one small tiling picture with all fine relief: scales, which scale, wrinkles, weave ----------
-let detail; function detailTex() {
-  if (detail) return detail; const S = 512, C = 26, d = new Uint8Array(S * S * 4); let r = 7; const R = () => (r = (r * 16807) % 2147483647) / 2147483647; const px = [], py = [], id = []; for (let i = 0; i < C * C; i++) { px.push(.5 + (R() - .5) * .72); py.push(.5 + (R() - .5) * .72); id.push(R()); }
-  const wr = new Float32Array(S * S); for (let o = 0; o < 5; o++) { const n = 6 << o, g = []; for (let i = 0; i < n * n; i++) g.push(R()); for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) { const u = x / S * n, v = y / S * n, X = u | 0, Y = v | 0, f = (t) => t * t * (3 - 2 * t), a = f(u - X), b = f(v - Y), q = (i, j) => g[(X + i) % n + (Y + j) % n * n]; const h = (q(0, 0) * (1 - a) + q(1, 0) * a) * (1 - b) + (q(0, 1) * (1 - a) + q(1, 1) * a) * b; wr[x + y * S] += (1 - Math.abs(h * 2 - 1)) * Math.pow(.56, o); } }
-  for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) { const u = x / S * C, v = y / S * C, X = u | 0, Y = v | 0; let a = 9, b = 9, k = 0; for (let j = -1; j < 2; j++) for (let i = -1; i < 2; i++) { const c = (X + i + C) % C + (Y + j + C) % C * C, e = Math.hypot(X + i + px[c] - u, Y + j + py[c] - v); if (e < a) { b = a; a = e; k = c; } else if (e < b) b = e; } const e = Math.min(1, (b - a) * 2.6), i = (x + y * S) * 4; d[i] = 255 * Math.min(1, Math.sqrt(e) * .78 + .22 * (1 - a)); d[i + 1] = 255 * id[k]; d[i + 2] = Math.min(255, wr[x + y * S] * 120); const wx = Math.sin(x / S * 6.2832 * 64), wy = Math.sin(y / S * 6.2832 * 64); d[i + 3] = 127 + 60 * ((x >> 2 ^ y >> 2) & 1 ? wx * wx : wy * wy) + 50 * R(); }
-  detail = new THREE.DataTexture(d, S, S, THREE.RGBAFormat); detail.wrapS = detail.wrapT = THREE.RepeatWrapping; detail.magFilter = THREE.LinearFilter; detail.minFilter = THREE.LinearMipmapLinearFilter; detail.generateMipmaps = true; detail.anisotropy = 4; detail.needsUpdate = true; return detail;
+let detail; function detailTex(d) { // worked out in js/paint.js, beside the page
+  if (detail) return detail; d ||= relief(); const S = 512; detail = new THREE.DataTexture(d, S, S, THREE.RGBAFormat); detail.wrapS = detail.wrapT = THREE.RepeatWrapping; detail.magFilter = THREE.LinearFilter; detail.minFilter = THREE.LinearMipmapLinearFilter; detail.generateMipmaps = true; detail.anisotropy = 4; detail.needsUpdate = true; return detail;
 }
 
 const VS = /* glsl */`
@@ -86,9 +83,11 @@ class Rig {
 
 export class Named {
   constructor(gfx, base = './named/', query = '') { this.g = gfx; this.base = base; this.query = query; this.models = new Map(); this.figures = []; this.group = new THREE.Group(); this.shade = new THREE.Group(); this.moving = 0; this._f = new THREE.Frustum(); this._m = new THREE.Matrix4(); this._s = new THREE.Sphere(); this.depth = null; }
-  async load() { const r = await fetch(this.base + 'named.json' + this.query); if (!r.ok) throw new Error('named.json: ' + r.status); return this.list = (await r.json()).named; }
+  async load() { if (!detail) { detailTex(await paint('relief')); painted(); } const r = await fetch(this.base + 'named.json' + this.query); if (!r.ok) throw new Error('named.json: ' + r.status); return this.list = (await r.json()).named; }
   model(n) { if (!this.models.has(n)) this.models.set(n, (async () => { const r = await fetch(this.base + 'models/' + n + '.bin' + this.query); if (!r.ok) throw new Error(n + '.bin: ' + r.status); const b = await r.arrayBuffer(), l = new DataView(b).getUint32(4, true), h = JSON.parse(new TextDecoder().decode(new Uint8Array(b, 8, l))), o = 8 + l; h.lods.forEach((L) => { const A = (T, at, n, s, norm) => new THREE.BufferAttribute(new T(b, o + at, n * s), s, norm); L.at = { aP: A(Int16Array, L.pos, L.n, 4, true), aN: A(Int8Array, L.nor, L.n, 4, true), aC: A(Uint8Array, L.col, L.n, 4, true), aB: A(Uint8Array, L.bi, L.n, 4, false), aW: A(Uint8Array, L.bw, L.n, 4, true), aU: A(Float32Array, L.uv, L.n, 2, false) }; L.ix = new Uint16Array(b, o + L.idx, L.ni); L.geo = new Map(); }); return h; })()); const p = this.models.get(n); p.catch(() => { if (this.models.get(n) === p) this.models.delete(n); }); /* it may come the next time */ return p; }
   geometry(M, l, gear) { const L = M.lods[l], key = gear.join(); if (!L.geo.has(key)) { const g = new THREE.BufferGeometry(); for (const k in L.at) g.setAttribute(k, L.at[k]); g.setAttribute('position', L.at.aP); const on = Object.entries(L.parts).filter(([k]) => k === 'body' || (k[0] === '!' ? !k.slice(1).split('|').some((g) => gear.includes(g)) : gear.includes(k))).map(([, [a, n]]) => L.ix.subarray(a, a + n)); const I = new Uint16Array(on.reduce((a, b) => a + b.length, 0)); let o = 0; for (const a of on) { I.set(a, o); o += a.length; } g.setIndex(new THREE.BufferAttribute(I, 1)); g.boundingSphere = new THREE.Sphere(new THREE.Vector3(), 1e6); L.geo.set(key, g); } return L.geo.get(key); }
+  /** the kinds of surface a figure is drawn with, for whoever wants them built ahead of time */
+  surfaces() { const { mat, depthMat } = this.g, o = { vertexShader: VS, side: THREE.DoubleSide }; return [mat({ ...o, fragmentShader: FS }), mat({ ...o, fragmentShader: FS, transparent: true }), depthMat(o)]; }
   /** one named at a place; e is an entry of named.json (or anything with model and look) */
   async spawn(e, pos = new THREE.Vector3(), yaw = 0) {
     const M = await this.model(e.model), look = e.look || {}, rig = new Rig(M.bones, idle[M.name] ? M.name : M.name.split('-')[0], M.wings === undefined ? M.wings = wingPoses(M) : M.wings), pal = [], fin = [], stn = [], names = Object.keys(M.slots); let clear = !!look.ghost, jelly = false;

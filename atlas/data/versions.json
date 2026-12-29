@@ -1,5 +1,17 @@
 [
  {
+  "v": "0.1.88",
+  "at": "2026-12-29T10:17Z",
+  "new": [
+   "Everything answers faster: what held the page up for a second or two, when the first picture, the first house or the first of the named was drawn, is now made ready behind the loading bar",
+   "On a phone far less is drawn at a time, above all in Kael Drakkel and in the forests, where the page was closed by the phone",
+   "On a slow computer the graphics step down after some seconds instead of minutes",
+   "West Cabilis: the pit on the way to the Lake of Ill Omen is filled, and the hill no longer covers the court on the way to the Swamp of No Hope",
+   "Velketor's Labyrinth: nobody falls through beside the way in any more",
+   "Cobwebs let one through, as in the game"
+  ]
+ },
+ {
   "v": "0.1.87",
   "at": "2026-12-29T09:16Z",
   "new": [

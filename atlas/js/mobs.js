@@ -1,13 +1,13 @@
 // The named of Norrath in the world: each stands where it stands in the game. A model is fetched when one comes near it or looks it up.
 import * as THREE from 'three';
-import { U, mat, depthMat, LEAN, LIGHT } from './gfx.js';
+import { U, mat, depthMat, warm, LEAN, LIGHT } from './gfx.js';
 import { Named } from '../named/figures.js';
 const NEAR = LEAN ? 1800 : 3600, FAR = LEAN ? 2400 : 4600, MOST = LEAN ? [10, 6, 4][LIGHT] : 1e3; // out in the open: how close the camera comes before one is put out, and how far off it is taken in again
 const OWN = new Set(['kael', 'unrest', 'karnor']); // here one stands on a floor, not on the land
 export const plain = (s) => String(s ?? '').toLowerCase().replace(/[`'´’]/g, '');
 export class Mobs {
   constructor(app) { this.app = app; this.list = []; this.out = new Map(); this.on = true; this.t = 0; try { this.on = localStorage.getItem('norrath-mobs') !== '0'; } catch {} }
-  async load() { const a = this.app, v = '?v=' + (window.V?.js || ''); this.N = new Named({ U, mat, depthMat }, './named/', v); this.N.lean = LEAN; const [l, at] = await Promise.all([this.N.load(), fetch('./data/named.json?v=' + (window.V?.js || '') + (window.V?.data || '')).then((r) => r.json())]);
+  async load() { const a = this.app, v = '?v=' + (window.V?.js || ''); this.N = new Named({ U, mat, depthMat }, './named/', v); this.N.lean = LEAN; warm(a.r, () => this.N.surfaces()); const [l, at] = await Promise.all([this.N.load(), fetch('./data/named.json?v=' + (window.V?.js || '') + (window.V?.data || '')).then((r) => r.json())]);
     for (const e of l) { const p = at[e.id], w = a.W.zones[e.zone]; if (!p || !w) continue; const open = w.kind === 'surface' || w.kind === 'ocean'; this.list.push(Object.assign(e, { at: new THREE.Vector3(p[0] + w.off[0], p[1] + w.y, p[2] + w.off[1]), yaw: p[3], room: p[4], tall: p[5], roof: p[6] || 1e3, ring: p[8], phone: p[9] || 1e3, built: !!p[7] || OWN.has(e.zone), open })); }
     a.scene.add(this.N.group); a.shadows.scene.add(this.N.shade); a.labels.mobs(this.list); this.ready = true; }
   find(id) { return this.list.find((e) => e.id === id); }
