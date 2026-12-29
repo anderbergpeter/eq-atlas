@@ -1,0 +1,8 @@
+// An undine spirit of the Plane of Sky: a small dark cloud that hangs low over the ground, and in it a pair of yellow eyes.
+import { Body, add, ball, egg, tube, frame, fbm, noise } from '../sculpt.mjs';
+export default () => {
+  const Y = 5.2, rig = { root: [null, [0, Y, 0]], raysA: ['root', [0, Y, 0]], raysB: ['root', [0, Y - 1, 0]] }, B = new Body('undine', rig, { cloud: { c: '#0e1016', kind: 'spirit' }, eye: { c: '#f0c020', kind: 'glow' } }); B.reach = 7; B.far = .12; B.farTris = 420; B.aoR = .5; B.angle = 1.2;
+  const P = B.piece('cloud', { cell: .05, slot: 'cloud', tris: [6000, 1300], soft: .12, k: .35 }); P.add(egg([0, Y, 0], [1.25, 1.0, 1.1]), 'root', 0); for (let i = 0; i < 11; i++) { const a = i * 2.4, r = .55 + .5 * noise(i * 3.1, 1, 2), y = Y + 1.1 * (noise(i * 2.3, 4, 1) - .45) * 1.6; P.add(ball([Math.sin(a) * r, y, Math.cos(a) * r - .1], .42 + .30 * noise(i, 7, 3)), i % 2 ? 'raysA' : 'root', .35); } for (let i = 0; i < 5; i++) { const a = i * 1.26 + .4, s = [Math.sin(a) * .7, Y - .6, Math.cos(a) * .6]; P.add(tube([s, add(s, [.2 * Math.sin(a * 3), -.8, .1]), add(s, [.35 * Math.sin(a * 3 + 1), -1.6 - .5 * noise(i, 2, 2), .1])], [.42, .26, .03], { n: 8 }), 'raysB', .3); }
+  P.warp = (x, y, z, d) => Math.abs(d) < .5 ? -.30 * fbm(x * 1.3, y * 1.3, z * 1.3) + .10 : 0; P.paint = (p) => { const v = .6 + .9 * fbm(p[0] * 1.2, p[1] * 1.2, p[2] * 1.2); return [v, v, v]; };
+  const E = B.piece('eyes', { cell: .022, slot: 'eye', tris: [400, 90], k: 0 }); for (const q of [-1, 1]) { let z = 2.2; while (z > .4 && P.d(q * .34, Y + .18, z) > -.02) z -= .02; E.add(egg([q * .34, Y + .18, z], [.17, .085, .07], frame([q * .3, 1, 0])), 'root'); } E.paint = () => [1, 1, 1]; return B;
+};

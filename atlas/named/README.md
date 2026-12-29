@@ -252,6 +252,12 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `sarnak-golem` | Construct of Sathir and The Bridge Keeper |
 | `hand-iksar` | Hangnail of Karnor's Castle: a hand taller than a man, with a ring and a spiked dome over the wrist |
 | `mermaid`, `shark` | the kelpmaidens and the sharks of Kedge Keep |
+| `tentacle`, `wisp` | the tentacle terrors of Unrest; will-o'-the-wisps |
+| `barracuda` | the corrupted barracuda of the Lake of Ill Omen |
+| `undine` | the undine spirits of the Plane of Sky |
+| `harpy` | the sprited harpies of the Plane of Sky; they hang in the air |
+| `scorpikis` | Impaler Tzilug and Modani Qu`Loni of the Overthere |
+| `skeleton-sarnak` | Xenevorash |
 | `erudite` | the erudites and their ghosts in the Hole, Jelquar the Soulslayer; `gear` hood, skirt, sword, hair |
 | `panda`, `sabertooth`, `snake` | Giang Yin, Snowbeast and Slyder the Ancient of the Stonebrunt Mountains |
 | `sarnak`, `dartain` | the royal house of Chardok; Dartain the Lost |
