@@ -14,7 +14,7 @@
  "parts": [
   { "title": "The venom", "steps": [
    {"do": "Talk to Toxdil", "at": [["Toxdil", "freportw", [631, 200]]], "say": ["Hail, Toxdil", "What deadly liquid?"], "optional": true},
-   {"do": "Kill a giant rattlesnake or an asp", "note": "Poisonous snakes of the Commonlands, for two venom sacs.", "at": [["a giant rattlesnake", "commons"], ["an asp", "commons"]], "get": ["Snake Venom Sac"]},
+   {"do": "Kill an asp or a giant rattlesnake", "note": "For two venom sacs. The asps are level 10, the rattlesnakes level 8.", "at": [["an asp", "commons"], ["a giant rattlesnake", "sro"]], "get": ["Snake Venom Sac"]},
    {"do": "Give the two sacs and 20 gold to Toxdil", "note": "The wall to walk through is in the north of the yard for new adventurers.", "at": [["Toxdil", "freportw", [631, 200]]], "give": ["Snake Venom Sac"], "get": ["Snake Venom"]}
   ] }
  ]
