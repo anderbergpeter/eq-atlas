@@ -1,7 +1,7 @@
 // What stands in each picture of the item window. The numbers are those that the game gives its own pictures, so that a thing looks like
 // itself; the shapes, colours and stuffs are built here by us, after the look of the game and with nothing taken from it.
 import { at, put, cut, and, or, melt, rough, slab, poly, bend, blade, add, sub, mul, norm, clamp, smooth, ball, egg, box, limb, tube, ring, curve, noise, fbm } from './draw.mjs';
-import { headAt, face } from '../bodies/parts.mjs'; import { Piece } from '../sculpt.mjs';
+import { wares } from './wares.mjs'; import { headAt, face } from '../bodies/parts.mjs'; import { Piece } from '../sculpt.mjs';
 const P = (f, c, k, p, o) => ({ f, c, k, p, ...o }), Q = Math.PI / 4, TL = { rz: Q }, TR = { rz: -Q }, steel = '#aeb4bc', dark = '#3a3a40', gold = '#d9a02e', wood = '#6b4424', bone = '#d8d2b0', leather = '#5a3a20';
 const cyl = (r, y0, y1, r1 = r) => (x, y, z) => { const t = clamp((y - y0) / (y1 - y0)); return Math.max((Math.hypot(x, z) - r - (r1 - r) * t) * .95, y0 - y, y - y1); }, band = (R, t, h, o = 0) => (x, y, z) => Math.max(Math.abs(Math.hypot(x, z) - R - o * y) - t, Math.abs(y) - h) - .012, ang = (p) => Math.atan2(p[0], p[2]);
 const leaf = (w, k = .12) => (t) => w * (t < k ? .55 + .45 * t / k : 1) * (t > .82 ? Math.sqrt(Math.max(0, (1 - t) / .18)) : 1), leafy = (w) => (t) => w * (.35 + 1.5 * t * (1.25 - t)) * (t > .75 ? Math.max(0, (1 - t) / .25) ** .7 : 1), wrap = (c, d = .45, s = 26) => (p) => d + (1 - d) * smooth(-.5, .5, Math.sin(p[1] * s + p[0] * 9));
@@ -189,3 +189,4 @@ export const THINGS = {
   1156: () => vial('#20b41c'), 1157: () => vial('#d01c1c'), 1159: () => vial('#2c6cd0'),
   1200: () => [0, 1, 2, 3, 4, 5, 6].map((i) => { const a = -.9 + i * .30, L = .85 + .15 * Math.sin(i * 2); return P(at(blade(0, 1.35 * L, leafy(.13), .04, (t) => .15 * t * t * Math.sign(a + .01)), { p: [-.45, -.75, i * .02], rz: -a * .75 - .45 }), i & 1 ? '#5c8c3c' : '#7ca45c', 'leather'); }),
 };
+Object.assign(THINGS, wares({ P, cyl, leafy, pouch, strap, helm, coif, cloakI, shieldR, bow, axe, flask, vial, wine, mug, RR, steel }));

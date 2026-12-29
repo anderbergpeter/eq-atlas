@@ -1,6 +1,7 @@
 // Facts, lore and loot of the named, for the card in the gallery and in the atlas.
 //   const F = new Facts(); await F.load();
 //   panel.innerHTML = '…' + F.html('lord-nagafen'); F.wire(panel);
+//   for one who keeps a shop: const list = await F.vendors(); … await F.goods(); panel.innerHTML = '…' + F.shop(list[0]); F.wire(panel);
 // The numbers come from the P99 wiki, the sentences are our own. The signs beside the loot are drawn here.
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const and = (l, w = 'and') => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' ' + w + ' ' + l.at(-1);
@@ -25,6 +26,19 @@ export class Facts {
     })().catch((e) => { this.ready = null; throw e; });
   }
   has(id) { return id in this.facts; }
+  /** those who keep a shop, in the same form as the named; `sells` is what they always have. Read once, however often it is asked for */
+  vendors() { return this.keepers ||= this.read('vendors.json').then((j) => j.vendors.map((e) => Object.assign(e, { shop: true }))).catch((e) => { this.keepers = null; throw e; }); }
+  /** what the goods cost and what their item windows say; wanted before shop() is drawn */
+  goods() { return this.stock ||= Promise.all([this.load(), this.read('goods.json')]).then(([, j]) => { for (const n in j.items) this.items[n] ||= j.items[n]; this.prices = j.prices; this.reckoned = new Set(j.reckoned); return j; }).catch((e) => { this.stock = null; throw e; }); }
+  async read(file) { const r = await fetch(new URL(file + this.v, this.base)); if (!r.ok) throw new Error(file + ': ' + r.status); return r.json(); }
+  /** copper in the coins of the game */
+  coins(c) { const n = [Math.floor(c / 1000), Math.floor(c / 100) % 10, Math.floor(c / 10) % 10, c % 10], w = ['platinum', 'gold', 'silver', 'copper']; return `<span class="nf-price">${n.map((v, i) => v ? `<span title="${v} ${w[i]}">${v}<i class="nf-coin ${w[i]}" aria-hidden="true"></i><span class="nf-sr"> ${w[i]} </span></span>` : '').join('')}</span>`; }
+  /** the card of one who keeps a shop: all that is for sale, with prices */
+  shop(e) {
+    const spell = (n) => this.items[n]?.kind === 'spell', one = (n) => { const i = this.items[n]; if (!i) return ''; const l = spell(n) && / level (\d+)$/.exec(i.lines[0]), c = this.prices[n]; return `<li><a href="${esc(wiki(i.page || n))}" target="_blank" rel="noopener" data-nf-item="${esc(n)}">${sign(i.kind)}<span>${esc(n.replace(/^(Spell|Song): /, ''))}</span></a><small>${l ? `<span class="nf-lv">level ${l[1]}</span>` : ''}${c ? (this.reckoned.has(n) ? 'about ' : '') + this.coins(c) : 'price not known'}</small></li>`; };
+    const L = e.sells || [], part = (t, l) => l.length ? `<h3>${t}</h3><ul class="nf-loot nf-shop">${l.map(one).join('')}</ul>` : ''; if (!L.length) return '<div class="nf"><p class="nf-hint">Nothing for sale is known.</p></div>';
+    return `<div class="nf"><h3>For sale</h3><p class="nf-hint">Always in stock, at the best price. You pay more with low charisma or bad faction.</p>${part('Songs', L.filter((n) => n.startsWith('Song: ')))}${part('Spells', L.filter((n) => spell(n) && !n.startsWith('Song: ')))}${L.some(spell) ? part('Other goods', L.filter((n) => !spell(n))) : part('', L).replace('<h3></h3>', '')}</div>`;
+  }
 
   html(id) {
     const f = this.facts[id]; if (!f) return '';
