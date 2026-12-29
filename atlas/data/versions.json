@@ -1,5 +1,15 @@
 [
  {
+  "v": "0.1.86",
+  "at": "2026-12-29T09:02Z",
+  "new": [
+   "Erudin: the rock over the hall under the city wall is back. One goes in by the ramp in the cliff, as in the game, and no longer looks down into an open pit",
+   "Lake of Ill Omen: Professor Akabao stands on the platform, not in the grass under it",
+   "Eastern Wastes: Firbrand the Black stands on the floor of the orcs' hall, not under it",
+   "Great Divide: the pit before the door of Velketor's Labyrinth is filled, so nobody falls through there"
+  ]
+ },
+ {
   "v": "0.1.85",
   "at": "2026-12-29T08:27Z",
   "new": [
