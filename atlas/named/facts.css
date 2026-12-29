@@ -6,6 +6,10 @@
 .nf li a { display: flex; align-items: center; gap: 7px; padding: 3px 4px; margin-left: -4px; border-radius: 5px; color: var(--nf-ink, #efe9dc); text-decoration: none; } .nf li a:hover, .nf li a:focus-visible { background: rgba(255, 255, 255, .09); text-decoration: underline; }
 .nf li small { color: var(--nf-dim, #a9a294); font-size: 11.5px; }
 .nf svg { flex: none; width: 15px; height: 15px; fill: none; stroke: var(--nf-gold, #d9b36a); stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+/* a shop: the price in coins to the right of each thing */
+.nf .nf-shop li { flex-wrap: nowrap; align-items: center; } .nf .nf-shop li a { min-width: 0; } .nf .nf-shop small { flex: none; } .nf-lv { margin-right: 8px; } .nf-price { white-space: nowrap; color: var(--nf-ink, #efe9dc); font-variant-numeric: tabular-nums; } .nf-price > span { margin-left: 5px; }
+.nf-coin { display: inline-block; width: 8px; height: 8px; margin-left: 2px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .35), inset 1px 1px 1px rgba(255, 255, 255, .45); } .nf-coin.platinum { background: #d9e2ec; } .nf-coin.gold { background: #e2b53c; } .nf-coin.silver { background: #9ba2a9; } .nf-coin.copper { background: #b86a38; }
+.nf-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 /* the item window, drawn after the one in the game: a frame of dark metal, a bar with the name, white Arial on black. Its colours are its own and do not follow the page */
 .nf-tip { position: fixed; z-index: 1000; box-sizing: border-box; width: min(400px, calc(100vw - 16px)); padding: 0 5px 8px; border-radius: 13px 13px 3px 3px; pointer-events: none; font: 14px/1.5 Arial, "Helvetica Neue", Helvetica, sans-serif; color: #fff;
   background: linear-gradient(90deg, rgba(0, 0, 0, .55), transparent 3px calc(100% - 3px), rgba(0, 0, 0, .55)), linear-gradient(#77777a, #2b2b2d 4px, #4b4b4e 26px, #29292b calc(100% - 9px), #8b8b8e calc(100% - 6px), #3a3a3c calc(100% - 2px), #111); box-shadow: 0 0 0 1px #000, 0 10px 30px rgba(0, 0, 0, .6); }

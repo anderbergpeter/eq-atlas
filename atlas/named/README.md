@@ -12,6 +12,8 @@ wiki we take facts only, each with a link.
 | `named.json` | who, where, what they look like |
 | `drops.json` | what all other monsters drop, for the search |
 | `facts.json` | hit points, attacks, lore and loot of the named, and the numbers of every item |
+| `vendors.json` | those who keep a shop: where they stand, how they look, what they always have for sale. A trial with South Qeynos so far |
+| `goods.json` | the prices, and the numbers of the goods that are not in `facts.json`. Loaded when a shop is opened or searched, not before |
 | `facts.js`, `facts.css` | show them in a card, with an item window like the one in the game under the mouse |
 | `item-icons.js`, `item-icons.webp` | the pictures in the item window. They look like those of the game, but every one is sculpted and painted by `tools/icons.mjs`. Loaded by `facts.js` |
 | `figures.js` | loads the models, dresses them, picks the level of detail, moves them |
@@ -93,7 +95,7 @@ An entry without `loot` and `also` shows "No loot is known". `loot.json` is for 
 
 `items` has every item that is named in the loot: `lines` as they stand in the item window, `kind` for the sign beside
 it, `page` if the wiki page has another name, and `pic` for the picture: the number that the game gives it. A new number needs an entry in
-`tools/icons/things.mjs`; run `node atlas/named/tools/icons.mjs`, open `tools/icons/` on a static server, save the sheet as `item-icons.webp` and copy the numbers
+`tools/icons/things.mjs` (plain goods of the shops: `wares.mjs`); run `node atlas/named/tools/icons.mjs`, open `tools/icons/` on a static server, save the sheet as `item-icons.webp` and copy the numbers
 in `tools/icons/order.json` to `ORDER` in `item-icons.js`. Until then the item gets the nearest one in `NEAR` there, or a picture of its sort.
 
 To show it somewhere else:
@@ -106,6 +108,27 @@ F.wire(card);                                  // the item window. F.hide() when
 ```
 
 A click on an item opens the wiki in a new tab. On a touch screen the first tap opens the item window, which has the link.
+
+## vendors.json and goods.json
+
+An entry of `vendors` is like one of `named.json` (`id`, `name`, `zone`, `loc`, `face`, `level`, `race`, `source`, `model`, `look`), and has `class: "Merchant"`,
+`where` (the name of the shop on the wiki's map of the city), `note`, and `sells`: the names of the goods; the card puts the cheapest first. `stand` is there for two that
+have the same loc in the game, so that one does not stand inside the other; the card still shows `loc`. The `sells` list holds what a shop never runs out of.
+
+`goods.json` has `items`, the same as in `facts.json`, `prices` in copper (1 platinum = 1000), and `reckoned`: the goods for which the wiki has no price. For
+those the price is the one of the open EQEmu database times 1.05, which is what the wiki has for 219 of 230 ordinary goods; the card says "about". A price is
+the best that one gets, with high charisma and good faction. Without an entry in `prices` the card says that it is not known.
+
+Something is on a list when two of these three agree: the page of the vendor on the P99 wiki, "sold by" on the page of the item, and the database. Places
+and facings are those of the database, but for five in the market tents, who stand where the wiki has them.
+
+```js
+const F = new Facts(); await F.load();
+const list = await F.vendors();              // fetched once; each gets shop: true
+await F.goods();                             // fetched once; from now on F.items and F.prices know the goods
+panel.innerHTML = '…' + F.shop(list[0]); F.wire(panel);
+list.filter((e) => e.sells.includes('Backpack'));   // who sells it
+```
 
 ### Where a loc is on the map
 
@@ -221,6 +244,8 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `armadillo`, `wasp` | Dunedigger of the Northern Desert of Ro; Crookstinger of the Lesser Faydark |
 | `person-vampire`, `person-vampiress` | the vampires of Castle Mistmoore; `gear` coat or shirt, elf, fangs, sword |
 | `person-knight`, `person-mage`, `person-lady` | people and elves in plate, in a buttoned robe, and in a gown, a red dress or mail; `gear` elf (pointed ears), sword, tabard, gown, sleeves, hood, red, mail, dagger |
+| `townsman` | the men who keep a shop, a man of 8.0 at `size` 1.24; `gear` tunic or shirt, apron (crest), vest, jerkin, scroll, cord, sash, cuffs, knee or long (breeches), shoes, boots, gaiters, straps, hair short, bowl or mane, beard, tache, goatee, patch, axe, bow, shield |
+| `townswoman` | the women who keep a shop, 8.0 at `size` 1.29; `gear` blouse, bodice, skirt, apron, sash, buckle, drape, jacket, ends (of the sash), corset, collar, breeches, hair long or bob (fringe), diadem, choker, flute |
 | `goblin` | the goblins of Solusek's Eye; `gear` sword |
 | `goblin-kunark` | the goblins of Droga and Nurga; `gear` shell (plates of ridged horn) or paint (a painted mask and cuffs) |
 | `firegiant` | King Tranix and his court in Nagafen's Lair; `gear` skirt, sword |

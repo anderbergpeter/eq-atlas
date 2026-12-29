@@ -15,7 +15,11 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The dragon Trakanon in Old Sebilis, as EQ Atlas shows him">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="./css/atlas.css?v=3b4df0d0de">
+<script>
+  // the first word with the graphics card can take half a second, and nothing on the page answers meanwhile. A worker says it now, while the rest is on its way. js/gfx.js, contact(), waits for it. Not on a phone: a second context is memory it may not have
+  if (typeof OffscreenCanvas !== 'undefined' && !matchMedia('(pointer: coarse)').matches) try { const u = URL.createObjectURL(new Blob(["const g=new OffscreenCanvas(1,1).getContext('webgl2',{alpha:true,depth:true,stencil:false,antialias:false,powerPreference:'high-performance'});if(g){g.getExtension('EXT_color_buffer_float');g.getParameter(g.VERSION)}postMessage(1);onmessage=()=>{g&&g.getExtension('WEBGL_lose_context')?.loseContext();close()}"], { type: 'text/javascript' })), w = new Worker(u), p = new Promise((k) => { w.onmessage = w.onerror = k; setTimeout(k, 4000); }); window.hello = async () => { await p; URL.revokeObjectURL(u); setTimeout(() => w.postMessage(0), 1500); setTimeout(() => w.terminate(), 3500); }; } catch {}
+</script>
+<link rel="stylesheet" href="./css/atlas.css?v=ead343f883">
 </head>
 <body>
 <div id="view"></div>
@@ -38,8 +42,10 @@
   <label id="trees" title="How many trees are shown (T turns them off and on)"><span>Trees</span><input id="treeamt" type="range" min="0" max="100" step="5" value="100" aria-label="Amount of trees"></label>
   <button id="b-names" aria-pressed="true" title="Names (L)">Names</button>
   <button id="b-mobs" aria-pressed="true" title="Dragons and other named monsters (B)">Named</button>
+  <button id="b-shops" aria-pressed="true" title="Shopkeepers and what they sell (O)">Shops</button>
   <button id="b-spawns" aria-pressed="false" title="Named mobs, bosses and ground spawns (P)">Spawns</button>
   <button id="b-clouds" aria-pressed="true" title="Clouds (M)">Clouds</button>
+  <button id="b-veils" style="display:none" aria-pressed="false" title="Show the hidden walls one can walk through (K)">Hidden walls</button>
   <button id="b-walk" aria-pressed="false" title="Land and go on foot (V)">Walk</button>
   <button id="b-fly" aria-pressed="false" title="Fly freely (F)">Fly</button>
   <label id="gfx"><span>Graphics</span><input id="gfxlev" type="range" min="-1" max="4" step="1" value="2" aria-label="Graphics" aria-describedby="gfxtip"><output id="gfxname">Medium</output><div id="gfxtip" role="tooltip" hidden></div></label>
@@ -49,7 +55,7 @@
   <button id="b-more" aria-expanded="false" title="Time of day, trees, graphics, help and more">More</button>
 </footer>
 
-<details id="about"><summary>About · <span id="ver">v0.1.97</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p><p class="fine">Visits are counted with Cloudflare Web Analytics, without cookies</p></div></details>
+<details id="about"><summary>About · <span id="ver">v0.1.98</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p><p class="fine">Visits are counted with Cloudflare Web Analytics, without cookies</p></div></details>
 
 <div id="stick" aria-hidden="true"><i></i></div>
 <button id="jump" title="Jump. In water: rise">Jump</button>
@@ -71,7 +77,7 @@
     <dt>Walk</dt><dd>You land where you are. The stick walks, a finger on the picture looks around, Jump jumps and rises in water. Walk through a zone line to enter. Walk again takes off</dd>
     <dt>Floors</dt><dd>The buttons at the right in a dungeon. Zoom out to leave it</dd>
     <dt>Search</dt><dd>A zone, a place, a named monster, or an item and who drops it, for example Lord Nagafen, Cloak of Flames, or dragon for all of them</dd>
-    <dt>More</dt><dd>Time of day, trees, clouds, graphics and feedback. Lower graphics if it is slow</dd>
+    <dt>More</dt><dd>Time of day, trees, clouds, shops, graphics and feedback. Lower graphics if it is slow</dd>
   </dl>
   <dl class="keys">
     <dt>Scroll</dt><dd>Zoom toward the pointer, from the whole world down to the grass</dd>
@@ -82,10 +88,11 @@
     <dt>F</dt><dd>Fly freely: steer with the mouse and WASD. E or space goes up, Q down, Shift is faster, F ends it</dd>
     <dt>V</dt><dd>Go on foot: you land where you are. WASD walks, the mouse looks, Shift runs, space jumps. In water you swim: Q dives, space rises. Walk through a zone line to enter. V takes off again</dd>
     <dt>Arrow down / up</dt><dd>Floors in a dungeon. Zoom out to leave it</dd>
-    <dt>/</dt><dd>Search for a zone, a place, a named monster, or an item and who drops it, for example Lord Nagafen, Cloak of Flames, or dragon for all of them</dd>
+    <dt>/</dt><dd>Search for a zone, a place, a named monster, a shopkeeper, or an item and who drops or sells it, for example Lord Nagafen, Cloak of Flames, or dragon for all of them</dd>
     <dt>B</dt><dd>Named monsters off and on</dd>
     <dt>T</dt><dd>Trees off and on. The Trees slider sets how many are shown</dd>
     <dt>P</dt><dd>Named mobs, bosses and ground spawns off and on</dd>
+    <dt>O</dt><dd>Shopkeepers off and on. So far those of South Qeynos</dd>
     <dt>G</dt><dd>Next graphics step. The Graphics slider goes from lowest to very high. Lowest has no shadows and no grass and runs most smoothly on foot. Very high needs a real graphics card, and a browser that uses it: on a Windows computer with two of them, choose High performance for your browser under Settings, System, Display, Graphics, and start it again</dd>
     <dt>Esc</dt><dd>Back to the whole world</dd>
   </dl>
@@ -95,8 +102,8 @@
 <div id="intro"><h1>EQ Atlas</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
-<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=3b4df0d0de","./js/gfx.js":"./js/gfx.js?v=3b4df0d0de","./js/hollow.js":"./js/hollow.js?v=3b4df0d0de","./js/labels.js":"./js/labels.js?v=3b4df0d0de","./js/lines.js":"./js/lines.js?v=3b4df0d0de","./js/mobs.js":"./js/mobs.js?v=3b4df0d0de","./js/paint.js":"./js/paint.js?v=3b4df0d0de","./js/plants.js":"./js/plants.js?v=3b4df0d0de","./js/sky.js":"./js/sky.js?v=3b4df0d0de","./js/structs.js":"./js/structs.js?v=3b4df0d0de","./js/terrain.js":"./js/terrain.js?v=3b4df0d0de","./js/ui.js":"./js/ui.js?v=3b4df0d0de","./js/ultra.js":"./js/ultra.js?v=3b4df0d0de","./js/walk.js":"./js/walk.js?v=3b4df0d0de","./named/figures.js":"./named/figures.js?v=3b4df0d0de","./named/idle.js":"./named/idle.js?v=3b4df0d0de","./named/facts.js":"./named/facts.js?v=3b4df0d0de"}}</script>
-<script>window.V = {"js":"3b4df0d0de","data":"dc306241b1","tex":"5bbd169e2a","version":"0.1.97"};</script>
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=ead343f883","./js/gfx.js":"./js/gfx.js?v=ead343f883","./js/hollow.js":"./js/hollow.js?v=ead343f883","./js/labels.js":"./js/labels.js?v=ead343f883","./js/lines.js":"./js/lines.js?v=ead343f883","./js/mobs.js":"./js/mobs.js?v=ead343f883","./js/paint.js":"./js/paint.js?v=ead343f883","./js/plants.js":"./js/plants.js?v=ead343f883","./js/sky.js":"./js/sky.js?v=ead343f883","./js/structs.js":"./js/structs.js?v=ead343f883","./js/terrain.js":"./js/terrain.js?v=ead343f883","./js/ui.js":"./js/ui.js?v=ead343f883","./js/ultra.js":"./js/ultra.js?v=ead343f883","./js/walk.js":"./js/walk.js?v=ead343f883","./named/figures.js":"./named/figures.js?v=ead343f883","./named/idle.js":"./named/idle.js?v=ead343f883","./named/facts.js":"./named/facts.js?v=ead343f883"}}</script>
+<script>window.V = {"js":"ead343f883","data":"1c2140f8bc","tex":"5bbd169e2a","version":"0.1.98"};</script>
 <!-- /stamp -->
 <script>
   // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
@@ -104,10 +111,12 @@
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js?v=3b4df0d0de" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=ead343f883" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 <script id="count">
   // visits are counted on the public address only, and not those of our own test browsers; after the page has loaded, so that it holds nothing up
-  addEventListener('load', () => { if (location.hostname !== 'eq-atlas.abacs.workers.dev' || /headless/i.test(navigator.userAgent)) return; const s = document.createElement('script'); s.type = 'module'; s.src = 'https://static.cloudflareinsights.com/beacon.min.js'; s.dataset.cfBeacon = '{"token":"ed9241e22a4b45f8b080ea00f9154df3","spa":false}'; document.body.append(s); });
+  // whoever made the page opens it once with ?mine in each browser, and is not counted there from then on; ?mine=0 takes it back. Nothing is kept in the browser of anybody else
+  const own = (() => { try { const v = new URLSearchParams(location.search).get('mine'); if (v !== null) { v === '0' ? localStorage.removeItem('norrath-mine') : localStorage.setItem('norrath-mine', '1'); const t = setInterval(() => { if (!window.atlas?.ready) return; clearInterval(t); atlas.ui.brief(v === '0' ? 'Visits from this browser are counted again.' : 'Visits from this browser are not counted from now on.', 9000); }, 500); } return localStorage.getItem('norrath-mine') === '1'; } catch { return false; } })();
+  addEventListener('load', () => { if (location.hostname !== 'eq-atlas.abacs.workers.dev' || own || /headless/i.test(navigator.userAgent)) return; const s = document.createElement('script'); s.type = 'module'; s.src = 'https://static.cloudflareinsights.com/beacon.min.js'; s.dataset.cfBeacon = '{"token":"ed9241e22a4b45f8b080ea00f9154df3","spa":false}'; document.body.append(s); });
 </script>
 </body>
 </html>

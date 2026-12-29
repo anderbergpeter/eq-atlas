@@ -1,7 +1,7 @@
 // Vegetation. Near trees are real meshes built from photographed twigs; everything further away is an
 // impostor (the same tree pre-rendered from 64 directions), so every tree in Norrath can be drawn at once.
 import * as THREE from 'three';
-import { LEAN, LIGHT, U, free, mat, depthMat, warm } from './gfx.js';
+import { LEAN, LIGHT, U, free, mat, depthMat, warm, settled } from './gfx.js';
 
 const CARD = { fir: 0, oak: 1, jungle: 2, palm: 3, willow: 4, dead: 5, fern: 6, shrub: 7 }; const BARK = { fir: 8, oak: 9, palm: 10 };
 const FR = 8, FRPX = LEAN ? [80, 56, 40][LIGHT] : 160; // impostor frames per axis, pixels per frame
@@ -69,7 +69,7 @@ export class Plants {
     const [J, r] = await Promise.all([fetch(base + 'trees.json').then((x) => x.json()), fetch(base + 'trees.bin')]); this.data = new DataView(await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()); this.J = J; this.W = W; this.sp = W.half * 2 / (1 << W.leaf);
     await step(0); const geos = {}; for (const s of ['fir', 'oak', 'jungle', 'palm', 'willow', 'dead', 'cactus', 'fern', 'shrub', 'tallgrass', 'pine', 'cedar', 'blue', 'rowan']) { const g = new Geo(); BUILD[s](g); geos[s] = g.build(); } await step(.35); geos.snowfir = geos.fir; const std = this._mats(0, 0, 1), sno = this._mats(1, 0, 0.6), low = this._mats(0, 0, 2.2);
     const cap = { fir: 2600, snowfir: 700, oak: 1500, jungle: 3000, palm: 500, willow: 900, dead: 500, cactus: 120, fern: 2600, shrub: 900, tallgrass: 2600, pine: 1100, cedar: 1100, blue: 700, rowan: 400 }; for (const k in cap) cap[k] = Math.round(cap[k] * 2.6); for (const s of J.species) this.meshes[s] = this._inst(geos[s], cap[s], s === 'snowfir' ? sno : ['fern', 'shrub', 'tallgrass'].includes(s) ? low : std, true);
-    await step(.5); await this._bake(geos, () => step(.6)); await step(.75); this._impostors(); await step(.95); this._grass();
+    await step(.5); await this._bake(geos, () => step(.6)); await step(.75); await settled(this.r.getContext()); this._impostors(); await step(.95); this._grass();
   }
   // pre-render each species from an 8x8 hemi-octahedral set of directions: colour+alpha and normal+occlusion
   async _bake(geos, rest) { const A = FR * FRPX, WW = A * 4, HH = A * 3; const mk = (cs) => { const t = new THREE.WebGLRenderTarget(WW, HH, { depthBuffer: true, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter }); t.texture.anisotropy = 4; return t; }; this.impC = mk(); this.impN = mk(); const u = { tF: { value: this.tex.foliage }, tB: { value: this.tex.bark }, uMode: { value: 0 }, uSnow: { value: 0 }, uLeaf: { value: new THREE.Vector4(1, 1, 1, 0) } }; const m = mat({ side: THREE.DoubleSide, uniforms: u, vertexShader: 'attribute float aL; attribute vec2 aW; varying vec2 vUv; varying float vL,vAo; varying vec3 vN,vC; void main(){ vUv=uv; vL=aL; vAo=aW.y; vN=normal; vC=vec3(1.); gl_Position=projectionMatrix*viewMatrix*vec4(position,1.); }', fragmentShader: LEAF + 'uniform float uMode,uSnow; varying float vAo; varying vec3 vN; void main(){ vec4 t=leafTex(); if(t.a<.35) discard; vec3 n=normalize(vN); if(uMode<.5) gl_FragColor=vec4(sqrt(tint(t.rgb*mix(.55,1.18,clamp(vAo,0.,1.)),vL,n,uSnow)),1.); else gl_FragColor=vec4(n*.5+.5,vAo); }' });

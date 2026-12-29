@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.98",
+  "at": "2026-12-29T15:03Z",
+  "new": [
+   "Shopkeepers, a trial with South Qeynos: all 65 stand in their places, and a click shows everything they always have for sale and what it costs. The search finds who sells a thing. The Shops button turns them off",
+   "The page answers at once while it loads, also on slower computers",
+   "From the Feerrott one no longer sees in beside the false rock on the way to the Plane of Fear"
+  ]
+ },
+ {
   "v": "0.1.97",
   "at": "2026-12-29T14:16Z",
   "new": [
