@@ -1,0 +1,21 @@
+{
+ "id": "orc-picks",
+ "name": "Orc Picks",
+ "also": ["Guard Valon", "Orc Pawn Pick"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Guard Valon", "commons"],
+ "rewards": ["Experience and coin"],
+ "source": "https://wiki.project1999.com/Orc_Picks",
+ "checked": "2026-12-29",
+ "about": "Guard Valon at the toll gate in West Commonlands pays for the picks of orc pawns. Quick experience for the very first levels, over and over, and the way into the Reserve Militia.",
+ "parts": [
+  { "title": "The picks", "steps": [
+   {"do": "Hear what is wanted. Can be skipped.", "at": [["Guard Valon", "commons", [-13, 69]]], "say": ["Hail, Guard Valon", "dangers in the commonlands.", "assist the freeport militia."], "optional": true},
+   {"do": "Kill orc pawns for four picks.", "at": [["orc pawn", "ecommons"], ["orc pawn", "commons"]], "get": ["Orc Pawn Pick"], "note": "Shops near Freeport and in the Commonlands often have some that players sold."},
+   {"do": "Give the four picks to Guard Valon.", "at": [["Guard Valon", "commons", [-13, 69]]], "give": ["Orc Pawn Pick"], "get": ["Experience and coin"], "note": "He pays about 1 gold."}
+  ] }
+ ]
+}

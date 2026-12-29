@@ -1,0 +1,24 @@
+{
+ "id": "lottery-ticket",
+ "name": "The Lottery Ticket",
+ "also": ["Tohsan Hallard", "Treasurer Lynn", "Highkeep Royal Suite", "Lottery Ticket"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Tohsan Hallard", "freporte"],
+ "rewards": ["Highkeep Royal Suite"],
+ "source": "https://wiki.project1999.com/The_Lottery_Ticket",
+ "checked": "2026-12-29",
+ "about": "Tohsan Hallard gives away old lottery tickets with his silver and laughs at them. One of them won, and the prize is the key to the royal suite of High Keep.",
+ "parts": [
+  { "title": "The tickets", "steps": [
+   {"do": "Hear what is wanted. Can be skipped.", "at": [["Tohsan Hallard", "freporte", [-86, -457]]], "say": ["Hail, Tohsan Hallard", "What special offer?"], "optional": true},
+   {"do": "Kill orc pawns for four picks.", "at": [["orc pawn", "ecommons"], ["orc pawn", "commons"]], "get": ["Orc Pawn Pick"]},
+   {"do": "Give the four picks to Tohsan Hallard. Do it again until you have the ticket with number 16568.", "at": [["Tohsan Hallard", "freporte", [-86, -457]]], "give": ["Orc Pawn Pick"], "get": ["Lottery Ticket"], "note": "There are six different tickets, one at random each time. Number 15600 is the runner-up and gives some gold."}
+  ] },
+  { "title": "The prize", "steps": [
+   {"do": "Give ticket 16568 to Treasurer Lynn in the basement of High Keep.", "at": [["Treasurer Lynn", "highkeep", [-70, -375]]], "say": ["Hail, Treasurer Lynn", "What highkeep lottery?"], "give": ["Lottery Ticket"], "get": ["Highkeep Royal Suite"], "note": "The key opens a room on the third floor."}
+  ] }
+ ]
+}

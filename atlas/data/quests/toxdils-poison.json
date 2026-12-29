@@ -1,0 +1,21 @@
+{
+ "id": "toxdils-poison",
+ "name": "Toxdil's Poison",
+ "also": ["Toxdil", "Snake Venom Sac"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "8+",
+ "era": "Classic",
+ "start": ["Toxdil", "freportw"],
+ "rewards": ["Snake Venom"],
+ "source": "https://wiki.project1999.com/Toxdil's_Poison",
+ "checked": "2026-12-29",
+ "about": "The dark elf Toxdil sells poison behind a false wall in Freeport, and makes a vial of snake venom for those who bring what it takes.",
+ "parts": [
+  { "title": "The venom", "steps": [
+   {"do": "Hear what is wanted. Can be skipped.", "at": [["Toxdil", "freportw", [631, 200]]], "say": ["Hail, Toxdil", "What deadly liquid?"], "optional": true},
+   {"do": "Kill the poisonous snakes of the Commonlands for two venom sacs.", "at": [["a giant rattlesnake", "commons"], ["an asp", "commons"]], "get": ["Snake Venom Sac"]},
+   {"do": "Give Toxdil the two sacs and 20 gold. The wall to walk through is in the north of the yard for new adventurers.", "at": [["Toxdil", "freportw", [631, 200]]], "give": ["Snake Venom Sac"], "get": ["Snake Venom"]}
+  ] }
+ ]
+}

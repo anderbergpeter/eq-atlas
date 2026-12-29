@@ -1,0 +1,21 @@
+{
+ "id": "lydl-mastat",
+ "name": "Lydl Mastat",
+ "also": ["Hemia Skemner", "Lydl the Great", "Locked Book"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5",
+ "era": "Classic",
+ "start": ["Hemia Skemner", "freportw"],
+ "rewards": ["Coin and a better name"],
+ "source": "https://wiki.project1999.com/Lydl_Mastat",
+ "checked": "2026-12-29",
+ "about": "An apprentice of the Academy of Arcane Science went mad over a potion and now boasts outside the gates of Freeport. Swords do not bite on Lydl: this is work for a spell.",
+ "parts": [
+  { "title": "The apprentice", "steps": [
+   {"do": "Hear what is wanted. Can be skipped.", "at": [["Hemia Skemner", "freportw", [133, -754]]], "say": ["Hail, Hemia Skemner", "I am a fellow scientist.", "Who is Lydl Mastat?", "I will teach Lydl a lesson."], "optional": true},
+   {"do": "Kill Lydl the Great, level 4, outside the gate of East Freeport. Only magic or a magic weapon harms him.", "at": [["Lydl the Great", "freporte", [-964, -1174]]], "get": ["Locked Book"], "note": "He is not always there."},
+   {"do": "Give the book to Hemia Skemner on the top floor of the academy, who must be at least amiable to you.", "at": [["Hemia Skemner", "freportw", [133, -754]]], "give": ["Locked Book"], "get": ["Coin and a better name"]}
+  ] }
+ ]
+}
