@@ -1,0 +1,38 @@
+{
+ "id": "wizard-epic", "name": "Wizard Epic", "kind": "epic", "classes": ["Wizard"], "level": "46+", "era": "Kunark",
+ "start": ["Solomen", "soltemple"],
+ "rewards": ["Staff of the Four"],
+ "source": "https://wiki.project1999.com/Wizard_Epic_Quest", "checked": "2026-12-29",
+ "about": "Solusek Ro once had four pupils. Arantir Karondor, one of them, can join the staves of the other three with a power of his own. The story at the start can be skipped: three staves and good Truespirit faction are what count. Venril Sathir and the golem in the Plane of Fear need a raid.",
+ "parts": [
+  { "title": "The story", "steps": [
+   { "do": "Offer Solomen your help. He is on the third floor, in the left part of the temple.", "at": [["Solomen", "soltemple", [426, 80]]], "say": ["Hail, Solomen", "What history?", "What Wizards?", "I agree."], "get": ["Note to Camin"], "optional": true },
+   { "do": "Take the note to Camin, on the upper floor of the Vasty Deep Inn. He tells of Arantir Karondor for 1000 platinum.", "at": [["Camin", "erudnext", [-1166, -13]]], "say": ["Hail, Camin", "What are you searching for?"], "give": ["Note to Camin"], "optional": true, "note": "The money buys only the story." },
+   { "do": "Buy the potion from Dargon, by the shaman guild, for about 900 to 1100 platinum.", "at": [["Dargon", "halas", [354, 356]]], "get": ["Ro's Breath"], "optional": true },
+   { "do": "Show the potion to Camin. He gives it back without its magic. This trip can not be skipped if you follow the story.", "at": [["Camin", "erudnext", [-1166, -13]]], "give": ["Ro's Breath"], "get": ["Ro's Breath (used)"], "optional": true },
+   { "do": "Give the used potion to Dargon, who turns out to be Arantir Karondor. Hail him for the ring.", "at": [["Dargon", "halas", [354, 356]]], "say": ["Hail, Arantir Karondor"], "give": ["Ro's Breath (used)"], "get": ["Arantir's Ring"], "optional": true },
+   { "do": "Take the ring to Challice, in the basement of the paladin guild. She sends it back.", "at": [["Challice", "felwithea", [-14, -262]]], "give": ["Arantir's Ring"], "get": ["Arantir's Ring (returned)"], "optional": true },
+   { "do": "Give the ring back and hear about the other wizards. If he is Dargon again, the ring brings Arantir out.", "at": [["Arantir Karondor", "halas", [354, 356]]], "say": ["Hail, Arantir Karondor", "I wish to hear your story.", "What about Sylen Tyrn?", "What about Demunir Scry?", "Who is the gnome?"], "give": ["Arantir's Ring (returned)"], "get": ["Note from Arantir"], "optional": true, "note": "Ask about the gnome at once to go straight to the note." }
+  ] },
+  { "title": "The first two staves", "steps": [
+   { "do": "Kill Phinigel Autropos at the bottom of Kedge Keep. The staff is a rare drop.", "at": [["Phinigel Autropos", "kedge", [37, 111]]], "get": ["Blue Crystal Staff"], "note": "He comes back after 12 hours." },
+   { "do": "Kill Venril Sathir with a raid. The staff is a rare drop.", "at": [["Venril Sathir", "karnor", [-91, -778]]], "get": ["Gnarled Staff"], "note": "He comes back after about three days. The one called up from his remains does not have the staff." }
+  ] },
+  { "title": "The gnome and the golem", "steps": [
+   { "do": "Ask Kandin Firepot, near the docks, about the oil.", "at": [["Kandin Firepot", "butcher", [-1496, 2840]]], "say": ["Hail, Kandin Firepot", "What oil?"], "get": ["Golem Sprocket"], "note": "Needs indifferent Truespirit faction. If you followed the story, hand him the Note from Arantir as well: it raises that faction." },
+   { "do": "Give the sprocket to a broken golem, with a raid ready. Do not kill it before that.", "at": [["a broken golem", "fearplane", [-717, -111]]], "give": ["Golem Sprocket"], "note": "It comes back after 72 hours." },
+   { "do": "It turns into an enraged golem, level 65: kill it for the oil.", "at": [["an enraged golem", "fearplane", [-717, -111]]], "get": ["Green Oil"], "note": "The mark is the place of the broken golem, which it replaces." },
+   { "do": "Bring the oil to Kandin Firepot.", "at": [["Kandin Firepot", "butcher", [-1496, 2840]]], "give": ["Green Oil"], "get": ["Staff of Gabstik", "Note to Arantir"], "note": "Needs indifferent faction. An old way, with Cazic's Skin and Mistletoe Powder, works only for those who still have a skin from before the change." }
+  ] },
+  { "title": "If you are not amiable", "steps": [
+   { "do": "Consider Kandin Firepot. If he is less than amiable to you, kill Peg Leg, level 14, and leave the lesser spirit that rises alive.", "at": [["Peg Leg", "butcher", [269, 1642]]], "optional": true },
+   { "do": "Speak with the lesser spirit at the same place.", "at": [["a lesser spirit", "butcher", [269, 1642]]], "say": ["I wish to know more."], "get": ["Tiny Gem"], "optional": true, "note": "It must be at least indifferent to you. An Ornate Velium Pendant used on it helps." },
+   { "do": "Give the gem to Bondl Felligan, often in the sewers. Do these three steps again until you are amiable, two or three times as a rule.", "at": [["Bondl Felligan", "freportn", [475, 580]]], "give": ["Tiny Gem"], "optional": true, "unsure": "He walks about: the wiki also has him at about 304, 431 and at 30, 480." }
+  ] },
+  { "title": "The end", "steps": [
+   { "do": "Give the note to Dargon to call out Arantir Karondor.", "at": [["Dargon", "halas", [354, 356]]], "give": ["Note to Arantir"], "note": "The shaman masters nearby attack dark elves and evil wizards. Have a druid lead Dargon to the zone line, or calm those around her with Harmony." },
+   { "do": "Hail Arantir Karondor and give him the three staves.", "at": [["Arantir Karondor", "halas", [354, 356]]], "say": ["Hail, Arantir Karondor"], "give": ["Blue Crystal Staff", "Gnarled Staff", "Staff of Gabstik"], "get": ["Magically Sealed Bag"], "note": "Needs amiable Truespirit faction. Check that the staves are the right ones: others look the same, and a wrong one means starting over. Arantir stays only a few minutes." },
+   { "do": "Bring the bag to Solomen.", "at": [["Solomen", "soltemple", [426, 80]]], "give": ["Magically Sealed Bag"], "get": ["Staff of the Four"] }
+  ] }
+ ]
+}

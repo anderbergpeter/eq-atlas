@@ -1,0 +1,76 @@
+{
+ "id": "magician-epic", "name": "Magician Epic", "kind": "epic", "classes": ["Magician"], "level": "46+", "era": "Kunark",
+ "start": ["Rykas", "lakerathe"],
+ "rewards": ["Orb of Mastery"],
+ "source": "https://wiki.project1999.com/Magician_Epic_Quest", "checked": "2026-12-29",
+ "about": "You follow the trail of Magi'kot, a mage who tried to master all the elements. Two books and the powers of the elements give the Power of the Orb, and then four masters each hand over one element. The elements can be done in any order. The Plane of Hate, the Plane of Sky and Phinigel need a raid.",
+ "parts": [
+  { "title": "The start", "steps": [
+   { "do": "Ask Rykas about the old mage.", "at": [["Rykas", "lakerathe", [958, -652]]], "say": ["I wish to learn of the tale of Magi'kot"], "get": ["Token of Mastery"], "optional": true },
+   { "do": "Give the token to Jahsohn Aksot, who walks around in front of the way to Kithicor Forest.", "at": [["Jahsohn Aksot", "commons", [1067, 3216]]], "say": ["I have come for the words of Magi'kot.", "What task?"], "give": ["Token of Mastery"], "optional": true, "unsure": "The quest page has another loc for him, 63, 3640. He wanders." }
+  ] },
+  { "title": "Words of Magi`kot", "steps": [
+   { "do": "Kill enraged dread wolves until one drops the first page. They come only at night, many of them near Rivervale.", "at": [["Enraged dread wolf", "kithicor"]], "get": ["Torn Page of Magi`kot pg. 1"] },
+   { "do": "Kill tentacle terrors until one drops the second page. The ones in Najena do not have it.", "at": [["a tentacle terror", "unrest", [496, 119]]], "get": ["Torn Page of Magi`kot pg. 2"], "note": "The wiki says that a dark terror has it too." },
+   { "do": "Kill a bloodthirsty ghoul, in the same room as the frenzied ghoul.", "at": [["a bloodthirsty ghoul", "gukbottom", [1072, -1073]]], "get": ["Torn Page of Magi`kot pg. 3"] },
+   { "do": "Give the three pages to Jahsohn Aksot.", "at": [["Jahsohn Aksot", "commons", [1067, 3216]]], "give": ["Torn Page of Magi`kot pg. 1", "Torn Page of Magi`kot pg. 2", "Torn Page of Magi`kot pg. 3"], "get": ["Words of Magi`kot"] }
+  ] },
+  { "title": "Power of the Elements", "steps": [
+   { "do": "Kill gypsy dancers inside the castle, near the piano.", "at": [["a gypsy dancer", "mistmoore", [-160, 23]]], "get": ["Power of Wind"] },
+   { "do": "Kill fire elementals of either kind. The lava elemental is higher and deeper in, but drops it more often.", "at": [["lava elemental", "soldunga", [-136, -968]], ["Blazing Elemental", "soldunga", [-48, -754]]], "get": ["Power of Fire"] },
+   { "do": "Kill raveners. Two of the kinds come in the burned house near the library.", "at": [["Famished ravener", "kaesora", [-224, 281]], ["Hungered Ravener", "kaesora", [181, -647]], ["Gorged Ravener", "kaesora", [181, -647]]], "get": ["Power of Water"] },
+   { "do": "Kill the guards of the fairy village in the northwest.", "at": [["A Fairy Guard", "lfaydark", [1094, 3618]], ["a faerie guard", "lfaydark", [1150, 3610]]], "get": ["Power of Earth"] },
+   { "do": "Give the four powers to Walnan, who walks between Kaladim and the docks.", "at": [["Walnan", "butcher", [2518, -252]]], "say": ["Hail, Walnan", "I am in search of the truth", "I have come to learn of Magi'Kot", "No"], "give": ["Power of Wind", "Power of Fire", "Power of Water", "Power of Earth"], "get": ["Power of the Elements"], "unsure": "One part of the wiki calls her a rare spawn, her own page says that she is back every six minutes." }
+  ] },
+  { "title": "Words of Mastery", "steps": [
+   { "do": "Kill magicians in Najena or alligators in the Temple of Cazic-Thule until you have all four pages. Expect many rounds.", "at": [["a magician", "najena", [0, 110]], ["a magician", "najena", [357, 175]], ["a goblin magician", "najena", [423, 27]], ["a goblin magician", "najena", [192, -75]], ["an alligator", "cazicthule"]], "get": ["Torn Page of Mastery Earth", "Torn Page of Mastery Fire", "Torn Page of Mastery Water", "Torn Page of Mastery Wind"], "note": "Keep a broom and a shovel if they drop here: you need them for the Element of Earth." },
+   { "do": "Give the four pages to Akksstaff.", "at": [["Akksstaff", "najena", [372, -73]]], "say": ["Hail, Akksstaff", "Tell me about Magi'kot.", "I wish to hear more."], "give": ["Torn Page of Mastery Earth", "Torn Page of Mastery Fire", "Torn Page of Mastery Water", "Torn Page of Mastery Wind"], "get": ["Words of Mastery"], "unsure": "The wiki passes on a rumour that he can be gone for four to five days." }
+  ] },
+  { "title": "Power of the Orb", "steps": [
+   { "do": "Bring the two books and the power to Rykas.", "at": [["Rykas", "lakerathe", [958, -652]]], "give": ["Words of Magi`kot", "Power of the Elements", "Words of Mastery"], "get": ["Power of the Orb"] }
+  ] },
+  { "title": "Element of Fire", "steps": [
+   { "do": "Kill Neh`Ashiir, level 54, at the end of the floating path. Bring a group, and a rogue for the locks.", "at": [["Neh`Ashiir", "citymist"]], "get": ["Torch of the Elements"], "note": "Can also rise when a black reaver dies in the same place." },
+   { "do": "Kill one of three wurms until one drops the embers. Gylton is the easiest, and a wurm that glows has them.", "at": [["Gylton", "burningwood", [3475, -2852]], ["Phurzikon", "burningwood", [-1089, -3781]], ["Nezekezena", "burningwood", [-1072, -3772]]], "get": ["Burning Embers"] },
+   { "do": "Kill the seahorse Undertow at the temple.", "at": [["Undertow", "kedge", [259, -288]]], "get": ["Blazing Wand"] },
+   { "do": "Give the three things and the Power of the Orb to Jennus Lyklobar.", "at": [["Jennus Lyklobar", "skyfire", [4175, 2860]]], "say": ["Hail, Jennus Lyklobar", "I wish to obtain the element of fire"], "give": ["Power of the Orb", "Torch of the Elements", "Burning Embers", "Blazing Wand"], "get": ["Element of Fire"], "unsure": "The quest page has another loc for Jennus, 958, -652, but that is the loc of Rykas in Lake Rathetear." }
+  ] },
+  { "title": "Element of Earth: the shovel", "steps": [
+   { "do": "Ask Vira, on the balcony to the left, about the shovel. Nothing to hand in yet.", "at": [["Vira", "soltemple", [411, 91]]], "say": ["Hail, Vira", "What is elemental summoning?", "What of the shovel of Ponz?", "I am interested in the shovel."], "optional": true, "note": "The Temple of Solusek Ro must like you. The wiki says that killing shadowmen raises the faction." },
+   { "do": "Buy a ruby from a gem merchant.", "at": [["Drake Mountainstorm", "firiona", [-3634, 2404]], ["Merchant Laedar", "gfaydark", [617, 542]], ["Klok Ixmid", "cabeast", [659, 156]], ["Turga", "lakerathe", [3126, -1815]]], "get": ["Ruby"] },
+   { "do": "Kill a gargoyle.", "at": [["a gargoyle", "oot", [-1079, -6849]], ["a gargoyle", "oot", [-735, -6821]]], "get": ["Gargoyle Eye"], "note": "The gargoyles of Mistmoore Castle and Lower Guk have it too." },
+   { "do": "Get the shovel from the same monsters as the pages of mastery.", "at": [["a magician", "najena", [0, 110]], ["a goblin magician", "najena", [423, 27]], ["an alligator", "cazicthule"]], "get": ["A Shovel"], "unsure": "The quest page says alligators in Feerrott, the page of the shovel says the Temple of Cazic-Thule." },
+   { "do": "Kill a hill giant.", "at": [["a hill giant", "rathemtn"], ["a hill giant", "commons"], ["a hill giant", "eastkarana"], ["a hill giant", "qey2hh1"]], "get": ["Hill Giant Toes"], "note": "Tarbul Earthstrider, of the Element of Water, can drop them too." },
+   { "do": "Give the four things to Vira.", "at": [["Vira", "soltemple", [411, 91]]], "give": ["Ruby", "Gargoyle Eye", "A Shovel", "Hill Giant Toes"], "get": ["Shovel of Ponz"] }
+  ] },
+  { "title": "Element of Earth: the broom", "steps": [
+   { "do": "Ask Vira about the broom. Nothing to hand in yet.", "at": [["Vira", "soltemple", [411, 91]]], "say": ["Hail, Vira", "What is elemental summoning?", "What of the Broom of Trilon?", "I am interested in the broom."], "optional": true },
+   { "do": "Buy a star ruby from a gem merchant.", "at": [["Brisha Fyrestone", "firiona", [-3615, 2405]], ["Merchant Kweili", "gfaydark", [411, 245]], ["Klok Oxmod", "cabeast", [638, 157]], ["Noresa Sparkle", "commons", [-701, 267]]], "get": ["Star Ruby"] },
+   { "do": "Kill a griffin or a griffon.", "at": [["a griffon", "northkarana", [500, -1996]], ["a griffon", "northkarana", [1069, 414]], ["a griffin", "commons"], ["a griffin", "ecommons"]], "get": ["Griffon Feathers"] },
+   { "do": "Get the broom from the magicians in Najena or from an alligator.", "at": [["a magician", "najena", [0, 110]], ["an alligator", "cazicthule"], ["an alligator", "lakerathe"]], "get": ["A Broom"], "unsure": "The quest page says alligators in Feerrott, the page of the broom says the Temple of Cazic-Thule and Lake Rathetear." },
+   { "do": "Kill a cyclops.", "at": [["a cyclops", "southkarana", [-6500, 1700]], ["a cyclops", "rathemtn"], ["a cyclops", "oot"], ["a seafury cyclops", "oot"]], "get": ["Cyclops Toes"] },
+   { "do": "Give the four things to Vira.", "at": [["Vira", "soltemple", [411, 91]]], "give": ["Star Ruby", "Griffon Feathers", "A Broom", "Cyclops Toes"], "get": ["Broom of Trilon"] }
+  ] },
+  { "title": "Element of Earth: the end", "steps": [
+   { "do": "Kill Magi P`Tasa, one of the lesser lords of the plane, with a raid. The staff does not always drop.", "at": [["Magi P`Tasa", "hateplane"]], "get": ["Staff of Elemental Mastery: Earth"], "unsure": "The wiki lets the magi come in one of about twelve places and gives no sure loc." },
+   { "do": "Kill Slixin Klex, level 50, north of the glowing meteor.", "at": [["Slixin Klex", "burningwood", [-678, -1129]]], "get": ["Dirt of Underfoot"] },
+   { "do": "Bring staff, dirt, shovel and broom to Tiblner Milnik, who walks near the cliffs.", "at": [["Tiblner Milnik", "firiona", [-1675, 2252]]], "say": ["I am interested in obtaining the Element of earth"], "give": ["Staff of Elemental Mastery: Earth", "Dirt of Underfoot", "Shovel of Ponz", "Broom of Trilon"], "get": ["Element of Earth"] }
+  ] },
+  { "title": "Element of Water", "steps": [
+   { "do": "Kill Phinigel Autropos at the bottom of Kedge Keep, with a few groups.", "at": [["Phinigel Autropos", "kedge", [37, 111]]], "get": ["Staff of Elemental Mastery: Water"] },
+   { "do": "Kill Captain Rottgrime, level 55, by the southeast corner of the outpost. Undead marines stand around him, so bring groups.", "at": [["Captain Rottgrime", "overthere", [2452, 2162]]], "get": ["Tears of Erollisi"] },
+   { "do": "Kill the giant Tarbul Earthstrider, level 48. He takes the place of a rogue lion that roams, so kill the lion until he comes.", "at": [["Tarbul Earthstrider", "eastkarana", [728, -2347]], ["Tarbul Earthstrider", "eastkarana", [-2300, -790]]], "get": ["Rain of Karana"] },
+   { "do": "Give the three things to Jinalis Andir, on the east side of the lake.", "at": [["Jinalis Andir", "cauldron", [-444, -1999]]], "say": ["Hail, Jinalis Andir"], "give": ["Staff of Elemental Mastery: Water", "Tears of Erollisi", "Rain of Karana"], "get": ["Element of Water"], "note": "Evil races can be attacked on sight. Share Wolf Form is enough for the hand-in." }
+  ] },
+  { "title": "Element of Wind", "steps": [
+   { "do": "Clear the seventh island with a raid until a crown drops. Anything there can have it.", "at": [["a windrider drake", "airplane"], ["a heartsbane drake", "airplane"], ["a fatestealer drake", "airplane"], ["a greater sphinx", "airplane"], ["an undine spirit", "airplane", [-1039, -912]]], "get": ["Crown of Elemental Mastery"], "note": "The crown can also be bought from other players." },
+   { "do": "Kill the elementals near the entrance and in the first castle.", "at": [["an elemental warrior", "hole", [461, -970]], ["an elemental warrior", "hole", [345, -931]], ["an elemental warrior", "hole", [435, -551]]], "get": ["Elemental Binder"], "note": "Other elementals in The Hole have it too." },
+   { "do": "Find and kill the winged horse Quillmane, a rare spawn that wanders over the whole zone. Bring somebody who can track, and kill the wandering animals until it comes.", "at": [["Quillmane", "southkarana"]], "get": ["Pegasus Feather Cloak"] },
+   { "do": "Give the three things to Kihun Solstin, by the entrance of the quest room.", "at": [["Kihun Solstin", "airplane"]], "say": ["Hail, Kihun Solstin", "I seek the element of wind"], "give": ["Crown of Elemental Mastery", "Elemental Binder", "Pegasus Feather Cloak"], "get": ["Element of Wind"], "note": "The Master of Elements comes after this, so do it last if you can.", "unsure": "The wiki gives no loc for Kihun." }
+  ] },
+  { "title": "The end", "steps": [
+   { "do": "Give the four elements to the Master of Elements, above the fire in the middle of the quest room. If he is not there, ask Kihun Solstin for him.", "at": [["Master of Elements", "airplane"]], "say": ["I want to see the master."], "give": ["Element of Fire", "Element of Earth", "Element of Water", "Element of Wind"], "get": ["Spell: Summon Orb"], "note": "The line is for Kihun Solstin, not for the master.", "unsure": "The wiki gives no loc for the master." },
+   { "do": "Scribe the spell, level 46, and cast it. It can be done anywhere.", "at": [["", "airplane"]], "give": ["Spell: Summon Orb"], "get": ["Orb of Mastery"] }
+  ] }
+ ]
+}

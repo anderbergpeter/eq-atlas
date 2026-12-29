@@ -1,0 +1,52 @@
+{
+ "id": "necromancer-epic", "name": "Necromancer Epic", "kind": "epic", "classes": ["Necromancer"], "level": "46+", "era": "Kunark",
+ "start": ["Venenzi Oberzendi", "nektulos"],
+ "rewards": ["Scythe of the Shadowed Soul"],
+ "source": "https://wiki.project1999.com/Necromancer_Epic_Quest", "checked": "2026-12-29",
+ "about": "Become the apprentice of Kazen Fecae, gather his reagents from the planes of Sky, Hate and Fear, and trap his father in a box. Everything up to the bone golem can be skipped if a raid kills Kazen: his death wakes the golem too. Plan the last visit to the Plane of Sky with the raids there.",
+ "parts": [
+  { "title": "Symbol of the Apprentice", "steps": [
+   { "do": "Hear about the master of Venenzi Oberzendi. She stands on the north bank of the river, east of the bridge.", "at": [["Venenzi Oberzendi", "nektulos", [-1073, -685]]], "say": ["Hail, Venenzi Oberzendi", "Who is your master?", "What reagents?"], "optional": true },
+   { "do": "Ask Kazen Fecae to take you on.", "at": [["Kazen Fecae", "lakerathe", [342, -1589]]], "say": ["Hail, Kazen Fecae", "I wish to study the dark arts.", "How can I prove myself?"], "optional": true },
+   { "do": "Kill Sir Edwin Motte, a level 33 paladin and an uncommon spawn. The inn at the docks of East Freeport is the easiest place.", "at": [["Sir Edwin Motte", "freporte", [-209, -886]], ["Sir Edwin Motte", "qeytoqrg", [1432, -2239]], ["Sir Edwin Motte", "rathemtn", [3941, -1366]]], "get": ["Head of Sir Edwin Motte"], "unsure": "The quest page speaks of four places, but the wiki names only these three." },
+   { "do": "Give the head to Kazen Fecae.", "at": [["Kazen Fecae", "lakerathe", [342, -1589]]], "say": ["How can I advance?", "What about a symbol of the apprentice?"], "give": ["Head of Sir Edwin Motte"], "get": ["Symbol of the Apprentice"] }
+  ] },
+  { "title": "Symbol of the Serpent", "steps": [
+   { "do": "Give the symbol to Venenzi Oberzendi.", "at": [["Venenzi Oberzendi", "nektulos", [-1073, -685]]], "say": ["What task?"], "give": ["Symbol of the Apprentice"], "get": ["Twisted Symbol of the Apprentice"] },
+   { "do": "Kill the dark elf Najena for her robe.", "at": [["Najena", "najena", [353, 105]]], "get": ["Flowing Black Robe"], "note": "It can also be bought from other players." },
+   { "do": "Bring the robe to Venenzi Oberzendi.", "at": [["Venenzi Oberzendi", "nektulos", [-1073, -685]]], "give": ["Flowing Black Robe"], "get": ["Rolling Stone Moss"] },
+   { "do": "Give the moss and the twisted symbol to Emkel Kabae, by the stone skeleton tower near Kazen.", "at": [["Emkel Kabae", "lakerathe", [250, -1500]]], "say": ["Hail, Emkel Kabae", "What is the symbol of the serpent?"], "give": ["Rolling Stone Moss", "Twisted Symbol of the Apprentice"], "get": ["Symbol of the Serpent"] }
+  ] },
+  { "title": "Symbol of Testing", "steps": [
+   { "do": "Give the symbol to Ssessthrass, in a ruined house by the pass to the Field of Bone.", "at": [["Ssessthrass", "swampofnohope", [3796, 1596]]], "say": ["Hail, Ssessthrass"], "give": ["Symbol of the Serpent"], "get": ["Scaled Symbol of the Serpent"] },
+   { "do": "Kill Grand Herbalist Mak`ha, level 56, in the herb house near the bank. He is not always there and does not always have the herb.", "at": [["Grand Herbalist Mak`ha", "chardok", [161, 31]]], "get": ["Manisi Herb"], "note": "Before the zone was remade, the Royal Sarnak Herbalist had it." },
+   { "do": "Bring the herb and the scaled symbol to Ssessthrass.", "at": [["Ssessthrass", "swampofnohope", [3796, 1596]]], "give": ["Manisi Herb", "Scaled Symbol of the Serpent"], "get": ["Refined Manisi Herb"] },
+   { "do": "Give the refined herb to Emkel Kabae.", "at": [["Emkel Kabae", "lakerathe", [250, -1500]]], "say": ["Tell me about the symbol of testing"], "give": ["Refined Manisi Herb"], "get": ["Symbol of Testing"] }
+  ] },
+  { "title": "Symbol of Insanity", "steps": [
+   { "do": "Give the symbol to Kazen Fecae. A bone golem rises on the small inlet east of Emkel, so have your group ready.", "at": [["Kazen Fecae", "lakerathe", [342, -1589]]], "say": ["I have a symbol of testing"], "give": ["Symbol of Testing"], "note": "Killing Kazen, level 59, wakes the golem as well. That way needs none of the steps before this one. He is back after two hours." },
+   { "do": "Kill the bone golem, level 55. The next one comes when it falls.", "at": [["a bone golem", "lakerathe"]], "get": ["Twisted Bone Earring"], "note": "The earring is yours to keep. The wiki places the golem only as close to Kazen." },
+   { "do": "Kill the failed apprentice.", "at": [["a failed apprentice", "lakerathe", [358, -1550]]], "get": ["Apprentice Ring"], "note": "The ring is yours to keep." },
+   { "do": "Kill the tortured soul, level 55, which comes last.", "at": [["a tortured soul", "lakerathe"]], "get": ["Symbol of Insanity"], "unsure": "The wiki gives no loc for it, only that it follows the apprentice." },
+   { "do": "Take the symbol to the gnome Drendico Metalbones, on the stony hill by the dock to the Overthere.", "at": [["Drendico Metalbones", "timorous", [6476, 3838]]], "say": ["Hail, Drendico Metalbones"], "give": ["Symbol of Insanity"], "get": ["Journal"], "unsure": "The wiki has no page for the journal, so its exact name may differ." }
+  ] },
+  { "title": "Cloak of Spiroc Feathers", "steps": [
+   { "do": "Kill azaracks on the second island until one has the right disc.", "at": [["an azarack", "airplane", [-385, -660]]], "get": ["Silver Disc"], "note": "They come in many places on the island." },
+   { "do": "Kill monsters on the third island for the feathers.", "at": [["a gorgalask", "airplane", [838, 738]], ["a watchful guard", "airplane", [912, -81]], ["a sprited harpie", "airplane", [857, -107]], ["an avenging gazer", "airplane", [608, 353]]], "get": ["Spiroc Feathers"] },
+   { "do": "Kill the Keeper of Souls, level 60, on the fourth island with a raid. The cape does not drop every time.", "at": [["Keeper of Souls", "airplane"]], "get": ["Black Silk Cape"] },
+   { "do": "In the quest room, ask Drakis Bloodcaster for Jzil GSix. Give back the book you get and Jzil appears.", "at": [["Drakis Bloodcaster", "airplane"]], "say": ["Hail, Drakis Bloodcaster", "I am ready to begin", "I choose Jzil"], "note": "Jzil stays less than 20 minutes. Only a necromancer can call Jzil." },
+   { "do": "Give the disc, the feathers and the cape to Jzil GSix.", "at": [["Jzil GSix", "airplane"]], "say": ["Hail, Jzil GSix", "I will take the test of power"], "give": ["Silver Disc", "Spiroc Feathers", "Black Silk Cape"], "get": ["Cloak of Spiroc Feathers"] }
+  ] },
+  { "title": "The reagents", "steps": [
+   { "do": "Kill one of the lesser lords of the Plane of Hate with a raid.", "at": [["Lord of Ire", "hateplane", [502, -598]], ["Lord of Loathing", "hateplane", [344, 227]], ["Mistress of Scorn", "hateplane", [-164, -63]], ["Magi P`Tasa", "hateplane"]], "get": ["Eye of Innoruuk"], "unsure": "The quest page also names the Master of Spite, but neither his page nor the page of the eye does." },
+   { "do": "Kill one of the three golems of the Plane of Fear with a raid.", "at": [["Fright", "fearplane", [-636, -358]], ["Dread", "fearplane", [-635, -1201]], ["Terror", "fearplane", [200, -365]]], "get": ["Slime Blood of Cazic Thule"] },
+   { "do": "Bring cloak, eye, blood and journal to Drendico Metalbones.", "at": [["Drendico Metalbones", "timorous", [6476, 3838]]], "give": ["Cloak of Spiroc Feathers", "Eye of Innoruuk", "Slime Blood of Cazic Thule", "Journal"], "get": ["Prepared Reagent Box"], "unsure": "The wiki writes both Prepared Reagent Box and Prepared Reagents Box." },
+   { "do": "Take the box to Kazen Fecae.", "at": [["Kazen Fecae", "lakerathe", [342, -1589]]], "give": ["Prepared Reagent Box"], "get": ["Tome of Instruction"] }
+  ] },
+  { "title": "The father in the box", "steps": [
+   { "do": "Give 10 gold pieces to the thunder spirit princess on the first island. She vanishes and Gkzzallk appears on the third island.", "at": [["a thunder spirit princess", "airplane", [1372, 609]]], "say": ["Hail, a thunder spirit princess", "Tell me about Gkzzallk"], "note": "With her gone, a raid cannot earn the island keys the usual way for six hours. Speak with the guild whose turn it is first." },
+   { "do": "Give the tome to Gkzzallk in the windmill on the third island.", "at": [["Gkzzallk", "airplane"]], "say": ["Hail, Gkzzallk"], "give": ["Tome of Instruction"], "get": ["Gkzzallk in a Box"], "note": "He waits until he gets the tome or is killed, so there is no hurry.", "unsure": "An unconfirmed note says that the boss of the third island may vanish after this." },
+   { "do": "Bring the box to Kazen Fecae.", "at": [["Kazen Fecae", "lakerathe", [342, -1589]]], "give": ["Gkzzallk in a Box"], "get": ["Scythe of the Shadowed Soul"] }
+  ] }
+ ]
+}

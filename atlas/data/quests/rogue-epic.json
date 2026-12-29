@@ -1,0 +1,41 @@
+{
+ "id": "rogue-epic", "name": "Rogue Epic", "kind": "epic", "classes": ["Rogue"], "level": "46+", "era": "Kunark",
+ "start": ["Malka Rale", "qcat"],
+ "rewards": ["Ragebringer"],
+ "source": "https://wiki.project1999.com/Rogue_Epic_Quest", "checked": "2026-12-29",
+ "about": "Stanos Herkanor, hidden among the smugglers of Highpass, wants to clear his name. Two halves of a torn letter lead by way of two wizards to a general of the dark elves. Most rogues also need four robes for the Cazic Quill. The general needs a raid. The dagger can be held from level 46, but it takes a rogue of level 50 to call Stanos.",
+ "parts": [
+  { "title": "The start", "steps": [
+   { "do": "Hear Malka Rale out in the smugglers' part of the sewers and take the pouch. She is there at night, in the place of a courier. Can be skipped.", "at": [["Malka Rale", "qcat", [475, -510]]], "say": ["Hail, Malka Rale", "Who is Hanns?", "I can help"], "get": ["Stanos' Pouch"], "note": "The long way goes from here to Vilnius the Small, with swords, robes and rapiers. None of it is needed to reach Stanos.", "optional": true, "unsure": "The quest page puts her at 380, -210 instead." }
+  ] },
+  { "title": "The torn letter", "steps": [
+   { "do": "Pickpocket the top half from Founy Jestands, across from the bank. He leaves at 8 and is back at 10 in the morning, game time, and does not always carry it.", "at": [["Founy Jestands", "kaladimb", [532, 317]]], "get": ["Stained Parchment Top"], "note": "Any skill will do. If he catches you, run for the zone line." },
+   { "do": "Pickpocket the bottom half from Tani N`Mar in the rogue guild. He leaves at 7 and is back at 8 in the evening, game time, and does not always carry it.", "at": [["Tani N`Mar", "neriakc", [666, -1312]]], "get": ["Stained Parchment Bottom"], "note": "If he catches you, the others in the room join in." },
+   { "do": "Ask Anson McBale for Stanos, in the smugglers' cave. Stand behind Anson, so that you are not in the way when Stanos appears.", "at": [["Anson McBale", "highpass", [5, 325]]], "say": ["Hail, Anson McBale", "I need to see Stanos"], "note": "Works for rogues from level 50. Stanos' Pouch, given to Anson, calls him too." },
+   { "do": "Give both halves to Stanos Herkanor.", "at": [["Stanos Herkanor", "highpass", [35, 327]]], "say": ["Hail, Stanos Herkanor"], "give": ["Stained Parchment Top", "Stained Parchment Bottom"], "get": ["Combined Parchment"] }
+  ] },
+  { "title": "The translators", "steps": [
+   { "do": "Buy two bottles of milk from the ogre merchants, near the way to the Rathe Mountains.", "at": [["", "lakerathe"]], "get": ["Bottle of Milk"], "note": "Many other merchants sell it as well." },
+   { "do": "Give the letter, the two bottles, not stacked, and 100 platinum to Eldreth in the tower, all at once.", "at": [["Eldreth", "lakerathe", [2623, -551]]], "say": ["Hail, Eldreth", "Stanos sent me", "He wants you to translate a note", "What will he have to pay?"], "give": ["Combined Parchment", "Bottle of Milk"], "get": ["Scribbled Parchment"], "note": "He leaves after each hand in and is back about eight hours later." },
+   { "do": "Give the scribbled page to Yendar Starpyre, who walks a loop from the druid ring. Do not give him the book yet.", "at": [["Yendar Starpyre", "steamfont", [-1469, 1719]]], "say": ["Hail, Yendar Starpyre", "Eldreth sent me", "He needs you to translate a note", "What is the key?", "What book of souls?"], "give": ["Scribbled Parchment"], "get": ["Tattered Parchment"], "unsure": "One part of the wiki says he leaves after this and you wait for him to return, the others do not mention it." },
+   { "do": "Pick up the Book of Souls in the house of the Maestro of Rancor, up the ramp inside, on the night stand. It returns every 10 hours.", "at": [["", "hateplane", [-60, 325]]], "get": ["Book of Souls"], "note": "Can be fetched earlier. Go with a group.", "unsure": "One part of the quest page says about 178, -320. The page of the book and the rest say -60, 325." },
+   { "do": "Give the tattered page and the book to Yendar Starpyre, with a group near. He vanishes and Renux Herkanor takes his place.", "at": [["Yendar Starpyre", "steamfont", [-1469, 1719]]], "give": ["Tattered Parchment", "Book of Souls"] },
+   { "do": "Kill Renux Herkanor, the daughter of Stanos, level 51. She waits until she is provoked.", "at": [["Renux Herkanor", "steamfont", [18, 152]]], "say": ["Hail, Renux Herkanor", "Stanos is in Highpass Hold"], "get": ["Translated Parchment", "Jagged Diamond Dagger"], "note": "If the dagger is missing, Vilnius the Small in West Karana trades it for four swords: Fleshripper and Painbringer from the kobold king and champion in Nagafen's Lair, Mithril Two-Handed Sword from the froglok king in Lower Guk, Gigantic Zweihander from Karg IceBear in Everfrost.", "unsure": "Parts of the wiki say she always has the dagger, the checklist says only if it drops." }
+  ] },
+  { "title": "The general", "steps": [
+   { "do": "Give the translated letter to Stanos Herkanor. Call him through Anson McBale if he is not there.", "at": [["Stanos Herkanor", "highpass", [35, 327]]], "give": ["Translated Parchment"], "get": ["Sealed Box"] },
+   { "do": "At night, give the box to any dark elf in the burned cabin. Sneak, but do not hide or be invisible, and see that the elf is indifferent. The general comes.", "at": [["Coercer Q`ioul", "kithicor", [830, 2306]], ["Advisor C`zatl", "kithicor", [813, 2309]]], "give": ["Sealed Box"], "note": "Take care not to give it to a pet." },
+   { "do": "Kill General V`ghera, level 65, with a raid. Look for a Cazic Quill as well: he has one now and then.", "at": [["General V`ghera", "kithicor", [700, 2250]]], "get": ["General's Pouch"] }
+  ] },
+  { "title": "The Cazic Quill, if the general had none", "steps": [
+   { "do": "Get the Robe of the Kedge, a rare drop, from one of these.", "at": [["Phinigel Autropos", "kedge", [37, 111]], ["Coercer Q`ioul", "kithicor", [830, 2306]], ["Advisor C`zatl", "kithicor", [813, 2309]]], "get": ["Robe of the Kedge"], "note": "It cannot be traded, but someone else can hand theirs in for you." },
+   { "do": "Get the Robe of the Ishva from one of these. It can also be bought from other players.", "at": [["The Ishva Mal", "paw", [719, -450]], ["Coercer Q`ioul", "kithicor", [830, 2306]]], "get": ["Robe of the Ishva"] },
+   { "do": "Get the Shining Metallic Robes from the ghoul arch magus, a rare drop on the dead side. They can also be bought from other players.", "at": [["the ghoul arch magus", "gukbottom", [1184, -832]]], "get": ["Shining Metallic Robes"], "note": "Yendar Starpyre has them too, but is much harder." },
+   { "do": "Kill the Oracle of K`Arnon, with a guardian at his side. The robe can also be bought from other players.", "at": [["Oracle of K`Arnon", "oot", [-529, -8843]]], "get": ["Robe of the Oracle"] },
+   { "do": "Give the four robes to Vilnius the Small on the hill by the bandit camp. He comes in the evening, game time, when a brigand in his place leaves: do not kill the brigand.", "at": [["Vilnius the Small", "qey2hh1", [167, -6696]]], "say": ["Hail, Vilnius the Small"], "give": ["Robe of the Kedge", "Robe of the Ishva", "Shining Metallic Robes", "Robe of the Oracle"], "get": ["Cazic Quill"], "unsure": "His own page says he comes about 8 in the evening and leaves at 5 in the morning. The quest page says 11 in the evening." }
+  ] },
+  { "title": "The end", "steps": [
+   { "do": "Give the dagger, the quill and the pouch of the general to Stanos Herkanor, all at once. Call him through Anson McBale if he is not there.", "at": [["Stanos Herkanor", "highpass", [35, 327]]], "give": ["Jagged Diamond Dagger", "Cazic Quill", "General's Pouch"], "get": ["Ragebringer"] }
+  ] }
+ ]
+}
