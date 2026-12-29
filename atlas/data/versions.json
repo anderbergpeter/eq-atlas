@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.100",
+  "at": "2026-12-29T15:45Z",
+  "new": [
+   "Hidden walls no longer shimmer: they look like the wall beside them, as in the game. Those that are hidden from one side only are open from behind",
+   "The Hidden walls button (K, under More on small screens) shows where they are",
+   "In Highpass Keep and the Tower of Frozen Shadow the false walls have the same stones as their neighbours"
+  ]
+ },
+ {
   "v": "0.1.99",
   "at": "2026-12-29T15:32Z",
   "new": [
