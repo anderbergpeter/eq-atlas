@@ -69,7 +69,8 @@
    { "do": "Give the three things to Kihun Solstin, by the entrance of the quest room.", "at": [["Kihun Solstin", "airplane"]], "say": ["Hail, Kihun Solstin", "I seek the element of wind"], "give": ["Crown of Elemental Mastery", "Elemental Binder", "Pegasus Feather Cloak"], "get": ["Element of Wind"], "note": "The Master of Elements comes after this, so do it last if you can.", "unsure": "The wiki gives no loc for Kihun." }
   ] },
   { "title": "The end", "steps": [
-   { "do": "Give the four elements to the Master of Elements, above the fire in the middle of the quest room. If he is not there, ask Kihun Solstin for him.", "at": [["Master of Elements", "airplane"]], "say": ["I want to see the master."], "give": ["Element of Fire", "Element of Earth", "Element of Water", "Element of Wind"], "get": ["Spell: Summon Orb"], "note": "The line is for Kihun Solstin, not for the master.", "unsure": "The wiki gives no loc for the master." },
+   { "do": "If the Master of Elements is not there, ask Kihun Solstin for him.", "at": [["Kihun Solstin", "airplane"]], "say": ["I want to see the master."], "optional": true },
+   { "do": "Give the four elements to the Master of Elements, above the fire in the middle of the quest room.", "at": [["Master of Elements", "airplane"]], "give": ["Element of Fire", "Element of Earth", "Element of Water", "Element of Wind"], "get": ["Spell: Summon Orb"], "unsure": "The wiki gives no loc for the master." },
    { "do": "Scribe the spell, level 46, and cast it. It can be done anywhere.", "at": [["", "airplane"]], "give": ["Spell: Summon Orb"], "get": ["Orb of Mastery"] }
   ] }
  ]
