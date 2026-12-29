@@ -15,16 +15,31 @@ const SH = LEAN ? [1280, 1024, 768][LIGHT] : 2048; // the side of a shadow pictu
 export function free(...l) { for (const a of l) { const b = a?.buffer ?? a; try { if (!b) continue; if (b.transfer) b.transfer(0); else structuredClone(b, { transfer: [b] }); } catch {} } }
 /** a phone's net drops out for a second now and then: whatever is asked for is asked for again, or the named, their loot or a city would be missing until the page is opened anew */
 if (typeof window !== 'undefined' && !window.fetch.again) { const F = window.fetch.bind(window), G = async (u, o) => { for (let k = 0; ; k++) { let r, e; try { r = await F(u, o); } catch (x) { e = x; } if (r && r.status < 500 && r.status !== 429 || k > 4 || o?.signal?.aborted || o?.method && o.method !== 'GET') { if (e) throw e; return r; } await new Promise((q) => setTimeout(q, 300 * 2 ** k)); } }; G.again = true; window.fetch = G; }
+/** the browser gets a turn: whoever taps now is answered before the next piece of work */
+export const turn = () => new Promise((k) => setTimeout(k));
+/** waits until the graphics card has done what it was given, without holding the page up meanwhile */
+export async function settled(gl, quick, most = 2000) { const s = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0), t = performance.now(); if (!s) return; gl.flush(); while (performance.now() - t < most && !gl.isContextLost() && gl.getSyncParameter(s, gl.SYNC_STATUS) !== gl.SIGNALED) await (quick ? soon() : turn()); gl.deleteSync(s); }
+/** as turn, but without the four milliseconds a browser adds to a timer that is set again and again */
+const soon = (() => { let c = null; const l = []; return () => new Promise((k) => { if (!c) { c = new MessageChannel(); c.port1.onmessage = () => l.shift()?.(); } l.push(k); c.port2.postMessage(0); }); })(); export { soon };
+/** the first word with the graphics card takes half a second on a slow computer, and all that time the page would be deaf. So a worker says it first, already while the programs are on their way (index.html), and then the page asks for one thing at a time. The same wishes as three.js has.
+ *  On a phone there is no worker: a second context is memory it may not have */
+export async function contact(canvas, keep) { const at = { alpha: true, depth: true, stencil: false, antialias: false, premultipliedAlpha: true, preserveDrawingBuffer: keep, powerPreference: 'high-performance', failIfMajorPerformanceCaveat: false }; await window.hello?.();
+  let gl = null; try { gl = canvas.getContext('webgl2', at); } catch {} if (!gl) return null; await turn(); for (const e of ['EXT_color_buffer_float', 'WEBGL_clip_cull_distance', 'OES_texture_float_linear', 'EXT_color_buffer_half_float', 'WEBGL_multisampled_render_to_texture', 'EXT_texture_filter_anisotropic', 'KHR_parallel_shader_compile', 'WEBGL_provoking_vertex']) { gl.getExtension(e); await soon(); } return gl; }
+/** a pile of pictures goes up to the graphics card one at a time: all at once they hold the page up for a quarter of a second. three.js makes room for them and does the rest */
+export async function lay(r, t) { const gl = r.getContext(), { data: d, width: w, height: h, depth: n } = t.image, own = [gl.texSubImage3D, gl.generateMipmap]; if (!d) return r.initTexture(t); gl.texSubImage3D = gl.generateMipmap = () => {}; try { r.initTexture(t); } finally { delete gl.texSubImage3D; delete gl.generateMipmap; if (gl.texSubImage3D !== own[0]) gl.texSubImage3D = own[0]; if (gl.generateMipmap !== own[1]) gl.generateMipmap = own[1]; }
+  const T = gl.TEXTURE_2D_ARRAY, p = r.properties.get(t), size = w * h * 4; const bind = () => { r.state.activeTexture(gl.TEXTURE0); r.state.bindTexture(T, p.__webglTexture); gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false); gl.pixelStorei(gl.UNPACK_ALIGNMENT, 4); }; for (let i = 0; i < n; i++) { bind(); gl.texSubImage3D(T, 0, 0, 0, i, w, h, 1, gl.RGBA, gl.UNSIGNED_BYTE, d, i * size); await soon(); } bind(); gl.generateMipmap(T); }
+/** three.js asks about every program the first time it draws with it, and each question waits for the graphics card: asked beforehand, one at a time */
+export async function known(r) { for (const p of [...r.info.programs]) { try { p.getUniforms(); p.getAttributes(); } catch {} await soon(); } }
 export const U = {
   uCam: { value: new THREE.Vector3() }, uTime: { value: 0 }, uSun: { value: new THREE.Vector3(0.4, 0.7, 0.3).normalize() }, uSunC: { value: new THREE.Color() }, uSkyC: { value: new THREE.Color() }, uHorC: { value: new THREE.Color() }, uGndC: { value: new THREE.Color() },
   uNoise: { value: null }, uShA: { value: null }, uShB: { value: null }, uShC: { value: null }, uShM: { value: [new THREE.Matrix4(), new THREE.Matrix4(), new THREE.Matrix4()] }, uShR: { value: new THREE.Vector3() }, uShOn: { value: 1 },
-  uHaze: { value: 1 }, uCloud: { value: 0.41 }, uIndoor: { value: 0 }, uClip: { value: 1e6 }, uLamp: { value: new THREE.Vector3() }, uLampR: { value: 600 }, uNight: { value: 0 }, uPx: { value: 1000 }, uClear: { value: 0 }, uUltra: { value: 0 }, uBare: { value: 0 }, uWet: { value: 0 }, uFoot: { value: 0 }, uDep: { value: null }, uDepR: { value: new THREE.Vector4(0, 0, 1, 1) },
+  uHaze: { value: 1 }, uCloud: { value: 0.41 }, uIndoor: { value: 0 }, uClip: { value: 1e6 }, uLamp: { value: new THREE.Vector3() }, uLampR: { value: 600 }, uNight: { value: 0 }, uPx: { value: 1000 }, uClear: { value: 0 }, uUltra: { value: 0 }, uBare: { value: 0 }, uShowV: { value: 0 }, uWet: { value: 0 }, uFoot: { value: 0 }, uDep: { value: null }, uDepR: { value: new THREE.Vector4(0, 0, 1, 1) },
 };
 export const CLOUD_Y = 6800;
 
 export const COMMON = /* glsl */`
 precision highp float; precision highp int; precision highp sampler2DArray; precision highp sampler2DShadow; precision highp sampler3D;
-uniform vec3 uCam, uSun, uSunC, uSkyC, uHorC, uGndC, uShR, uLamp; uniform float uTime, uHaze, uCloud, uIndoor, uClip, uLampR, uNight, uShOn, uPx, uClear, uUltra, uBare, uWet, uFoot;
+uniform vec3 uCam, uSun, uSunC, uSkyC, uHorC, uGndC, uShR, uLamp; uniform float uTime, uHaze, uCloud, uIndoor, uClip, uLampR, uNight, uShOn, uPx, uClear, uUltra, uBare, uShowV, uWet, uFoot;
 uniform sampler2D uNoise; uniform sampler2DShadow uShA, uShB, uShC; uniform mat4 uShM[3];
 uniform sampler2D uDep; uniform vec4 uDepR;
 // a valley that lies lower than the sea, but that no sea reaches
