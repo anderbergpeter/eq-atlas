@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.99",
+  "at": "2026-12-29T15:32Z",
+  "new": [
+   "Walking (V) no longer puts one on the bare earth under a street or in the foot of a tower: one comes down on the street, the floor or the ground that is meant to be walked on",
+   "Walking right after a click on a named or a shopkeeper starts in front of them and on their own floor, also upstairs",
+   "Nobody falls through a crack in a street or walks in under one from the side"
+  ]
+ },
+ {
   "v": "0.1.98",
   "at": "2026-12-29T15:03Z",
   "new": [
