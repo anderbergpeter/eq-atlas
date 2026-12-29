@@ -1,0 +1,22 @@
+{
+ "id": "bread-shipment-kaladim",
+ "name": "The Bread Shipment (Kaladim)",
+ "also": ["Gretta Mottle", "Bag of Bread Loaves", "Jarlen Meadowgreen"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Gretta Mottle", "kaladima"],
+ "rewards": ["1 to 3 platinum"],
+ "source": "https://wiki.project1999.com/The_Bread_Shipment_(Kaladim)",
+ "checked": "2026-12-29",
+ "about": "Gretta Mottle in Kaladim is out of bread as well, and pays well for a bag of it. The baker on the plains is gone, so now it must be taken from the goblins of Runnyeye.",
+ "parts": [
+  { "title": "The bread", "steps": [
+   {"do": "Talk to Gretta Mottle", "at": [["Gretta Mottle", "kaladima", [196, 298]]], "say": ["Hail, Gretta Mottle", "help to bake", "fetch some bread"], "optional": true, "note": "In Irontoe's Eats, from 6 in the morning to 8 in the evening."},
+   {"do": "Kill [goblins and sporali] in Runnyeye", "at": [["a Pickclaw Ambushbaiter", "runnyeye"], ["a Sporali Miner", "runnyeye"]], "get": ["Bag of Bread Loaves"], "note": "Most kinds of Pickclaw goblins and sporali can have one, but not often. You can carry only one."},
+   {"do": "Give the bread to Gretta Mottle", "at": [["Gretta Mottle", "kaladima", [196, 298]]], "give": ["Bag of Bread Loaves"], "get": ["1 to 3 platinum"], "note": "You also get experience and a better name in Kaladim."}
+  ] }
+ ],
+ "unsure": "Gretta sends you to Jarlen Meadowgreen in South Karana. Jarlen was there only for a time, and the wiki says that the centaur is gone from the Blue and Green servers."
+}

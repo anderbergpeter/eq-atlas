@@ -1,0 +1,20 @@
+{
+ "id": "knight-card",
+ "name": "Knight Card Quest",
+ "also": ["Beno Targnarle", "Doran Vargnus", "Knight Card", "Blackened Iron"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "4+",
+ "era": "Classic",
+ "start": ["Beno Targnarle", "kaladima"],
+ "rewards": ["Blackened Iron Mail", "Bronze Breastplate", "Small Bronze Breastplate", "Supple Black Cloak", "Patch of Shadow", "Another piece of armor"],
+ "source": "https://wiki.project1999.com/Knight_Card_Quest",
+ "checked": "2026-12-29",
+ "about": "The card from Beno Targnarle belongs to an armor smith who has left Kaladim for an island of maidens. Bring it back, and you may take something of what lies around in the tent.",
+ "parts": [
+  { "title": "The card", "steps": [
+   {"do": "Get the Knight Card from Beno Targnarle", "at": [["Beno Targnarle", "kaladima", [84, 404]]], "say": ["Where is Doran Vargnus"], "get": ["Knight Card"], "note": "Do the quest Cleaner Clockwork. Beno must like you at least a little (amiable)."},
+   {"do": "Give the card to Doran Vargnus", "at": [["Doran Vargnus", "oot", [1287, -9244]]], "say": ["Hail, Doran Vargnus"], "give": ["Knight Card"], "get": ["Blackened Iron Mail", "Bronze Breastplate", "Small Bronze Breastplate", "Supple Black Cloak", "Patch of Shadow", "Another piece of armor"], "note": "In a small camp on the island of the Sisters of Erollisi. Only one card at a time. You get one piece at random out of more than fifty, most of them bronze, ringmail or cloth. Enchanters often charm Doran, and then the tent is empty."}
+  ] }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "parrying-pick",
+ "name": "Parrying Pick Quest",
+ "also": ["Diggins", "Parrying Pick 628", "Barma Dunfire", "Crytil Dunfire", "Keldyn Dunfire", "Rondo Dunfire"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "13+",
+ "era": "Classic",
+ "start": ["Diggins", "kaladimb"],
+ "rewards": ["Parrying Pick 628"],
+ "source": "https://wiki.project1999.com/Parrying_Pick_Quest",
+ "checked": "2026-12-29",
+ "about": "The four Dunfires rob people on the roads and give honest thieves a bad name. Miner's Guild 628 wants their tongues. The pick is for dwarf rogues only.",
+ "parts": [
+  { "title": "The tongues", "steps": [
+   {"do": "Talk to Diggins", "at": [["Diggins", "kaladimb", [658, 304]]], "say": ["Hail, Diggins", "What great favor?"], "optional": true, "note": "In the tunnels just below the bank. Diggins should think kindly of you or better. Runnyeye Warbeads (Kaladim Rogue) comes before this."},
+   {"do": "Kill Barma Dunfire", "at": [["Barma Dunfire", "butcher", [280, 1648]]], "get": ["Barma's Tongue"], "note": "Level 11. In the bandit camp. The three there come about every seven minutes, but often other bandits stand in their places."},
+   {"do": "Kill Crytil Dunfire", "at": [["Crytil Dunfire", "butcher", [280, 1648]]], "get": ["Crytil's Tongue"], "note": "Level 9 to 11."},
+   {"do": "Kill Keldyn Dunfire", "at": [["Keldyn Dunfire", "butcher", [275, 1672]]], "get": ["Keldyn's Tongue"], "note": "Level 7 to 8."},
+   {"do": "Kill Rondo Dunfire", "at": [["Rondo Dunfire", "crushbone", [97, 396]]], "get": ["Rondo's Tongue"], "note": "Level 9. Hides among the slaves in their cave, by the wheelbarrow. Most often a slave stands there, and to kill slaves gives you a bad name. A Shackle Key or the Brass Earring frees them instead."},
+   {"do": "Give the four tongues to Diggins", "at": [["Diggins", "kaladimb", [658, 304]]], "give": ["Barma's Tongue", "Crytil's Tongue", "Keldyn's Tongue", "Rondo's Tongue"], "get": ["Parrying Pick 628"], "note": "All four in the same trade. Then Mater has a task for you, the Miners Pick."}
+  ] }
+ ],
+ "unsure": "The wiki gives Barma two places: with the others in the camp, and far south in Butcherblock at -538, -650."
+}

@@ -1,0 +1,21 @@
+{
+ "id": "crushbone-shoulderpads",
+ "name": "Crushbone Shoulderpads",
+ "also": ["Canloe Nusback", "orc legionnaire", "Crushbone Belts"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "6+",
+ "era": "Classic",
+ "start": ["Canloe Nusback", "kaladima"],
+ "rewards": ["Hematite", "Turquoise", "Rusty Halberd", "Rusty Warhammer", "Small Patchwork Boots", "Small Patchwork Sleeves", "Small Patchwork Tunic", "Small Tattered Belt"],
+ "source": "https://wiki.project1999.com/Crushbone_Shoulderpads_Quest",
+ "checked": "2026-12-29",
+ "about": "When the orc belts have become too easy, Canloe Nusback pays for the shoulder pads of the legionnaires, two at a time.",
+ "parts": [
+  { "title": "The shoulder pads", "steps": [
+   {"do": "Talk to Canloe Nusback", "at": [["Canloe Nusback", "kaladima", [-16, 536]]], "say": ["Hail, Canloe Nusback", "I am ready to serve Kaladim"], "optional": true, "note": "In the warriors' guild."},
+   {"do": "Kill orc legionnaires for two Crushbone Shoulderpads", "at": [["orc legionnaire", "crushbone"], ["orc legionnaire", "lfaydark"]], "get": ["Crushbone Shoulderpads"], "note": "Level 12 to 13. About one in four has them."},
+   {"do": "Give the two Shoulderpads to Canloe Nusback", "at": [["Canloe Nusback", "kaladima", [-16, 536]]], "give": ["Crushbone Shoulderpads"], "get": ["Hematite", "Turquoise", "Rusty Halberd", "Rusty Warhammer", "Small Patchwork Boots", "Small Patchwork Sleeves", "Small Patchwork Tunic", "Small Tattered Belt"], "note": "Two in the same trade. You get one of these and about 3 gold. You also get experience and a better name in Kaladim."}
+  ] }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "aviak-talons",
+ "name": "Aviak Talons",
+ "also": ["Bumle Reminjar", "Aviak Talon", "krag elder", "Aviak Chicks"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "15+",
+ "era": "Classic",
+ "start": ["Bumle Reminjar", "kaladimb"],
+ "rewards": ["2 platinum and 5 gold"],
+ "source": "https://wiki.project1999.com/Aviak_Talons",
+ "checked": "2026-12-29",
+ "about": "When the chicks are thinned out, Bumle Reminjar wants the talons of the grown birds. They are hard to find and seldom carry one, so this takes patience.",
+ "parts": [
+  { "title": "The talons", "steps": [
+   {"do": "Kill krag elders for four talons", "at": [["a krag elder", "butcher"]], "get": ["Aviak Talon"], "note": "Level 13 and uncommon. Look in the south, between the ways to Greater Faydark and Dagnor's Cauldron. Aviaks in the Ocean of Tears have the talon too."},
+   {"do": "Give the four talons to Bumle Reminjar", "at": [["Bumle Reminjar", "kaladimb", [1383, 132]]], "give": ["Aviak Talon"], "get": ["2 platinum and 5 gold"], "note": "Unstacked. Bumle speaks of this at kindly, after the Aviak Chicks. You also get experience and a better name in Kaladim."}
+  ] }
+ ]
+}

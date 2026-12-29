@@ -1,0 +1,23 @@
+{
+ "id": "tumpy-tonics",
+ "name": "Tumpy Tonics",
+ "also": ["Trantor Everhot", "Tumpy Irontoe", "Cleonae Kalen", "Kiola Nut", "Dwarven Wire"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Trantor Everhot", "kaladimb"],
+ "rewards": ["Dwarven Wire"],
+ "source": "https://wiki.project1999.com/Tumpy_Tonics",
+ "checked": "2026-12-29",
+ "about": "Trantor Everhot has made a wire that archers want for their bows, and trades a spool of it for two drinks. The drink needs a nut that is sold only on an island in the Ocean of Tears.",
+ "parts": [
+  { "title": "The drink", "steps": [
+   {"do": "Talk to Trantor Everhot", "at": [["Trantor Everhot", "kaladimb", [402, -156]]], "say": ["Hail, Trantor Everhot", "What dwarven wire", "What Tumpy Tonics"], "optional": true, "note": "Walks between the forge, an oven and a kiln near the mines."},
+   {"do": "Buy two Kiola Nuts from Cleonae Kalen", "at": [["Cleonae Kalen", "oot", [503, -9253]]], "get": ["Kiola Nut"], "note": "About 2 gold each, on the island of the Sisters of Erollisi. Nobody else sells them."},
+   {"do": "Buy two Water Flasks in [South Kaladim]", "at": [["", "kaladima"]], "get": ["Water Flask"], "note": "Merchants with food have them, in other cities too."},
+   {"do": "Give a nut and a flask to Tumpy Irontoe", "at": [["Tumpy Irontoe", "kaladima", [178, 313]]], "say": ["Make me a Tumpy Tonic"], "give": ["Kiola Nut", "Water Flask"], "get": ["Tumpy Tonic"], "note": "In Irontoe's Eats. One nut and one flask at a time, so do it twice."},
+   {"do": "Give the two tonics to Trantor Everhot", "at": [["Trantor Everhot", "kaladimb", [402, -156]]], "give": ["Tumpy Tonic"], "get": ["Dwarven Wire"], "note": "Unstacked. You also get experience."}
+  ] }
+ ]
+}

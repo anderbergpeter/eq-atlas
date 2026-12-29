@@ -1,0 +1,21 @@
+{
+ "id": "runnyeye-warbeads-rogue",
+ "name": "Runnyeye Warbeads (Kaladim Rogue)",
+ "also": ["Diggins", "RunnyEye Warbeads", "goblin warrior", "Parrying Pick 628"],
+ "kind": "quest",
+ "classes": ["Bard", "Enchanter", "Magician", "Necromancer", "Ranger", "Rogue", "Shadow Knight", "Shaman", "Warrior", "Wizard"],
+ "level": "9+",
+ "era": "Classic",
+ "start": ["Diggins", "kaladimb"],
+ "rewards": ["Rusty Dagger", "Rusty Rapier", "Rusty Shortened Spear", "Rusty Spear"],
+ "source": "https://wiki.project1999.com/Runnyeye_Warbeads_(Kaladim_Rogue)",
+ "checked": "2026-12-29",
+ "about": "Beads of war from the goblins of Runnyeye are worth something to Miner's Guild 628. It is also the first of three steps to the picks of the guild.",
+ "parts": [
+  { "title": "The beads", "steps": [
+   {"do": "Talk to Diggins", "at": [["Diggins", "kaladimb", [658, 304]]], "say": ["Hail, Diggins", "I am a member of 628", "What guild tasks"], "optional": true, "note": "In the tunnels just below the bank, and now and then up at the bank."},
+   {"do": "Kill goblin warriors for four Warbeads", "at": [["a goblin warrior", "butcher", [258, 690]], ["a goblin warrior", "butcher", [-1035, 145]]], "get": ["RunnyEye Warbeads"], "note": "Level 9 to 10, and they attack at once. Three camp near the crossroads. Fewer than one in ten has beads that are whole. The shattered ones will not do."},
+   {"do": "Give the four Warbeads to Diggins", "at": [["Diggins", "kaladimb", [658, 304]]], "give": ["RunnyEye Warbeads"], "get": ["Rusty Dagger", "Rusty Rapier", "Rusty Shortened Spear", "Rusty Spear"], "note": "You get one of these and 2 silver. Afterwards Diggins may speak of a parrying pick."}
+  ] }
+ ]
+}

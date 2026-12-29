@@ -1,0 +1,22 @@
+{
+ "id": "cromils-remains",
+ "name": "Cromil's Remains",
+ "also": ["Gunlok Jure", "Cromil", "Dwarf Bones", "Hammer of Wrath"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "7+",
+ "era": "Classic",
+ "start": ["Gunlok Jure", "kaladimb"],
+ "rewards": ["Spell: Hammer of Wrath"],
+ "source": "https://wiki.project1999.com/Cromil's_Remains",
+ "checked": "2026-12-29",
+ "about": "Gunlok Jure had a brother, Cromil, who now walks with an army of the dead on the plains of Karana. Bring the bones home, so that they can rest.",
+ "parts": [
+  { "title": "The bones", "steps": [
+   {"do": "Give four Bone Chips to Gunlok Jure", "at": [["Gunlok Jure", "kaladimb", [1315, 158]]], "give": ["Bone Chips"], "optional": true, "note": "Do the quest Bone Chips (Kaladim). If Gunlok likes you, you are told of Cromil afterwards."},
+   {"do": "Kill the dwarf skeleton in South Karana", "at": [["a dwarf skeleton", "southkarana", [1397, 1082]], ["a putrid skeleton", "southkarana", [1397, 1082]]], "get": ["Dwarf Bones"], "note": "Rare. It comes in the place of a putrid skeleton in the camp of the undead. Watch out for Lord Grimrot and the cyclops that walks around there."},
+   {"do": "Give the bones to Gunlok Jure", "at": [["Gunlok Jure", "kaladimb", [1315, 158]]], "give": ["Dwarf Bones"], "get": ["Spell: Hammer of Wrath"], "note": "Gunlok must like you at least a little (amiable). You also get experience and a better name in Kaladim."}
+  ] }
+ ],
+ "unsure": "The wiki is not sure that it is only for paladins. It is their spell, but others may be able to hand in the bones."
+}

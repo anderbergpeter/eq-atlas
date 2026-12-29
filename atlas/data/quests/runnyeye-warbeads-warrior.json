@@ -1,0 +1,21 @@
+{
+ "id": "runnyeye-warbeads-warrior",
+ "name": "Runnyeye Warbeads (Kaladim Warrior)",
+ "also": ["Byzar Bloodforge", "RunnyEye Warbeads", "goblin warrior"],
+ "kind": "quest",
+ "classes": ["Bard", "Cleric", "Druid", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Shaman", "Warrior"],
+ "level": "9+",
+ "era": "Classic",
+ "start": ["Byzar Bloodforge", "kaladima"],
+ "rewards": ["A piece of small tattered armor"],
+ "source": "https://wiki.project1999.com/Runnyeye_Warbeads_(Kaladim_Warrior)",
+ "checked": "2026-12-29",
+ "about": "Goblins from Runnyeye have come over the sea to Butcherblock, and some wear beads of war. The warriors of Kaladim want four, and are not generous about it.",
+ "parts": [
+  { "title": "The beads", "steps": [
+   {"do": "Talk to Byzar Bloodforge", "at": [["Byzar Bloodforge", "kaladima", [-38, 400]]], "say": ["Hail, Byzar Bloodforge", "I have come to return goblin beads"], "optional": true, "note": "Walks between two rooms in the warriors' guild."},
+   {"do": "Kill goblin warriors for four Warbeads", "at": [["a goblin warrior", "butcher", [258, 690]], ["a goblin warrior", "butcher", [-1035, 145]]], "get": ["RunnyEye Warbeads"], "note": "Level 9 to 10, and they attack at once. Three camp near the crossroads. Fewer than one in ten has beads that are whole. The shattered ones will not do."},
+   {"do": "Give the four Warbeads to Byzar Bloodforge", "at": [["Byzar Bloodforge", "kaladima", [-38, 400]]], "give": ["RunnyEye Warbeads"], "get": ["A piece of small tattered armor"], "note": "Diggins in North Kaladim takes the same beads. You also get experience and a better name in Kaladim."}
+  ] }
+ ]
+}

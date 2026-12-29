@@ -1,0 +1,22 @@
+{
+ "id": "soil-of-underfoot",
+ "name": "Soil of Underfoot",
+ "also": ["Priestess Ghalea", "Fairy Dust", "Chalice of Conquest"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "8+",
+ "era": "Classic",
+ "start": ["Priestess Ghalea", "kaladimb"],
+ "rewards": ["Soil of Underfoot"],
+ "source": "https://wiki.project1999.com/Soil_of_Underfoot_Quest",
+ "checked": "2026-12-29",
+ "about": "A pouch of holy earth from the church of Brell in Kaladim. On its own it does nothing, but other quests ask for it.",
+ "parts": [
+  { "title": "The dust", "steps": [
+   {"do": "Talk to Priestess Ghalea", "at": [["Priestess Ghalea", "kaladimb", [788, 134]]], "say": ["Hail, Priestess Ghalea", "What Soil of Underfoot"], "optional": true, "note": "In the clerics' guild."},
+   {"do": "Kill [faeries] for four Fairy Dust", "at": [["a faerie guard", "gfaydark"], ["a faerie noble", "gfaydark"], ["a faerie", "lfaydark"]], "get": ["Fairy Dust"], "note": "Guards, nobles, maidens and courtiers have it, in both Faydarks."},
+   {"do": "Give the four Fairy Dust to Priestess Ghalea", "at": [["Priestess Ghalea", "kaladimb", [788, 134]]], "give": ["Fairy Dust"], "get": ["Soil of Underfoot"], "note": "Unstacked. You also get about 4 gold. You also get experience and a better name in Kaladim."}
+  ] }
+ ],
+ "unsure": "One player was refused in the lower half of amiable and got the soil in the upper half."
+}
