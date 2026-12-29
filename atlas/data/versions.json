@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.105",
+  "at": "2026-12-29T20:29Z",
+  "new": [
+   "Eight more quests: Journeyman's Boots, Crushbone Belts, Gnoll Bounty, Screaming Mace, SoulFire, and the keys to Charasis, Old Sebilis and Veeshan's Peak",
+   "A step of a quest asked for while a dungeon is loading is no longer lost",
+   "Jennus Lyklobar in the Skyfire Mountains can be seen"
+  ]
+ },
+ {
   "v": "0.1.104",
   "at": "2026-12-29T20:22Z",
   "new": [
