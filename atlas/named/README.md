@@ -91,7 +91,7 @@ Loaded only when a card needs it. `facts` has one entry per named, under the sam
 
 An entry without `loot` and `also` shows "No loot is known". `loot.json` is for the search: every item that drops, and the ids of those who drop it. Write it anew when `loot` changes.
 
-`drops.json` is the rest of the loot, for the search: what drops only from monsters that have no figure here. `who` is a list of `[name, zone, first, second]`, the last two the /loc on the wiki where it gives one that lies in the zone. An empty name means that the wiki only says the zone. A plain text instead of a list is the id of one of the named, for what only the page of the item tells. `drops` is `{ item: [places in who, …] }`. No item is in both files.
+`drops.json` is the rest of the loot, for the search: what drops only from monsters that have no figure here. `who` is a list of `[name, zone, first, second]`, the last two the /loc on the wiki where it gives one that lies in the zone. An empty name means that the wiki only says the zone. A plain text instead of a list is the id of one of the named, for what only the page of the item tells. `drops` is `{ item: [places in who, …] }`. An item can be in both files: with those who have a figure in `loot.json`, and with the rest here. Whoever gets a figure becomes its id in `who`.
 
 `items` has every item that is named in the loot: `lines` as they stand in the item window, `kind` for the sign beside
 it, `page` if the wiki page has another name, and `pic` for the picture: the number that the game gives it. A new number needs an entry in
@@ -325,3 +325,7 @@ N.remove(f);
 ```
 
 One unit is one foot and the feet stand at `y`.
+
+## The people of the quests
+
+Everyone that a quest in `atlas/data/quests.json` sends the player to has a figure here, named or not. `node atlas/named/tools/missing.mjs` lists those who have none yet; run it when quests are added. The quest cards find a figure by its name and zone.
