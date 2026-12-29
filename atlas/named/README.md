@@ -257,6 +257,8 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `tentacle`, `wisp` | the tentacle terrors of Unrest; will-o'-the-wisps |
 | `barracuda` | the corrupted barracuda of the Lake of Ill Omen |
 | `piranha` | the piranhas and the minnows: in the game they are the same fish, in two sizes |
+| `fish` | the royal fish of Lake Rathetear |
+| `bat` | the bats of the Greater Faydark: small, with furred bodies and wide wings |
 | `undine` | the undine spirits of the Plane of Sky |
 | `harpy` | the sprited harpies of the Plane of Sky; they hang in the air |
 | `scorpikis` | Impaler Tzilug and Modani Qu`Loni of the Overthere |
