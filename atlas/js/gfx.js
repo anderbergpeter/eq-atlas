@@ -7,7 +7,9 @@ export const LEAN = typeof matchMedia === 'function' && matchMedia('(pointer: co
 /** Did the phone close the page last time? While the page is open it leaves a mark, and takes it away when it is closed as it should be. A mark still there means that it was shut down:
  *  then everything is kept smaller for a week, one step at a time. LIGHT: 0, 1 or 2 */
 export const SHUT = LEAN ? (() => { try { const m = localStorage.getItem('norrath-open'); localStorage.removeItem('norrath-open'); const q = m && JSON.parse(m); return q && Date.now() - q.at < 864e5 ? q : null; } catch { return null; } })() : null;
-export const LIGHT = LEAN ? (() => { try { const o = JSON.parse(localStorage.getItem('norrath-light') || 'null'); let n = o && Date.now() - o.at < 6048e5 ? o.n : 0; if (SHUT) { n = Math.min(2, n + 1); localStorage.setItem('norrath-light', JSON.stringify({ n, at: Date.now() })); localStorage.setItem('norrath-shut', JSON.stringify(SHUT)); } return n; } catch { return 0; } })() : 0;
+/** what closed the page before 0.1.89 is mended: nobody need go on in a lighter form for it */
+const old = (v) => !v || v.split('.').reduce((a, b) => a * 1000 + +b, 0) < 1089;
+export const LIGHT = LEAN ? (() => { try { const o = JSON.parse(localStorage.getItem('norrath-light') || 'null'); let n = o && !old(o.v) && Date.now() - o.at < 6048e5 ? o.n : 0; if (SHUT && !old(SHUT.v)) { n = Math.min(2, n + 1); localStorage.setItem('norrath-light', JSON.stringify({ n, at: Date.now(), v: SHUT.v })); localStorage.setItem('norrath-shut', JSON.stringify(SHUT)); } return n; } catch { return 0; } })() : 0;
 const SH = LEAN ? [1280, 1024, 768][LIGHT] : 2048; // the side of a shadow picture: three of them took fifty megabytes
 /** lets go of the memory of arrays nobody needs any more, now and not when the browser gets round to it: a phone closes the page before that */
 export function free(...l) { for (const a of l) { const b = a?.buffer ?? a; try { if (!b) continue; if (b.transfer) b.transfer(0); else structuredClone(b, { transfer: [b] }); } catch {} } }

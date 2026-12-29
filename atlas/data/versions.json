@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.90",
+  "at": "2026-12-29T10:31Z",
+  "new": [
+   "The page chooses the graphics to suit your device: it times the first pictures behind the loading bar. Whoever has moved the Graphics slider keeps their own choice",
+   "A phone that was put in a lighter form after the page had been closed gets its full detail back"
+  ]
+ },
+ {
   "v": "0.1.89",
   "at": "2026-12-29T10:27Z",
   "new": [
