@@ -1,13 +1,13 @@
 // The named of Norrath in the world: each stands where it stands in the game. A model is fetched when one comes near it or looks it up.
 import * as THREE from 'three';
-import { U, mat, depthMat } from './gfx.js';
+import { U, mat, depthMat, LEAN } from './gfx.js';
 import { Named } from '../named/figures.js';
-const NEAR = 3600, FAR = 4600; // out in the open: how close the camera comes before one is put out, and how far off it is taken in again
+const NEAR = LEAN ? 1800 : 3600, FAR = LEAN ? 2400 : 4600, MOST = LEAN ? 10 : 1e3; // out in the open: how close the camera comes before one is put out, and how far off it is taken in again
 const OWN = new Set(['kael', 'unrest', 'karnor']); // here one stands on a floor, not on the land
 export const plain = (s) => String(s ?? '').toLowerCase().replace(/[`'´’]/g, '');
 export class Mobs {
   constructor(app) { this.app = app; this.list = []; this.out = new Map(); this.on = true; this.t = 0; try { this.on = localStorage.getItem('norrath-mobs') !== '0'; } catch {} }
-  async load() { const a = this.app, v = '?v=' + (window.V?.js || ''); this.N = new Named({ U, mat, depthMat }, './named/', v); const [l, at] = await Promise.all([this.N.load(), fetch('./data/named.json?v=' + (window.V?.js || '') + (window.V?.data || '')).then((r) => r.json())]);
+  async load() { const a = this.app, v = '?v=' + (window.V?.js || ''); this.N = new Named({ U, mat, depthMat }, './named/', v); this.N.lean = LEAN; const [l, at] = await Promise.all([this.N.load(), fetch('./data/named.json?v=' + (window.V?.js || '') + (window.V?.data || '')).then((r) => r.json())]);
     for (const e of l) { const p = at[e.id], w = a.W.zones[e.zone]; if (!p || !w) continue; const open = w.kind === 'surface' || w.kind === 'ocean'; this.list.push(Object.assign(e, { at: new THREE.Vector3(p[0] + w.off[0], p[1] + w.y, p[2] + w.off[1]), yaw: p[3], room: p[4], tall: p[5], roof: p[6] || 1e3, ring: p[8], phone: p[9] || 1e3, built: !!p[7] || OWN.has(e.zone), open })); }
     a.scene.add(this.N.group); a.shadows.scene.add(this.N.shade); a.labels.mobs(this.list); this.ready = true; }
   find(id) { return this.list.find((e) => e.id === id); }
@@ -16,7 +16,8 @@ export class Mobs {
   /** put one out where it stands; gives the figure */
   async put(e) { const o = this.out.get(e); if (o) return o; const p = this.N.spawn(e, e.at, e.yaw); this.out.set(e, p); try { const f = await p; if (this.out.get(e) === p) this.out.set(e, f); else if (this.out.get(e) !== f) this.N.remove(f); return f; } catch (x) { if (this.out.get(e) === p) this.out.delete(e); throw x; } }
   here(e) { const a = this.app; if (e.open) e.low = e.at.y < a.terrain.height(e.at.x, e.at.z) - (!e.built ? 40 : e.roof < 60 ? 2 : 14); /* in a cellar or a cave */ return e.open ? a.mode === 'world' && (!a.deep || e.low) : a.mode !== 'world' && (a.only?.has(e.zone) || a.zoneIn === e.zone); }
-  sync(cam) { for (const e of this.list) { const d = e.open ? e.at.distanceTo(cam.position) : 0, f = this.out.get(e); if (f && (!this.here(e) || d > FAR && !(e === this.goal && this.app.rig.anim))) this.drop(e); else if (!f && this.on && this.here(e) && d < NEAR) this.put(e).catch(() => {});
+  sync(cam) { const far = (e) => e.at.distanceTo(cam.position), l = this.list; /* on a phone the nearest ten, whoever else is about */ const last = LEAN ? l.filter((e) => this.here(e)).map(far).sort((a, b) => a - b)[MOST - 1] ?? 1e9 : 1e9;
+    for (const e of l) { const d = e.open || LEAN ? far(e) : 0, f = this.out.get(e), goal = e === this.goal; if (f && (!this.here(e) || (d > (e.open ? FAR : 1e9) || d > last * 1.25 + 60) && !(goal && (this.app.rig.anim || LEAN && d < FAR)))) this.drop(e); else if (!f && this.on && this.here(e) && d < (e.open ? NEAR : 1e9) && (d <= last || goal)) this.put(e).catch(() => {});
     // out in the open the feet follow the land, which is a little smoother than the game's
     if (f?.mesh && e.open && !e.built) { const g = this.app.terrain.height(e.at.x, e.at.z), y = Math.abs(g - e.at.y) < 40 ? g : e.at.y; if (Math.abs(y - f.pos.y) > .05) { const r = this.app.rig; if (r.hold?.of === e && r.look != null) { /* and the eyes go along */ r.look += y - f.pos.y; if (r.eye != null) r.eye += y - f.pos.y; } f.pos.y = y; for (const m of [f.mesh, f.sh, f.pre]) if (m) { m.position.y = y; m.updateMatrix(); m.updateMatrixWorld(true); } } } } }
   hid = new Set();

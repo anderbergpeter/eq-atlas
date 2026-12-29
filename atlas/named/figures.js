@@ -102,7 +102,7 @@ export class Named {
   /** where to put the camera for a good look at one: in front of it, a little to the side, with all of it in the picture.
    *  far shortens the way where a wall is near. Gives { eye, target } in the units of its place */
   front(f, fov = 50, aspect = 1.6, far = Infinity) { const w = (f.M.wide || f.M.scale * .6) * (f.e.look?.size || 1), a = f.yaw + .38, D = Math.min(far, Math.max(f.h * .66, w * .92 / aspect) / Math.tan(fov * Math.PI / 360) + f.h * .25), target = f.pos.clone(); target.y += f.h * .52; return { target, eye: new THREE.Vector3(Math.sin(a), -.06, Math.cos(a)).normalize().multiplyScalar(D).add(target) }; }
-  remove(f) { this.figures = this.figures.filter((x) => x !== f); this.group.remove(f.mesh); this.shade.remove(f.sh); if (f.pre) this.group.remove(f.pre); f.mesh.material.dispose(); f.sh.material.dispose(); f.pre?.material.dispose(); }
+  remove(f) { this.figures = this.figures.filter((x) => x !== f); this.group.remove(f.mesh); this.shade.remove(f.sh); if (f.pre) this.group.remove(f.pre); f.mesh.material.dispose(); f.sh.material.dispose(); f.pre?.material.dispose(); if (this.lean && !this.figures.some((x) => x.M === f.M)) { /* a phone keeps no body that nobody wears */ for (const L of f.M.lods) { for (const g of L.geo.values()) g.dispose(); L.geo.clear(); } this.models.delete(f.e.model); } }
   /** which of the figures in view a ray meets first: { f, e, d }, or null. ray is in world units (THREE.Ray); slack: how many pixels beside a figure still
    *  count, more for a finger (14) than for a mouse (4). far: how far off a wall or the ground stops the ray */
   pick(ray, slack = 4, far = Infinity) {
