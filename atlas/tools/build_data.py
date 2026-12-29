@@ -2,7 +2,8 @@
   - zones_master.py (hand-curated zone table + boat/portal links)
   - the converted map files in atlas/data/maps (bounds + "to X" zone-line labels)
   - zone_graph.json (PEQ zone_points, via the Everparser project) for zone-line coordinates
-  - wiki_zones.json (scraped from wiki.project1999.com) for levels, ZEM, adjacency, descriptions
+  - wiki_zones.json (scraped from wiki.project1999.com) for levels, ZEM, adjacency
+  - zone_texts.json, our own words about each zone
 Usage: python -I build_data.py <zone_graph.json> [wiki_zones.json]
 """
 import json, math, os, re, sys
@@ -12,6 +13,7 @@ from zones_master import Z, WIKI, BOATS, SPECIAL, ONEWAY
 HERE = os.path.dirname(os.path.abspath(__file__))
 MAPS = os.path.join(HERE, '..', 'data', 'maps')
 OUT = os.path.join(HERE, '..', 'data', 'zones.json')
+TEXTS = json.load(open(os.path.join(HERE, 'zone_texts.json'), encoding='utf-8'))
 
 graph = json.load(open(sys.argv[1], encoding='utf-8'))
 wiki = json.load(open(sys.argv[2], encoding='utf-8')) if len(sys.argv) > 2 and os.path.exists(sys.argv[2]) else {}
@@ -154,8 +156,7 @@ for z, d in Z.items():
     w = wiki_for(z)
     b = meta[z]['bounds']
     zem, zempct = parse_zem(w.get('zem'))
-    desc = (w.get('desc') or '').replace('300px|right', '').strip()
-    if desc.startswith(':Having trouble'): desc = ''
+    desc = TEXTS.get(z, '')  # our own words, in tools/zone_texts.json; the wiki's texts are not copied
     zones[z] = dict(d, pos=[round(pos[z][0], 2), round(pos[z][1], 2)], r=round(radius(z), 2), off=[round(off[z][0], 1), round(off[z][1], 1)], level=level[z],
                     bounds=b, lines=meta[z]['n'], wiki=WIKI.get(z, d['long']),
                     levels=w.get('lvl', ''), zem=zem, zemPct=zempct, succor=w.get('suc', ''),
