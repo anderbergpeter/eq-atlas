@@ -21,8 +21,12 @@ export const classic = (name, { slots, ...o }) => dragon(name, {
 // ---------- tools for a head ----------
 function start(B, f, T, o = {}) {
   const hs = T.s, k = (v) => v * hs, C = f.headCell, P = (n, x) => B.piece(n, { cell: C, slot: 'face', k: k(.05), soft: k(.04), ...x });
-  const H = { T, k, U: P('head', { tris: o.tris || [3200, 700] }), J: P('jaw', { tris: [1000, 220] }), M: P('mouth', { slot: 'mouth', tris: [420, 110], k: k(.03) }), Th: P('teeth', { cell: C * .5, slot: 'tooth', tris: o.teeth || [1500, 300], k: 0, soft: .02 }), E: P('eyes', { cell: C * .6, slot: 'eye', tris: [120, 40], k: 0 }) };
+  const H = { T, k, U: P('head', { tris: o.tris || [3200, 700] }), J: P('jaw', { tris: [1000, 220] }), M: P('mouth', { slot: 'mouth', tris: [800, 170], k: k(.03) }), Th: P('teeth', { cell: C * .5, slot: 'tooth', tris: o.teeth || [1500, 300], k: 0, soft: .02 }), E: P('eyes', { cell: C * .6, slot: 'eye', tris: [120, 40], k: 0 }) };
   const jo = f.gape ?? .16, pv = o.hinge || [0, -.09, -.17]; H.jr = (p) => { const y = p[1] - pv[1], z = p[2] - pv[2]; return [p[0], pv[1] + y * Math.cos(jo) - z * Math.sin(jo), pv[2] + y * Math.sin(jo) + z * Math.cos(jo)]; };
+  // the throat: round about the axis that the jaw turns on, so that it stays shut however wide the jaw opens, and a floor that joins it
+  const w = o.throat || .085, DK = [.42, .36, .38]; H.M.add(T.limb([-w, pv[1], pv[2]], [w, pv[1], pv[2]], .066), 'head', k(.02), DK); for (const z of [.05, .16]) H.M.add(T.limb(H.jr([-w * .5, pv[1] - .056, pv[2] + z]), H.jr([w * .5, pv[1] - .056, pv[2] + z]), .10, .10, [[0, 1, 0], .27]), 'jaw', k(.02), DK);
+  for (const z of [.03, .16]) H.J.add(T.limb(H.jr([-w * .6, pv[1] - .088, pv[2] + z]), H.jr([w * .6, pv[1] - .088, pv[2] + z]), .112, .112, [[0, 1, 0], .30]), 'jaw', k(.03));
+  const nape = w + .035; H.U.add(T.limb([-nape, pv[1] - .012, pv[2] - .050], [nape, pv[1] - .012, pv[2] - .050], .070), 'head', k(.03)); // hide under it and behind it, or the red shows from the back
   H.S = (g) => { for (const q of [-1, 1]) g((p) => [q * p[0], p[1], p[2]], q); };
   // tube, egg and ball on both sides of the skull
   H.t = (a, r, kk = .04, n = 8, flat) => H.S((X, q) => H.U.add(T.tube(a.map(X), r, { n, flat: flat && [X(flat[0]), flat[1]] }), 'head', k(kk)));
@@ -40,7 +44,7 @@ const nose = (H, c, r = .034) => H.S((X, q) => { H.U.add(H.T.ball(X(c), r), 'hea
 
 // ---------- black and gold: a broad angry face like a bull's, curled horns, fins at the cheeks, two long fangs ----------
 function metalHead(B, f, T) {
-  const H = start(B, f, T), { U, J, M, k, t, e } = H;
+  const H = start(B, f, T, { throat: .125 }), { U, J, M, k, t, e } = H;
   U.add(T.egg([0, .03, -.12], [.20, .17, .22]), 'head', 0).add(T.limb([0, .03, 0], [0, -.015, .25], .165, .115, [[0, 1, 0], .86]), 'head', k(.08)).add(T.egg([0, -.02, .29], [.115, .085, .09]), 'head', k(.05)).add(T.limb([0, .15, -.06], [0, .055, .27], .055, .035), 'head', k(.05));
   e([.065, -.070, .28], [.062, .055, .085], .03); e([.175, -.04, -.03], [.085, .15, .15], .06); e([.10, .13, -.02], [.10, .07, .12], .05);
   t([[.03, .095, .20], [.10, .130, .165], [.19, .165, .06], [.235, .165, -.06], [.21, .14, -.20]], [.034, .048, .058, .056, .045], .035, 10); t([[.215, .02, .0], [.195, -.05, .10], [.13, -.055, .22]], [.040, .042, .032], .035); t([[.21, -.10, -.06], [.18, -.16, .04], [.12, -.13, .20]], [.045, .042, .03], .04);
@@ -75,7 +79,7 @@ function redHead(B, f, T) {
 
 // ---------- green: a beak, knobs over the eyes and a shock of hair ----------
 function greenHead(B, f, T) {
-  const H = start(B, f, T), { U, J, M, k, t, e } = H;
+  const H = start(B, f, T, { throat: .125 }), { U, J, M, k, t, e } = H;
   U.add(T.egg([0, .03, -.11], [.19, .17, .22]), 'head', 0).add(T.limb([0, .035, .02], [0, -.03, .30], .150, .095, [[1, 0, 0], .92]), 'head', k(.09)).add(T.limb([0, .13, -.04], [0, .045, .30], .055, .042), 'head', k(.05));
   e([.135, .150, .06], [.070, .060, .085], .035); e([.195, .13, -.06], [.060, .062, .085], .04); e([.165, -.06, -.03], [.085, .135, .15], .06); t([[.03, .080, .20], [.09, .105, .185], [.17, .125, .10]], [.028, .040, .045], .03); t([[.19, .0, .02], [.16, -.06, .13], [.10, -.07, .26]], [.042, .040, .03], .035);
   // warts and folds
