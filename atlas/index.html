@@ -15,7 +15,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The dragon Trakanon in Old Sebilis, as EQ Atlas shows him">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="./css/atlas.css?v=2fe69d0140">
+<link rel="stylesheet" href="./css/atlas.css?v=3b4df0d0de">
 </head>
 <body>
 <div id="view"></div>
@@ -49,7 +49,7 @@
   <button id="b-more" aria-expanded="false" title="Time of day, trees, graphics, help and more">More</button>
 </footer>
 
-<details id="about"><summary>About · <span id="ver">v0.1.96</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p><p class="fine">Visits are counted with Cloudflare Web Analytics, without cookies</p></div></details>
+<details id="about"><summary>About · <span id="ver">v0.1.97</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p><p class="fine">Visits are counted with Cloudflare Web Analytics, without cookies</p></div></details>
 
 <div id="stick" aria-hidden="true"><i></i></div>
 <button id="jump" title="Jump. In water: rise">Jump</button>
@@ -95,8 +95,8 @@
 <div id="intro"><h1>EQ Atlas</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
-<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=2fe69d0140","./js/gfx.js":"./js/gfx.js?v=2fe69d0140","./js/hollow.js":"./js/hollow.js?v=2fe69d0140","./js/labels.js":"./js/labels.js?v=2fe69d0140","./js/lines.js":"./js/lines.js?v=2fe69d0140","./js/mobs.js":"./js/mobs.js?v=2fe69d0140","./js/paint.js":"./js/paint.js?v=2fe69d0140","./js/plants.js":"./js/plants.js?v=2fe69d0140","./js/sky.js":"./js/sky.js?v=2fe69d0140","./js/structs.js":"./js/structs.js?v=2fe69d0140","./js/terrain.js":"./js/terrain.js?v=2fe69d0140","./js/ui.js":"./js/ui.js?v=2fe69d0140","./js/ultra.js":"./js/ultra.js?v=2fe69d0140","./js/walk.js":"./js/walk.js?v=2fe69d0140","./named/figures.js":"./named/figures.js?v=2fe69d0140","./named/idle.js":"./named/idle.js?v=2fe69d0140","./named/facts.js":"./named/facts.js?v=2fe69d0140"}}</script>
-<script>window.V = {"js":"2fe69d0140","data":"09d9bcc464","tex":"5bbd169e2a","version":"0.1.96"};</script>
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=3b4df0d0de","./js/gfx.js":"./js/gfx.js?v=3b4df0d0de","./js/hollow.js":"./js/hollow.js?v=3b4df0d0de","./js/labels.js":"./js/labels.js?v=3b4df0d0de","./js/lines.js":"./js/lines.js?v=3b4df0d0de","./js/mobs.js":"./js/mobs.js?v=3b4df0d0de","./js/paint.js":"./js/paint.js?v=3b4df0d0de","./js/plants.js":"./js/plants.js?v=3b4df0d0de","./js/sky.js":"./js/sky.js?v=3b4df0d0de","./js/structs.js":"./js/structs.js?v=3b4df0d0de","./js/terrain.js":"./js/terrain.js?v=3b4df0d0de","./js/ui.js":"./js/ui.js?v=3b4df0d0de","./js/ultra.js":"./js/ultra.js?v=3b4df0d0de","./js/walk.js":"./js/walk.js?v=3b4df0d0de","./named/figures.js":"./named/figures.js?v=3b4df0d0de","./named/idle.js":"./named/idle.js?v=3b4df0d0de","./named/facts.js":"./named/facts.js?v=3b4df0d0de"}}</script>
+<script>window.V = {"js":"3b4df0d0de","data":"dc306241b1","tex":"5bbd169e2a","version":"0.1.97"};</script>
 <!-- /stamp -->
 <script>
   // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
@@ -104,7 +104,7 @@
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js?v=2fe69d0140" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=3b4df0d0de" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 <script id="count">
   // visits are counted on the public address only, and not those of our own test browsers; after the page has loaded, so that it holds nothing up
   addEventListener('load', () => { if (location.hostname !== 'eq-atlas.abacs.workers.dev' || /headless/i.test(navigator.userAgent)) return; const s = document.createElement('script'); s.type = 'module'; s.src = 'https://static.cloudflareinsights.com/beacon.min.js'; s.dataset.cfBeacon = '{"token":"ed9241e22a4b45f8b080ea00f9154df3","spa":false}'; document.body.append(s); });
