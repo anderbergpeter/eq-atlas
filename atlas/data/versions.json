@@ -1,5 +1,15 @@
 [
  {
+  "v": "0.1.87",
+  "at": "2026-12-29T09:16Z",
+  "new": [
+   "Cabilis: the canal between East and West Cabilis is open. White sheets stood across it; now one walks both ledges and swims all the way",
+   "Velketor's Labyrinth: the three fake walls let one through, as in the game",
+   "Loose hangings and doors that the game lets one walk through no longer stop anybody, as in Nagafen's Lair and Kaesora",
+   "Dragons, sea dragons, wurms, wyverns, devourers, Kunark's goblins and the undead: no more holes to look through in their open mouths"
+  ]
+ },
+ {
   "v": "0.1.86",
   "at": "2026-12-29T09:02Z",
   "new": [
