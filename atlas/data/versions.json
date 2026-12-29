@@ -1,9 +1,16 @@
 [
  {
+  "v": "0.1.94",
+  "at": "2026-12-29T12:16Z",
+  "new": [
+   "Under ground the corner of the page names the zone whose cave one is in, not the zone on top of it, so Dugroz is found in the Swamp of No Hope"
+  ]
+ },
+ {
   "v": "0.1.93",
   "at": "2026-12-29T12:09Z",
   "new": [
-   "Dugroz of Trakanon's Teeth has his cave: the long tunnel under the hill, reached from the pool by a steep slope and a narrow ledge",
+   "Dugroz of the Swamp of No Hope has his cave: the long tunnel under the hill, reached from the pool by a steep slope and a narrow ledge",
    "Lord Syrkl, Lord Sviir and Lord Soptyvr gather around their altar in the Gorge of King Xorbb, no longer under the ground",
    "The mouth of the cave of the holgresh in the Wakening Land is clean: no grass through its walls and no pale line along its floor"
   ]
