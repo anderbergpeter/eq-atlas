@@ -14,7 +14,7 @@
  "parts": [
   { "title": "The helms", "steps": [
    {"do": "Talk to Jemoz Lerkarson", "at": [["Jemoz Lerkarson", "freportn", [60, 350]]], "say": ["Hail, Jemoz Lerkarson", "I am devoted to truth.", "I will crush the Freeport Militia."], "optional": true},
-   {"do": "Kill a militia guard, Guard Chirven or Guard Drazden", "note": "For a damaged helm. Every kill makes the militia hate you more.", "at": [["a militia guard", "freportw"], ["Guard Chirven", "freporte"], ["Guard Drazden", "freporte"]], "get": ["Damaged Militia Helm"]},
+   {"do": "Kill a militia guard or Guard Drazden", "note": "For a damaged helm. Guard Drazden is level 40. Every kill makes the militia hate you more. Guard Chirven in East Freeport can have a helm too, but the wiki is not sure that this guard is on P99.", "at": [["a militia guard", "freportw"], ["Guard Drazden", "freportw", [3, -200]]], "get": ["Damaged Militia Helm"]},
    {"do": "Give the helm to Jemoz Lerkarson", "at": [["Jemoz Lerkarson", "freportn", [60, 350]]], "give": ["Damaged Militia Helm"], "get": ["A cleric spell and a small healing"], "note": "The spell is one at random. The experience is very small."}
   ] }
  ]
