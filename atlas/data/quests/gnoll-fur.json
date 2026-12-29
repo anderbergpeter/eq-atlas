@@ -1,0 +1,26 @@
+{
+ "id": "gnoll-fur",
+ "name": "Gnoll Fur",
+ "also": ["Ysanna MacGibbon", "Patch of Gnoll Fur", "tailoring"],
+ "kind": "quest",
+ "classes": ["Warrior", "Rogue", "Shaman"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Ysanna MacGibbon", "halas"],
+ "rewards": ["Fang of the Wolf", "Patched Gnoll Fur Bundle"],
+ "source": "https://wiki.project1999.com/Gnoll_Fur",
+ "checked": "2026-12-29",
+ "about": "Ysanna MacGibbon of the rogues in Halas knows what keeps the cold out: gnoll fur, sewn together three times over. It takes 64 patches, and the bundle can be worn as a cloak.",
+ "parts": [
+  { "title": "The fur", "steps": [
+   {"do": "Talk to Ysanna MacGibbon", "at": [["Ysanna MacGibbon", "halas", [183, 155]]], "say": ["Hail, Ysanna MacGibbon", "gnoll fur"], "optional": true, "note": "On the upper floor of the bank."},
+   {"do": "Kill gnolls for 64 patches of fur", "at": [["a gnoll", "blackburrow"], ["a scrawny gnoll", "blackburrow"], ["a burly gnoll", "blackburrow", [144, 356]]], "get": ["Patch of Gnoll Fur"], "note": "Nearly every kind of gnoll in Blackburrow can have one. Take some more, since a seam can fail."}
+  ] },
+  { "title": "The sewing", "steps": [
+   {"do": "Sew four patches into one in [Halas]", "at": [["", "halas"]], "give": ["Patch of Gnoll Fur"], "get": ["Gnoll Fur Patch"], "note": "In a sewing kit, wherever you are. Do it 16 times."},
+   {"do": "Sew four of those together in [Halas]", "at": [["", "halas"]], "give": ["Gnoll Fur Patch"], "get": ["Gnoll Fur Patch Quarter"], "note": "Do it four times."},
+   {"do": "Sew the four quarters together in [Halas]", "at": [["", "halas"]], "give": ["Gnoll Fur Patch Quarter"], "get": ["Patched Gnoll Fur Bundle"], "note": "The tailoring is trivial at about 31. You can stop here and wear it."},
+   {"do": "Give the bundle to Ysanna MacGibbon", "at": [["Ysanna MacGibbon", "halas", [183, 155]]], "give": ["Patched Gnoll Fur Bundle"], "get": ["Fang of the Wolf"], "optional": true, "note": "Only one at a time, more are lost. You also get about 1 platinum. You also get experience and a better name in Halas."}
+  ] }
+ ]
+}

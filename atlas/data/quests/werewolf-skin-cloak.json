@@ -1,0 +1,21 @@
+{
+ "id": "werewolf-skin-cloak",
+ "name": "Werewolf Skin Cloak",
+ "also": ["Karg IceBear", "Werewolf Pelt"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Karg IceBear", "everfrost"],
+ "rewards": ["Werewolf Skin Cloak"],
+ "source": "https://wiki.project1999.com/Werewolf_Skin_Cloak_Quest",
+ "checked": "2026-12-29",
+ "about": "Karg IceBear has not seen a werewolf for years. Bring him the pelt of one, and he makes a cloak of it that gives strength and stamina.",
+ "parts": [
+  { "title": "The cloak", "steps": [
+   {"do": "Kill [werewolves]", "at": [["a werewolf", "qey2hh1", [-3843, -3875]], ["a werewolf", "southkarana"], ["a werewolf", "northkarana", [-1200, -1000]], ["a werewolf", "commons", [-515, -800]], ["a werewolf", "mistmoore"]], "get": ["Werewolf Pelt"], "note": "Level 22 to 32. In the plains and the Commonlands they come out only at night."},
+   {"do": "Talk to Karg IceBear", "at": [["Karg IceBear", "everfrost", [2607, -5063]]], "say": ["Hail, Karg IceBear", "I have slain a werewolf.", "What skin?"], "optional": true, "note": "He roams the snow from the northern tower to the frozen river, and stops for a while where the mark is."},
+   {"do": "Give the pelt to Karg IceBear", "at": [["Karg IceBear", "everfrost", [2607, -5063]]], "give": ["Werewolf Pelt"], "get": ["Werewolf Skin Cloak"], "note": "Put 100 platinum in the same trade. Without the money he keeps the pelt and gives nothing."}
+  ] }
+ ]
+}

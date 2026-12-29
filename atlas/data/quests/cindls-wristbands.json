@@ -1,0 +1,21 @@
+{
+ "id": "cindls-wristbands",
+ "name": "Cindl's Wristband Collection",
+ "also": ["Cindl", "Wrath Orc Wristbands", "snow orc"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "7+",
+ "era": "Classic",
+ "start": ["Cindl", "halas"],
+ "rewards": ["Raw-hide Tunic", "Raw-hide Leggings", "Leather Gloves"],
+ "source": "https://wiki.project1999.com/Cindl's_Wristband_Collection",
+ "checked": "2026-12-29",
+ "about": "After the bear skins Cindl has a second job. The snow orcs wear wristbands of a skin that Cindl has never found, and two of them buy a better piece of leather.",
+ "parts": [
+  { "title": "The wristbands", "steps": [
+   {"do": "Talk to Cindl", "at": [["Cindl", "halas", [270, -171]]], "say": ["Hail, Cindl", "What second job?"], "optional": true, "note": "In Mac's Kilts."},
+   {"do": "Kill [snow orcs] for two wristbands", "at": [["a snow orc trooper", "everfrost"], ["a snow orc shaman", "everfrost", [-37, -4557]]], "get": ["Wrath Orc Wristbands"], "note": "The troopers are level 7 to 9 and wander in the middle of the zone. The shamans are level 15."},
+   {"do": "Give the two wristbands to Cindl", "at": [["Cindl", "halas", [270, -171]]], "give": ["Wrath Orc Wristbands"], "get": ["Raw-hide Tunic", "Raw-hide Leggings", "Leather Gloves"], "note": "You get one of the three. You also get experience and a better name in Halas."}
+  ] }
+ ]
+}

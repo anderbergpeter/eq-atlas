@@ -1,0 +1,22 @@
+{
+ "id": "karana-clovers",
+ "name": "Karana Clovers",
+ "also": ["Jinkus Felligan", "Holana Oleary", "Einhorst McMannus", "Karana Clover Shipment"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Jinkus Felligan", "halas"],
+ "rewards": ["Spell: Endure Fire", "Polar Bear Cloak"],
+ "source": "https://wiki.project1999.com/Karana_Clovers",
+ "checked": "2026-12-29",
+ "about": "The magic shop in Halas gets its clovers from the fishing village on the plains of Karana, and somebody must fetch them each month. It goes well together with the Lion Meat Shipment, which has the same road.",
+ "parts": [
+  { "title": "The errand", "steps": [
+   {"do": "Talk to Jinkus Felligan", "at": [["Jinkus Felligan", "halas", [312, 444]]], "say": ["Hail, Jinkus Felligan"], "optional": true, "note": "In the guild of the shamans. Jinkus must like you at least a little (amiable), and asks if you want to do something for the guild.", "unsure": "The wiki does not give the words to answer with."},
+   {"do": "Talk to Holana Oleary", "at": [["Holana Oleary", "halas", [137, -337]]], "say": ["Jinkus sent me to assist you"], "get": ["A tattered note"], "note": "In Yee Majik."},
+   {"do": "Give the note to Einhorst McMannus", "at": [["Einhorst McMannus", "qey2hh1", [-3803, -2096]]], "give": ["A tattered note"], "get": ["Karana Clover Shipment"], "note": "In the fishing village of Clan McMannus. The way goes through Blackburrow and Qeynos Hills. You also get about 4 gold."},
+   {"do": "Give the clovers to Holana Oleary", "at": [["Holana Oleary", "halas", [137, -337]]], "give": ["Karana Clover Shipment"], "get": ["Spell: Endure Fire", "Polar Bear Cloak"], "note": "Most often you get a level 5 spell for shamans, and now and then the cloak. You also get experience and a better name in Halas.", "unsure": "The wiki does not list all that you can get."}
+  ] }
+ ]
+}

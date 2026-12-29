@@ -1,0 +1,21 @@
+{
+ "id": "lupine-claw-gauntlets",
+ "name": "Lupine Claw Gauntlets",
+ "also": ["Karg IceBear", "Werewolf Claws"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Karg IceBear", "everfrost"],
+ "rewards": ["Lupine Claw Gauntlets"],
+ "source": "https://wiki.project1999.com/Lupine_Claw_Gauntlets_Quest",
+ "checked": "2026-12-29",
+ "about": "The lone hunter Karg IceBear makes gauntlets of the claws of a werewolf. They give dexterity and agility, and anyone can wear them.",
+ "parts": [
+  { "title": "The gauntlets", "steps": [
+   {"do": "Kill [werewolves]", "at": [["a werewolf", "southkarana"], ["a werewolf", "qey2hh1", [-3843, -3875]], ["a werewolf", "mistmoore"]], "get": ["Werewolf Claws"], "note": "Level 22 to 32. In the plains they come out only at night.", "unsure": "The wiki is not of one mind on which werewolves have claws. South Karana is named on every page."},
+   {"do": "Talk to Karg IceBear", "at": [["Karg IceBear", "everfrost", [2607, -5063]]], "say": ["Hail, Karg IceBear", "I have slain a werewolf.", "I have its claws."], "optional": true, "note": "He roams the snow from the northern tower to the frozen river, and stops for a while where the mark is."},
+   {"do": "Give the claws to Karg IceBear", "at": [["Karg IceBear", "everfrost", [2607, -5063]]], "give": ["Werewolf Claws"], "get": ["Lupine Claw Gauntlets"], "note": "Put 75 platinum in the same trade."}
+  ] }
+ ]
+}

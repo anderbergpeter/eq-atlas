@@ -1,0 +1,30 @@
+{
+ "id": "ivan-mcmannus-remains",
+ "name": "Ivan McMannus' Remains",
+ "also": ["Renth McLanis", "Megan OReilly", "Arnis McLish", "Snowflake", "Box of Remains"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Renth McLanis", "halas"],
+ "rewards": ["Purse", "Wrist Pouch"],
+ "source": "https://wiki.project1999.com/Ivan_McMannus'_Remains",
+ "checked": "2026-12-29",
+ "about": "Renth McLanis was to escort a young warrior who carried home the remains of Ivan McMannus, but the spirits were too good. Now the courier is lost in the snow, and so are the remains.",
+ "parts": [
+  { "title": "The lost courier", "steps": [
+   {"do": "Talk to Renth McLanis", "at": [["Renth McLanis", "halas", [367, -278]]], "say": ["Hail, Renth McLanis", "I will assist you.", "I will search for the courier."], "optional": true, "note": "In McDaniels Smokes & Spirits."},
+   {"do": "Talk to Arnis McLish", "at": [["Arnis McLish", "everfrost", [-1599, -168]]], "say": ["Hail, Arnis McLish", "Where is Megan?"], "optional": true, "note": "Near the ramp to Blackburrow. Arnis runs back and forth to keep warm."},
+   {"do": "Ask the dog Snowflake about Megan", "at": [["Snowflake", "everfrost", [2021, -1161]]], "say": ["Hail, Snowflake", "Where is Megan?"], "optional": true, "note": "By a tree, next to Bryndin McMill. Follow the dog east to the tower."},
+   {"do": "Talk to Megan OReilly", "at": [["Megan OReilly", "everfrost", [2025, -3795]]], "say": ["Hail, Megan OReilly", "Where are Ivan's remains?", "I will dive for the remains."], "get": ["Box For Ivan's Remains"], "note": "At the northern tower. Megan walks to the river and back, and sometimes orcs attack, so you may have to wait."}
+  ] },
+  { "title": "Under the ice", "steps": [
+   {"do": "Pick up the femur in the river of [Everfrost Peaks]", "at": [["", "everfrost", [1405, -4570]]], "get": ["Barbarian Femur"], "note": "Go down through the hole in the ice at 1375, -4585, southeast of the tower. The pieces look like bags on the bottom. Swim straight up now and then to get your breath back."},
+   {"do": "Pick up the jaw in the river of [Everfrost Peaks]", "at": [["", "everfrost", [1465, -4500]]], "get": ["Barbarian Jaw"], "note": "Deeper, a little to the north."},
+   {"do": "Pick up the skull in the river of [Everfrost Peaks]", "at": [["", "everfrost", [1580, -4485]]], "get": ["Barbarian Skull"], "note": "Deepest of the three."},
+   {"do": "Kill the goblin diver", "at": [["goblin diver", "everfrost", [1523, -4504]]], "get": ["Barbarian Rib"], "note": "It is rare. Kill the ice goblins between the femur and the skull until it comes. They flee when they are hurt, so fight them up on the ice."},
+   {"do": "Combine the four pieces in the box in [Everfrost Peaks]", "at": [["", "everfrost", [1405, -4570]]], "give": ["Box For Ivan's Remains", "Barbarian Femur", "Barbarian Jaw", "Barbarian Skull", "Barbarian Rib"], "get": ["Box of Remains"]},
+   {"do": "Give the box to Renth McLanis", "at": [["Renth McLanis", "halas", [367, -278]]], "give": ["Box of Remains"], "get": ["Purse", "Wrist Pouch"], "note": "You get one small thing at random. You also get experience and a better name in Halas. Renth then talks of a dangerous matter, which is the Langseax."}
+  ] }
+ ]
+}

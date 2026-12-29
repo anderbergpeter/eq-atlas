@@ -1,0 +1,21 @@
+{
+ "id": "the-seax",
+ "name": "The Seax",
+ "also": ["Lysbith McNaff", "Wrath Orc Wristbands", "snow orc"],
+ "kind": "quest",
+ "classes": ["Warrior", "Rogue"],
+ "level": "7+",
+ "era": "Classic",
+ "start": ["Lysbith McNaff", "halas"],
+ "rewards": ["Seax"],
+ "source": "https://wiki.project1999.com/The_Seax",
+ "checked": "2026-12-29",
+ "about": "Lysbith McNaff of the warriors in Halas gives the old piercing blade of the north to those who fight the snow orcs. Four wristbands are the proof.",
+ "parts": [
+  { "title": "The blade", "steps": [
+   {"do": "Talk to Lysbith McNaff", "at": [["Lysbith McNaff", "halas", [567, -411]]], "say": ["Hail, Lysbith McNaff", "I serve Halas", "What orc troopers?", "What Seax?"], "optional": true, "note": "In the Pit of Doom. Lysbith must like you at least a little (amiable)."},
+   {"do": "Kill snow orc troopers for four wristbands", "at": [["a snow orc trooper", "everfrost"], ["a snow orc shaman", "everfrost", [-37, -4557]]], "get": ["Wrath Orc Wristbands"], "note": "The troopers are level 7 to 9 and wander in the middle of the zone."},
+   {"do": "Give the four wristbands to Lysbith McNaff", "at": [["Lysbith McNaff", "halas", [567, -411]]], "give": ["Wrath Orc Wristbands"], "get": ["Seax"], "note": "You also get experience and a better name in Halas."}
+  ] }
+ ]
+}

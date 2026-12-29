@@ -1,0 +1,22 @@
+{
+ "id": "the-cigar",
+ "name": "The Cigar",
+ "also": ["Dok", "Everburn Candle", "Honeycomb", "bixies", "Dok's Cigars"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "3+",
+ "era": "Classic",
+ "start": ["Dok", "halas"],
+ "rewards": ["Everburn Candle"],
+ "source": "https://wiki.project1999.com/The_Cigar",
+ "checked": "2026-12-29",
+ "about": "Dok of Halas tried to invent the cigar, set fire to too much, and turned to candles instead. For a jar of honeycombs you get one that never burns down.",
+ "parts": [
+  { "title": "The candle", "steps": [
+   {"do": "Talk to Dok", "at": [["Dok", "halas", [212, 275]]], "say": ["Hail, Dok", "What's a cigar?", "I will collect the wax."], "get": ["Empty Jar"], "note": "In the shop Dok's Cigars. The last line gets you the jar."},
+   {"do": "Kill bixies for six honeycombs", "at": [["a bixie", "misty"], ["a bixie", "kithicor"], ["a bixie", "commons"], ["a bixie", "ecommons"]], "get": ["Honeycomb"], "note": "Level 1 to 5. They are most common in Kithicor, but that forest is deadly at night."},
+   {"do": "Combine the honeycombs in the jar in [Misty Thicket]", "at": [["", "misty"]], "give": ["Empty Jar", "Honeycomb"], "get": ["Full Honeycomb Jar"], "note": "All six at once, wherever you are."},
+   {"do": "Give the full jar to Dok", "at": [["Dok", "halas", [212, 275]]], "give": ["Full Honeycomb Jar"], "get": ["Everburn Candle"], "note": "You also get experience and a better name in Halas."}
+  ] }
+ ]
+}

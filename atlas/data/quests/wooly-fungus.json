@@ -1,0 +1,22 @@
+{
+ "id": "wooly-fungus",
+ "name": "Wooly Fungus",
+ "also": ["Waltor Felligan", "wooly spiderling", "Jar of Fungus"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "3+",
+ "era": "Classic",
+ "start": ["Waltor Felligan", "halas"],
+ "rewards": ["Spell: Cure Poison", "Spell: Drowsy", "Spell: Endure Fire", "Spell: Feet like Cat", "Spell: Fleeting Fury", "Spell: Frost Rift", "Spell: Gate", "Spell: Sicken"],
+ "source": "https://wiki.project1999.com/Wooly_Fungus_Quest",
+ "checked": "2026-12-29",
+ "about": "The healer Waltor Felligan uses a fungus that grows on the bellies of wooly spiderlings. Young shamans who fill a jar get one of their first spells.",
+ "parts": [
+  { "title": "The jar", "steps": [
+   {"do": "Talk to Waltor Felligan", "at": [["Waltor Felligan", "halas", [288, 374]]], "say": ["Hail, Waltor Felligan", "I will assist in gathering fungus"], "get": ["Empty Jar"], "note": "Outside the guild of the shamans. You get the jar if they like you at least a little (amiable)."},
+   {"do": "Kill wooly spiderlings for eight fungus", "at": [["a wooly spiderling", "everfrost"]], "get": ["Wooly Fungus"], "note": "Level 1 to 3, near Halas. They do not attack first. Carry other food too, or you eat the fungus yourself."},
+   {"do": "Combine the fungus in the jar in [Everfrost Peaks]", "at": [["", "everfrost"]], "give": ["Empty Jar", "Wooly Fungus"], "get": ["Jar of Fungus"], "note": "All eight at once."},
+   {"do": "Give the full jar to Waltor Felligan", "at": [["Waltor Felligan", "halas", [288, 374]]], "give": ["Jar of Fungus"], "get": ["Spell: Cure Poison", "Spell: Drowsy", "Spell: Endure Fire", "Spell: Feet like Cat", "Spell: Fleeting Fury", "Spell: Frost Rift", "Spell: Gate", "Spell: Sicken"], "note": "You get one spell at random, and 9 gold. You also get experience and a better name in Halas."}
+  ] }
+ ]
+}

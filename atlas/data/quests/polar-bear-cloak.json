@@ -1,0 +1,21 @@
+{
+ "id": "polar-bear-cloak",
+ "name": "Polar Bear Cloak",
+ "also": ["Karg IceBear", "Polar Bear Skin"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "6+",
+ "era": "Classic",
+ "start": ["Karg IceBear", "everfrost"],
+ "rewards": ["Polar Bear Cloak"],
+ "source": "https://wiki.project1999.com/Polar_Bear_Cloak_Quest",
+ "checked": "2026-12-29",
+ "about": "Karg IceBear hunts alone in the snow of Everfrost and makes warm cloaks of bear skins. One skin and five platinum are all he asks.",
+ "parts": [
+  { "title": "The cloak", "steps": [
+   {"do": "Kill polar bears", "at": [["a polar bear cub", "everfrost", [1265, 634]], ["a polar bear", "everfrost", [1225, -3233]], ["a glacier bear", "everfrost", [4877, -3877]]], "get": ["Polar Bear Skin"], "note": "The cubs near Halas are easiest. The glacier bear at the end of the river is level 27."},
+   {"do": "Talk to Karg IceBear", "at": [["Karg IceBear", "everfrost", [2607, -5063]]], "say": ["Hail, Karg IceBear", "Yes.", "Pelts?"], "optional": true, "note": "He roams the snow from the northern tower to the frozen river, and stops for a while where the mark is."},
+   {"do": "Give the skin to Karg IceBear", "at": [["Karg IceBear", "everfrost", [2607, -5063]]], "give": ["Polar Bear Skin"], "get": ["Polar Bear Cloak"], "note": "Put 5 platinum in the same trade."}
+  ] }
+ ]
+}
