@@ -1,0 +1,72 @@
+{
+ "id": "ranger-epic", "name": "Ranger Epic", "kind": "epic", "classes": ["Ranger"], "level": "46+", "era": "Kunark",
+ "start": ["Telin Darkforest", "burningwood"],
+ "rewards": ["Swiftwind", "Earthcaller"],
+ "source": "https://wiki.project1999.com/Ranger_Epic_Quest", "checked": "2026-12-29",
+ "about": "Telin Darkforest fears that Innoruuk is poisoning the forests. The circle of druids and rangers sends you across the world for two swords. The ancient bowl can be made at any time, before or after the rest. The Hole, the planes of Sky and Hate and Venril Sathir need a group or a raid.",
+ "parts": [
+  { "title": "The circle of druids", "steps": [
+   { "do": "Ask Telin Darkforest what can be done, and get his note.", "at": [["Telin Darkforest", "burningwood", [3239, 2861]]], "say": ["Hail, Telin Darkforest", "What answers?", "What evil?", "What do you suspect?", "Perhaps it is Innoruuk", "What action should I take?"], "get": ["Worn Note"], "note": "If he gives nothing, your faction with him is too low." },
+   { "do": "Give the note to Faelin Bloodbriar. She shares her place with an orc pawn that returns every 7 minutes, and comes only now and then.", "at": [["Faelin Bloodbriar", "gfaydark", [1515, 555]]], "give": ["Worn Note"], "get": ["Faelin`s Ring"] },
+   { "do": "Give the ring to Giz X`Tin, who walks about near the path. A Teir`Dal Reaver, level 50, comes at once: run, it need not be killed.", "at": [["Giz X`Tin", "kithicor", [1199, 1340]]], "give": ["Faelin`s Ring"], "get": ["Dark Metal Coin"] },
+   { "do": "Take the coin to Telin Darkforest.", "at": [["Telin Darkforest", "burningwood", [3239, 2861]]], "give": ["Dark Metal Coin"], "get": ["Worn Dark Metal Coin"] },
+   { "do": "Show the coin to the arch druid Althele. She must be amiable to you or better, or the coin is lost.", "at": [["Althele", "eastkarana", [-3658, -1593]]], "say": ["Hail, Althele"], "give": ["Worn Dark Metal Coin"], "get": ["Braided Grass Amulet"] },
+   { "do": "Give the amulet to Sionae, who appears now. She hands it back frayed.", "at": [["Sionae", "eastkarana", [-2590, -1600]]], "give": ["Braided Grass Amulet"], "get": ["Frayed Braided Grass Amulet"], "unsure": "The wiki marks this loc with a question mark, and its quest page says -2300, -930, on either side of the farm." },
+   { "do": "Give the frayed amulet to Nuien. You get it back.", "at": [["Nuien", "eastkarana", [-3650, 300]]], "give": ["Frayed Braided Grass Amulet"], "get": ["Frayed Braided Grass Amulet"] },
+   { "do": "Give the amulet to Teloa near the waterfall. This calls three dark elves, so have your group ready first.", "at": [["Teloa", "eastkarana", [-3800, -2860]]], "give": ["Frayed Braided Grass Amulet"] },
+   { "do": "Kill the Dark Elf Corruptor, level 45, before the dark elves reach the druids. They run south, fast. The two reavers can be left alive.", "at": [["Dark Elf Corruptor", "eastkarana", [-775, -1400]]], "get": ["Fleshbound Tome"], "note": "If the druids kill him there is no tome, and you start again from Telin." },
+   { "do": "Give the tome to Althele.", "at": [["Althele", "eastkarana", [-3658, -1593]]], "give": ["Fleshbound Tome"], "get": ["Earth Stained Note"] },
+   { "do": "Give the note to Ella Foodcrafter, who runs around the southeast of the zone.", "at": [["Ella Foodcrafter", "misty", [-886, -1912]]], "say": ["Hail, Ella Foodcrafter", "What two tasks?", "What is the second task?"], "give": ["Earth Stained Note"], "get": ["Shiny Tin Bowl"], "note": "Keep the bowl after the mixture is made: it is needed in The Hole." }
+  ] },
+  { "title": "The Hardened Mixture", "steps": [
+   { "do": "Forage a Chilled Tundra Root.", "at": [["", "everfrost"]], "get": ["Chilled Tundra Root"] },
+   { "do": "Forage a Ripened Heartfruit.", "at": [["", "gfaydark"]], "get": ["Ripened Heartfruit"] },
+   { "do": "Forage a Speckled Molded Mushroom.", "at": [["", "innothule"]], "get": ["Speckled Molded Mushroom"] },
+   { "do": "Forage a Sweetened Mudroot.", "at": [["", "misty"]], "get": ["Sweetened Mudroot"] },
+   { "do": "Put the four finds in the Shiny Tin Bowl and combine. No skill is needed, and it can be done anywhere.", "at": [["", "misty"]], "give": ["Chilled Tundra Root", "Ripened Heartfruit", "Speckled Molded Mushroom", "Sweetened Mudroot"], "get": ["Hardened Mixture"] }
+  ] },
+  { "title": "The ancient bowl: pattern", "steps": [
+   { "do": "Ask Alrik Farsight, near Chess Island, about the bowl. He must be amiable to you.", "at": [["Alrik Farsight", "timorous", [-6361, 2831]]], "say": ["Hail, Alrik Farsight", "How do you make an ancient bowl?", "I will take the artifact."], "get": ["Crushed Pot"], "unsure": "The quest page puts him at about -6500, 2000 instead. He walks around, so track him." },
+   { "do": "Take the pot to Farios Elianos, in the merchant building straight ahead as you enter. He must be amiable to you or better.", "at": [["Farios Elianos", "felwitheb", [375, -846]]], "say": ["Hail, Farios Elianos"], "give": ["Crushed Pot"], "get": ["Grocery List"], "note": "The bat wing quest of the mage guild here raises the faction." },
+   { "do": "Give his list to Merchant Nora in her shop near the cleric guild.", "at": [["Merchant Nora", "felwithea", [144, -414]]], "give": ["Grocery List"], "get": ["Bag of Provisions"] },
+   { "do": "Take the bag to Farios Elianos.", "at": [["Farios Elianos", "felwitheb", [375, -846]]], "give": ["Bag of Provisions"], "get": ["Receipt"] },
+   { "do": "Bring the receipt back to Alrik Farsight.", "at": [["Alrik Farsight", "timorous", [-6361, 2831]]], "give": ["Receipt"], "get": ["Ancient Pattern"] }
+  ] },
+  { "title": "The ancient bowl: powder and clay", "steps": [
+   { "do": "Forage a Rose of Firiona.", "at": [["", "firiona"]], "get": ["Rose of Firiona"] },
+   { "do": "Give the rose to the shy ranger Merdan Fleetfoot, near the water.", "at": [["Merdan Fleetfoot", "qrg", [243, -70]]], "say": ["Hail, Merdan Fleetfoot", "Who is Niera?"], "give": ["Rose of Firiona"], "get": ["Wood Painting"] },
+   { "do": "Give the painting to the skeleton outside the giant fort, by the western wall. It crumbles and leaves a locket.", "at": [["a human skeleton", "frontiermtns", [-265, -572]]], "give": ["Wood Painting"], "get": ["Silver Chained Locket"] },
+   { "do": "Give the locket to Niera Farbreeze, by the water near the druid guild.", "at": [["Niera Farbreeze", "qrg", [111, -188]]], "give": ["Silver Chained Locket"], "get": ["Platinum Speckled Powder"] },
+   { "do": "Kill black reavers, level 48 to 52, until one has a Jade Reaver. It is a rare drop.", "at": [["a black reaver", "citymist"]], "get": ["Jade Reaver"], "note": "It can also be bought from other players. When a black reaver falls, another may rise in its place." },
+   { "do": "Give the axe to Kinlo Strongarm at the Everhot Forge.", "at": [["Kinlo Strongarm", "kaladimb", [347, -178]]], "say": ["What mud?", "Do it for me."], "give": ["Jade Reaver"], "get": ["Enchanted Clay"] },
+   { "do": "Combine pattern, powder and clay in a pottery wheel. Any wheel will do, and no skill is needed. One stands across from the bank here.", "at": [["", "kaladimb", [532, 317]]], "give": ["Ancient Pattern", "Platinum Speckled Powder", "Enchanted Clay"], "get": ["Runecrested Bowl"] }
+  ] },
+  { "title": "The stones", "steps": [
+   { "do": "Bring the mixture and the ancient bowl to Ella Foodcrafter.", "at": [["Ella Foodcrafter", "misty", [-886, -1912]]], "give": ["Hardened Mixture", "Runecrested Bowl"], "get": ["Softly Glowing Stone"] },
+   { "do": "Give a Summoned: Firefly Globe to the remains of Venril Sathir. His spirit appears.", "at": [["Venril Sathir`s remains", "karnor", [-77, -553]]], "give": ["Summoned: Firefly Globe"], "note": "The globe comes from the druid spell Dance of the Fireflies, cast outdoors between 7 in the evening and 4 in the morning, game time. It is gone if you log out." },
+   { "do": "Give the scroll Spell: Resurrection to the spirit. Venril Sathir himself rises.", "at": [["Spirit of Venril Sathir", "karnor"]], "say": ["Hail, Spirit of Venril Sathir"], "give": ["Spell: Resurrection"], "note": "The scroll is the level 49 cleric spell, and has to be bought.", "unsure": "The wiki gives no loc for the spirit." },
+   { "do": "Kill the raised Venril Sathir, level 55, within 20 minutes. He drops two stones, enough for two people.", "at": [["Venril Sathir", "karnor"]], "get": ["Pulsing Green Stone"], "unsure": "The wiki gives no loc for the raised one. The ordinary Venril Sathir stands at -91, -778." },
+   { "do": "Give both stones to Foloal Stormforest.", "at": [["Foloal Stormforest", "firiona", [-3390, 3482]]], "say": ["Are you one such as myself?"], "give": ["Softly Glowing Stone", "Pulsing Green Stone"], "get": ["Warmly Glowing Stone"] },
+   { "do": "Give the whole stone to Telin Darkforest and get his old sword. Have it with you before you call Usbak the Old.", "at": [["Telin Darkforest", "burningwood", [3239, 2861]]], "give": ["Warmly Glowing Stone"], "get": ["Ancient Longsword"] }
+  ] },
+  { "title": "The hammer", "steps": [
+   { "do": "Ask Kinlo Strongarm about the old hammers. Nothing to hand in.", "at": [["Kinlo Strongarm", "kaladimb", [347, -178]]], "say": ["What ancient?", "What few tales?", "What hammers?", "What Erudite necromancer?", "What Erudite Enchanter?"], "optional": true },
+   { "do": "With a group ready, sneak up behind Jaeil the Wretched and give him the Shiny Tin Bowl. He sees himself in it and goes mad.", "at": [["Jaeil the Wretched", "hole", [238, 873]]], "give": ["Shiny Tin Bowl"] },
+   { "do": "Kill Jaeil the Insane, level 55, who takes his place.", "at": [["Jaeil the Insane", "hole", [238, 873]]], "get": ["Soulbound Hammer"] },
+   { "do": "Give the hammer to Mairee Silentone, in the basement.", "at": [["Mairee Silentone", "erudnint", [761, 556]]], "say": ["What ancient hammer?"], "give": ["Soulbound Hammer"], "get": ["Dwarven Smiths Hammer"] },
+   { "do": "Kill an essence tamer on the fourth island. It comes when an essence carrier has been killed.", "at": [["an essence tamer", "airplane"]], "get": ["Swirling Sphere of Color"], "unsure": "The wiki gives no loc, only the island." },
+   { "do": "Bring hammer and sphere to Mairee Silentone.", "at": [["Mairee Silentone", "erudnint", [761, 556]]], "give": ["Dwarven Smiths Hammer", "Swirling Sphere of Color"], "get": ["Hammer of the Ancients"] }
+  ] },
+  { "title": "Swiftwind", "steps": [
+   { "do": "Give the hammer to Kinlo Strongarm, with the Ancient Longsword in your bags. Usbak the Old appears and gives you the ore.", "at": [["Kinlo Strongarm", "kaladimb", [347, -178]]], "give": ["Hammer of the Ancients"], "get": ["Small bit of Mithril Ore"], "note": "Kinlo must be indifferent or better, or the hammer is lost. Sneaking behind him works." },
+   { "do": "Give the longsword to Usbak the Old at the forge. He leaves when it is done.", "at": [["Usbak the Old", "kaladimb"]], "say": ["Hail, Usbak the Old"], "give": ["Ancient Longsword"], "get": ["Refined Ancient Sword"], "unsure": "The wiki gives no loc for Usbak, only the Everhot Forge." },
+   { "do": "Give the ore to Kinlo Strongarm. He forges the blade for the second sword.", "at": [["Kinlo Strongarm", "kaladimb", [347, -178]]], "give": ["Small bit of Mithril Ore"], "get": ["Refined Mithril Blade"] },
+   { "do": "Show the refined sword to Telin Darkforest. You get it back, and Faelin Bloodbriar appears.", "at": [["Telin Darkforest", "burningwood", [3239, 2861]]], "give": ["Refined Ancient Sword"], "get": ["Refined Ancient Sword"] },
+   { "do": "Give the sword to Faelin Bloodbriar. This is the first of the two swords.", "at": [["Faelin Bloodbriar", "burningwood"]], "say": ["Hail, Faelin"], "give": ["Refined Ancient Sword"], "get": ["Swiftwind"], "unsure": "The wiki gives no loc for Faelin here. She comes when Telin has seen the sword." }
+  ] },
+  { "title": "Earthcaller", "steps": [
+   { "do": "Get the emerald from one of the lesser lords of the Plane of Hate. It is a rare drop, and they return every 72 hours.", "at": [["Coercer T`vala", "hateplane", [-36, -328]], ["Grandmaster R`tal", "hateplane", [-72, 317]], ["Mistress of Scorn", "hateplane", [-164, -63]], ["Master of Spite", "hateplane", [206, -442]], ["Lord of Ire", "hateplane", [502, -598]]], "get": ["Shattered Emerald of Corruption"], "note": "Ashenbone Broodmaster, Avatar of Abhorrence, Lord of Loathing and Magi P`Tasa have it too.", "unsure": "The quest page also names Innoruuk himself, but his own page says his old loot moved to the lesser lords." },
+   { "do": "Give the emerald and the mithril blade to the treant Xanuusus. This is the second sword.", "at": [["Xanuusus", "northkarana", [1354, 499]]], "say": ["Hail, Xanuusus"], "give": ["Shattered Emerald of Corruption", "Refined Mithril Blade"], "get": ["Earthcaller"] }
+  ] }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "bard-epic", "name": "Bard Epic", "kind": "epic", "classes": ["Bard"], "level": "46+", "era": "Kunark",
+ "start": ["Baldric Slezaf", "dreadlands"],
+ "rewards": ["Singing Short Sword"],
+ "source": "https://wiki.project1999.com/Bard_Epic_Quest", "checked": "2026-12-29",
+ "about": "Baldric Slezaf wants the missing pages of an old symphony and a lute made of dragon parts. The two halves of page 24, page 25 and the lute can be done in any order. Phinigel, the Plane of Fear, two dragons and Trakanon need a raid.",
+ "parts": [
+  { "title": "The start", "steps": [
+   { "do": "Hear what Baldric Slezaf is looking for. He sits inside a pyramid by the portals. Nothing to hand in yet.", "at": [["Baldric Slezaf", "dreadlands", [779, 9657]]], "say": ["Hail, Baldric Slezaf", "What symphony?", "What snags?", "What pages?", "Who is Forpar Fizfla?"], "optional": true }
+  ] },
+  { "title": "Page 24, top half: the torch race", "steps": [
+   { "do": "Join the race of Konia Swiftfoot in the guard tower.", "at": [["Konia Swiftfoot", "qey2hh1", [-526, -2439]]], "say": ["Hail, Konia Swiftfoot", "I would like to participate.", "I am ready."], "get": ["Torch of Misty"] },
+   { "do": "Carry the torch to Fajio Knejo, near the gate in the wall.", "at": [["Fajio Knejo", "misty", [-130, -54]]], "give": ["Torch of Misty"], "get": ["Torch of Ro"] },
+   { "do": "Carry the next torch to Andad Filla, close to the way to Innothule Swamp. Not always there.", "at": [["Andad Filla", "sro", [-3045, 1211]]], "give": ["Torch of Ro"], "get": ["Torch of Rathe"] },
+   { "do": "Carry the last torch to Misty Tekcihta, by the way to the Arena.", "at": [["Misty Tekcihta", "lakerathe", [2430, 2580]]], "give": ["Torch of Rathe"], "get": ["Proof of Speed"] },
+   { "do": "Bring the ring back to Konia Swiftfoot.", "at": [["Konia Swiftfoot", "qey2hh1", [-526, -2439]]], "give": ["Proof of Speed"], "get": ["Maestro's Symphony Page 24 Top"] }
+  ] },
+  { "title": "Page 24, bottom half: the doll", "steps": [
+   { "do": "Ask Baenar Swiftsong about the doll.", "at": [["Baenar Swiftsong", "southkarana", [-13, 94]]], "say": ["Hail, Baenar Swiftsong", "What doll?"], "get": ["Solusek Mining Company Invoice"] },
+   { "do": "Hand the invoice to the merchant Marfen Binkdirple.", "at": [["Marfen Binkdirple", "soldunga", [-306, -1072]]], "give": ["Solusek Mining Company Invoice"], "get": ["Mechanical Doll"] },
+   { "do": "Give the doll to the ghost child Serra, beside the gnome spelunker in the house.", "at": [["Serra", "unrest"]], "give": ["Mechanical Doll"], "get": ["Note for Baenar"], "unsure": "The wiki gives no loc for Serra." },
+   { "do": "Take her note to her father.", "at": [["Baenar Swiftsong", "southkarana", [-13, 94]]], "give": ["Note for Baenar"], "get": ["Note to Maligar"] },
+   { "do": "Give the note to Maligar. He attacks many on sight, so sneak or charm. He vanishes and his double, level 45, attacks: kill it and take the head.", "at": [["Maligar", "qey2hh1", [1191, -10891]]], "give": ["Note to Maligar"], "get": ["Maligar's Head"] },
+   { "do": "Show the head to Baenar Swiftsong.", "at": [["Baenar Swiftsong", "southkarana", [-13, 94]]], "give": ["Maligar's Head"], "get": ["Mahlin's Mystical Bongos"] },
+   { "do": "Trade the bongos to Konia Swiftfoot.", "at": [["Konia Swiftfoot", "qey2hh1", [-526, -2439]]], "give": ["Mahlin's Mystical Bongos"], "get": ["Maestro's Symphony Page 24 Bottom"] }
+  ] },
+  { "title": "Page 25: three guts", "steps": [
+   { "do": "Kill the drake Blackwing.", "at": [["Blackwing", "rathemtn", [-1700, -15]]], "get": ["Onyx Drake Gut"] },
+   { "do": "Kill Nezekezena or Phurzikon, wurms that share a spawn.", "at": [["Nezekezena", "burningwood", [-1072, -3772]], ["Phurzikon", "burningwood", [-1089, -3781]]], "get": ["Red Wurm Gut"] },
+   { "do": "Kill Eldrig the Old, a rare chromodrac.", "at": [["Eldrig the Old", "skyfire", [550, -4000]]], "get": ["Chromodrac Gut"] },
+   { "do": "Give all three guts to Kelkim Menkia.", "at": [["Kelkim Menkia", "southkarana", [-246, -3671]]], "say": ["Hail, Kelkim Menkia", "Why are they so rare?", "What wurms and drakes?"], "give": ["Onyx Drake Gut", "Red Wurm Gut", "Chromodrac Gut"], "get": ["Maestro's Symphony Page 25"] }
+  ] },
+  { "title": "The lute: head", "steps": [
+   { "do": "Kill Quag Maelstrom on the island of the Seafury cyclopes.", "at": [["Quag Maelstrom", "oot", [1183, -5978]]], "get": ["Alluring Horn"], "optional": true },
+   { "do": "Give the horn to Vedico Windwhisper on the docks.", "at": [["Vedico Windwhisper", "butcher"]], "give": ["Alluring Horn"], "get": ["Note to Forpar Fizfla"], "optional": true, "unsure": "The wiki gives no loc for Vedico, only the docks." },
+   { "do": "Kill Phinigel Autropos at the bottom of Kedge Keep.", "at": [["Phinigel Autropos", "kedge", [37, 111]]], "get": ["Kedge Backbone"] },
+   { "do": "Kill an amygdalan warrior in the Plane of Fear.", "at": [["", "fearplane"]], "get": ["Amygdalan Tendril"] },
+   { "do": "Kill a drolvarg warlord in Karnor's Castle.", "at": [["a drolvarg warlord", "karnor", [100, -627]]], "get": ["Petrified Werewolf Skull"] },
+   { "do": "Ask Forpar Fizfla for his list.", "at": [["Forpar Fizfla", "steamfont", [133, -606]]], "say": ["What components?"], "get": ["Forpar's Note to Himself"] },
+   { "do": "Hand him the list and the three parts together.", "at": [["Forpar Fizfla", "steamfont", [133, -606]]], "give": ["Forpar's Note to Himself", "Kedge Backbone", "Amygdalan Tendril", "Petrified Werewolf Skull"], "get": ["Mystical Lute Head"] }
+  ] },
+  { "title": "The lute: body", "steps": [
+   { "do": "Get red dragon scales from one of these.", "at": [["Lord Nagafen", "soldungb", [-1395, -871]], ["Talendor", "skyfire", [3287, 1824]], ["Nortlav the Scalekeeper", "hole", [800, 212]]], "get": ["Red Dragon Scales"], "note": "Zordakalicus Ragefire, of the cleric epic, has them too." },
+   { "do": "Get white dragon scales from one of these.", "at": [["Lady Vox", "permafrost", [857, -262]], ["Gorenaire", "dreadlands", [484, 3876]]], "get": ["White Dragon Scales"] },
+   { "do": "Bring the scales and one Metal Bits, made by a smith, to Forpar Fizfla.", "at": [["Forpar Fizfla", "steamfont", [133, -606]]], "say": ["What next pieces?"], "give": ["Red Dragon Scales", "White Dragon Scales", "Metal Bits"], "get": ["Mystical Lute Body"] }
+  ] },
+  { "title": "The lute: strings", "steps": [
+   { "do": "Give the lute body to the undead bard while Trakanon is dead. It hands the body back and attacks. When it falls, another Trakanon comes: kill him for the strings.", "at": [["An Undead Bard", "sebilis", [-2080, -700]]], "say": ["Hail, An Undead Bard", "I am a minstrel.", "Who is Trakanon?", "What instrument?", "What Magical Lute?", "I am on a similar quest.", "I will kill it for you.", "What last request?"], "give": ["Mystical Lute Body"], "get": ["Mystical Lute Body", "Undead Dragongut Strings"], "note": "The bard comes about 18 hours after the ordinary Trakanon has died. The ordinary one does not drop the strings." },
+   { "do": "Bring head, body and strings to Forpar Fizfla.", "at": [["Forpar Fizfla", "steamfont", [133, -606]]], "give": ["Mystical Lute Head", "Mystical Lute Body", "Undead Dragongut Strings"], "get": ["Mystical Lute"] }
+  ] },
+  { "title": "The end", "steps": [
+   { "do": "Hand the three pieces of the symphony and the lute to Baldric Slezaf.", "at": [["Baldric Slezaf", "dreadlands", [779, 9657]]], "give": ["Maestro's Symphony Page 24 Top", "Maestro's Symphony Page 24 Bottom", "Maestro's Symphony Page 25", "Mystical Lute"], "get": ["Singing Short Sword"] }
+  ] }
+ ]
+}

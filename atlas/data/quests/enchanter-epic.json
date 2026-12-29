@@ -1,0 +1,69 @@
+{
+ "id": "enchanter-epic", "name": "Enchanter Epic", "kind": "epic", "classes": ["Enchanter"], "level": "46+", "era": "Kunark",
+ "start": ["Stofo Olan", "erudnext"],
+ "rewards": ["Staff of the Serpent"],
+ "source": "https://wiki.project1999.com/Enchanter_Epic_Quest", "checked": "2026-12-29",
+ "about": "Stofo Olan sends you to his teacher Jeb Lumsed, and Jeb's seal opens the door to four masters of enchantment in disguise. Each master wants four things combined in a sack and gives one piece of the staff. The wiki takes the masters in the order used here. Verina Tomb, Vessel Drozlin, Prince Selrach and the planes need a group or a raid.",
+ "unsure": "The wiki recommends level 46, but says that Stofo Olan wants level 50.",
+ "parts": [
+  { "title": "Jeb's Seal", "steps": [
+   { "do": "Ask Stofo Olan what he needs. He is in the last room to the right on the second floor of the Vasty Deep Inn.", "at": [["Stofo Olan", "erudnext", [-1109, -70]]], "say": ["Hail, Stofo Olan", "What materials?", "Who is your teacher?"] },
+   { "do": "Ask Reania Jukle in the temple under Qeynos about the ink.", "at": [["Reania Jukle", "qcat", [393, -389]]], "say": ["What ink of the dark?", "Where can I find the Ink of the Dark?"], "get": ["Empty Ink Vial"], "note": "Dark elf illusion helps. She seems to follow the Bloodsabers, so your faction with them must hold.", "unsure": "The quest page has another loc for her, 2030, -580, but that lies outside the catacombs and fits Rilgor Plegnog in Ak'Anon." },
+   { "do": "Charm the ghoul scribe, a rare spawn in the sage room, and give him the vial.", "at": [["a ghoul scribe", "gukbottom", [538, -711]]], "give": ["Empty Ink Vial"], "get": ["Ink of the Dark"] },
+   { "do": "Kill the ghoul arch magus for his robe. Both he and the robe are rare.", "at": [["the ghoul arch magus", "gukbottom", [1184, -832]]], "get": ["Shining Metallic Robes"], "note": "The wiki says that Yendar Starpyre in Steamfont Mountains has the robe too." },
+   { "do": "Give the robe to Rilgor Plegnog in the Mines of Malfunction.", "at": [["Rilgor Plegnog", "akanon", [2024, -579]]], "say": ["What Mechanical Pen?"], "give": ["Shining Metallic Robes"], "get": ["Mechanical Pen"] },
+   { "do": "Buy a quill and a piece of parchment. Most enchanter guilds have them.", "at": [["Gwynora Armista", "erudnint", [555, 749]], ["Harban Ranflash", "erudnint", [695, 883]], ["Lyth Spellstar", "ecommons", [269, 4915]], ["Merchant Lyssia", "felwitheb", [580, -872]], ["Banor Raglesin", "freporte", [-226, -232]]], "get": ["Quill", "Piece of Parchment"] },
+   { "do": "Give both to Chrislin Baker, alone in a house in the northwestern village. This calls Thrackin Griften on the other side of the zone.", "at": [["Chrislin Baker", "qey2hh1", [1048, -1989]]], "say": ["Hail, Chrislin Baker"], "give": ["Quill", "Piece of Parchment"] },
+   { "do": "Kill the monk Thrackin Griften, level 55, with a group.", "at": [["Thrackin Griften", "qey2hh1", [800, -11570]]], "get": ["White Paper"] },
+   { "do": "Bring ink, pen and paper to Stofo Olan.", "at": [["Stofo Olan", "erudnext", [-1109, -70]]], "give": ["Ink of the Dark", "Mechanical Pen", "White Paper"], "get": ["Copy of Notes"] },
+   { "do": "Give the notes to the sarnak imitator, who is Jeb Lumsed in disguise.", "at": [["a sarnak imitator", "burningwood", [-1216, -3947]]], "say": ["Who are the four other masters?", "Who is Modani?", "Who is Mizzle?", "Who is Nadia?", "Who is Polzin?"], "give": ["Copy of Notes"], "get": ["Jeb's Seal"], "note": "Never hand the seal back to him: he keeps it and you start over. Only the four masters return it." }
+  ] },
+  { "title": "First piece: the test of illusion", "steps": [
+   { "do": "Show the seal to Modani Qu`Loni, a scorpikis who walks around in the temple. You get it back, and a sack if you ask.", "at": [["Modani Qu`Loni", "overthere", [536, -902]]], "say": ["Hail, Modani Qu`Loni", "I am ready to collect them.", "I need a sack."], "give": ["Jeb's Seal"], "get": ["Jeb's Seal", "Enchanters Sack"], "note": "A sack from any of the four works for all the combines, and each combine uses one up." },
+   { "do": "Kill Vessel Drozlin, level 60, deep in the tunnels under the shaman guild. Bring a strong group.", "at": [["Vessel Drozlin", "cabeast", [591, -826]]], "get": ["Xolion Rod"] },
+   { "do": "Kill the cleric Verina Tomb, level 60, in the cleric guild. The guards do not help her. She can be gone for two to seven days.", "at": [["Verina Tomb", "neriakc", [411, -812]]], "get": ["Innoruuk's Word"] },
+   { "do": "Kill Prince Selrach Di`zok, level 61, with a strong group. A rogue has to pick the lock of his door.", "at": [["Prince Selrach Di`zok", "chardok", [-560, 1360]]], "get": ["Head of a Prince"] },
+   { "do": "Give the head to Joren Nobleheart in the magician guild.", "at": [["Joren Nobleheart", "felwitheb", [736, -658]]], "say": ["Hail, Joren Nobleheart"], "give": ["Head of a Prince"], "get": ["Chalice of Kings"] },
+   { "do": "Pick up the pair of sandals on the floor, next to Brokk Boxtripper in his hut.", "at": [["", "oggok", [230, 400]]], "get": ["Large Muddy Sandals"] },
+   { "do": "Show the sandals to Bozlum Blossom, at the top of the caves across from the hut.", "at": [["Bozlum Blossom", "oggok", [540, 1166]]], "say": ["What is wrong Bozlum?", "What happened to your flower garden?"], "give": ["Large Muddy Sandals"], "get": ["Scribbled Parchment"], "note": "She may not answer. The hand-in works anyway." },
+   { "do": "Take her letter to Brokk Boxtripper.", "at": [["Brokk Boxtripper", "oggok", [220, 378]]], "give": ["Scribbled Parchment"], "get": ["Gift to Bozlum"] },
+   { "do": "Take his gift to Bozlum Blossom.", "at": [["Bozlum Blossom", "oggok", [540, 1166]]], "give": ["Gift to Bozlum"], "get": ["Snow Blossoms"] },
+   { "do": "Put rod, word, chalice and blossoms in the sack and combine. It can be done anywhere.", "at": [["", "overthere"]], "give": ["Enchanters Sack", "Xolion Rod", "Innoruuk's Word", "Chalice of Kings", "Snow Blossoms"], "get": ["Sack for Modani"] },
+   { "do": "Give the full sack to Modani Qu`Loni.", "at": [["Modani Qu`Loni", "overthere", [536, -902]]], "give": ["Sack for Modani"], "get": ["1st Piece of Staff"] }
+  ] },
+  { "title": "Second piece: the test of enlightenment", "steps": [
+   { "do": "Show the seal to Clockwork VIIX, who is Mizzle Gepple in disguise, and ask for a sack.", "at": [["Clockwork VIIX", "akanon", [2027, -517]]], "say": ["I need a sack."], "give": ["Jeb's Seal"], "get": ["Jeb's Seal", "Enchanters Sack"] },
+   { "do": "Kill the sand giant Cazel, with one or two groups.", "at": [["Cazel", "oasis", [1553, 782]], ["Cazel", "oasis", [-236, -667]], ["Cazel", "oasis", [2317, -390]]], "get": ["Spoon"] },
+   { "do": "Pick up the key on top of a small ledge. It comes once every 24 hours.", "at": [["", "overthere", [-190, -380]]], "get": ["The One Key"] },
+   { "do": "Pick up the scroll on the lowest floor, between the bed and the wall in the westernmost room. It comes once every 24 hours.", "at": [["", "dalnir", [-20, 50]]], "get": ["Lost Scroll"] },
+   { "do": "Buy the key to the quest room from the Key Master on the first island.", "at": [["Key Master", "airplane", [1384, 601]]], "get": ["Veeshan's Key"] },
+   { "do": "Click the key to go down to the quest room and pick up the book on a table. It comes once every 24 hours.", "at": [["", "airplane", [1300, 560]]], "get": ["Charm and Sacrifice"] },
+   { "do": "Put spoon, key, scroll and book in the sack and combine. It can be done anywhere.", "at": [["", "akanon"]], "give": ["Enchanters Sack", "Spoon", "The One Key", "Lost Scroll", "Charm and Sacrifice"], "get": ["Sack for Mizzle"] },
+   { "do": "Give the full sack to Clockwork VIIX.", "at": [["Clockwork VIIX", "akanon", [2027, -517]]], "give": ["Sack for Mizzle"], "get": ["2nd Piece of Staff"] }
+  ] },
+  { "title": "Third piece: the test of charm", "steps": [
+   { "do": "Show the seal to Nadia Starfeast and ask for a sack.", "at": [["Nadia Starfeast", "firiona", [-3872, 2525]]], "say": ["I need a sack."], "give": ["Jeb's Seal"], "get": ["Jeb's Seal", "Enchanters Sack"], "note": "The people of Firiona Vie must tolerate you. Killing goblins in Warsliks Woods raises the faction." },
+   { "do": "Ask her for the four stones, one at a time.", "at": [["Nadia Starfeast", "firiona", [-3872, 2525]]], "say": ["What gems?", "What diamond?", "What sapphire?", "What ruby?", "What emerald?"], "get": ["Dull Diamond", "Dull Sapphire", "Dull Ruby", "Dull Emerald"] },
+   { "do": "Charm the spectral librarian, a rare spawn in the library, and give him the diamond. An enraged one then attacks: leave it alive, since it bursts into souls with a dangerous area spell.", "at": [["spectral librarian", "kaesora", [116, -415]]], "give": ["Dull Diamond"], "get": ["Enchanted Diamond"] },
+   { "do": "Charm Felia Goldenwing, a rare small drake, and give her the sapphire. Keep her away from the other drakes: they kill her.", "at": [["Felia Goldenwing", "skyfire", [-3604, 957]], ["Felia Goldenwing", "skyfire", [-2380, 145]]], "give": ["Dull Sapphire"], "get": ["Enchanted Sapphire"] },
+   { "do": "Charm the Wraith of Jaxion and give him the ruby. He is rare and shares his spawn with a gyrating goo, outside the last floating building.", "at": [["Wraith of Jaxion", "citymist", [160, 226]]], "give": ["Dull Ruby"], "get": ["Enchanted Ruby"] },
+   { "do": "Charm Impaler Tzilug and give him the emerald. He is at the bottom of the temple that leads to the Howling Stones, to the left, with several guardians around him.", "at": [["Impaler Tzilug", "overthere", [-27, 1359]]], "give": ["Dull Emerald"], "get": ["Enchanted Emerald"] },
+   { "do": "Put the four enchanted stones in the sack and combine. It can be done anywhere.", "at": [["", "firiona"]], "give": ["Enchanters Sack", "Enchanted Diamond", "Enchanted Sapphire", "Enchanted Ruby", "Enchanted Emerald"], "get": ["Sack for Nadia"] },
+   { "do": "Give the full sack to Nadia Starfeast.", "at": [["Nadia Starfeast", "firiona", [-3872, 2525]]], "give": ["Sack for Nadia"], "get": ["3rd Piece of Staff"] }
+  ] },
+  { "title": "Fourth piece: the test of the phantasm", "steps": [
+   { "do": "Show the seal to Polzin Mrid in the mushroom shop and ask for a sack.", "at": [["Polzin Mrid", "hole", [216, -63]]], "say": ["Hail, Polzin Mrid", "I am ready for the test of the phantasm.", "I need a sack."], "give": ["Jeb's Seal"], "get": ["Jeb's Seal", "Enchanters Sack"], "note": "Your faction in The Hole counts here. An elemental illusion and Collaboration help." },
+   { "do": "Kill the Ghost of Kindle, between the city and the lair of Master Yael.", "at": [["The Ghost of Kindle", "hole", [950, 410]]], "get": ["Essence of a Ghost"] },
+   { "do": "Kill the Wraith of a Shissir, at the top of the temple. It comes every three days or when the plane is reset. Bring a raid.", "at": [["Wraith of a Shissir", "fearplane", [804, 413]]], "get": ["Head of the Serpent"] },
+   { "do": "Kill forsaken revenants until one drops the essence, which is rare. Most are in the northeast corner. Bring a raid.", "at": [["a forsaken revenant", "hateplane"]], "get": ["Essence of a Vampire"], "note": "The wiki says that Coercer T`vala has it too." },
+   { "do": "Kill The Tangrin, a rare gorilla on an island off the northwest coast, with a group.", "at": [["The Tangrin", "fieldofbone", [3454, 2920]]], "get": ["Sands of the Mystics"] },
+   { "do": "Put the four things in the sack and combine. It can be done anywhere.", "at": [["", "hole"]], "give": ["Enchanters Sack", "Head of the Serpent", "Essence of a Ghost", "Essence of a Vampire", "Sands of the Mystics"], "get": ["Sack for Polzin"] },
+   { "do": "Give the full sack to Polzin Mrid.", "at": [["Polzin Mrid", "hole", [216, -63]]], "give": ["Sack for Polzin"], "get": ["4th Piece of Staff"] }
+  ] },
+  { "title": "The end", "steps": [
+   { "do": "Get one more sack from any of the four masters, in the same way as before.", "at": [["Polzin Mrid", "hole", [216, -63]], ["Modani Qu`Loni", "overthere", [536, -902]], ["Clockwork VIIX", "akanon", [2027, -517]], ["Nadia Starfeast", "firiona", [-3872, 2525]]], "say": ["I need a sack."], "give": ["Jeb's Seal"], "get": ["Jeb's Seal", "Enchanters Sack"] },
+   { "do": "Put the four pieces of the staff in the sack and combine. It can be done anywhere.", "at": [["", "burningwood"]], "give": ["Enchanters Sack", "1st Piece of Staff", "2nd Piece of Staff", "3rd Piece of Staff", "4th Piece of Staff"], "get": ["Bundle of Staves"] },
+   { "do": "Give the bundle to the sarnak imitator.", "at": [["a sarnak imitator", "burningwood", [-1216, -3947]]], "give": ["Bundle of Staves"], "get": ["Staff of the Serpent"] }
+  ] }
+ ]
+}
