@@ -2,6 +2,7 @@
 import * as THREE from 'three';
 const cl = THREE.MathUtils.clamp, ss = THREE.MathUtils.smoothstep;
 const PACE = 190; // feet per unit of zoom: a notch of the wheel is .19 of a unit, 35 feet
+if (/Headless/.test(navigator.userAgent)) Element.prototype.requestPointerLock = function () {}; // a test browser without a window would lock the real pointer of whoever sits at the computer
 export class Rig {
   constructor(cam, el, ground) { this.cam = cam; this.el = el; this.ground = ground; this.T = new THREE.Vector3(-20000, 0, 0); this.D = 120000; this.yaw = 0; this.tilt = 0.62; this.gT = this.T.clone(); this.gD = this.D; this.gYaw = 0; this.gTilt = this.tilt; this.min = 14; this.max = 135000; this.keys = new Set(); this.anim = null; this.free = null; this.bounds = null; this.moved = 0; this._wire(); }
   // tilt 0 = level with the horizon, 1 = straight down; high up the view turns towards straight down
