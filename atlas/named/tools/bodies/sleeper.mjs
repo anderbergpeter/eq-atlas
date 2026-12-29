@@ -1,7 +1,7 @@
 // Kerafyrm, the Sleeper: a giant made of light, unlike every other dragon. A long thin neck, a long straight beak of a face
 // that gapes wide over a red throat, and golden blades all round the head. Three feet here are one foot of the figure's measure.
 import { dragon, hornsOf, eyesOf } from './dragonkit.mjs';
-import { add, sub, mul, norm, lerp, smooth, fbm } from '../sculpt.mjs';
+import { add, sub, mul, norm, lerp, clamp, dot, smooth, fbm } from '../sculpt.mjs';
 
 // the golden blades: a ring of long leaves that start round the back of the skull and sweep outwards and back
 const crest = []; for (const [n, r0, L, back, turn] of [[6, .135, .74, .26, 0], [6, .120, .54, .60, .24]]) for (let i = 0; i < n; i++) {
@@ -22,9 +22,10 @@ function beak(B, f, T) {
   two((X) => J.add(T.tube([[.115, -.085, -.15], [.098, -.105, .04], [.068, -.105, .32], [.036, -.098, .62], [.008, -.080, .92], [.001, -.050, 1.08]].map((p) => jr(X(p))), [.044, .044, .034, .026, .017, .003], { n: 10 }), 'jaw', k(.03)));
   J.add(T.limb(jr([0, -.125, -.12]), jr([0, -.112, .72]), .105, .028, [[0, 1, 0], .30]), 'jaw', k(.04)).cut(T.limb(jr([0, -.062, -.05]), jr([0, -.062, .66]), .052, .016), k(.015));
   // the red inside: palate, floor, throat, the skin at the corners and a long tongue that curls up at the point
-  M.add(T.egg([0, -.040, .28], [.066, .020, .50]), 'head', 0).add(T.egg([0, -.06, -.13], [.105, .085, .07]), 'head', k(.03)).add(T.limb(jr([0, -.100, -.10]), jr([0, -.092, .70]), .080, .022, [[0, 1, .7], .24]), 'jaw', k(.02));
+  M.add(T.egg([0, -.040, .28], [.066, .020, .50]), 'head', 0).add(T.egg([0, -.06, -.13], [.105, .085, .07]), 'head', k(.03)).add(T.limb(jr([0, -.100, -.10]), jr([0, -.092, .70]), .080, .022, [[0, 1, .7], .24]), 'jaw', k(.02)).add(T.limb([-.098, pv[1], pv[2]], [.098, pv[1], pv[2]], .058), 'head', k(.02)).add(T.limb(jr([-.088, -.112, -.09]), jr([.088, -.112, -.09]), .080, .080, [[0, 1, 0], .28]), 'jaw', k(.02)); // the throat, round about the axis that the jaw turns on
   const lip = [[.110, -.050, -.03], [.099, -.045, .06], [.090, -.040, .15], [.082, -.034, .24]], low = [[.108, -.080, -.03], [.099, -.090, .06], [.088, -.090, .15], [.076, -.090, .24]];
-  two((X) => { for (let i = 0; i < 5; i++) { const t = i / 2.01, j = Math.min(2, Math.floor(t)), a = lerp(lip[j], lip[j + 1], t - j), b = jr(lerp(low[j], low[j + 1], t - j)), m = lerp(a, b, .5), c = [m[0] * .92, m[1], m[2] - .022 * i], r = .021; M.add(T.tube([a, lerp(a, c, .6), c].map(X), [r, r, r], { n: 6 }), 'head', k(.03)).add(T.tube([c, lerp(c, b, .4), b].map(X), [r, r, r], { n: 6 }), 'jaw', k(.03)); } });
+  /* the skin at the corners hangs on both jaws, and stretches between them */ const P0 = T(pv), ax = (v) => norm(sub(T(add(pv, v)), P0)), fw = ax([0, 0, 1]), uw = ax([0, 1, 0]), skin = (x, y, z) => { const v = sub([x, y, z], P0), t = clamp(1 + Math.atan2(dot(v, uw), dot(v, fw)) / f.gape); return { head: t, jaw: 1 - t }; };
+  two((X) => { for (let i = 0; i < 5; i++) { const t = i / 2.01, j = Math.min(2, Math.floor(t)), a = lerp(lip[j], lip[j + 1], t - j), b = jr(lerp(low[j], low[j + 1], t - j)), m = lerp(a, b, .5), c = [m[0] * .92, m[1], m[2] - .022 * i], r = .021; M.add(T.tube([a, lerp(a, c, .6), c, lerp(c, b, .4), b].map(X), r, { n: 10 }), skin, k(.03)); } });
   M.add(T.tube([[0, -.075, -.08], [0, -.045, .12], [0, -.040, .36], [0, -.055, .58], [.012, -.015, .78], [.030, .085, .90], [.040, .150, .88]].map((p) => jr(p, f.gape * .72)), [.062, .066, .062, .052, .037, .020, .003], { n: 12, flat: [[0, 1, 0], .60] }), 'jaw', k(.015));
   // needles along the whole beak, and the one long fang at the corner
   const up = (t) => { const L = [[.088, -.045, .16], [.062, -.030, .44], [.040, -.030, .70], [.014, -.045, 1.02]], p = t * 3, i = Math.min(2, Math.floor(p)); return lerp(L[i], L[i + 1], p - i); }, dn = (t) => { const L = [[.084, -.085, .17], [.056, -.082, .42], [.030, -.078, .66], [.006, -.062, .92]], p = t * 3, i = Math.min(2, Math.floor(p)); return lerp(L[i], L[i + 1], p - i); };
