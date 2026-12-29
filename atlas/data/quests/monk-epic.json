@@ -1,6 +1,6 @@
 {
  "id": "monk-epic", "name": "Monk Epic", "kind": "epic", "classes": ["Monk"], "level": "46+", "era": "Kunark",
- "start": ["Tomekeeper Danl", "erudnext"],
+ "start": ["Phin Esrinap", "qeynos2"],
  "rewards": ["Celestial Fists"],
  "source": "https://wiki.project1999.com/Monk_Epic_Quest", "checked": "2026-12-29",
  "about": "Earn the robe of a lost order of monks and trade it for a book about the Celestial Fists, then beat the masters of fire, air, earth and water. The robe and the fights can be done side by side. Keep the book away from Kaiaren until you hold the Demon Fangs. The fists can be worn from level 46, clicked from 50.",

@@ -13,7 +13,7 @@
    { "do": "Carry the torch to Fajio Knejo, near the gate in the wall.", "at": [["Fajio Knejo", "misty", [-130, -54]]], "give": ["Torch of Misty"], "get": ["Torch of Ro"] },
    { "do": "Carry the next torch to Andad Filla, close to the way to Innothule Swamp. Not always there.", "at": [["Andad Filla", "sro", [-3045, 1211]]], "give": ["Torch of Ro"], "get": ["Torch of Rathe"] },
    { "do": "Carry the last torch to Misty Tekcihta, by the way to the Arena.", "at": [["Misty Tekcihta", "lakerathe", [2430, 2580]]], "give": ["Torch of Rathe"], "get": ["Proof of Speed"] },
-   { "do": "Bring the ring back to Konia Swiftfoot.", "at": [["Konia Swiftfoot", "qey2hh1", [-526, -2439]]], "give": ["Proof of Speed"], "get": ["Maestro's Symphony Page 24 Top"] }
+   { "do": "Bring the Proof of Speed back to Konia Swiftfoot.", "at": [["Konia Swiftfoot", "qey2hh1", [-526, -2439]]], "give": ["Proof of Speed"], "get": ["Maestro's Symphony Page 24 Top"] }
   ] },
   { "title": "Page 24, bottom half: the doll", "steps": [
    { "do": "Ask Baenar Swiftsong about the doll.", "at": [["Baenar Swiftsong", "southkarana", [-13, 94]]], "say": ["Hail, Baenar Swiftsong", "What doll?"], "get": ["Solusek Mining Company Invoice"] },
