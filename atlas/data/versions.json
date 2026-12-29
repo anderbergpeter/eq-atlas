@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.102",
+  "at": "2026-12-29T19:24Z",
+  "new": [
+   "The ravine between West Karana and Qeynos Hills has its rock walls, up to 130 feet high, and winds as in the game. It was an open valley with grassy banks. The walls hold: one cannot walk through them",
+   "Qeynos Hills and Surefall Glade lie exactly where the game's own passages put them: some 50 feet further north and 25 feet higher",
+   "On a phone, the sign with the name of the one in front no longer covers its face, the hint on small screens keeps clear of the card, and the zone name no longer shows through Help"
+  ]
+ },
+ {
   "v": "0.1.101",
   "at": "2026-12-29T16:15Z",
   "new": [
