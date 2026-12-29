@@ -6,8 +6,10 @@ import { faceBrute } from './parts.mjs';
 import { BRUTE } from './stancekit.mjs';
 import { fb, wear, faceTone } from './wearkit.mjs';
 import { plates } from './platekit.mjs';
-export default () => {
-  const B = giant('troll', { pose: BRUTE, m: 1.26, w: 1.20, drop: .42, headS: 1.16, head: [0, 5.30, .72], tilt: .16, J: { hip: [.42, 2.72, 0], knee: [.62, 1.56, .28], ankle: [.66, .38, -.06], sh: [1.18, 4.62, .10], el: [1.80, 3.50, -.06], wr: Object.assign([1.78, 2.34, .46], { R: [-1.76, 2.40, .60] }) }, slots: {
+export default () => troll('troll');
+/** o: what is another in the body, the joints and the face */
+export const troll = (name, o = {}) => {
+  const B = giant(name, { pose: BRUTE, m: 1.26, w: 1.20, drop: .42, headS: 1.16, head: [0, 5.30, .72], tilt: .16, J: { hip: [.42, 2.72, 0], knee: [.62, 1.56, .28], ankle: [.66, .38, -.06], sh: [1.18, 4.62, .10], el: [1.80, 3.50, -.06], wr: Object.assign([1.78, 2.34, .46], { R: [-1.76, 2.40, .60] }), ...o.J }, ...o.body, slots: {  ...o.slots,
     skin: { c: '#3c3218', kind: 'flesh', rough: .62, grain: .9 }, hide: { c: '#4a2c16', kind: 'leather', grain: 1.3 }, trousers: { c: '#2a1e14', kind: 'leather', grain: 1.3 }, eye: { c: '#c89a28', kind: 'wet' }, teeth: { c: '#b0a27a', kind: 'bone' }, nail: { c: '#2a2218', kind: 'horn' }, plate: { c: '#84786a', kind: 'horn', rough: .42, grain: 3 }, under: { c: '#17120f', kind: 'cloth', grain: 1.6 }, edge: { c: '#5c4c34', kind: 'horn', rough: .4 } } }), T = B.T, J = B.J; B.reach = 8;
   const S = B.piece('body', { cell: .031, slot: 'skin', tris: [13000, 2600], soft: .05, k: .05 }), N = B.piece('nails', { cell: .020, slot: 'nail', tris: [1200, 240], k: 0 });
   B.trunk(S, .01); B.arms(S, .05); B.legs(S, .03); B.hands(S, N, .92, 1.60, [.9, 1.15], .05); B.feet(S, N, 1.36, 1.40);
@@ -16,7 +18,7 @@ export default () => {
   const skin = (p) => { const v = .52 + .74 * fb(p, 2.8), r = smooth(.52, .74, fb(p, 3.2, 7)), b = p[2] > 0 ? smooth(.9, .2, Math.abs(p[0])) * smooth(2.8, 3.4, p[1]) * smooth(4.9, 4.2, p[1]) : 0; return [v * (1 + .20 * b + .10 * r), v * (1 + .16 * b - .02 * r), v * (1 + .04 * b - .14 * r)]; }; S.paint = skin; N.paint = () => [1, 1, 1];
   // the head: a long snout of a nose, small eyes under a heavy brow, tusks, and the ears
   const H = B.piece('head', { cell: .0135, slot: 'skin', tris: [11500, 1900], soft: .03 }), E = B.piece('eyes', { cell: .011, slot: 'eye', tris: [420, 80], k: 0 }), Te = B.piece('teeth', { cell: .011, slot: 'teeth', tris: [800, 160], k: 0 });
-  H.focus = (p) => Math.hypot(...sub(p, T([0, -.06, .30]))) < .32 * T.s ? 5 : 1; faceBrute(H, E, T, { cran: [.268, .300, .345], cranY: .11, wide: 1.08, jaw: 1.12, chin: 1.35, brow: 1.35, slant: 1.05, eye: .044, eyeX: .108, open: .0160, noseL: .9, noseW: 1.2, mouth: .172, down: .050, lip: 1.3, gaunt: .8 });
+  H.focus = (p) => Math.hypot(...sub(p, T([0, -.06, .30]))) < .32 * T.s ? 5 : 1; faceBrute(H, E, T, { cran: [.268, .300, .345], cranY: .11, wide: 1.08, jaw: 1.12, chin: 1.35, brow: 1.35, slant: 1.05, eye: .044, eyeX: .108, open: .0160, noseL: .9, noseW: 1.2, mouth: .172, down: .050, lip: 1.3, gaunt: .8, ...o.face });
   H.add(T.tube([[0, .06, .30], [0, -.02, .44], [0, -.13, .53], [0, -.25, .51]], [.045, .062, .066, .030], { n: 12 }), 'head', .035).add(T.limb([0, -.35, -.05], [0, -.10, -.22], .25, .27), 'neck', .08).add(limb([0, 4.80, .14], T([0, -.16, -.12]), .38, .32), 'neck', .12); for (const q of [-1, 1]) { H.add(T.egg([q * .055, -.14, .43], [.050, .040, .060]), 'head', .02).cut(T.ball([q * .046, -.172, .455], .017), .01);
     H.add(T.tube([[q * .27, -.02, -.02], [q * .40, .08, -.06], [q * .52, .26, -.12], [q * .60, .50, -.18]], [.075, .125, .085, .008], { n: 14, flat: [T.R([q * .35, .1, -1]), .30] }), 'head', .035).cut(T.tube([[q * .34, .02, .035], [q * .42, .12, .02], [q * .51, .28, -.045]], [.022, .040, .008], { n: 9 }), .02);
     Te.add(T.tube([[q * .118, -.290, .270], [q * .128, -.235, .318], [q * .136, -.175, .325], [q * .136, -.115, .305]], [.026, .028, .020, .002], { n: 10 }), 'jaw'); }

@@ -1,0 +1,15 @@
+// The women of the trolls who keep the shops of Grobb: the long nose and the great ears of their kin, but no tusks, a shock of coarse hair, and overalls of hide.
+import { troll } from './troll.mjs';
+import { smooth, egg, limb, tube, noise } from '../sculpt.mjs';
+import { fb, wear, front } from './wearkit.mjs';
+import { X } from './giantkit.mjs';
+export default () => {
+  const B = troll('trollwoman', { slots: { hair: { c: '#1c1410', kind: 'hair' } }, body: { m: 1.0, w: 1.06 }, J: { sh: [1.00, 4.60, .10], el: [1.56, 3.50, -.06], wr: Object.assign([1.58, 2.38, .46], { R: [-1.56, 2.44, .60] }) }, face: { brow: .95, chin: 1.1, jaw: 1.0, gaunt: .4, lip: 1.5, eye: .048, open: .019 } }), T = B.T, J = B.J;
+  B.pieces = B.pieces.filter((P) => P.part === 'body' && !['rag', 'teeth'].includes(P.name)); const S = B.pieces.find((P) => P.name === 'body'), bust = (P, g) => { for (const q of [-1, 1]) P.add(egg([q * .36, 4.16, .56], [.36 + g, .33 + g, .32 + g]), 'chest', .12); return P; }; bust(S, 0);
+  const wave = (P, k) => { P.warp = (x, y, z, d) => Math.abs(d) < .12 ? k * Math.sin(y * 10 + 5 * noise(x * 2, y * 2, z * 2)) : 0; P.paint = (p) => { const v = .52 + .85 * fb(p, 3.2); return [v, v * .96, v * .90]; }; };
+  const L = B.piece('trousers', { cell: .028, slot: 'hide', tris: [5600, 1100], soft: .06, k: .05 }); B.legs(L, .085); B.trunk(L, .070); L.add(egg([0, 3.40, .30], [.81, .65, .63]), 'spine', .22); L.keep((x, y, z) => Math.max(y - 3.55 - (z > 0 ? 0 : .1), .74 + .08 * noise(Math.atan2(x - Math.sign(x) * .6, z) * 3 + (x > 0 ? 9 : 0), 1, 1) - y, Math.abs(x) - 1.05)); wave(L, .018);
+  const V = B.piece('bib', { cell: .028, slot: 'hide', tris: [4800, 940], soft: .06, k: .06 }); B.trunk(V, .080); bust(V, .080); V.add(egg([0, 3.40, .30], [.82, .66, .64]), 'spine', .22); V.keep((x, y, z) => Math.max(3.30 - y, Math.abs(x) - (z > 0 ? .98 : 1.0) + .30 * smooth(4.1, 4.9, y), y - (z > 0 ? 4.60 + .10 * smooth(.3, .6, Math.abs(x)) : 4.75))); wave(V, .012);
+  const St = B.piece('straps', { cell: .024, slot: 'trousers', tris: [2600, 520], soft: .04, k: 0 }); St.add((x, y, z) => { const ax = Math.abs(x); return Math.max(Math.min(S.d(x, y, z), V.d(x, y, z)) - .045, Math.abs(ax - .52) - .10, 4.40 - y); }, 'chest', 0).add((x, y, z) => Math.max(Math.min(V.d(x, y, z), L.d(x, y, z)) - .045, Math.abs(y - 3.42) - .11, Math.abs(x) - 1.05), 'spine', 0); St.paint = wear(5, .55, .9);
+  const H = B.piece('hair', { cell: .021, slot: 'hair', tris: [4200, 800], soft: .05, k: .03 }); H.add(T.egg([0, .17, -.10], [.300, .320, .380]), 'head', 0).cut(T.egg([0, -.04, .34], [.36, .46, .42]), .04).cut(T.egg([0, -.36, .05], [.5, .24, .5]), .04); for (let i = 0; i < 15; i++) { const a = (i / 14 - .5) * 3.6, r = (i * .618) % 1, s = Math.sin(a), c = Math.cos(a); H.add(T.tube([[s * .10, .46, -.06 - .05 * c], [s * .28, .36, -.12 - .28 * c], [s * .37, .02, -.16 - .36 * c], [s * (.40 + .06 * r), -.42 - .25 * r, -.18 - .38 * c]], [.06, .085, .080, .010], { n: 12 }), (x, y) => { const t = smooth(T([0, -.15, 0])[1], T([0, -.6, 0])[1], y); return { head: 1 - t, neck: t }; }, .02); } H.paint = wear(8, .55, .9);
+  return B;
+};
