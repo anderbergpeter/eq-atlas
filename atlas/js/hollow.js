@@ -7,7 +7,8 @@ export class Hollow {
   /** where a building carries its own floor over cellars and moats: the height one walks at, else far down */
   level(x, z) { /* asked for every blade of grass */ this.lv ||= this.l.flatMap((g) => g.level ? [g.level] : []); for (const g of this.lv) if (x > g[0] && x < g[2] && z > g[1] && z < g[3]) return g[4]; return -1e9; }
   // the room that holds this point: [floor, ceiling]
-  zone(x, y, z) { for (const g of this.l) { const c = g.cells[Math.floor((z - g.z) / g.s) * g.w + Math.floor((x - g.x) / g.s)]; if (c && x >= g.x && x < g.x + g.w * g.s) for (let k = 0; k < c.length; k += 2) if (y > c[k] + g.y - 1.5 && y < c[k + 1] + g.y + .5) return g.of; } return null; }
+  /** the zone whose cave this is; the cells do not reach quite to the walls, so those near by count as well */
+  zone(x, y, z) { for (const r of [0, 6, 12]) for (const [a, b] of r ? [[r, 0], [-r, 0], [0, r], [0, -r], [r, r], [r, -r], [-r, r], [-r, -r]] : [[0, 0]]) for (const g of this.l) { const i = Math.floor((x + a - g.x) / g.s), j = Math.floor((z + b - g.z) / g.s), c = i >= 0 && j >= 0 && i < g.w && j < g.h && g.cells[j * g.w + i]; if (c) for (let k = 0; k < c.length; k += 2) if (y > c[k] + g.y - 4 && y < c[k + 1] + g.y + 4) return g.of; } return null; }
   cell(x, y, z) { for (const g of this.l) { const i = Math.floor((x - g.x) / g.s), j = Math.floor((z - g.z) / g.s); if (i < 0 || j < 0 || i >= g.w || j >= g.h) continue; const c = g.cells[j * g.w + i]; if (c) for (let k = 0; k < c.length; k += 2) if (y > c[k] + g.y - 1.5 && y < c[k + 1] + g.y + .5) return [c[k] + g.y, c[k + 1] + g.y]; } return null; }
   /** the same or right beside it: the cells are coarse, the walls are not */
   about(x, y, z) { for (const [a, b] of [[0, 0], [3.5, 0], [-3.5, 0], [0, 3.5], [0, -3.5]]) { const r = this.cell(x + a, y, z + b); if (r) return r; } return null; }
