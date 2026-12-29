@@ -16,8 +16,8 @@
    {"do": "Kill [orc centurions], apprentices, oracles or legionnaires", "note": "For their belts. Ordinary orc pawns have none.", "at": [["orc centurion", "ecommons"], ["orc centurion", "commons"], ["orc centurion", "nro"]], "get": ["Deathfist Slashed Belt"]}
   ] },
   { "title": "Choose who to give them to", "steps": [
-   {"do": "Give two belts to Cain Darkmoore", "at": [["Cain Darkmoore", "freportw", [-321, -42]]], "say": ["Hail, Cain Darkmoore", "What is Clan Deathfist?"], "give": ["Deathfist Slashed Belt"], "get": ["Experience and coin"], "note": "For good characters. In the guild of the Steel Warriors. Give exactly two at a time. With four, two of them are lost.", "optional": true},
-   {"do": "Give the belts to Captain Hazran", "at": [["Captain Hazran", "freportw", [-133, -34]]], "say": ["Hail, Captain Hazran", "What is Clan Deathfist?"], "give": ["Deathfist Slashed Belt"], "get": ["Experience and coin"], "note": "For evil characters. On the balcony of the militia house. He takes from one to four at a time.", "optional": true}
+   {"do": "Give two belts to Cain Darkmoore", "at": [["Cain Darkmoore", "freportw", [-321, -42]]], "say": ["Hail, Cain Darkmoore", "What is Clan Deathfist?"], "give": ["Deathfist Slashed Belt"], "get": ["Experience and coin"], "note": "For good characters. In the guild of the Steel Warriors. Give exactly two at a time. With four, two of them are lost.", "optional": "one"},
+   {"do": "Give the belts to Captain Hazran", "at": [["Captain Hazran", "freportw", [-133, -34]]], "say": ["Hail, Captain Hazran", "What is Clan Deathfist?"], "give": ["Deathfist Slashed Belt"], "get": ["Experience and coin"], "note": "For evil characters. On the balcony of the militia house. He takes from one to four at a time.", "optional": "one"}
   ] }
  ]
 }
