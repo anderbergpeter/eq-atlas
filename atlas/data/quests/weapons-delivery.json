@@ -1,0 +1,26 @@
+{
+ "id": "weapons-delivery",
+ "name": "Weapons Delivery",
+ "also": ["Larn Brugal", "Groflah Steadirt", "Groflah's Stoutbite", "Raw Short Sword"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "9+",
+ "era": "Classic",
+ "start": ["Larn Brugal", "freportw"],
+ "rewards": ["Groflah's Stoutbite"],
+ "source": "https://wiki.project1999.com/Weapons_Delivery",
+ "checked": "2026-12-29",
+ "about": "The Steel Warriors have ordered four blades from Groflah's Forge, but the orcs of the Commonlands took them on the way. Bring them back and you get one of your own.",
+ "parts": [
+  { "title": "The order", "steps": [
+   {"do": "Offer to fetch the shipment for Larn Brugal.", "at": [["Larn Brugal", "freportw", [-313, 62]]], "say": ["Hail, Larn Brugal", "I will get your shipment!"], "get": ["Sealed Letter"], "optional": true},
+   {"do": "Give the letter to Groflah Steadirt on the second floor of his forge.", "at": [["Groflah Steadirt", "freportn", [-16, 529]]], "say": ["Hail, Groflah Steadirt!"], "give": ["Sealed Letter"], "get": ["News of the blades"], "optional": true}
+  ] },
+  { "title": "The four blades", "steps": [
+   {"do": "Pick up three of the blades from the ground in the tents of the first orc camp.", "at": [["", "ecommons", [1019, 2680]]], "get": ["Raw Short Swords 1, 2 and 3"]},
+   {"do": "Kill the orc weaponsmith, level 9, in the same camp for the last one. It is rare.", "at": [["orc weaponsmith", "ecommons", [1019, 2680]]], "get": ["Raw Short Sword 4"]},
+   {"do": "Give all four to Larn Brugal, who must be at least amiable to you.", "at": [["Larn Brugal", "freportw", [-313, 62]]], "give": ["Raw Short Swords 1, 2 and 3", "Raw Short Sword 4"], "get": ["Reward Raw Short Sword"]},
+   {"do": "Let Groflah Steadirt sharpen the blade.", "at": [["Groflah Steadirt", "freportn", [-16, 529]]], "give": ["Reward Raw Short Sword"], "get": ["Groflah's Stoutbite"]}
+  ] }
+ ]
+}

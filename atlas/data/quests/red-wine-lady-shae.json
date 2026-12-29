@@ -1,0 +1,20 @@
+{
+ "id": "red-wine-lady-shae",
+ "name": "Red Wine to Lady Shae",
+ "also": ["Lady Shae", "Red Wine"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Lady Shae", "freportw"],
+ "rewards": ["Experience and a better name"],
+ "source": "https://wiki.project1999.com/Red_Wine_to_Lady_Shae",
+ "checked": "2026-12-29",
+ "about": "Lady Shae sits in the Hogcaller's Inn and is tired of snobs. Buy her some wine and she tells you about Antonius Bayle of Qeynos.",
+ "parts": [
+  { "title": "The wine", "steps": [
+   {"do": "Buy four Red Wine from Swin Blackeye, the keeper of the inn.", "at": [["Swin Blackeye", "freportw", [-158, -527]]], "get": ["Red Wine"]},
+   {"do": "Give all four to Lady Shae upstairs.", "at": [["Lady Shae", "freportw", [-143, -451]]], "say": ["Hail, Lady Shae", "I have no house."], "give": ["Red Wine"], "get": ["Experience and a better name"]}
+  ] }
+ ]
+}

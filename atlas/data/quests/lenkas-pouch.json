@@ -1,0 +1,27 @@
+{
+ "id": "lenkas-pouch",
+ "name": "Lenka's Pouch",
+ "also": ["Lenka Stoutheart", "Toala Nehron", "L.S. Pouch", "Bronto Thudfoot", "Olunea Miltin", "Snapped Pole", "Moggok's Right Eye"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Toala Nehron", "freportw"],
+ "rewards": ["Fishing Pole", "Moggok's Right Eye"],
+ "source": "https://wiki.project1999.com/Lenka's_Pouch",
+ "checked": "2026-12-29",
+ "about": "Somebody broke into the ship of Lenka Stoutheart and stole a pouch. The trail leads from the docks of Freeport down to the thieves.",
+ "parts": [
+  { "title": "The theft", "steps": [
+   {"do": "Hear about it from Toala Nehron on the top floor of the arena.", "at": [["Toala Nehron", "freportw", [-247, -193]]], "say": ["Hail, Toala Nehron", "I have time."], "optional": true},
+   {"do": "Talk to Lenka Stoutheart and her navigator Bronto Thudfoot in the Seafarer's Roost. They are there only by day.", "at": [["Lenka Stoutheart", "freporte", [-227, -820]], ["Bronto Thudfoot", "freporte", [-227, -825]]], "say": ["Toala sent me", "Did you see the rogue?"], "optional": true}
+  ] },
+  { "title": "The pouch", "steps": [
+   {"do": "Go down into the basement of the Seafarer's Roost and walk through the false wall behind the crates. The pouch lies on the ground to the right, inside the first door.", "at": [["", "freporte", [-227, -820]]], "get": ["L.S. Pouch"], "note": "The thieves have their guild down there.", "unsure": "The wiki gives no loc for the pouch. The mark shows the tavern."},
+   {"do": "Give the pouch to Lenka Stoutheart.", "at": [["Lenka Stoutheart", "freporte", [-227, -820]]], "give": ["L.S. Pouch"], "get": ["Snapped Pole", "Moggok's Right Eye"], "note": "You get one of the two. Nobody knows a use for the eye."}
+  ] },
+  { "title": "The fishing pole", "steps": [
+   {"do": "If you got the pole, give it to Olunea Miltin at the end of the docks.", "at": [["Olunea Miltin", "freporte", [-3, -1027]]], "give": ["Snapped Pole"], "get": ["Fishing Pole"], "optional": true}
+  ] }
+ ]
+}

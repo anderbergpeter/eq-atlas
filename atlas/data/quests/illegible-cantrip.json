@@ -1,0 +1,27 @@
+{
+ "id": "illegible-cantrip",
+ "name": "Illegible Cantrip",
+ "also": ["Tara Neklene", "Illegible Scroll", "Elementalkin"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Tara Neklene", "freportw"],
+ "rewards": ["Spell: Elementalkin"],
+ "source": "https://wiki.project1999.com/Illegible_Cantrip_Quest",
+ "checked": "2026-12-29",
+ "about": "Tara Neklene of the Academy of Arcane Science studies the magic of the Deathfist orcs. The cantrips give a good name with the academy, and the harder second part a spell for magicians.",
+ "parts": [
+  { "title": "The cantrips", "steps": [
+   {"do": "Hear what is wanted. Can be skipped.", "at": [["Tara Neklene", "freportw", [112, -720]]], "say": ["Hail, Tara Neklene", "What are the Deathfist orcs?", "I will assist with the research."], "optional": true},
+   {"do": "Kill orc apprentices for their cantrips.", "at": [["orc apprentice", "ecommons"], ["orc apprentice", "commons", [1043, 2423]]], "get": ["Illegible Cantrip"]},
+   {"do": "Give the cantrip to Tara Neklene, on the lowest floor of the academy.", "at": [["Tara Neklene", "freportw", [112, -720]]], "give": ["Illegible Cantrip"], "get": ["Coin and a small thing"], "note": "Walk over the glimmering circles in the floor of the main hall to come down to her. You get some silver and most often a torch, food or a cracked staff."}
+  ] },
+  { "title": "The oracle", "steps": [
+   {"do": "Offer to face the orc oracles when the academy likes you well enough.", "at": [["Tara Neklene", "freportw", [112, -720]]], "say": ["I will test the might of the orc oracles"], "optional": true},
+   {"do": "Kill orc oracles, level 9, for a scroll.", "at": [["orc oracle", "commons"], ["orc oracle", "ecommons"]], "get": ["Illegible Scroll"]},
+   {"do": "Give the scroll to Tara Neklene.", "at": [["Tara Neklene", "freportw", [112, -720]]], "give": ["Illegible Scroll"], "get": ["Spell: Elementalkin"], "note": "One of four level 4 magician spells at random: Air, Earth, Fire or Water."}
+  ] }
+ ],
+ "unsure": "The wiki names two different standings for the second part: kindly in one place, only just amiable in another."
+}
