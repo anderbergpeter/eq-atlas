@@ -1,0 +1,21 @@
+{
+ "id": "demise-of-blizzent",
+ "name": "Demise of Blizzent",
+ "also": ["Vorken Iceshard", "Blizzent", "Blizzent's Fang", "Dragonhide Belt"],
+ "kind": "quest",
+ "classes": ["Bard", "Cleric", "Druid", "Monk", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Shaman", "Warrior"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Vorken Iceshard", "kael"],
+ "rewards": ["Dragonhide Belt"],
+ "source": "https://wiki.project1999.com/Demise_of_Blizzent",
+ "checked": "2026-12-30",
+ "about": "As a boy Vorken was bitten by a clever wurm, and he still dreams of it.",
+ "parts": [
+  { "title": "An old bite", "steps": [
+   {"do": "Talk to Vorken Iceshard", "at": [["Vorken Iceshard", "kael", [-810, 1138]]], "say": ["Hail, Vorken Iceshard", "What allegiances?", "I will wage war on the Dragons and Coldain", "I will do great deeds", "What motives?", "How can I please you as well?"], "note": "In Iceshard Manor."},
+   {"do": "Kill Blizzent for the fang", "at": [["Blizzent", "greatdivide", [-7016, -2278]]], "get": ["Blizzent's Fang"], "note": "A wurm that roams the south of the Great Divide."},
+   {"do": "Give Blizzent's Fang to Vorken Iceshard", "at": [["Vorken Iceshard", "kael", [-810, 1138]]], "give": ["Blizzent's Fang"], "get": ["Dragonhide Belt"], "note": "Reivaj in the same house takes the same fang for a sword."}
+  ] }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "necromancer-armor-thurgadin",
+ "name": "Necromancer Armor of Thurgadin",
+ "also": ["Lorekeeper Zorik", "Thurgadin Armor", "Necromancer Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Lorekeeper Zorik", "thurgadina"],
+ "rewards": ["Warlock's Crown", "Warlock's Robe", "Warlock's Sleeves", "Warlock's Wristguard", "Warlock's Gloves", "Warlock's Pantaloons", "Warlock's Boots"],
+ "source": "https://wiki.project1999.com/Necromancer_Thurgadin_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The Coldain of Thurgadin make a set of armor for each class. Bring old armor from the giants of Kael Drakkel and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Lorekeeper Zorik", "at": [["Lorekeeper Zorik", "thurgadina", [-189, 771]]], "say": ["Hail, Lorekeeper Zorik"], "note": "You must be kindly or better with the Coldain."},
+   {"do": "Collect the old armor from the giants of [Kael Drakkel]", "at": [["", "kael"], ["Adjutant Cryyrn", "kael", [1795, 1148]], ["Armor of Zek", "kael", [2709, 1280]]], "get": ["Torn Enchanted Silk Turban", "Torn Enchanted Silk Robe", "Torn Enchanted Silk Sleeves", "Torn Enchanted Silk Wristband", "Torn Enchanted Silk Gloves", "Torn Enchanted Silk Pantaloons", "Torn Enchanted Silk Boots"], "note": "The old armor drops from the stronger giants of Kael: the adjutants, the guardians, protectors and armors of Zek."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Flame Opal", "Pristine Emerald", "Flawed Topaz", "Crushed Onyx Sapphire", "Crushed Topaz", "Nephrite", "Crushed Jaundice Gem"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Torn Enchanted Silk Turban and three Crushed Flame Opal to Lorekeeper Zorik", "at": [["Lorekeeper Zorik", "thurgadina", [-189, 771]]], "give": ["Torn Enchanted Silk Turban", "Crushed Flame Opal"], "get": ["Warlock's Crown"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The chest piece: give the Torn Enchanted Silk Robe and three Pristine Emerald to Lorekeeper Zorik", "at": [["Lorekeeper Zorik", "thurgadina", [-189, 771]]], "give": ["Torn Enchanted Silk Robe", "Pristine Emerald"], "get": ["Warlock's Robe"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The arms: give the Torn Enchanted Silk Sleeves and three Flawed Topaz to Lorekeeper Zorik", "at": [["Lorekeeper Zorik", "thurgadina", [-189, 771]]], "give": ["Torn Enchanted Silk Sleeves", "Flawed Topaz"], "get": ["Warlock's Sleeves"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The wrist: give the Torn Enchanted Silk Wristband and three Crushed Onyx Sapphire to Lorekeeper Zorik", "at": [["Lorekeeper Zorik", "thurgadina", [-189, 771]]], "give": ["Torn Enchanted Silk Wristband", "Crushed Onyx Sapphire"], "get": ["Warlock's Wristguard"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The gloves: give the Torn Enchanted Silk Gloves and three Crushed Topaz to Lorekeeper Zorik", "at": [["Lorekeeper Zorik", "thurgadina", [-189, 771]]], "give": ["Torn Enchanted Silk Gloves", "Crushed Topaz"], "get": ["Warlock's Gloves"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The legs: give the Torn Enchanted Silk Pantaloons and three Nephrite to Lorekeeper Zorik", "at": [["Lorekeeper Zorik", "thurgadina", [-189, 771]]], "give": ["Torn Enchanted Silk Pantaloons", "Nephrite"], "get": ["Warlock's Pantaloons"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The boots: give the Torn Enchanted Silk Boots and three Crushed Jaundice Gem to Lorekeeper Zorik", "at": [["Lorekeeper Zorik", "thurgadina", [-189, 771]]], "give": ["Torn Enchanted Silk Boots", "Crushed Jaundice Gem"], "get": ["Warlock's Boots"], "note": "One old piece and three gems of the same kind."}
+  ] }
+ ],
+ "unsure": "The wiki does not have the talk with Lorekeeper Zorik, so only the hail is given here."
+}

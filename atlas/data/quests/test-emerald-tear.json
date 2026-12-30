@@ -1,0 +1,25 @@
+{
+ "id": "test-emerald-tear",
+ "name": "Test of the Emerald Tear",
+ "also": ["Buckler of Insight", "Halls of Testing", "HoT quest"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Lendiniara the Keeper", "templeveeshan"],
+ "rewards": ["Buckler of Insight"],
+ "source": "https://wiki.project1999.com/Test_of_the_Emerald_Tear",
+ "checked": "2026-12-30",
+ "about": "One of three tests of the keeper that are open to all. This one gives a small shield.",
+ "parts": [
+  { "title": "In the Halls of Testing", "steps": [
+   {"do": "Talk to Lendiniara the Keeper", "at": [["Lendiniara the Keeper", "templeveeshan", [-1070, 1135]]], "say": ["Hail, Lendiniara the Keeper", "What rewards?", "What tasks?", "What request of the three?", "What test of the emerald tear?"], "note": "In the Temple of Veeshan. She must not hate you, so work for the dragons first."},
+   {"do": "Kill Dozekar the Cursed for the Emerald Tear", "at": [["Dozekar the Cursed", "templeveeshan", [-1080, -1281]]], "get": ["Emerald Tear"], "note": "In the Halls of Testing. A fight for a raid. He has ten kinds of tears and only some at a time, so it may take more than one visit."},
+   {"do": "Kill Krigara or [Ymmeln|1] for the Flame Kissed Symbol", "at": [["Krigara", "templeveeshan", [-1038, -1679]], ["Ymmeln", "templeveeshan", [-1039, -1903]]], "get": ["Flame Kissed Symbol"]},
+   {"do": "Kill Casalen or [Tavekalem|1] for the Poison Symbol", "at": [["Casalen", "templeveeshan", [-1322, -1439]], ["Tavekalem", "templeveeshan", [-1039, -1420]]], "get": ["Poison Symbol"]},
+   {"do": "Kill Grozzmel or [Midayor|1] for the Emerald Symbol", "at": [["Grozzmel", "templeveeshan", [-1340, -1599]], ["Midayor", "templeveeshan", [-659, -1699]]], "get": ["Emerald Symbol"]},
+   {"do": "Give all four to Lendiniara the Keeper", "at": [["Lendiniara the Keeper", "templeveeshan", [-1070, 1135]]], "give": ["Emerald Tear", "Flame Kissed Symbol", "Poison Symbol", "Emerald Symbol"], "get": ["Buckler of Insight"]}
+  ] }
+ ],
+ "unsure": "The wiki does not say how well the dragon must like you."
+}

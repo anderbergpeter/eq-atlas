@@ -1,0 +1,24 @@
+{
+ "id": "the-four-idols",
+ "name": "The Four Idols",
+ "also": ["Guardian of Takish", "Gkrean Prophet of Tallon", "Semkak Prophet of Vallon"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Guardian of Takish", "growthplane"],
+ "rewards": ["Symbol of Tunarian Worship"],
+ "source": "https://wiki.project1999.com/The_Four_Idols",
+ "checked": "2026-12-30",
+ "about": "The priests of war in Kael hold four idols that make leaves fall. The guardian wants them destroyed.",
+ "parts": [
+  { "title": "Four idols", "steps": [
+   {"do": "Talk to Guardian of Takish", "at": [["Guardian of Takish", "growthplane", [-3508, 1208]]], "say": ["Hail, Guardian of Takish", "I am a templar", "I will aid you"], "note": "In the Plane of Growth. Stand very close."},
+   {"do": "Kill Gkrean Prophet of Tallon for the Idol of Corruption", "at": [["Gkrean Prophet of Tallon", "kael", [1179, 998]]], "get": ["Idol of Corruption"], "note": "All four are in the arena of Kael Drakkel."},
+   {"do": "Kill Semkak Prophet of Vallon for the Idol of Disease", "at": [["Semkak Prophet of Vallon", "kael", [1180, 1558]]], "get": ["Idol of Disease"]},
+   {"do": "Kill a cleric of Vallon Zek for the Idol of Decay", "at": [["a cleric of Vallon Zek", "kael", [1209, 1529]]], "get": ["Idol of Decay"], "note": "Much rarer than the others. The clerics of Tallon Zek can have it too."},
+   {"do": "Kill a priest of Tallon Zek for the Idol of Erosion", "at": [["a priest of Tallon Zek", "kael", [1169, 1040]]], "get": ["Idol of Erosion"], "note": "The priests of Vallon Zek can have it too."},
+   {"do": "Give the four idols to Guardian of Takish", "at": [["Guardian of Takish", "growthplane", [-3508, 1208]]], "give": ["Idol of Corruption", "Idol of Disease", "Idol of Decay", "Idol of Erosion"], "get": ["Symbol of Tunarian Worship"]}
+  ] }
+ ]
+}

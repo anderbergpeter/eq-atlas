@@ -1,0 +1,33 @@
+{
+ "id": "hsagras-wrath",
+ "name": "Hsagra's Wrath",
+ "also": ["Lawyla", "Jualicn", "Lexicon of Relinar", "Ionat", "Entariz", "Draazak", "Derasinal", "Noble Helssen"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "60",
+ "era": "Velious",
+ "start": ["Lawyla", "skyshrine"],
+ "rewards": ["Spell: Hsagra's Wrath"],
+ "source": "https://wiki.project1999.com/Hsagra's_Wrath_Quest",
+ "checked": "2026-12-30",
+ "about": "The mate of Yelinak was killed by a spell of the giants. Four of her kin keep the runes for a spell that answers it.",
+ "parts": [
+  { "title": "The lost teachings", "steps": [
+   {"do": "Talk to Lawyla", "at": [["Lawyla", "skyshrine", [1573, 2334]]], "say": ["Hail, Lawyla", "Yes, I study the art of sorcery", "I wish to avenge Hsagra", "Yes, I wish to prove my allegiance", "Who is the lorekeeper?"], "note": "At the top of Skyshrine. You must be amiable with the dragons of Skyshrine."},
+   {"do": "Talk to Jualicn", "at": [["Jualicn", "skyshrine", [1888, 2270]]], "say": ["Hail, Jualicn", "I wish to acquire the teachings of Relinar", "Treasure", "Who are descendants of Relinar?", "I am ready to receive the lexicon"], "get": ["Jualicn's Token", "Lexicon of Relinar"], "note": "Keep a place free in your inventory: the lexicon does not fit in a bag."},
+   {"do": "Talk to Lawyla again", "at": [["Lawyla", "skyshrine", [1573, 2334]]], "say": ["What problems with Kromzek spies?"]}
+  ] },
+  { "title": "Four runes", "steps": [
+   {"do": "Give Jualicn's Token to Ionat", "at": [["Ionat", "westwastes", [261, 1573]]], "give": ["Jualicn's Token"], "get": ["Rune of Revenge", "Jualicn's Token"], "note": "By the way into the Temple of Veeshan."},
+   {"do": "Give Jualicn's Token to Entariz", "at": [["Entariz", "westwastes", [370, 1201]]], "give": ["Jualicn's Token"], "get": ["Rune of Eradication", "Jualicn's Token"]},
+   {"do": "Give Jualicn's Token to Draazak", "at": [["Draazak", "westwastes", [868, 64]]], "give": ["Jualicn's Token"], "get": ["Rune of Concentration", "Jualicn's Token"]},
+   {"do": "Give Jualicn's Token to Derasinal", "at": [["Derasinal", "westwastes", [870, -489]]], "give": ["Jualicn's Token"], "get": ["Rune of Bleve"], "note": "Go here last, because this dragon keeps the token."},
+   {"do": "Combine the four runes in the lexicon and go to [Lawyla]", "at": [["Lawyla", "skyshrine", [1573, 2334]]], "give": ["Rune of Revenge", "Rune of Eradication", "Rune of Concentration", "Rune of Bleve"], "get": ["Teachings of Relinar"]}
+  ] },
+  { "title": "Revenge", "steps": [
+   {"do": "Kill A Kromzek Spy for the head", "at": [["A Kromzek Spy", "skyshrine", [1413, 2461]]], "get": ["Head of a Kromzek Spy"], "note": "In Skyshrine."},
+   {"do": "Kill Noble Helssen for the Scale of Hsagra", "at": [["Noble Helssen", "kael", [303, 1915]]], "get": ["Scale of Hsagra"], "note": "Next to Wenglawks in Kael Drakkel, a fight for a good group."},
+   {"do": "Give all three to Lawyla", "at": [["Lawyla", "skyshrine", [1573, 2334]]], "give": ["Teachings of Relinar", "Head of a Kromzek Spy", "Scale of Hsagra"], "get": ["Spell: Hsagra's Wrath"]}
+  ] }
+ ]
+}

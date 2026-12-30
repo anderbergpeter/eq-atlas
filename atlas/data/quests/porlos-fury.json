@@ -1,0 +1,27 @@
+{
+ "id": "porlos-fury",
+ "name": "Porlos' Fury",
+ "also": ["The Dragon Sage", "Tomekeeper Bjordnessin", "Myga", "Dragonbane Herb", "Dragon Blood"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "60",
+ "era": "Velious",
+ "start": ["The Dragon Sage", "westwastes"],
+ "rewards": ["Spell: Porlos' Fury"],
+ "source": "https://wiki.project1999.com/Porlos'_Fury_Quest",
+ "checked": "2026-12-30",
+ "about": "The ghost of an elf who studied dragons remembers a plant that they fear, but not its name.",
+ "parts": [
+  { "title": "The forgotten plant", "steps": [
+   {"do": "Talk to The Dragon Sage", "at": [["The Dragon Sage", "westwastes", [2464, -4710]]], "say": ["Hail, The Dragon Sage", "Who are you?", "What danger?", "What is the age of scale?", "What other gods?", "What is the elder age?", "What observations?", "What plant?"], "get": ["Giant Loyalist Token"], "note": "He fades in and out. Most people are indifferent to him."},
+   {"do": "Give the Giant Loyalist Token to Tomekeeper Bjordnessin", "at": [["Tomekeeper Bjordnessin", "wakening", [647, -4575]]], "give": ["Giant Loyalist Token"], "get": ["Giant Scalebound Tome"], "note": "A giant in the northeast corner. If the giants hate you, charm him first."},
+   {"do": "Give the Giant Scalebound Tome to The Dragon Sage", "at": [["The Dragon Sage", "westwastes", [2464, -4710]]], "give": ["Giant Scalebound Tome"], "get": ["Ornate Reagent Box"]}
+  ] },
+  { "title": "Herb and blood", "steps": [
+   {"do": "Kill the coldspine seahorses of the [Siren's Grotto] for the Dragonbane Herb", "at": [["", "sirens"], ["Fellspine", "sirens", [-138, -207]]], "get": ["Dragonbane Herb"], "note": "In the water. The seahorse Fellspine has it too."},
+   {"do": "Kill Myga for the Dragon Blood", "at": [["Myga", "westwastes", [2300, -2700]]], "get": ["Dragon Blood"], "note": "She comes at one of two places and walks the whole zone. It lowers you with the dragons."},
+   {"do": "Combine the herb and the blood in the box and go to [The Dragon Sage]", "at": [["The Dragon Sage", "westwastes", [2464, -4710]]], "give": ["Dragonbane Herb", "Dragon Blood"], "get": ["Sealed Reagent Box"]},
+   {"do": "Give the Sealed Reagent Box to The Dragon Sage", "at": [["The Dragon Sage", "westwastes", [2464, -4710]]], "give": ["Sealed Reagent Box"], "get": ["Spell: Porlos' Fury"]}
+  ] }
+ ]
+}

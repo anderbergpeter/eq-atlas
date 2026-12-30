@@ -1,0 +1,25 @@
+{
+ "id": "first-arcane-test",
+ "name": "The First Arcane Test",
+ "also": ["White Dragon Statue", "Halls of Testing", "HoT quest"],
+ "kind": "quest",
+ "classes": ["Enchanter", "Magician", "Necromancer", "Wizard"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Gozzrem", "templeveeshan"],
+ "rewards": ["White Dragon Statue"],
+ "source": "https://wiki.project1999.com/The_First_Arcane_Test",
+ "checked": "2026-12-30",
+ "about": "Gozzrem has two tests for those who study the arcane. The first gives a statue.",
+ "parts": [
+  { "title": "In the Halls of Testing", "steps": [
+   {"do": "Talk to Gozzrem", "at": [["Gozzrem", "templeveeshan", [-691, -210]]], "say": ["Hail, Gozzrem", "I seek the arcane."], "note": "In the Temple of Veeshan. The dragon must not hate you, so work for the dragons first."},
+   {"do": "Kill Dozekar the Cursed for the Poison Tear", "at": [["Dozekar the Cursed", "templeveeshan", [-1080, -1281]]], "get": ["Poison Tear"], "note": "In the Halls of Testing. A fight for a raid. He has ten kinds of tears and only some at a time, so it may take more than one visit."},
+   {"do": "Kill Casalen or [Tavekalem|1] for the Poison Symbol", "at": [["Casalen", "templeveeshan", [-1322, -1439]], ["Tavekalem", "templeveeshan", [-1039, -1420]]], "get": ["Poison Symbol"]},
+   {"do": "Kill Grozzmel or [Midayor|1] for the Runed Symbol", "at": [["Grozzmel", "templeveeshan", [-1340, -1599]], ["Midayor", "templeveeshan", [-659, -1699]]], "get": ["Runed Symbol"]},
+   {"do": "Kill Lepethida for the Serrated Symbol", "at": [["Lepethida", "templeveeshan", [-1120, -1419]]], "get": ["Serrated Symbol"]},
+   {"do": "Give all four to Gozzrem", "at": [["Gozzrem", "templeveeshan", [-691, -210]]], "give": ["Poison Tear", "Poison Symbol", "Runed Symbol", "Serrated Symbol"], "get": ["White Dragon Statue"]}
+  ] }
+ ],
+ "unsure": "The wiki does not say how well the dragon must like you."
+}

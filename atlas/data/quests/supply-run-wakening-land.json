@@ -1,0 +1,21 @@
+{
+ "id": "supply-run-wakening-land",
+ "name": "The Supply Run to the Wakening Land",
+ "also": ["Svekk Fangbinder", "Korzak Stonehammer"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Svekk Fangbinder", "kael"],
+ "rewards": ["Experience and standing with the giants"],
+ "source": "https://wiki.project1999.com/The_Supply_Run_-_Wakening_Land",
+ "checked": "2026-12-30",
+ "about": "The workers outside the gate need supplies. No one has found an end to this one.",
+ "parts": [
+  { "title": "A sack for the workers", "steps": [
+   {"do": "Talk to Svekk Fangbinder and give him 500 gold", "at": [["Svekk Fangbinder", "kael", [159, 1952]]], "say": ["Hail, Svekk Fangbinder", "What supplies?", "What giants?", "What wakening land?"], "give": ["500 gold"], "get": ["Giant Sack of Supplies"]},
+   {"do": "Give the Giant Sack of Supplies to Korzak Stonehammer", "at": [["Korzak Stonehammer", "wakening", [-1377, -4426]]], "say": ["What helmets?"], "give": ["Giant Sack of Supplies"], "note": "A little standing with the giants and some experience. He then talks about stolen helmets.", "get": ["Experience and standing with the giants"]}
+  ] }
+ ],
+ "unsure": "The quest is unsolved and seems broken: no one knows what to do about the helmets, and there is no known reward."
+}

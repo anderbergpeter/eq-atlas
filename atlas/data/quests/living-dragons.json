@@ -1,0 +1,23 @@
+{
+ "id": "living-dragons",
+ "name": "Living Dragons",
+ "also": ["Kyenka", "Greater Dragon's Head", "Great Dragon's Head", "Barbed Dragonscale Pauldrons", "Barbed Dragonscale Boots"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Kyenka", "kael"],
+ "rewards": ["Barbed Dragonscale Pauldrons", "Barbed Dragonscale Boots"],
+ "source": "https://wiki.project1999.com/Living_Dragons",
+ "checked": "2026-12-30",
+ "about": "A duke at the court of Kael pays for the heads of the elder dragons with armor of their scales.",
+ "parts": [
+  { "title": "Heads of the elder dragons", "steps": [
+   {"do": "Talk to Kyenka", "at": [["Kyenka", "kael", [-1419, 1581]]], "say": ["Hail, Kyenka", "What about these dragons?", "I will help you purge them", "I will assist you"], "note": "In the throne room. You must be warmly with the storm giants."},
+   {"do": "Kill one of the elder dragons of the [Western Wastes] for its head", "at": [["", "westwastes"], ["Harla Dar", "westwastes", [2199, -3077]], ["Derasinal", "westwastes", [870, -489]]], "get": ["Greater Dragon's Head", "Great Dragon's Head"], "note": "A fight for a raid. Each dragon has one of the two heads."},
+   {"do": "Give the Greater Dragon's Head to Kyenka", "at": [["Kyenka", "kael", [-1419, 1581]]], "give": ["Greater Dragon's Head"], "get": ["Barbed Dragonscale Pauldrons"], "optional": "one"},
+   {"do": "Give the Great Dragon's Head to Kyenka", "at": [["Kyenka", "kael", [-1419, 1581]]], "give": ["Great Dragon's Head"], "get": ["Barbed Dragonscale Boots"], "optional": "one"}
+  ] }
+ ],
+ "unsure": "The wiki does not say which dragon has which head."
+}

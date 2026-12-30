@@ -1,0 +1,21 @@
+{
+ "id": "gleeds-bow",
+ "name": "Gleed's Bow",
+ "also": ["Gleed Dragonhunter", "Vluudeen", "Vluudeen's Tail", "Bow of the Huntsman"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Gleed Dragonhunter", "kael"],
+ "rewards": ["Bow of the Huntsman"],
+ "source": "https://wiki.project1999.com/Gleed's_Bow",
+ "checked": "2026-12-30",
+ "about": "A hunter stuck in the city wants his bow to see the open land again.",
+ "parts": [
+  { "title": "Worthy of the bow", "steps": [
+   {"do": "Talk to Gleed Dragonhunter", "at": [["Gleed Dragonhunter", "kael", [-962, 1650]]], "say": ["Hail, Gleed Dragonhunter", "What tundra and lands of the wild?", "What young dragons and elder wurms?", "What bow?", "What waste?", "I will hunt the beasts"], "note": "You must be indifferent or better. If you are not, he eats the tail."},
+   {"do": "Kill Vluudeen for Vluudeen's Tail", "at": [["Vluudeen", "greatdivide", [-4796, -659]]], "get": ["Vluudeen's Tail"], "note": "A wurm in the caves. It always has the tail."},
+   {"do": "Give Vluudeen's Tail to Gleed Dragonhunter", "at": [["Gleed Dragonhunter", "kael", [-962, 1650]]], "give": ["Vluudeen's Tail"], "get": ["Bow of the Huntsman"]}
+  ] }
+ ]
+}

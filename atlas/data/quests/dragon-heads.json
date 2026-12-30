@@ -1,0 +1,23 @@
+{
+ "id": "dragon-heads",
+ "name": "Dragon Heads",
+ "also": ["Dlammaz Stormslayer", "Greater Dragon's Head", "Great Dragon's Head", "Frostbringer", "Cloak of the Maelstrom"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Dlammaz Stormslayer", "kael"],
+ "rewards": ["Frostbringer", "Cloak of the Maelstrom"],
+ "source": "https://wiki.project1999.com/Dragon_Heads",
+ "checked": "2026-12-30",
+ "about": "The champion of King Tormax gives away his axe or his cloak for the head of an elder dragon.",
+ "parts": [
+  { "title": "Heads of the elder dragons", "steps": [
+   {"do": "Talk to Dlammaz Stormslayer", "at": [["Dlammaz Stormslayer", "kael", [-1181, 1620]]], "say": ["Hail, Dlammaz Stormslayer", "What foes?", "Eradicate?", "Assault their homes?", "I seek more challenging tasks.", "What reward?", "What axe?", "What cloak?"], "note": "By the bridge to the throne room. You must be amiable with King Tormax."},
+   {"do": "Kill one of the elder dragons of the [Western Wastes] for its head", "at": [["", "westwastes"], ["Harla Dar", "westwastes", [2199, -3077]], ["Derasinal", "westwastes", [870, -489]]], "get": ["Greater Dragon's Head", "Great Dragon's Head"], "note": "A fight for a raid. Each dragon has one of the two heads."},
+   {"do": "Give the Greater Dragon's Head to Dlammaz Stormslayer", "at": [["Dlammaz Stormslayer", "kael", [-1181, 1620]]], "give": ["Greater Dragon's Head"], "get": ["Frostbringer"], "optional": "one"},
+   {"do": "Give the Great Dragon's Head to Dlammaz Stormslayer", "at": [["Dlammaz Stormslayer", "kael", [-1181, 1620]]], "give": ["Great Dragon's Head"], "get": ["Cloak of the Maelstrom"], "optional": "one"}
+  ] }
+ ],
+ "unsure": "The wiki does not say which dragon has which head."
+}

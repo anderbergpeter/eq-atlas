@@ -1,0 +1,102 @@
+{
+ "id": "coldain-rings",
+ "name": "Coldain Rings",
+ "also": ["Garadain Glacierbane", "Boridain Glacierbane", "Tain Hammerfrost", "Korrigain", "Corbin Blackwell", "Seneschal Aldikar", "Dain Frostreaver IV", "Narandi the Wretched", "Ring War", "Coldain Ring War", "Copper Coldain Insignia Ring", "Silver Coldain Insignia Ring", "Gold Coldain Insignia Ring", "Platinum Coldain Insignia Ring", "Obsidian Coldain Insignia Ring", "Mithril Coldain Insignia Ring", "Adamantium Coldain Insignia Ring", "Velium Coldain Insignia Ring", "Coldain Hero's Insignia Ring", "Ring of Dain Frostreaver IV"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "30+",
+ "era": "Velious",
+ "start": ["Garadain Glacierbane", "eastwastes"],
+ "rewards": ["Copper Coldain Insignia Ring", "Silver Coldain Insignia Ring", "Gold Coldain Insignia Ring", "Platinum Coldain Insignia Ring", "Obsidian Coldain Insignia Ring", "Mithril Coldain Insignia Ring", "Adamantium Coldain Insignia Ring", "Velium Coldain Insignia Ring", "Coldain Hero's Insignia Ring", "Ring of Dain Frostreaver IV", "Dirk of the Dain", "Narandi's Lance", "Crown of Narandi", "Eye of Narandi", "Earring of the Frozen Skull", "Faceguard of Bentos the Hero", "Choker of the Wretched", "Protection of the Dain"],
+ "source": "https://wiki.project1999.com/Coldain_Ring_Quests",
+ "checked": "2026-12-30",
+ "about": "It begins with a hunter who cannot sleep without his blanket and ends with a war at the gates of Thurgadin. Each deed makes the ring on your finger finer.",
+ "parts": [
+  { "title": "1. Copper", "steps": [
+   {"do": "Talk to Garadain Glacierbane", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "say": ["Hail, Garadain Glacierbane", "I am a friend.", "Why are you tired?", "What blanket?"], "note": "In the camp of the dwarves in the Eastern Wastes."},
+   {"do": "Kill a snow cougar for two High Quality Cougarskins", "at": [["a snow cougar", "eastwastes"]], "get": ["High Quality Cougarskin"], "note": "Rare, about one in twenty."},
+   {"do": "Kill a tundra kodiak for two High Quality Tundra Kodiak Pelts", "at": [["a tundra kodiak", "eastwastes"]], "get": ["High Quality Tundra Kodiak Pelt"], "note": "Very rare, about one in fifty."},
+   {"do": "Sew the four skins into a blanket and go to [Garadain Glacierbane]", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "give": ["High Quality Cougarskin", "High Quality Tundra Kodiak Pelt"], "get": ["Coldain Hunting Blanket"], "note": "Tailoring 41."},
+   {"do": "Give the Coldain Hunting Blanket to Garadain Glacierbane", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "give": ["Coldain Hunting Blanket"], "get": ["Copper Coldain Insignia Ring"]}
+  ] },
+  { "title": "2. Silver", "steps": [
+   {"do": "Ask Garadain Glacierbane about his nephew", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "say": ["What nephew?", "What beast?", "I will give assistance."], "get": ["Dull Bladed Axe"]},
+   {"do": "Give the Dull Bladed Axe to Boridain Glacierbane", "at": [["Boridain Glacierbane", "eastwastes", [-2459, 1547]]], "say": ["Hail, Boridain Glacierbane"], "give": ["Dull Bladed Axe"], "note": "He sets off at once and walks through the camps of the giants and the orcs. Keep him alive."},
+   {"do": "Kill a Rabid Tundra Kodiak for the Rabid Kodiak Skin", "at": [["Rabid Tundra Kodiak", "eastwastes", [-2459, 1547]]], "get": ["Rabid Kodiak Skin"], "note": "You must kill it, not he, or the body disappears."},
+   {"do": "Give the Rabid Kodiak Skin to Boridain Glacierbane", "at": [["Boridain Glacierbane", "eastwastes", [-2459, 1547]]], "give": ["Rabid Kodiak Skin"], "get": ["Broken Axe"], "note": "Be quick, he leaves within a minute. If you miss it, come back with a new axe in three hours and give him the skin when he starts to walk."},
+   {"do": "Give the axe and the ring to Garadain Glacierbane", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "give": ["Broken Axe", "Copper Coldain Insignia Ring"], "get": ["Silver Coldain Insignia Ring"]}
+  ] },
+  { "title": "3. Gold", "steps": [
+   {"do": "Ask Garadain Glacierbane about hunting", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "say": ["What hunting?", "How slow?", "What knife?"]},
+   {"do": "Pick up a Skinning Rock in the [Eastern Wastes]", "at": [["", "eastwastes", [-1757, -2515]]], "get": ["Skinning Rock"], "note": "They lie on the ground in about twenty places."},
+   {"do": "Kill A Wooly Rhino for the Wooly Rhino Horn", "at": [["A Wooly Rhino", "eastwastes", [600, -254]]], "get": ["Wooly Rhino Horn"]},
+   {"do": "Kill a walrus for a High Quality Walrus Hide", "at": [["a walrus", "eastwastes", [-8927, 4260]]], "get": ["High Quality Walrus Hide"], "note": "Rare."},
+   {"do": "Forge the three into a knife in [a forge]", "at": [["", "thurgadina"]], "give": ["Skinning Rock", "Wooly Rhino Horn", "High Quality Walrus Hide"], "get": ["Coldain Hunting Knife"], "note": "Smithing 41."},
+   {"do": "Give the knife and the ring to Garadain Glacierbane", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "give": ["Coldain Hunting Knife", "Silver Coldain Insignia Ring"], "get": ["Gold Coldain Insignia Ring"]}
+  ] },
+  { "title": "4. Platinum", "steps": [
+   {"do": "Ask Garadain Glacierbane for a hammer", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "say": ["What smithing hammer?", "Who is Tain?"], "get": ["Note to Tain"], "optional": true, "note": "The note does little. You can go straight to Tain."},
+   {"do": "Talk to Tain Hammerfrost", "at": [["Tain Hammerfrost", "eastwastes", [-4950, -2650]]], "say": ["Hail, Tain Hammerfrost", "I will help."], "note": "Lies wounded west of the bridge to the Iceclad Ocean. Four giants come over the hill to the east: meet them before they reach him."},
+   {"do": "Kill Ghrek Squatnot for the Frozen Elixir", "at": [["Ghrek Squatnot", "eastwastes", [-4950, -2650]]], "get": ["Frozen Elixir"]},
+   {"do": "Give the Frozen Elixir to Tain Hammerfrost", "at": [["Tain Hammerfrost", "eastwastes", [-4950, -2650]]], "give": ["Frozen Elixir"], "get": ["Coldain Smithing Hammer"], "note": "If he died and came back, say \"I will help.\" again first, or he keeps the elixir."},
+   {"do": "Give the hammer and the ring to Garadain Glacierbane", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "give": ["Coldain Smithing Hammer", "Gold Coldain Insignia Ring"], "get": ["Platinum Coldain Insignia Ring"]}
+  ] },
+  { "title": "5. Obsidian", "steps": [
+   {"do": "Ask Garadain Glacierbane about the plans", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "say": ["What plans?", "What orders?"]},
+   {"do": "Kill the Ry'Gorr Messenger for the invasion plans", "at": [["Ry'Gorr Messenger", "eastwastes"]], "get": ["Ry'Gorr Invasion Plans"], "note": "Runs from the north toward the fort of the orcs."},
+   {"do": "Give the plans to a coldain lookout", "at": [["a coldain lookout", "eastwastes", [-2619, -504]]], "give": ["Ry'Gorr Invasion Plans"], "note": "By the hut of Garadain. The orcs attack at once from the southwest."},
+   {"do": "Kill Scarbrow Ga`Hruk for the Head of Scarbrow", "at": [["Scarbrow Ga`Hruk", "eastwastes", [-2619, -504]]], "get": ["Head of Scarbrow"], "note": "Take him before the dwarves do, or the body disappears."},
+   {"do": "Give the head and the ring to Garadain Glacierbane", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "give": ["Head of Scarbrow", "Platinum Coldain Insignia Ring"], "get": ["Obsidian Coldain Insignia Ring"]}
+  ] },
+  { "title": "6. Mithril", "steps": [
+   {"do": "Ask Garadain Glacierbane for a favor", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "say": ["What favor?"]},
+   {"do": "Give the Obsidian Coldain Insignia Ring to Korrigain", "at": [["Korrigain", "eastwastes", [-7910, 3250]]], "say": ["Hail, Korrigain"], "give": ["Obsidian Coldain Insignia Ring"], "get": ["Obsidian Coldain Insignia Ring"], "note": "A ghost who is there from 9 in the evening to 6 in the morning. He gives the ring back, and his wolf Icefang runs off."},
+   {"do": "Follow Icefang and kill Poxbreath Yellowfang for his note", "at": [["Poxbreath Yellowfang", "eastwastes", [-3340, -4440]]], "get": ["Note from Kromrif"], "note": "Keep the wolf alive all the way to the hut of the orcs by the bridge to the Iceclad Ocean."},
+   {"do": "Kill Rodrick Tardok for his head and his dirk", "at": [["Rodrick Tardok", "eastwastes", [-3406, 1056]]], "get": ["Rodrick's Head", "Dirk of the Traitor"], "note": "In the small tower outside the northwest corner of the orc fort. Keep the dirk for the ninth ring."},
+   {"do": "Give the note, the head and the ring to Garadain Glacierbane", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "give": ["Note from Kromrif", "Rodrick's Head", "Obsidian Coldain Insignia Ring"], "get": ["Mithril Coldain Insignia Ring"]}
+  ] },
+  { "title": "7. Adamantium", "steps": [
+   {"do": "Ask Garadain Glacierbane about a mission", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "say": ["What mission?"]},
+   {"do": "Kill Warden Bruke for the Shackle Key", "at": [["Warden Bruke", "eastwastes", [290, -365]]], "get": ["Shackle Key"], "note": "Kill the lone prison guard in the easternmost hut until he comes. Magic does not touch him."},
+   {"do": "Give the key and the ring to Corbin Blackwell", "at": [["Corbin Blackwell", "eastwastes", [216, 86]]], "say": ["Hail, Corbin Blackwell"], "give": ["Shackle Key", "Mithril Coldain Insignia Ring"], "get": ["Mithril Coldain Insignia Ring"], "note": "In the prison camp. He gives the ring back and walks away. Eight giants and orcs lie in wait on the road: keep him alive until he has reached Dobbin."},
+   {"do": "Give the ring to Dobbin Crossaxe with the BLACK beard", "at": [["Dobbin Crossaxe", "eastwastes", [-575, -3189]]], "give": ["Mithril Coldain Insignia Ring"], "get": ["Note from Corbin"], "note": "The one with the red beard keeps your ring, and you must begin again from the first. Wait until the black beard comes."},
+   {"do": "Give the Note from Corbin to Garadain Glacierbane", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "give": ["Note from Corbin"], "get": ["Adamantium Coldain Insignia Ring"]}
+  ] },
+  { "title": "8. Velium", "steps": [
+   {"do": "Give the Adamantium Coldain Insignia Ring to Garadain Glacierbane", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "say": ["I am ready."], "give": ["Adamantium Coldain Insignia Ring"], "get": ["Marching Orders"], "note": "You have one try. If it fails, you must begin again from the first ring. Players roll for the right to do it: see the wiki. Bring two to six friends of level 55 or more."},
+   {"do": "Give the Marching Orders to Gloradin Coldheart", "at": [["Gloradin Coldheart", "eastwastes", [-2628, -441]]], "give": ["Marching Orders"], "note": "In the next hut. The war begins at once."},
+   {"do": "Kill Chief Ry`Gorr for his head", "at": [["Chief Ry`Gorr", "eastwastes", [-3835, 478]]], "get": ["Chief Ry`Gorr's Head"], "note": "He comes by the way into the orc fort just under two minutes after the orders. Hide in the fort before that."},
+   {"do": "Give the head to Garadain Glacierbane after he shouts CHARGE", "at": [["Garadain Glacierbane", "eastwastes", [-2714, -390]]], "give": ["Chief Ry`Gorr's Head"], "get": ["Velium Coldain Insignia Ring"], "note": "He stands with his men north of the fort by then. Too early and the head is lost. He shouts about four minutes after the chief has come."}
+  ] },
+  { "title": "9. The traitors", "steps": [
+   {"do": "Talk to Seneschal Aldikar", "at": [["Seneschal Aldikar", "thurgadinb", [780, 4]]], "say": ["Hail, Seneschal Aldikar", "I will accept this task"], "get": ["Traitor's Bane Box"], "note": "In Icewell Keep, when the court meets at 8 in the morning. He takes you to his room first."},
+   {"do": "Kill Rodrick Tardok for the Dirk of the Traitor", "at": [["Rodrick Tardok", "eastwastes", [-3406, 1056]]], "get": ["Dirk of the Traitor"], "note": "If you did not keep it from the sixth ring."},
+   {"do": "Kill Murdrick Tardok for Murdrick's head", "at": [["Murdrick Tardok", "greatdivide", [-5920, 3715]]], "get": ["Murdrick's head", "Murdrick's Plan"], "note": "In a cave in the southwest of the Great Divide, with clerics around him. If you attack before he has finished talking he may leave."},
+   {"do": "Brew Tainted Avalanche Ale and go to [Captain Berradin]", "at": [["Captain Berradin", "eastwastes", [-62, 2365]]], "give": ["Bottle", "Iceball", "Ice Wyvern Stinger", "Arctic Mussels", "Seahorse Scales", "Runed Sea Shell (Cloud)", "Mind Melt"], "get": ["Tainted Avalanche Ale"], "note": "Brewing 248. The recipe is in the plan. Any brewer can make it for you."},
+   {"do": "Give the ale to Captain Berradin, then kill him", "at": [["Captain Berradin", "eastwastes", [-62, 2365]]], "give": ["Tainted Avalanche Ale"], "get": ["Berradin's head", "Letter to Peffin"], "note": "In the Eastern Wastes. Wait until he falls down. His three bodyguards help him."},
+   {"do": "Give the Letter to Peffin to Peffin Ambersnow, then kill her", "at": [["Peffin Ambersnow", "eastwastes", [-1475, 3365]]], "give": ["Letter to Peffin"], "get": ["Peffin's head", "Letter to Doldigun"], "note": "She is invisible in the giant fort of the Eastern Wastes, and comes back by the fire outside at the bottom of the hill, with strong giants around her that stand still."},
+   {"do": "Say the words on the throne to call Doldigun Steinwielder", "at": [["Doldigun Steinwielder", "kael", [-839, 1125]]], "say": ["The Dain shall be slain for the peace we must obtain."], "note": "In the manor in Kael Drakkel."},
+   {"do": "Give the Letter to Doldigun to Doldigun Steinwielder, then kill him", "at": [["Doldigun Steinwielder", "kael", [-839, 1125]]], "give": ["Letter to Doldigun"], "get": ["Ring of the Coldain Council", "Doldigun's head"], "note": "He flees and giants come. When the giant Valorankt Zekkin is dead he comes back through the north door."},
+   {"do": "Give the council ring to Councilor Juliash Lockhear, then kill her", "at": [["Councilor Juliash Lockhear", "thurgadinb", [883, 13]]], "give": ["Ring of the Coldain Council"], "get": ["Juliah's Head"], "note": "In the throne room of Icewell Keep, far left in the front row as you look away from the king. You have ten minutes, or you must begin the ninth ring again."},
+   {"do": "Combine the dirk and the five heads in the box and go to [Dain Frostreaver IV]", "at": [["Dain Frostreaver IV", "thurgadinb", [690, 4]]], "give": ["Dirk of the Traitor", "Murdrick's head", "Berradin's head", "Peffin's head", "Doldigun's head", "Juliah's Head"], "get": ["Box of the Guilty"]},
+   {"do": "Give the box and the Velium Coldain Insignia Ring to Dain Frostreaver IV", "at": [["Dain Frostreaver IV", "thurgadinb", [690, 4]]], "give": ["Box of the Guilty", "Velium Coldain Insignia Ring"], "get": ["Coldain Hero's Insignia Ring", "Dirk of the Dain"]}
+  ] },
+  { "title": "10. The Ring War", "steps": [
+   {"do": "Give the Dirk of the Dain to Dain Frostreaver IV", "at": [["Dain Frostreaver IV", "thurgadinb", [690, 4]]], "say": ["You can count on my help."], "give": ["Dirk of the Dain"], "get": ["Dirk of the Dain", "Declaration of War"], "note": "He gives the dirk back. Wait for his question before you say it. Never give him the ninth ring."},
+   {"do": "Give the declaration and the ninth ring to Sentry Badain", "at": [["Sentry Badain", "greatdivide", [-1080, 140]]], "give": ["Declaration of War", "Coldain Hero's Insignia Ring"], "get": ["Coldain Hero's Insignia Ring"], "note": "In a guard tower in the Great Divide. He gives the ring back. Have your army ready first, and see the roll for the right to do it on the wiki. From here you have thirty minutes to the next two steps."},
+   {"do": "Follow Sentry Badain and give the ring to Seneschal Aldikar", "at": [["Seneschal Aldikar", "greatdivide", [-19, -74]]], "give": ["Coldain Hero's Insignia Ring"], "get": ["Coldain Hero's Insignia Ring", "Orders of engagement"], "note": "In a ring of dwarves near Thurgadin. Wait until he has finished talking. He gives the ring back."},
+   {"do": "Give the Orders of engagement to Zrelik the Scout", "at": [["Zrelik the Scout", "greatdivide", [-19, -74]]], "say": ["For the Dain, attack!"], "give": ["Orders of engagement"], "note": "The one beside the seneschal, not the one in Thurgadin. The war begins. The words call the dwarves to you."},
+   {"do": "Win the war and kill Narandi the Wretched for his head", "at": [["Narandi the Wretched", "greatdivide", [-19, -74]]], "get": ["Narandi's head", "Narandi's Lance"], "note": "Three rounds of seven waves of giants over about an hour and three quarters. None may reach Thurgadin. Keep the dwarves away from Narandi: if they kill him, all is lost."},
+   {"do": "Give the ninth ring and Narandi's head to Seneschal Aldikar", "at": [["Seneschal Aldikar", "greatdivide", [-19, -74]]], "give": ["Coldain Hero's Insignia Ring", "Narandi's head"], "get": ["Ring of Dain Frostreaver IV", "Shorn Head of Narandi"]}
+  ] },
+  { "title": "The thanks of the captains", "steps": [
+   {"do": "Give the Shorn Head of Narandi to Churn the Axeman", "at": [["Churn the Axeman", "greatdivide", [-19, -74]]], "give": ["Shorn Head of Narandi"], "get": ["Crown of Narandi"], "optional": true, "note": "Every captain who lived takes something off the head and gives the head back. Do not give it to Zrelik the Scout, who keeps it."},
+   {"do": "Give the Shorn Head of Narandi to Kargin the Archer", "at": [["Kargin the Archer", "greatdivide", [-19, -74]]], "give": ["Shorn Head of Narandi"], "get": ["Eye of Narandi"], "optional": true, "note": "The head comes back."},
+   {"do": "Give the Shorn Head of Narandi to Corbin Blackwell", "at": [["Corbin Blackwell", "greatdivide", [-19, -74]]], "give": ["Shorn Head of Narandi"], "get": ["Earring of the Frozen Skull"], "optional": true, "note": "The head comes back."},
+   {"do": "Give the Shorn Head of Narandi to Dobbin Crossaxe", "at": [["Dobbin Crossaxe", "greatdivide", [-19, -74]]], "give": ["Shorn Head of Narandi"], "get": ["Faceguard of Bentos the Hero"], "optional": true, "note": "The head comes back."},
+   {"do": "Give the Shorn Head of Narandi to Garadain Glacierbane", "at": [["Garadain Glacierbane", "greatdivide", [-19, -74]]], "give": ["Shorn Head of Narandi"], "get": ["Choker of the Wretched"], "optional": true, "note": "The head comes back."},
+   {"do": "Give the Ring of Dain Frostreaver IV to Dain Frostreaver IV", "at": [["Dain Frostreaver IV", "thurgadinb", [690, 4]]], "give": ["Ring of Dain Frostreaver IV"], "get": ["Protection of the Dain"], "optional": true, "note": "Only if you are an ally of the Coldain. You choose between the ring and this."}
+  ] }
+ ],
+ "unsure": "The wiki gives no exact places for the circle of dwarves before the war. Our mark is by the way to Thurgadin."
+}

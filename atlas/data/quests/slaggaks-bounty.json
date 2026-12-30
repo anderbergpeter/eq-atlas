@@ -1,0 +1,23 @@
+{
+ "id": "slaggaks-bounty",
+ "name": "Slaggak's Bounty",
+ "also": ["Slaggak the Trainer", "Shard Wurm Fang", "Ice Wyvern Stinger"],
+ "kind": "quest",
+ "classes": ["Warrior", "Cleric", "Paladin", "Shadow Knight", "Bard"],
+ "level": "40+",
+ "era": "Velious",
+ "start": ["Slaggak the Trainer", "kael"],
+ "rewards": ["Cerulean Greaves", "Cerulean Vambraces"],
+ "source": "https://wiki.project1999.com/Slaggak's_Bounty",
+ "checked": "2026-12-30",
+ "about": "The trainer of the frost giants pays with blue armor for the teeth and stingers of the small dragons.",
+ "parts": [
+  { "title": "Teeth and stingers", "steps": [
+   {"do": "Talk to Slaggak the Trainer", "at": [["Slaggak the Trainer", "kael", [242, 1344]]], "say": ["Hail, Slaggak the Trainer", "I will serve King Tormax", "What of the shard wurms and wyverns?", "What bounty?"], "note": "You must be better than apprehensive with the frost giants."},
+   {"do": "Kill a crystaline shardwurm for four Shard Wurm Fangs", "at": [["a crystaline shardwurm", "greatdivide", [-4265, -1264]]], "get": ["Shard Wurm Fang"], "optional": "one"},
+   {"do": "Give four Shard Wurm Fangs to Slaggak the Trainer", "at": [["Slaggak the Trainer", "kael", [242, 1344]]], "give": ["Shard Wurm Fang"], "get": ["Cerulean Greaves"], "optional": "one"},
+   {"do": "Kill a wyvern in [Cobalt Scar|1] for four Ice Wyvern Stingers", "at": [["a wyvern", "cobaltscar"], ["", "cobaltscar"]], "get": ["Ice Wyvern Stinger"], "optional": "one"},
+   {"do": "Give four Ice Wyvern Stingers to Slaggak the Trainer", "at": [["Slaggak the Trainer", "kael", [242, 1344]]], "give": ["Ice Wyvern Stinger"], "get": ["Cerulean Vambraces"], "optional": "one"}
+  ] }
+ ]
+}

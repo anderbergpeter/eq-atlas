@@ -1,0 +1,21 @@
+{
+ "id": "vambraces-of-avoidance",
+ "name": "Vambraces of Avoidance",
+ "also": ["Vorken Iceshard", "Ekelng Thunderstone"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Vorken Iceshard", "kael"],
+ "rewards": ["Vambraces of Avoidance"],
+ "source": "https://wiki.project1999.com/Vambraces_of_Avoidance_Quest",
+ "checked": "2026-12-30",
+ "about": "The lord of Iceshard Manor once killed a man, and now the son wants revenge.",
+ "parts": [
+  { "title": "The son of an old foe", "steps": [
+   {"do": "Talk to Vorken Iceshard", "at": [["Vorken Iceshard", "kael", [-810, 1138]]], "say": ["Hail, Vorken Iceshard", "What allegiances?", "What motives?", "I seek power and wealth", "What story?", "Who is Beleveios Thunderstone?", "Murder?", "What family?"], "note": "In Iceshard Manor."},
+   {"do": "Kill Ekelng Thunderstone for his head", "at": [["Ekelng Thunderstone", "eastwastes", [-132, 5082]]], "get": ["Head of Ekelng Thunderstone"]},
+   {"do": "Give the Head of Ekelng Thunderstone to Vorken Iceshard", "at": [["Vorken Iceshard", "kael", [-810, 1138]]], "give": ["Head of Ekelng Thunderstone"], "get": ["Vambraces of Avoidance"]}
+  ] }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "wenglawks-the-traitor",
+ "name": "Wenglawks The Traitor",
+ "also": ["Fjokar Frozenshard", "Shardwing Courier", "Sealed Letter", "Frozen Shard"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "45+",
+ "era": "Velious",
+ "start": ["Fjokar Frozenshard", "kael"],
+ "rewards": ["Frozen Shard"],
+ "source": "https://wiki.project1999.com/Wenglawks_The_Traitor",
+ "checked": "2026-12-30",
+ "about": "A sneaking giant of the court wants the letter that proves Wenglawks a traitor.",
+ "parts": [
+  { "title": "The letter of the courier", "steps": [
+   {"do": "Talk to Fjokar Frozenshard", "at": [["Fjokar Frozenshard", "kael", [-1741, 1460]]], "say": ["Hail, Fjokar Frozenshard", "Tell me about Wenglawks", "Who are the Iceshard brothers?", "What about the Kromrif?", "What about courier?"], "note": "In the halls behind the throne."},
+   {"do": "Kill the Shardwing Courier for the Sealed Letter", "at": [["Shardwing Courier", "westwastes", [410, -4565]]], "get": ["Sealed Letter"]},
+   {"do": "Give the Sealed Letter to Fjokar Frozenshard", "at": [["Fjokar Frozenshard", "kael", [-1741, 1460]]], "give": ["Sealed Letter"], "get": ["Frozen Shard"], "note": "A good deal of experience too. It can be done while sneaking."}
+  ] }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "vkjors-major-task",
+ "name": "Vkjor's Major Task",
+ "also": ["Vkjor", "Draazak", "Veredenia", "Jerigozia", "Silver Steel Gauntlets"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Vkjor", "kael"],
+ "rewards": ["Silver Steel Gauntlets"],
+ "source": "https://wiki.project1999.com/Vkjor's_Major_Task",
+ "checked": "2026-12-30",
+ "about": "The master of the arena lost his son to three dragons.",
+ "parts": [
+  { "title": "Three claws", "steps": [
+   {"do": "Talk to Vkjor", "at": [["Vkjor", "kael", [935, 1430]]], "say": ["Hail, Vkjor", "Something else.", "What do you need taken care of?", "I fight like a dragon.", "What losses?"], "note": "In the arena."},
+   {"do": "Kill Draazak for his claw", "at": [["Draazak", "westwastes", [868, 64]]], "get": ["Bloody Claw of Draazak"]},
+   {"do": "Kill Veredenia for her claw", "at": [["Veredenia", "westwastes"]], "get": ["Bloody Claw of Veredenia"]},
+   {"do": "Kill Jerigozia for the last claw", "at": [["Jerigozia", "westwastes"]], "get": ["Bloody Claw of Jerigozia"], "note": "This dragon is not on Project 1999."},
+   {"do": "Give the three claws to Vkjor", "at": [["Vkjor", "kael", [935, 1430]]], "give": ["Bloody Claw of Draazak", "Bloody Claw of Veredenia", "Bloody Claw of Jerigozia"], "get": ["Silver Steel Gauntlets"]}
+  ] }
+ ],
+ "unsure": "It cannot be finished on Project 1999, since the dragon Jerigozia does not exist there. The wiki has marked the page to be removed."
+}

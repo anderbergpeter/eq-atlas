@@ -1,0 +1,30 @@
+{
+ "id": "druid-armor-skyshrine",
+ "name": "Druid Armor of Skyshrine",
+ "also": ["Qynydd Fe`Dhar", "Skyshrine Armor", "Druid Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Druid"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Qynydd Fe`Dhar", "skyshrine"],
+ "rewards": ["Woven Grass Headband", "Woven Grass Chestguard", "Woven Grass Vambraces", "Woven Grass Bracelet", "Woven Grass Gauntlets", "Woven Grass Greaves", "Woven Grass Boots"],
+ "source": "https://wiki.project1999.com/Druid_Skyshrine_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The dragons of Skyshrine make a set of armor for each class. Bring old armor from the Temple of Veeshan and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Qynydd Fe`Dhar", "at": [["Qynydd Fe`Dhar", "skyshrine", [1590, 1370]]], "say": ["Hail, Qynydd Fe`Dhar", "I am a druid"], "note": "Near the top of the tower, past the second globe. You must be an ally of the Claws of Veeshan."},
+   {"do": "Collect the old armor in the east wing of the [Temple of Veeshan]", "at": [["", "templeveeshan"], ["an elder shard wyvern", "templeveeshan", [-880, -1520]], ["an ancient tigerclaw racnar", "templeveeshan", [-1240, -1451]]], "get": ["Unadorned Leather Cap", "Unadorned Leather Tunic", "Unadorned Leather Sleeves", "Unadorned Leather Bracelet", "Unadorned Leather Gloves", "Unadorned Leather Leggings", "Unadorned Leather Boots"], "note": "The old armor drops from the wurms, wyverns and racnars of the east wing. A place for a raid."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Onyx Sapphire", "Black Marble", "Jaundice Gem", "Crushed Opal", "Crushed Lava Ruby", "Chipped Onyx Sapphire", "Crushed Flame Emerald"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Unadorned Leather Cap and three Crushed Onyx Sapphire to Qynydd Fe`Dhar", "at": [["Qynydd Fe`Dhar", "skyshrine", [1590, 1370]]], "give": ["Unadorned Leather Cap", "Crushed Onyx Sapphire"], "get": ["Woven Grass Headband"], "note": "One old piece and three gems of the same kind.", "say": ["What cap?"]},
+   {"do": "The chest piece: give the Unadorned Leather Tunic and three Black Marble to Qynydd Fe`Dhar", "at": [["Qynydd Fe`Dhar", "skyshrine", [1590, 1370]]], "give": ["Unadorned Leather Tunic", "Black Marble"], "get": ["Woven Grass Chestguard"], "note": "One old piece and three gems of the same kind.", "say": ["What tunic?"]},
+   {"do": "The arms: give the Unadorned Leather Sleeves and three Jaundice Gem to Qynydd Fe`Dhar", "at": [["Qynydd Fe`Dhar", "skyshrine", [1590, 1370]]], "give": ["Unadorned Leather Sleeves", "Jaundice Gem"], "get": ["Woven Grass Vambraces"], "note": "One old piece and three gems of the same kind.", "say": ["What sleeves?"]},
+   {"do": "The wrist: give the Unadorned Leather Bracelet and three Crushed Opal to Qynydd Fe`Dhar", "at": [["Qynydd Fe`Dhar", "skyshrine", [1590, 1370]]], "give": ["Unadorned Leather Bracelet", "Crushed Opal"], "get": ["Woven Grass Bracelet"], "note": "One old piece and three gems of the same kind.", "say": ["What bracers?"]},
+   {"do": "The gloves: give the Unadorned Leather Gloves and three Crushed Lava Ruby to Qynydd Fe`Dhar", "at": [["Qynydd Fe`Dhar", "skyshrine", [1590, 1370]]], "give": ["Unadorned Leather Gloves", "Crushed Lava Ruby"], "get": ["Woven Grass Gauntlets"], "note": "One old piece and three gems of the same kind.", "say": ["What gloves?"]},
+   {"do": "The legs: give the Unadorned Leather Leggings and three Chipped Onyx Sapphire to Qynydd Fe`Dhar", "at": [["Qynydd Fe`Dhar", "skyshrine", [1590, 1370]]], "give": ["Unadorned Leather Leggings", "Chipped Onyx Sapphire"], "get": ["Woven Grass Greaves"], "note": "One old piece and three gems of the same kind.", "say": ["What leggings?"]},
+   {"do": "The boots: give the Unadorned Leather Boots and three Crushed Flame Emerald to Qynydd Fe`Dhar", "at": [["Qynydd Fe`Dhar", "skyshrine", [1590, 1370]]], "give": ["Unadorned Leather Boots", "Crushed Flame Emerald"], "get": ["Woven Grass Boots"], "note": "One old piece and three gems of the same kind.", "say": ["What boots?"]}
+  ] }
+ ]
+}

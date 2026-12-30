@@ -1,0 +1,22 @@
+{
+ "id": "mischief-faction",
+ "name": "Plane of Mischief Faction",
+ "also": ["Stomples", "Debbis the Fish", "Vinny V. D`vicci", "A Rabbit Foot", "Lucky Skunk Foot"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Debbis the Fish", "mischiefplane"],
+ "rewards": ["Standing with the denizens of Mischief"],
+ "source": "https://wiki.project1999.com/Plane_of_Mischief_Faction_Quest",
+ "checked": "2026-12-30",
+ "about": "Taking the foot of the rabbit Stomples is one of the few things that this plane does not laugh at. It can be made good again.",
+ "parts": [
+  { "title": "Lucky feet", "steps": [
+   {"do": "Kill Stomples for A Rabbit Foot", "at": [["Stomples", "mischiefplane"]], "get": ["A Rabbit Foot"], "note": "This is what makes them angry. Only do it if you want the card that Stomples may have."},
+   {"do": "Give A Rabbit Foot to Debbis the Fish", "at": [["Debbis the Fish", "mischiefplane"]], "say": ["Hail, Debbis the Fish"], "give": ["A Rabbit Foot"], "get": ["Lucky Skunk Foot"]},
+   {"do": "Give the Lucky Skunk Foot to Vinny V. D`vicci", "at": [["Vinny V. D`vicci", "mischiefplane"]], "say": ["Hail, Vinny V. D`vicci"], "give": ["Lucky Skunk Foot"], "get": ["Standing with the denizens of Mischief"], "note": "Fishes on the wall outside the castle. Afterwards you stand where you stood before."}
+  ] }
+ ],
+ "unsure": "The place the wiki gives for Debbis the Fish lies outside our map of the plane, so the card only says which zone."
+}

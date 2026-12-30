@@ -1,0 +1,22 @@
+{
+ "id": "request-of-the-strong",
+ "name": "Request of the Strong",
+ "also": ["Silver Mask of the Slayer", "Halls of Testing", "HoT quest"],
+ "kind": "quest",
+ "classes": ["Bard", "Monk", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Warrior"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Lendiniara the Keeper", "templeveeshan"],
+ "rewards": ["Silver Mask of the Slayer"],
+ "source": "https://wiki.project1999.com/Request_of_the_Strong",
+ "checked": "2026-12-30",
+ "about": "The keeper of relics has a mask for those who fight. It costs four tears from the cursed one.",
+ "parts": [
+  { "title": "In the Halls of Testing", "steps": [
+   {"do": "Talk to Lendiniara the Keeper", "at": [["Lendiniara the Keeper", "templeveeshan", [-1070, 1135]]], "say": ["Hail, Lendiniara the Keeper", "What rewards?", "What tasks?", "What request of the strong?"], "note": "In the Temple of Veeshan. She must not hate you, so work for the dragons first."},
+   {"do": "Kill Dozekar the Cursed for the Poison Tear, the Silver Tear, the Flame Kissed Tear and the Serrated Tear", "at": [["Dozekar the Cursed", "templeveeshan", [-1080, -1281]]], "get": ["Poison Tear", "Silver Tear", "Flame Kissed Tear", "Serrated Tear"], "note": "In the Halls of Testing. A fight for a raid. He has ten kinds of tears and only some at a time, so it may take more than one visit."},
+   {"do": "Give all four to Lendiniara the Keeper", "at": [["Lendiniara the Keeper", "templeveeshan", [-1070, 1135]]], "give": ["Poison Tear", "Silver Tear", "Flame Kissed Tear", "Serrated Tear"], "get": ["Silver Mask of the Slayer"]}
+  ] }
+ ],
+ "unsure": "The wiki does not say how well the dragon must like you."
+}

@@ -1,0 +1,23 @@
+{
+ "id": "request-of-the-arcane",
+ "name": "Request of the Arcane",
+ "also": ["Mask of the Silver Eyes", "Halls of Testing", "HoT quest"],
+ "kind": "quest",
+ "classes": ["Cleric", "Druid", "Shaman", "Enchanter", "Magician", "Necromancer", "Wizard"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Lendiniara the Keeper", "templeveeshan"],
+ "rewards": ["Mask of the Silver Eyes"],
+ "source": "https://wiki.project1999.com/Request_of_the_Arcane",
+ "checked": "2026-12-30",
+ "about": "The keeper of relics has a mask for those who cast. It costs three tears and an orb.",
+ "parts": [
+  { "title": "In the Halls of Testing", "steps": [
+   {"do": "Talk to Lendiniara the Keeper", "at": [["Lendiniara the Keeper", "templeveeshan", [-1070, 1135]]], "say": ["Hail, Lendiniara the Keeper", "What rewards?", "What tasks?", "What request of the arcane?"], "note": "In the Temple of Veeshan. She must not hate you, so work for the dragons first."},
+   {"do": "Kill Dozekar the Cursed for the Black Tear, the White Tear and the Runed Tear", "at": [["Dozekar the Cursed", "templeveeshan", [-1080, -1281]]], "get": ["Black Tear", "White Tear", "Runed Tear"], "note": "In the Halls of Testing. A fight for a raid. He has ten kinds of tears and only some at a time, so it may take more than one visit."},
+   {"do": "Kill Casalen, [Tavekalem|1] or another of the eight for the Glowing Drake Orb", "at": [["Casalen", "templeveeshan", [-1322, -1439]], ["Tavekalem", "templeveeshan", [-1039, -1420]]], "get": ["Glowing Drake Orb"], "note": "All eight named dragons of the Halls of Testing can have it."},
+   {"do": "Give all four to Lendiniara the Keeper", "at": [["Lendiniara the Keeper", "templeveeshan", [-1070, 1135]]], "give": ["Black Tear", "White Tear", "Runed Tear", "Glowing Drake Orb"], "get": ["Mask of the Silver Eyes"]}
+  ] }
+ ],
+ "unsure": "The wiki does not say how well the dragon must like you."
+}

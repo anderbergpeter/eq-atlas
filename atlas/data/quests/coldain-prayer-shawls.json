@@ -1,0 +1,108 @@
+{
+ "id": "coldain-prayer-shawls",
+ "name": "Coldain Prayer Shawls",
+ "also": ["Loremaster Borannin", "Betti Frostweaver", "Rexx Frostweaver", "Mordin Frostcleaver", "Tanik Greskil", "Runed Coldain Prayer Shawl", "Coldain shawl"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "35+",
+ "era": "Velious",
+ "start": ["Loremaster Borannin", "thurgadina"],
+ "rewards": ["Burlap Coldain Prayer Shawl", "Cloth Coldain Prayer Shawl", "Woven Coldain Prayer Shawl", "Fur-Lined Coldain Prayer Shawl", "Silk Coldain Prayer Shawl", "Embroidered Coldain Prayer Shawl", "Runed Coldain Prayer Shawl"],
+ "source": "https://wiki.project1999.com/Coldain_Prayer_Shawl_Quests",
+ "checked": "2026-12-30",
+ "about": "The dwarves of Thurgadin give their helpers a plain shawl that can grow in seven steps. Almost everything along the way is craft work.",
+ "parts": [
+  { "title": "1. Burlap", "steps": [
+   {"do": "Talk to Loremaster Borannin", "at": [["Loremaster Borannin", "thurgadina", [-305, 815]]], "say": ["Hail, Loremaster Borannin", "I seek to perform duties for the crown."], "note": "In the chapel of Thurgadin."},
+   {"do": "Kill the frost giants of the [Great Divide] for four Frost Giant Toes", "at": [["", "greatdivide"]], "get": ["Frost Giant Toes"], "note": "The toes of the Kromrif."},
+   {"do": "Give the four toes to Loremaster Borannin", "at": [["Loremaster Borannin", "thurgadina", [-305, 815]]], "give": ["Frost Giant Toes"], "get": ["Burlap Coldain Prayer Shawl"]}
+  ] },
+  { "title": "2. Cloth", "steps": [
+   {"do": "Ask Loremaster Borannin for more", "at": [["Loremaster Borannin", "thurgadina", [-305, 815]]], "say": ["What task?"], "get": ["Preservationists Box"]},
+   {"do": "Kill the frost giants of the [Great Divide] for ten Kromrif Heads", "at": [["", "greatdivide"]], "get": ["Kromrif Head"]},
+   {"do": "Combine the ten heads in the box and go to [Loremaster Borannin]", "at": [["Loremaster Borannin", "thurgadina", [-305, 815]]], "give": ["Kromrif Head"], "get": ["Preserved Kromrif Heads"], "note": "Hand them in before you leave the game, or they are gone."},
+   {"do": "Give the heads and the shawl to Loremaster Borannin", "at": [["Loremaster Borannin", "thurgadina", [-305, 815]]], "give": ["Preserved Kromrif Heads", "Burlap Coldain Prayer Shawl"], "get": ["Cloth Coldain Prayer Shawl"]}
+  ] },
+  { "title": "3. Woven", "steps": [
+   {"do": "Ask Loremaster Borannin for a chore", "at": [["Loremaster Borannin", "thurgadina", [-305, 815]]], "say": ["What chore?"], "get": ["Borannin's Seal"]},
+   {"do": "Give Borannin's Seal to Mordin Frostcleaver", "at": [["Mordin Frostcleaver", "thurgadina", [-219, -215]]], "say": ["Hail, Mordin Frostcleaver"], "give": ["Borannin's Seal"], "get": ["Leif's Napkin"], "note": "In the butcher shop. Keep other food above the dishes in your bags, or you may eat them."},
+   {"do": "Kill a tundra kodiak for Tundra Kodiak Meat", "at": [["a tundra kodiak", "eastwastes"]], "get": ["Tundra Kodiak Meat"]},
+   {"do": "Kill a snow bunny for two Snow Bunny Meat", "at": [["a snow bunny", "eastwastes"]], "get": ["Snow Bunny Meat"]},
+   {"do": "Kill an ulthork hunter for two Ulthork Meat", "at": [["an ulthork hunter", "eastwastes"]], "get": ["Ulthork Meat", "Ulthork Tusks"], "note": "Save one pair of tusks for the seventh shawl."},
+   {"do": "Kill a snow griffin for four Snow Griffin Eggs", "at": [["a snow griffin", "eastwastes", [-5810, 1420]]], "get": ["Snow Griffin Egg"]},
+   {"do": "Bake the kodiak meat with a Jug of Sauces, add a loaf of bread, and go to [Mordin Frostcleaver]", "at": [["Mordin Frostcleaver", "thurgadina", [-219, -215]]], "give": ["Tundra Kodiak Meat", "Jug of Sauces", "Loaf of Bread"], "get": ["Saucy Bearmeat", "Tundrabear Sandwich"], "note": "Baking 26 and 51. The bread goes with the meat in a Mixing Bowl."},
+   {"do": "Give the sandwich and the napkin to Guard Leif", "at": [["Guard Leif", "thurgadina", [-280, 500]]], "give": ["Tundrabear Sandwich", "Leif's Napkin"], "get": ["Used Napkin"]},
+   {"do": "Give the Used Napkin to Mordin Frostcleaver", "at": [["Mordin Frostcleaver", "thurgadina", [-219, -215]]], "say": ["What is snow bunny stew?"], "give": ["Used Napkin"], "get": ["Trita's Napkin"]},
+   {"do": "Mix the bunny meat and a Jug of Sauces, cook it, and go to [Mordin Frostcleaver]", "at": [["Mordin Frostcleaver", "thurgadina", [-219, -215]]], "give": ["Snow Bunny Meat", "Jug of Sauces", "Pot", "Spices", "Water Flask"], "get": ["Saucy Bunnymeat", "Snow Bunny Stew"], "note": "Baking 63 and 68. The mix goes in the oven with a Pot, Spices and two Water Flasks."},
+   {"do": "Give the stew and the napkin to Trita Coldheart", "at": [["Trita Coldheart", "thurgadina", [-112, 320]]], "give": ["Snow Bunny Stew", "Trita's Napkin"], "get": ["Dirty Pot"]},
+   {"do": "Give the Dirty Pot to Mordin Frostcleaver", "at": [["Mordin Frostcleaver", "thurgadina", [-219, -215]]], "say": ["What is Ulthork meat pie?"], "give": ["Dirty Pot"], "get": ["Brita's Napkin"]},
+   {"do": "Mix the ulthork meat, Spices and Vinegar, bake the pie, and go to [Mordin Frostcleaver]", "at": [["Mordin Frostcleaver", "thurgadina", [-219, -215]]], "give": ["Ulthork Meat", "Spices", "Vinegar", "Clump of Dough", "Pie Tin"], "get": ["Spicy Ulthork Meat", "Ulthork Meat Pie"], "note": "Baking 82 and 95. The mix goes in the oven with a Clump of Dough and a Pie Tin."},
+   {"do": "Give the pie and the napkin to Lorekeeper Brita", "at": [["Lorekeeper Brita", "thurgadina", [-181, 812]]], "give": ["Ulthork Meat Pie", "Brita's Napkin"], "get": ["Used Pie Tin"], "note": "At the back of the library."},
+   {"do": "Give the Used Pie Tin to Mordin Frostcleaver", "at": [["Mordin Frostcleaver", "thurgadina", [-219, -215]]], "say": ["What is snow griffin souffle?"], "give": ["Used Pie Tin"], "get": ["Thoridain's Napkin"]},
+   {"do": "Bake the four eggs with Spices and go to [Mordin Frostcleaver]", "at": [["Mordin Frostcleaver", "thurgadina", [-219, -215]]], "give": ["Snow Griffin Egg", "Spices"], "get": ["Snow Griffin Souffle"], "note": "Baking 122."},
+   {"do": "Give the souffle and the napkin to Grand Historian Thoridain", "at": [["Grand Historian Thoridain", "thurgadina", [-316, 806]]], "give": ["Snow Griffin Souffle", "Thoridain's Napkin"], "get": ["Seal of Thoridain"]},
+   {"do": "Give the seal and the shawl to Loremaster Borannin", "at": [["Loremaster Borannin", "thurgadina", [-305, 815]]], "give": ["Seal of Thoridain", "Cloth Coldain Prayer Shawl"], "get": ["Woven Coldain Prayer Shawl", "Seal of Thoridain"]}
+  ] },
+  { "title": "4. Fur-lined", "steps": [
+   {"do": "Ask Loremaster Borannin about the lost team", "at": [["Loremaster Borannin", "thurgadina", [-305, 815]]], "say": ["What is brewing?", "I will accept this mission"]},
+   {"do": "Talk to Frundle Frenkler", "at": [["Frundle Frenkler", "thurgadina", [-389, 505]]], "say": ["Hail, Frundle Frenkler", "What velium vapors?", "What velium vial?"], "get": ["Velium Purifier"], "note": "Past the bank, on the left side."},
+   {"do": "Kill A Ry`Gorr miner for the velium", "at": [["A Ry`Gorr miner", "crystal"]], "get": ["Small Brick of Velium", "Small Piece of Velium"], "note": "One brick and two pieces. Take twice as many, since the seventh shawl needs them too. The spiders of Velketor have them as well."},
+   {"do": "Kill the spiders of the [Crystal Caverns] for three Crystalline Silk", "at": [["", "crystal"]], "get": ["Crystalline Silk"]},
+   {"do": "Make a Velium Vial at [a pottery wheel] and a kiln", "at": [["", "thurgadina"]], "give": ["Small Brick of Velium", "Crystalline Silk", "Glass Shard", "High Quality Firing Sheet"], "get": ["Unfired Velium Vial", "Velium Vial"], "note": "Pottery 122. A brick, three silks and two shards in the wheel, then the firing sheet in the kiln."},
+   {"do": "Combine the vial and two pieces of velium in the purifier and go to [Tanik Greskil]", "at": [["Tanik Greskil", "eastwastes", [-6000, 4350]]], "give": ["Velium Vial", "Small Piece of Velium"], "get": ["Vial of Velium Vapors"], "note": "This cannot fail. The vial can also take you home to Thurgadin once."},
+   {"do": "Give the Vial of Velium Vapors to Tanik Greskil", "at": [["Tanik Greskil", "eastwastes", [-6000, 4350]]], "say": ["Hail, Tanik Greskil", "I will help"], "give": ["Vial of Velium Vapors"], "get": ["Tanik's Note"], "note": "Hidden in the snow north of the way to Kael, over a wide area. He shows himself when you walk close, but not if you float. A death squad of giants may come instead: run from it."},
+   {"do": "Give the note and the shawl to Loremaster Borannin", "at": [["Loremaster Borannin", "thurgadina", [-305, 815]]], "give": ["Tanik's Note", "Woven Coldain Prayer Shawl"], "get": ["Fur-Lined Coldain Prayer Shawl"]}
+  ] },
+  { "title": "5. Silk", "steps": [
+   {"do": "Talk to Loremaster Borannin again", "at": [["Loremaster Borannin", "thurgadina", [-305, 815]]], "say": ["How can I further advance my reputation with the Coldain?"]},
+   {"do": "Talk to Rexx Frostweaver", "at": [["Rexx Frostweaver", "thurgadina", [-271, 133]]], "say": ["Hail, Rexx Frostweaver", "I am here for the next prayer shawl."], "get": ["Glowing Bile Soaker"], "note": "In the exchange, near the bank."},
+   {"do": "Kill the spiders of [Velketor's Labyrinth] for 75 Crystalline Silk Threads", "at": [["", "velketor"]], "get": ["Crystalline Silk Thread"]},
+   {"do": "Kill a crystaline shardwurm for five Glowing Worm Bile", "at": [["a crystaline shardwurm", "greatdivide", [-4265, -1264]]], "get": ["Glowing Worm Bile"]},
+   {"do": "Sew five threads at a time into fifteen fibers and go to [Rexx Frostweaver]", "at": [["Rexx Frostweaver", "thurgadina", [-271, 133]]], "give": ["Crystalline Silk Thread"], "get": ["Crystalline Silk Fiber"], "note": "Tailoring 51."},
+   {"do": "Combine three fibers and one bile in the soaker, five times, by [Rexx Frostweaver]", "at": [["Rexx Frostweaver", "thurgadina", [-271, 133]]], "give": ["Crystalline Silk Fiber", "Glowing Worm Bile"], "get": ["Glowing Crystalline Silk Piece"], "note": "This cannot fail."},
+   {"do": "Sew the five pieces and the shawl together by [Rexx Frostweaver]", "at": [["Rexx Frostweaver", "thurgadina", [-271, 133]]], "give": ["Glowing Crystalline Silk Piece", "Fur-Lined Coldain Prayer Shawl"], "get": ["Silk Coldain Prayer Shawl"], "note": "Tailoring 115. You keep the shawl if it fails."},
+   {"do": "Show the Silk Coldain Prayer Shawl to Rexx Frostweaver", "at": [["Rexx Frostweaver", "thurgadina", [-271, 133]]], "say": ["Am I worthy?"], "give": ["Silk Coldain Prayer Shawl"], "get": ["Silk Coldain Prayer Shawl"], "note": "He gives it back."}
+  ] },
+  { "title": "6. Embroidered", "steps": [
+   {"do": "Talk to Betti Frostweaver", "at": [["Betti Frostweaver", "thurgadina", [-263, 133]]], "say": ["Hail, Betti Frostweaver", "I am here regarding the embroidered shawl.", "What sacred Coldain thread?"], "get": ["Embroidered Shawl Pattern"]},
+   {"do": "Kill a drakkel dire wolf for two Drakkel Wolf Whiskers", "at": [["a drakkel dire wolf", "greatdivide"]], "get": ["Drakkel Wolf Whisker"], "note": "Rare. Take four if you can."},
+   {"do": "Kill A Manticore for two Manticore Manes", "at": [["A Manticore", "eastwastes", [-8332, -1651]]], "get": ["Manticore Mane"]},
+   {"do": "Kill the sirens of [Cobalt Scar] for two Siren Hairs", "at": [["", "cobaltscar", [-836, 1301]], ["", "sirens"]], "get": ["Siren Hair"], "note": "Rare. Lock of Siren Hair is something else. The Siren's Grotto has them too."},
+   {"do": "Kill the frost giants of the [Great Divide] for a Woven Frost Giant Beard", "at": [["", "greatdivide"]], "get": ["Woven Frost Giant Beard"], "note": "It can be traded, so look at the merchants of Thurgadin too."},
+   {"do": "Sew all of it into a spool of thread and go to [Betti Frostweaver]", "at": [["Betti Frostweaver", "thurgadina", [-263, 133]]], "give": ["Drakkel Wolf Whisker", "Manticore Mane", "Siren Hair", "Woven Frost Giant Beard"], "get": ["Spool of Sacred Coldain Thread"], "note": "Tailoring 162."},
+   {"do": "Sew the thread, the pattern and the shawl together by [Betti Frostweaver]", "at": [["Betti Frostweaver", "thurgadina", [-263, 133]]], "give": ["Spool of Sacred Coldain Thread", "Embroidered Shawl Pattern", "Silk Coldain Prayer Shawl"], "get": ["Embroidered Coldain Prayer Shawl"], "note": "Tailoring 208. You keep the shawl if it fails, but the thread is lost."},
+   {"do": "Show the Embroidered Coldain Prayer Shawl to Betti Frostweaver", "at": [["Betti Frostweaver", "thurgadina", [-263, 133]]], "give": ["Embroidered Coldain Prayer Shawl"], "get": ["Embroidered Coldain Prayer Shawl", "Runed Prayer Shawl Pattern"], "note": "She gives it back."}
+  ] },
+  { "title": "7. The blank rune", "steps": [
+   {"do": "Show the Embroidered Coldain Prayer Shawl to Gilthan Brittleblade", "at": [["Gilthan Brittleblade", "thurgadina", [-248, 134]]], "give": ["Embroidered Coldain Prayer Shawl"], "get": ["Embroidered Coldain Prayer Shawl"], "note": "He gives it back. Do not give it to the guard who sometimes walks in front of him."},
+   {"do": "Kill the sirens of the [Siren's Grotto] for a Runed Sea Shell", "at": [["", "sirens"]], "get": ["Runed Sea Shell (Enduring Breath)"], "note": "It must be the one with Enduring Breath."},
+   {"do": "Grind the shell and a Small Brick of Velium and go to [Trademaster Kroven]", "at": [["Trademaster Kroven", "thurgadina", [-253, 227]]], "give": ["Runed Sea Shell (Enduring Breath)", "Small Brick of Velium"], "get": ["Enchanted Velium Powder"], "note": "In a mortar or a Mixing Bowl. This cannot fail."},
+   {"do": "Make the Blank Rune at a pottery wheel and a kiln by [Trademaster Kroven]", "at": [["Trademaster Kroven", "thurgadina", [-253, 227]]], "give": ["Enchanted Velium Powder", "Water Flask", "High Quality Firing Sheet"], "get": ["Unfired Rune", "Blank Rune"], "note": "Pottery 162, then 15. Two flasks of water in all."},
+   {"do": "Show the Blank Rune to Trademaster Kroven", "at": [["Trademaster Kroven", "thurgadina", [-253, 227]]], "say": ["What burin?"], "give": ["Blank Rune"], "get": ["Blank Rune", "Prayer to Brell"], "note": "He gives the rune back."}
+  ] },
+  { "title": "7. The etched rune", "steps": [
+   {"do": "Kill the swordfish of the [Siren's Grotto] for a Swordfish tooth", "at": [["", "sirens"]], "get": ["Swordfish tooth"]},
+   {"do": "Kill the molkors of the [Siren's Grotto] for a Molkor Hide", "at": [["", "sirens"]], "get": ["Molkor Hide"], "note": "Hard to get and can be traded, so many buy it."},
+   {"do": "Make a Burin in a fletching kit and go to [Grand Historian Thoridain]", "at": [["Grand Historian Thoridain", "thurgadina", [-316, 806]]], "give": ["Ulthork Tusks", "Swordfish tooth", "Molkor Hide"], "get": ["Burin"], "note": "Fletching 135."},
+   {"do": "Say the prayer in front of Grand Historian Thoridain", "at": [["Grand Historian Thoridain", "thurgadina", [-316, 806]]], "say": ["Oh Brell, thank you for protecting me and seeing me through my trials. Forgive me for the things I think and say and do that displease you. Please reveal to me your will and bless me with the patience and obedience to do that which you desire. Amen."], "get": ["Etched Rune Pattern"], "note": "Every sign must be right. Stand on the floor by the altar, or up on the stage if it does not work. The pattern falls to the ground."},
+   {"do": "Etch the rune in a fletching kit and go to [Grimthor Brewbeard]", "at": [["Grimthor Brewbeard", "thurgadina", [118, -386]]], "give": ["Etched Rune Pattern", "Burin", "Blank Rune"], "get": ["Etched Rune"], "note": "Fletching 168. The burin comes back."},
+   {"do": "Show the Etched Rune to Grimthor Brewbeard", "at": [["Grimthor Brewbeard", "thurgadina", [118, -386]]], "say": ["What cutlass fish oil?", "What liquid velium?"], "give": ["Etched Rune"], "get": ["Etched Rune", "Fish Oil Extractor"], "note": "He gives the rune back."}
+  ] },
+  { "title": "7. The ink", "steps": [
+   {"do": "Fish three Iceclad Cutlassfish in the [Iceclad Ocean]", "at": [["", "iceclad"]], "get": ["Iceclad Cutlassfish"], "note": "Combine them in the extractor for the oil. This cannot fail."},
+   {"do": "Buy Rubbing Alcohol from the mortician in [Cabilis]", "at": [["", "cabeast"]], "get": ["Rubbing Alcohol"]},
+   {"do": "Kill the giants of the manor in [Kael Drakkel] for Royal Kromrif blood", "at": [["", "kael", [-839, 1125]]], "get": ["Royal Kromrif blood"], "note": "It can be traded, so many buy it from raids."},
+   {"do": "Brew the alcohol and a Small Piece of Velium by [Grimthor Brewbeard]", "at": [["Grimthor Brewbeard", "thurgadina", [118, -386]]], "give": ["Rubbing Alcohol", "Small Piece of Velium", "Iceclad Cutlassfish"], "get": ["Liquid Velium", "Cutlassfish Oil"], "note": "Brewing 135."},
+   {"do": "Brew the ink by [Grimthor Brewbeard]", "at": [["Grimthor Brewbeard", "thurgadina", [118, -386]]], "give": ["Liquid Velium", "Cutlassfish Oil", "Royal Kromrif blood"], "get": ["Sacred Velium Ink"], "note": "Brewing 168."},
+   {"do": "Fill the rune with ink in a fletching kit and go to [Talem Tucter]", "at": [["Talem Tucter", "thurgadina", [-333, -70]]], "give": ["Sacred Velium Ink", "Etched Rune"], "get": ["Velium Etched Rune"], "note": "Fletching 168."}
+  ] },
+  { "title": "7. The runed shawl", "steps": [
+   {"do": "Show the Velium Etched Rune to Talem Tucter", "at": [["Talem Tucter", "thurgadina", [-333, -70]]], "say": ["What casing?"], "give": ["Velium Etched Rune"], "get": ["Velium Etched Rune", "Rune Casing Pattern"], "note": "In the jewelry store. He gives the rune back."},
+   {"do": "Make the casing in a jeweler's kit by [Talem Tucter]", "at": [["Talem Tucter", "thurgadina", [-333, -70]]], "give": ["Rune Casing Pattern", "Small Piece of Velium", "Platinum Bar"], "get": ["Rune Casing"], "note": "Jewelry 152. Two bars of platinum."},
+   {"do": "Put the rune in the casing in a jeweler's kit by [Talem Tucter]", "at": [["Talem Tucter", "thurgadina", [-333, -70]]], "give": ["Rune Casing", "Velium Etched Rune"], "get": ["Encased Velium Etched Rune"], "note": "Jewelry 162."},
+   {"do": "Sew the rune, the pattern and the shawl together and go to [Loremaster Borannin]", "at": [["Loremaster Borannin", "thurgadina", [-305, 815]]], "give": ["Encased Velium Etched Rune", "Runed Prayer Shawl Pattern", "Embroidered Coldain Prayer Shawl"], "get": ["Runed Coldain Prayer Shawl"], "note": "Tailoring 162. If you lose the pattern, show the sixth shawl to Betti again."},
+   {"do": "Show the Runed Coldain Prayer Shawl to Loremaster Borannin", "at": [["Loremaster Borannin", "thurgadina", [-305, 815]]], "give": ["Runed Coldain Prayer Shawl"], "get": ["Runed Coldain Prayer Shawl"], "note": "Only once. He gives it back."}
+  ] }
+ ],
+ "unsure": "An eighth shawl is spoken of at the end, but it is not in the game on Project 1999."
+}

@@ -1,0 +1,30 @@
+{
+ "id": "shaman-armor-skyshrine",
+ "name": "Shaman Armor of Skyshrine",
+ "also": ["Asteinnon Fe`Dhar", "Skyshrine Armor", "Shaman Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Asteinnon Fe`Dhar", "skyshrine"],
+ "rewards": ["Wolf Caller's Helm", "Wolf Caller's Breastplate", "Wolf Caller's Vambraces", "Wolf Caller's Bracer", "Wolf Caller's Gauntlets", "Wolf Caller's Greaves", "Wolf Caller's Boots"],
+ "source": "https://wiki.project1999.com/Shaman_Skyshrine_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The dragons of Skyshrine make a set of armor for each class. Bring old armor from the Temple of Veeshan and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Asteinnon Fe`Dhar", "at": [["Asteinnon Fe`Dhar", "skyshrine", [1350, 1020]]], "say": ["Hail, Asteinnon Fe`Dhar", "What armor?"], "note": "Near the top of the tower, past the second globe. You must be an ally of the Claws of Veeshan."},
+   {"do": "Collect the old armor in the east wing of the [Temple of Veeshan]", "at": [["", "templeveeshan"], ["an elder shard wyvern", "templeveeshan", [-880, -1520]], ["an ancient tigerclaw racnar", "templeveeshan", [-1240, -1451]]], "get": ["Unadorned Chain Coif", "Unadorned Chain Tunic", "Unadorned Chain Sleeves", "Unadorned Chain Bracer", "Unadorned Chain Gauntlets", "Unadorned Chain Leggings", "Unadorned Chain Boots"], "note": "The old armor drops from the wurms, wyverns and racnars of the east wing. A place for a raid."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Onyx Sapphire", "Black Marble", "Jaundice Gem", "Crushed Opal", "Crushed Lava Ruby", "Chipped Onyx Sapphire", "Crushed Flame Emerald"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Unadorned Chain Coif and three Crushed Onyx Sapphire to Asteinnon Fe`Dhar", "at": [["Asteinnon Fe`Dhar", "skyshrine", [1350, 1020]]], "give": ["Unadorned Chain Coif", "Crushed Onyx Sapphire"], "get": ["Wolf Caller's Helm"], "note": "One old piece and three gems of the same kind.", "say": ["What coif?"]},
+   {"do": "The chest piece: give the Unadorned Chain Tunic and three Black Marble to Asteinnon Fe`Dhar", "at": [["Asteinnon Fe`Dhar", "skyshrine", [1350, 1020]]], "give": ["Unadorned Chain Tunic", "Black Marble"], "get": ["Wolf Caller's Breastplate"], "note": "One old piece and three gems of the same kind.", "say": ["What breastplate?"]},
+   {"do": "The arms: give the Unadorned Chain Sleeves and three Jaundice Gem to Asteinnon Fe`Dhar", "at": [["Asteinnon Fe`Dhar", "skyshrine", [1350, 1020]]], "give": ["Unadorned Chain Sleeves", "Jaundice Gem"], "get": ["Wolf Caller's Vambraces"], "note": "One old piece and three gems of the same kind.", "say": ["What sleeves?"]},
+   {"do": "The wrist: give the Unadorned Chain Bracer and three Crushed Opal to Asteinnon Fe`Dhar", "at": [["Asteinnon Fe`Dhar", "skyshrine", [1350, 1020]]], "give": ["Unadorned Chain Bracer", "Crushed Opal"], "get": ["Wolf Caller's Bracer"], "note": "One old piece and three gems of the same kind.", "say": ["What bracers?"]},
+   {"do": "The gloves: give the Unadorned Chain Gauntlets and three Crushed Lava Ruby to Asteinnon Fe`Dhar", "at": [["Asteinnon Fe`Dhar", "skyshrine", [1350, 1020]]], "give": ["Unadorned Chain Gauntlets", "Crushed Lava Ruby"], "get": ["Wolf Caller's Gauntlets"], "note": "One old piece and three gems of the same kind.", "say": ["What gauntlets?"]},
+   {"do": "The legs: give the Unadorned Chain Leggings and three Chipped Onyx Sapphire to Asteinnon Fe`Dhar", "at": [["Asteinnon Fe`Dhar", "skyshrine", [1350, 1020]]], "give": ["Unadorned Chain Leggings", "Chipped Onyx Sapphire"], "get": ["Wolf Caller's Greaves"], "note": "One old piece and three gems of the same kind.", "say": ["What leggings?"]},
+   {"do": "The boots: give the Unadorned Chain Boots and three Crushed Flame Emerald to Asteinnon Fe`Dhar", "at": [["Asteinnon Fe`Dhar", "skyshrine", [1350, 1020]]], "give": ["Unadorned Chain Boots", "Crushed Flame Emerald"], "get": ["Wolf Caller's Boots"], "note": "One old piece and three gems of the same kind.", "say": ["What boots?"]}
+  ] }
+ ]
+}

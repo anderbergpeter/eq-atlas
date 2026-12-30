@@ -1,0 +1,29 @@
+{
+ "id": "essence-lens",
+ "name": "Essence Lens",
+ "also": ["Melalafen", "Prismatic Dragon Scale", "Essence Mace", "Essence Blade", "Essence Pearl", "Essence Ring"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "58+",
+ "era": "Velious",
+ "start": ["Melalafen", "westwastes"],
+ "rewards": ["Essence Lens", "Essence Mace", "Essence Blade", "Essence Pearl", "Essence Ring"],
+ "source": "https://wiki.project1999.com/Essence_Lens_Quest",
+ "checked": "2026-12-30",
+ "about": "When the Sleeper has been woken his followers gather in the Western Wastes. One of them pays for a scale of the master and the key to his prison.",
+ "parts": [
+  { "title": "A scale and a key", "steps": [
+   {"do": "Talk to Melalafen", "at": [["Melalafen", "westwastes", [-692, -159]]], "say": ["What Prismatic Dragon Scale?"], "note": "Most people are indifferent to him."},
+   {"do": "Kill an ancient sentry for a Prismatic Dragon Scale", "at": [["an ancient sentry", "sleeper"]], "get": ["Prismatic Dragon Scale"], "note": "When the Sleeper is awake, everything in the tomb can have it, but it is rare."},
+   {"do": "Give the scale and your own Sleeper's Key to Melalafen", "at": [["Melalafen", "westwastes", [-692, -159]]], "give": ["Prismatic Dragon Scale", "Sleeper's Key"], "get": ["Essence Lens"], "note": "Both at once. The talismans of the dragons do not work."}
+  ] },
+  { "title": "Trade it for another", "steps": [
+   {"do": "Give the Essence Lens to Melalafen for the Essence Mace", "at": [["Melalafen", "westwastes", [-692, -159]]], "give": ["Essence Lens"], "get": ["Essence Mace"], "optional": true},
+   {"do": "Give the Essence Mace to Melalafen for the Essence Blade", "at": [["Melalafen", "westwastes", [-692, -159]]], "give": ["Essence Mace"], "get": ["Essence Blade"], "optional": true},
+   {"do": "Give the Essence Blade to Melalafen for the Essence Pearl", "at": [["Melalafen", "westwastes", [-692, -159]]], "give": ["Essence Blade"], "get": ["Essence Pearl"], "optional": true},
+   {"do": "Give the Essence Pearl to Melalafen for the Essence Ring", "at": [["Melalafen", "westwastes", [-692, -159]]], "give": ["Essence Pearl"], "get": ["Essence Ring"], "optional": true},
+   {"do": "Give the Essence Ring to Melalafen for the Essence Lens", "at": [["Melalafen", "westwastes", [-692, -159]]], "give": ["Essence Ring"], "get": ["Essence Lens"], "optional": true}
+  ] }
+ ],
+ "unsure": "It only works on a server where the Sleeper has been woken. The order of the trades comes from an old post on another site."
+}

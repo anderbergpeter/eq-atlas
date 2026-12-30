@@ -1,0 +1,23 @@
+{
+ "id": "seadragon-steak",
+ "name": "Saucy Salted Seadragon Steak",
+ "also": ["Bloogy Shellcracker", "Othmir Prexus Totem", "Sea Dragon Meat"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Bloogy Shellcracker", "cobaltscar"],
+ "rewards": ["Othmir Prexus Totem"],
+ "source": "https://wiki.project1999.com/Saucy_Salted_Seadragon_Steak",
+ "checked": "2026-12-30",
+ "about": "The cook of the otters dreams of the rarest dish of all.",
+ "parts": [
+  { "title": "A dish of dragon", "steps": [
+   {"do": "Talk to Bloogy Shellcracker", "at": [["Bloogy Shellcracker", "cobaltscar", [186, -1513]]], "say": ["Hail, Bloogy Shellcracker", "What ingredients?"], "note": "On the upper edge of the coast."},
+   {"do": "Kill Kelorek`Dar or [Faydedar|1] for the Sea Dragon Meat", "at": [["Kelorek`Dar", "cobaltscar"], ["Faydedar", "timorous"]], "get": ["Sea Dragon Meat"], "note": "Fights for a raid. Lord Koi`Doken in the Temple of Veeshan has it too."},
+   {"do": "Fish two Saltwater Seaweed in the [Ocean of Tears]", "at": [["", "oot"], ["", "timorous"], ["", "butcher"]], "get": ["Saltwater Seaweed"], "note": "Also in Timorous Deep and the Butcherblock Mountains. It cannot be traded."},
+   {"do": "Make Fish Eggs of a Thunder Salmon or a Greengill Salmon and go to [Bloogy Shellcracker]", "at": [["Bloogy Shellcracker", "cobaltscar", [186, -1513]]], "get": ["Fish Eggs"], "note": "Combine the salmon and a Skinning Knife in a Tackle Box. Trivial at 135. One egg is needed and two come."},
+   {"do": "Give the meat, the eggs and two Saltwater Seaweed to Bloogy Shellcracker", "at": [["Bloogy Shellcracker", "cobaltscar", [186, -1513]]], "give": ["Sea Dragon Meat", "Fish Eggs", "Saltwater Seaweed"], "get": ["Othmir Prexus Totem"]}
+  ] }
+ ]
+}

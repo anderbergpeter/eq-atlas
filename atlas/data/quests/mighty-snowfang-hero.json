@@ -1,0 +1,28 @@
+{
+ "id": "mighty-snowfang-hero",
+ "name": "The Mighty Snowfang Hero",
+ "also": ["Keref Spiritspear", "Grizlin Bloodfang", "Ritap", "Rune Shafted Harpoon", "Icy Totem of Protection"],
+ "kind": "quest",
+ "classes": ["Cleric", "Druid", "Shaman"],
+ "level": "35+",
+ "era": "Velious",
+ "start": ["Keref Spiritspear", "iceclad"],
+ "rewards": ["Icy Totem of Protection"],
+ "source": "https://wiki.project1999.com/The_Mighty_Snowfang_Hero",
+ "checked": "2026-12-30",
+ "about": "Keref lost his family to the winter and dares not go after them. A harpoon like the one of a hero of old would give him heart.",
+ "parts": [
+  { "title": "The harpoon", "steps": [
+   {"do": "Talk to Keref Spiritspear", "at": [["Keref Spiritspear", "iceclad", [983, 2421]]], "say": ["Hail, Keref Spiritspear", "What vengeful winter?", "What new home?", "Who is Groumshak?"], "note": "In the camp of the Snowfang gnolls on the Iceclad Ocean."},
+   {"do": "Talk to Grizlin Bloodfang", "at": [["Grizlin Bloodfang", "iceclad", [1019, 2355]]], "say": ["Hail, Grizlin Bloodfang", "What Harpoon?", "What Strong Staff?", "What Strong Bone?", "What Strong Rope?"], "note": "The weapon smith of the same camp."},
+   {"do": "Kill a Refugee Splitpaw for the Runed Totem Staff", "at": [["Refugee Splitpaw", "blackburrow", [292, -115]], ["High Shaman Grisok", "southkarana"], ["a gnoll high shaman", "lakerathe"]], "get": ["Runed Totem Staff"], "note": "In Blackburrow. Gnoll shamans in Southern Karana and by Lake Rathe can have it too."},
+   {"do": "Kill a shark for the Whale Bone", "at": [["a shark", "cobaltscar"]], "get": ["Whale Bone"], "note": "In the water of Cobalt Scar."},
+   {"do": "Kill a frost giant scout for the Frost Giant Scout Beard", "at": [["a frost giant scout", "iceclad"], ["a frost giant scout", "greatdivide"]], "get": ["Frost Giant Scout Beard"], "note": "On the Iceclad Ocean or in the Great Divide."},
+   {"do": "Give the beard to Ritap", "at": [["Ritap", "iceclad", [4717, 2218]]], "say": ["Hail, Ritap", "What tinkered rope?"], "give": ["Frost Giant Scout Beard"], "get": ["Tinkered Rope"], "note": "A pirate on a small shelf of ice, together with Ratop."}
+  ] },
+  { "title": "Back to the camp", "steps": [
+   {"do": "Give staff, bone and rope to Grizlin Bloodfang", "at": [["Grizlin Bloodfang", "iceclad", [1019, 2355]]], "give": ["Runed Totem Staff", "Whale Bone", "Tinkered Rope"], "get": ["Rune Shafted Harpoon"], "note": "Grizlin may attack afterwards, so be ready."},
+   {"do": "Give the Rune Shafted Harpoon to Keref Spiritspear", "at": [["Keref Spiritspear", "iceclad", [983, 2421]]], "give": ["Rune Shafted Harpoon"], "get": ["Icy Totem of Protection"], "note": "Keref may attack afterwards too."}
+  ] }
+ ]
+}

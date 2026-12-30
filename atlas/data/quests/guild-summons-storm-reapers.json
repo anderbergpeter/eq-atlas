@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-storm-reapers",
+ "name": "Guild Summons (Storm Reapers)",
+ "also": ["Hibbs Rootenpaw", "Newbie Quest: Halfling Druid", "A tattered note", "Jumjum Sack Tunic"],
+ "kind": "quest",
+ "classes": ["Druid"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Hibbs Rootenpaw", "rivervale"],
+ "rewards": ["Jumjum Sack Tunic"],
+ "source": "https://wiki.project1999.com/Newbie_Quest:_Halfling_Druid",
+ "checked": "2026-12-30",
+ "about": "Every halfling druid begins with a note in the bag. It leads to the druids on the farm of the Tagglefoots.",
+ "parts": [
+  { "title": "The first letter", "steps": [
+   {"do": "Give A tattered note to Hibbs Rootenpaw", "at": [["Hibbs Rootenpaw", "rivervale", [-38, -425]]], "give": ["A tattered note"], "get": ["Jumjum Sack Tunic"], "note": "You have the note from the start, and stand right in front of Hibbs. In the back room of the guild of the druids."}
+  ] }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "test-ruby-tear",
+ "name": "Test of the Ruby Tear",
+ "also": ["Silver Charm of Tranquility", "Halls of Testing", "HoT quest"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Lendiniara the Keeper", "templeveeshan"],
+ "rewards": ["Silver Charm of Tranquility"],
+ "source": "https://wiki.project1999.com/Test_of_the_Ruby_Tear",
+ "checked": "2026-12-30",
+ "about": "One of three tests of the keeper that are open to all. This one gives a charm for neck or wrist.",
+ "parts": [
+  { "title": "In the Halls of Testing", "steps": [
+   {"do": "Talk to Lendiniara the Keeper", "at": [["Lendiniara the Keeper", "templeveeshan", [-1070, 1135]]], "say": ["Hail, Lendiniara the Keeper", "What rewards?", "What tasks?", "What request of the three?", "What test of the ruby tear?"], "note": "In the Temple of Veeshan. She must not hate you, so work for the dragons first."},
+   {"do": "Kill Dozekar the Cursed for the Ruby Tear", "at": [["Dozekar the Cursed", "templeveeshan", [-1080, -1281]]], "get": ["Ruby Tear"], "note": "In the Halls of Testing. A fight for a raid. He has ten kinds of tears and only some at a time, so it may take more than one visit."},
+   {"do": "Kill Casalen or [Tavekalem|1] for the White Symbol", "at": [["Casalen", "templeveeshan", [-1322, -1439]], ["Tavekalem", "templeveeshan", [-1039, -1420]]], "get": ["White Symbol"]},
+   {"do": "Kill Essedera for the Silver Symbol", "at": [["Essedera", "templeveeshan", [-1339, -1079]]], "get": ["Silver Symbol"]},
+   {"do": "Kill Lepethida for the Ruby Symbol", "at": [["Lepethida", "templeveeshan", [-1120, -1419]]], "get": ["Ruby Symbol"]},
+   {"do": "Give all four to Lendiniara the Keeper", "at": [["Lendiniara the Keeper", "templeveeshan", [-1070, 1135]]], "give": ["Ruby Tear", "White Symbol", "Silver Symbol", "Ruby Symbol"], "get": ["Silver Charm of Tranquility"]}
+  ] }
+ ],
+ "unsure": "The wiki does not say how well the dragon must like you."
+}
