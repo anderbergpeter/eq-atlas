@@ -1,0 +1,34 @@
+// A bulthar of the shores of Cobalt Scar: a beast on the frame of the walrus men, no neck, shoulders like boulders, arms that reach the ground and hands like
+// shovels, with a ribbed horn that hangs from the brow to the breast.
+import { add, sub, mul, norm, lerp, smooth, ball, egg, limb, tube, frame, fbm, noise } from '../sculpt.mjs';
+import { brute, X, both } from './brutekit.mjs';
+export default () => {
+  const HD = [0, 4.12, .92], B = brute('bulthar', { slope: 0, head: HD, headS: 1.95, tilt: .06, J: { hip: [.62, 2.02, 0], knee: [.86, 1.16, .20], ankle: [.94, .40, -.08], sh: [1.42, 3.92, .02], el: [2.12, 2.82, -.10], wr: [2.12, 1.70, .34] },
+    rig: { root: [null, [0, 2.15, 0]], spine: ['root', [0, 2.5, 0]], chest: ['spine', [0, 3.0, 0]], neck: ['chest', [0, 3.75, .25]], head: ['neck', [0, 3.95, .55]], jaw: ['head', [0, 3.72, .95]] },
+    slots: { hide: { c: '#24261e', kind: 'skin', grain: 1.6 }, claw: { c: '#1a1814', kind: 'horn' }, eye: { c: '#100a08', kind: 'wet' }, horn: { c: '#6a6452', kind: 'horn', rough: .7 } } }), T = B.T, J = B.J;
+  const fold = (x, y, z) => { const w = noise(x * 1.4 + 3, y * 1.3, z * 1.4), r = .5 + .5 * Math.sin(y * 8.5 + 6 * w + Math.abs(x) * (Math.abs(x) < 1.1 ? 1.6 : .3)); return .060 * r ** 4 * smooth(.25, .6, noise(x * 1.2, y * .9 + 9, z * 1.2)) - .022 * fbm(x * 4, y * 4, z * 4); };
+  const dress = (Q) => { Q.warp = (x, y, z, d) => Math.abs(d) < .3 ? fold(x, y, z) : 0; Q.paint = (p, n) => { const f = B.furrow(Q, p, n), c = Math.max(0, fold(...p)) / .06, a = (.66 + .58 * fbm(p[0] * 2.2, p[1] * 2.2, p[2] * 2.2)) * (1 - .55 * f) * (1 - .55 * c); return [a * 1.03, a, a * .97]; }; };
+  // the trunk: narrow over the hips, a wall across the breast
+  const P = B.piece('body', { cell: .044, slot: 'hide', tris: [11000, 2400], soft: .07, k: .12 }), E = (c, r, b, k, F) => P.add(egg(c, r, F), b, k);
+  E([0, 2.02, -.04], [.92, .52, .62], 'root', 0); E([0, 2.60, .04], [.96, .72, .72], 'spine', .3); E([0, 3.42, .10], [1.40, .86, .88], 'chest', .3); E([0, 3.98, -.14], [1.36, .60, .74], 'chest', .3); P.add(limb([0, 3.80, .10], [0, 4.02, .74], .92, .74), 'neck', .3);
+  both((q, z) => { E([q * .62, 3.52, .56], [.70, .46, .42], 'chest', .12, frame([q * .2, 1, -.1])); E([q * 1.08, 3.10, -.10], [.46, .92, .56], 'chest', .2, frame([q * .3, 1, 0])); E([q * .46, 1.92, -.30], [.52, .48, .40], 'root', .14); const s = X(q, J.sh), e = X(q, J.el), w = X(q, J.wr), h = X(q, J.hip), k = X(q, J.knee), a = X(q, J.ankle);
+    P.add(limb([q * .4, 4.30, -.10], add(s, [q * -.05, .26, -.04]), .46, .50), 'chest', .2).add(egg(add(s, [q * .10, .04, 0]), [.62, .72, .64], frame([q * -.5, 1, 0])), 'uarm' + z, .18).add(limb(s, e, .52, .44), 'uarm' + z, .12).add(egg(add(lerp(s, e, .55), [q * .06, 0, .10]), [.48, .62, .46], frame(sub(e, s))), 'uarm' + z, .1).add(limb(h, k, .60, .46), 'thigh' + z, .16).add(egg(add(lerp(h, k, .4), [q * .10, 0, .10]), [.52, .66, .52], frame(sub(h, k))), 'thigh' + z, .12); });
+  dress(P);
+  // from the elbows and the knees out: swollen forearms, wide hands, feet with four toes
+  const A = B.piece('limbs', { cell: .036, slot: 'hide', tris: [10500, 2300], soft: .06, k: .08 }), C = B.piece('claws', { cell: .022, slot: 'claw', tris: [1800, 360], k: 0 });
+  both((q, z) => { const e = X(q, J.el), w = X(q, J.wr), k = X(q, J.knee), a = X(q, J.ankle), d = norm(sub(w, e)); A.add(limb(add(e, [0, .12, 0]), w, .44, .37), 'farm' + z, 0).add(egg(add(lerp(e, w, .42), [q * .06, 0, .02]), [.56, .68, .54], frame(d)), 'farm' + z, .14).add(limb(add(k, [0, .10, 0]), a, .47, .38), 'shin' + z, .1).add(egg(add(lerp(k, a, .4), [0, 0, -.06]), [.48, .50, .48]), 'shin' + z, .1);
+    // the hand, palm in, four thick fingers and a thumb
+    const c = add(w, mul(d, .34)), f = [q * -.15, -.55, .80], fw = norm(add(mul(d, .8), mul(f, .25))), side = [q * .18, .1, 1]; A.add(egg(c, [.27, .44, .42], frame(d, [1, 0, q * -.18])), 'hand' + z, .12); for (let i = 0; i < 4; i++) { const u = (i - 1.5) * .235, r = [.150, .165, .165, .145][i], b = add(add(c, mul(fw, .26)), mul(side, u)), m = add(add(b, mul(fw, .30)), [q * -.02, 0, 0]), t = add(add(m, mul(fw, .24)), [q * -.13, 0, 0]); A.add(tube([b, m, t], [r * 1.1, r * 1.04, r * .86], { n: 6 }), 'fing' + z, .035); C.add(tube([add(t, mul(fw, .06)), add(t, add(mul(fw, .32), [q * -.05, 0, .03])), add(t, add(mul(fw, .56), [q * -.18, 0, .05]))], [.070, .055, .005], { n: 8 }), 'fing' + z); }
+    A.add(tube([add(c, [q * -.10, .12, .34]), add(c, [q * -.18, -.06, .58]), add(c, [q * -.22, -.26, .64])], [.17, .155, .12], { n: 6 }), 'hand' + z, .06);
+    const yaw = q * .26, at = (x, y, l) => [a[0] + Math.cos(yaw) * x + Math.sin(yaw) * l, y, a[2] - Math.sin(yaw) * x + Math.cos(yaw) * l], Ft = 'foot' + z; A.add(limb(at(0, .42, .02), at(0, .24, .34), .38, .36), Ft, .14).add(egg(at(0, .18, -.18), [.34, .22, .30]), Ft, .12).add(egg(at(0, .20, .40), [.50, .20, .38]), Ft, .12); for (let i = 0; i < 4; i++) { const x = (i - 1.5) * .25, r = .165, l = i % 3 ? .90 : .76; A.add(limb(at(x * .9, .20, .46), at(x * 1.14, .15, l), r, r * .96), Ft, .045); C.add(tube([at(x * 1.15, .20, l + .10), at(x * 1.17, .17, l + .26), at(x * 1.18, .03, l + .38)], [.060, .048, .005], { n: 6 }), Ft); } });
+  A.keep((x, y) => -y, 0); dress(A); C.paint = (p) => { const v = .8 + .4 * fbm(p[0] * 5, p[1] * 5, p[2] * 5); return [v, v, v]; };
+  // the head
+  const Ey = B.piece('eyes', { cell: .016, slot: 'eye', tris: [260, 60], k: 0 }); for (const q of [-1, 1]) Ey.add(T.ball([q * .205, .135, .335], .036), 'head'); Ey.paint = () => [1, 1, 1];
+  const skin = (Q, wr) => { Q.warp = (x, y, z, d) => Math.abs(d) < .2 ? .030 * wr * Math.pow(.5 + .5 * Math.sin(y * 15 + 5 * noise(x * 2, y * 2, z * 2) + 3 * Math.abs(x)), 4) - .02 * fbm(x * 7, y * 7, z * 7) : 0; Q.paint = (p, n) => { const f = B.furrow(Q, p, n, .09), a = (.66 + .58 * fbm(p[0] * 3, p[1] * 3, p[2] * 3)) * (1 - .6 * f); return [a, a, a]; }; };
+  const brow = (H, q) => H.add(T.limb([q * .10, .20, .36], [q * .27, .20, .24], .050, .045), 'head', .05).cut(T.egg([q * .21, .135, .385], [.060, .036, .05]), .02);
+  // the bulthar: a high brow, and the horn
+  const U = B.piece('bulthar', { cell: .032, slot: 'hide', tris: [3600, 800], soft: .04, k: .08 }), Ho = B.piece('trunk', { cell: .026, slot: 'horn', tris: [2600, 520], soft: .04, k: .04 });
+  U.add(T.egg([0, .14, .02], [.36, .40, .38]), 'head', 0).add(T.limb([0, .34, .06], [0, .10, .42], .26, .22), 'head', .1).add(T.limb([0, -.30, .02], [0, -.34, .28], .24, .15), 'jaw', .06); for (const q of [-1, 1]) brow(U, q); skin(U, .7);
+  Ho.add(T.tube([[0, .16, .42], [0, -.02, .60], [0, -.36, .68], [0, -.80, .60]], [.185, .175, .125, .030], { n: 18 }), 'head'); Ho.warp = (x, y, z, d) => Math.abs(d) < .2 ? .022 * Math.sin(y * 34 + 1.5 * noise(x * 3, y, z * 3)) : 0; Ho.paint = (p) => { const v = .82 + .30 * Math.sin(p[1] * 34) * -1 * .6 + .3 * (fbm(p[0] * 5, p[1] * 5, p[2] * 5) - .5); return [v, v, v]; };
+  return B;
+};
