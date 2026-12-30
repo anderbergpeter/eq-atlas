@@ -234,7 +234,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `flower` | Posie the Librarian and the man eating plants of Kunark |
 | `ratman` | the Chetari and the Paebala of the Dragon Necropolis; `gear` vest, hook |
 | `ulthork`, `seahorse` | Ulth the Enraged and Fellspine of the Siren's Grotto |
-| `armor`, `lycanthrope` | Narmak Berreka, a suit of plate with nobody in it, and Xalgoti of the Tower of Frozen Shadow |
+| `armor`, `lycanthrope` | Narmak Berreka, a suit of plate with nobody in it (`crest`: banded with rust, a red crest on the helm, no shield, as the Armor of Zek), and Xalgoti of the Tower of Frozen Shadow |
 | `werewolf` | Grimtooth, Garou and the werewolves of the Karanas, the Commonlands and Castle Mistmoore |
 | `elemental` | Master Yael and Ixiblat Fer |
 | `djarn` | Efreeti Lord Djarn and the reckless efreeti: they hang in the air inside their own model, so the map still puts y = 0 on the floor |
@@ -289,11 +289,14 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `elf-lady` | the women of Felwithe (`band`, `skirt`, `girdle`; or `coat`, `skirt`, `pendant`, `hems`, `headcloth`) and of Erudin (`halter`, `sleeves`, `gloves`, `rings`, `skirt`, `border`, `belt`, `circlet`) |
 | `ranger-lady` | women in leather: wood elves (`halter`, `tights`; or `corset`, `sleeves`, `bracers`, `trousers`, `boots`), dark elves (`coat`, `gilt`, `slashed`), humans (`corset`, `gloves`, `trousers`, `wraps`, `shoes`), the women among the monks (`bandeau`) and `mail` |
 | `barbarian-lady` | the women of Halas: `top`, `skirt`, `belt`, `shoes`; or `wrap`, `rings`, `tartan`, `boots`, `paint`; armed `leather` or `cuirass`, `greaves`, `edge`, `trews` |
-| `dwarf-man`, `dwarf-lady` | Kaladim: `shirt`, `overall`, `plaid`, `stockings`, `shoes`, or `vest`, `wraps`, `belt`, `trousers`; she `shirt`, `smock`, `flaps`, `trousers`, `fur`, `boots`, or `vest`, `yoke`, `gloves`. Thurgadin: `tee`, `furvest`, `bandages`, `cuffs`, `tattoo`; she `tank`, `sleeves`, `belt`, `shorts`, `hose`, `necklace` |
+| `dwarf-man`, `dwarf-lady` | Kaladim: `shirt`, `overall`, `plaid`, `stockings`, `shoes`, or `vest`, `wraps`, `belt`, `trousers`; she `shirt`, `smock`, `flaps`, `trousers`, `fur`, `boots`, or `vest`, `yoke`, `gloves`. Thurgadin: `tee`, `furvest`, `bandages`, `cuffs`, `tattoo`; she `tank`, `sleeves`, `belt`, `shorts`, `hose`, `necklace`, or `gown` and `hat` |
 | `fighter` | men of the towns who go armed: `cuirass` and `banded`, or `hauberk` and `mailhose`, or `chain`, `trousers` and `greaves`; `belt`, `bracers`, `shoes`, `boots`; the monks: `gi` and `harness` |
 | `guard` | the town watch: `qeynos`, `highpass` or `freeport`; `boots` (Qeynos and Highpass), `helm`, `sword`, `shield` |
 | `ogress`, `trollwoman` | the women of Oggok and Grobb; `ogress` has `gear` tunic, hide, mesh, none is the dress of the shops; `trollwoman` is built on `troll` (`troll(name, { lady: true })`) and is bald as he is |
-| `othmir` | the otters of Cobalt Scar in their white hooded coats |
+| `othmir` | the otters of Cobalt Scar in their white hooded coats; `hat`: a tall black hat and a chequered waistcoat instead, as Chief Kalan and his kin |
+| `bulthar`, `walrus` | the horned beasts of Cobalt Scar, and the walruses of the Eastern Wastes |
+| `manticore`, `geonid` | the red faced lion with a scorpion's tail of the Eastern Wastes, and the people of rock and crystal in the Crystal Caverns and the Wakening Land |
+| `drachnid`, `elephant`, `swordfish` | the drachnid spy of Firiona Vie, a grey green man grown out of a black spider with red bands, `gear` elf for the points of his ears; the elephants of the Karanas; the lancers of Kedge Keep |
 | `goblin` | the goblins of Solusek's Eye; `gear` sword |
 | `goblin-kunark` | the goblins of Droga and Nurga; `gear` shell (plates of ridged horn) or paint (a painted mask and cuffs) |
 | `firegiant` | King Tranix and his court in Nagafen's Lair; `gear` skirt, sword |
@@ -304,7 +307,9 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `chokidai` | Deathfang of Chardok |
 | `drolvarg` | the warlord and the captain of Karnor's Castle |
 | `iksar`, `iksar-flayed`, `skeleton-iksar` | the sentry of Sathir, the ghosts of the City of Mist and, with `gear` plate, High Scale Kirn and Haggle Baron Dalnir, and with `vest` and `trousers` the shopkeepers of Cabilis; the undead jailer; the iksar skeletons of Karnor's Castle and Kurn's Tower, `gear` sword, mace |
-| `burynai` | Bargynn; `gear` cap |
+| `iksar-cabilis` | the iksar of Cabilis and their kin, `gear` one whole dress: `troop` for troopers and crusaders, `scale` for warlords and hierophants, `scout`, `swift` for the monks, `robe` for the necromancers, `straps` with `slave` or `bandit`; and `sword` |
+| `burynai` | Bargynn; `gear` cap, and without the shirt: `bare`, with `cords` the slaves of Nurga, with `armour` the miners |
+| `scorpion`, `rhino`, `succulent` | the scorpions of the Field of Bone, the Kunark rhinoceros and the walking cacti of the Overthere |
 | `skeleton`, `person` | the undead knight; the man that shows the size in the gallery |
 | `skunk`, `scarecrow`, `sphinx`, `bunny`, `horse`, `chest`, `shrieker` | the inhabitants of the Plane of Mischief: Guard Roses, Keel, Ferjeneror, Stomples, a white stallion, the mimics, a puckish mushroom |
 | `halfling-lady` | Peachy D`Vicci and the others; with `gear` blouse (blouse, bodice, skirt) or leather and cap (a jerkin and a pointed cap). A shift is always worn under it |
@@ -345,6 +350,18 @@ N.remove(f);
 ```
 
 One unit is one foot and the feet stand at `y`.
+
+## The original look: client.json and original.js
+
+With the button on *Original* the people of a zone wear the bodies of the game itself. Those files are Daybreak's: they lie in `atlas/orig/people/`, which git ignores, and
+never come into this repository. What is here is only how to read and draw them.
+
+- `client.json` says who wears what: `"sylia-windlehands": ["ELF", 1, 0, 5, 5.0]` is body, dress, head, face and size, and after that, for those who hold something, what is in
+  the right and in the left hand (the numbers of the client's `IT…` models). Dress 0 is plain clothes, 1 leather, 2 chain, 3 plate; for a monster it is the kind.
+- `node atlas/tools/orig/people.mjs gfaydark` reads the bodies, their standing movement and their textures out of the client on this computer and writes them to `atlas/orig/people/`.
+  Name every zone that is to be there. It tells who has no body in `client.json` yet.
+- `original.js` draws them. `figures.js` asks it first, and it gives nothing back for whoever keeps our own look. A body is drawn at size / 5, as ours are.
+- `?orig` in the address of the gallery shows them there, and beside `?open` in the address of the atlas.
 
 ## The people of the quests
 

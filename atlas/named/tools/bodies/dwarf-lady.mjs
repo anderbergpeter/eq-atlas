@@ -1,14 +1,14 @@
 // The women of Kaladim and of Thurgadin, after what the game shows on them. gear:
 // `smock` (pale blue, over a green `shirt` with short sleeves), `flaps` (tan, over the shoulders), `trousers` (dark, with seams, to below the knee), `fur` (their white hem) and `boots`: those of Kaladim who keep shops;
 // `vest` (laced leather) and `yoke` (pale, over the shoulders and the hips), `gloves`: those who go armed;
-// `tank` (pale, without sleeves), `sleeves` (dark, to the wrists), `belt`, `shorts` (pale, cut in points) and `hose` (dark): the coldain. Hair: `bun` (plaited round the head), `long`, `bob`, `fringe`.
+// `tank` (pale, without sleeves), `sleeves` (dark, to the wrists), `belt`, `shorts` (pale, cut in points) and `hose` (dark): the coldain; `gown` (a dark coat with pale fur down the front) and `hat` (tall and pointed, with a fur brim): their priestesses. Hair: `bun` (plaited round the head), `long`, `bob`, `fringe`.
 import { sub, mul, norm, lerp, clamp, smooth, egg, limb, tube, noise } from '../sculpt.mjs';
 import { townswoman } from './townswoman.mjs';
 import { over, slippers, sweep, X, both } from './folkkit.mjs';
 import { fb, wear, front } from './wearkit.mjs';
 import { kit, cloth, layers, bands, stroke, strip } from './dresskit.mjs';
 import { DRESS } from './stancekit.mjs';
-import { stout } from './stoutkit.mjs';
+import { stout, plump } from './stoutkit.mjs';
 export default () => {
   const B = strip(townswoman('dwarf-lady', { pose: { ...DRESS, stepL: [-.02, 0, .02], stepR: [.01, .01, .05] }, body: { w: .615, headS: 1.0, head: [0, 5.77, .09] }, face: { nose: 1.25, cheek: 1.15, jaw: 1.12, ear: .9 } }), ['long', 'bob', 'fringe', 'bare', 'elf'], {
     shirt: { c: '#3a4a22', kind: 'cloth', grain: 1.8 }, smock: { c: '#6a90a4', kind: 'cloth', grain: 1.7 }, tan: { c: '#7a5a30', kind: 'leather', grain: 2 }, trousers: { c: '#2e2010', kind: 'cloth', grain: 1.8 }, boot: { c: '#5a3216', kind: 'leather', grain: 2.6 }, fur: { c: '#c8c4b8', kind: 'cloth', grain: 1.2 }, leather: { c: '#2c2016', kind: 'leather', grain: 1.8 }, sleeve: { c: '#1c2636', kind: 'cloth', grain: 1.8 }, belt: { c: '#120f10', kind: 'leather', grain: 3 }, gold: { c: '#b08a3a', kind: 'metal', rough: .36 } });
@@ -33,5 +33,11 @@ export default () => {
   K.legs('hose', 'sleeve', 'hose', { y0: .40, g: .020, crease: .016, paint: wear(4, .68, .58) });
   const Be = K.piece('belt', 'belt', 'belt', { cell: .016, tris: [1900, 360], k: 0, paint: wear(5, .8, .5) }); K.girdle(Be, [Ta, Ve, Sm, S], .026, .026, 3.62, 3.82);
   const Ne = K.piece('necklace', 'gold', 'necklace', { cell: .011, tris: [900, 170], k: 0, paint: wear(6, .8, .5) }); { const at = (x, y) => [x, y, front(S, x, y) + .012]; Ne.add(tube([[-.13, 5.26], [-.09, 5.14], [0, 5.06], [.09, 5.14], [.13, 5.26]].map(([x, y]) => at(x, y)), .010, { n: 24 }), 'chest').add(egg(at(0, 5.03), [.032, .040, .016]), 'chest'); }
-  return stout(B, { legs: [.50, 2.30, 1.02], wide: 1.46, deep: 1.32, head: 1.50, face: 1.56, foot: 1.5 });
+  // the coat and the hat of the priestesses
+  const Gt = K.top('gown', 'sleeve', 'gown', { g: .050, y0: 3.60, sleeve: 1.84, puff: [.150, .150, .165], crease: .016, neck: (x, z) => 5.30 - (z > 0 ? .10 * Math.exp(-((x / .16) ** 2)) : .02), paint: cloth(.70, .46) }), Gs = K.skirt('gown-skirt', 'sleeve', 'gown', { y1: 3.84, y0: 1.90, w: [.375, .56], d: [.285, .45], pow: .55, folds: .022, n: 9, tris: [7600, 1500], paint: cloth(.70, .46) });
+  const Gf = K.piece('gown-fur', 'fur', 'gown', { cell: .018, tris: [6800, 1300], k: .02, paint: wear(7, .74, .52) }); Gf.add((x, y, z) => { const d = Math.min(Gt.d(x, y, z), Gs.d(x, y, z)) - .024; return d > .3 ? d : Math.max(d, z > 0 ? Math.min(Math.abs(x) - .085, y - 2.06) : y - 2.06, 5.2 - y > 0 ? -1 : y - 5.2, K.arm(x, y, z)); }, (x, y, z) => y < 3.6 ? K.thighs(x, y) : K.bones(x, y, z), 0); K.ring(Gf, 'arm', 1.76, .10, .070);
+  Gf.warp = (x, y, z, d) => Math.abs(d) < .1 ? .014 * Math.sin(y * 34 + 5 * noise(x * 6, y * 5, z * 6)) : 0; const Gb = K.piece('gown-belt', 'belt', 'gown', { cell: .016, tris: [1900, 360], k: 0, paint: wear(5, .8, .5) }); K.girdle(Gb, [Gt, Gs, S], .040, .026, 3.62, 3.80);
+  const Ht = K.piece('hat', 'sleeve', 'hat', { cell: .018, tris: [2600, 520], k: .03, paint: cloth(.70, .46) }), Hb = K.piece('hat-brim', 'fur', 'hat', { cell: .018, tris: [2400, 460], k: .02, paint: wear(7, .74, .52) }); Ht.add(T.egg([0, .20, -.07], [.375, .30, .43]), 'head').add(T.limb([0, .36, -.08], [0, 1.02, -.20], .27, .03), 'head', .10).keep((x, y, z) => { const l = mul(sub([x, y, z], T([0, 0, 0])), 1 / T.s); return ((l[2] > .05 ? .17 : -.02) - l[1]) * T.s; }, .01);
+  Hb.add(T.tube(Array.from({ length: 25 }, (_, i) => { const a = i / 24 * 6.2832; return [Math.sin(a) * .375, .10 + .10 * Math.cos(a), -.07 + Math.cos(a) * .435]; }), .062, { n: 60 }), 'head').add(T.ball([0, 1.06, -.21], .070), 'head'); Hb.warp = Gf.warp;
+  return stout(plump(B), { legs: [.50, 2.30, 1.14], wide: 1.46, deep: 1.32, head: 1.63, face: 1.70, foot: 1.5 });
 };

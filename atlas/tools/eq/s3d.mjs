@@ -89,14 +89,14 @@ export function parseWLD(b) {
     const pos = new Float32Array(nv * 3), uv = new Float32Array(nv * 2), col = nc ? new Uint32Array(nv) : null;
     for (let k = 0; k < nv; k++, o += 6) { pos[k * 3] = cx + i16(o) * scale; pos[k * 3 + 1] = cy + i16(o + 2) * scale; pos[k * 3 + 2] = cz + i16(o + 4) * scale; }
     for (let k = 0; k < nuv; k++) { if (isNew) { if (k < nv) { uv[k * 2] = f32(o); uv[k * 2 + 1] = f32(o + 4); } o += 8; } else { if (k < nv) { uv[k * 2] = i16(o) / 256; uv[k * 2 + 1] = i16(o + 2) / 256; } o += 4; } }
-    o += nn * 3;
+    const nor = nn ? new Int8Array(nv * 3) : null; if (nor) for (let k = 0; k < Math.min(nn, nv) * 3; k++) nor[k] = b.readInt8(o + k); o += nn * 3;
     for (let k = 0; k < nc; k++, o += 4) if (k < nv) col[k] = u32(o);
     const idx = new Uint32Array(np * 3), solid = new Uint8Array(np);
     for (let k = 0; k < np; k++, o += 8) { solid[k] = u16(o) & 0x10 ? 0 : 1; idx[k * 3] = u16(o + 2); idx[k * 3 + 1] = u16(o + 4); idx[k * 3 + 2] = u16(o + 6); }
     const bone = nvp ? new Uint16Array(nv) : null; for (let k = 0, v = 0; k < nvp; k++, o += 4) for (let c = u16(o); c > 0 && v < nv; c--) bone[v++] = u16(o + 2);
     const pmat = new Uint16Array(np); let q = 0;
     for (let k = 0; k < npt; k++, o += 4) { const c = u16(o), m = u16(o + 2); for (let z = 0; z < c && q < np; z++) pmat[q++] = m; }
-    return { bone, name: f.name, center: [cx, cy, cz], pos, uv, col, idx, solid, pmat, mats: mats ? matList(mats) : [] };
+    return { bone, nor, name: f.name, center: [cx, cy, cz], pos, uv, col, idx, solid, pmat, mats: mats ? matList(mats) : [] };
   };
 
   // actor definition 0x14 -> list of static meshes (skeletal ones are flattened with their rest pose)
