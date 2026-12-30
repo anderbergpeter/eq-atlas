@@ -249,7 +249,8 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `griffin`, `centaur`, `aviak`, `bear` | Callowwing, Kroldir Thunderhoof, Knari Morawk, Iceberg and Bristletoe |
 | `fairy` | Mina Glimmerwing (with the gear `gown`) and Whimsy Larktwitter |
 | `barbarian`, `person-ranger`, `gnome-mage` | Martar and Karg IceBear, Marik Clubthorn and Brother Qwinn; Holly Windstalker and Atwin Keladryn; Jennus Lyklobar; the barbarian's `gear` axes, vest, kilt, and for Hadden tartan, woad (the blue paint) and pole |
-| `troll`, `mummy` | Zahal the Vile and every troll man: no neck, the head thrust forward, the belly the widest; Rahotep |
+| `troll`, `mummy` | Zahal the Vile and every troll man: no neck, the head thrust forward, the belly the widest, `gear` sword or cleaver in the hand; Rahotep |
+| `tad` | the froglok tads of the swamps: a flat head, two front legs and a finned tail |
 | `sarnak-warrior` | the captains, foremen and masters of Chardok, The Kly; `gear` blade |
 | `sarnak-golem` | Construct of Sathir and The Bridge Keeper |
 | `hand-iksar` | Hangnail of Karnor's Castle: a hand taller than a man, with a ring and a spiked dome over the wrist |
@@ -273,7 +274,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `orc` | the orcs of Clan Crushbone |
 | `gnoll` | the gnolls of Blackburrow and Splitpaw; `gear` scarf, plates |
 | `lizardman` | the Tae Ew of Cazic-Thule; `gear` sword |
-| `ogre` | the ogres of Najena and Trunt of Nurga; `gear` spear, plate |
+| `ogre` | every ogre man, built on the neckless body of `troll` (`troll(name, { plain: true })`); `gear` tunic (a shift with a red skull), hide (rolls of hide), mesh (dark rings, straps on arms and feet), plate (steel with a great skull), skull (the bouncers), none is the bib and breeches of the shops; horns, spear, sword |
 | `ooze`, `devourer` | the living fluids and the toothed worms of the Howling Stones, and the devourers of the Swamp of No Hope |
 | `gnome-tinker` | a gnome in working clothes; the plain `gnome` with `gear` buns is a lady, with `bald` a man with a moustache, and he can have a tall `cap` or a `helm` of steel |
 | `kerran`, `basilisk`, `rat` | Shazda Kaekwon; Petrifin of the Rathe Mountains; Flotsam and Jetsam of Dagnor's Cauldron |
@@ -283,7 +284,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `townsman` | the men who keep a shop, a man of 8.0 at `size` 1.24; `gear` tunic or shirt, apron (crest), vest, jerkin, scroll, cord, sash, cuffs, knee or long (breeches), shoes, boots, gaiters, straps, hair short, bowl or mane, `elf` ears, `bare` breast, beard, tache, goatee, patch, axe, bow, shield; on a shirt with long breeches: `studs` (rows of studs, a red laced strip and stripes, the leather of the dark elves), `yoke` (pale strips and a red piece, their chain), `star` (of a crusader) |
 | `townswoman` | the women who keep a shop, 8.0 at `size` 1.29; `gear` blouse, bodice, skirt, apron, sash, buckle, drape, jacket, ends (of the sash), corset, collar, breeches, hair long or bob (fringe), diadem, choker, flute, `elf` ears, `gilt` (bands of gold on corset and breeches), `hose` |
 | `shortman`, `shortwoman` | the same clothes on dwarves and coldain, 5.5 at `size` .93; the men have a `longbeard` too |
-| `ogress`, `trollwoman` | the women of Oggok and Grobb; `trollwoman` is built on `troll` (`troll(name, { lady: true })`) and is bald as he is |
+| `ogress`, `trollwoman` | the women of Oggok and Grobb; `ogress` has `gear` tunic, hide, mesh, none is the dress of the shops; `trollwoman` is built on `troll` (`troll(name, { lady: true })`) and is bald as he is |
 | `othmir` | the otters of Cobalt Scar in their white hooded coats |
 | `goblin` | the goblins of Solusek's Eye; `gear` sword |
 | `goblin-kunark` | the goblins of Droga and Nurga; `gear` shell (plates of ridged horn) or paint (a painted mask and cuffs) |
