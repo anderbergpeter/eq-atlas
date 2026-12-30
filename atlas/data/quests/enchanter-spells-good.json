@@ -1,0 +1,21 @@
+{
+ "id": "enchanter-spells-good",
+ "name": "Enchanter Spells (Good)",
+ "also": ["Gracie F`Liler", "Boon of the Clear Mind", "Clarity II", "Recant Magic", "Wake of Tranquility"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "51+",
+ "era": "Kunark",
+ "start": ["Gracie F`Liler", "firiona"],
+ "rewards": ["Spell: Boon of the Clear Mind", "Spell: Clarity II", "Spell: Recant Magic", "Spell: Wake of Tranquility"],
+ "source": "https://wiki.project1999.com/Enchanter_Spells_(Good)",
+ "checked": "2026-12-30",
+ "about": "Gracie walks around the outpost with a pet and a small dragon, and trades one rare scroll for another. Clarity II is one of them.",
+ "parts": [
+  { "title": "One for another", "steps": [
+   {"do": "Talk to Gracie F`Liler", "at": [["Gracie F`Liler", "firiona", [-3357, 2706]]], "say": ["Hail, Gracie F`Liler", "What new spell scrolls?"], "note": "Walks around the city."},
+   {"do": "Find one of four scrolls in [the ruins of Kunark]", "at": [["", "sebilis"], ["", "charasis"], ["", "karnor"]], "get": ["Spell: Color Slant", "Spell: Cripple", "Spell: Dementia", "Spell: Theft of Thought"], "note": "Only one is needed. Strong monsters in the later parts of Kunark have them, and players sell them."},
+   {"do": "Give the scroll to Gracie F`Liler", "at": [["Gracie F`Liler", "firiona", [-3357, 2706]]], "give": ["Spell: Color Slant", "Spell: Cripple", "Spell: Dementia", "Spell: Theft of Thought"], "get": ["Spell: Boon of the Clear Mind", "Spell: Clarity II", "Spell: Recant Magic", "Spell: Wake of Tranquility"], "note": "You get one of the four, not one you choose."}
+  ] }
+ ]
+}

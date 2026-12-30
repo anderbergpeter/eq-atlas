@@ -1,0 +1,23 @@
+{
+ "id": "dizok-signet",
+ "name": "Di'Zok Signet of Service",
+ "also": ["Herald Telcha", "Chardok ring", "Green Goblin Skin", "Mt. Death Mineral Salts"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "51+",
+ "era": "Velious",
+ "start": ["Herald Telcha", "chardok"],
+ "rewards": ["Di'Zok Signet of Service"],
+ "source": "https://wiki.project1999.com/Di'Zok_Signet_of_Service_Quest",
+ "checked": "2026-12-30",
+ "about": "The first ring of the sarnak. The price is war on the goblins of Droga: some six hundred skins of it.",
+ "parts": [
+  { "title": "The skins", "steps": [
+   {"do": "Talk to Herald Telcha", "at": [["Herald Telcha", "chardok", [-32, 860]]], "say": ["Hail, Herald Telcha", "I will aid the Sarnak.", "What cause?", "What tokens?"], "note": "Just inside. Takes your skins and salts even if you are hated here."},
+   {"do": "Kill goblins in [Droga] for skins and salts", "at": [["", "droga"], ["", "nurga"], ["a goblin raider", "firiona"]], "get": ["Green Goblin Skin", "Mt. Death Mineral Salts"], "note": "Players sell them in stacks."},
+   {"do": "Give a skin or two salts at a time to Herald Telcha", "at": [["Herald Telcha", "chardok", [-32, 860]]], "give": ["Green Goblin Skin", "Mt. Death Mineral Salts"], "note": "Until you are warmly. From nothing it takes about 604 skins; a skin counts for more than two salts."},
+   {"do": "Tell Herald Telcha that you serve", "at": [["Herald Telcha", "chardok", [-32, 860]]], "say": ["I serve the sarnak."], "get": ["Di'Zok Signet of Service"], "note": "At warmly and level 51. Regal Band of Bathezid comes next."}
+  ] }
+ ],
+ "unsure": "Came with the new Chardok, late in the time of Velious."
+}

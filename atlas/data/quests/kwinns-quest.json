@@ -1,0 +1,26 @@
+{
+ "id": "kwinns-quest",
+ "name": "Kwinn's Quest",
+ "also": ["Kwinn the Outlander", "Mechanical Iksar Tail"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Kunark",
+ "start": ["Kwinn the Outlander", "firiona"],
+ "rewards": ["Mechanical Iksar Tail"],
+ "source": "https://wiki.project1999.com/Kwinn's_Quest",
+ "checked": "2026-12-30",
+ "about": "A hunter from the north has found a lizard tail made of iron, and trades it for four trophies. The monks of Cabilis want this hunter dead, so be quick.",
+ "parts": [
+  { "title": "The trophies", "steps": [
+   {"do": "Talk to Kwinn the Outlander", "at": [["Kwinn the Outlander", "firiona", [2499, -2854]]], "say": ["Hail, Kwinn the Outlander", "What odd trinkets?", "What iron tail?", "I am looking to trade for the mechanical thing."], "get": ["Kwinn's pack"], "note": "Level 30. Rare, and walks all over the zone."},
+   {"do": "Kill sabertooth tigers for the mane", "at": [["a sabertooth tiger", "lakeofillomen", [-1877, -1935]], ["a sabertooth tiger", "overthere"]], "get": ["Sabertooth Tiger Mane"], "note": "Level 18 to 21."},
+   {"do": "Kill the pygmy skulking brute for whole teeth", "at": [["a pygmy skulking brute", "warslikswood", [681, 559]]], "get": ["Intact Pygmy Brute Choppers"], "note": "Level 18. Rare."},
+   {"do": "Kill stoneglint cockatrices for the plume", "at": [["a stoneglint cockatrice", "overthere"]], "get": ["Stoneglint Lime Plume"], "note": "Level 19 to 20."},
+   {"do": "Kill war boned skeletons for the fist", "at": [["a war boned skeleton", "lakeofillomen"], ["a war boned skeleton", "swampofnohope"]], "get": ["Skeleton Fist"], "note": "Level 20 to 22."},
+   {"do": "Put the four things in the pack in [Firiona Vie]", "at": [["", "firiona"]], "give": ["Sabertooth Tiger Mane", "Intact Pygmy Brute Choppers", "Stoneglint Lime Plume", "Skeleton Fist"], "get": ["Kwinn's full pack"], "note": "Press Combine."},
+   {"do": "Give the pack to Kwinn the Outlander", "at": [["Kwinn the Outlander", "firiona", [2499, -2854]]], "give": ["Kwinn's full pack"], "get": ["Mechanical Iksar Tail"]}
+  ] }
+ ],
+ "unsure": "What the tail is good for, nobody knows."
+}

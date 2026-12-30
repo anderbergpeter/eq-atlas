@@ -1,0 +1,21 @@
+{
+ "id": "magician-spells-evil",
+ "name": "Magician Spells (Evil)",
+ "also": ["Slicia J`Singe", "Boon of Immolation", "Scintillation", "Vocarate: Air", "Vocarate: Fire"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "51+",
+ "era": "Kunark",
+ "start": ["Slicia J`Singe", "overthere"],
+ "rewards": ["Spell: Boon of Immolation", "Spell: Scintillation", "Spell: Vocarate: Air", "Spell: Vocarate: Fire"],
+ "source": "https://wiki.project1999.com/Magician_Spells_(Evil)",
+ "checked": "2026-12-30",
+ "about": "Slicia is not polite, but the scrolls are real.",
+ "parts": [
+  { "title": "One for another", "steps": [
+   {"do": "Talk to Slicia J`Singe", "at": [["Slicia J`Singe", "overthere", [2789, 2393]]], "say": ["Hail, Slicia J`Singe", "Magical scrolls?", "What something do you need?"], "note": "In magenta, in the circle of the casters in the outpost."},
+   {"do": "Find one of four scrolls in [the ruins of Kunark]", "at": [["", "sebilis"], ["", "charasis"], ["", "karnor"]], "get": ["Spell: Bristlebane's Bundle", "Spell: Gift of Xev", "Spell: Quiver of Marr", "Spell: Scars of Sigil"], "note": "Only one is needed. Strong monsters in the later parts of Kunark have them, and players sell them."},
+   {"do": "Give the scroll to Slicia J`Singe", "at": [["Slicia J`Singe", "overthere", [2789, 2393]]], "give": ["Spell: Bristlebane's Bundle", "Spell: Gift of Xev", "Spell: Quiver of Marr", "Spell: Scars of Sigil"], "get": ["Spell: Boon of Immolation", "Spell: Scintillation", "Spell: Vocarate: Air", "Spell: Vocarate: Fire"], "note": "You get one of the four, not one you choose."}
+  ] }
+ ]
+}

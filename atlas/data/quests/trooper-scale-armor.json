@@ -1,0 +1,83 @@
+{
+ "id": "trooper-scale-armor",
+ "name": "Trooper Scale Armor",
+ "also": ["Xlixinar Arcut", "Drixiv Arcut", "Brothers Fallen", "Warrior armor", "Kerosh Blackhand", "Snaorf", "Vekis", "Commander Streaven", "Grik the Exile"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "20-45",
+ "era": "Kunark",
+ "start": ["Drixiv Arcut", "overthere"],
+ "rewards": ["Trooper Scale Boots", "Trooper Scale Bracers", "Trooper Scale Gauntlets", "Trooper Scale Greaves", "Trooper Scale Breastplate", "Trooper Scale Helm", "Trooper Scale Pauldron", "Trooper Scale Vambraces"],
+ "source": "https://wiki.project1999.com/Trooper_Scale_Armor",
+ "checked": "2026-12-30",
+ "about": "Two cursed brothers guard a chasm in the Overthere and give away the armor of the old legion. Each piece asks for a virtue, a head or a neckband, and a word from someone in Cabilis.",
+ "parts": [
+  { "title": "Boots", "steps": [
+   {"do": "Talk to Drixiv Arcut", "at": [["Drixiv Arcut", "overthere", [-1392, -1432]]], "say": ["What boots?"], "get": ["Illegible Note: Boots"], "note": "You can skip the note: it only makes the next one tell you what to do.", "optional": true},
+   {"do": "Kill Snaorf for the medallion", "at": [["Snaorf", "frontiermtns", [893, -2247]]], "get": ["Snaorf's Medallion"], "note": "Level 37, in the caves of the burynai."},
+   {"do": "Buy two of Fire Emerald in [Cabilis]", "at": [["", "cabeast"]], "get": ["Fire Emerald"], "note": "From a merchant who sells gems."},
+   {"do": "Give them and the gems to Master Rixiz", "at": [["Master Rixiz", "cabwest", [289, 786]]], "give": ["Snaorf's Medallion", "Fire Emerald"], "get": ["Recommendation: Boots"], "note": "One gem in each place."},
+   {"do": "Give the letter and a Banded Boots to Drixiv Arcut", "at": [["Drixiv Arcut", "overthere", [-1392, -1432]]], "give": ["Recommendation: Boots", "Banded Boots"], "get": ["Trooper Scale Boots"], "note": "A smith makes the banded piece out of metal sheets, and players sell them."}
+  ] },
+  { "title": "Bracers", "steps": [
+   {"do": "Talk to Drixiv Arcut", "at": [["Drixiv Arcut", "overthere", [-1392, -1432]]], "say": ["What bracers?"], "get": ["Illegible Note: Bracers"], "note": "You can skip the note: it only makes the next one tell you what to do.", "optional": true},
+   {"do": "Kill the Iksar prisoner for the heart", "at": [["an Iksar prisoner", "dalnir", [158, -735]]], "get": ["Traitor's Heart"], "note": "Level 28. Does not have the heart every time."},
+   {"do": "Buy two of Sapphire in [Cabilis]", "at": [["", "cabeast"]], "get": ["Sapphire"], "note": "From a merchant who sells gems."},
+   {"do": "Give them and the gems to Arch Duke Xog", "at": [["Arch Duke Xog", "cabeast", [1014, -189]]], "give": ["Traitor's Heart", "Sapphire"], "get": ["Recommendation: Bracers"], "note": "One gem in each place."},
+   {"do": "Give the letter and a Banded Bracer to Drixiv Arcut", "at": [["Drixiv Arcut", "overthere", [-1392, -1432]]], "give": ["Recommendation: Bracers", "Banded Bracer"], "get": ["Trooper Scale Bracers"], "note": "A smith makes the banded piece out of metal sheets, and players sell them."}
+  ] },
+  { "title": "Gauntlets", "steps": [
+   {"do": "Talk to Drixiv Arcut", "at": [["Drixiv Arcut", "overthere", [-1392, -1432]]], "say": ["What gauntlets?"], "get": ["Illegible Note: Gauntlets"], "note": "You can skip the note: it only makes the next one tell you what to do.", "optional": true},
+   {"do": "Kill Kerosh Blackhand for the head", "at": [["Kerosh Blackhand", "fieldofbone", [1509, 3120]]], "get": ["Head of Blackhand"], "note": "Level 33, in the tunnel. An iksar marauder or manslayer holds the place."},
+   {"do": "Buy two of Star Ruby in [Cabilis]", "at": [["", "cabeast"]], "get": ["Star Ruby"], "note": "From a merchant who sells gems."},
+   {"do": "Give them and the gems to Arch Duke Xog", "at": [["Arch Duke Xog", "cabeast", [1014, -189]]], "give": ["Head of Blackhand", "Star Ruby"], "get": ["Recommendation: Gauntlets"], "note": "One gem in each place."},
+   {"do": "Give the letter and a Banded Gauntlets to Drixiv Arcut", "at": [["Drixiv Arcut", "overthere", [-1392, -1432]]], "give": ["Recommendation: Gauntlets", "Banded Gauntlets"], "get": ["Trooper Scale Gauntlets"], "note": "A smith makes the banded piece out of metal sheets, and players sell them."}
+  ] },
+  { "title": "Greaves", "steps": [
+   {"do": "Talk to Drixiv Arcut", "at": [["Drixiv Arcut", "overthere", [-1392, -1432]]], "say": ["What greaves?"], "get": ["Illegible Note: Greaves"], "note": "You can skip the note: it only makes the next one tell you what to do.", "optional": true},
+   {"do": "Kill Advisor Sh'Orok for the book", "at": [["Advisor Sh'Orok", "lakeofillomen", [-2465, 5018]]], "get": ["Iron Bound Tome"], "note": "Level 30 to 35, in the sarnak fort. Rare."},
+   {"do": "Buy two of Star Ruby in [Cabilis]", "at": [["", "cabeast"]], "get": ["Star Ruby"], "note": "From a merchant who sells gems."},
+   {"do": "Give them and the gems to Master Xydoz", "at": [["Master Xydoz", "cabwest", [342, 812]]], "give": ["Iron Bound Tome", "Star Ruby"], "get": ["Recommendation: Greaves"], "note": "One gem in each place."},
+   {"do": "Give the letter and a Banded Leggings to Drixiv Arcut", "at": [["Drixiv Arcut", "overthere", [-1392, -1432]]], "give": ["Recommendation: Greaves", "Banded Leggings"], "get": ["Trooper Scale Greaves"], "note": "A smith makes the banded piece out of metal sheets, and players sell them."}
+  ] },
+  { "title": "Breastplate", "steps": [
+   {"do": "Talk to Xlixinar Arcut", "at": [["Xlixinar Arcut", "overthere", [-1407, -1397]]], "say": ["What breastplate?"], "get": ["Illegible Note: Breastplate"], "note": "You can skip the note: it only makes the next one tell you what to do.", "optional": true},
+   {"do": "Talk to Grik the Exile", "at": [["Grik the Exile", "swampofnohope", [1404, -1362]]], "say": ["What mission?", "What mercenaries?", "How do I draw him out?", "What implant?", "Where do I find her?"], "note": "An iksar who lives in the swamp.", "optional": true},
+   {"do": "Kill Sergeant Daelione for the implant", "at": [["Sergeant Daelione", "firiona", [-3812, 2945]]], "get": ["Daelione's Implant"], "note": "Level 26, in the outpost, and very rare. Now Vekis comes."},
+   {"do": "Give the implant to Vekis", "at": [["Vekis", "firiona", [-518, 2490]]], "give": ["Daelione's Implant"], "note": "By the large statue where the river meets the lake. Now the commander comes to the bridge in the town."},
+   {"do": "Kill Commander Straeven for the head", "at": [["Commander Straeven", "firiona"]], "get": ["Straeven's Head"], "note": "Level 45, at the bridge in the outpost."},
+   {"do": "Buy three of Ruby in [Cabilis]", "at": [["", "cabeast"]], "get": ["Ruby"], "note": "From a merchant who sells gems."},
+   {"do": "Give them and the gems to Grik the Exile", "at": [["Grik the Exile", "swampofnohope", [1404, -1362]]], "give": ["Straeven's Head", "Ruby"], "get": ["Recommendation: Breastplate"], "note": "One gem in each place."},
+   {"do": "Give the letter and a Banded Mail to Xlixinar Arcut", "at": [["Xlixinar Arcut", "overthere", [-1407, -1397]]], "give": ["Recommendation: Breastplate", "Banded Mail"], "get": ["Trooper Scale Breastplate"], "note": "A smith makes the banded piece out of metal sheets, and players sell them."}
+  ] },
+  { "title": "Helm", "steps": [
+   {"do": "Talk to Xlixinar Arcut", "at": [["Xlixinar Arcut", "overthere", [-1407, -1397]]], "say": ["What helm?"], "get": ["Illegible Note: Helm"], "note": "You can skip the note: it only makes the next one tell you what to do.", "optional": true},
+   {"do": "Kill an odd mole for the collar", "at": [["an odd mole", "kurn", [15, -58]]], "get": ["Tiny Collar"], "note": "Level 20, on the fourth floor, about once an hour. Sit and wait."},
+   {"do": "Buy two of Star Ruby in [Cabilis]", "at": [["", "cabeast"]], "get": ["Star Ruby"], "note": "From a merchant who sells gems."},
+   {"do": "Give them and the gems to Grand Master Glox", "at": [["Grand Master Glox", "cabeast", [420, -30]]], "give": ["Tiny Collar", "Star Ruby"], "get": ["Recommendation: Helm"], "note": "One gem in each place."},
+   {"do": "Give the letter and a Banded Helm to Xlixinar Arcut", "at": [["Xlixinar Arcut", "overthere", [-1407, -1397]]], "give": ["Recommendation: Helm", "Banded Helm"], "get": ["Trooper Scale Helm"], "note": "A smith makes the banded piece out of metal sheets, and players sell them."}
+  ] },
+  { "title": "Pauldron", "steps": [
+   {"do": "Talk to Xlixinar Arcut", "at": [["Xlixinar Arcut", "overthere", [-1407, -1397]]], "say": ["What pauldron?"], "get": ["Illegible Note: Pauldron"], "note": "You can skip the note: it only makes the next one tell you what to do.", "optional": true},
+   {"do": "Pick up the gray ice in [Frontier Mountains]", "at": [["", "frontiermtns"]], "get": ["Gray Colored Ice"], "note": "On the ground, high up on the peaks."},
+   {"do": "Kill pond sturgeons for two spines", "at": [["a pond sturgeon", "lakeofillomen"]], "get": ["Pondfish Spine"], "note": "Level 14 to 18, in the small spring between the two streams."},
+   {"do": "Bake the poison in [Cabilis]", "at": [["", "cabeast"]], "give": ["Gray Colored Ice", "Pondfish Spine", "Pot"], "get": ["Spine Poison Extract"], "note": "In an oven. It is safe at 21 in baking."},
+   {"do": "Forage Hopeless Willow Moss in [the swamp]", "at": [["", "swampofnohope"]], "get": ["Hopeless Willow Moss"]},
+   {"do": "Brew the drink in [Cabilis]", "at": [["", "cabeast"]], "give": ["Spine Poison Extract", "Hopeless Willow Moss", "Water Flask", "Bottle"], "get": ["Grayish Liquid"], "note": "It is safe at 21 in brewing."},
+   {"do": "Give the drink to a froglok slave", "at": [["a froglok slave", "cabeast", [1144, -284]]], "give": ["Grayish Liquid"], "get": ["Froglok Goo"], "note": "By the empty house near the bank. The slave must not dislike you: open the trade and let a shaman make you invisible before you press the button, or have the slave charmed."},
+   {"do": "Buy two of Fire Emerald in [Cabilis]", "at": [["", "cabeast"]], "get": ["Fire Emerald"], "note": "From a merchant who sells gems."},
+   {"do": "Give them and the gems to Prime Hierophant Vek", "at": [["Prime Hierophant Vek", "cabeast", [1044, -189]]], "give": ["Froglok Goo", "Fire Emerald"], "get": ["Recommendation: Pauldron"], "note": "One gem in each place."},
+   {"do": "Give the letter and a Banded Mantle to Xlixinar Arcut", "at": [["Xlixinar Arcut", "overthere", [-1407, -1397]]], "give": ["Recommendation: Pauldron", "Banded Mantle"], "get": ["Trooper Scale Pauldron"], "note": "A smith makes the banded piece out of metal sheets, and players sell them."}
+  ] },
+  { "title": "Vambraces", "steps": [
+   {"do": "Talk to Xlixinar Arcut", "at": [["Xlixinar Arcut", "overthere", [-1407, -1397]]], "say": ["What vambraces?"], "get": ["Illegible Note: Vambraces"], "note": "This note you must have."},
+   {"do": "Give the note to Prime Hierophant Vek", "at": [["Prime Hierophant Vek", "cabeast", [1044, -189]]], "say": ["What unique weapon?"], "give": ["Illegible Note: Vambraces"], "get": ["Hierophant's Knife"], "note": "Vek wants the knife back later, so do not skip this."},
+   {"do": "Kill Pit Fighter Dob for the tongue", "at": [["Pit Fighter Dob", "warslikswood"]], "get": ["Diseased Tongue"], "note": "Level 33. May stand in the place of any goblin, in the fort of the goblins too."},
+   {"do": "Buy a Sapphire in [Cabilis]", "at": [["", "cabeast"]], "get": ["Sapphire"], "note": "From a merchant who sells gems."},
+   {"do": "Buy an Opal in [Cabilis]", "at": [["", "cabeast"]], "get": ["Opal"], "note": "From a merchant who sells gems."},
+   {"do": "Give them and the gems to Prime Hierophant Vek", "at": [["Prime Hierophant Vek", "cabeast", [1044, -189]]], "give": ["Diseased Tongue", "Hierophant's Knife", "Sapphire", "Opal"], "get": ["Recommendation: Vambraces"], "note": "One gem in each place."},
+   {"do": "Give the letter and a Banded Sleeves to Xlixinar Arcut", "at": [["Xlixinar Arcut", "overthere", [-1407, -1397]]], "give": ["Recommendation: Vambraces", "Banded Sleeves"], "get": ["Trooper Scale Vambraces"], "note": "A smith makes the banded piece out of metal sheets, and players sell them."}
+  ] }
+ ],
+ "unsure": "Others can do it too if Cabilis likes them, but only Iksar warriors can wear the armor."
+}

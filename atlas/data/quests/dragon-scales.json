@@ -1,0 +1,30 @@
+{
+ "id": "dragon-scales",
+ "name": "Dragon Scales Quest",
+ "also": ["Wurmslayer", "Squire Fuzzmin", "Sir Hobble", "Azdalin", "Gylton", "Lord Lyfyx of Burwood", "Xyfyl"],
+ "kind": "quest",
+ "classes": ["Warrior", "Paladin", "Ranger", "Shadow Knight"],
+ "level": "45+",
+ "era": "Kunark",
+ "start": ["Lenka Stoutheart", "firiona"],
+ "rewards": ["Wurmslayer"],
+ "source": "https://wiki.project1999.com/Dragon_Scales_Quest",
+ "checked": "2026-12-30",
+ "about": "A half blind knight hunts three dragons that may not be dragons, and the squire would do anything to go home. The sword at the end was the dream of a whole generation.",
+ "parts": [
+  { "title": "Two worms", "steps": [
+   {"do": "Kill Azdalin for the scales", "at": [["Azdalin", "burningwood", [-460, 2700]]], "get": ["Dragon Scales"], "note": "Level 42, by a fallen tree south of the fort of the giants. The gullerback that circles the crater holds the place."},
+   {"do": "Kill Gylton for the scales", "at": [["Gylton", "burningwood", [3475, -2852]]], "get": ["Dragon Scales"], "note": "Level 41. Entalon may be there instead. Walks far from there."}
+  ] },
+  { "title": "The backward lord", "steps": [
+   {"do": "Give two Carnelian to Tektite", "at": [["Tektite", "overthere", [2361, 2431]]], "give": ["Carnelian"], "get": ["Tektite (Item)"], "note": "A gargoyle of stone in the outpost. Tektite likes the peoples of Neriak best, and a few in the group can also kill it for the stone."},
+   {"do": "Give the stone and a peridot to Lord Lyfyx of Burwood", "at": [["Lord Lyfyx of Burwood", "soltemple", [437, 88]]], "say": ["Hail, Lord Lyfyx of Burwood", "What about dragon scales?"], "give": ["Tektite (Item)", "Peridot"], "get": ["Dragon Scales"], "note": "On the balcony of the second floor. Read the name backward."}
+  ] },
+  { "title": "The knight", "steps": [
+   {"do": "Talk to Lenka Stoutheart", "at": [["Lenka Stoutheart", "firiona", [-2978, 3000]]], "say": ["Hail, Lenka Stoutheart", "I want to see something interesting."]},
+   {"do": "Talk to Bronto Thudfoot", "at": [["Bronto Thudfoot", "firiona", [-2953, 2997]]], "say": ["Hail, Bronto Thudfoot", "What is Cabby Pale Ale?", "What is lizardtown?"], "note": "No answer? Hail until Bronto turns to you, and say it again. This brings the knight within 18 minutes."},
+   {"do": "Talk to Sir Hobble", "at": [["Sir Hobble", "firiona", [950, 525]]], "say": ["Hail, Sir Hobble"], "note": "By the ruins of the leeches in the middle of the zone. The outpost must not dislike you (better than apprehensive). Now the squire comes."},
+   {"do": "Give the three scales to Squire Fuzzmin", "at": [["Squire Fuzzmin", "firiona", [950, 525]]], "say": ["Hail, Squire Fuzzmin", "What quest is Sir Hobble on?", "What three special dragons?", "I will find the dragons."], "give": ["Dragon Scales"], "get": ["Wurmslayer"], "note": "Runs to the docks if the knight dies, and that is a safer place to trade. The outpost of Firiona Vie will like you better, and Cabilis will like you less."}
+  ] }
+ ]
+}

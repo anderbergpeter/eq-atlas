@@ -1,0 +1,24 @@
+{
+ "id": "emberfold-exchange",
+ "name": "Emberfold Exchange",
+ "also": ["Frosti Bramblebrew", "The Cracking of the Icestar", "Holiday event"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Frosti Bramblebrew", "dreadlands"],
+ "rewards": ["Holiday Gift", "Chapter IV, Of Flame and Frost"],
+ "source": "https://wiki.project1999.com/Emberfold_Exchange",
+ "checked": "2026-12-30",
+ "about": "A cook in the snow wants to make gloves that warm the heart. A part of the holiday event of 2025, so it may not be there the rest of the year.",
+ "parts": [
+  { "title": "Three things", "steps": [
+   {"do": "Talk to Frosti Bramblebrew", "at": [["Frosti Bramblebrew", "dreadlands", [725, 6700]]], "say": ["Hail, Frosti Bramblebrew", "What Emberfold Exchange?", "What ingredients?"]},
+   {"do": "Kill mammoths for the hide", "at": [["a mammoth", "everfrost"]], "get": ["Frostbitten Hide"]},
+   {"do": "Kill goblins in [Solusek's Eye] for the berries", "at": [["", "soldunga"]], "get": ["Emberberry Cluster"]},
+   {"do": "Kill willowisps for the dew", "at": [["a willowisp", "northkarana"], ["a willowisp", "lakerathe"]], "get": ["Dew of First Light"], "note": "Any willowisp will do."},
+   {"do": "Give the three things to Frosti Bramblebrew", "at": [["Frosti Bramblebrew", "dreadlands", [725, 6700]]], "give": ["Frostbitten Hide", "Emberberry Cluster", "Dew of First Light"], "get": ["Chapter IV, Of Flame and Frost", "Holiday Gift"]}
+  ] }
+ ],
+ "unsure": "An event of the winter 2025. The wiki does not say if it comes back."
+}

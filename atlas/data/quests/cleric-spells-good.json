@@ -1,0 +1,21 @@
+{
+ "id": "cleric-spells-good",
+ "name": "Cleric Spells (Good)",
+ "also": ["Frist Furtun", "Heroic Bond", "Sunskin", "Unswerving Hammer of Faith", "Word of Vigor"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "51+",
+ "era": "Kunark",
+ "start": ["Frist Furtun", "firiona"],
+ "rewards": ["Spell: Heroic Bond", "Spell: Sunskin", "Spell: Unswerving Hammer of Faith", "Spell: Word of Vigor"],
+ "source": "https://wiki.project1999.com/Cleric_Spells_(Good)",
+ "checked": "2026-12-30",
+ "about": "A cleric of Tunare in Firiona Vie trades one rare scroll for another, to be able to go home some day.",
+ "parts": [
+  { "title": "One for another", "steps": [
+   {"do": "Talk to Frist Furtun", "at": [["Frist Furtun", "firiona", [-3551, 3055]]], "say": ["Hail, Frist Furtun", "I am in search of new magiks.", "I have duplicate scrolls."], "note": "In the outpost."},
+   {"do": "Find one of four scrolls in [the ruins of Kunark]", "at": [["", "sebilis"], ["", "charasis"], ["", "karnor"]], "get": ["Spell: Death Pact", "Spell: Reckoning", "Spell: Upheaval", "Spell: Yaulp IV"], "note": "Only one is needed. Strong monsters in the later parts of Kunark have them, and players sell them."},
+   {"do": "Give the scroll to Frist Furtun", "at": [["Frist Furtun", "firiona", [-3551, 3055]]], "give": ["Spell: Death Pact", "Spell: Reckoning", "Spell: Upheaval", "Spell: Yaulp IV"], "get": ["Spell: Heroic Bond", "Spell: Sunskin", "Spell: Unswerving Hammer of Faith", "Spell: Word of Vigor"], "note": "You get one of the four, not one you choose."}
+  ] }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "brain-bite-good",
+ "name": "Brain Bite (Good)",
+ "also": ["Despondo", "Concussion", "Bottle of Swirling Smoke", "Hampton", "Ryla", "Mardon"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "37+",
+ "era": "Kunark",
+ "start": ["Despondo", "firiona"],
+ "rewards": ["Spell: Concussion"],
+ "source": "https://wiki.project1999.com/Brain_Bite_(Good)",
+ "checked": "2026-12-30",
+ "about": "Three friends of a wizard died in Kunark, and their souls are still there. Bring them home and learn the spell they made.",
+ "parts": [
+  { "title": "Three bottles", "steps": [
+   {"do": "Talk to Despondo", "at": [["Despondo", "firiona", [-4007, 2620]]], "say": ["Hail, Despondo", "What's wrong?", "I will rescue their souls.", "Where are the three bottles of entrapment?"], "note": "Teaches wizards in the outpost."},
+   {"do": "Give a peridot, an onyx and a star rose quartz to Despondo", "at": [["Despondo", "firiona", [-4007, 2620]]], "give": ["Peridot", "Onyx", "Star Rose Quartz"], "get": ["Three ornate bottles"], "note": "One at a time. All three can be bought. Look at the bottles: each has a name, Hampton, Ryla or Mardon."}
+  ] },
+  { "title": "Three souls", "steps": [
+   {"do": "Give Hampton's bottle to a human skeleton", "at": [["a human skeleton", "trakanon", [275, -3802]]], "say": ["Hail, a human skeleton"], "get": ["Hampton's soul"], "note": "By the wall north of the ruins. Friendly."},
+   {"do": "Give Ryla's bottle to a human skeleton", "at": [["a human skeleton", "karnor", [100, -590]]], "get": ["Ryla's soul"], "note": "In a cell of the jail, up the stairs and past the room with the hands. May attack, so let someone charm it first."},
+   {"do": "Give Mardon's bottle to a human skeleton", "at": [["a human skeleton", "citymist", [136, -641]]], "get": ["Mardon's soul"], "note": "In the tower of the reavers. Attacks: let someone charm it first."},
+   {"do": "Give the three bottles of smoke to Despondo", "at": [["Despondo", "firiona", [-4007, 2620]]], "give": ["Hampton's soul", "Ryla's soul", "Mardon's soul"], "get": ["Spell: Concussion"], "note": "The scroll is called Brain Bite until it is in your book. The outpost of Firiona Vie will like you better, and Cabilis will like you less."}
+  ] }
+ ]
+}
