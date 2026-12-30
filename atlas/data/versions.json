@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.166",
+  "at": "2026-12-30T22:11Z",
+  "new": [
+   "No two of the named stand inside each other any longer, such as Slizik the Mighty and a ratman guard in The Hole, or High Shaman Grisok and High Shaman Phido in South Karana"
+  ]
+ },
+ {
   "v": "0.1.165",
   "at": "2026-12-30T22:06Z",
   "new": [
