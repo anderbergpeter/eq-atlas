@@ -1,0 +1,10 @@
+// Which textures of the original houses the client lays on as light (flames, panes, halos): it marks them so, and draws them without their black. Written into orig/s/index.json as "glow".
+//   node glow.mjs [zone ...]      all zones with nothing behind it. Several may run at a time: node glow.mjs --part 0/3
+import fs from 'node:fs'; import path from 'node:path'; import { gather } from '../eq/structs.mjs'; import { openS3D, parseWLD } from '../eq/s3d.mjs'; import { EQ } from '../eq/zones.mjs';
+const IDX = path.resolve(import.meta.dirname, '../../orig/s/index.json'), read = () => JSON.parse(fs.readFileSync(IDX, 'utf8')), a = process.argv.slice(2), [k, n] = a[0] === '--part' ? a[1].split('/').map(Number) : [0, 1], all = Object.keys(read()), list = a.length && a[0] !== '--part' ? a : all.filter((_, i) => i % n === k), out = {};
+const LIGHT = new Set([0x0b, 0x17]), log = console.log; console.log = () => {};
+for (const z of list) { const G = gather(z), by = new Map(); if (G.layers.length !== read()[z].layers) { log(z, 'has other textures now:', G.layers.length, 'and', read()[z].layers, '- left out'); continue; }
+  const ways = (src) => { if (!by.has(src)) { const M = new Map(), f = src === 'z' ? z : src; try { for (const m of parseWLD(openS3D(EQ + f + '.s3d').get(f + '.wld')).meshes()) for (const t of m.mats) if (t?.tex && t.method) (M.get(t.tex) || M.set(t.tex, new Set()).get(t.tex)).add(t.method & 0xff); } catch (e) { log(z, f, e.message); } by.set(src, M); } return by.get(src); };
+  const l = G.layers.flatMap((e, i) => { const w = ways(e.src).get(e.name); return w?.size && [...w].every((m) => LIGHT.has(m)) ? [[i, e.name]] : []; }); out[z] = l.map((e) => e[0]); if (l.length) log(z, l.map((e) => e.join(' ')).join(', ')); }
+// read again right before it is written: another part may have been here meanwhile
+const I = read(); for (const z in out) if (out[z].length) I[z].glow = out[z]; else delete I[z].glow; fs.writeFileSync(IDX, JSON.stringify(I)); log(Object.keys(out).length, 'zones'); process.exit(0);

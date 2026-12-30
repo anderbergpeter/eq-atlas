@@ -43,5 +43,6 @@ bard. [Play it here](https://eq-atlas.abacs.workers.dev/greater-faydark/).
 
 ## About
 
-Made by Abacs, Blue server - Europa. This is a fan project with no connection to Daybreak
-or Project 1999. EverQuest belongs to Daybreak Game Company. The public map holds no models or textures from the game client.
+Made by Abacs, Blue server - Europa.
+
+EQ Atlas is a free, unofficial fan project. It is not affiliated with or endorsed by Daybreak Game Company or Project 1999. EverQuest is a registered trademark of Daybreak Game Company LLC. The original textures and models belong to Daybreak Game Company; the rest are our own or CC0. The shapes of the zones are measured from the game and the design of the world belongs to its owners. If you hold rights to anything here and want it changed, use the Feedback button and we will fix it.

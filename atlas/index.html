@@ -19,7 +19,7 @@
   // the first word with the graphics card can take half a second, and nothing on the page answers meanwhile. A worker says it now, while the rest is on its way. js/gfx.js, contact(), waits for it. Not on a phone: a second context is memory it may not have
   if (typeof OffscreenCanvas !== 'undefined' && !matchMedia('(pointer: coarse)').matches) try { const u = URL.createObjectURL(new Blob(["const g=new OffscreenCanvas(1,1).getContext('webgl2',{alpha:true,depth:true,stencil:false,antialias:false,powerPreference:'high-performance'});if(g){g.getExtension('EXT_color_buffer_float');g.getParameter(g.VERSION)}postMessage(1);onmessage=()=>{g&&g.getExtension('WEBGL_lose_context')?.loseContext();close()}"], { type: 'text/javascript' })), w = new Worker(u), p = new Promise((k) => { w.onmessage = w.onerror = k; setTimeout(k, 4000); }); window.hello = async () => { await p; URL.revokeObjectURL(u); setTimeout(() => w.postMessage(0), 1500); setTimeout(() => w.terminate(), 3500); }; } catch {}
 </script>
-<link rel="stylesheet" href="./css/atlas.css?v=1d61d8999b">
+<link rel="stylesheet" href="./css/atlas.css?v=f0e1e58fb5">
 </head>
 <body>
 <div id="view"></div>
@@ -55,7 +55,7 @@
   <button id="b-more" aria-expanded="false" title="Time of day, trees, graphics, help and more">More</button>
 </footer>
 
-<details id="about"><summary>About · <span id="ver">v0.1.153</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p><p class="fine">This site does not use cookies</p></div></details>
+<details id="about"><summary>About · <span id="ver">v0.1.156</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p><p class="fine">This site does not use cookies</p><p class="fine" id="rights">EQ Atlas is a free, unofficial fan project. It is not affiliated with or endorsed by Daybreak Game Company or Project 1999. EverQuest is a registered trademark of Daybreak Game Company LLC. The original textures and models belong to Daybreak Game Company; the rest are our own or CC0. The shapes of the zones are measured from the game and the design of the world belongs to its owners. If you hold rights to anything here and want it changed, use the Feedback button and we will fix it.</p></div></details>
 
 <div id="stick" aria-hidden="true"><i></i></div>
 <button id="jump" title="Jump. In water: rise">Jump</button>
@@ -80,7 +80,7 @@
     <div><dt>Two fingers</dt><dd>Pinch to zoom, from the whole world down to the grass. Twist to turn, slide both up or down to tilt</dd></div>
     <div><dt>At a monster</dt><dd>One finger turns you round it, two bring it closer. Close the card to go on over the map</dd></div>
     <div><dt>Walk</dt><dd>You land where you are. The stick walks, a finger on the picture looks around, Jump jumps and rises in water. In front of someone a sign with the name opens the card. Walk through a zone line to enter. Walk again takes off</dd></div>
-    <div><dt>Floors</dt><dd>The buttons at the right in a dungeon. Zoom out to leave it</dd></div>
+    <div><dt>Dungeons</dt><dd>Leave at the top right, or zoom out</dd></div>
     <div><dt>Search</dt><dd>A zone, a place, a named monster, a quest, or an item and who drops it, for example Lord Nagafen, Bard Epic, Cloak of Flames, or dragon for all of them</dd></div>
     <div><dt>More</dt><dd>Time of day, trees, clouds, shops, graphics and feedback. Lower graphics if it is slow</dd></div>
   </dl>
@@ -101,15 +101,14 @@
     <div><dt>G</dt><dd>Next graphics step. The Graphics slider goes from lowest to very high. Lowest has no shadows and no grass and runs most smoothly on foot. Very high needs a real graphics card, and a browser that uses it: on a Windows computer with two of them, choose High performance for your browser under Settings, System, Display, Graphics, and start it again</dd></div>
     <div><dt>Esc</dt><dd>Closes this box. Otherwise back to the whole world</dd></div>
   </dl>
-  <p class="cred">Unofficial fan project, not affiliated with Daybreak Game Company. EverQuest is a trademark of Daybreak. Textures from ambientCG and Poly Haven (CC0).</p>
   </div>
 </div>
 
 <div id="intro"><h1>EQ Atlas</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
-<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=1d61d8999b","./js/gfx.js":"./js/gfx.js?v=1d61d8999b","./js/hollow.js":"./js/hollow.js?v=1d61d8999b","./js/labels.js":"./js/labels.js?v=1d61d8999b","./js/lines.js":"./js/lines.js?v=1d61d8999b","./js/look.js":"./js/look.js?v=1d61d8999b","./js/mini.js":"./js/mini.js?v=1d61d8999b","./js/mobs.js":"./js/mobs.js?v=1d61d8999b","./js/paint.js":"./js/paint.js?v=1d61d8999b","./js/plants.js":"./js/plants.js?v=1d61d8999b","./js/quests.js":"./js/quests.js?v=1d61d8999b","./js/sky.js":"./js/sky.js?v=1d61d8999b","./js/structs.js":"./js/structs.js?v=1d61d8999b","./js/terrain.js":"./js/terrain.js?v=1d61d8999b","./js/ui.js":"./js/ui.js?v=1d61d8999b","./js/ultra.js":"./js/ultra.js?v=1d61d8999b","./js/visit.js":"./js/visit.js?v=1d61d8999b","./js/walk.js":"./js/walk.js?v=1d61d8999b","./named/figures.js":"./named/figures.js?v=1d61d8999b","./named/idle.js":"./named/idle.js?v=1d61d8999b","./named/facts.js":"./named/facts.js?v=1d61d8999b"}}</script>
-<script>window.V = {"js":"1d61d8999b","data":"4cec78e7db","tex":"5bbd169e2a","version":"0.1.153"};</script>
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=f0e1e58fb5","./js/gfx.js":"./js/gfx.js?v=f0e1e58fb5","./js/hollow.js":"./js/hollow.js?v=f0e1e58fb5","./js/labels.js":"./js/labels.js?v=f0e1e58fb5","./js/lines.js":"./js/lines.js?v=f0e1e58fb5","./js/look.js":"./js/look.js?v=f0e1e58fb5","./js/mini.js":"./js/mini.js?v=f0e1e58fb5","./js/mobs.js":"./js/mobs.js?v=f0e1e58fb5","./js/oldsky.js":"./js/oldsky.js?v=f0e1e58fb5","./js/oldtrees.js":"./js/oldtrees.js?v=f0e1e58fb5","./js/paint.js":"./js/paint.js?v=f0e1e58fb5","./js/plants.js":"./js/plants.js?v=f0e1e58fb5","./js/quests.js":"./js/quests.js?v=f0e1e58fb5","./js/sky.js":"./js/sky.js?v=f0e1e58fb5","./js/structs.js":"./js/structs.js?v=f0e1e58fb5","./js/terrain.js":"./js/terrain.js?v=f0e1e58fb5","./js/ui.js":"./js/ui.js?v=f0e1e58fb5","./js/ultra.js":"./js/ultra.js?v=f0e1e58fb5","./js/visit.js":"./js/visit.js?v=f0e1e58fb5","./js/walk.js":"./js/walk.js?v=f0e1e58fb5","./named/figures.js":"./named/figures.js?v=f0e1e58fb5","./named/idle.js":"./named/idle.js?v=f0e1e58fb5","./named/facts.js":"./named/facts.js?v=f0e1e58fb5"}}</script>
+<script>window.V = {"js":"f0e1e58fb5","data":"55c6da2e2d","tex":"5bbd169e2a","version":"0.1.156","orig":"c6f38a4766"};</script>
 <!-- /stamp -->
 <script>
   // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
@@ -117,7 +116,7 @@
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js?v=1d61d8999b" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=f0e1e58fb5" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 <script id="count">
   // visits are counted on the public address only, and not those of our own test browsers; after the page has loaded, so that it holds nothing up
   // whoever made the page opens it once with ?mine in each browser, and is not counted there from then on; ?mine=0 takes it back. Nothing is kept in the browser of anybody else

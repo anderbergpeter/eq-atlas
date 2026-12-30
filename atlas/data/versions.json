@@ -1,5 +1,36 @@
 [
  {
+  "v": "0.1.156",
+  "at": "2026-12-30T18:37Z",
+  "new": [
+   "The original look always shows the textures of the game untouched. Graphics no longer changes them, so moving the slider does not stutter, and the houses of Greater Faydark come up faster",
+   "A name that is both a sign on the map and somebody who stands there comes up once in the search, not twice, and has one sign in the world"
+  ]
+ },
+ {
+  "v": "0.1.155",
+  "at": "2026-12-30T18:28Z",
+  "new": [
+   "Greater Faydark in the original graphics of the game: houses, trees, air, people and monsters. The new button Original switches between that and our own look; the Graphics slider makes the same textures finer. The ground and the water there are still ours",
+   "In Kelethin, landing with V sets you down on the platform you look at, and Idia and some thirty others stand on their own floor",
+   "The pool of Lord Koi`Doken in the Temple of Veeshan, and pools in Chardok, the Dragon Necropolis and other dungeons, are water that you can dive into",
+   "Ladders can be climbed all the way and let you off at the top",
+   "Skyshrine: the way in is whole rock without the obstacle, and the statue in the pool carries you to Cobalt Scar and back (E or a click)",
+   "Kael: the way between the two gates is long and winding, as wide as the valley. Mountains stand round the spires west of the Dreadlands",
+   "The arena in South Qeynos has its upper floors",
+   "On a phone the choice of floors in a dungeon is gone, only Leave stands there",
+   "In the search preview the figures of the original graphics stand in more light and keep their colours"
+  ]
+ },
+ {
+  "v": "0.1.154",
+  "at": "2026-12-30T17:29Z",
+  "new": [
+   "On foot you no longer sink into the floor in Lavastorm: the bottoms of the ravines carry you there and in the other zones that have them",
+   "You no longer get stuck in the pit between West Commonlands and Kithicor Forest"
+  ]
+ },
+ {
   "v": "0.1.153",
   "at": "2026-12-30T17:06Z",
   "new": [
