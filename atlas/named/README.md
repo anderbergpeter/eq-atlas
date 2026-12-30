@@ -278,7 +278,8 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `lizardman` | the Tae Ew of Cazic-Thule; `gear` sword |
 | `ogre` | every ogre man, built on the body of `troll` (`troll(name, { plain: true })`) with a trunk, a head and fists of its own; `gear` tunic (a shift with a red skull), hide (rolls of hide), mesh (dark rings, straps on arms and feet), plate (steel with a great skull), skull (the bouncers), none is the shirt and short breeches of the shops; horns, spear, sword |
 | `ooze`, `devourer` | the living fluids and the toothed worms of the Howling Stones, and the devourers of the Swamp of No Hope |
-| `gnome-tinker` | a gnome in working clothes; the plain `gnome` with `gear` buns is a lady, with `bald` a man with a moustache, and he can have a tall `cap` or a `helm` of steel |
+| `gnome-tinker` | a gnome in working clothes; the plain `gnome` with `gear` `bald` is a man with a moustache, and he can have a tall `cap` or a `helm` of steel |
+| `gnome-lady` | the women of Ak'Anon; `gear` vest, shirt, breeches, pouch, socks (at work), suit with bands (guildmistresses) or guards (Ami), robe; shoes, bob, fringe, elf |
 | `kerran`, `kerraness`, `basilisk`, `rat` | the kerrans, Shazda Kaekwon, `gear` vest or mail in place of the loincloth; Petrifin of the Rathe Mountains; Flotsam and Jetsam of Dagnor's Cauldron |
 | `armadillo`, `wasp` | Dunedigger of the Northern Desert of Ro; Crookstinger of the Lesser Faydark |
 | `person-vampire`, `person-vampiress` | the vampires of Castle Mistmoore; `gear` coat or shirt, elf, fangs, sword |
