@@ -1,0 +1,22 @@
+{
+ "id": "fire-goblin-runner",
+ "name": "Fire Goblin Runner",
+ "also": ["Narex T`Vem", "Goblin Supply Pouch"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "12+",
+ "era": "Classic",
+ "start": ["Narex T`Vem", "neriakb"],
+ "rewards": ["Featherweight Pouch"],
+ "source": "https://wiki.project1999.com/Fire_Goblin_Runner",
+ "checked": "2026-12-30",
+ "about": "Someone powerful has made camp among the lava and gets supplies from a goblin who runs. Stop the goblin, and leave the powerful one alone.",
+ "parts": [
+  { "title": "The pouch", "steps": [
+   {"do": "Talk to Narex T`Vem", "at": [["Narex T`Vem", "neriakb", [-36, -1144]]], "say": ["Hail, Narex T`Vem", "What duties?", "I will accept the mission."], "note": "In the warriors' guild. Narex must like you at least a little (amiable)."},
+   {"do": "Kill the goblin runner", "at": [["goblin runner", "lavastorm", [989, 1165]], ["goblin runner", "lavastorm", [-245, 364]]], "get": ["Goblin Supply Pouch"], "note": "Level 5 to 6. Runs between the camp of the shadowed men and the camp of the fire goblins. Many have the pouch."},
+   {"do": "Give the pouch to Narex T`Vem", "at": [["Narex T`Vem", "neriakb", [-36, -1144]]], "give": ["Goblin Supply Pouch"], "get": ["Featherweight Pouch"], "note": "You also get experience and a better name with the Indigo Brotherhood."}
+  ] }
+ ],
+ "unsure": "The wiki has two different places for the goblin, and both are here."
+}

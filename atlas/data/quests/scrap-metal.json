@@ -1,0 +1,21 @@
+{
+ "id": "scrap-metal",
+ "name": "Scrap Metal Quest",
+ "also": ["Sanfyrd Featherhead", "Scrap Metal", "rogue clockwork", "Gnome Glow Rod"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Sanfyrd Featherhead", "akanon"],
+ "rewards": ["Earring of Fire Reflection", "Gnome Glow Rod", "Small Scarab Helm", "A rusty weapon"],
+ "source": "https://wiki.project1999.com/Scrap_Metal_Quest",
+ "checked": "2026-12-29",
+ "about": "The scrapyard of Ak'Anon buys metal in loads of four, and pays with whatever has been found among the rubbish.",
+ "parts": [
+  { "title": "The metal", "steps": [
+   {"do": "Talk to Sanfyrd Featherhead", "at": [["Sanfyrd Featherhead", "akanon", [2020, -231]]], "say": ["Hail, Sanfyrd Featherhead"], "optional": true, "note": "In the scrapyard, across the river from the Mines of Malfunction."},
+   {"do": "Kill rogue clockworks for four pieces of Scrap Metal", "at": [["rogue clockwork", "steamfont", [-264, 246]]], "get": ["Scrap Metal"], "note": "Level 3 to 9, by the minotaur caves and the windmills."},
+   {"do": "Give the four pieces to Sanfyrd Featherhead", "at": [["Sanfyrd Featherhead", "akanon", [2020, -231]]], "give": ["Scrap Metal"], "get": ["Earring of Fire Reflection", "Gnome Glow Rod", "Small Scarab Helm", "A rusty weapon"], "note": "Unstacked. You get one thing at random, most often a rusty weapon, and some coins. You also get experience and a better name in Ak'Anon."}
+  ] }
+ ]
+}

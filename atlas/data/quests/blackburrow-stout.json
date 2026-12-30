@@ -1,0 +1,22 @@
+{
+ "id": "blackburrow-stout",
+ "name": "Blackburrow Stout Quest",
+ "also": ["Rueppy Kutpurse", "Gunrich", "Short Beer", "Case of Blackburrow Stout"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Rueppy Kutpurse", "rivervale"],
+ "rewards": ["4 silver and 4 copper"],
+ "source": "https://wiki.project1999.com/Blackburrow_Stout_Quest",
+ "checked": "2026-12-30",
+ "about": "The gnolls brew a stout that Rivervale does not allow, so somebody has to carry it in. The seller is a nervous goblin who waits by the ruins beyond the wall.",
+ "parts": [
+  { "title": "The stout", "steps": [
+   {"do": "Get a Short Beer from [Innkeep Harold]", "at": [["Innkeep Harold", "ecommons", [-186, 117]]], "get": ["Short Beer"], "optional": true, "note": "Only for the talk. No one in Rivervale sells it. Many innkeepers in the Commonlands do, and a brewer can make it."},
+   {"do": "Give the beer to Rueppy Kutpurse", "at": [["Rueppy Kutpurse", "rivervale", [-87, -205]]], "say": ["Hail, Rueppy Kutpurse", "what drink?", "what blackburrow stout?", "I can smuggle"], "give": ["Short Beer"], "optional": true, "note": "In the Fool's Gold, at the back of the ground floor."},
+   {"do": "Talk to Gunrich", "at": [["Gunrich", "misty", [322, 445]]], "say": ["Dark Rivers Flow East"], "get": ["Case of Blackburrow Stout"], "note": "Level 5, by the ruins on the hill just past the wall, to the north. You may have to wait for Gunrich. Say nothing else."},
+   {"do": "Give the case to Rueppy Kutpurse", "at": [["Rueppy Kutpurse", "rivervale", [-87, -205]]], "give": ["Case of Blackburrow Stout"], "get": ["4 silver and 4 copper"], "note": "You also get experience and a better name with the thieves, but a worse one with the merchants of Rivervale."}
+  ] }
+ ]
+}

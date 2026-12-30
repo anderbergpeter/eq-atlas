@@ -1,0 +1,21 @@
+{
+ "id": "bottle-of-red-wine",
+ "name": "Bottle of Red Wine",
+ "also": ["Lokar To`Biath", "Red Wine", "Dark Bargainers"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Lokar To`Biath", "neriakc"],
+ "rewards": ["A better name in Neriak"],
+ "source": "https://wiki.project1999.com/Bottle_of_Red_Wine",
+ "checked": "2026-12-30",
+ "about": "A scribe in the library of Neriak drinks wine in the name of the god of hate. Each bottle makes the merchants and guards of the city like you better, and nobody likes you less for it.",
+ "parts": [
+  { "title": "The wine", "steps": [
+   {"do": "Buy Red Wine from [Innkeep Calen]", "at": [["Innkeep Calen", "ecommons", [315, 4890]]], "get": ["Red Wine"], "note": "It can come from anywhere. Many innkeepers in the Commonlands and Freeport sell it."},
+   {"do": "Give the wine to Lokar To`Biath", "at": [["Lokar To`Biath", "neriakc", [894, -1246]]], "say": ["Hail, Lokar To`Biath", "Are you a Scribe of Dal?", "Why are they Dead?"], "give": ["Red Wine"], "get": ["A better name in Neriak"], "note": "In the room to the left in the library. Up to four bottles at a time, unstacked. Lokar must not be worse than apprehensive to you. You also get a little experience."}
+  ] }
+ ],
+ "unsure": "Strangers need patience. Players have counted from 60 bottles to 900 before the guards let them be, all by race and god."
+}

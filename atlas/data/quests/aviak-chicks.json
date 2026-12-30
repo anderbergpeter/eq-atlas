@@ -1,0 +1,22 @@
+{
+ "id": "aviak-chicks",
+ "name": "Aviak Chicks",
+ "also": ["Bumle Reminjar", "Aviak Chick Talon", "krag chick", "Aviak Talons"],
+ "kind": "quest",
+ "classes": ["Bard", "Cleric", "Druid", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Shaman", "Warrior"],
+ "level": "4+",
+ "era": "Classic",
+ "start": ["Bumle Reminjar", "kaladimb"],
+ "rewards": ["Small Patchwork Boots", "Small Patchwork Cloak", "Small Patchwork Pants", "Small Patchwork Sleeves", "Small Patchwork Tunic"],
+ "source": "https://wiki.project1999.com/Aviak_Chicks",
+ "checked": "2026-12-29",
+ "about": "The birdmen of Butcherblock have made themselves at home on the great statue of Kaladim. The paladins pay for the talons of their young ones, and later for those of the grown.",
+ "parts": [
+  { "title": "The talons", "steps": [
+   {"do": "Talk to Bumle Reminjar", "at": [["Bumle Reminjar", "kaladimb", [1383, 132]]], "say": ["Hail, Bumle Reminjar", "What birdmen", "I will destroy the krag chicks"], "optional": true, "note": "In the dining hall of the paladins' guild."},
+   {"do": "Kill krag chicks for four talons", "at": [["a krag chick", "butcher"], ["an aviak chick", "butcher"]], "get": ["Aviak Chick Talon"], "note": "Level 4, most of them between Kaladim and the docks. The aviak chicks are the same bird under another name."},
+   {"do": "Give the four talons to Bumle Reminjar", "at": [["Bumle Reminjar", "kaladimb", [1383, 132]]], "give": ["Aviak Chick Talon"], "get": ["Small Patchwork Boots", "Small Patchwork Cloak", "Small Patchwork Pants", "Small Patchwork Sleeves", "Small Patchwork Tunic"], "note": "Unstacked. You get one of the five. You also get experience and a better name in Kaladim."}
+  ] }
+ ],
+ "unsure": "The wiki asks for amiable. One player did it at indifferent, others could not."
+}

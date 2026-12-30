@@ -1,0 +1,21 @@
+{
+ "id": "minotaur-horns",
+ "name": "Minotaur Horns",
+ "also": ["Larkon Theardor", "Minotaur Horn", "minotaur slaver", "Bozinite Pestle"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Larkon Theardor", "akanon"],
+ "rewards": ["2 gold"],
+ "source": "https://wiki.project1999.com/Minotaur_Horns",
+ "checked": "2026-12-29",
+ "about": "The magicians of Ak'Anon grind the horns of minotaurs to powder for their tests. Two at a time are paid for, and afterwards there is an errand to Kaladim.",
+ "parts": [
+  { "title": "The horns", "steps": [
+   {"do": "Talk to Larkon Theardor", "at": [["Larkon Theardor", "akanon", [1029, -978]]], "say": ["Hail, Larkon Theardor", "I am a current member of the Library", "I will gather minotaur horns"], "optional": true, "note": "Behind the library, on the right."},
+   {"do": "Kill minotaur slavers for two horns", "at": [["a minotaur slaver", "steamfont"]], "get": ["Minotaur Horn"], "note": "Level 10 to 11, in the minotaur caves. About one in seven has a horn. The guards, the sentries, the hero and the lord can have one too."},
+   {"do": "Give the two horns to Larkon Theardor", "at": [["Larkon Theardor", "akanon", [1029, -978]]], "give": ["Minotaur Horn"], "get": ["2 gold"], "note": "Larkon must not dislike you (indifferent or better). You also get experience and a better name in Ak'Anon."}
+  ] }
+ ]
+}

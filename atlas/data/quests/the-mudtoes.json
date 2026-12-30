@@ -1,0 +1,24 @@
+{
+ "id": "the-mudtoes",
+ "name": "The Mudtoes",
+ "also": ["Furtog Ogrebane", "Boog Mudtoe", "Goob Mudtoe", "Glorin Binfurr", "Ogre War Maul"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Furtog Ogrebane", "kaladima"],
+ "rewards": ["Ogre War Maul"],
+ "source": "https://wiki.project1999.com/The_Mudtoes",
+ "checked": "2026-12-29",
+ "about": "The Mudtoes were ogres with a taste for dwarves, until the father of Furtog Ogrebane ended them. Two are said to have got away, out among the islands.",
+ "parts": [
+  { "title": "The last two", "steps": [
+   {"do": "Talk to Furtog Ogrebane", "at": [["Furtog Ogrebane", "kaladima", [73, 300]]], "say": ["Hail, Furtog Ogrebane", "Who are the Mudtoes?", "I will go searching for the Mudtoes."], "optional": true, "note": "In the warriors' guild."},
+   {"do": "Ask Glorin Binfurr about the Mudtoes", "at": [["Glorin Binfurr", "butcher", [1360, 3263]]], "say": ["Hail, Glorin Binfurr", "What of the Mudtoes?"], "optional": true, "note": "At the end of the docks."},
+   {"do": "Kill Boog Mudtoe", "at": [["Boog Mudtoe", "oot", [1008, -8022]]], "get": ["Ogre Head"], "note": "Level 18. On the island next to that of the Sisters of Erollisi, in the place of the ancient cyclops."},
+   {"do": "Kill Goob Mudtoe", "at": [["Goob Mudtoe", "oot", [900, -6573]]], "get": ["Ogre Head"], "note": "Level 22, a shaman who often casts root. On the island of the seafury cyclops, where Gornit walks."},
+   {"do": "Give both heads to Furtog Ogrebane", "at": [["Furtog Ogrebane", "kaladima", [73, 300]]], "give": ["Ogre Head"], "get": ["Ogre War Maul"], "note": "The two heads look the same, but you need one from each."}
+  ] }
+ ],
+ "unsure": "The wiki says that you get a decent item, sometimes the Ogre War Maul, but not what the other things are."
+}

@@ -1,0 +1,22 @@
+{
+ "id": "halfling-raider-helms",
+ "name": "Halfling Raider Helms",
+ "also": ["Narex T`Vem", "Leatherfoot Raider Skullcap"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "2+",
+ "era": "Classic",
+ "start": ["Narex T`Vem", "neriakb"],
+ "rewards": ["Footman's Voulge"],
+ "source": "https://wiki.project1999.com/Halfling_Raider_Helms",
+ "checked": "2026-12-30",
+ "about": "Halflings have set up camps in the dark forest, and the warriors of Neriak pay for their caps. Four caps, one weapon.",
+ "parts": [
+  { "title": "The caps", "steps": [
+   {"do": "Talk to Narex T`Vem", "at": [["Narex T`Vem", "neriakb", [-36, -1144]]], "say": ["Hail, Narex T`Vem", "What leatherfoot skullcap", "I will collect the bounty"], "optional": true, "note": "In the warriors' guild."},
+   {"do": "Kill halflings for four caps, such as Forley", "at": [["Forley", "nektulos", [-1045, 1264]], ["Cannix", "nektulos", [-1055, 1231]], ["Initiate Abber", "nektulos", [1, 944]], ["Initiate Hart", "nektulos", [564, 1183]], ["Leatherfoot Scout", "nektulos", [994, 608]], ["Leatherfoot Sergeant", "nektulos", [1047, 522]]], "get": ["Leatherfoot Raider Skullcap (drop)"], "note": "Level 1 to 10. Most halflings in the forest can have one."},
+   {"do": "Give the four caps to Narex T`Vem", "at": [["Narex T`Vem", "neriakb", [-36, -1144]]], "give": ["Leatherfoot Raider Skullcap (drop)"], "get": ["Footman's Voulge"], "note": "Narex must not dislike you (indifferent or better). You also get some coin. You also get experience and a better name with the Indigo Brotherhood."}
+  ] }
+ ],
+ "unsure": "The cap has the same name as the magic one that Rivervale gives its own raiders, but it is another item."
+}

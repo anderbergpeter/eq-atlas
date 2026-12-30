@@ -1,0 +1,24 @@
+{
+ "id": "death-of-lyda-nasin",
+ "name": "Death of Lyda Nasin",
+ "also": ["Tani N`Mar", "Giz Dinree", "Lyda Nasin", "Seafarer's Roost"],
+ "kind": "quest",
+ "classes": ["Bard", "Rogue", "Shadow Knight"],
+ "level": "4+",
+ "era": "Classic",
+ "start": ["Tani N`Mar", "neriakc"],
+ "rewards": ["Cinctured Whip", "8 silver"],
+ "source": "https://wiki.project1999.com/Death_of_Lyda_Nasin",
+ "checked": "2026-12-30",
+ "about": "The thieves of Neriak test a newcomer with a murder in a city where no dark elf is welcome. All of it has to happen at night.",
+ "parts": [
+  { "title": "The order", "steps": [
+   {"do": "Talk to Tani N`Mar", "at": [["Tani N`Mar", "neriakc", [666, -1312]]], "say": ["Hail, Tani N`Mar", "I am new to the Hall.", "I am ready to venture to Freeport."], "note": "In the rogues' guild. Gone for an hour around 7 in the evening. The thieves must like you at least a little (amiable)."},
+   {"do": "Talk to Giz Dinree", "at": [["Giz Dinree", "freporte", [-361, -1100]]], "say": ["Hail, Giz Dinree", "Tani sent me"], "optional": true, "note": "By the docks, only from 7 in the evening to 5 in the morning.", "unsure": "A shadow knight was attacked after saying that, even though Giz seemed friendly."}
+  ] },
+  { "title": "The murder", "steps": [
+   {"do": "Kill Lyda Nasin", "at": [["Lyda Nasin", "freporte", [-233, -863]]], "get": ["Human Head"], "note": "Level 3, behind the bar on the second floor of the Seafarer's Roost from 9 in the evening. Do not go in earlier: by day an ogre inside attacks dark elves. Several people in Freeport will like you less."},
+   {"do": "Give the head to Tani N`Mar", "at": [["Tani N`Mar", "neriakc", [666, -1312]]], "give": ["Human Head"], "get": ["Cinctured Whip", "8 silver"], "note": "You also get experience and a better name with the thieves of Neriak."}
+  ] }
+ ]
+}

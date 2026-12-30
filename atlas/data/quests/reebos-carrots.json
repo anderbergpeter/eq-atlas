@@ -1,0 +1,21 @@
+{
+ "id": "reebos-carrots",
+ "name": "Reebo's Carrots",
+ "also": ["Reebo Leafsway", "Blinza Toepopal", "Crate of Fine Carrots"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Reebo Leafsway", "rivervale"],
+ "rewards": ["A few coins"],
+ "source": "https://wiki.project1999.com/Reebo's_Carrots",
+ "checked": "2026-12-30",
+ "about": "The first lesson of the druids in Rivervale smells bad. Look into the crate before you carry it, and think for yourself.",
+ "parts": [
+  { "title": "The carrots", "steps": [
+   {"do": "Talk to Reebo Leafsway", "at": [["Reebo Leafsway", "rivervale", [-128, -423]]], "say": ["Hail, Reebo Leafsway", "I wish to start down the trail to Karana's wisdom."], "get": ["Crate of Rotten Carrots"], "note": "Walks about in the garden by the druids' guild."},
+   {"do": "Give the rotten crate back to Reebo Leafsway", "at": [["Reebo Leafsway", "rivervale", [-128, -423]]], "give": ["Crate of Rotten Carrots"], "get": ["Crate of Fine Carrots"], "note": "That is the lesson. If you take it to Blinza instead you only get it back, and then a Crate of Carrots from Reebo."},
+   {"do": "Give the fine carrots to Blinza Toepopal", "at": [["Blinza Toepopal", "rivervale", [-49, -177]]], "give": ["Crate of Fine Carrots"], "get": ["A few coins"], "note": "In the Fool's Gold. You also get experience and a better name with the thieves, but a slightly worse one with the merchants. Blinza then talks about Jillin's Stew."}
+  ] }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "the-torn-pouch",
+ "name": "The Torn Pouch",
+ "also": ["Toelia Snuckery", "Chomper", "Torn Old Pouch", "Large Ruby"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Toelia Snuckery", "rivervale"],
+ "rewards": ["4 copper"],
+ "source": "https://wiki.project1999.com/The_Torn_Pouch",
+ "checked": "2026-12-30",
+ "about": "A young thief got scared of a deputy and threw something red into the lake. Now it lies on the bottom, or perhaps inside something hungry.",
+ "parts": [
+  { "title": "The ruby", "steps": [
+   {"do": "Talk to Toelia Snuckery", "at": [["Toelia Snuckery", "rivervale", [-28, -198]]], "say": ["Hail, Toelia Snuckery", "I am the new dishwasher.", "Who is Chomper?"], "optional": true, "note": "In the Fool's Gold, upstairs. Toelia must not dislike you (indifferent or better)."},
+   {"do": "Pick up the Torn Old Pouch in [the lake in Rivervale]", "at": [["", "rivervale", [90, -356]]], "get": ["Torn Old Pouch"], "note": "On the bottom."},
+   {"do": "Give the pouch to Toelia Snuckery", "at": [["Toelia Snuckery", "rivervale", [-28, -198]]], "give": ["Torn Old Pouch"], "get": ["4 copper"], "note": "It is empty."},
+   {"do": "Kill Chomper", "at": [["Chomper", "rivervale", [104, -379]]], "get": ["Large Ruby"], "note": "Level 3, a small pink fish. Rare. The other small fish swim in its place, so keep killing them."},
+   {"do": "Give the ruby to Toelia Snuckery", "at": [["Toelia Snuckery", "rivervale", [-28, -198]]], "give": ["Large Ruby"], "get": ["4 copper"], "note": "It is only glass. You also get experience and a better name with the thieves, but a worse one with the merchants of Rivervale."}
+  ] }
+ ]
+}

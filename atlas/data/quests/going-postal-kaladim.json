@@ -1,0 +1,20 @@
+{
+ "id": "going-postal-kaladim",
+ "name": "Going Postal (Kaladim to Kelethin)",
+ "also": ["Kilam Oresinger", "Jakum Webdancer", "League of Antonican Bards", "mail"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Kilam Oresinger", "kaladima"],
+ "rewards": ["8 gold"],
+ "source": "https://wiki.project1999.com/Going_Postal_(Kaladim_to_Kelethin)",
+ "checked": "2026-12-29",
+ "about": "Outside the pub in Kaladim stands a wood elf with a letter for the bards of Kelethin. The way goes through Butcherblock and into the forest, and gives a beginner good money.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Talk to Kilam Oresinger", "at": [["Kilam Oresinger", "kaladima", [104, 221]]], "say": ["Hail, Kilam Oresinger", "What mail", "I am interested", "I will deliver mail to Kelethin"], "get": ["A Bardic Letter (Kelethin)"], "note": "Outside Pub Kal. Kilam is there about half the time."},
+   {"do": "Give the letter to Jakum Webdancer", "at": [["Jakum Webdancer", "gfaydark", [-230, 265]]], "give": ["A Bardic Letter (Kelethin)"], "get": ["8 gold"], "note": "In the guild of the bards. You also get experience."}
+  ] }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "eye-of-stormhammer",
+ "name": "Eye of Stormhammer",
+ "also": ["Beno Targnarle", "Bronin Higginsbot", "Slaythe", "Faldor Hendrys", "Avenger Battle Axe", "Cracked Emerald"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Beno Targnarle", "kaladima"],
+ "rewards": ["Avenger Battle Axe"],
+ "source": "https://wiki.project1999.com/Eye_of_Stormhammer",
+ "checked": "2026-12-29",
+ "about": "The statue of Kazon Stormhammer once had two great gems for eyes. One of them was stolen, and the thief sits in the prison of High Keep. Or so they think in Kaladim.",
+ "parts": [
+  { "title": "The thief", "steps": [
+   {"do": "Talk to Beno Targnarle", "at": [["Beno Targnarle", "kaladima", [84, 404]]], "say": ["What important stormguard matter?", "What eye of stormhammer?"], "get": ["Sealed Note"], "note": "In the north tower of the warriors' guild. Do the quest Cleaner Clockwork first. Beno must like you at least a little (amiable)."},
+   {"do": "Give the note to Jail Clerk Maryl", "at": [["Jail Clerk Maryl", "highkeep", [3, -364]]], "give": ["Sealed Note"], "get": ["Cracked Emerald"], "note": "Near the bank of High Keep. The thief has fled, but left the gem behind, and it is broken."}
+  ] },
+  { "title": "The first shard", "steps": [
+   {"do": "Talk to Bronin Higginsbot", "at": [["Bronin Higginsbot", "misty", [-756, -471]], ["Bronin Higginsbot", "rivervale"]], "say": ["Where is the emerald shard?", "Small favor"], "note": "At the top of the southern tower in Misty Thicket, or in Rivervale. Slaythe comes when you have talked."},
+   {"do": "Kill Slaythe", "at": [["Slaythe", "misty", [1020, 80]]], "get": ["Froglok Leg"], "note": "Level 20. Beyond the great wall, just east of the orc camp. Can backstab hard."},
+   {"do": "Give the leg to Bronin Higginsbot", "at": [["Bronin Higginsbot", "misty", [-756, -471]], ["Bronin Higginsbot", "rivervale"]], "say": ["What second piece of the gem?"], "give": ["Froglok Leg"], "get": ["H.K. 106"], "note": "It is the key to a strongbox."},
+   {"do": "Give the key to Bank Clerk Jaylin", "at": [["Bank Clerk Jaylin", "highkeep", [-29, -338]]], "give": ["H.K. 106"], "get": ["Emerald Shard"], "note": "In the bank under the keep. Jaylin is there about half the time."}
+  ] },
+  { "title": "The second shard", "steps": [
+   {"do": "Talk to Elmion Hendrys", "at": [["Elmion Hendrys", "cauldron", [445, 90]]], "say": ["Hail, Elmion Hendrys", "Where is Faldor?"], "optional": true, "note": "Tells you that Faldor has gone to Qeynos."},
+   {"do": "Kill Faldor Hendrys", "at": [["Faldor Hendrys", "qeynos2", [-85, -134]]], "get": ["Emerald Shard"], "note": "Rare. Walks out through the gate of North Qeynos on the road to the hills, and is sometimes in Crow's Tavern."},
+   {"do": "Combine the shards in the emerald in [North Qeynos]", "at": [["", "qeynos2"]], "give": ["Cracked Emerald", "Emerald Shard"], "get": ["Eye of Stormhammer (Item)"], "note": "Wherever you are. The Cracked Emerald is a small bag with room for both shards."},
+   {"do": "Give the eye to Beno Targnarle", "at": [["Beno Targnarle", "kaladima", [84, 404]]], "give": ["Eye of Stormhammer (Item)"], "get": ["Avenger Battle Axe"], "note": "Only a warrior can use the axe."}
+  ] }
+ ],
+ "unsure": "The wiki asks for amiable, but thinks that Beno must like you very well before you get the axe."
+}

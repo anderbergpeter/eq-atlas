@@ -1,0 +1,22 @@
+{
+ "id": "bone-chips-kaladim",
+ "name": "Bone Chips (Kaladim)",
+ "also": ["Gunlok Jure", "Bone Chips", "dwarf skeleton", "Cromil's Remains"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Gunlok Jure", "kaladimb"],
+ "rewards": ["A piece of small patchwork or tattered armor", "A rusty weapon", "Small Lantern", "Torch"],
+ "source": "https://wiki.project1999.com/Bone_Chips_(Kaladim)",
+ "checked": "2026-12-29",
+ "about": "The dead of the dwarves walk in Butcherblock, and the paladins of Kaladim pay for their bones. It can be done over and over, and has lifted many a beginner, also from other cities, into the good books of the dwarves.",
+ "parts": [
+  { "title": "The bones", "steps": [
+   {"do": "Talk to Gunlok Jure", "at": [["Gunlok Jure", "kaladimb", [1315, 158]]], "say": ["Hail, Gunlok Jure", "I have the courage to battle the undead"], "optional": true, "note": "In the paladins' guild."},
+   {"do": "Kill dwarf skeletons for four Bone Chips", "at": [["a decaying dwarf skeleton", "butcher", [2463, -139]], ["a dwarf skeleton", "butcher"]], "get": ["Bone Chips"], "note": "The decaying ones are level 1 and many stand close to Kaladim. The others are level 5 to 7. Bone Chips from any skeleton in the world will do."},
+   {"do": "Give the four Bone Chips to Gunlok Jure", "at": [["Gunlok Jure", "kaladimb", [1315, 158]]], "give": ["Bone Chips"], "get": ["A piece of small patchwork or tattered armor", "A rusty weapon", "Small Lantern", "Torch"], "note": "Unstacked. You get one thing at random and some silver. You also get experience and a better name in Kaladim."}
+  ] }
+ ],
+ "unsure": "The wiki asks for indifferent, but one player did it while the dwarves were apprehensive."
+}

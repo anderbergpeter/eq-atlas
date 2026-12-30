@@ -1,0 +1,22 @@
+{
+ "id": "fire-beetle-eyes",
+ "name": "Fire Beetle Eyes",
+ "also": ["Noxhil V`Sek", "Fire Beetle Eye Box", "Box of Beetle Eyes"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Noxhil V`Sek", "neriakc"],
+ "rewards": ["Rotgrub Rye", "Neriak Nectar", "16 silver"],
+ "source": "https://wiki.project1999.com/Fire_Beetle_Eyes",
+ "checked": "2026-12-30",
+ "about": "The necromancers of Neriak experiment on eyes, and newcomers get to fetch them. Ten beetles without eyes later, the next errand waits.",
+ "parts": [
+  { "title": "The eyes", "steps": [
+   {"do": "Talk to Noxhil V`Sek", "at": [["Noxhil V`Sek", "neriakc", [1303, -1255]]], "say": ["Hail, Noxhil V`Sek", "What menial tasks?", "Collecting fire beetle eyes?"], "get": ["Fire Beetle Eye Box"], "note": "At the top of the Lodge of the Dead. Noxhil must like you at least a little (amiable)."},
+   {"do": "Kill fire beetles for ten eyes", "at": [["a fire beetle", "nektulos"]], "get": ["Fire Beetle Eye"], "note": "Level 2. About one in four has an eye. The pyre beetles in the same forest have them too."},
+   {"do": "Combine the ten eyes in the box in [Nektulos Forest]", "at": [["", "nektulos"]], "give": ["Fire Beetle Eye"], "get": ["Box of Beetle Eyes"], "note": "Wherever you are."},
+   {"do": "Give the full box to Noxhil V`Sek", "at": [["Noxhil V`Sek", "neriakc", [1303, -1255]]], "give": ["Box of Beetle Eyes"], "get": ["Rotgrub Rye", "Neriak Nectar", "16 silver"], "note": "Food or drink and some coin. You also get experience and a better name with the Dead, but a worse one with the king's own people. Now you can go on with Mammoth Tusks Quest."}
+  ] }
+ ]
+}

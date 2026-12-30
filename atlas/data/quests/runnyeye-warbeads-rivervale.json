@@ -1,0 +1,21 @@
+{
+ "id": "runnyeye-warbeads-rivervale",
+ "name": "Runnyeye Warbeads (Rivervale)",
+ "also": ["Sheriff Roglio", "RunnyEye Warbeads", "goblin"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Sheriff Roglio", "rivervale"],
+ "rewards": ["Bixie Berry Buns", "Tagglefoot Tingle Drink", "8 silver"],
+ "source": "https://wiki.project1999.com/Runnyeye_Warbeads_(Rivervale)",
+ "checked": "2026-12-30",
+ "about": "The goblins of Runnyeye have found a way over the great wall. The sheriff counts them by the bloody necklaces that the deputies bring home.",
+ "parts": [
+  { "title": "The beads", "steps": [
+   {"do": "Talk to Sheriff Roglio", "at": [["Sheriff Roglio", "rivervale", [92, -153]]], "say": ["Hail, Sheriff Roglio", "What danger?"], "optional": true, "note": "In the bank building, upstairs."},
+   {"do": "Kill goblin warriors for four necklaces", "at": [["a goblin warrior", "misty", [241, 578]], ["a goblin warrior", "misty", [-331, 1100]], ["a goblin warrior", "misty", [-1080, 471]]], "get": ["RunnyEye Warbeads"], "note": "Level 4, beyond the wall. About one in ten has it. The other goblins there can have it too, but not the whelps."},
+   {"do": "Give the four necklaces to Sheriff Roglio", "at": [["Sheriff Roglio", "rivervale", [92, -153]]], "give": ["RunnyEye Warbeads"], "get": ["Bixie Berry Buns", "Tagglefoot Tingle Drink", "8 silver"], "note": "Roglio must like you at least a little (amiable). You get all of it. You also get experience and a better name in Rivervale."}
+  ] }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "miners-cap",
+ "name": "Miner's Cap",
+ "also": ["Jeet", "Cleaner VII", "Miners Cap 628", "Scrap Metal"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "4+",
+ "era": "Classic",
+ "start": ["Jeet", "kaladimb"],
+ "rewards": ["Miners Cap 628"],
+ "source": "https://wiki.project1999.com/Miner's_Cap",
+ "checked": "2026-12-29",
+ "about": "The metal rat in the mines of Kaladim eats the gems before the miners can get at them. Smash it, and the thieves' guild gives you the cap of a real miner. Only a dwarf can wear it.",
+ "parts": [
+  { "title": "The metal rat", "steps": [
+   {"do": "Ask Jeet about the cleaner", "at": [["Jeet", "kaladimb", [563, 193]]], "say": ["What cleaner"], "optional": true, "note": "Outside the bank. Jeet speaks of it only at kindly, but takes the scrap at indifferent."},
+   {"do": "Kill Cleaner VII", "at": [["Cleaner VII", "kaladimb", [761, 289]]], "get": ["Scrap Metal"], "note": "Level 4. Comes in the place of a giant rat in the mines under the bank, about one time in three."},
+   {"do": "Give the metal to Jeet", "at": [["Jeet", "kaladimb", [563, 193]]], "give": ["Scrap Metal"], "get": ["Miners Cap 628"], "note": "Beno Targnarle in South Kaladim gives a Knight Card for the same scrap, so choose."}
+  ] }
+ ]
+}

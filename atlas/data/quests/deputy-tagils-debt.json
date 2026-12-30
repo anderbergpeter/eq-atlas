@@ -1,0 +1,21 @@
+{
+ "id": "deputy-tagils-debt",
+ "name": "Deputy Tagil's Debt",
+ "also": ["Uner Gnarltrunk", "Deputy Tagil", "jumjum"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Uner Gnarltrunk", "rivervale"],
+ "rewards": ["Carrot", "Fishing Pole", "Pine Needles", "Potion of Wisdom"],
+ "source": "https://wiki.project1999.com/Deputy_Tagil's_Debt",
+ "checked": "2026-12-30",
+ "about": "A deputy ran through a field after a thief and trampled the jumjum. The deputy promised to pay for it, and a small note may help remember.",
+ "parts": [
+  { "title": "The debt", "steps": [
+   {"do": "Talk to Uner Gnarltrunk", "at": [["Uner Gnarltrunk", "rivervale", [-125, -394]]], "say": ["Hail, Uner Gnarltrunk", "Who is Deputy Tagil?"], "get": ["A Note"], "note": "In the druids' guild, at the farm. Uner must like you at least a little (amiable)."},
+   {"do": "Give the note to Deputy Tagil", "at": [["Deputy Tagil", "misty", [480, -2483]]], "give": ["A Note"], "get": ["Deputy Tagil's Payment"], "note": "Guards the way into Rivervale. Other deputies stand in the same place, so Tagil may not be there."},
+   {"do": "Give the payment to Uner Gnarltrunk", "at": [["Uner Gnarltrunk", "rivervale", [-125, -394]]], "give": ["Deputy Tagil's Payment"], "get": ["Carrot", "Fishing Pole", "Pine Needles", "Potion of Wisdom"], "note": "You get one of these at random and 12 copper. Both halves give experience, so many young halflings run it again and again."}
+  ] }
+ ]
+}

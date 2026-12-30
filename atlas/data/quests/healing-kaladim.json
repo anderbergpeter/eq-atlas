@@ -1,0 +1,19 @@
+{
+ "id": "healing-kaladim",
+ "name": "Healing (Kaladim)",
+ "also": ["Nultal Malfoot", "heal"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Nultal Malfoot", "kaladimb"],
+ "rewards": ["You are healed"],
+ "source": "https://wiki.project1999.com/Healing_Quest",
+ "checked": "2026-12-29",
+ "about": "Hurt in the mines, or by the goblins outside? The clerics of Kaladim bind your wounds for a small gift.",
+ "parts": [
+  { "title": "The healing", "steps": [
+   {"do": "Give 3 gold to Nultal Malfoot", "at": [["Nultal Malfoot", "kaladimb", [798, 158]]], "say": ["Hail, Nultal Malfoot", "I need healing."], "give": ["3 gold"], "get": ["You are healed"], "note": "In the clerics' guild. You get back 65 hit points."}
+  ] }
+ ]
+}

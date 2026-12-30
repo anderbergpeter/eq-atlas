@@ -1,0 +1,21 @@
+{
+ "id": "blyle-bundins-head",
+ "name": "Blyle Bundin's Head",
+ "also": ["Hogunk Ventille", "Blyle Bundin", "Dwarf Head", "Rusty Axe", "Stormguard"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "7+",
+ "era": "Classic",
+ "start": ["Hogunk Ventille", "kaladima"],
+ "rewards": ["A bronze weapon", "6 gold"],
+ "source": "https://wiki.project1999.com/Blyle_Bundin's_Head",
+ "checked": "2026-12-29",
+ "about": "A guard of the Stormguard has left the post in Butcherblock and run. Hogunk Ventille wants the deserter's axe back, and the head with it.",
+ "parts": [
+  { "title": "The deserter", "steps": [
+   {"do": "Talk to Hogunk Ventille", "at": [["Hogunk Ventille", "kaladima", [142, 306]]], "say": ["Hail, Hogunk Ventille", "I am a warrior of the Stormguard"], "optional": true, "note": "In the stands of the arena in the warriors' guild."},
+   {"do": "Kill Blyle Bundin", "at": [["Blyle Bundin", "butcher", [165, 2476]], ["Blyle Bundin", "butcher", [17, 2441]], ["Blyle Bundin", "butcher", [120, 2042]], ["Blyle Bundin", "butcher", [115, 1765]], ["Blyle Bundin", "butcher", [1272, 2039]]], "get": ["Dwarf Head", "Rusty Axe"], "note": "Level 7. Walks between the empty guard post, the bandit camp and the way to the docks. The citizens of Kaladim like you less for it."},
+   {"do": "Give the head and the axe to Hogunk Ventille", "at": [["Hogunk Ventille", "kaladima", [142, 306]]], "give": ["Dwarf Head", "Rusty Axe"], "get": ["A bronze weapon", "6 gold"], "note": "Only the axe from Blyle Bundin will do, not any rusty axe. You also get experience and a better name in Kaladim."}
+  ] }
+ ]
+}

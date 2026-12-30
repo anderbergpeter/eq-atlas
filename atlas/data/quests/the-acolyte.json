@@ -1,0 +1,23 @@
+{
+ "id": "the-acolyte",
+ "name": "The Acolyte",
+ "also": ["Gapeers Johhanis", "Algae Covered Flesh", "Swollen Flesh", "Waterlogged Flesh", "Acolyte's Anklet"],
+ "kind": "quest",
+ "classes": ["Cleric", "Druid"],
+ "level": "14+",
+ "era": "Velious",
+ "start": ["Gapeers Johhanis", "rivervale"],
+ "rewards": ["Acolyte's Anklet"],
+ "source": "https://wiki.project1999.com/The_Acolyte",
+ "checked": "2026-12-30",
+ "about": "You startle a scholar among the glass jars, and they break. Now you owe three samples of drowned flesh from three waters, and all of it still walks.",
+ "parts": [
+  { "title": "Three samples", "steps": [
+   {"do": "Talk to Gapeers Johhanis", "at": [["Gapeers Johhanis", "rivervale", [-240, -412]]], "say": ["Hail, Gapeers Johhanis", "What specimens?", "What do I owe you?", "What special samples?", "I will do this for you."], "optional": true, "note": "In the clerics' guild."},
+   {"do": "Kill zombie sailors", "at": [["a zombie sailor", "erudsxing", [-1157, 2108]]], "get": ["Algae Covered Flesh"], "note": "Level 10, by the sunken ship. About every second one has it."},
+   {"do": "Kill Greenblood zombies", "at": [["Greenblood zombie", "feerrott", [-629, 738]], ["Greenblood zombie", "feerrott", [-716, 722]], ["Greenblood zombie", "feerrott", [-175, 788]]], "get": ["Swollen Flesh"], "note": "Level 11, in the water. About every second one has it."},
+   {"do": "Kill drowned citizens", "at": [["a drowned citizen", "freportw", [-592, -885]]], "get": ["Waterlogged Flesh"], "note": "Level 11, four of them in a flooded cistern in the tunnels under the city. There is a secret wall in the south, by the west gate. They attack together."},
+   {"do": "Give the three samples to Gapeers Johhanis", "at": [["Gapeers Johhanis", "rivervale", [-240, -412]]], "give": ["Algae Covered Flesh", "Swollen Flesh", "Waterlogged Flesh"], "get": ["Acolyte's Anklet"], "note": "Only dwarves, halflings and gnomes can wear it. You also get experience and a better name in Rivervale."}
+  ] }
+ ]
+}

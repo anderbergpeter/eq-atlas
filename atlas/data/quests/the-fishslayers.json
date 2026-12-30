@@ -1,0 +1,25 @@
+{
+ "id": "the-fishslayers",
+ "name": "The Fishslayers",
+ "also": ["Marshal Lanena", "Wickystick", "Fiddy Bobick", "Piranha Tooth", "Piranha Bag", "Rantho Rapier"],
+ "kind": "quest",
+ "classes": ["Druid", "Paladin", "Rogue", "Warrior"],
+ "level": "4+",
+ "era": "Classic",
+ "start": ["Marshal Lanena", "rivervale"],
+ "rewards": ["Rantho Rapier", "1 gold and 8 silver"],
+ "source": "https://wiki.project1999.com/The_Fishslayers",
+ "checked": "2026-12-30",
+ "about": "Something eats all the fish in the lake of Rivervale. Fiddy Bobick has sailed every sea and knows a piranha when it bites.",
+ "parts": [
+  { "title": "The piranhas", "steps": [
+   {"do": "Talk to Marshal Lanena", "at": [["Marshal Lanena", "rivervale", [90, -174]]], "say": ["Hail, Marshal Lanena", "I am a new deputy", "What small problem?"], "optional": true, "note": "In the bank building, upstairs."},
+   {"do": "Talk to Fiddy Bobick", "at": [["Fiddy Bobick", "rivervale", [19, -428]]], "say": ["Hail, Fiddy Bobick", "Wickystick sent me"], "optional": true, "note": "Runs between the shop and the dock, and stops when you hail."},
+   {"do": "Kill large piranhas for five teeth", "at": [["a large piranha", "rivervale", [134, -314]], ["a large piranha", "rivervale", [161, -407]]], "get": ["Piranha Tooth"], "note": "Level 6, in the lake. Fewer than one in five has a tooth. Trout swim in their places, so kill those too. The teeth cannot be traded."},
+   {"do": "Give one tooth to Marshal Lanena", "at": [["Marshal Lanena", "rivervale", [90, -174]]], "give": ["Piranha Tooth"], "get": ["Piranha Bag"], "note": "You also get experience and a better name in Rivervale."},
+   {"do": "Combine four teeth in the bag in [Rivervale]", "at": [["", "rivervale"]], "give": ["Piranha Tooth"], "get": ["Piranha Bag"], "note": "Wherever you are."},
+   {"do": "Give the full bag to Marshal Lanena", "at": [["Marshal Lanena", "rivervale", [90, -174]]], "give": ["Piranha Bag"], "get": ["Rantho Rapier"], "note": "A light sword for two hands, for dwarves, halflings and gnomes."},
+   {"do": "Give any teeth that are left to Fiddy Bobick", "at": [["Fiddy Bobick", "rivervale", [19, -428]]], "give": ["Piranha Tooth"], "get": ["1 gold and 8 silver"], "optional": true, "note": "For each tooth. You also get experience and a better name in Rivervale."}
+  ] }
+ ]
+}
