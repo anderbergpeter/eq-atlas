@@ -10,7 +10,7 @@ import { over, X, both } from './folkkit.mjs';
 import { fb, wear, front, boots, cuff } from './wearkit.mjs';
 import { kit, cloth, layers, bands, stroke, strip } from './dresskit.mjs';
 export default () => {
-  const B = strip(townsman('elf-man', { body: { slope: .20, m: .16, w: .67, headS: .92 }, J: { sh: [.525, 5.08, -.03], el: [.745, 4.08, -.12], wr: Object.assign([.84, 3.14, .20], { R: [-.80, 3.24, .42] }) }, face: { jaw: .94, cheek: 1.05, nose: .95, brow: 1.0 } }), ['mane', 'short', 'goatee', 'elf'], {
+  const B = strip(townsman('elf-man', { body: { rear: .5, slope: .20, m: .16, w: .67, headS: .92 }, J: { sh: [.525, 5.08, -.03], el: [.745, 4.08, -.12], wr: Object.assign([.84, 3.14, .20], { R: [-.80, 3.24, .42] }) }, face: { jaw: .94, cheek: 1.05, nose: .95, brow: 1.0 } }), ['mane', 'short', 'goatee', 'elf'], {
     shirt: { c: '#5a1414', kind: 'cloth', grain: 1.8 }, bib: { c: '#8a8a76', kind: 'cloth', grain: 1.7 }, trousers: { c: '#33352a', kind: 'cloth', grain: 1.8 }, boot: { c: '#14161c', kind: 'leather', grain: 3 }, coat: { c: '#1a1c48', kind: 'cloth', grain: 1.7 }, trim: { c: '#8a1616', kind: 'cloth', grain: 1.8 }, edge: { c: '#1e4a2c', kind: 'cloth', grain: 1.8 }, leather: { c: '#3e3018', kind: 'leather', grain: 1.8 }, gold: { c: '#b8923c', kind: 'metal', rough: .36 }, dark: { c: '#15110e', kind: 'leather', grain: 2 } });
   const K = kit(B), S = B.S, J = B.J, col = (x, z) => 5.50 - (z > 0 ? .06 : 0), vee = (d, w = .14) => (x, z) => 5.44 - (z > 0 ? d * Math.max(0, 1 - Math.abs(x) / w) : 0);
   /** a cloth hanging before or behind from the belt: x its middle, w half its width there and at the foot */

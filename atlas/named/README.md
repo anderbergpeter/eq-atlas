@@ -222,6 +222,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `kodiak`, `yakman`, `shardwurm` | Icetooth and Grizznot, bears though the wiki calls them walrus men; Yaka Razorhoof; Shardtooth |
 | `orc-rygorr` | the orcs of Ry`Gorr in the Eastern Wastes |
 | `wolf`, `panther`, `tiger`, `leopard`, `mammoth`, `brontotherium`, `turtle` | Icehackle; Midnight; the tigers; the Prowler of the Jungle; Tantor; Strong Horn; Lodizal |
+| `lion` | the young lion in the pen in South Qeynos; `mane` |
 | `avatar` in stone | The Statue of Rallos Zek |
 | `cazic`, `innoruuk`, `tunare` | the gods in their planes |
 | `velketor`, `venril`, `dain`, `maestro`, `kedge` | Velketor the Sorcerer, Venril Sathir, Dain Frostreaver IV, the Maestro of Rancor, Phinigel Autropos |
@@ -286,10 +287,11 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `shortman`, `shortwoman` | the same clothes on dwarves and coldain, 5.5 at `size` .93; the men have a `longbeard` too |
 | `elf-man` | the men of Neriak (`shirt`, `bib`, `trousers`, `boots`; or `doublet`, `hose`, `tails`), of Felwithe (`coat`, `girdle`, `loincloth`, `sandals`; or `quilt`, `bracers`, `trousers`, `shoes`) and of Kelethin (`smock`, `armbands`; or `tunic`, `tree`, `stripes`, `hose`, and `sleeves` of another colour) |
 | `elf-lady` | the women of Felwithe (`band`, `skirt`, `girdle`; or `coat`, `skirt`, `pendant`, `hems`, `headcloth`) and of Erudin (`halter`, `sleeves`, `gloves`, `rings`, `skirt`, `border`, `belt`, `circlet`) |
-| `ranger-lady` | women in leather: wood elves (`halter`, `tights`; or `corset`, `sleeves`, `bracers`, `trousers`, `boots`), dark elves (`coat`, `gilt`, `slashed`), humans (`corset`, `gloves`, `trousers`, `wraps`, `shoes`) and `mail` |
+| `ranger-lady` | women in leather: wood elves (`halter`, `tights`; or `corset`, `sleeves`, `bracers`, `trousers`, `boots`), dark elves (`coat`, `gilt`, `slashed`), humans (`corset`, `gloves`, `trousers`, `wraps`, `shoes`), the women among the monks (`bandeau`) and `mail` |
 | `barbarian-lady` | the women of Halas: `top`, `skirt`, `belt`, `shoes`; or `wrap`, `rings`, `tartan`, `boots`, `paint`; armed `leather` or `cuirass`, `greaves`, `edge`, `trews` |
 | `dwarf-man`, `dwarf-lady` | Kaladim: `shirt`, `overall`, `plaid`, `stockings`, `shoes`, or `vest`, `wraps`, `belt`, `trousers`; she `shirt`, `smock`, `flaps`, `trousers`, `fur`, `boots`, or `vest`, `yoke`, `gloves`. Thurgadin: `tee`, `furvest`, `bandages`, `cuffs`, `tattoo`; she `tank`, `sleeves`, `belt`, `shorts`, `hose`, `necklace` |
-| `fighter` | men of the towns who go armed: `cuirass` and `banded`, or `hauberk` and `mailhose`, or `chain`, `trousers` and `greaves`; `belt`, `bracers`, `shoes`, `boots` |
+| `fighter` | men of the towns who go armed: `cuirass` and `banded`, or `hauberk` and `mailhose`, or `chain`, `trousers` and `greaves`; `belt`, `bracers`, `shoes`, `boots`; the monks: `gi` and `harness` |
+| `guard` | the town watch: `qeynos`, `highpass` or `freeport`; `boots` (Qeynos and Highpass), `helm`, `sword`, `shield` |
 | `ogress`, `trollwoman` | the women of Oggok and Grobb; `ogress` has `gear` tunic, hide, mesh, none is the dress of the shops; `trollwoman` is built on `troll` (`troll(name, { lady: true })`) and is bald as he is |
 | `othmir` | the otters of Cobalt Scar in their white hooded coats |
 | `goblin` | the goblins of Solusek's Eye; `gear` sword |

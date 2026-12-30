@@ -10,7 +10,7 @@ import { fb, wear, front, boots, cuff } from './wearkit.mjs';
 import { kit, cloth, layers, bands, strip } from './dresskit.mjs';
 import { stout } from './stoutkit.mjs';
 export default () => {
-  const B = strip(townsman('dwarf-man', { long: true, hand: 1.32, curl: [1.15, 1.35], body: { m: .40, w: .78, headS: 1.14, head: [0, 5.98, .12] }, face: { nose: 1.5, noseW: 1.55, cheek: 1.35, brow: 1.75, slant: .65, open: .0165, jaw: 1.15, ear: .85, age: .4 }, J: { sh: [.62, 5.06, -.03], el: [.90, 4.12, -.12], wr: Object.assign([1.00, 3.28, .20], { R: [-.96, 3.36, .40] }) } }), ['short', 'mane', 'bowl', 'longbeard'], {
+  const B = strip(townsman('dwarf-man', { long: true, hand: 1.32, curl: [1.15, 1.35], body: { rear: .5, m: .40, w: .78, headS: 1.14, head: [0, 5.98, .12] }, face: { nose: 1.5, noseW: 1.55, cheek: 1.35, brow: 1.75, slant: .65, open: .0165, jaw: 1.15, ear: .85, age: .4 }, J: { sh: [.62, 5.06, -.03], el: [.90, 4.12, -.12], wr: Object.assign([1.00, 3.28, .20], { R: [-.96, 3.36, .40] }) } }), ['short', 'mane', 'bowl', 'longbeard'], {
     shirt: { c: '#6a6444', kind: 'cloth', grain: 1.8 }, overall: { c: '#7a3416', kind: 'leather', grain: 2.6 }, plaid: { c: '#6a4420', kind: 'cloth', grain: 1.8 }, trousers: { c: '#3e3a34', kind: 'cloth', grain: 1.7 }, shoe: { c: '#121112', kind: 'leather', grain: 3 }, steel: { c: '#a8acb0', kind: 'metal', rough: .32 }, vest: { c: '#1a2024', kind: 'leather', grain: 2 }, fur: { c: '#c0beb2', kind: 'cloth', grain: 1.2 }, brass: { c: '#b8923c', kind: 'metal', rough: .36 }, tattoo: { c: '#3a5a6a', kind: 'flesh', grain: 2.6 } });
   const K = kit(B), S = B.S, J = B.J, T = B.T, open = (d, w = .22) => (x, z) => 5.46 - (z > 0 ? d * Math.max(0, 1 - Math.abs(x) / w) : 0);
   // ---------- Kaladim, the craftsmen ----------
