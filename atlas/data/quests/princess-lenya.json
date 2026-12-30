@@ -33,7 +33,7 @@
    {"do": "Give the tunic to Marlin Shirtov", "at": [["Marlin Shirtov", "highpass", [396, -231]]], "say": ["Hail, Marlin Shirtov", "Who is Princess Lenya Thex?"], "give": ["Silk Evening Tunic"], "get": ["Brass Key"], "note": "In room six at Rooster's, from 9 in the evening. You need not kill the locksmith, whatever Anna says."}
   ] },
   { "title": "The princess", "steps": [
-   {"do": "Give the food to a royal fish", "at": [["a royal fish", "lakerathe", [3777, 2185]], ["a royal fish", "lakerathe", [2487, 870]]], "say": ["Hail, a royal fish"], "give": ["Fish Food"], "note": "It turns into the princess. Never kill the fish: nearly every high elf in the world would hate you."},
+   {"do": "Give the food to a royal fish", "at": [["a royal fish", "lakerathe", [2487, 870]], ["a royal fish", "lakerathe", [3777, 2185]]], "say": ["Hail, a royal fish"], "give": ["Fish Food"], "note": "It turns into the princess. Never kill the fish: nearly every high elf in the world would hate you."},
    {"do": "Give the key and the bracer to Princess Lenya Thex", "at": [["Princess Lenya Thex", "lakerathe", [3777, 2185]], ["Princess Lenya Thex", "lakerathe", [2487, 870]]], "say": ["Hail, Princess Lenya Thex"], "give": ["Brass Key", "Tearon's Bracer"], "get": ["Royal Amulet of Thex"], "note": "Where the fish was."},
    {"do": "Give the amulet and the suite key to Tearon Bleanix", "at": [["Tearon Bleanix", "highkeep", [15, 50]]], "give": ["Royal Amulet of Thex", "Highkeep Royal Suite"], "get": ["Silent Watch Shield"], "note": "Step out into the hallway while the trade is open, or you are locked in without a key."}
   ] }

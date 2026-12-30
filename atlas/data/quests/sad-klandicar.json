@@ -7,13 +7,13 @@
  "level": "1+",
  "era": "Velious",
  "start": ["Klandicar", "westwastes"],
- "rewards": ["Nothing known"],
+ "rewards": [],
  "source": "https://wiki.project1999.com/Sad_Klandicar",
  "checked": "2026-12-30",
  "about": "One of the oldest dragons is tired of the world and will talk about it with anyone who dares to come near.",
  "parts": [
   { "title": "A tired dragon", "steps": [
-   {"do": "Talk to Klandicar", "at": [["Klandicar", "westwastes", [-2775, -233]]], "say": ["Hail, Klandicar", "What flood?", "Why will you not be around to see it?", "When did you fly free?", "How can you say it is long past?", "Why not cast off the shackles?", "What of the Kromzek?", "What about the Coldain?"], "get": ["Nothing known"], "note": "He looks at even small people without harm as long as the dragons do not hate you."}
+   {"do": "Talk to Klandicar", "at": [["Klandicar", "westwastes", [-2775, -233]]], "say": ["Hail, Klandicar", "What flood?", "Why will you not be around to see it?", "When did you fly free?", "How can you say it is long past?", "Why not cast off the shackles?", "What of the Kromzek?", "What about the Coldain?"], "note": "He looks at even small people without harm as long as the dragons do not hate you."}
   ] }
  ],
  "unsure": "No one knows how to go on from here, or if there is a quest at all."

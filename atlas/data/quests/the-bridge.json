@@ -18,7 +18,7 @@
   ] },
   { "title": "Three engineers", "steps": [
    {"do": "Kill Purchin Oddsbot", "at": [["Purchin Oddsbot", "highkeep", [135, -320]]], "get": ["Human Decapitated Head"], "note": "By the jail in High Keep."},
-   {"do": "Kill Jogl Doobraugh", "at": [["Jogl Doobraugh", "steamfont", [110, -850]]], "get": ["Gnome Decapitated Head"], "note": "In the Steamfont Mountains. The machine beside does not help. Most of Ak'Anon will like you less."},
+   {"do": "Kill Jogl Doobraugh", "at": [["Jogl Doobraugh", "steamfont", [-157, -495]]], "get": ["Gnome Decapitated Head"], "note": "In the Steamfont Mountains. The machine beside does not help. Most of Ak'Anon will like you less."},
    {"do": "Kill Trantor Everhot", "at": [["Trantor Everhot", "kaladimb", [400, -150]]], "get": ["Dwarf Decapitated Head"], "note": "In Everhot Forge in North Kaladim. Most of Kaladim will like you less."},
    {"do": "Give the list and the three heads to Weligon Steelherder", "at": [["Weligon Steelherder", "erudnext", [-1040, -395]]], "give": ["A Sealed List", "Human Decapitated Head", "Gnome Decapitated Head", "Dwarf Decapitated Head"], "get": ["Deep Six Cutlass"], "note": "Weligon seems to need to like you at least a little (amiable). The harpoon is no longer given to anyone. You also get experience and a better name with the Deepwater Knights."}
   ] }
