@@ -1,0 +1,28 @@
+{
+ "id": "series-c-black-boxes",
+ "name": "Series C Black Boxes",
+ "also": ["Manik Compolten", "Clockwork XIIC", "Clockwork XVIIC", "Clockwork XXVIC", "Clockwork XXVIIC", "Jogl Doobraugh", "Daily Log"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Manik Compolten", "akanon"],
+ "rewards": ["A better name in Ak'Anon"],
+ "source": "https://wiki.project1999.com/Series_C_Black_Boxes",
+ "checked": "2026-12-29",
+ "about": "Four mechanical spiders of the C series keep a record of all that happens in Ak'Anon. New warriors are sent to collect it. A walk through the whole city, and the way into two more quests.",
+ "parts": [
+  { "title": "Four boxes", "steps": [
+   {"do": "Talk to Manik Compolten", "at": [["Manik Compolten", "akanon", [902, -470]]], "say": ["Hail, Manik Compolten", "I am a new warrior"], "get": ["Shiny Card"], "note": "In the warriors' guild. You get one card at a time, so come back for a new one after each box. Manik must like you at least a little (amiable)."},
+   {"do": "Give a card to Clockwork XIIC", "at": [["Clockwork XIIC", "akanon", [1314, -380]]], "give": ["Shiny Card"], "get": ["Blackbox XIIC"], "note": "On an island at the top of the waterfalls."},
+   {"do": "Give a card to Clockwork XVIIC", "at": [["Clockwork XVIIC", "akanon", [238, -46]], ["Clockwork XVIIC", "akanon", [2045, -354]]], "give": ["Shiny Card"], "get": ["Blackbox XVIIC"], "note": "At night on the wall by the way in from Steamfont. From 6 in the morning to 8 in the evening outside the Mines of Malfunction."},
+   {"do": "Give a card to Clockwork XXVIC", "at": [["Clockwork XXVIC", "akanon", [762, -175]]], "give": ["Shiny Card"], "get": ["Blackbox XXVIC"], "note": "In the palace, outside the room of the king."},
+   {"do": "Give a card to Clockwork XXVIIC", "at": [["Clockwork XXVIIC", "akanon", [1783, -385]], ["Clockwork XXVIIC", "akanon", [1988, -544]]], "give": ["Shiny Card"], "get": ["Blackbox XXVIIC"], "note": "Walks between the paddle wheel and the Mines of Malfunction, where evil gnomes live."}
+  ] },
+  { "title": "The log", "steps": [
+   {"do": "Give the four boxes to Manik Compolten", "at": [["Manik Compolten", "akanon", [902, -470]]], "give": ["Blackbox XIIC", "Blackbox XVIIC", "Blackbox XXVIC", "Blackbox XXVIIC"], "get": ["Blackbox XXVIIC"], "note": "You get one of them back, to be read."},
+   {"do": "Give the box to Jogl Doobraugh", "at": [["Jogl Doobraugh", "steamfont", [-157, -495]]], "say": ["Hail, Jogl Doobraugh"], "give": ["Blackbox XXVIIC"], "get": ["Daily Log"], "note": "Walks by the windmills with a spider called Charlotte."},
+   {"do": "Give the log to Drekon Vebnebber", "at": [["Drekon Vebnebber", "akanon", [866, -475]]], "say": ["Hail, Drekon Vebnebber"], "give": ["Daily Log"], "get": ["A better name in Ak'Anon"], "note": "Next door to Manik. There are two logs. Number 5663172 leads to Red V Clockwork, number 5673172 to Duster Models. For the second, be ready before you hand it in."}
+  ] }
+ ]
+}

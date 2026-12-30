@@ -1,0 +1,23 @@
+{
+ "id": "tiny-skeletons",
+ "name": "Tiny Skeletons",
+ "also": ["Narron Jenork", "Watchman Dexlin", "Watchman Boots", "Very Tiny Crumpled Skeleton"],
+ "kind": "quest",
+ "classes": ["Bard", "Cleric", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Shaman", "Warrior"],
+ "level": "15+",
+ "era": "Classic",
+ "start": ["Watchman Dexlin", "northkarana"],
+ "rewards": ["Watchman Boots"],
+ "source": "https://wiki.project1999.com/Tiny_Skeletons",
+ "checked": "2026-12-29",
+ "about": "A watchman of the gnomes sits far from home, in the bridge tower of North Karana, and hunts the smallest dead in the world. The reward is boots that make you run like a wolf, once.",
+ "parts": [
+  { "title": "The bones", "steps": [
+   {"do": "Talk to Watchman Dexlin", "at": [["Watchman Dexlin", "northkarana", [-4149, 1201]]], "say": ["Hail, Watchman Dexlin", "I am a brave fighter"], "get": ["Empty Tin Box (Tiny Skeletons)"], "note": "On the second floor of the bridge tower, in the place of the merchant Bilbis Briar. Rare. Comes at 6 in the morning and leaves at 8 in the evening, and all must be done before that. Dexlin must like you at least a little (amiable)."},
+   {"do": "Kill tiny skeletons for four sets of bones", "at": [["a tiny skeleton", "northkarana", [222, -2603]], ["a tiny skeleton", "northkarana", [829, -1838]]], "get": ["Very Tiny Crumpled Skeleton"], "note": "Level 15. They come in pairs in the east of the zone when you have talked to Dexlin, and stand still. They are so small that they look like a bag on the ground."},
+   {"do": "Combine the bones in the box in [North Karana]", "at": [["", "northkarana"]], "give": ["Empty Tin Box (Tiny Skeletons)", "Very Tiny Crumpled Skeleton"], "get": ["Box Full Of Tiny Bones"], "note": "Four of them, wherever you are."},
+   {"do": "Give the full box to Watchman Dexlin", "at": [["Watchman Dexlin", "northkarana", [-4149, 1201]]], "give": ["Box Full Of Tiny Bones"], "get": ["Box of Undead Brownie Bones"], "note": "Before 8 in the evening."},
+   {"do": "Give the bones to Narron Jenork", "at": [["Narron Jenork", "akanon", [847, -441]]], "give": ["Box of Undead Brownie Bones"], "get": ["Watchman Boots"], "note": "In the warriors' guild in Ak'Anon. You also get 4 platinum."}
+  ] }
+ ]
+}

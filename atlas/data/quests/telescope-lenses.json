@@ -1,0 +1,30 @@
+{
+ "id": "telescope-lenses",
+ "name": "Telescope Lenses",
+ "also": ["Tobon Starpyre", "Zenita D`Rin", "Bidl Frugrin", "Trudo Frugrin", "Spare Telescope Lens"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Tobon Starpyre", "akanon"],
+ "rewards": ["Spell: Column of Frost", "Spell: Fire Bolt", "Spell: Shock of Ice"],
+ "source": "https://wiki.project1999.com/Telescope_Lenses",
+ "checked": "2026-12-29",
+ "about": "The Frugrin family watches the stars from small houses in Steamfont and Lesser Faydark, and each of them should have a lens to spare. One has been drinking in Kelethin, and one has been robbed.",
+ "parts": [
+  { "title": "The observers", "steps": [
+   {"do": "Talk to Tobon Starpyre", "at": [["Tobon Starpyre", "akanon", [1049, -989]]], "say": ["Hail, Tobon Starpyre", "I have joined the Eldritch Collective", "I would like to go on a little mission"], "get": ["List (item)"], "note": "In the library. Tobon must like you at least a little (amiable). You need four lenses."},
+   {"do": "Talk to Fodin Frugrin", "at": [["Fodin Frugrin", "steamfont", [-1788, 666]]], "say": ["Hail, Fodin Frugrin", "Do you have a spare lens?"], "get": ["Spare Telescope Lens"], "note": "In the observatory in Steamfont."},
+   {"do": "Talk to Tindo Frugrin", "at": [["Tindo Frugrin", "steamfont", [1870, -280]]], "say": ["Hail, Tindo Frugrin", "Do you have a spare lens?"], "optional": true, "note": "Has none, and sends you to Bidl in Kelethin."},
+   {"do": "Talk to Phiz Frugrin", "at": [["Phiz Frugrin", "steamfont", [-1570, -1821]]], "say": ["Hail, Phiz Frugrin", "Do you have a spare lens?"], "get": ["Filthy Towel"], "optional": true, "note": "Was robbed by a dark elf. The towel tells you where to look."},
+   {"do": "Talk to Trudo Frugrin", "at": [["Trudo Frugrin", "lfaydark", [1069, -1676]]], "say": ["Hail, Trudo Frugrin", "Do you have a spare lens?"], "get": ["Spare Telescope Lens"], "note": "Just outside the border to Steamfont."},
+   {"do": "Talk to Bidl Frugrin", "at": [["Bidl Frugrin", "gfaydark", [-540, -570]]], "say": ["Hail, Bidl Frugrin", "Do you have a spare lens?"], "get": ["Spare Telescope Lens"], "note": "In the tavern in Kelethin, only from 8 in the evening to 6 in the morning."}
+  ] },
+  { "title": "The thief", "steps": [
+   {"do": "Buy Innoruuk's Kiss of Death from [Lunce Nasin]", "at": [["Lunce Nasin", "freporte", [-233, -863]]], "get": ["Innoruuk's Kiss of Death"], "note": "You can carry only one at a time, and may need several."},
+   {"do": "Give bottles to Zenita D`Rin", "at": [["Zenita D`Rin", "freporte"]], "say": ["Hail, Zenita D`Rin", "Did you steal a lens?", "I will play a game of chance"], "give": ["Innoruuk's Kiss of Death"], "get": ["King Naythox card"], "note": "Each bottle gives you one of five cards. Go on until you get the king. You can also say \"I'll fight\" and take the lens by force, at level 8, but it hurts your name with some in the city.", "unsure": "The wiki gives the loc -1548, 335, but that lies outside the city in this map, so look for Zenita there. Only about half the time in place."},
+   {"do": "Give the king to Zenita D`Rin", "at": [["Zenita D`Rin", "freporte"]], "give": ["King Naythox card"], "get": ["Spare Telescope Lens"]},
+   {"do": "Give the four lenses to Tobon Starpyre", "at": [["Tobon Starpyre", "akanon", [1049, -989]]], "give": ["Spare Telescope Lens"], "get": ["Spell: Column of Frost", "Spell: Fire Bolt", "Spell: Shock of Ice"], "note": "You get one of these scrolls and 1 platinum."}
+  ] }
+ ]
+}

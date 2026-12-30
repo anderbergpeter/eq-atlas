@@ -1,0 +1,23 @@
+{
+ "id": "air-tight-box",
+ "name": "Air Tight Box Quest",
+ "also": ["Larkon Theardor", "Fodin Frugrin", "Infected Rat Livers"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "3+",
+ "era": "Classic",
+ "start": ["Larkon Theardor", "akanon"],
+ "rewards": ["5 silver and 6 copper"],
+ "source": "https://wiki.project1999.com/Air_Tight_Box_Quest",
+ "checked": "2026-12-29",
+ "about": "Somebody joked about going mad, and you agreed. As a punishment you get a clean little task that is not clean at all: ten livers from sick rats, in a box that smells already.",
+ "parts": [
+  { "title": "The livers", "steps": [
+   {"do": "Talk to Larkon Theardor", "at": [["Larkon Theardor", "akanon", [1029, -978]]], "say": ["Hail, Larkon Theardor", "Your mind has begun to slip", "I want the clean tasks."], "optional": true, "note": "Behind the library, on the right."},
+   {"do": "Talk to Fodin Frugrin", "at": [["Fodin Frugrin", "steamfont", [-1788, 666]]], "say": ["Hail, Fodin Frugrin", "Larkon sent me"], "get": ["Air Tight Box"], "note": "In the observatory in Steamfont. Fodin must like you at least a little (amiable), or you get no box."},
+   {"do": "Kill infected rats for ten livers", "at": [["an infected rat", "steamfont"]], "get": ["Infected Rat Livers"], "note": "Level 2, all over Steamfont. About one in seven has a liver. They cannot be traded."},
+   {"do": "Combine the ten livers in the box in [Ak'Anon]", "at": [["", "akanon"]], "give": ["Infected Rat Livers"], "get": ["Air Tight Box"], "note": "One in each slot, wherever you are."},
+   {"do": "Give the full box to Larkon Theardor", "at": [["Larkon Theardor", "akanon", [1029, -978]]], "give": ["Air Tight Box"], "get": ["5 silver and 6 copper"], "note": "You also get experience and a better name in Ak'Anon."}
+  ] }
+ ]
+}

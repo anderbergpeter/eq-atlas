@@ -1,0 +1,21 @@
+{
+ "id": "basilisk-tongues",
+ "name": "Basilisk Tongues",
+ "also": ["Larkon Theardor", "Basilisk Tongue", "lowland basilisk"],
+ "kind": "quest",
+ "classes": ["Cleric", "Druid", "Enchanter", "Magician", "Necromancer", "Paladin", "Shaman", "Wizard"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Larkon Theardor", "akanon"],
+ "rewards": ["Spell: Burst of Flame", "Spell: Elementaling: Water", "Spell: Elementalkin: Earth", "Spell: Fire Flux", "Spell: Gate", "Spell: True North"],
+ "source": "https://wiki.project1999.com/Basilisk_Tongues",
+ "checked": "2026-12-29",
+ "about": "For those that the magicians of Ak'Anon trust, there is work beyond the land of the gnomes. Four tongues of basilisks open the library.",
+ "parts": [
+  { "title": "The tongues", "steps": [
+   {"do": "Talk to Larkon Theardor", "at": [["Larkon Theardor", "akanon", [1029, -978]]], "say": ["Hail, Larkon Theardor", "I am a current member of the Library", "I will collect basilisk tongues"], "optional": true, "note": "Behind the library, on the right. Larkon must think kindly of you."},
+   {"do": "Kill basilisks for four tongues", "at": [["a lowland basilisk", "butcher"], ["a basilisk", "rathemtn", [-282, -1578]]], "get": ["Basilisk Tongue"], "note": "Level 7 in Butcherblock, between the crossroads and the way to Greater Faydark, where one in three has a tongue. Those in the Rathe Mountains are level 13 to 17. All of them can stun you."},
+   {"do": "Give the four tongues to Larkon Theardor", "at": [["Larkon Theardor", "akanon", [1029, -978]]], "give": ["Basilisk Tongue"], "get": ["Spell: Burst of Flame", "Spell: Elementaling: Water", "Spell: Elementalkin: Earth", "Spell: Fire Flux", "Spell: Gate", "Spell: True North"], "note": "Unstacked. You get one of these scrolls, 1 platinum and 5 gold. You also get experience and a better name in Ak'Anon."}
+  ] }
+ ]
+}

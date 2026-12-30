@@ -1,0 +1,26 @@
+{
+ "id": "tergons-spellbook",
+ "name": "Tergon's Spellbook Quest",
+ "also": ["Tergon Brenclog", "Dooly Jonkers", "Retlon Brenclog", "The Prophet"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "15+",
+ "era": "Classic",
+ "start": ["Tergon Brenclog", "akanon"],
+ "rewards": ["Most often a scroll"],
+ "source": "https://wiki.project1999.com/Tergon's_Spellbook_Quest",
+ "checked": "2026-12-29",
+ "about": "The spellbook of Tergon Brenclog was with a brother in Freeport, who set out for home a week ago and never came. The orcs of Crushbone were on the road too.",
+ "parts": [
+  { "title": "The brother", "steps": [
+   {"do": "Talk to Tergon Brenclog", "at": [["Tergon Brenclog", "akanon", [1081, -1033]]], "say": ["What further tasks?", "I will travel abroad toward Freeport."], "get": ["Sealed Letter"], "note": "In the library. Do the quest Bugglegupp first."},
+   {"do": "Talk to Dooly Jonkers", "at": [["Dooly Jonkers", "freportw", [108, -644]]], "say": ["Hail, Dooly Jonkers", "Where is Retlon?"], "optional": true, "note": "In the Academy of Arcane Science. If you already know where the brother is, you can skip Freeport."},
+   {"do": "Give the letter to Retlon Brenclog", "at": [["Retlon Brenclog", "crushbone", [274, -136]]], "say": ["Hail, Retlon Brenclog", "get me out", "what spellbook?"], "give": ["Sealed Letter"], "optional": true, "note": "In chains among the slaves. You also get experience and a better name in Ak'Anon."}
+  ] },
+  { "title": "The book", "steps": [
+   {"do": "Kill The Prophet", "at": [["The Prophet", "crushbone", [86, -62]]], "get": ["Tergon's Spellbook"], "note": "Level 17, near Emperor Crush, and there about half the time. Has the book about half the time."},
+   {"do": "Give the book to Tergon Brenclog", "at": [["Tergon Brenclog", "akanon", [1081, -1033]]], "give": ["Tergon's Spellbook"], "get": ["Most often a scroll"], "note": "You also get experience and a better name in Ak'Anon. Afterwards you are told of a defector, in the quest Toko's Head."}
+  ] }
+ ],
+ "unsure": "The wiki has two places for Dooly Jonkers in West Freeport. It does not say which scrolls you can get."
+}

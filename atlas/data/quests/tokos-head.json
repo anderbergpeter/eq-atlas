@@ -1,0 +1,21 @@
+{
+ "id": "tokos-head",
+ "name": "Toko's Head",
+ "also": ["Tergon Brenclog", "Toko Binlittle", "Elemental Grimoire", "Teir`Dal Head"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "15+",
+ "era": "Classic",
+ "start": ["Tergon Brenclog", "akanon"],
+ "rewards": ["Elemental Grimoire"],
+ "source": "https://wiki.project1999.com/Toko's_Head",
+ "checked": "2026-12-29",
+ "about": "A magician of Ak'Anon has run off to the pirates in the Ocean of Tears and taken the secrets of the guild along. Tergon Brenclog wants an end to it.",
+ "parts": [
+  { "title": "The defector", "steps": [
+   {"do": "Ask Tergon Brenclog about the defector", "at": [["Tergon Brenclog", "akanon", [1081, -1033]]], "say": ["What defector?"], "optional": true, "note": "In the library. The spellbook comes before this.", "unsure": "The wiki does not give the exact words."},
+   {"do": "Kill Toko Binlittle", "at": [["Toko Binlittle", "oot", [735, -5453]]], "get": ["Teir`Dal Head"], "note": "Level 17, on an island with pirates. The head is called that of a dark elf, though Toko is a gnome."},
+   {"do": "Give the head to Tergon Brenclog", "at": [["Tergon Brenclog", "akanon", [1081, -1033]]], "give": ["Teir`Dal Head"], "get": ["Elemental Grimoire"], "note": "Magicians research spells in it. You also get experience and a better name in Ak'Anon."}
+  ] }
+ ]
+}

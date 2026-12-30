@@ -1,0 +1,20 @@
+{
+ "id": "tinmizers-compactor",
+ "name": "Tinmizer's Fabulous Compactor",
+ "also": ["Kozyn Gigglephizz", "Tinmizer", "Sanfyrd Featherhead"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "7+",
+ "era": "Classic",
+ "start": ["Kozyn Gigglephizz", "akanon"],
+ "rewards": ["Lapis Lazuli"],
+ "source": "https://wiki.project1999.com/Tinmizer's_Fabulous_Compactor_(Quest)",
+ "checked": "2026-12-29",
+ "about": "Tinmizer built a clockwork dragon that got away, and then a box that holds nothing at all. An agent of the king buys the boxes back, so that nobody has to be ashamed of them.",
+ "parts": [
+  { "title": "The box", "steps": [
+   {"do": "Get a compactor from Sanfyrd Featherhead", "at": [["Sanfyrd Featherhead", "akanon", [2020, -231]]], "get": ["Tinmizer's Fabulous Compactor"], "note": "It was once one of the rewards of the Scrap Metal Quest.", "unsure": "The wiki says that it no longer comes on the Blue and Green servers, so there only an old one will do."},
+   {"do": "Give the compactor to Kozyn Gigglephizz", "at": [["Kozyn Gigglephizz", "akanon", [-21, -17]]], "say": ["Hail, Kozyn Gigglephizz", "Who is Tinmizer?", "What is the T.B.I. ?", "Where is Tinmizer?", "What clockwork dragon?"], "give": ["Tinmizer's Fabulous Compactor"], "get": ["Lapis Lazuli"], "note": "By the way in from Steamfont, about half the time. You get a simple gem."}
+  ] }
+ ]
+}
