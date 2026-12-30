@@ -8,7 +8,7 @@ import { over, slippers, sweep, X, both } from './folkkit.mjs';
 import { fb, wear, front } from './wearkit.mjs';
 import { kit, cloth, layers, bands, stroke, strip } from './dresskit.mjs';
 import { DRESS } from './stancekit.mjs';
-import { stout } from './stoutkit.mjs';
+import { stout, plump } from './stoutkit.mjs';
 export default () => {
   const B = strip(townswoman('dwarf-lady', { pose: { ...DRESS, stepL: [-.02, 0, .02], stepR: [.01, .01, .05] }, body: { w: .615, headS: 1.0, head: [0, 5.77, .09] }, face: { nose: 1.25, cheek: 1.15, jaw: 1.12, ear: .9 } }), ['long', 'bob', 'fringe', 'bare', 'elf'], {
     shirt: { c: '#3a4a22', kind: 'cloth', grain: 1.8 }, smock: { c: '#6a90a4', kind: 'cloth', grain: 1.7 }, tan: { c: '#7a5a30', kind: 'leather', grain: 2 }, trousers: { c: '#2e2010', kind: 'cloth', grain: 1.8 }, boot: { c: '#5a3216', kind: 'leather', grain: 2.6 }, fur: { c: '#c8c4b8', kind: 'cloth', grain: 1.2 }, leather: { c: '#2c2016', kind: 'leather', grain: 1.8 }, sleeve: { c: '#1c2636', kind: 'cloth', grain: 1.8 }, belt: { c: '#120f10', kind: 'leather', grain: 3 }, gold: { c: '#b08a3a', kind: 'metal', rough: .36 } });
@@ -33,5 +33,5 @@ export default () => {
   K.legs('hose', 'sleeve', 'hose', { y0: .40, g: .020, crease: .016, paint: wear(4, .68, .58) });
   const Be = K.piece('belt', 'belt', 'belt', { cell: .016, tris: [1900, 360], k: 0, paint: wear(5, .8, .5) }); K.girdle(Be, [Ta, Ve, Sm, S], .026, .026, 3.62, 3.82);
   const Ne = K.piece('necklace', 'gold', 'necklace', { cell: .011, tris: [900, 170], k: 0, paint: wear(6, .8, .5) }); { const at = (x, y) => [x, y, front(S, x, y) + .012]; Ne.add(tube([[-.13, 5.26], [-.09, 5.14], [0, 5.06], [.09, 5.14], [.13, 5.26]].map(([x, y]) => at(x, y)), .010, { n: 24 }), 'chest').add(egg(at(0, 5.03), [.032, .040, .016]), 'chest'); }
-  return stout(B, { legs: [.50, 2.30, 1.02], wide: 1.46, deep: 1.32, head: 1.50, face: 1.56, foot: 1.5 });
+  return stout(plump(B), { legs: [.50, 2.30, 1.14], wide: 1.46, deep: 1.32, head: 1.63, face: 1.70, foot: 1.5 });
 };

@@ -1,7 +1,9 @@
 // Makes a short, broad figure with a great head out of a grown one, as the dwarves, the halflings and the gnomes of the game are drawn: the shins come down
 // (`legs` [y0, y1, D]: what is between y0 and y1 gives D), the body is `wide` times broader and `deep` times deeper, and all above the neck (`neck`, a height on the
 // grown body) is `head` times larger, in width `face` times. The clothes follow, since every field is asked where the point was on the grown body.
-import { smooth } from '../sculpt.mjs';
+import { smooth, limb } from '../sculpt.mjs';
+/** arms and calves of a stout woman: flesh laid round the slim arms of a grown one; call it before `stout` */
+export const plump = (B, r = 1, calf = 0) => { const S = B.S, J = B.J; for (const [q, z] of [[1, 'L'], [-1, 'R']]) { const X = (n) => { const a = J[n], b = q < 0 && a.R ? a.R : a; return q < 0 && !a.R ? [-a[0], a[1], a[2]] : [b[0], b[1], b[2]]; }, s = X('sh'), e = X('el'), w = X('wr'), k = X('knee'), a = X('ankle'), mid = (u, v, t) => u.map((c, i) => c + (v[i] - c) * t); S.add(limb(mid(s, e, .10), mid(s, e, .62), .150 * r, .146 * r), 'uarm' + z, .10).add(limb(mid(s, e, .62), e, .146 * r, .116 * r), 'uarm' + z, .06).add(limb(e, mid(e, w, .30), .116 * r, .124 * r), 'farm' + z, .06).add(limb(mid(e, w, .30), w, .124 * r, .076 * r), 'farm' + z, .06); if (calf) S.add(limb(mid(k, a, .04), mid(k, a, .92), calf, calf * .62), 'shin' + z, .12); } return B; };
 export const stout = (B, { legs: [y0, y1, D] = [.5, 2.3, 0], wide = 1, deep = wide, head = 1, face = head, neck = 5.35, foot = 1 }) => {
   const n1 = neck - D, m = .30, // the head grows over a short way, m, so that nothing breaks at the neck
     up = (t) => t <= 0 ? t : t < m ? t + (head - 1) * t * t / (2 * m) : t * head - (head - 1) * m / 2, down = (t) => { if (t <= 0 || head === 1) return t; const e = m + (head - 1) * m / 2; return t < e ? (Math.sqrt(1 + 2 * (head - 1) * t / m) - 1) * m / (head - 1) : (t + (head - 1) * m / 2) / head; },
