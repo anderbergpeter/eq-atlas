@@ -181,7 +181,7 @@ The dragons of the old kind, the wurms and the shade of Jaled Dar have one size 
 dragons, which is also how high over the floor they are set.
 
 `look.size` is how many times larger than its sculpted body one is shown. The sculpted bodies are not all equally high, so to set it:
-the client figure's height × size / 5, divided by the height of our body (`height` in the head of the `.bin`). For long and low beasts the length says
+the client figure's height × size / 5, divided by the height of our body (`height` in the head of the `.bin`). That height is taken with the tallest hat of the body: for one without it, take the top of `body` and the hair. For long and low beasts the length says
 more than the height. The usual size of each race is in the [table of EQEmu](https://github.com/EQEmu/Server/blob/master/common/races.cpp); many of
 the named are larger than their race. The sizes were checked against pictures with players beside them. Corrections are welcome.
 
@@ -292,6 +292,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `ranger-lady` | women in leather: wood elves (`halter`, `tights`; or `corset`, `sleeves`, `bracers`, `trousers`, `boots`), dark elves (`coat`, `gilt`, `slashed`), humans (`corset`, `gloves`, `trousers`, `wraps`, `shoes`), the women among the monks (`bandeau`) and `mail` |
 | `barbarian-lady` | the women of Halas: `top`, `skirt`, `belt`, `shoes`; or `wrap`, `rings`, `tartan`, `boots`, `paint`; armed `leather` or `cuirass`, `greaves`, `edge`, `trews` |
 | `dwarf-man`, `dwarf-lady` | Kaladim: `shirt`, `overall`, `plaid`, `stockings`, `shoes`, or `vest`, `wraps`, `belt`, `trousers`; she `shirt`, `smock`, `flaps`, `trousers`, `fur`, `boots`, or `vest`, `yoke`, `gloves`. Thurgadin: `tee`, `furvest`, `bandages`, `cuffs`, `tattoo`; she `tank`, `sleeves`, `belt`, `shorts`, `hose`, `necklace`, or `gown` and `hat` |
+| `coldain-lady` | the women of Thurgadin who bear arms; `gear` plate, helm (with the hood) |
 | `fighter` | men of the towns who go armed: `cuirass` and `banded`, or `hauberk` and `mailhose`, or `chain`, `trousers` and `greaves`; `belt`, `bracers`, `shoes`, `boots`; the monks: `gi` and `harness` |
 | `guard` | the town watch: `qeynos`, `highpass` or `freeport`; `boots` (Qeynos and Highpass), `helm`, `sword`, `shield` |
 | `ogress`, `trollwoman` | the women of Oggok and Grobb; `ogress` has `gear` tunic, hide, mesh, none is the dress of the shops; `trollwoman` is built on `troll` (`troll(name, { lady: true })`) and is bald as he is |
