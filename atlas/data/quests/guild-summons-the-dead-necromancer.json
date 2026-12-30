@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-the-dead-necromancer",
+ "name": "Guild Summons - The Dead Necromancer",
+ "also": ["Xon Quexill", "Neriak Necromancer", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Xon Quexill", "neriakc"],
+ "rewards": ["Dark Stained Training Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_The_Dead_Necromancer",
+ "checked": "2026-12-30",
+ "about": "The letter a new necromancer in Neriak carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Xon Quexill", "at": [["Xon Quexill", "neriakc", [1280, -1250]]], "say": ["Hail, Xon Quexill"], "give": ["A tattered note"], "get": ["Dark Stained Training Robe*"], "note": "Dark elves. In the Lodge of the Dead. The king will like you less. The Dead and Queen Cristanos will like you better."}
+  ] }
+ ]
+}

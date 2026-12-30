@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-hall-of-truth-cleric",
+ "name": "Guild Summons - Hall of Truth Cleric",
+ "also": ["Eestyana Naestra", "Freeport Cleric", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Eestyana Naestra", "freportn"],
+ "rewards": ["Faded Purple Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Hall_of_Truth_Cleric",
+ "checked": "2026-12-30",
+ "about": "The letter a new cleric in Freeport carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Eestyana Naestra", "at": [["Eestyana Naestra", "freportn", [186, -126]]], "say": ["Hail, Eestyana Naestra"], "give": ["A tattered note"], "get": ["Faded Purple Tunic*"], "note": "Across the river, in the Hall of Truth. The militia will like you less. The Priests of Marr, the Knights of Truth and the Steel Warriors will like you better."}
+  ] }
+ ]
+}

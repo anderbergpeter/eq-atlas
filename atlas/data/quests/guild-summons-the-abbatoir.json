@@ -1,0 +1,20 @@
+{
+ "id": "guild-summons-the-abbatoir",
+ "name": "Guild Summons - The Abbatoir",
+ "also": ["Coriante Verisue", "Paineel Necromancer", "Starting letter", "Dark Truth Guild Note"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Coriante Verisue", "paineel"],
+ "rewards": ["Dirt Soiled Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_The_Abbatoir",
+ "checked": "2026-12-30",
+ "about": "The letter a new necromancer in Paineel carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Coriante Verisue", "at": [["Coriante Verisue", "paineel", [797, 839]]], "say": ["Hail, Coriante Verisue"], "give": ["Dark Truth Guild Note"], "get": ["Dirt Soiled Robe*"], "note": "All of Erudin will like you less. The Heretics will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki's page names the note of the clerics in one line, and the Dark Truth note in another."
+}

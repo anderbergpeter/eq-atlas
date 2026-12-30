@@ -1,0 +1,20 @@
+{
+ "id": "guild-summons-the-fell-blade",
+ "name": "Guild Summons - The Fell Blade",
+ "also": ["Mandaril Dark Knife", "Paineel Shadow Knight", "Starting letter", "Fell Blade Guild Note"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Mandaril Dark Knife", "paineel"],
+ "rewards": ["Blood Splattered Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_The_Fell_Blade",
+ "checked": "2026-12-30",
+ "about": "The letter a new shadow knight in Paineel carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Mandaril Dark Knife", "at": [["Mandaril Dark Knife", "paineel", [849, 455]]], "say": ["Hail, Mandaril Dark Knife"], "give": ["Fell Blade Guild Note"], "get": ["Blood Splattered Tunic*"], "note": "All of Erudin will like you less. The Heretics will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki's page repeats the place of Sern Adolia, but the note goes to Mandaril Dark Knife."
+}

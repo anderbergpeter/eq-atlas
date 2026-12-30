@@ -1,0 +1,23 @@
+{
+ "id": "shield-of-the-devout",
+ "name": "Shield of the Devout",
+ "also": ["Gavel the Temperant", "Icon of the Devout", "Ingot of the Devout"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "30+",
+ "era": "Classic",
+ "start": ["Gavel the Temperant", "soltemple"],
+ "rewards": ["Shield of the Devout"],
+ "source": "https://wiki.project1999.com/Shield_of_the_Devout_Quest",
+ "checked": "2026-12-30",
+ "about": "A shield for clerics. A minotaur has the icon, and a bear under the ice has the ingot.",
+ "parts": [
+  { "title": "The shield", "steps": [
+   {"do": "Kill Minotaur Sentry for the icon", "at": [["Minotaur Sentry", "steamfont", [1718, -2158]]], "get": ["Icon of the Devout"], "note": "In the caves of the minotaurs, in the room of Meldrath."},
+   {"do": "Kill a glacier bear for the ingot", "at": [["a glacier bear", "everfrost", [4877, -3877]]], "get": ["Ingot of the Devout"], "note": "In the caves under the river."},
+   {"do": "Give two enchanted platinum bars, one at a time, to Vilissia", "at": [["Vilissia", "soltemple", [434, -80]]], "give": ["Enchanted Platinum Bar"], "get": ["Vulcanized Platinum Bar"], "note": "An enchanter makes them from platinum bars."},
+   {"do": "Give icon, ingot and both bars to Gavel the Temperant", "at": [["Gavel the Temperant", "soltemple", [417, 36]]], "give": ["Icon of the Devout", "Ingot of the Devout", "Vulcanized Platinum Bar"], "get": ["Shield of the Devout"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ],
+ "unsure": "The wiki does not write out what you say to Gavel."
+}

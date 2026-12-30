@@ -1,0 +1,21 @@
+{
+ "id": "discord-neriak",
+ "name": "Become PvP (Neriak)",
+ "also": ["Priest of Discord", "Tome of Order and Discord", "PvP Neriak"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Priest of Discord", "neriakb"],
+ "rewards": ["Your name turns red"],
+ "source": "https://wiki.project1999.com/Become_PvP_(Neriak)",
+ "checked": "2026-12-30",
+ "about": "The Priests of Discord stand in every large city and offer the same bargain: give back a book, and other players may attack you for the rest of your life.",
+ "parts": [
+  { "title": "The book", "steps": [
+   {"do": "Talk to the Priest of Discord", "at": [["Priest of Discord", "neriakb", [-68, -567]]], "say": ["Hail, Priest of Discord", "What Tome of Order and Discord", "I would like to read it"], "get": ["Tome of Order and Discord"], "note": "Where you come in from the Foreign Quarter. Only if you do not have the book you started with."},
+   {"do": "Give the book to the Priest of Discord", "at": [["Priest of Discord", "neriakb", [-68, -567]]], "give": ["Tome of Order and Discord"], "get": ["Your name turns red"], "note": "Think first. Other red players can kill you from now on, and blue players can no longer heal you or help you with spells."}
+  ] }
+ ],
+ "unsure": "A Priest of Order in North Qeynos can undo it, but that priest was not in the game from the start."
+}

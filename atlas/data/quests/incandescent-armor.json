@@ -1,0 +1,38 @@
+{
+ "id": "incandescent-armor",
+ "name": "Incandescent Armor Quests",
+ "also": ["Sultin", "Incandescent Mask", "Incandescent Gloves", "Incandescent Wand", "Rune of Fortune", "Glowing Mask"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Sultin", "soltemple"],
+ "rewards": ["Incandescent Gloves", "Incandescent Mask", "Incandescent Wand"],
+ "source": "https://wiki.project1999.com/Incandescent_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "Sultin keeps three shining things for enchanters: gloves sewn from four other pairs, a mask and a wand.",
+ "parts": [
+  { "title": "Gloves", "steps": [
+   {"do": "Kill a shadowed man for the gloves", "at": [["a shadowed man", "commons", [-839, 3746]], ["a shadowed man", "lavastorm", [-920, 735]], ["a shadowed man", "lfaydark", [1784, -505]], ["a shadowed man", "nektulos", [-1565, 788]]], "get": ["Glowing Gloves"], "note": "Any shadowed man, but rare."},
+   {"do": "Kill Radiant for the gloves", "at": [["Radiant", "cazicthule", [358, -107]]], "get": ["Radiant Gloves"], "note": "In the maze, walks to the foot of the spire of the wizards."},
+   {"do": "Give 50 gold to Tizina", "at": [["Tizina", "lavastorm", [-333, 937]]], "get": ["Enchanted Gloves"], "note": "Give 50 gold: it must be gold."},
+   {"do": "Give a bloodstone to Tarn Visilin", "at": [["Tarn Visilin", "highkeep", [65, -222]]], "give": ["Bloodstone"], "get": ["Gleaming Gloves"], "note": "On the first floor of the keep."},
+   {"do": "Give the four pairs to Sultin", "at": [["Sultin", "soltemple", [385, 77]]], "give": ["Glowing Gloves", "Radiant Gloves", "Enchanted Gloves", "Gleaming Gloves"], "get": ["Incandescent Gloves"], "note": "Be at least amiable with the Temple of Solusek Ro, or the items can be lost. The spell Benevolence is enough. The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Mask", "steps": [
+   {"do": "Kill a skeleton monk or [a froglok scryer|1] for the mask", "at": [["a skeleton monk", "guktop", [740, -42]], ["a froglok scryer", "guktop", [244, -465]]], "get": ["Glowing Mask"], "note": "The skeleton always comes back, the scryer does not."},
+   {"do": "Kill Enynti for the top of the rune", "at": [["Enynti", "mistmoore", [80, -112]]], "get": ["Rune of Fortune"], "note": "In the canyon below the castle."},
+   {"do": "Give 50 gold to Mizr N`Mar", "at": [["Mizr N`Mar", "neriakc", [913, -1314]]], "get": ["Rune of Fortune"], "note": "The bottom piece. Give 50 gold: it must be gold. It is a gift for a gift, not in the shop."},
+   {"do": "Give 50 gold to Madame Serena", "at": [["Madame Serena", "qeynos", [-38, -64]]], "get": ["Rune of Fortune"], "note": "The middle piece. Behind the inn by the docks, half of the time."},
+   {"do": "Give the mask and three runes to Sultin", "at": [["Sultin", "soltemple", [385, 77]]], "give": ["Glowing Mask", "Rune of Fortune"], "get": ["Incandescent Mask"], "note": "Be at least amiable with the Temple of Solusek Ro, or the items can be lost."}
+  ] },
+  { "title": "Wand", "steps": [
+   {"do": "Kill a dusty werebat for the dust", "at": [["a dusty werebat", "unrest", [636, -114]]], "get": ["Pouch of Silver Dust"]},
+   {"do": "Kill a silvered guard for the wand", "at": [["a silvered guard", "cazicthule", [945, 587]]], "get": ["Silver Wand"], "note": "By the temple. One time in five."},
+   {"do": "Give the wand and 50 gold to Ezmirella", "at": [["Ezmirella", "northkarana", [-613, -131]]], "give": ["Silver Wand"], "get": ["Blessed Silver Wand"], "note": "In the camp of the gypsies."},
+   {"do": "Give the wand and 50 gold to Raine Beteria", "at": [["Raine Beteria", "erudnext", [-1050, -212]]], "give": ["Blessed Silver Wand"], "get": ["Glowing Silver Wand"], "note": "In the library. The guards and merchants of Erudin will like you better."},
+   {"do": "Give the glowing wand and the dust to Sultin", "at": [["Sultin", "soltemple", [385, 77]]], "give": ["Glowing Silver Wand", "Pouch of Silver Dust"], "get": ["Incandescent Wand"], "note": "Not the wand you found, but the glowing one. Be at least amiable with the Temple of Solusek Ro, or the items can be lost."}
+  ] }
+ ],
+ "unsure": "Whether indifferent is enough for Sultin is told in two ways on the wiki."
+}

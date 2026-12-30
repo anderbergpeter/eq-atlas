@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-church-of-underfoot",
+ "name": "Guild Summons - Church of Underfoot",
+ "also": ["Priestess Ghalea", "Kaladim Cleric", "Starting letter", "Dirt Covered Letter"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Priestess Ghalea", "kaladimb"],
+ "rewards": ["Dusty Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Church_of_Underfoot",
+ "checked": "2026-12-30",
+ "about": "The letter a new cleric in Kaladim carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Priestess Ghalea", "at": [["Priestess Ghalea", "kaladimb", [788, 134]]], "say": ["Hail, Priestess Ghalea"], "give": ["Dirt Covered Letter"], "get": ["Dusty Tunic*"], "note": "Dwarves. In the hall of the clerics. The Clerics of Underfoot and the king will like you better."}
+  ] }
+ ]
+}

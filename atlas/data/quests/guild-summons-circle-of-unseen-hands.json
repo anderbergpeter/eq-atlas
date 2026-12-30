@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-circle-of-unseen-hands",
+ "name": "Guild Summons - Circle of Unseen Hands",
+ "also": ["Hanns Krieghor", "Qeynos Rogue", "Starting letter", "Napkin from Crow's"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Hanns Krieghor", "qeynos2"],
+ "rewards": ["Second Hand Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Circle_of_Unseen_Hands",
+ "checked": "2026-12-30",
+ "about": "The letter a new rogue in Qeynos carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Hanns Krieghor", "at": [["Hanns Krieghor", "qeynos2", [31, 149]]], "say": ["Hail, Hanns Krieghor"], "give": ["Napkin from Crow's"], "get": ["Second Hand Tunic*"], "note": "Under Crow's tavern. The Circle of Unseen Hands and the corrupt guards will like you better."}
+  ] }
+ ]
+}

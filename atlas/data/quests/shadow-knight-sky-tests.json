@@ -1,0 +1,66 @@
+{
+ "id": "shadow-knight-sky-tests",
+ "name": "Shadow Knight Plane of Sky Tests",
+ "also": ["Sarkis Ebonblade", "Gragrot", "Tynicon DLin", "Sky quests", "Test of Necropotence"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "46+",
+ "era": "Classic",
+ "start": ["Sarkis Ebonblade", "airplane"],
+ "rewards": ["Amulet of the Sphinx Eye", "Crimson Ring of the Djinni", "Pegasus-Hide Belt", "Blood Sky Face Plate", "Obtenebrate Mithril Guard", "Pearlescent Pauldrons", "Khyldorn the Blood Drinker"],
+ "source": "https://wiki.project1999.com/Shadow_Knight_Plane_of_Sky_Tests",
+ "checked": "2026-12-30",
+ "about": "Seven tests of dark power in the sky. The last one gives Khyldorn, that drinks blood.",
+ "parts": [
+  { "title": "The tester", "steps": [
+   {"do": "Talk to Sarkis Ebonblade", "at": [["Sarkis Ebonblade", "airplane"]], "say": ["Hail, Sarkis Ebonblade"], "note": "In the room of the quests, below the first island. The key to it is given out by the Key Master."},
+   {"do": "Choose Gragrot and hand the book back to Sarkis Ebonblade", "at": [["Sarkis Ebonblade", "airplane"]], "say": ["I choose Gragrot", "Hail, Gragrot", "I am ready to begin the test"], "note": "You get a book. Give it back, and Gragrot comes. Then name the test: bash, smash, slash."},
+   {"do": "Choose Tynicon and hand the book back to Sarkis Ebonblade", "at": [["Sarkis Ebonblade", "airplane"]], "say": ["I wish to be tested by Tynicon", "Hail, Tynicon DLin", "I am ready to be tested"], "note": "You get a book. Give it back, and Tynicon DLin comes. Then name the test: disempowerment, envenoming, raising of the dead, necropotence."}
+  ] },
+  { "title": "Bash", "steps": [
+   {"do": "Kill a thunder spirit for the Ebon Tessera", "at": [["a thunder spirit", "airplane"]], "get": ["Ebon Tessera"], "note": "Island 1."},
+   {"do": "Kill Protector of Sky for the Sphinx Eye Opal", "at": [["Protector of Sky", "airplane"]], "get": ["Sphinx Eye Opal"], "note": "Island 2, the lord of the island."},
+   {"do": "Kill Gorgalosk for the Finely Crafted Amulet", "at": [["Gorgalosk", "airplane"]], "get": ["Finely Crafted Amulet"], "note": "Island 3, the lord of the island."},
+   {"do": "Give the three things to Gragrot", "at": [["Gragrot", "airplane"]], "give": ["Ebon Tessera", "Sphinx Eye Opal", "Finely Crafted Amulet"], "get": ["Amulet of the Sphinx Eye"]}
+  ] },
+  { "title": "Smash", "steps": [
+   {"do": "Kill an azarack for the Copper Disc", "at": [["an azarack", "airplane", [-391, -738]]], "get": ["Copper Disc"], "note": "Island 2."},
+   {"do": "Kill a gorgalask or [a watchful guard|1] for the Small Sapphire", "at": [["a gorgalask", "airplane", [410, 470]], ["a watchful guard", "airplane", [880, 309]]], "get": ["Small Sapphire"], "note": "Island 3. Also from a sprited harpie, an avenging gazer."},
+   {"do": "Kill Keeper of Souls for the Silvery Ring", "at": [["Keeper of Souls", "airplane"]], "get": ["Silvery Ring"], "note": "Island 4, the lord of the island."},
+   {"do": "Give the three things to Gragrot", "at": [["Gragrot", "airplane"]], "give": ["Copper Disc", "Small Sapphire", "Silvery Ring"], "get": ["Crimson Ring of the Djinni"]}
+  ] },
+  { "title": "Slash", "steps": [
+   {"do": "Kill a crystalline cloud or [a shimmering meteor|1] for the Diaphanous Globe", "at": [["a crystalline cloud", "airplane"], ["a shimmering meteor", "airplane"]], "get": ["Diaphanous Globe"], "note": "Island 3. Also from a gust of wind."},
+   {"do": "Kill an essence carrier or [a soul tamer|1] for the Dried Leather", "at": [["an essence carrier", "airplane"], ["a soul tamer", "airplane"]], "get": ["Dried Leather"], "note": "Island 4. Also from an essence tamer."},
+   {"do": "Kill The Spiroc Lord for the Finely Woven Cloth Belt", "at": [["The Spiroc Lord", "airplane"]], "get": ["Finely Woven Cloth Belt"], "note": "Island 5, the lord of the island."},
+   {"do": "Give the three things to Gragrot", "at": [["Gragrot", "airplane"]], "give": ["Diaphanous Globe", "Dried Leather", "Finely Woven Cloth Belt"], "get": ["Pegasus-Hide Belt"]}
+  ] },
+  { "title": "Disempowerment", "steps": [
+   {"do": "Kill a soul harvester or [an essence harvester|1] for the Griffon Statuette", "at": [["a soul harvester", "airplane"], ["an essence harvester", "airplane"]], "get": ["Griffon Statuette"], "note": "Island 4. Also from a soul carrier, Eternal Spirit."},
+   {"do": "Kill a spiroc expulser or [a spiroc revolter|1] for the Blood Sky Emerald", "at": [["a spiroc expulser", "airplane"], ["a spiroc revolter", "airplane"]], "get": ["Blood Sky Emerald"], "note": "Island 5. Also from a spiroc walker, The Spiroc Guardian, a spiroc arbiter."},
+   {"do": "Kill Bazzt Zzzt for the Rusted Pauldrons", "at": [["Bazzt Zzzt", "airplane"]], "get": ["Rusted Pauldrons"], "note": "Island 6, the lord of the island."},
+   {"do": "Give the three things to Tynicon DLin", "at": [["Tynicon DLin", "airplane"]], "give": ["Griffon Statuette", "Blood Sky Emerald", "Rusted Pauldrons"], "get": ["Blood Sky Face Plate"]}
+  ] },
+  { "title": "Envenoming", "steps": [
+   {"do": "Kill a spiroc arbiter or [a spiroc banisher|1] for the Dark Spiroc Feather", "at": [["a spiroc arbiter", "airplane"], ["a spiroc banisher", "airplane"]], "get": ["Dark Spiroc Feather"], "note": "Island 5. Also from a spiroc caller, The Spiroc Guardian."},
+   {"do": "Kill Bazzzazzt or [Bizazzzt|1] for the Obsidian Shard", "at": [["Bazzzazzt", "airplane"], ["Bizazzzt", "airplane"]], "get": ["Obsidian Shard (Sky)"], "note": "Island 6. Also from Bzzzt."},
+   {"do": "Kill Noble Dojorn or [Overseer of Air|1] for the Efreeti War Shield", "at": [["Noble Dojorn", "airplane"], ["Overseer of Air", "airplane"]], "get": ["Efreeti War Shield"], "note": "From Noble Dojorn on side island 1.5, Overseer of Air on island 4, The Hand of Veeshan on island 8."},
+   {"do": "Give the three things to Tynicon DLin", "at": [["Tynicon DLin", "airplane"]], "give": ["Dark Spiroc Feather", "Obsidian Shard (Sky)", "Efreeti War Shield"], "get": ["Obtenebrate Mithril Guard"]}
+  ] },
+  { "title": "Raising of the Dead", "steps": [
+   {"do": "Kill Bazzzazzt for the Jar of Honey", "at": [["Bazzzazzt", "airplane"]], "get": ["Jar of Honey"], "note": "Island 6."},
+   {"do": "Kill Sister of the Spire for the Sphinxian Ring", "at": [["Sister of the Spire", "airplane"]], "get": ["Sphinxian Ring"], "note": "Island 7, the lord of the island."},
+   {"do": "Kill Eye of Veeshan for the Fae Pauldrons", "at": [["Eye of Veeshan", "airplane", [-267, -1370]]], "get": ["Fae Pauldrons"], "note": "Island 8, the lord of the island."},
+   {"do": "Kill Noble Dojorn or [Overseer of Air|1] for the Large Sky Pearl", "at": [["Noble Dojorn", "airplane"], ["Overseer of Air", "airplane"]], "get": ["Large Sky Pearl"], "note": "From Noble Dojorn on side island 1.5, Overseer of Air on island 4, The Hand of Veeshan on island 8."},
+   {"do": "Give the four things to Tynicon DLin", "at": [["Tynicon DLin", "airplane"]], "give": ["Jar of Honey", "Sphinxian Ring", "Fae Pauldrons", "Large Sky Pearl"], "get": ["Pearlescent Pauldrons"]}
+  ] },
+  { "title": "Necropotence", "steps": [
+   {"do": "Kill Bzzazzt or [Bazzzazzt|1] for the Dulcet Nectar", "at": [["Bzzazzt", "airplane"], ["Bazzzazzt", "airplane"]], "get": ["Dulcet Nectar"], "note": "Island 6."},
+   {"do": "Kill a fatestealer drake or [a heartsbane drake|1] for the Bloodstained Hilt", "at": [["a fatestealer drake", "airplane", [-1187, -1085]], ["a heartsbane drake", "airplane", [-814, -1035]]], "get": ["Bloodstained Hilt"], "note": "Island 7. Also from a windrider drake, a greater sphinx, an undine spirit."},
+   {"do": "Kill Eye of Veeshan for the Blood Sky Ruby", "at": [["Eye of Veeshan", "airplane", [-267, -1370]]], "get": ["Blood Sky Ruby"], "note": "Island 8, the lord of the island."},
+   {"do": "Kill Noble Dojorn or [Overseer of Air|1] for the Efreeti War Axe", "at": [["Noble Dojorn", "airplane"], ["Overseer of Air", "airplane"]], "get": ["Efreeti War Axe"], "note": "From Noble Dojorn on side island 1.5, Overseer of Air on island 4, The Hand of Veeshan on island 8."},
+   {"do": "Give the four things to Tynicon DLin", "at": [["Tynicon DLin", "airplane"]], "give": ["Dulcet Nectar", "Bloodstained Hilt", "Blood Sky Ruby", "Efreeti War Axe"], "get": ["Khyldorn the Blood Drinker"]}
+  ] }
+ ],
+ "unsure": "Which monsters can have which thing is not fully known: the wiki marks some of the names as not confirmed."
+}

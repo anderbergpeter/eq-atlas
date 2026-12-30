@@ -1,0 +1,23 @@
+{
+ "id": "robe-of-the-elements",
+ "name": "Robe of the Elements",
+ "also": ["Joyce", "Fire Goblin Skin", "Frost Goblin Skin", "Twice-Woven Cloak"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Joyce", "soltemple"],
+ "rewards": ["Robe of the Elements"],
+ "source": "https://wiki.project1999.com/Robe_of_the_Elements_Quest",
+ "checked": "2026-12-30",
+ "about": "A robe against fire and cold, sewn from the skins of two kinds of goblins.",
+ "parts": [
+  { "title": "The parts", "steps": [
+   {"do": "Talk to Joyce", "at": [["Joyce", "soltemple", [433, 77]]], "say": ["Hail, Joyce", "What Robe of the Elements?", "I am interested in the robe."]},
+   {"do": "Kill [fire goblins] for the skin", "at": [["", "soldunga"]], "get": ["Fire Goblin Skin"]},
+   {"do": "Kill an elite goblin guard for the skin", "at": [["an elite goblin guard", "permafrost", [664, -307]]], "get": ["Frost Goblin Skin"]},
+   {"do": "Kill a faerie guard for the cloak", "at": [["a faerie guard", "lfaydark", [1150, 3611]]], "get": ["Twice-Woven Cloak"]},
+   {"do": "Give skins, cloak and the scroll Elemental Armor to Joyce", "at": [["Joyce", "soltemple", [433, 77]]], "give": ["Fire Goblin Skin", "Frost Goblin Skin", "Twice-Woven Cloak", "Spell: Elemental Armor"], "get": ["Robe of the Elements"], "note": "The spell is for level 44. The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ]
+}

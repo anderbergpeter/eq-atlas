@@ -1,0 +1,59 @@
+{
+ "id": "wizard-sky-tests",
+ "name": "Wizard Plane of Sky Tests",
+ "also": ["Wizard Schrock", "Neasin Leornic", "Abec Ianor", "Sky quests", "Test of Preparation"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "46+",
+ "era": "Classic",
+ "start": ["Wizard Schrock", "airplane"],
+ "rewards": ["Augmentor's Mask", "Al`Kabor's Cap of Binding", "Raiment of Thunder", "Solidate Mithril Ring", "Amulet of the Void", "Nargon's Staff"],
+ "source": "https://wiki.project1999.com/Wizard_Plane_of_Sky_Tests",
+ "checked": "2026-12-30",
+ "about": "Six tests for wizards in the sky, from concentration to the staff of Nargon.",
+ "parts": [
+  { "title": "The tester", "steps": [
+   {"do": "Talk to Wizard Schrock", "at": [["Wizard Schrock", "airplane"]], "say": ["Hail, Wizard Schrock", "I am a great and powerful wizard"], "note": "In the room of the quests, below the first island. The key to it is given out by the Key Master."},
+   {"do": "Choose Neasin and hand the book back to Wizard Schrock", "at": [["Wizard Schrock", "airplane"]], "say": ["I wish to be tested by Neasin", "Hail, Neasin Leornic", "I wish to test my powers"], "note": "You get a book. Give it back, and Neasin Leornic comes. Then name the test: concentration, focus, meditation."},
+   {"do": "Choose Abec and hand the book back to Wizard Schrock", "at": [["Wizard Schrock", "airplane"]], "say": ["I wish to be tested by Abec", "Hail, Abec Ianor", "I wish to test my powers"], "note": "You get a book. Give it back, and Abec Ianor comes. Then name the test: conception, visualization, preparation."}
+  ] },
+  { "title": "Concentration", "steps": [
+   {"do": "Kill a thunder spirit for the Azure Tessera", "at": [["a thunder spirit", "airplane"]], "get": ["Azure Tessera"], "note": "Island 1."},
+   {"do": "Kill Protector of Sky for the Augmentor's Gem", "at": [["Protector of Sky", "airplane"]], "get": ["Augmentor's Gem"], "note": "Island 2, the lord of the island."},
+   {"do": "Kill Gorgalosk for the Grey Damask Cloak", "at": [["Gorgalosk", "airplane"]], "get": ["Grey Damask Cloak"], "note": "Island 3, the lord of the island."},
+   {"do": "Give the three things to Neasin Leornic", "at": [["Neasin Leornic", "airplane"]], "give": ["Azure Tessera", "Augmentor's Gem", "Grey Damask Cloak"], "get": ["Augmentor's Mask"]}
+  ] },
+  { "title": "Focus", "steps": [
+   {"do": "Kill an azarack for the Iron Disc", "at": [["an azarack", "airplane", [-391, -738]]], "get": ["Iron Disc"], "note": "Island 2."},
+   {"do": "Kill a gorgalask or [a watchful guard|1] for the Ethereal Opal", "at": [["a gorgalask", "airplane", [410, 470]], ["a watchful guard", "airplane", [880, 309]]], "get": ["Ethereal Opal"], "note": "Island 3. Also from a sprited harpie, an avenging gazer."},
+   {"do": "Kill Keeper of Souls for the Woven Skull Cap", "at": [["Keeper of Souls", "airplane"]], "get": ["Woven Skull Cap"], "note": "Island 4, the lord of the island."},
+   {"do": "Give the three things to Neasin Leornic", "at": [["Neasin Leornic", "airplane"]], "give": ["Iron Disc", "Ethereal Opal", "Woven Skull Cap"], "get": ["Al`Kabor's Cap of Binding"]}
+  ] },
+  { "title": "Meditation", "steps": [
+   {"do": "Kill a crystalline cloud or [a shimmering meteor|1] for the Hyaline Globe", "at": [["a crystalline cloud", "airplane"], ["a shimmering meteor", "airplane"]], "get": ["Hyaline Globe"], "note": "Island 3. Also from a gust of wind."},
+   {"do": "Kill a soul carrier or [an essence carrier|1] for the Sky Topaz", "at": [["a soul carrier", "airplane"], ["an essence carrier", "airplane"]], "get": ["Sky Topaz"], "note": "Island 4. Also from a soul tamer, an essence tamer."},
+   {"do": "Kill The Spiroc Lord for the High Quality Raiment", "at": [["The Spiroc Lord", "airplane"]], "get": ["High Quality Raiment"], "note": "Island 5, the lord of the island."},
+   {"do": "Give the three things to Neasin Leornic", "at": [["Neasin Leornic", "airplane"]], "give": ["Hyaline Globe", "Sky Topaz", "High Quality Raiment"], "get": ["Raiment of Thunder"]}
+  ] },
+  { "title": "Conception", "steps": [
+   {"do": "Kill a soul harvester or [an essence harvester|1] for the Efreeti Statuette", "at": [["a soul harvester", "airplane"], ["an essence harvester", "airplane"]], "get": ["Efreeti Statuette"], "note": "Island 4. Also from an essence tamer."},
+   {"do": "Kill a spiroc expulser or [a spiroc revolter|1] for the Mithril Air Ring", "at": [["a spiroc expulser", "airplane"], ["a spiroc revolter", "airplane"]], "get": ["Mithril Air Ring"], "note": "Island 5. Also from a spiroc walker, The Spiroc Guardian."},
+   {"do": "Kill Bazzt Zzzt for the Box of Winds", "at": [["Bazzt Zzzt", "airplane"]], "get": ["Box of Winds"], "note": "Island 6, the lord of the island."},
+   {"do": "Give the three things to Abec Ianor", "at": [["Abec Ianor", "airplane"]], "give": ["Efreeti Statuette", "Mithril Air Ring", "Box of Winds"], "get": ["Solidate Mithril Ring"]}
+  ] },
+  { "title": "Visualization", "steps": [
+   {"do": "Kill a spiroc arbiter or [a spiroc banisher|1] for the White-tipped Spiroc Feather", "at": [["a spiroc arbiter", "airplane"], ["a spiroc banisher", "airplane"]], "get": ["White-tipped Spiroc Feather"], "note": "Island 5. Also from a spiroc caller, The Spiroc Guardian, a spiroc expulser."},
+   {"do": "Kill Bazzzazzt or [Bzzzt|1] for the Pulsating Sapphire", "at": [["Bazzzazzt", "airplane"], ["Bzzzt", "airplane"]], "get": ["Pulsating Sapphire"], "note": "Island 6."},
+   {"do": "Kill Sister of the Spire for the Amethyst Amulet", "at": [["Sister of the Spire", "airplane"]], "get": ["Amethyst Amulet"], "note": "Island 7, the lord of the island."},
+   {"do": "Give the three things to Abec Ianor", "at": [["Abec Ianor", "airplane"]], "give": ["White-tipped Spiroc Feather", "Pulsating Sapphire", "Amethyst Amulet"], "get": ["Amulet of the Void"]}
+  ] },
+  { "title": "Preparation", "steps": [
+   {"do": "Kill Bazzzazzt for the Lush Nectar", "at": [["Bazzzazzt", "airplane"]], "get": ["Lush Nectar"], "note": "Island 6."},
+   {"do": "Kill a fatestealer drake or [a heartsbane drake|1] for the Copper Air Band", "at": [["a fatestealer drake", "airplane", [-1187, -1085]], ["a heartsbane drake", "airplane", [-814, -1035]]], "get": ["Copper Air Band"], "note": "Island 7. Also from a windrider drake, a greater sphinx, an undine spirit."},
+   {"do": "Kill Eye of Veeshan for the Large Sky Sapphire", "at": [["Eye of Veeshan", "airplane", [-267, -1370]]], "get": ["Large Sky Sapphire"], "note": "Island 8, the lord of the island."},
+   {"do": "Kill Noble Dojorn or [Overseer of Air|1] for the Efreeti War Staff", "at": [["Noble Dojorn", "airplane"], ["Overseer of Air", "airplane"]], "get": ["Efreeti War Staff"], "note": "From Noble Dojorn on side island 1.5, Overseer of Air on island 4, The Hand of Veeshan on island 8."},
+   {"do": "Give the four things to Abec Ianor", "at": [["Abec Ianor", "airplane"]], "give": ["Lush Nectar", "Copper Air Band", "Large Sky Sapphire", "Efreeti War Staff"], "get": ["Nargon's Staff"]}
+  ] }
+ ],
+ "unsure": "Which monsters can have which thing is not fully known: the wiki marks some of the names as not confirmed."
+}

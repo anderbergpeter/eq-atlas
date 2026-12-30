@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-emerald-warriors",
+ "name": "Guild Summons - Emerald Warriors",
+ "also": ["Regren", "Kelethin Warrior", "Starting letter", "Recruitment Letter"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Regren", "gfaydark"],
+ "rewards": ["Old Green Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Emerald_Warriors",
+ "checked": "2026-12-30",
+ "about": "The letter a new warrior in Kelethin carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Regren", "at": [["Regren", "gfaydark", [352, 269]]], "say": ["Hail, Regren"], "give": ["Recruitment Letter"], "get": ["Old Green Tunic*"], "note": "Up in the trees, in the hall of the warriors. The Emerald Warriors and the merchants of Kelethin will like you better."}
+  ] }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "coin-of-tash",
+ "name": "Coin of Tash (Tashania)",
+ "also": ["Romar Sunto", "Tashania", "Old Silver Coin", "Coin of Tash", "Tome of Tesh"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "35+",
+ "era": "Classic",
+ "start": ["Romar Sunto", "soltemple"],
+ "rewards": ["Spell: Tashania"],
+ "source": "https://wiki.project1999.com/Coin_of_Tash_(Tashania)",
+ "checked": "2026-12-30",
+ "about": "A mighty enchanter left ten silver coins in ten cities. Bring them together, let three enchanters breathe on them, and get the spell that opens the mind of every monster.",
+ "parts": [
+  { "title": "The pouch", "steps": [
+   {"do": "Talk to Romar Sunto", "at": [["Romar Sunto", "soltemple", [393, 90]]], "say": ["Hail, Romar Sunto", "What coin?", "Who was Tash?", "What is the reward?", "What coin pouch?"], "get": ["Coin Pouch"], "note": "In the library on the second floor. Give 50 gold if you want the book about the coins."}
+  ] },
+  { "title": "Ten coins", "steps": [
+   {"do": "Pick up the coin in [Ak'Anon]", "at": [["", "akanon", [1990, -260]]], "get": ["Old Silver Coin"], "note": "West of the great wheel, on dry land."},
+   {"do": "Pick up the coin in [South Kaladim]", "at": [["", "kaladima", [75, 360]]], "get": ["Old Silver Coin"], "note": "In the pool by the guild of the warriors."},
+   {"do": "Pick up the coin in [Erudin]", "at": [["", "erudnint", [703, 740]]], "get": ["Old Silver Coin"], "note": "In the fountain, one floor up from where you come in."},
+   {"do": "Pick up the coin in [North Qeynos]", "at": [["", "qeynos2", [-90, -445]]], "get": ["Old Silver Coin"], "note": "In the fish pond under the Temple of Life."},
+   {"do": "Pick up the coin in [Halas]", "at": [["", "halas", [-138, 179]]], "get": ["Old Silver Coin"], "note": "In the lake before the city, on a ledge under water by the far dock."},
+   {"do": "Pick up the coin in [Oggok]", "at": [["", "oggok", [103, 108]]], "get": ["Old Silver Coin"], "note": "In the lake by the guild of the warriors."},
+   {"do": "Pick up the coin in [Grobb]", "at": [["", "grobb", [197, -261]]], "get": ["Old Silver Coin"], "note": "In the small pool to the right after the first bridge."},
+   {"do": "Pick up the coin in [Neriak]", "at": [["", "neriakb", [0, -795]]], "get": ["Old Silver Coin"], "note": "In the water by the large bridge, next to the glass windows."},
+   {"do": "Pick up the coin in [Felwithe]", "at": [["", "felwithea", [-110, -790]]], "get": ["Old Silver Coin"], "note": "In the fishing pond."},
+   {"do": "Pick up the coin in [West Freeport]", "at": [["", "freportw", [129, -750]]], "get": ["Old Silver Coin"], "note": "In the pool under the academy of the casters."}
+  ] },
+  { "title": "The enchantment", "steps": [
+   {"do": "Combine the ten and give the coin to Tarn Visilin", "at": [["Tarn Visilin", "highkeep", [65, -222]]], "give": ["Coin of Tash"], "get": ["Glowing Coin of Tash"], "note": "In the library. Never hand in while you are invisible: the coin is lost."},
+   {"do": "Give the glowing coin to Mizr N`Mar", "at": [["Mizr N`Mar", "neriakc", [913, -1314]]], "give": ["Glowing Coin of Tash"], "get": ["Gleaming Coin of Tash"], "note": "In the library."},
+   {"do": "Give the gleaming coin to Raine Beteria", "at": [["Raine Beteria", "erudnext", [-1050, -212]]], "give": ["Gleaming Coin of Tash"], "get": ["Radiant Coin of Tash"], "note": "In the library."},
+   {"do": "Give the radiant coin to Romar Sunto", "at": [["Romar Sunto", "soltemple", [393, 90]]], "give": ["Radiant Coin of Tash"], "get": ["Spell: Tashania"], "note": "For level 44. The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ]
+}

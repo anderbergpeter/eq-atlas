@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-the-spurned-enchanter",
+ "name": "Guild Summons - The Spurned Enchanter",
+ "also": ["Camia V`Retta", "Neriak Enchanter", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Camia V`Retta", "neriakb"],
+ "rewards": ["Stained Red Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_The_Spurned_Enchanter",
+ "checked": "2026-12-30",
+ "about": "The letter a new enchanter in Neriak carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Camia V`Retta", "at": [["Camia V`Retta", "neriakb", [156, -963]]], "say": ["Hail, Camia V`Retta"], "give": ["A tattered note"], "get": ["Stained Red Robe*"], "note": "Dark elves. In the Tower of the Spurned. The Spurned will like you better."}
+  ] }
+ ]
+}

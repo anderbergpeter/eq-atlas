@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-craft-keepers",
+ "name": "Guild Summons - Craft Keepers",
+ "also": ["Lanken Rjarn", "Erudin Enchanter", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Lanken Rjarn", "erudnint"],
+ "rewards": ["Old Patched Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Craft_Keepers",
+ "checked": "2026-12-30",
+ "about": "The letter a new enchanter in Erudin carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Lanken Rjarn", "at": [["Lanken Rjarn", "erudnint", [537, 776]]], "say": ["Hail, Lanken Rjarn"], "give": ["A tattered note"], "get": ["Old Patched Robe*"], "note": "In the tower of the Craftkeepers, up from the blue stone above the fountain. The Craftkeepers and the High Council will like you better."}
+  ] }
+ ]
+}

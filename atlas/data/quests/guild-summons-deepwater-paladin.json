@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-deepwater-paladin",
+ "name": "Guild Summons - Deepwater Paladin",
+ "also": ["Weligon Steelherder", "Erudin Paladin", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Weligon Steelherder", "erudnext"],
+ "rewards": ["Old Blue Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Deepwater_Paladin",
+ "checked": "2026-12-30",
+ "about": "The letter a new paladin in Erudin carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Weligon Steelherder", "at": [["Weligon Steelherder", "erudnext", [-1041, -395]]], "say": ["Hail, Weligon Steelherder"], "give": ["A tattered note"], "get": ["Old Blue Tunic*"], "note": "Followers of Prexus. Keep the tunic: Fisherman Convert asks for it. The Deepwater Knights and the High Council will like you better."}
+  ] }
+ ]
+}

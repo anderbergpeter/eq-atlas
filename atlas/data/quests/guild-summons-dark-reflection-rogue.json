@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-dark-reflection-rogue",
+ "name": "Guild Summons - Dark Reflection Rogue",
+ "also": ["Kaxon Frennor", "Ak'Anon Rogue", "Starting letter", "Old Folded Letter"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Kaxon Frennor", "akanon"],
+ "rewards": ["Tin Patched Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Dark_Reflection_Rogue",
+ "checked": "2026-12-30",
+ "about": "The letter a new rogue in Ak'Anon carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Kaxon Frennor", "at": [["Kaxon Frennor", "akanon", [2069, -509]]], "say": ["Hail, Kaxon Frennor"], "give": ["Old Folded Letter"], "get": ["Tin Patched Tunic*"], "note": "Gnomes who follow Bertoxxulous. In the Mines of Malfunction. The Dark Reflection will like you better."}
+  ] }
+ ]
+}

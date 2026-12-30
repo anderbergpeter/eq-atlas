@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-dismal-rage-magician",
+ "name": "Guild Summons - Dismal Rage Magician",
+ "also": ["Heneva Jexsped", "Freeport Magician", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Heneva Jexsped", "freporte"],
+ "rewards": ["Old Stained Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Dismal_Rage_Magician",
+ "checked": "2026-12-30",
+ "about": "The letter a new magician in Freeport carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Heneva Jexsped", "at": [["Heneva Jexsped", "freporte", [-42, -264]]], "say": ["Hail, Heneva Jexsped"], "give": ["A tattered note"], "get": ["Old Stained Robe*"], "note": "Followers of Innoruuk. In the sewers. The Dismal Rage will like you better."}
+  ] }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "shadowbound-armor",
+ "name": "ShadowBound Armor Quests",
+ "also": ["Syllina", "ShadowBound Boots", "ShadowBound Gloves", "Robe of Enshroudment", "Shadow Silk"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "24+",
+ "era": "Classic",
+ "start": ["Syllina", "soltemple"],
+ "rewards": ["ShadowBound Boots", "ShadowBound Gloves", "Robe of Enshroudment"],
+ "source": "https://wiki.project1999.com/ShadowBound_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "Syllina weaves boots, gloves and a robe for necromancers out of pure shadow. The silk you must sew yourself.",
+ "parts": [
+  { "title": "The silk", "steps": [
+   {"do": "Talk to Syllina", "at": [["Syllina", "soltemple", [319, 79]]], "say": ["Hail, Syllina", "What Shadow Lore", "What ShadowBound Boots", "What boot components"]},
+   {"do": "Kill [shadow wolves] for a pelt", "at": [["a shadow wolf", "ecommons", [645, 2508]], ["a shadow wolf", "nektulos", [2098, 626]]], "get": ["Shadow Wolf Pelt"], "note": "One for each silk, two for the large one."}
+  ] },
+  { "title": "Boots", "steps": [
+   {"do": "Give the flower from [the tomb|1] to Ssynthi", "at": [["Ssynthi", "mistmoore", [-55, 385]], ["", "mistmoore", [-25, 375]]], "get": ["Scepter"], "note": "See Solusek's Flower."},
+   {"do": "Kill a giant skeleton for the toe", "at": [["a giant skeleton", "rathemtn", [3650, 1515]]], "get": ["A skeletal toe"]},
+   {"do": "Kill a shadowed man for the eye", "at": [["a shadowed man", "commons", [-839, 3746]], ["a shadowed man", "lavastorm", [-920, 735]], ["a shadowed man", "lfaydark", [1784, -505]], ["a shadowed man", "nektulos", [-1565, 788]]], "get": ["Eye of Shadow"]},
+   {"do": "Sew the shadow silk at [a sewing kit]", "at": [["", "soltemple"]], "give": ["Shadow Wolf Pelt", "Silk Swatch", "Spell: Gather Shadows"], "get": ["Shadow Silk"], "note": "One scroll, one swatch and one pelt. Trivial at 36. Two spider silks make the swatch."},
+   {"do": "Give scepter, toe, eye and silk to Syllina", "at": [["Syllina", "soltemple", [319, 79]]], "give": ["Scepter", "A skeletal toe", "Eye of Shadow", "Shadow Silk"], "get": ["ShadowBound Boots"]}
+  ] },
+  { "title": "Gloves", "steps": [
+   {"do": "Pick up the scepter in [Lower Guk]", "at": [["", "gukbottom"]], "get": ["Scepter"], "note": "From the entrance to the dead side: left at the first crossing, down to the waterfall and up to the room."},
+   {"do": "Kill a giant skeleton for the finger", "at": [["a giant skeleton", "rathemtn", [3650, 1515]]], "get": ["A skeletal finger"]},
+   {"do": "Kill a shadowed man for the hand", "at": [["a shadowed man", "commons", [-839, 3746]], ["a shadowed man", "lavastorm", [-920, 735]], ["a shadowed man", "lfaydark", [1784, -505]], ["a shadowed man", "nektulos", [-1565, 788]]], "get": ["Hand of Shadow"]},
+   {"do": "Sew the inky shadow silk at [a sewing kit]", "at": [["", "soltemple"]], "give": ["Shadow Wolf Pelt", "Silk Swatch", "Spell: Gather Shadows"], "get": ["Inky Shadow Silk"], "note": "Two scrolls, one swatch and one pelt. Trivial at 36. Two spider silks make the swatch."},
+   {"do": "Give scepter, finger, hand and silk to Syllina", "at": [["Syllina", "soltemple", [319, 79]]], "say": ["What ShadowBound Gloves", "What glove components"], "give": ["Scepter", "A skeletal finger", "Hand of Shadow", "Inky Shadow Silk"], "get": ["ShadowBound Gloves"]}
+  ] },
+  { "title": "Robe", "steps": [
+   {"do": "Kill a werebat for the wing", "at": [["a werebat", "unrest"]], "get": ["A Werebat Wing"], "note": "In the cellar."},
+   {"do": "Kill a froglok nokta shaman for the globe", "at": [["a froglok nokta shaman", "guktop", [1269, 627]]], "get": ["Globe of Shadow"], "note": "One time in six, instead of a vis shaman."},
+   {"do": "Kill a shadowed man for the mask", "at": [["a shadowed man", "commons", [-839, 3746]], ["a shadowed man", "lavastorm", [-920, 735]], ["a shadowed man", "lfaydark", [1784, -505]], ["a shadowed man", "nektulos", [-1565, 788]]], "get": ["Mask of Shadow"]},
+   {"do": "Sew the large shadow silk at [a sewing kit]", "at": [["", "soltemple"]], "give": ["Shadow Wolf Pelt", "Silk Swatch", "Spell: Gather Shadows"], "get": ["Large Shadow Silk"], "note": "One scroll, one swatch and two pelts. Trivial at 36. Two spider silks make the swatch."},
+   {"do": "Give wing, globe, mask and silk to Syllina", "at": [["Syllina", "soltemple", [319, 79]]], "say": ["What Robe of Enshroudment", "What robe components"], "give": ["A Werebat Wing", "Globe of Shadow", "Mask of Shadow", "Large Shadow Silk"], "get": ["Robe of Enshroudment"]}
+  ] }
+ ],
+ "unsure": "There are two scepters with the same name on the wiki, one for the boots and one for the gloves."
+}

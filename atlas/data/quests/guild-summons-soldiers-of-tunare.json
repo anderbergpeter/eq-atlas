@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-soldiers-of-tunare",
+ "name": "Guild Summons - Soldiers of Tunare",
+ "also": ["Heartwood Master", "Kelethin Druid", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Druid"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Heartwood Master", "gfaydark"],
+ "rewards": ["Green and Tan Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Soldiers_of_Tunare",
+ "checked": "2026-12-30",
+ "about": "The letter a new druid in Kelethin carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Heartwood Master", "at": [["Heartwood Master", "gfaydark", [-637, 213]]], "say": ["Hail, Heartwood Master"], "give": ["A tattered note"], "get": ["Green and Tan Tunic*"], "note": "Up in the trees, in the hall of the druids. The Soldiers of Tunare and the king will like you better."}
+  ] }
+ ]
+}

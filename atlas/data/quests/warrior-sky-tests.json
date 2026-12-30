@@ -1,0 +1,61 @@
+{
+ "id": "warrior-sky-tests",
+ "name": "Warrior Plane of Sky Tests",
+ "also": ["Torgon Blademaster", "Falorn", "Ogog", "Sky quests", "Test of Think"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "46+",
+ "era": "Classic",
+ "start": ["Torgon Blademaster", "airplane"],
+ "rewards": ["Runed Wind Amulet", "Pauldrons of the Blue Sky", "Azure Ruby Ring", "Fangol", "Dagas", "Belt of the Four Winds"],
+ "source": "https://wiki.project1999.com/Warrior_Plane_of_Sky_Tests",
+ "checked": "2026-12-30",
+ "about": "Falorn tests the warrior with blades, and Ogog the ogre with bash, smash and think.",
+ "parts": [
+  { "title": "The tester", "steps": [
+   {"do": "Talk to Torgon Blademaster", "at": [["Torgon Blademaster", "airplane"]], "say": ["Hail, Torgon Blademaster", "I am a true warrior"], "note": "In the room of the quests, below the first island. The key to it is given out by the Key Master."},
+   {"do": "Choose Falorn and hand the book back to Torgon Blademaster", "at": [["Torgon Blademaster", "airplane"]], "say": ["I wish to be tested by Falorn", "Hail, Falorn", "I wish to take the test of blades"], "note": "You get a book. Give it back, and Falorn comes. Then name the test: strength, force, skill."},
+   {"do": "Choose Ogog and hand the book back to Torgon Blademaster", "at": [["Torgon Blademaster", "airplane"]], "say": ["I wish to be tested by Ogog", "Hail, Ogog", "I am ready for Ogog"], "note": "You get a book. Give it back, and Ogog comes. Then name the test: bash, smash, think."}
+  ] },
+  { "title": "Strength", "steps": [
+   {"do": "Kill an azarack for the Bronze Disc", "at": [["an azarack", "airplane", [-391, -738]]], "get": ["Bronze Disc"], "note": "Island 2."},
+   {"do": "Kill a gorgalask or [a watchful guard|1] for the Small Pick", "at": [["a gorgalask", "airplane", [410, 470]], ["a watchful guard", "airplane", [880, 309]]], "get": ["Small Pick"], "note": "Island 3. Also from a sprited harpie, Gorgalosk."},
+   {"do": "Kill Keeper of Souls for the Stone Amulet", "at": [["Keeper of Souls", "airplane"]], "get": ["Stone Amulet"], "note": "Island 4, the lord of the island."},
+   {"do": "Give the three things to Falorn", "at": [["Falorn", "airplane"]], "give": ["Bronze Disc", "Small Pick", "Stone Amulet"], "get": ["Runed Wind Amulet"]}
+  ] },
+  { "title": "Force", "steps": [
+   {"do": "Kill a gorgalask or [a crystalline cloud|1] for the Pearlescent Globe", "at": [["a gorgalask", "airplane", [410, 470]], ["a crystalline cloud", "airplane"]], "get": ["Pearlescent Globe"], "note": "Island 3. Also from a shimmering meteor, a gust of wind."},
+   {"do": "Kill a soul carrier or [an essence carrier|1] for the Silver Mesh", "at": [["a soul carrier", "airplane"], ["an essence carrier", "airplane"]], "get": ["Silver Mesh"], "note": "Island 4. Also from a soul tamer, an essence tamer."},
+   {"do": "Kill The Spiroc Lord for the Spiroc Air Totem", "at": [["The Spiroc Lord", "airplane"]], "get": ["Spiroc Air Totem"], "note": "Island 5, the lord of the island."},
+   {"do": "Give the three things to Falorn", "at": [["Falorn", "airplane"]], "give": ["Pearlescent Globe", "Silver Mesh", "Spiroc Air Totem"], "get": ["Aerated Pauldrons"]},
+   {"do": "Give the pauldrons to Falorn for a better pair", "at": [["Falorn", "airplane"]], "say": ["I have an old trinket to trade in"], "give": ["Aerated Pauldrons"], "get": ["Pauldrons of the Blue Sky"]}
+  ] },
+  { "title": "Skill", "steps": [
+   {"do": "Kill a thunder spirit for the Ivory Tessera", "at": [["a thunder spirit", "airplane"]], "get": ["Ivory Tessera"], "note": "Island 1."},
+   {"do": "Kill Protector of Sky for the Small Ruby", "at": [["Protector of Sky", "airplane"]], "get": ["Small Ruby"], "note": "Island 2, the lord of the island."},
+   {"do": "Kill Gorgalosk for the Azure Ring", "at": [["Gorgalosk", "airplane"]], "get": ["Azure Ring"], "note": "Island 3, the lord of the island."},
+   {"do": "Give the three things to Falorn", "at": [["Falorn", "airplane"]], "give": ["Ivory Tessera", "Small Ruby", "Azure Ring"], "get": ["Azure Ruby Ring"]}
+  ] },
+  { "title": "Bash", "steps": [
+   {"do": "Kill Bazzzazzt for the Honeyed Nectar", "at": [["Bazzzazzt", "airplane"]], "get": ["Honeyed Nectar"], "note": "Island 6."},
+   {"do": "Kill Eye of Veeshan for the Ethereal Emerald", "at": [["Eye of Veeshan", "airplane", [-267, -1370]]], "get": ["Ethereal Emerald"], "note": "Island 8, the lord of the island."},
+   {"do": "Kill a fatestealer drake or [a windrider drake|1] for the Bottled Djinni", "at": [["a fatestealer drake", "airplane", [-1187, -1085]], ["a windrider drake", "airplane", [-931, -727]]], "get": ["Bottled Djinni"], "note": "Island 7. Also from an undine spirit, a greater sphinx."},
+   {"do": "Kill Noble Dojorn or [Overseer of Air|1] for the Efreeti Battle Axe", "at": [["Noble Dojorn", "airplane"], ["Overseer of Air", "airplane"]], "get": ["Efreeti Battle Axe"], "note": "From Noble Dojorn on side island 1.5, Overseer of Air on island 4, The Hand of Veeshan on island 8."},
+   {"do": "Give the four things to Ogog", "at": [["Ogog", "airplane"]], "give": ["Honeyed Nectar", "Ethereal Emerald", "Bottled Djinni", "Efreeti Battle Axe"], "get": ["Fangol"]}
+  ] },
+  { "title": "Smash", "steps": [
+   {"do": "Kill a spiroc arbiter or [a spiroc banisher|1] for the Mottled Spiroc Feather", "at": [["a spiroc arbiter", "airplane"], ["a spiroc banisher", "airplane"]], "get": ["Mottled Spiroc Feather"], "note": "Island 5. Also from a spiroc caller, a spiroc expulser, a spiroc revolter, a spiroc vanquisher, a spiroc walker."},
+   {"do": "Kill Bizazzzt or [Bazzzazzt|1] for the Virulent Poison", "at": [["Bizazzzt", "airplane"], ["Bazzzazzt", "airplane"]], "get": ["Virulent Poison"], "note": "Island 6. Also from Bzzzt."},
+   {"do": "Kill Sister of the Spire for the Djinni War Blade", "at": [["Sister of the Spire", "airplane"]], "get": ["Djinni War Blade"], "note": "Island 7, the lord of the island."},
+   {"do": "Give the three things to Ogog", "at": [["Ogog", "airplane"]], "give": ["Mottled Spiroc Feather", "Virulent Poison", "Djinni War Blade"], "get": ["Dagas"]}
+  ] },
+  { "title": "Think", "steps": [
+   {"do": "Kill a soul carrier or [a soul harvester|1] for the Pegasus Statuette", "at": [["a soul carrier", "airplane"], ["a soul harvester", "airplane"]], "get": ["Pegasus Statuette"], "note": "Island 4. Also from an essence harvester."},
+   {"do": "Kill Bazzt Zzzt for the Wind Tablet", "at": [["Bazzt Zzzt", "airplane"]], "get": ["Wind Tablet"], "note": "Island 6, the lord of the island."},
+   {"do": "Kill a spiroc arbiter or [a spiroc banisher|1] for the Spiroc Wind Totem", "at": [["a spiroc arbiter", "airplane"], ["a spiroc banisher", "airplane"]], "get": ["Spiroc Wind Totem"], "note": "Island 5. Also from a spiroc caller, a spiroc expulser, a spiroc revolter, a spiroc vanquisher, a spiroc walker."},
+   {"do": "Kill Noble Dojorn or [Overseer of Air|1] for the Efreeti Belt", "at": [["Noble Dojorn", "airplane"], ["Overseer of Air", "airplane"]], "get": ["Efreeti Belt"], "note": "From Noble Dojorn on side island 1.5, Overseer of Air on island 4, The Hand of Veeshan on island 8."},
+   {"do": "Give the four things to Ogog", "at": [["Ogog", "airplane"]], "give": ["Pegasus Statuette", "Wind Tablet", "Spiroc Wind Totem", "Efreeti Belt"], "get": ["Belt of the Four Winds"]}
+  ] }
+ ],
+ "unsure": "Which monsters can have which thing is not fully known: the wiki marks some of the names as not confirmed."
+}

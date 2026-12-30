@@ -1,0 +1,22 @@
+{
+ "id": "respecialization",
+ "name": "Respecialization",
+ "also": ["Ostorm", "Crystal of Kintaz", "Specialization"],
+ "kind": "quest",
+ "classes": ["Cleric", "Druid", "Shaman", "Necromancer", "Wizard", "Magician", "Enchanter"],
+ "level": "30+",
+ "era": "Classic",
+ "start": ["Ostorm", "soltemple"],
+ "rewards": ["All specialize skills set to 49"],
+ "source": "https://wiki.project1999.com/Respecialization",
+ "checked": "2026-12-30",
+ "about": "Ostorm guards a crystal that eats memories. In the light of a ruby it takes away what you know of your special school of magic, so that you can choose another.",
+ "parts": [
+  { "title": "The ruby", "steps": [
+   {"do": "Talk to Ostorm", "at": [["Ostorm", "soltemple", [437, -79]]], "say": ["Hail, Ostorm", "Steal my memories?", "Losing my memories?", "Lose advanced memory?"], "note": "In the hallway upstairs to the east."},
+   {"do": "Give a ruby to Ostorm", "at": [["Ostorm", "soltemple", [437, -79]]], "give": ["Ruby"], "get": ["All specialize skills set to 49"], "note": "It cannot be undone. Only one school can go over 50, so see to it that the one you want gets there first. The Temple of Solusek Ro will like you better, and the shadowed men less."},
+   {"do": "Give 50 gold to Ostorm", "at": [["Ostorm", "soltemple", [437, -79]]], "say": ["What fifty gold?"], "optional": true, "note": "Ostorm says that you owe this, but the skills are already set. It only makes the temple like you better."}
+  ] }
+ ],
+ "unsure": "The wiki gives level 1 as the lowest. Casters learn to specialize at level 30."
+}

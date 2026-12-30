@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-cathedral-of-fortitude",
+ "name": "Guild Summons - Cathedral of Fortitude",
+ "also": ["Tynkale", "Felwithe Paladin", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Tynkale", "felwithea"],
+ "rewards": ["Used Gold Training Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Cathedral_of_Fortitude",
+ "checked": "2026-12-30",
+ "about": "The letter a new paladin in Felwithe carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Tynkale", "at": [["Tynkale", "felwithea", [11, -328]]], "say": ["Hail, Tynkale"], "give": ["A tattered note"], "get": ["Used Gold Training Tunic*"], "note": "High elves. In the hall of the paladins. The Clerics of Tunare and the king will like you better."}
+  ] }
+ ]
+}

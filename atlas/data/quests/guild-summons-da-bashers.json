@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-da-bashers",
+ "name": "Guild Summons - Da Bashers",
+ "also": ["Ranjor", "Grobb Warrior", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Ranjor", "grobb"],
+ "rewards": ["Mud Covered Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Da_Bashers",
+ "checked": "2026-12-30",
+ "about": "The letter a new warrior in Grobb carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Ranjor", "at": [["Ranjor", "grobb", [308, -162]]], "say": ["Hail, Ranjor"], "give": ["A tattered note"], "get": ["Mud Covered Tunic*"], "note": "Trolls. Da Bashers will like you better."}
+  ] }
+ ]
+}
