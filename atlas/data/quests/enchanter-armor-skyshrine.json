@@ -1,0 +1,30 @@
+{
+ "id": "enchanter-armor-skyshrine",
+ "name": "Enchanter Armor of Skyshrine",
+ "also": ["Lothieder Fe`Dhar", "Skyshrine Armor", "Enchanter Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Lothieder Fe`Dhar", "skyshrine"],
+ "rewards": ["Illusionist's Headband", "Illusionist's Robe", "Illusionist's Sleeves", "Illusionist's Wristguard", "Illusionist's Gloves", "Illusionist's Pantaloons", "Illusionist's Slippers"],
+ "source": "https://wiki.project1999.com/Enchanter_Skyshrine_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The dragons of Skyshrine make a set of armor for each class. Bring old armor from the Temple of Veeshan and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Lothieder Fe`Dhar", "at": [["Lothieder Fe`Dhar", "skyshrine", [1460, 1370]]], "say": ["Hail, Lothieder Fe`Dhar", "I am an enchanter"], "note": "Near the top of the tower, past the second globe. You must be an ally of the Claws of Veeshan."},
+   {"do": "Collect the old armor in the east wing of the [Temple of Veeshan]", "at": [["", "templeveeshan"], ["an elder shard wyvern", "templeveeshan", [-880, -1520]], ["an ancient tigerclaw racnar", "templeveeshan", [-1240, -1451]]], "get": ["Tattered Silk Turban", "Tattered Silk Robe", "Tattered Silk Sleeves", "Tattered Silk Wristband", "Tattered Silk Gloves", "Tattered Silk Pantaloons", "Tattered Silk Boots"], "note": "The old armor drops from the wurms, wyverns and racnars of the east wing. A place for a raid."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Flame Opal", "Pristine Emerald", "Flawed Topaz", "Crushed Onyx Sapphire", "Crushed Topaz", "Nephrite", "Crushed Jaundice Gem"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Tattered Silk Turban and three Crushed Flame Opal to Lothieder Fe`Dhar", "at": [["Lothieder Fe`Dhar", "skyshrine", [1460, 1370]]], "give": ["Tattered Silk Turban", "Crushed Flame Opal"], "get": ["Illusionist's Headband"], "note": "One old piece and three gems of the same kind.", "say": ["What cap?"]},
+   {"do": "The chest piece: give the Tattered Silk Robe and three Pristine Emerald to Lothieder Fe`Dhar", "at": [["Lothieder Fe`Dhar", "skyshrine", [1460, 1370]]], "give": ["Tattered Silk Robe", "Pristine Emerald"], "get": ["Illusionist's Robe"], "note": "One old piece and three gems of the same kind.", "say": ["What robe?"]},
+   {"do": "The arms: give the Tattered Silk Sleeves and three Flawed Topaz to Lothieder Fe`Dhar", "at": [["Lothieder Fe`Dhar", "skyshrine", [1460, 1370]]], "give": ["Tattered Silk Sleeves", "Flawed Topaz"], "get": ["Illusionist's Sleeves"], "note": "One old piece and three gems of the same kind.", "say": ["What sleeves?"]},
+   {"do": "The wrist: give the Tattered Silk Wristband and three Crushed Onyx Sapphire to Lothieder Fe`Dhar", "at": [["Lothieder Fe`Dhar", "skyshrine", [1460, 1370]]], "give": ["Tattered Silk Wristband", "Crushed Onyx Sapphire"], "get": ["Illusionist's Wristguard"], "note": "One old piece and three gems of the same kind.", "say": ["What wristbands?"]},
+   {"do": "The gloves: give the Tattered Silk Gloves and three Crushed Topaz to Lothieder Fe`Dhar", "at": [["Lothieder Fe`Dhar", "skyshrine", [1460, 1370]]], "give": ["Tattered Silk Gloves", "Crushed Topaz"], "get": ["Illusionist's Gloves"], "note": "One old piece and three gems of the same kind.", "say": ["What gloves?"]},
+   {"do": "The legs: give the Tattered Silk Pantaloons and three Nephrite to Lothieder Fe`Dhar", "at": [["Lothieder Fe`Dhar", "skyshrine", [1460, 1370]]], "give": ["Tattered Silk Pantaloons", "Nephrite"], "get": ["Illusionist's Pantaloons"], "note": "One old piece and three gems of the same kind.", "say": ["What leggings?"]},
+   {"do": "The boots: give the Tattered Silk Boots and three Crushed Jaundice Gem to Lothieder Fe`Dhar", "at": [["Lothieder Fe`Dhar", "skyshrine", [1460, 1370]]], "give": ["Tattered Silk Boots", "Crushed Jaundice Gem"], "get": ["Illusionist's Slippers"], "note": "One old piece and three gems of the same kind.", "say": ["What boots?"]}
+  ] }
+ ]
+}

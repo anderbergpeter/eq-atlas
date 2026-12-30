@@ -1,0 +1,30 @@
+{
+ "id": "shaman-armor-thurgadin",
+ "name": "Shaman Armor of Thurgadin",
+ "also": ["Terman Underbelly", "Thurgadin Armor", "Shaman Velious Armor", "Velious quest armor", "Shaman's Velium Sleeves"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Terman Underbelly", "thurgadina"],
+ "rewards": ["Rune Crafter's Helm", "Rune Crafter's Breastplate", "Rune Crafter's Vambraces", "Rune Crafter's Bracer", "Rune Crafter's Gauntlets", "Rune Crafter's Greaves", "Rune Crafter's Boots"],
+ "source": "https://wiki.project1999.com/Shaman_Thurgadin_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The Coldain of Thurgadin make a set of armor for each class. Bring old armor from the giants of Kael Drakkel and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Terman Underbelly", "at": [["Terman Underbelly", "thurgadina", [-421, -112]]], "say": ["Hail, Terman Underbelly", "I am a shaman.", "What armor?"], "note": "You must be kindly or better with the Coldain."},
+   {"do": "Collect the old armor from the giants of [Kael Drakkel]", "at": [["", "kael"], ["Adjutant Cryyrn", "kael", [1795, 1148]], ["Armor of Zek", "kael", [2709, 1280]]], "get": ["Corroded Chain Coif", "Corroded Chain Tunic", "Corroded Chain Sleeves", "Corroded Chain Bracer", "Corroded Chain Gauntlets", "Corroded Chain Leggings", "Corroded Chain Boots"], "note": "The old armor drops from the stronger giants of Kael: the adjutants, the guardians, protectors and armors of Zek."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Onyx Sapphire", "Black Marble", "Jaundice Gem", "Crushed Opal", "Crushed Lava Ruby", "Chipped Onyx Sapphire", "Crushed Flame Emerald"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Corroded Chain Coif and three Crushed Onyx Sapphire to Terman Underbelly", "at": [["Terman Underbelly", "thurgadina", [-421, -112]]], "give": ["Corroded Chain Coif", "Crushed Onyx Sapphire"], "get": ["Rune Crafter's Helm"], "note": "One old piece and three gems of the same kind.", "say": ["How do you make a coif?"]},
+   {"do": "The chest piece: give the Corroded Chain Tunic and three Black Marble to Terman Underbelly", "at": [["Terman Underbelly", "thurgadina", [-421, -112]]], "give": ["Corroded Chain Tunic", "Black Marble"], "get": ["Rune Crafter's Breastplate"], "note": "One old piece and three gems of the same kind.", "say": ["How do you make a tunic?"]},
+   {"do": "The arms: give the Corroded Chain Sleeves and three Jaundice Gem to Terman Underbelly", "at": [["Terman Underbelly", "thurgadina", [-421, -112]]], "give": ["Corroded Chain Sleeves", "Jaundice Gem"], "get": ["Rune Crafter's Vambraces"], "note": "One old piece and three gems of the same kind.", "say": ["How do you make sleeves?"]},
+   {"do": "The wrist: give the Corroded Chain Bracer and three Crushed Opal to Terman Underbelly", "at": [["Terman Underbelly", "thurgadina", [-421, -112]]], "give": ["Corroded Chain Bracer", "Crushed Opal"], "get": ["Rune Crafter's Bracer"], "note": "One old piece and three gems of the same kind.", "say": ["How do you make a bracer?"]},
+   {"do": "The gloves: give the Corroded Chain Gauntlets and three Crushed Lava Ruby to Terman Underbelly", "at": [["Terman Underbelly", "thurgadina", [-421, -112]]], "give": ["Corroded Chain Gauntlets", "Crushed Lava Ruby"], "get": ["Rune Crafter's Gauntlets"], "note": "One old piece and three gems of the same kind.", "say": ["How do you make gauntlets?"]},
+   {"do": "The legs: give the Corroded Chain Leggings and three Chipped Onyx Sapphire to Terman Underbelly", "at": [["Terman Underbelly", "thurgadina", [-421, -112]]], "give": ["Corroded Chain Leggings", "Chipped Onyx Sapphire"], "get": ["Rune Crafter's Greaves"], "note": "One old piece and three gems of the same kind.", "say": ["How do you make leggings?"]},
+   {"do": "The boots: give the Corroded Chain Boots and three Crushed Flame Emerald to Terman Underbelly", "at": [["Terman Underbelly", "thurgadina", [-421, -112]]], "give": ["Corroded Chain Boots", "Crushed Flame Emerald"], "get": ["Rune Crafter's Boots"], "note": "One old piece and three gems of the same kind.", "say": ["How do you make boots?"]}
+  ] }
+ ]
+}

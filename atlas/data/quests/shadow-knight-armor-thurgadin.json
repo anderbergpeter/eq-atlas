@@ -1,0 +1,30 @@
+{
+ "id": "shadow-knight-armor-thurgadin",
+ "name": "Shadow Knight Armor of Thurgadin",
+ "also": ["Dalgrim Underbelly", "Thurgadin Armor", "Shadow Knight Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Dalgrim Underbelly", "thurgadina"],
+ "rewards": ["Dark Runed Crown", "Dark Runed Breastplate", "Dark Runed Vambraces", "Dark Runed Bracer", "Dark Runed Gauntlets", "Dark Runed Greaves", "Dark Runed Boots"],
+ "source": "https://wiki.project1999.com/Shadowknight_Thurgadin_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The Coldain of Thurgadin make a set of armor for each class. Bring old armor from the giants of Kael Drakkel and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Dalgrim Underbelly", "at": [["Dalgrim Underbelly", "thurgadina", [-435, -134]]], "say": ["Hail, Dalgrim Underbelly", "What right materials?"], "note": "You must be kindly or better with the Coldain."},
+   {"do": "Collect the old armor from the giants of [Kael Drakkel]", "at": [["", "kael"], ["Adjutant Cryyrn", "kael", [1795, 1148]], ["Armor of Zek", "kael", [2709, 1280]]], "get": ["Corroded Plate Helmet", "Corroded Breastplate", "Corroded Plate Vambraces", "Corroded Plate Bracer", "Corroded Plate Gauntlets", "Corroded Plate Greaves", "Corroded Plate Boots"], "note": "The old armor drops from the stronger giants of Kael: the adjutants, the guardians, protectors and armors of Zek."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Coral", "Flawless Diamond", "Flawed Emerald", "Crushed Flame Emerald", "Crushed Topaz", "Flawed Sea Sapphire", "Crushed Black Marble"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Corroded Plate Helmet and three Crushed Coral to Dalgrim Underbelly", "at": [["Dalgrim Underbelly", "thurgadina", [-435, -134]]], "give": ["Corroded Plate Helmet", "Crushed Coral"], "get": ["Dark Runed Crown"], "note": "One old piece and three gems of the same kind.", "say": ["What helm?"]},
+   {"do": "The chest piece: give the Corroded Breastplate and three Flawless Diamond to Dalgrim Underbelly", "at": [["Dalgrim Underbelly", "thurgadina", [-435, -134]]], "give": ["Corroded Breastplate", "Flawless Diamond"], "get": ["Dark Runed Breastplate"], "note": "One old piece and three gems of the same kind.", "say": ["What breastplate?"]},
+   {"do": "The arms: give the Corroded Plate Vambraces and three Flawed Emerald to Dalgrim Underbelly", "at": [["Dalgrim Underbelly", "thurgadina", [-435, -134]]], "give": ["Corroded Plate Vambraces", "Flawed Emerald"], "get": ["Dark Runed Vambraces"], "note": "One old piece and three gems of the same kind.", "say": ["What armplates?"]},
+   {"do": "The wrist: give the Corroded Plate Bracer and three Crushed Flame Emerald to Dalgrim Underbelly", "at": [["Dalgrim Underbelly", "thurgadina", [-435, -134]]], "give": ["Corroded Plate Bracer", "Crushed Flame Emerald"], "get": ["Dark Runed Bracer"], "note": "One old piece and three gems of the same kind.", "say": ["What bracers?"]},
+   {"do": "The gloves: give the Corroded Plate Gauntlets and three Crushed Topaz to Dalgrim Underbelly", "at": [["Dalgrim Underbelly", "thurgadina", [-435, -134]]], "give": ["Corroded Plate Gauntlets", "Crushed Topaz"], "get": ["Dark Runed Gauntlets"], "note": "One old piece and three gems of the same kind.", "say": ["What gauntlets?"]},
+   {"do": "The legs: give the Corroded Plate Greaves and three Flawed Sea Sapphire to Dalgrim Underbelly", "at": [["Dalgrim Underbelly", "thurgadina", [-435, -134]]], "give": ["Corroded Plate Greaves", "Flawed Sea Sapphire"], "get": ["Dark Runed Greaves"], "note": "One old piece and three gems of the same kind.", "say": ["What greaves?"]},
+   {"do": "The boots: give the Corroded Plate Boots and three Crushed Black Marble to Dalgrim Underbelly", "at": [["Dalgrim Underbelly", "thurgadina", [-435, -134]]], "give": ["Corroded Plate Boots", "Crushed Black Marble"], "get": ["Dark Runed Boots"], "note": "One old piece and three gems of the same kind.", "say": ["What boots?"]}
+  ] }
+ ]
+}

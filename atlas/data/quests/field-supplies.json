@@ -1,0 +1,20 @@
+{
+ "id": "field-supplies",
+ "name": "Field Supplies",
+ "also": ["Noble Helssen", "a barbarian mercenary", "Human Mercenary", "Troll Mercenary", "Ogre Mercenary", "Gnome Mercenary"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Noble Helssen", "kael"],
+ "rewards": ["A little coin and standing with the giants"],
+ "source": "https://wiki.project1999.com/Field_Supplies_Quest",
+ "checked": "2026-12-30",
+ "about": "The noble has hired swords all over the Wakening Land, and they need food and tools.",
+ "parts": [
+  { "title": "Supplies for hired swords", "steps": [
+   {"do": "Ask Noble Helssen for work", "at": [["Noble Helssen", "kael", [303, 1915]]], "say": ["Hail, Noble Helssen", "I am looking for work", "I am interested"], "get": ["Field Supplies"]},
+   {"do": "Give the Field Supplies to a barbarian mercenary, or to the [human|1], [troll|2] or [dark elf|3] in the Wakening Land", "at": [["a barbarian mercenary", "kael", [-241, 2532]], ["Human Mercenary", "wakening", [-1386, -2458]], ["Troll Mercenary", "wakening", [-524, -274]], ["Teir`Dal Mercenary", "wakening", [-73, -2348]]], "give": ["Field Supplies"], "note": "A little coin and a step up with the giants. The one who gets them leaves. An ogre and a gnome walk the Wakening Land as well.", "get": ["A little coin and standing with the giants"]}
+  ] }
+ ]
+}

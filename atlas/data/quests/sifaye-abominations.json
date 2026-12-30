@@ -1,0 +1,23 @@
+{
+ "id": "sifaye-abominations",
+ "name": "Sifaye Abominations",
+ "also": ["Nojas Blackfist", "Wing of a Sifaye Knight", "Sifaye Head", "Silver Dragon Tattoo"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Nojas Blackfist", "kael"],
+ "rewards": ["Silver Dragon Tattoo"],
+ "source": "https://wiki.project1999.com/Sifaye_Abominations",
+ "checked": "2026-12-30",
+ "about": "A mage of Iceshard Manor studies the bond between the fairies and the forest, in his own way.",
+ "parts": [
+  { "title": "Wings and heads", "steps": [
+   {"do": "Talk to Nojas Blackfist", "at": [["Nojas Blackfist", "kael", [-622, 1040]]], "say": ["Hail, Nojas Blackfist", "I have come to serve", "What about minor task?"], "note": "In Iceshard Manor."},
+   {"do": "Kill a sifaye knight for the Wing of a Sifaye Knight", "at": [["a sifaye knight", "wakening", [1762, -285]]], "get": ["Wing of a Sifaye Knight"], "note": "The knights are rare and so is the wing. The common Sifaye Wing is the wrong one."},
+   {"do": "Kill a sifaye thane or [a sifaye troubadour|1] for three Sifaye Heads", "at": [["a sifaye thane", "wakening", [1762, -285]], ["a sifaye troubadour", "wakening", [1762, -285]]], "get": ["Sifaye Head"]},
+   {"do": "Give the wing and three Sifaye Heads to Nojas Blackfist", "at": [["Nojas Blackfist", "kael", [-622, 1040]]], "give": ["Wing of a Sifaye Knight", "Sifaye Head"], "get": ["Silver Dragon Tattoo"]}
+  ] }
+ ],
+ "unsure": "The wiki does not give exact places for the fairies. The map shows their village."
+}

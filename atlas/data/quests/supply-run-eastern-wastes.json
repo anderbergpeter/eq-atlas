@@ -1,0 +1,21 @@
+{
+ "id": "supply-run-eastern-wastes",
+ "name": "The Supply Run to the Eastern Wastes",
+ "also": ["Svekk Fangbinder", "Fjloaren Icebane", "Velium Torque"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Svekk Fangbinder", "kael"],
+ "rewards": ["About 100 gold and standing with the giants"],
+ "source": "https://wiki.project1999.com/The_Supply_Run_-_Eastern_Wastes",
+ "checked": "2026-12-30",
+ "about": "The fort in the Eastern Wastes barters with Kael once a month.",
+ "parts": [
+  { "title": "A sack for the fort", "steps": [
+   {"do": "Talk to Svekk Fangbinder and give him 500 gold", "at": [["Svekk Fangbinder", "kael", [159, 1952]]], "say": ["Hail, Svekk Fangbinder", "What supplies?", "What giants?", "What eastern wastes?"], "give": ["500 gold"], "get": ["Giant Sack of Supplies"]},
+   {"do": "Give the Giant Sack of Supplies to Fjloaren Icebane", "at": [["Fjloaren Icebane", "eastwastes", [-1503, 3446]]], "give": ["Giant Sack of Supplies"], "get": ["Velium Torque"]},
+   {"do": "Give the Velium Torque to Svekk Fangbinder", "at": [["Svekk Fangbinder", "kael", [159, 1952]]], "give": ["Velium Torque"], "note": "About 100 gold and a step up with the giants.", "get": ["About 100 gold and standing with the giants"]}
+  ] }
+ ]
+}

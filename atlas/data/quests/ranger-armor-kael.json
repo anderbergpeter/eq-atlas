@@ -1,0 +1,31 @@
+{
+ "id": "ranger-armor-kael",
+ "name": "Ranger Armor of Kael Drakkel",
+ "also": ["Gragek Mjlorkigar", "Kael Drakkel Armor", "Ranger Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Ranger"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Gragek Mjlorkigar", "kael"],
+ "rewards": ["Forest Stalker's Coif", "Forest Stalker's Breastplate", "Forest Stalker's Vambraces", "Forest Stalker's Bracer", "Forest Stalker's Gauntlets", "Forest Stalker's Greaves", "Forest Stalker's Boots"],
+ "source": "https://wiki.project1999.com/Ranger_Kael_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The storm giants of Kael Drakkel make a set of armor for each class. Bring old armor from the Temple of Veeshan and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Gragek Mjlorkigar", "at": [["Gragek Mjlorkigar", "kael", [-1712, 1620]]], "say": ["Hail, Gragek Mjlorkigar"], "note": "In the rooms behind the throne. You must be an ally of King Tormax and the storm giants."},
+   {"do": "Collect the old armor in the west wing of the [Temple of Veeshan]", "at": [["", "templeveeshan"], ["an onyx sky drake", "templeveeshan", [-1079, -297]], ["a lava dancer", "templeveeshan", [-1130, 1221]]], "get": ["Ancient Tarnished Chain Coif", "Ancient Tarnished Chain Tunic", "Ancient Tarnished Chain Sleeves", "Ancient Tarnished Chain Bracer", "Ancient Tarnished Chain Gauntlets", "Ancient Tarnished Chain Leggings", "Ancient Tarnished Chain Boots"], "note": "The old armor drops from the drakes and guardians of the west wing. A place for a raid."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Coral", "Flawless Diamond", "Flawed Emerald", "Crushed Flame Emerald", "Crushed Topaz", "Flawed Sea Sapphire", "Crushed Black Marble"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Ancient Tarnished Chain Coif and three Crushed Coral to Gragek Mjlorkigar", "at": [["Gragek Mjlorkigar", "kael", [-1712, 1620]]], "give": ["Ancient Tarnished Chain Coif", "Crushed Coral"], "get": ["Forest Stalker's Coif"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The chest piece: give the Ancient Tarnished Chain Tunic and three Flawless Diamond to Gragek Mjlorkigar", "at": [["Gragek Mjlorkigar", "kael", [-1712, 1620]]], "give": ["Ancient Tarnished Chain Tunic", "Flawless Diamond"], "get": ["Forest Stalker's Breastplate"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The arms: give the Ancient Tarnished Chain Sleeves and three Flawed Emerald to Gragek Mjlorkigar", "at": [["Gragek Mjlorkigar", "kael", [-1712, 1620]]], "give": ["Ancient Tarnished Chain Sleeves", "Flawed Emerald"], "get": ["Forest Stalker's Vambraces"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The wrist: give the Ancient Tarnished Chain Bracer and three Crushed Flame Emerald to Gragek Mjlorkigar", "at": [["Gragek Mjlorkigar", "kael", [-1712, 1620]]], "give": ["Ancient Tarnished Chain Bracer", "Crushed Flame Emerald"], "get": ["Forest Stalker's Bracer"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The gloves: give the Ancient Tarnished Chain Gauntlets and three Crushed Topaz to Gragek Mjlorkigar", "at": [["Gragek Mjlorkigar", "kael", [-1712, 1620]]], "give": ["Ancient Tarnished Chain Gauntlets", "Crushed Topaz"], "get": ["Forest Stalker's Gauntlets"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The legs: give the Ancient Tarnished Chain Leggings and three Flawed Sea Sapphire to Gragek Mjlorkigar", "at": [["Gragek Mjlorkigar", "kael", [-1712, 1620]]], "give": ["Ancient Tarnished Chain Leggings", "Flawed Sea Sapphire"], "get": ["Forest Stalker's Greaves"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The boots: give the Ancient Tarnished Chain Boots and three Crushed Black Marble to Gragek Mjlorkigar", "at": [["Gragek Mjlorkigar", "kael", [-1712, 1620]]], "give": ["Ancient Tarnished Chain Boots", "Crushed Black Marble"], "get": ["Forest Stalker's Boots"], "note": "One old piece and three gems of the same kind."}
+  ] }
+ ],
+ "unsure": "The wiki does not have the talk with Gragek Mjlorkigar, so only the hail is given here."
+}

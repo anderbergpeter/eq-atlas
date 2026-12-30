@@ -1,0 +1,23 @@
+{
+ "id": "toolset-delivery",
+ "name": "Toolset Delivery",
+ "also": ["Wenglawks Kkeak", "Kellek Felhammer", "Sojan the Sleepless"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Wenglawks Kkeak", "kael"],
+ "rewards": ["Engraved Bone Pauldrons"],
+ "source": "https://wiki.project1999.com/Toolset_Delivery",
+ "checked": "2026-12-30",
+ "about": "The first of three errands for the trader Wenglawks. A tired gnome in the ice needs his tools.",
+ "parts": [
+  { "title": "Tools for a sleepy gnome", "steps": [
+   {"do": "Talk to Wenglawks Kkeak", "at": [["Wenglawks Kkeak", "kael", [328, 1887]]], "say": ["Hail, Wenglawks Kkeak", "I am a mercenary", "I am looking for work", "I will deliver package for you"], "get": ["Voucher"], "note": "In the house of the nobles, opposite the bank. He gives you a note for Kellek."},
+   {"do": "Give the note to Kellek Felhammer", "at": [["Kellek Felhammer", "kael", [267, 1867]]], "give": ["Voucher"], "get": ["Coldain Toolset"], "note": "In the next room."},
+   {"do": "Give the Coldain Toolset to Sojan the Sleepless", "at": [["Sojan the Sleepless", "iceclad", [4539, 1269]]], "give": ["Coldain Toolset"], "get": ["Sojan's receipt"], "note": "In the igloos of the gnomes. Large people must shrink to get in. He falls asleep and drops the receipt on the floor. You must be better than dubious with him."},
+   {"do": "Give the receipt to Wenglawks Kkeak", "at": [["Wenglawks Kkeak", "kael", [328, 1887]]], "give": ["Sojan's receipt"], "get": ["Engraved Bone Pauldrons"]}
+  ] }
+ ],
+ "unsure": "The wiki has no page for the note, the tools or the receipt, so their exact names are not certain."
+}

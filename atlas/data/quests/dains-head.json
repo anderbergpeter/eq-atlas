@@ -1,0 +1,21 @@
+{
+ "id": "dains-head",
+ "name": "Dain's Head",
+ "also": ["Dain Frostreaver IV", "King Tormax", "Belt of Dwarf Slaying"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["King Tormax", "kael"],
+ "rewards": ["Belt of Dwarf Slaying"],
+ "source": "https://wiki.project1999.com/Dain's_Head",
+ "checked": "2026-12-30",
+ "about": "King Tormax wants the other powers of the ice dead: the old dragon and the king of the dwarves.",
+ "parts": [
+  { "title": "The king wants a head", "steps": [
+   {"do": "Talk to King Tormax", "at": [["King Tormax", "kael", [-1521, 1700]]], "say": ["Hail, King Tormax", "What tasks?", "What powers?"], "note": "In the throne room of Kael. He answers from amiable, and takes the head from indifferent."},
+   {"do": "Kill Dain Frostreaver IV", "at": [["Dain Frostreaver IV", "thurgadinb", [690, 4]]], "get": ["Dain Frostreaver's Head"], "note": "A fight for a raid. It ruins you with the Coldain."},
+   {"do": "Give the head to King Tormax", "at": [["King Tormax", "kael", [-1521, 1700]]], "give": ["Dain Frostreaver's Head"], "get": ["Belt of Dwarf Slaying"]}
+  ] }
+ ]
+}

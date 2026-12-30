@@ -1,0 +1,30 @@
+{
+ "id": "ranger-armor-thurgadin",
+ "name": "Ranger Armor of Thurgadin",
+ "also": ["Argash", "Thurgadin Armor", "Ranger Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Ranger"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Argash", "thurgadina"],
+ "rewards": ["Runed Scout's Helm", "Runed Scout's Breastplate", "Runed Scout's Vambraces", "Runed Scout's Bracer", "Runed Scout's Gauntlets", "Runed Scout's Greaves", "Runed Scout's Boots"],
+ "source": "https://wiki.project1999.com/Ranger_Thurgadin_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The Coldain of Thurgadin make a set of armor for each class. Bring old armor from the giants of Kael Drakkel and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Argash", "at": [["Argash", "thurgadina", [-203, -298]]], "say": ["Hail, Argash"], "note": "You must be kindly or better with the Coldain."},
+   {"do": "Collect the old armor from the giants of [Kael Drakkel]", "at": [["", "kael"], ["Adjutant Cryyrn", "kael", [1795, 1148]], ["Armor of Zek", "kael", [2709, 1280]]], "get": ["Corroded Chain Coif", "Corroded Chain Tunic", "Corroded Chain Sleeves", "Corroded Chain Bracer", "Corroded Chain Gauntlets", "Corroded Chain Leggings", "Corroded Chain Boots"], "note": "The old armor drops from the stronger giants of Kael: the adjutants, the guardians, protectors and armors of Zek."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Coral", "Flawless Diamond", "Flawed Emerald", "Crushed Flame Emerald", "Crushed Topaz", "Flawed Sea Sapphire", "Crushed Black Marble"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Corroded Chain Coif and three Crushed Coral to Argash", "at": [["Argash", "thurgadina", [-203, -298]]], "give": ["Corroded Chain Coif", "Crushed Coral"], "get": ["Runed Scout's Helm"], "note": "One old piece and three gems of the same kind.", "say": ["What coif?"]},
+   {"do": "The chest piece: give the Corroded Chain Tunic and three Flawless Diamond to Argash", "at": [["Argash", "thurgadina", [-203, -298]]], "give": ["Corroded Chain Tunic", "Flawless Diamond"], "get": ["Runed Scout's Breastplate"], "note": "One old piece and three gems of the same kind.", "say": ["What tunic?"]},
+   {"do": "The arms: give the Corroded Chain Sleeves and three Flawed Emerald to Argash", "at": [["Argash", "thurgadina", [-203, -298]]], "give": ["Corroded Chain Sleeves", "Flawed Emerald"], "get": ["Runed Scout's Vambraces"], "note": "One old piece and three gems of the same kind.", "say": ["What sleeves?"]},
+   {"do": "The wrist: give the Corroded Chain Bracer and three Crushed Flame Emerald to Argash", "at": [["Argash", "thurgadina", [-203, -298]]], "give": ["Corroded Chain Bracer", "Crushed Flame Emerald"], "get": ["Runed Scout's Bracer"], "note": "One old piece and three gems of the same kind.", "say": ["What bracers?"]},
+   {"do": "The gloves: give the Corroded Chain Gauntlets and three Crushed Topaz to Argash", "at": [["Argash", "thurgadina", [-203, -298]]], "give": ["Corroded Chain Gauntlets", "Crushed Topaz"], "get": ["Runed Scout's Gauntlets"], "note": "One old piece and three gems of the same kind.", "say": ["What gauntlets?"]},
+   {"do": "The legs: give the Corroded Chain Leggings and three Flawed Sea Sapphire to Argash", "at": [["Argash", "thurgadina", [-203, -298]]], "give": ["Corroded Chain Leggings", "Flawed Sea Sapphire"], "get": ["Runed Scout's Greaves"], "note": "One old piece and three gems of the same kind.", "say": ["What leggings?"]},
+   {"do": "The boots: give the Corroded Chain Boots and three Crushed Black Marble to Argash", "at": [["Argash", "thurgadina", [-203, -298]]], "give": ["Corroded Chain Boots", "Crushed Black Marble"], "get": ["Runed Scout's Boots"], "note": "One old piece and three gems of the same kind.", "say": ["What boots?"]}
+  ] }
+ ]
+}

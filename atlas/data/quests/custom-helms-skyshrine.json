@@ -1,0 +1,28 @@
+{
+ "id": "custom-helms-skyshrine",
+ "name": "Custom Plate Helms of Skyshrine",
+ "also": ["Supreme Laochsmith Psorin", "Custom helm", "Velious helm", "Akkirus' Custom Crown of the Risen", "Custom Blood Lord's Crown", "Custom Crown of the Myrmidon", "Custom Helm of Twilight", "Custom Scaled Knight's Helm"],
+ "kind": "quest",
+ "classes": ["Warrior", "Cleric", "Paladin", "Shadow Knight", "Bard"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Supreme Laochsmith Psorin", "skyshrine"],
+ "rewards": ["Akkirus' Custom Crown of the Risen", "Custom Blood Lord's Crown", "Custom Crown of the Myrmidon", "Custom Helm of Twilight", "Custom Scaled Knight's Helm", "Custom Cowl of Mortality", "Custom Crown of the Kromzek Kings", "Custom Frostreaver's Velium Crown"],
+ "source": "https://wiki.project1999.com/Custom_Plate_Helms_-_Skyshrine",
+ "checked": "2026-12-30",
+ "about": "A smith gives a finished plate helm a look of its own. The numbers on it stay the same.",
+ "parts": [
+  { "title": "A new look for a helm", "steps": [
+   {"do": "Talk to Supreme Laochsmith Psorin", "at": [["Supreme Laochsmith Psorin", "skyshrine", [270, 983]]], "say": ["Hail, Supreme Laochsmith Psorin", "What special helm?"], "note": "In a room beside the smiths of the armor quests, just by the last globe. You must be an ally of the Claws of Veeshan."},
+   {"do": "Give Akkirus' Crown of the Risen to Supreme Laochsmith Psorin", "at": [["Supreme Laochsmith Psorin", "skyshrine", [270, 983]]], "give": ["Akkirus' Crown of the Risen"], "get": ["Akkirus' Custom Crown of the Risen"], "optional": "one"},
+   {"do": "Give the Blood Lord's Crown to Supreme Laochsmith Psorin", "at": [["Supreme Laochsmith Psorin", "skyshrine", [270, 983]]], "give": ["Blood Lord's Crown"], "get": ["Custom Blood Lord's Crown"], "optional": "one"},
+   {"do": "Give the Crown of the Myrmidon to Supreme Laochsmith Psorin", "at": [["Supreme Laochsmith Psorin", "skyshrine", [270, 983]]], "give": ["Crown of the Myrmidon"], "get": ["Custom Crown of the Myrmidon"], "optional": "one"},
+   {"do": "Give the Helm of Twilight to Supreme Laochsmith Psorin", "at": [["Supreme Laochsmith Psorin", "skyshrine", [270, 983]]], "give": ["Helm of Twilight"], "get": ["Custom Helm of Twilight"], "optional": "one"},
+   {"do": "Give the Scaled Knight's Helm to Supreme Laochsmith Psorin", "at": [["Supreme Laochsmith Psorin", "skyshrine", [270, 983]]], "give": ["Scaled Knight's Helm"], "get": ["Custom Scaled Knight's Helm"], "optional": "one"},
+   {"do": "Give the Cowl of Mortality to Supreme Laochsmith Psorin", "at": [["Supreme Laochsmith Psorin", "skyshrine", [270, 983]]], "give": ["Cowl of Mortality"], "get": ["Custom Cowl of Mortality"], "optional": "one"},
+   {"do": "Give the Crown of the Kromzek Kings to Supreme Laochsmith Psorin", "at": [["Supreme Laochsmith Psorin", "skyshrine", [270, 983]]], "give": ["Crown of the Kromzek Kings"], "get": ["Custom Crown of the Kromzek Kings"], "optional": "one"},
+   {"do": "Give the Frostreaver's Velium Crown to Supreme Laochsmith Psorin", "at": [["Supreme Laochsmith Psorin", "skyshrine", [270, 983]]], "give": ["Frostreaver's Velium Crown"], "get": ["Custom Frostreaver's Velium Crown"], "optional": "one"}
+  ] }
+ ],
+ "unsure": "The quest page and the page of the smith give different places for this smith."
+}
