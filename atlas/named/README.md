@@ -351,6 +351,18 @@ N.remove(f);
 
 One unit is one foot and the feet stand at `y`.
 
+## The original look: client.json and original.js
+
+With the button on *Original* the people of a zone wear the bodies of the game itself. Those files are Daybreak's: they lie in `atlas/orig/people/`, which git ignores, and
+never come into this repository. What is here is only how to read and draw them.
+
+- `client.json` says who wears what: `"sylia-windlehands": ["ELF", 1, 0, 5, 5.0]` is body, dress, head, face and size, and after that, for those who hold something, what is in
+  the right and in the left hand (the numbers of the client's `IT…` models). Dress 0 is plain clothes, 1 leather, 2 chain, 3 plate; for a monster it is the kind.
+- `node atlas/tools/orig/people.mjs gfaydark` reads the bodies, their standing movement and their textures out of the client on this computer and writes them to `atlas/orig/people/`.
+  Name every zone that is to be there. It tells who has no body in `client.json` yet.
+- `original.js` draws them. `figures.js` asks it first, and it gives nothing back for whoever keeps our own look. A body is drawn at size / 5, as ours are.
+- `?orig` in the address of the gallery shows them there, and beside `?open` in the address of the atlas.
+
 ## The people of the quests
 
 Everyone that a quest in `atlas/data/quests.json` sends the player to has a figure here, named or not. `node atlas/named/tools/missing.mjs` lists those who have none yet; run it when quests are added. The quest cards find a figure by its name and zone.

@@ -13,7 +13,7 @@ export class Look {
   /** which sheet of textures a zone is drawn with: raw or fine from the game, or null for our own look */
   of(z) { return this.on && this.I[z] ? this.app.level > -1 ? 'fine' : 'raw' : null; }
   /** after the button or the slider has been moved: every zone that now looks different is put up anew, and the old one stays until the new one is there */
-  apply() { for (const z in this.I) this.app.structs?.swap(z); }
+  apply() { for (const z in this.I) { this.app.structs?.swap(z); this.app.mobs?.swap(z); } }
   set(on) { this.on = on; try { localStorage.setItem(KEY, on ? 'original' : 'ours'); } catch {} this.apply(); }
   /** the button beside Graphics, and the notice of whose it is: over the button and under About */
   ui() { if (!this.any) return; const box = document.createElement('span'); box.id = 'look'; box.innerHTML = '<button id="b-look" aria-describedby="looktip">Original</button><div id="looktip" class="tip" role="tooltip" hidden></div>'; $('#gfx').before(box); const b = box.firstChild, tip = box.lastChild; let t;
