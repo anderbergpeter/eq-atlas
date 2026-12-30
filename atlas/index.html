@@ -72,32 +72,33 @@
   <div class="act"><button class="pill go" type="submit">Send</button><button class="pill" type="button" id="sayno">Cancel</button></div>
 </form>
 
-<div id="help" hidden>
+<div id="help" role="dialog" aria-labelledby="helph" tabindex="-1" hidden>
+  <div class="top"><h2 id="helph">Help</h2><button class="x" aria-label="Close">×</button></div>
   <dl class="touch">
-    <dt>One finger</dt><dd>Move the map. A tap on a zone, a sign or a monster tells about it, two quick taps zoom in</dd>
-    <dt>Two fingers</dt><dd>Pinch to zoom, from the whole world down to the grass. Twist to turn, slide both up or down to tilt</dd>
-    <dt>At a monster</dt><dd>One finger turns you round it, two bring it closer. Close the card to go on over the map</dd>
-    <dt>Walk</dt><dd>You land where you are. The stick walks, a finger on the picture looks around, Jump jumps and rises in water. In front of someone a sign with the name opens the card. Walk through a zone line to enter. Walk again takes off</dd>
-    <dt>Floors</dt><dd>The buttons at the right in a dungeon. Zoom out to leave it</dd>
-    <dt>Search</dt><dd>A zone, a place, a named monster, a quest, or an item and who drops it, for example Lord Nagafen, Bard Epic, Cloak of Flames, or dragon for all of them</dd>
-    <dt>More</dt><dd>Time of day, trees, clouds, shops, graphics and feedback. Lower graphics if it is slow</dd>
+    <div><dt>One finger</dt><dd>Move the map. A tap on a zone, a sign or a monster tells about it, two quick taps zoom in</dd></div>
+    <div><dt>Two fingers</dt><dd>Pinch to zoom, from the whole world down to the grass. Twist to turn, slide both up or down to tilt</dd></div>
+    <div><dt>At a monster</dt><dd>One finger turns you round it, two bring it closer. Close the card to go on over the map</dd></div>
+    <div><dt>Walk</dt><dd>You land where you are. The stick walks, a finger on the picture looks around, Jump jumps and rises in water. In front of someone a sign with the name opens the card. Walk through a zone line to enter. Walk again takes off</dd></div>
+    <div><dt>Floors</dt><dd>The buttons at the right in a dungeon. Zoom out to leave it</dd></div>
+    <div><dt>Search</dt><dd>A zone, a place, a named monster, a quest, or an item and who drops it, for example Lord Nagafen, Bard Epic, Cloak of Flames, or dragon for all of them</dd></div>
+    <div><dt>More</dt><dd>Time of day, trees, clouds, shops, graphics and feedback. Lower graphics if it is slow</dd></div>
   </dl>
   <dl class="keys">
-    <dt>Scroll</dt><dd>Zoom toward the pointer, from the whole world down to the grass</dd>
-    <dt>Drag</dt><dd>Move the map</dd>
-    <dt>Right-drag</dt><dd>Turn and tilt (or Shift + drag)</dd>
-    <dt>Click</dt><dd>Zone info. Double-click zooms in</dd>
-    <dt>W A S D, Q E</dt><dd>Move and turn</dd>
-    <dt>F</dt><dd>Fly freely: steer with the mouse and WASD. E or space goes up, Q down, Shift is faster, F ends it</dd>
-    <dt>V</dt><dd>Go on foot: you land where you are. WASD walks, the mouse looks, Shift runs, space jumps. E opens the card of the one in front of you, with what it sells or drops, and closes it again. In water you swim: Q dives, space rises. Walk through a zone line to enter. V takes off again</dd>
-    <dt>Arrow down / up</dt><dd>Floors in a dungeon. Zoom out to leave it</dd>
-    <dt>/</dt><dd>Search for a zone, a place, a named monster, a shopkeeper, a quest, or an item and who drops or sells it, for example Lord Nagafen, Bard Epic, Cloak of Flames, or dragon for all of them</dd>
-    <dt>B</dt><dd>Named monsters off and on</dd>
-    <dt>T</dt><dd>Trees off and on. The Trees slider sets how many are shown</dd>
-    <dt>P</dt><dd>Named mobs, bosses and ground spawns off and on</dd>
-    <dt>O</dt><dd>Shopkeepers off and on. So far those of South Qeynos</dd>
-    <dt>G</dt><dd>Next graphics step. The Graphics slider goes from lowest to very high. Lowest has no shadows and no grass and runs most smoothly on foot. Very high needs a real graphics card, and a browser that uses it: on a Windows computer with two of them, choose High performance for your browser under Settings, System, Display, Graphics, and start it again</dd>
-    <dt>Esc</dt><dd>Back to the whole world</dd>
+    <div><dt>Scroll</dt><dd>Zoom toward the pointer, from the whole world down to the grass</dd></div>
+    <div><dt>Drag</dt><dd>Move the map</dd></div>
+    <div><dt>Right-drag</dt><dd>Turn and tilt (or Shift + drag)</dd></div>
+    <div><dt>Click</dt><dd>Zone info. Double-click zooms in</dd></div>
+    <div><dt>W A S D, Q E</dt><dd>Move and turn</dd></div>
+    <div><dt>F</dt><dd>Fly freely: steer with the mouse and WASD. E or space goes up, Q down, Shift is faster, F ends it</dd></div>
+    <div><dt>V</dt><dd>Go on foot: you land where you are. WASD walks, the mouse looks, Shift runs, space jumps. E opens the card of the one in front of you, with what it sells or drops, and closes it again. In water you swim: Q dives, space rises. Walk through a zone line to enter. V takes off again</dd></div>
+    <div><dt>Arrow down / up</dt><dd>Floors in a dungeon. Zoom out to leave it</dd></div>
+    <div><dt>/</dt><dd>Search for a zone, a place, a named monster, a shopkeeper, a quest, or an item and who drops or sells it, for example Lord Nagafen, Bard Epic, Cloak of Flames, or dragon for all of them</dd></div>
+    <div><dt>B</dt><dd>Named monsters off and on</dd></div>
+    <div><dt>T</dt><dd>Trees off and on. The Trees slider sets how many are shown</dd></div>
+    <div><dt>P</dt><dd>Named mobs, bosses and ground spawns off and on</dd></div>
+    <div><dt>O</dt><dd>Shopkeepers off and on</dd></div>
+    <div><dt>G</dt><dd>Next graphics step. The Graphics slider goes from lowest to very high. Lowest has no shadows and no grass and runs most smoothly on foot. Very high needs a real graphics card, and a browser that uses it: on a Windows computer with two of them, choose High performance for your browser under Settings, System, Display, Graphics, and start it again</dd></div>
+    <div><dt>Esc</dt><dd>Closes this box. Otherwise back to the whole world</dd></div>
   </dl>
   <p class="cred">Unofficial fan project, not affiliated with Daybreak Game Company. EverQuest is a trademark of Daybreak. Textures from ambientCG and Poly Haven (CC0).</p>
 </div>
