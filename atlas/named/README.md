@@ -95,7 +95,7 @@ An entry without `loot` and `also` shows "No loot is known". `loot.json` is for 
 
 `items` has every item that is named in the loot: `lines` as they stand in the item window, `kind` for the sign beside
 it, `page` if the wiki page has another name, and `pic` for the picture: the number that the game gives it. A new number needs an entry in
-`tools/icons/things.mjs` (plain goods of the shops: `wares.mjs`); run `node atlas/named/tools/icons.mjs`, open `tools/icons/` on a static server, save the sheet as `item-icons.webp` and copy the numbers
+`tools/icons/things.mjs` (plain goods of the shops: `wares.mjs`; the rest of the loot and what the quests ask for: `trinkets.mjs` and `goods.mjs`); run `node atlas/named/tools/icons.mjs`, open `tools/icons/` on a static server, save the sheet as `item-icons.webp` and copy the numbers
 in `tools/icons/order.json` to `ORDER` in `item-icons.js`. Until then the item gets the nearest one in `NEAR` there, or a picture of its sort.
 
 To show it somewhere else:
