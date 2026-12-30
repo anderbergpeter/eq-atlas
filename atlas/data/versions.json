@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.142",
+  "at": "2026-12-30T13:54Z",
+  "new": [
+   "In the search, a row with the name of an item always shows the item's own window, also where the row leads to a quest that gives it or asks for it"
+  ]
+ },
+ {
   "v": "0.1.141",
   "at": "2026-12-30T13:44Z",
   "new": [
