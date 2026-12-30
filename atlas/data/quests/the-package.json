@@ -1,0 +1,27 @@
+{
+ "id": "the-package",
+ "name": "The Package (Qeynos)",
+ "also": ["Ghil Starn", "Den Magason", "Brown Leather Gloves"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "3+",
+ "era": "Classic",
+ "start": ["Ghil Starn", "qeynos2"],
+ "rewards": ["Brown Leather Gloves"],
+ "source": "https://wiki.project1999.com/The_Package",
+ "checked": "2026-12-30",
+ "about": "A parcel must go from the thieves to a man at the docks. He has a list of skins and scales, and at the end of it there are gloves for quick fingers.",
+ "parts": [
+  { "title": "The man at the docks", "steps": [
+   {"do": "Talk to Ghil Starn", "at": [["Ghil Starn", "qeynos2", [157, 195]]], "say": ["Hail, Ghil Starn"], "get": ["Package for Den"], "note": "In the hall of the rogues, under Crow's pub."},
+   {"do": "Give the package to Den Magason", "at": [["Den Magason", "qeynos", [-110, 46]]], "give": ["Package for Den"], "note": "By the docks in the daytime."},
+   {"do": "Kill snakes for snake scales", "at": [["a moss snake", "qeytoqrg"], ["a snake", "qeytoqrg"]], "get": ["Snake Scales"]},
+   {"do": "Kill bats for bat fur", "at": [["a giant bat", "qeytoqrg"], ["a bat", "qeytoqrg"]], "get": ["Bat Fur"]},
+   {"do": "Kill [bears] for a high quality bear skin", "at": [["a brown bear", "qey2hh1"], ["a grizzly bear", "blackburrow"]], "get": ["High Quality Bear Skin"]},
+   {"do": "Kill [wolves] for a high quality wolf skin", "at": [["a shadow wolf", "qey2hh1"], ["a black wolf", "qey2hh1"]], "get": ["High Quality Wolf Skin"]},
+   {"do": "Give the four things to Den Magason", "at": [["Den Magason", "qeynos", [-110, 46]]], "give": ["Snake Scales", "Bat Fur", "High Quality Bear Skin", "High Quality Wolf Skin"], "get": ["Note to Ghil"], "note": "A little gold too. The guards and merchants of Qeynos will like you better."},
+   {"do": "Give the note to Ghil Starn", "at": [["Ghil Starn", "qeynos2", [157, 195]]], "give": ["Note to Ghil"], "get": ["Brown Leather Gloves"], "note": "And some coin. The Circle of Unseen Hands will like you better, and the guards and merchants of Qeynos less."}
+  ] }
+ ],
+ "unsure": "The wiki does not write out the talk, nor the real names of the package and the note."
+}

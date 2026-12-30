@@ -1,0 +1,28 @@
+{
+ "id": "the-donations",
+ "name": "The Donations",
+ "also": ["Daedet Losaren", "Donation Box", "Lanhern Firepride"],
+ "kind": "quest",
+ "classes": ["Good races"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Daedet Losaren", "qeynos"],
+ "rewards": ["A low spell scroll"],
+ "source": "https://wiki.project1999.com/The_Donations",
+ "checked": "2026-12-30",
+ "about": "The temple needs money, and six people of Qeynos have promised to give. Bring a strong back: each gift weighs as much as a small anvil.",
+ "parts": [
+  { "title": "Six gifts", "steps": [
+   {"do": "Talk to Daedet Losaren", "at": [["Daedet Losaren", "qeynos", [-176, -544]]], "say": ["Hail, Daedet Losaren"], "get": ["Donation Box"], "note": "In the Temple of Thunder, who must be more than indifferent to you."},
+   {"do": "Give four ogre swills to Lanhern Firepride", "at": [["Lanhern Firepride", "qeynos", [190, -314]]], "give": ["Ogre Swill"], "get": ["Donation"], "note": "At night, when Lanhern sits in Fish's Ale. Henna Treghost in East Freeport sells ogre swill."},
+   {"do": "Ask Hansl Bigroon for a donation", "at": [["Hansl Bigroon", "qeynos", [281, -353]]], "say": ["donation"], "get": ["Donation"]},
+   {"do": "Ask Kane Bayle for a donation", "at": [["Kane Bayle", "qeynos2", [270, 202]]], "say": ["donation"], "get": ["Donation"], "note": "In the guard house."},
+   {"do": "Ask Enic Ruklin for a donation", "at": [["Enic Ruklin", "qeynos2", [-34, -375]]], "say": ["donation"], "get": ["Donation"], "note": "At the Temple of Life."},
+   {"do": "Ask Guard Leopold for a donation", "at": [["Guard Leopold", "qeytoqrg", [573, 94]]], "say": ["donation"], "get": ["Donation"], "note": "Walks about in the hills."},
+   {"do": "Ask Guard Cheslin for a donation", "at": [["Guard Cheslin", "qeytoqrg", [1037, -873]]], "say": ["donation"], "get": ["Donation"], "note": "Walks about in the hills, and is often dead."},
+   {"do": "Combine the six gifts in the box in [Qeynos]", "at": [["", "qeynos", [-176, -544]]], "give": ["Donation Box", "Donation"], "get": ["Full Donation Box"]},
+   {"do": "Give the full box to Daedet Losaren", "at": [["Daedet Losaren", "qeynos", [-176, -544]]], "give": ["Full Donation Box"], "get": ["A low spell scroll"], "note": "The Knights of Thunder and the guards of Qeynos will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki lacks what to say to Daedet to get the box, and the exact words for the six."
+}

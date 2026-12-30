@@ -1,0 +1,21 @@
+{
+ "id": "quench-lasens-thirst",
+ "name": "Quench Lasen's Thirst",
+ "also": ["Guard Lasen", "Water Flask"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Guard Lasen", "qeynos"],
+ "rewards": ["4 copper"],
+ "source": "https://wiki.project1999.com/Quench_Lasen's_Thirst",
+ "checked": "2026-12-30",
+ "about": "Guard Lasen is thirsty even when it rains. Many have got their first levels by carrying water to him.",
+ "parts": [
+  { "title": "Water", "steps": [
+   {"do": "Buy water from Sneed Galliway", "at": [["Sneed Galliway", "qeynos2", [132, 243]]], "get": ["Water Flask"], "note": "Any shop with food and drink has it."},
+   {"do": "Give a water flask to Guard Lasen", "at": [["Guard Lasen", "qeynos", [454, -292]]], "give": ["Water Flask"], "get": ["4 copper"], "note": "Only from 6 in the morning to 8 in the evening. Good experience up to about level 13, but the corrupt guards of the city soon attack you. The guards and merchants of Qeynos will like you better."}
+  ] }
+ ],
+ "unsure": "On the Green server players have seen no experience from it past level 1."
+}

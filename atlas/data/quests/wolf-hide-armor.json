@@ -1,0 +1,23 @@
+{
+ "id": "wolf-hide-armor",
+ "name": "Wolf Hide Armor",
+ "also": ["Wolf-hide Boots", "Wolf-hide Belt", "Wolf-hide Cape"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Baobob Miller", "qeytoqrg"],
+ "rewards": ["Wolf-hide Belt", "Wolf-hide Boots", "Wolf-hide Cape"],
+ "source": "https://wiki.project1999.com/Wolf_Hide_Armor",
+ "checked": "2026-12-30",
+ "about": "The brother of the shy tanner works in wolf instead of bear. Bring him skins and gold, and dress like the pack.",
+ "parts": [
+  { "title": "Skin and gold", "steps": [
+   {"do": "Talk to Baobob Miller", "at": [["Baobob Miller", "qeytoqrg", [5008, 118]]], "say": ["Hail, Baobob Miller", "What garment?", "What boots?", "What cloaks?", "What belts?"], "note": "By the fire outside Surefall Glade. They walk about, so wait if the fire is empty."},
+   {"do": "Kill [wolves] for skins", "at": [["a shadow wolf", "qey2hh1"], ["a black wolf", "qey2hh1"], ["a black wolf", "ecommons"]], "get": ["Low Quality Wolf Skin", "Medium Quality Wolf Skin", "High Quality Wolf Skin"], "note": "Good skins are rare. They can also be bought from other players."},
+   {"do": "Give a low quality skin and 5 gold to Baobob Miller for the belt", "at": [["Baobob Miller", "qeytoqrg", [5008, 118]]], "give": ["Low Quality Wolf Skin"], "get": ["Wolf-hide Belt"], "optional": "one"},
+   {"do": "Give a medium quality skin and 15 gold to Baobob Miller for the boots", "at": [["Baobob Miller", "qeytoqrg", [5008, 118]]], "give": ["Medium Quality Wolf Skin"], "get": ["Wolf-hide Boots"], "optional": "one"},
+   {"do": "Give a high quality skin and 21 gold to Baobob Miller for the cape", "at": [["Baobob Miller", "qeytoqrg", [5008, 118]]], "give": ["High Quality Wolf Skin"], "get": ["Wolf-hide Cape"], "optional": "one", "note": "Every piece also gives you a better name with the people of the Karanas and the guards of Qeynos."}
+  ] }
+ ]
+}

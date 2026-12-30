@@ -1,0 +1,23 @@
+{
+ "id": "trumpys-head",
+ "name": "Trumpy's Head",
+ "also": ["Kurne Rextula", "Trumpy Irontoe", "Lord Grimrot", "Dwarf Skull"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Kurne Rextula", "qcat"],
+ "rewards": ["2 gold and a chance of something more"],
+ "source": "https://wiki.project1999.com/Trumpy's_Head",
+ "checked": "2026-12-30",
+ "about": "An army of the dead needs a commander. The best soldier in Qeynos is a dwarf who is mostly drunk.",
+ "parts": [
+  { "title": "A commander", "steps": [
+   {"do": "Talk to Kurne Rextula", "at": [["Kurne Rextula", "qcat", [296, -298]]], "say": ["What new task?", "I will retrieve the commander.", "What is the Irontoe Brigade?"], "note": "After Drosco the Zombie, the evil side."},
+   {"do": "Kill Trumpy Irontoe", "at": [["Trumpy Irontoe", "qeynos", [-309, -261]]], "get": ["Dwarf Head"], "note": "In Fish's Ale or on the way to the docks. It may take more than one try."},
+   {"do": "Give the head to Kurne Rextula", "at": [["Kurne Rextula", "qcat", [296, -298]]], "give": ["Dwarf Head"], "get": ["Dwarf Skull"], "note": "The Bloodsabers will like you better, and the guards of Qeynos less."},
+   {"do": "Give the skull to Lord Grimrot", "at": [["Lord Grimrot", "southkarana", [1377, 1172]]], "say": ["Hail, Lord Grimrot"], "give": ["Dwarf Skull"], "get": ["2 gold and a chance of something more"], "note": "In a camp of the dead by the north edge of South Karana. Level 35 and not always there. The Bloodsabers will like you better, and the guards of Qeynos less."}
+  ] }
+ ],
+ "unsure": "The last part was broken for a long time. The wiki thinks it works now but asks for proof."
+}

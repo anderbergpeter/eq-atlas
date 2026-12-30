@@ -1,0 +1,36 @@
+{
+ "id": "paw-of-opolla",
+ "name": "Paw of Opolla Quest",
+ "also": ["Vin Moltor", "Gynok Moltor", "Severed Paw", "Ring of Opolla", "Melixis"],
+ "kind": "quest",
+ "classes": ["Cleric", "Druid", "Shaman"],
+ "level": "29+",
+ "era": "Classic",
+ "start": ["Vin Moltor", "qcat"],
+ "rewards": ["Paw of Opolla"],
+ "source": "https://wiki.project1999.com/Paw_of_Opolla_Quest",
+ "checked": "2026-12-30",
+ "about": "The paw of a great gnoll shaman was cut off and stripped of its four rings. Put the rings back on the fingers, and priests want it in their hand for years. Two friends of level 24 or so can do it.",
+ "parts": [
+  { "title": "Where to look", "steps": [
+   {"do": "Give a bloodstone, a moonstone and a star rose quartz to Caninel", "at": [["Caninel", "qey2hh1", [1340, -13371]]], "say": ["Hail, Caninel", "Paw of Opolla", "What fine jewels?"], "give": ["Bloodstone", "Moonstone", "Star Rose Quartz"], "optional": true, "note": "Only a story, not needed."},
+   {"do": "Give a brandy to Micc Koter", "at": [["Micc Koter", "qeynos", [-316, -268]]], "say": ["Hail, Micc Koter", "What about the Paw of Opolla?"], "give": ["Brandy"], "optional": true, "note": "Only a story, not needed. In Fish's Ale."}
+  ] },
+  { "title": "The paw", "steps": [
+   {"do": "Bake a rat ear pie in [Qeynos]", "at": [["", "qeynos", [-180, -260]]], "get": ["Rat Ear Pie"], "optional": "one", "note": "A giant rat ear or two rat ears, baking spirits and a cup of flour in a mixing bowl, then the oven. Easy from about 135 in baking."},
+   {"do": "Buy three bottles of kalish from McNeal Jocub", "at": [["McNeal Jocub", "qeynos", [-244, -261]]], "get": ["Bottle of Kalish"], "optional": "one"},
+   {"do": "Give the pie and the three bottles to Vin Moltor", "at": [["Vin Moltor", "qcat", [735, -103]]], "give": ["Rat Ear Pie", "Bottle of Kalish"], "get": ["Severed Paw"], "optional": "one", "note": "The bottles one by one. Kill what walks here until Vin comes. Keep a free slot in your bags, the paw is a bag."},
+   {"do": "Kill Vin Moltor for the paw", "at": [["Vin Moltor", "qcat", [735, -103]]], "get": ["Severed Paw"], "optional": "one", "note": "Level 24. One time in four, and the city of Qeynos likes you less each time."}
+  ] },
+  { "title": "Four rings", "steps": [
+   {"do": "Kill Gynok Moltor for the platinum ring", "at": [["Gynok Moltor", "befallen", [-80, -45]]], "get": ["Platinum Ring (Ring of Opolla)"], "note": "Level 24, just inside the door of Befallen. Very rare: 6 to 15 hours is common. He can have the other rings too, so do this first."},
+   {"do": "Kill a fungus mutant for guk weed, spores and mildew", "at": [["a fungus mutant", "guktop", [611, 244]]], "get": ["Degenerated Guk Weed", "Faerix Spores", "Guk Bracket Mildew"], "note": "Level 23, back after 16 and a half minutes. The mildew is common, the spores rare and the weed very rare."},
+   {"do": "Give the guk weed to Melixis for the gold ring", "at": [["Melixis", "kerraridge", [519, 179]]], "give": ["Degenerated Guk Weed"], "get": ["Gold Ring (Ring of Opolla)"], "note": "In the hut nearest the temple."},
+   {"do": "Give the spores to Melixis for the silver ring", "at": [["Melixis", "kerraridge", [519, 179]]], "give": ["Faerix Spores"], "get": ["Silver Ring (Ring of Opolla)"], "optional": "one"},
+   {"do": "Pick up the silver ring in the lake of [Blackburrow]", "at": [["", "blackburrow", [37, -50]]], "get": ["Silver Ring (Ring of Opolla)"], "optional": "one", "note": "On the bottom of the lake. Run straight in from the hills and jump."},
+   {"do": "Give the mildew to Melixis for the copper ring", "at": [["Melixis", "kerraridge", [519, 179]]], "give": ["Guk Bracket Mildew"], "get": ["Copper Ring (Ring of Opolla)"]},
+   {"do": "Kill High Priestess Mitty for a ring", "at": [["High Priestess Mitty", "kerraridge", [505, 405]]], "get": ["Gold Ring (Ring of Opolla)", "Silver Ring (Ring of Opolla)", "Copper Ring (Ring of Opolla)"], "optional": true, "note": "Another way to the three rings, but rare."},
+   {"do": "Combine the four rings in the paw in [Qeynos]", "at": [["", "qcat", [735, -103]]], "give": ["Severed Paw", "Platinum Ring (Ring of Opolla)", "Gold Ring (Ring of Opolla)", "Silver Ring (Ring of Opolla)", "Copper Ring (Ring of Opolla)"], "get": ["Paw of Opolla"], "note": "Wherever you are. Only the lore rings work, not those you buy in shops."}
+  ] }
+ ]
+}

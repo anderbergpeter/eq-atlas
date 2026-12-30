@@ -1,0 +1,27 @@
+{
+ "id": "the-bayle-list",
+ "name": "The Bayle List",
+ "also": ["Commander Kane", "Pietro Zarn", "Rathmana Allin", "Dyllin Starshine", "Rage War Maul"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Commander Kane", "qcat"],
+ "rewards": ["Rage War Maul"],
+ "source": "https://wiki.project1999.com/The_Bayle_List",
+ "checked": "2026-12-30",
+ "about": "Lord Bayle has spies in every city. Their names are written in cipher on a list that was torn in three. The Dismal Rage would love to read it.",
+ "parts": [
+  { "title": "Three pieces", "steps": [
+   {"do": "Get the first piece from Barn Bloodstone or [Mutt Rootlit|1]", "at": [["Barn Bloodstone", "highpass", [422, -60]], ["Mutt Rootlit", "highpass", [422, -60]]], "get": ["Bayle List I"], "note": "See Blackburrow Stout Delivery."},
+   {"do": "Get the second piece out of Mammoth", "at": [["Mammoth", "qrg", [225, -180]]], "get": ["Bayle List II"], "note": "Kill the bear behind the waterfall, or give it the Regurgitonic from The Regurgitonic quest."},
+   {"do": "Talk to Raltur Caliskon", "at": [["Raltur Caliskon", "freporte", [-18, -250]]], "optional": true, "note": "Tells you who has the third piece."},
+   {"do": "Get the third piece from Dyllin Starsine", "at": [["Dyllin Starsine", "highpass", [39, 126]]], "get": ["Bayle List III"], "note": "In the hidden camp of the smugglers. Comes back after 7 hours. Kill Dyllin, or be liked well enough to be given it."}
+  ] },
+  { "title": "The cipher", "steps": [
+   {"do": "Give the three pieces and 20 gold to Rathmana Allin", "at": [["Rathmana Allin", "sro", [1210, 1402]]], "give": ["Bayle List I", "Bayle List II", "Bayle List III"], "get": ["Translated Bayle List"]},
+   {"do": "Give the list to Pietro Zarn", "at": [["Pietro Zarn", "freporte", [-207, -303]]], "give": ["Translated Bayle List"], "get": ["Rage War Maul"], "note": "In the sewers under East Freeport. The Dismal Rage must like you very well, so think twice before you kill for the pieces."}
+  ] }
+ ],
+ "unsure": "The wiki says the details are unclear in places, and that the maul comes usually, not always."
+}

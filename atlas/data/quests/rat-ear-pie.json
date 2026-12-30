@@ -1,0 +1,25 @@
+{
+ "id": "rat-ear-pie",
+ "name": "Rat Ear Pie Quest",
+ "also": ["Rephas", "Grilled Rat Ears", "Rat Ear Pie Recipe"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "4+",
+ "era": "Classic",
+ "start": ["Rephas", "qeytoqrg"],
+ "rewards": ["Grilled Rat Ears", "Fish Scales", "Rat Ear Pie Recipe"],
+ "source": "https://wiki.project1999.com/Rat_Ear_Pie_Quest",
+ "checked": "2026-12-30",
+ "about": "A mad hermit by a lake in the Qeynos Hills shouts at you to go away, but anyone with rat ears is welcome. Three really big ones get you his recipe, and the pie opens the way to the Paw of Opolla.",
+ "parts": [
+  { "title": "Ears for a hermit", "steps": [
+   {"do": "Kill [rats] for rat ears", "at": [["a giant rat", "qeytoqrg"], ["a large rat", "qeytoqrg"], ["a giant rat", "qcat"]], "get": ["Rat Ears"], "note": "Katha Firespinner in East Commonlands also sells them for 2 silver each."},
+   {"do": "Give rat ears to Rephas", "at": [["Rephas", "qeytoqrg", [3944, 952]]], "say": ["Hail, Rephas"], "give": ["Rat Ears"], "get": ["Grilled Rat Ears"], "note": "By the lake in the north west. The mages of Freeport and the Knights of Truth will like you better."},
+   {"do": "Give the grilled ears back to Rephas", "at": [["Rephas", "qeytoqrg", [3944, 952]]], "give": ["Grilled Rat Ears"], "get": ["Fish Scales"], "optional": true, "note": "He finds you hard to please, but you get experience."}
+  ] },
+  { "title": "The recipe", "steps": [
+   {"do": "Kill [big rats] for three giant rat ears", "at": [["a giant sewer rat", "qcat"], ["a cauldron rat", "cauldron"], ["a nesting rat", "qcat"]], "get": ["Giant Rat Ear"], "note": "In Qeynos they sit on the rats in the aqueducts."},
+   {"do": "Give the three giant ears to Rephas", "at": [["Rephas", "qeytoqrg", [3944, 952]]], "give": ["Giant Rat Ear"], "get": ["Rat Ear Pie Recipe"], "note": "A giant rat ear, baking spirits and a cup of flour in a mixing bowl."}
+  ] }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "errand-for-tonmerk",
+ "name": "Errand for Tonmerk",
+ "also": ["Tonmerk Plorsin", "Serna Tasknon", "Shark Powder", "Inert Potion"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "13+",
+ "era": "Classic",
+ "start": ["Tonmerk Plorsin", "qeynos2"],
+ "rewards": ["Spell: Smite", "15 to 25 gold"],
+ "source": "https://wiki.project1999.com/Errand_for_Tonmerk",
+ "checked": "2026-12-30",
+ "about": "The Temple of Life needs shark powder, and there is only one in Freeport who can make it. She has run out of sharks.",
+ "parts": [
+  { "title": "Shark powder", "steps": [
+   {"do": "Talk to Tonmerk Plorsin", "at": [["Tonmerk Plorsin", "qeynos2", [-156, -693]]], "say": ["Hail, Tonmerk Plorsin", "I will pick up a reagent"], "get": ["Inert Potion"], "note": "In the Temple of Life. The wiki spells the word regeant, so try that if nothing happens."},
+   {"do": "Give the potion to Serna Tasknon", "at": [["Serna Tasknon", "freportn", [46, 352]]], "give": ["Inert Potion"], "note": "At the top of the tower of the Temple of Marr."},
+   {"do": "Kill sharks for three shark bones", "at": [["a shark", "erudsxing"], ["a killer shark", "erudsxing"], ["a cauldron hammerhead", "kedge"]], "get": ["Shark Bones"], "note": "A rare drop."},
+   {"do": "Give the three bones and 10 gold to Serna Tasknon", "at": [["Serna Tasknon", "freportn", [46, 352]]], "give": ["Shark Bones"], "get": ["Shark Powder"], "note": "Indifferent is not enough: then Serna just keeps them. One player got it by giving only the bones and no gold."},
+   {"do": "Give the powder to Tonmerk Plorsin", "at": [["Tonmerk Plorsin", "qeynos2", [-156, -693]]], "give": ["Shark Powder"], "get": ["Spell: Smite", "15 to 25 gold"], "note": "The Temple of Life and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

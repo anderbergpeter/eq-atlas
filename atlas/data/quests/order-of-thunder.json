@@ -1,0 +1,21 @@
+{
+ "id": "order-of-thunder",
+ "name": "Order of Thunder (from Drosco)",
+ "also": ["Kasine Paegra", "Drosco", "Order of Thunder medallion"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Kasine Paegra", "qeynos"],
+ "rewards": ["A better name with the Knights of Thunder"],
+ "source": "https://wiki.project1999.com/Order_of_Thunder_(from_Drosco)",
+ "checked": "2026-12-30",
+ "about": "The medal of a lost knight can be given back to the keeper of the medals. You get thanks and a small healing. Clerics and paladins get a staff for it from Wolten Grafe instead.",
+ "parts": [
+  { "title": "The medal", "steps": [
+   {"do": "Talk to Kasine Paegra", "at": [["Kasine Paegra", "qeynos", [-246, -477]]], "say": ["Hail, Kasine Paegra", "What is the Order of Thunder?"], "note": "In the Temple of Thunder."},
+   {"do": "Kill Drosco for the medal", "at": [["Drosco", "qcat", [412, -24]]], "get": ["Order of Thunder (Drosco)"], "note": "Level 8 to 10, and the medal is rare."},
+   {"do": "Give the medal to Kasine Paegra", "at": [["Kasine Paegra", "qeynos", [-246, -477]]], "give": ["Order of Thunder (Drosco)"], "get": ["A better name with the Knights of Thunder"]}
+  ] }
+ ]
+}

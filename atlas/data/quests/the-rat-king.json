@@ -1,0 +1,21 @@
+{
+ "id": "the-rat-king",
+ "name": "The Rat King",
+ "also": ["Wolten Grafe", "Beggar Wyllin", "Human Head"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Wolten Grafe", "qeynos"],
+ "rewards": ["Piece of leather armor"],
+ "source": "https://wiki.project1999.com/The_Rat_King",
+ "checked": "2026-12-30",
+ "about": "Somebody under Qeynos breeds sick rats and sends them up into the harbour. He looks like any other beggar.",
+ "parts": [
+  { "title": "The king", "steps": [
+   {"do": "Talk to Wolten Grafe", "at": [["Wolten Grafe", "qeynos", [-189, -553]]], "say": ["Hail, Wolten Grafe", "I wish to join the cause", "I will seek out the rat king", "I will hunt the rat king"], "note": "In the Temple of Thunder."},
+   {"do": "Kill Beggar Wyllin", "at": [["Beggar Wyllin", "qcat", [660, -404]]], "get": ["Human Head"], "note": "Level 5, with four rats round him near the smugglers."},
+   {"do": "Give the head to Wolten Grafe", "at": [["Wolten Grafe", "qeynos", [-189, -553]]], "give": ["Human Head"], "get": ["Piece of leather armor"], "note": "Also some coin. Works even if they are dubious of you. The Knights of Thunder and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "unsars-glory",
+ "name": "Unsar's Glory",
+ "also": ["Unsar Koldhagon", "Unser's Call"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Unsar Koldhagon", "qeynos"],
+ "rewards": ["Experience and a better name with the Order of Three"],
+ "source": "https://wiki.project1999.com/Unsar's_Glory",
+ "checked": "2026-12-30",
+ "about": "A student of magic has made a spell, named it after himself and can hardly wait to show it. He only needs the parts.",
+ "parts": [
+  { "title": "The parts", "steps": [
+   {"do": "Talk to Unsar Koldhagon", "at": [["Unsar Koldhagon", "qeynos", [285, -655]]], "say": ["Hail, Unsar Koldhagon", "What is Unsar's Glory?"], "note": "In the hall of the wizards."},
+   {"do": "Kill [rats] for rat whiskers", "at": [["a giant rat", "qeytoqrg"], ["a large rat", "qeytoqrg"]], "get": ["Rat Whiskers"]},
+   {"do": "Kill snakes for snake scales", "at": [["a moss snake", "qeytoqrg"], ["a snake", "qeytoqrg"]], "get": ["Snake Scales"]},
+   {"do": "Kill bats for two bat wings", "at": [["a giant bat", "qeytoqrg"], ["a bat", "qeytoqrg"]], "get": ["Bat Wing"]},
+   {"do": "Give the four things to Unsar Koldhagon", "at": [["Unsar Koldhagon", "qeynos", [285, -655]]], "give": ["Rat Whiskers", "Snake Scales", "Bat Wing"], "get": ["Experience and a better name with the Order of Three"], "note": "Unsar casts the spell on himself. The Order of Three and the guards of Qeynos will like you better. One turn is enough to go from dubious to apprehensive."}
+  ] }
+ ]
+}

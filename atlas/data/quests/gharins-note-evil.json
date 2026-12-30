@@ -1,0 +1,24 @@
+{
+ "id": "gharins-note-evil",
+ "name": "Gharin's Note (evil)",
+ "also": ["Nomaria Doseniar", "Gharin", "Te'Anara", "Forged note"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Nomaria Doseniar", "qcat"],
+ "rewards": ["8 silver"],
+ "source": "https://wiki.project1999.com/Gharin's_Note_(evil)",
+ "checked": "2026-12-30",
+ "about": "The worshippers of disease want the druids to hate Lord Bayle. Get the messenger drunk, and swap his letter for a false one.",
+ "parts": [
+  { "title": "The false letter", "steps": [
+   {"do": "Talk to Nomaria Doseniar", "at": [["Nomaria Doseniar", "qcat", [347, -614]]], "say": ["Hail, Nomaria Doseniar", "I wish to serve."], "optional": true, "note": "In the shrine under the city."},
+   {"do": "Talk to Gharin", "at": [["Gharin", "qeynos", [464, -317]]], "say": ["Hail, Gharin", "What job?", "What is Lion's Mane"], "note": "Outside the Bag n Barrel, or on the third floor of the inn."},
+   {"do": "Buy four Crows Special Brew from Crow", "at": [["Crow", "qeynos2", [88, 343]]], "get": ["Crows Special Brew"], "note": "Crow has only 20 of them. The brew spelled Crow's, with an apostrophe, is another one and does not work."},
+   {"do": "Give the four brews to Gharin", "at": [["Gharin", "qeynos", [464, -317]]], "give": ["Crows Special Brew"], "get": ["Note To Jaggedpine"], "note": "The guards and merchants of Qeynos will like you better."},
+   {"do": "Give the letter to Nomaria Doseniar", "at": [["Nomaria Doseniar", "qcat", [347, -614]]], "give": ["Note To Jaggedpine"], "get": ["Note To Jaggedpine (forged)", "8 silver"], "note": "The Bloodsabers will like you better, and the guards of Qeynos less."},
+   {"do": "Give the false letter to Te`Anara", "at": [["Te`Anara", "qrg", [-209, -441]]], "give": ["Note To Jaggedpine (forged)"], "note": "Surefall Glade and the guards of Qeynos will like you less, and the Unkempt Druids better."}
+  ] }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "healing-qeynos",
+ "name": "Healing and cures (Qeynos)",
+ "also": ["Tonmerk Plorsin", "Heal Yourself", "Cure Disease (Qeynos)", "Cure Poison (Qeynos)"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Tonmerk Plorsin", "qeynos2"],
+ "rewards": ["Healing", "Cure Disease is cast on you", "Cure Poison is cast on you"],
+ "source": "https://wiki.project1999.com/Heal_Yourself",
+ "checked": "2026-12-30",
+ "about": "The Temple of Life heals wounds for a little gold, takes away poison for a snake fang, and disease for bandages and a drink.",
+ "parts": [
+  { "title": "Pick what you need", "steps": [
+   {"do": "Give 5 gold to Tonmerk Plorsin", "at": [["Tonmerk Plorsin", "qeynos2", [-156, -693]]], "say": ["Hail, Tonmerk Plorsin", "I need healing."], "get": ["Healing"], "optional": "one", "note": "65 points of healing."},
+   {"do": "Give a snake fang to Tonmerk Plorsin", "at": [["Tonmerk Plorsin", "qeynos2", [-156, -693]]], "say": ["Please cure poison."], "give": ["Snake Fang"], "get": ["Cure Poison is cast on you"], "optional": "one", "note": "Snakes in the hills have them."},
+   {"do": "Give bandages and bog juice to Tonmerk Plorsin", "at": [["Tonmerk Plorsin", "qeynos2", [-156, -693]]], "say": ["Please cure disease."], "give": ["Bandages", "Bog Juice"], "get": ["Cure Disease is cast on you"], "optional": "one", "note": "Bog juice is brewed."}
+  ] }
+ ]
+}

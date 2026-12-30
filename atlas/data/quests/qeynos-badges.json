@@ -1,0 +1,50 @@
+{
+ "id": "qeynos-badges",
+ "name": "Qeynos Badge Quests",
+ "also": ["Vegalys Keldrane", "Investigator's Badge", "Interrogator's Badge", "Researcher's Badge", "Qeynos Badge of Honor", "Azibelle Spavin"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "24+",
+ "era": "Velious",
+ "start": ["Vegalys Keldrane", "qeynos2"],
+ "rewards": ["Investigator's Badge", "Interrogator's Badge", "Researcher's Badge", "Qeynos Badge of Honor"],
+ "source": "https://wiki.project1999.com/Qeynos_Badge_Quests",
+ "checked": "2026-12-30",
+ "about": "Somebody let the plague loose on the plains, and Qeynos wants names. Four badges, from three small thieves in the harbour to the one who opened the jar.",
+ "parts": [
+  { "title": "Badge one, level 24", "steps": [
+   {"do": "Talk to Vegalys Keldrane", "at": [["Vegalys Keldrane", "qeynos2", [310, 200]]], "say": ["Hail, Vegalys Keldrane", "Who is responsible?", "I am willing to help you", "I would like to become an investigator", "I am serious"], "optional": true, "note": "Above the north gate. All of the first badge up to the investigator can be skipped."},
+   {"do": "Kill Guard Shilster for the helm", "at": [["Guard Shilster", "northkarana", [1380, -2764]]], "get": ["Cracked Corrupt Guard Helm"], "optional": true, "note": "Level 17, in the north east corner of the plains."},
+   {"do": "Give the helm to Vegalys Keldrane", "at": [["Vegalys Keldrane", "qeynos2", [310, 200]]], "give": ["Cracked Corrupt Guard Helm"], "get": ["Investigator's Briefing"], "optional": true, "note": "The guards and merchants of Qeynos will like you better."},
+   {"do": "Ask an investigator for a confession document", "at": [["an investigator", "qeynos", [163, -40]]], "say": ["Hand me a confession document"], "get": ["Confession Document"], "note": "In a yellow robe under a tree south of the inn. Ask for four in all: three for the suspects and one to save for the second badge."},
+   {"do": "Give a document to Riley Shplots", "at": [["Riley Shplots", "qeynos", [200, -330]]], "say": ["Are you a member of the Bloodsabers?"], "give": ["Confession Document"], "get": ["Riley's Confession"], "note": "By the armor shop Fireprides."},
+   {"do": "Give a document to Willie Garrote", "at": [["Willie Garrote", "qeynos", [-4, -416]]], "say": ["Are you a member of the Bloodsabers?"], "give": ["Confession Document"], "get": ["Willie's Confession"], "note": "Under the arena, by the cells. Ask until Willie gives in."},
+   {"do": "Give a document to Donally Stultz and fight", "at": [["Donally Stultz", "qeynos", [-340, 55]]], "say": ["Are you a Bloodsaber?"], "give": ["Confession Document"], "get": ["Head of Donally Stultz"], "note": "Level 25, on the shore by the docks. Do not sit down while the investigator is near, or he may attack you too."},
+   {"do": "Give the two confessions and the head to an investigator", "at": [["an investigator", "qeynos", [163, -40]]], "give": ["Riley's Confession", "Willie's Confession", "Head of Donally Stultz"], "get": ["Investigator's Badge"], "note": "Take the extra document before this, since the investigator leaves. The guards and merchants of Qeynos will like you better."}
+  ] },
+  { "title": "Badge two, level 30", "steps": [
+   {"do": "Give the badge to Vegalys Keldrane", "at": [["Vegalys Keldrane", "qeynos2", [310, 200]]], "say": ["How can I advance further?", "What interrogators?"], "give": ["Investigator's Badge"], "get": ["Interrogator's Briefing"]},
+   {"do": "Give the briefing to an interrogator", "at": [["an interrogator", "southkarana", [-4328, -3530]]], "say": ["Hail, an interrogator"], "give": ["Interrogator's Briefing"], "note": "East north east of the hermit house. Follow the interrogator there."},
+   {"do": "Hit Theodore Exanthem once with your bare hand", "at": [["Theodore Exanthem", "southkarana", [-5463, -2720]]], "note": "When the interrogator asks you to hit for a while. No weapon: if Theodore dies, you may have to start over."},
+   {"do": "Give a document to Theodore Exanthem", "at": [["Theodore Exanthem", "southkarana", [-5463, -2720]]], "say": ["Take us to the location"], "give": ["Confession Document"], "get": ["Theodore's Confession"], "note": "Then follow Theodore south to the old druid ring."},
+   {"do": "Kill Morley Murrain and [Markus Cachexia|1]", "at": [["Morley Murrain", "southkarana", [-6056, -3283]], ["Markus Cachexia", "southkarana", [-6043, -3291]]], "get": ["Head of Morley Murrain", "Head of Markus Cachexia"], "note": "Level 26 and 27. They call more and more helpers, so be quick."},
+   {"do": "Give the heads and the confession to an interrogator", "at": [["an interrogator", "southkarana", [-4328, -3530]]], "give": ["Head of Morley Murrain", "Head of Markus Cachexia", "Theodore's Confession"], "get": ["Interrogator's Badge"], "note": "The interrogator is still at the druid ring with you."}
+  ] },
+  { "title": "Badge three, level 40", "steps": [
+   {"do": "Kill Oobnopterbevny Biddilets for three jars", "at": [["Oobnopterbevny Biddilets", "qey2hh1", [-2239, -1849]]], "get": ["Live Enchanted Rat: Jar 1", "Live Enchanted Rat: Jar 2", "Live Enchanted Rat: Jar 3"], "note": "Level 40. Shouts over the whole zone when there. Can be done first."},
+   {"do": "Give the badge to Velarte Selire", "at": [["Velarte Selire", "qeynos2", [-232, -270]]], "say": ["Hail, Velarte Selire", "What research?", "I am interested"], "give": ["Interrogator's Badge"], "get": ["Research Briefing"], "note": "In the yard of the Temple of Life. To Velarte, not to Vegalys. Read the book."},
+   {"do": "Give the briefing back to Velarte Selire", "at": [["Velarte Selire", "qeynos2", [-232, -270]]], "give": ["Research Briefing"], "note": "Rats now appear on a board. You have about 18 minutes."},
+   {"do": "Cure the rats of [the board] with the three jars", "at": [["Velarte Selire", "qeynos2", [-232, -270]]], "give": ["Live Enchanted Rat: Jar 1", "Live Enchanted Rat: Jar 2", "Live Enchanted Rat: Jar 3"], "get": ["Three empty jars"], "note": "It works like the game reversi. Give jar 1, then 2, then 3 to empty squares, so that sick rats lie between healthy ones and turn. A wrong order fails and all is lost."},
+   {"do": "Give the three empty jars to Velarte Selire", "at": [["Velarte Selire", "qeynos2", [-232, -270]]], "give": ["Three empty jars"], "get": ["Researcher's Badge"], "note": "The Temple of Life and the guards of Qeynos will like you better."}
+  ] },
+  { "title": "Badge four", "steps": [
+   {"do": "Give the badge to Vegalys Keldrane", "at": [["Vegalys Keldrane", "qeynos2", [310, 200]]], "say": ["I wish to advance further", "Still missing?"], "give": ["Researcher's Badge"], "get": ["Seal of Vegalys"]},
+   {"do": "Show the seal to the investigator under the city", "at": [["an investigator", "qcat", [960, 22]]], "say": ["Hail, an investigator", "It was too late?"], "give": ["Seal of Vegalys"], "get": ["Seal of Vegalys"], "note": "On the ground near the secret way in. You keep the seal."},
+   {"do": "Show the seal to Guard Helminth", "at": [["Guard Helminth", "qcat", [368, -48]]], "say": ["The investigator is dead", "Vegalys sent me", "I am ready to complete the mission"], "give": ["Seal of Vegalys"], "get": ["Seal of Vegalys"], "note": "Be ready before the last sentence: Helminth and two more attack at once, one of them from behind."},
+   {"do": "Kill Corrupt Guard Helminth", "at": [["Corrupt Guard Helminth", "qcat", [368, -48]]], "note": "Level 39. If you die, you can start again from the seal."},
+   {"do": "Kill Azibelle Spavin for the head", "at": [["Azibelle Spavin", "qcat", [439, -272]]], "get": ["Head of Azibelle Spavin"], "note": "Level 45, with a pet, past the four spectres outside the necromancers."},
+   {"do": "Give the head and the seal to Vegalys Keldrane", "at": [["Vegalys Keldrane", "qeynos2", [310, 200]]], "give": ["Head of Azibelle Spavin", "Seal of Vegalys"], "get": ["Qeynos Badge of Honor"], "note": "The guards and merchants of Qeynos will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki does not say how well the city must like you. Apprehensive was enough for the talk, but one iksar could not hand in the documents."
+}

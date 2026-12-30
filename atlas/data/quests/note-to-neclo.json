@@ -1,0 +1,21 @@
+{
+ "id": "note-to-neclo",
+ "name": "Note to Neclo Quest",
+ "also": ["Daenor Casthopur", "Neclo Rheslar"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Daenor Casthopur", "qeynos"],
+ "rewards": ["Spell: Gate", "Spell: Minor Shielding", "Spell: Lesser Shielding"],
+ "source": "https://wiki.project1999.com/Note_to_Neclo_Quest",
+ "checked": "2026-12-30",
+ "about": "An old wizard sends new students out to a friend in the hills, who gives them something useful to practise.",
+ "parts": [
+  { "title": "A friend in the hills", "steps": [
+   {"do": "Talk to Daenor Casthopur", "at": [["Daenor Casthopur", "qeynos", [282, -632]]], "say": ["Hail, Daenor Casthopur", "Who is Neclo?"], "get": ["Note to Neclo"], "note": "In the hall of the wizards."},
+   {"do": "Give the note to Neclo Rheslar", "at": [["Neclo Rheslar", "qeytoqrg", [1022, -842]]], "give": ["Note to Neclo"], "get": ["Spell: Gate", "Spell: Minor Shielding", "Spell: Lesser Shielding"], "note": "Near the guard tower. One low spell by chance. The Order of Three and the guards of Qeynos will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki does not agree with itself on Minor or Lesser Shielding."
+}

@@ -1,0 +1,21 @@
+{
+ "id": "rat-shaped-rings",
+ "name": "Rat Shaped Rings",
+ "also": ["Suuspa Clanim", "Bloodsaber Ring", "Brother Trintle"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "6+",
+ "era": "Classic",
+ "start": ["Suuspa Clanim", "qeynos2"],
+ "rewards": ["1 gold and 3 silver"],
+ "source": "https://wiki.project1999.com/Rat_Shaped_Rings",
+ "checked": "2026-12-30",
+ "about": "Every follower of the lord of disease wears a ring in the shape of a rat. The Temple of Life pays for each ring without a finger in it.",
+ "parts": [
+  { "title": "The mark of the rat", "steps": [
+   {"do": "Talk to Suuspa Clanim", "at": [["Suuspa Clanim", "qeynos2", [-180, -629]]], "say": ["Hail, Suuspa Clanim", "What new disease?", "I wish to join the fight"], "note": "In the Temple of Life."},
+   {"do": "Kill Brother Trintle for the ring", "at": [["Brother Trintle", "qey2hh1", [-13, -1543]]], "get": ["Rat Shaped Ring"], "note": "In the north west of the plains. The ring that Hurrieta's Tunic Quest sometimes gives works too. The ring protects well against poison and disease, so you may want to keep it."},
+   {"do": "Give the ring to Suuspa Clanim", "at": [["Suuspa Clanim", "qeynos2", [-180, -629]]], "give": ["Rat Shaped Ring"], "get": ["1 gold and 3 silver"], "note": "The Temple of Life and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

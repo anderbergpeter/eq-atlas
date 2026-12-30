@@ -1,0 +1,21 @@
+{
+ "id": "sneeds-rat-infestation",
+ "name": "Sneed's Rat Infestation",
+ "also": ["Sneed Galliway", "Rat Head", "a mangy rat"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Sneed Galliway", "qeynos2"],
+ "rewards": ["Dagger", "Water Flask", "Torch", "4 copper"],
+ "source": "https://wiki.project1999.com/Sneed's_Rat_Infestation",
+ "checked": "2026-12-30",
+ "about": "The only general store in Qeynos has a rat in the food. The owner asks you to keep your voice down about it.",
+ "parts": [
+  { "title": "The rat", "steps": [
+   {"do": "Talk to Sneed Galliway", "at": [["Sneed Galliway", "qeynos2", [132, 243]]], "say": ["Hail, Sneed Galliway", "What problem?"]},
+   {"do": "Kill the mangy rat for its head", "at": [["a mangy rat", "qeynos2", [132, 243]], ["a mangy rat", "qeytoqrg"]], "get": ["Rat Head"], "note": "Upstairs in the shop now and then, and also in the Qeynos Hills. The head is rare."},
+   {"do": "Give the head to Sneed Galliway", "at": [["Sneed Galliway", "qeynos2", [132, 243]]], "give": ["Rat Head"], "get": ["Dagger", "Water Flask", "Torch", "4 copper"], "note": "One small thing by chance. The guards and merchants of Qeynos will like you better."}
+  ] }
+ ]
+}

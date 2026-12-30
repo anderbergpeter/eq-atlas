@@ -1,0 +1,23 @@
+{
+ "id": "cheslins-illusion-cards",
+ "name": "Cheslin's Illusion Cards",
+ "also": ["Chesgard Sydwen", "Guard Cheslin", "Ebon Lotus", "Chrono Cyclone"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Chesgard Sydwen", "qeynos"],
+ "rewards": ["Piece of raw-hide armor"],
+ "source": "https://wiki.project1999.com/Cheslin's_Illusion_Cards",
+ "checked": "2026-12-30",
+ "about": "A guard who has spent too much time with games drops his four rare cards on patrol. Keep him alive long enough to find them all.",
+ "parts": [
+  { "title": "Four cards", "steps": [
+   {"do": "Talk to Chesgard Sydwen", "at": [["Chesgard Sydwen", "qeynos", [-282, -495]]], "say": ["Hail, Chesgard Sydwen", "I am a visitor.", "Who is Cheslin?"], "optional": true, "note": "In the Temple of Thunder."},
+   {"do": "Talk to Guard Cheslin", "at": [["Guard Cheslin", "qeytoqrg", [1037, -873]]], "say": ["Hail, Guard Cheslin", "Your father sent me."], "note": "In the guard tower. He soon goes on patrol. Follow, and keep the monsters off him."},
+   {"do": "Pick up the cards he drops in [the Qeynos Hills]", "at": [["", "qeytoqrg", [1070, -740]], ["", "qeytoqrg", [1780, -170]], ["", "qeytoqrg", [3400, -940]], ["", "qeytoqrg", [4880, 640]]], "get": ["Chrono Cyclone", "Diamond Vale", "Ebon Lotus", "Library of Erudin"], "note": "Each stop on the patrol can give any of the four, so it may take more than one round."},
+   {"do": "Give the four cards to Guard Cheslin", "at": [["Guard Cheslin", "qeytoqrg", [1037, -873]]], "give": ["Chrono Cyclone", "Diamond Vale", "Ebon Lotus", "Library of Erudin"], "get": ["Letter From Cheslin"], "note": "Also 2 gold. The guards and merchants of Qeynos will like you better."},
+   {"do": "Give the letter to Chesgard Sydwen", "at": [["Chesgard Sydwen", "qeynos", [-282, -495]]], "give": ["Letter From Cheslin"], "get": ["Piece of raw-hide armor"], "note": "One piece by chance. The Knights of Thunder and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

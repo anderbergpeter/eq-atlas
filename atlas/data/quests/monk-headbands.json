@@ -1,0 +1,42 @@
+{
+ "id": "monk-headbands",
+ "name": "Monk Headband Quests",
+ "also": ["White Headband", "Yellow Headband", "Orange Headband", "Red Headband", "Purple Headband", "Phin Esrinap", "Togahn Sorast"],
+ "kind": "quest",
+ "classes": ["Monk"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Phin Esrinap", "qeynos2"],
+ "rewards": ["White Headband", "Yellow Headband", "Orange Headband", "Red Headband", "Purple Headband"],
+ "source": "https://wiki.project1999.com/Monk_Headband_Quests",
+ "checked": "2026-12-30",
+ "about": "The Silent Fist Clan ties a new colour round your head for each test, from gnoll puppies to the high priest of Permafrost. The purple one opens the way to the Robe of the Lost Circle.",
+ "parts": [
+  { "title": "White", "steps": [
+   {"do": "Talk to Phin Esrinap", "at": [["Phin Esrinap", "qeynos2", [300, 329]]], "say": ["Hail, Phin Esrinap", "What headbands?", "What white headband?"], "note": "In the house of the Silent Fist. They must like you warmly or better. New monks of Qeynos are at kindly."},
+   {"do": "Kill gnoll pups for four scalps", "at": [["a gnoll pup", "qeynos2", [1255, 922]], ["a gnoll pup", "blackburrow"], ["a gnoll pup", "everfrost"]], "get": ["Gnoll Pup Scalp"]},
+   {"do": "Give the four scalps to Phin Esrinap", "at": [["Phin Esrinap", "qeynos2", [300, 329]]], "give": ["Gnoll Pup Scalp"], "get": ["White Headband"], "note": "The Silent Fist Clan and the guards of Qeynos will like you better."}
+  ] },
+  { "title": "Yellow", "steps": [
+   {"do": "Kill putrid skeletons for three rib bones", "at": [["a putrid skeleton", "qeytoqrg", [4700, -800]], ["a putrid skeleton", "qeytoqrg", [2088, -848]]], "get": ["Putrid Rib Bone"], "note": "In the ruins between Blackburrow and Surefall Glade. A dread corpse stands in for them."},
+   {"do": "Give the bones and the white headband to Phin Esrinap", "at": [["Phin Esrinap", "qeynos2", [300, 329]]], "say": ["What yellow headband?"], "give": ["Putrid Rib Bone", "White Headband"], "get": ["Yellow Headband"]}
+  ] },
+  { "title": "Orange", "steps": [
+   {"do": "Kill [gnolls] for two pelts and a skin", "at": [["an elite gnoll guard", "blackburrow"], ["a gnoll commander", "blackburrow"], ["a gnoll brewer", "blackburrow"]], "get": ["Blackburrow Gnoll Pelt", "Blackburrow Gnoll Skin"], "note": "The pelts are common on the second level. The skin is rare: elite guards, commanders and brewers have it."},
+   {"do": "Give them and the yellow headband to Phin Esrinap", "at": [["Phin Esrinap", "qeynos2", [300, 329]]], "say": ["What orange headband?"], "give": ["Blackburrow Gnoll Pelt", "Blackburrow Gnoll Skin", "Yellow Headband"], "get": ["Orange Headband"], "note": "This was the last one from Phin."}
+  ] },
+  { "title": "Red", "steps": [
+   {"do": "Talk to Togahn Sorast", "at": [["Togahn Sorast", "qeynos2", [289, 392]]], "say": ["Hail, Togahn Sorast", "What headbands?", "What red headband?", "Who is Brother Dareb?"]},
+   {"do": "Kill High Shaman Phido for the skull of Dareb", "at": [["High Shaman Phido", "southkarana", [-5607, 151]]], "get": ["Dareb's Skull"], "note": "Level 22. Phido and Grisok share one place with other gnolls, 22 minutes."},
+   {"do": "Kill High Shaman Grisok for the head of Shen", "at": [["High Shaman Grisok", "southkarana", [-5607, 151]]], "get": ["Head of Shen"], "note": "Level 24."},
+   {"do": "Kill Ghanex Drah for his head", "at": [["Ghanex Drah", "southkarana", [1357, 1067]]], "get": ["Head of Ghanex Drah"], "note": "Level 15, but hits hard once. A putrid skeleton stands in for him in the camp of the dead."},
+   {"do": "Give the three and the orange headband to Togahn Sorast", "at": [["Togahn Sorast", "qeynos2", [289, 392]]], "give": ["Dareb's Skull", "Head of Shen", "Head of Ghanex Drah", "Orange Headband"], "get": ["Red Headband"], "note": "To Togahn, not to Phin. The Silent Fist Clan and the guards of Qeynos will like you better."}
+  ] },
+  { "title": "Purple", "steps": [
+   {"do": "Kill a gnoll embalmer for the skull", "at": [["a gnoll embalmer", "lakerathe"]], "get": ["Skull of Jhen`Tra"], "note": "In the camp of gnolls and undead by South Karana, in the daytime."},
+   {"do": "Kill the thaumaturgist for the dagger", "at": [["The Thaumaturgist", "befallen"]], "get": ["Dagger of Marnek"], "note": "At the bottom. Priest Amiaz, who has the wand for the red sash of the monks, comes in the same room."},
+   {"do": "Kill High Priest Zaharn for the coronet", "at": [["High Priest Zaharn", "permafrost", [661, -264]]], "get": ["Zaharn's Coronet"], "note": "Level 30, in the room of the king. A goblin patriarch stands in for him."},
+   {"do": "Give the three and the red headband to Togahn Sorast", "at": [["Togahn Sorast", "qeynos2", [289, 392]]], "say": ["What purple headband?"], "give": ["Skull of Jhen`Tra", "Dagger of Marnek", "Zaharn's Coronet", "Red Headband"], "get": ["Purple Headband"]}
+  ] }
+ ]
+}

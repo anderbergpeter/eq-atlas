@@ -1,0 +1,21 @@
+{
+ "id": "aenia-and-behroe",
+ "name": "Aenia and Behroe",
+ "also": ["Behroe Dlexon", "The Thornless Rose", "Shawl of the Wind Spirit"],
+ "kind": "quest",
+ "classes": ["Bard"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Behroe Dlexon", "qeynos"],
+ "rewards": ["Shawl of the Wind Spirit"],
+ "source": "https://wiki.project1999.com/Aenia_and_Behroe",
+ "checked": "2026-12-30",
+ "about": "A bard is stuck on the night watch and cannot sing to the one he loves. Sing it for him, under the nose of her father.",
+ "parts": [
+  { "title": "A song and a letter", "steps": [
+   {"do": "Talk to Behroe Dlexon", "at": [["Behroe Dlexon", "qeynos", [-192, -130]]], "say": ["Hail, Behroe Dlexon", "Who is Aenia?", "What ballad?"], "get": ["The Thornless Rose"], "note": "By the docks at night. Read the paper you get."},
+   {"do": "Sing to Aenia Ghenson", "at": [["Aenia Ghenson", "qeynos2", [-88, -68]]], "say": ["Hail, Aenia Ghenson", "Who is your boyfriend?", "Oh beautiful thornless rose, growing in the briar patch. Oh glistening crimson rose, you would be such a catch. Oh beautiful thornless rose, your essence has no match. Oh glistening crimson rose, your love I must snatch."], "get": ["Letter to Behroe"], "note": "In a small blue house by the Temple of Life. Say the whole song in one line."},
+   {"do": "Give the letter to Behroe Dlexon", "at": [["Behroe Dlexon", "qeynos", [-192, -130]]], "give": ["Letter to Behroe"], "get": ["Shawl of the Wind Spirit"], "note": "The bards and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

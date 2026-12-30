@@ -1,0 +1,23 @@
+{
+ "id": "putrid-skeletons",
+ "name": "Putrid Skeletons",
+ "also": ["Roesager Thusten", "Niclaus Ressinn", "Priestess Jahnda", "Pouch of Evidence"],
+ "kind": "quest",
+ "classes": ["Cleric", "Paladin"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Roesager Thusten", "qeynos2"],
+ "rewards": ["Potion of Light Healing", "Potion of Disease Warding", "Shield of Nife", "Skullcap of Rodcet Nife"],
+ "source": "https://wiki.project1999.com/Putrid_Skeletons",
+ "checked": "2026-12-30",
+ "about": "A paladin has gone out to find out why the dead walk in the hills. He has nearly enough proof, and lacks only a bone. Good experience for the first ten levels or so.",
+ "parts": [
+  { "title": "Proof", "steps": [
+   {"do": "Talk to Roesager Thusten", "at": [["Roesager Thusten", "qeynos2", [-128, -116]]], "say": ["Who is Niclaus Ressinn?"], "get": ["Note to Niclaus"], "optional": true, "note": "In the Temple of Life. You can go straight to the bones."},
+   {"do": "Give the note to Niclaus Ressinn", "at": [["Niclaus Ressinn", "qeytoqrg", [1035, -810]]], "give": ["Note to Niclaus"], "optional": true, "note": "Walks slowly between the guard tower, the west and the ruins, and is not always there."},
+   {"do": "Kill putrid skeletons for a rib bone", "at": [["a putrid skeleton", "qeytoqrg", [2088, -848]], ["a putrid skeleton", "qeytoqrg", [3341, 543]], ["a putrid skeleton", "qeytoqrg", [4700, -800]]], "get": ["Putrid Rib Bone"]},
+   {"do": "Give the bone to Niclaus Ressinn", "at": [["Niclaus Ressinn", "qeytoqrg", [1035, -810]]], "give": ["Putrid Rib Bone"], "get": ["Pouch of Evidence"], "note": "And a little gold. Works from dubious. The Temple of Life and the guards of Qeynos will like you better."},
+   {"do": "Give the pouch to Priestess Jahnda", "at": [["Priestess Jahnda", "qeynos2", [-59, -678]]], "give": ["Pouch of Evidence"], "get": ["Potion of Light Healing", "Potion of Disease Warding", "Shield of Nife", "Skullcap of Rodcet Nife"], "note": "One thing by chance and 5 gold. Of 24 tries in the wiki, 15 gave healing, 7 the warding, 2 the shield and none the cap. The Temple of Life and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

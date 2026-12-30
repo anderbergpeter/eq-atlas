@@ -1,0 +1,22 @@
+{
+ "id": "clothspinner-sisters-evil",
+ "name": "The Clothspinner Sisters (evil)",
+ "also": ["Rihtur Fullome", "Nerissa Clothspinner", "Milea Clothspinner"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Rihtur Fullome", "qcat"],
+ "rewards": ["Experience and a better name with the Bloodsabers"],
+ "source": "https://wiki.project1999.com/The_Clothspinner_Sisters_(evil)",
+ "checked": "2026-12-30",
+ "about": "A girl in Qeynos has begun to suspect the commander of the guard, and only her sister would believe her. The shrine wants the sister gone.",
+ "parts": [
+  { "title": "The sister", "steps": [
+   {"do": "Talk to Rihtur Fullome", "at": [["Rihtur Fullome", "qcat", [356, -457]]], "say": ["Hail, Rihtur Fullome", "What soldier?", "Who is Nerissa?", "What plans?"], "note": "In the shrine under the city."},
+   {"do": "Kill Milea Clothspinner for the cloth", "at": [["Milea Clothspinner", "eastkarana", [-1800, -6073]]], "get": ["Monogrammed Cloth"], "optional": "one", "note": "Level 16, on the low road below Highpass."},
+   {"do": "Give the letter from Nerissa to Milea Clothspinner", "at": [["Milea Clothspinner", "eastkarana", [-1800, -6073]]], "give": ["A Tattered Note"], "get": ["Monogrammed Cloth"], "optional": "one", "note": "See The Clothspinner Sisters, the good side. Nobody has to die for it."},
+   {"do": "Give the cloth to Rihtur Fullome", "at": [["Rihtur Fullome", "qcat", [356, -457]]], "give": ["Monogrammed Cloth"], "get": ["Experience and a better name with the Bloodsabers"], "note": "The Bloodsabers will like you better, and the guards of Qeynos less."}
+  ] }
+ ]
+}

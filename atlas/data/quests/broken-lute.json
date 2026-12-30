@@ -1,0 +1,21 @@
+{
+ "id": "broken-lute",
+ "name": "Broken Lute",
+ "also": ["Cassius Messus", "Vhalen Nostrolo", "Lisera"],
+ "kind": "quest",
+ "classes": ["Bard"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Cassius Messus", "qeynos"],
+ "rewards": ["Song: Hymn of Restoration"],
+ "source": "https://wiki.project1999.com/Broken_Lute",
+ "checked": "2026-12-30",
+ "about": "A bard of Qeynos calls his lute Lisera, and she sounds terrible. Carry her to the master tuner on the plains.",
+ "parts": [
+  { "title": "Lisera", "steps": [
+   {"do": "Talk to Cassius Messus", "at": [["Cassius Messus", "qeynos", [517, -147]]], "say": ["Hail, Cassius Messus", "Who is Lisera?", "I am interested in the job."], "get": ["Lisera Lute"], "note": "In the hall of the bards."},
+   {"do": "Give the lute to Vhalen Nostrolo", "at": [["Vhalen Nostrolo", "southkarana", [-50, -118]]], "give": ["Lisera Lute"], "get": ["Note to Cassius"], "note": "By the well at the north end of the plains."},
+   {"do": "Give the note to Cassius Messus", "at": [["Cassius Messus", "qeynos", [517, -147]]], "give": ["Note to Cassius"], "get": ["Song: Hymn of Restoration"], "note": "Also 6 gold and some small coin. The bards and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

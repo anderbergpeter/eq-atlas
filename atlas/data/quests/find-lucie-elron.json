@@ -1,0 +1,22 @@
+{
+ "id": "find-lucie-elron",
+ "name": "Find Lucie Elron",
+ "also": ["Guard Elron", "Zamel", "Endric", "Small Tattered Dress"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "4+",
+ "era": "Classic",
+ "start": ["Guard Elron", "qeynos2"],
+ "rewards": ["Golden Locket (Locket of Courage)", "Hematite", "Golden Ear Stud"],
+ "source": "https://wiki.project1999.com/Find_Lucie_Elron",
+ "checked": "2026-12-30",
+ "about": "A little girl played by the pond in Qeynos and never came home. What is left of her lies inside something soft and hungry under the city.",
+ "parts": [
+  { "title": "The child", "steps": [
+   {"do": "Talk to Guard Elron, [Zamel|1] or [Endric|2]", "at": [["Guard Elron", "qeynos2", [289, 56]], ["Zamel", "qeynos", [149, -395]], ["Endric", "qeynos", [363, -515]]], "say": ["Hail, Guard Elron", "Who is Lucie?"], "optional": true, "note": "Any of them can start it."},
+   {"do": "Kill Cuburt for the dress", "at": [["Cuburt", "qcat", [132, -62]]], "get": ["Small Tattered Dress"], "note": "A small jelly cube of level 4 in the aqueducts. It does not have the dress every time."},
+   {"do": "Give the dress to Guard Elron", "at": [["Guard Elron", "qeynos2", [289, 56]]], "give": ["Small Tattered Dress"], "get": ["Golden Locket (Locket of Courage)"], "optional": "one", "note": "Also 3 silver. The guards and merchants of Qeynos will like you better."},
+   {"do": "Give the dress to Zamel or [Endric|1]", "at": [["Zamel", "qeynos", [149, -395]], ["Endric", "qeynos", [363, -515]]], "give": ["Small Tattered Dress"], "get": ["Hematite", "Golden Ear Stud"], "optional": "one", "note": "A hematite, or now and then a golden ear stud. The guards and merchants of Qeynos will like you better."}
+  ] }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "drosco-the-zombie-good",
+ "name": "Drosco the Zombie (good)",
+ "also": ["Wolten Grafe", "Drosco Finlayer", "Order of Thunder", "Thunder Staff"],
+ "kind": "quest",
+ "classes": ["Cleric", "Paladin"],
+ "level": "8+",
+ "era": "Classic",
+ "start": ["Wolten Grafe", "qeynos"],
+ "rewards": ["Thunder Staff"],
+ "source": "https://wiki.project1999.com/Drosco_the_Zombie_(good)",
+ "checked": "2026-12-30",
+ "about": "The temple sent a man in secret among the worshippers of disease. He is still down there, but he is no longer a man.",
+ "parts": [
+  { "title": "The lost knight", "steps": [
+   {"do": "Talk to Wolten Grafe", "at": [["Wolten Grafe", "qeynos", [-189, -553]]], "say": ["Hail, Wolten Grafe", "I wish to join the cause.", "What dangerous mission?"], "get": ["Note To Drosco"], "note": "In the Temple of Thunder."},
+   {"do": "Kill Drosco", "at": [["Drosco", "qcat", [412, -24]]], "get": ["A Sealed Letter", "Order of Thunder (Drosco)"], "note": "Level 8 to 10. A gelatinous cube often stands in his place. The letter comes now and then, the medal seldom."},
+   {"do": "Give the sealed letter to Wolten Grafe", "at": [["Wolten Grafe", "qeynos", [-189, -553]]], "give": ["A Sealed Letter"], "get": ["Scroll for Eestyana"], "optional": true, "note": "Leads on to Errand for Wolten. The Knights of Thunder and the guards of Qeynos will like you better."},
+   {"do": "Give the Order of Thunder to Wolten Grafe", "at": [["Wolten Grafe", "qeynos", [-189, -553]]], "give": ["Order of Thunder (Drosco)"], "get": ["Thunder Staff"], "note": "You need this staff for the Bonethunder Staff."}
+  ] }
+ ]
+}

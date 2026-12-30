@@ -1,0 +1,21 @@
+{
+ "id": "jaggedpine-crook",
+ "name": "Jagged Pine Crook Staff",
+ "also": ["Corun Finisc", "a gnoll hunter", "Jaggedpine Crook", "Broken Staff"],
+ "kind": "quest",
+ "classes": ["Druid", "Ranger"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Corun Finisc", "qrg"],
+ "rewards": ["Jaggedpine Crook"],
+ "source": "https://wiki.project1999.com/Jagged_Pine_Crook_Staff",
+ "checked": "2026-12-30",
+ "about": "The gnolls love to break the staffs of the Jaggedpine. Bring the two halves back and you get a whole one.",
+ "parts": [
+  { "title": "Two halves", "steps": [
+   {"do": "Talk to Corun Finisc", "at": [["Corun Finisc", "qrg", [67, -192]]], "say": ["Hail, Corun Finisc", "What about your crook?", "What Sabertooths?"], "note": "Runs past the hall of the druids."},
+   {"do": "Kill gnoll hunters for the top and the bottom", "at": [["a gnoll hunter", "qeytoqrg", [5077, 344]]], "get": ["Top of Broken Staff", "Bottom of Broken Staff"], "note": "Level 5, between Surefall Glade and Blackburrow. They are extremely rare, and so are the halves."},
+   {"do": "Give the two halves to Corun Finisc", "at": [["Corun Finisc", "qrg", [67, -192]]], "give": ["Top of Broken Staff", "Bottom of Broken Staff"], "get": ["Jaggedpine Crook"], "note": "And 2 to 6 platinum. Surefall Glade and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}
