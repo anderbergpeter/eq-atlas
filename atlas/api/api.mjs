@@ -12,7 +12,7 @@ const id = (v) => typeof v === 'string' && /^[a-z0-9-]{1,64}$/.test(v) ? v : '',
 /** the text of a fault in our own program: no addresses, no numbers that could be somebody's */
 const fault = (v) => String(v || '').replace(/https?:\/\/\S*\/([\w.-]+\.js)\S*?(:\d+)?(:\d+)?(?=\s|$)/g, '$1$2').replace(/https?:\/\/\S+|\S+@\S+/g, '').replace(/[^\x20-\x7e]/g, ' ').slice(0, 160).trim();
 /** a fault in this program, kept beside the figures: where and what, and nothing about who called. Cloudflare's own logs stay off, since they can hold addresses */
-function note(env, where, e, after = '') { try { env.VISITS.writeDataPoint({ indexes: ['server'], blobs: ['server', '', '', '', '', '', fault(String(e?.message || e).replace(/\b\d{1,3}(\.\d{1,3}){3}\b|\b[0-9a-f]{0,4}(:[0-9a-f]{0,4}){3,}\b/gi, '')) + after, where, ''], doubles: [1] }); } catch {} }
+function note(env, where, e, after = '') { try { env.VISITS.writeDataPoint({ indexes: ['server ' + crypto.randomUUID().slice(0, 8)], blobs: ['server', '', '', '', '', '', fault(String(e?.message || e).replace(/\b\d{1,3}(\.\d{1,3}){3}\b|\b[0-9a-f]{0,4}(:[0-9a-f]{0,4}){3,}\b/gi, '')) + after, where, ''], doubles: [1] }); } catch {} }
 /** asks the Keeper, and asks again when it cannot be reached: just after it was made, or while a new version goes out, it may be away for a moment. A new handle each time, since a fault can break the old one.
  *  Everything asked here may be asked twice: the same text is only kept once a day */
 async function ask(env, where, f) { for (let i = 0; ; i++) try { const r = await f(env.KEEPER.get(env.KEEPER.idFromName('one'))); if (i) note(env, where, ask.last, ` (went well at try ${i + 1})`); return r; } catch (e) { ask.last = e; if (i > 3 || e?.overloaded) throw e; await new Promise((k) => setTimeout(k, 120 * 2 ** i * (1 + Math.random()))); } }
@@ -25,7 +25,7 @@ async function body(req, most) { if (+(req.headers.get('content-length') || 0) >
 async function visit(req, env) { const q = await body(req, 8000); if (!q || !id(q.id) || q.id.length < 16 || !Array.isArray(q.e)) return no(400);
   const own = await who(req, env).catch((e) => { note(env, 'visit', e); return ''; }) /* the visit counts all the same, only not as a different visitor */, land = /^[A-Z]{2}$/.test(req.cf?.country || '') ? req.cf.country : '', kit = q.kit === 'phone' ? 'phone' : 'computer', light = /^[A-Za-z ]{1,12}$/.test(q.light) ? q.light : '', v = /^\d+\.\d+\.\d+$/.test(q.v) ? q.v : '', test = q.test ? 'test' : '';
   for (const e of q.e.slice(0, 40)) { if (!Array.isArray(e) || !KIND.has(e[0])) continue; const [k, name, how, n] = e;
-    env.VISITS.writeDataPoint({ indexes: [q.id.slice(0, 36)], blobs: [k, own, land, kit, light, v, k === 'error' ? fault(name) : id(name), HOW.has(how) ? how : '', test], doubles: [num(n, 86400)] }); }
+    env.VISITS.writeDataPoint({ indexes: [`${q.id.slice(0, 36).padEnd(36)} ${crypto.randomUUID().slice(0, 8)}`] /* a key of its own for each: several with the same key in one call are thinned out by the store, and a fault went missing */, blobs: [k, own, land, kit, light, v, k === 'error' ? fault(name) : id(name), HOW.has(how) ? how : '', test], doubles: [num(n, 86400)] }); }
   return ok(); }
 
 async function feedback(req, env) { const q = await body(req, 6000); if (!q) return no(400); if (q.site || num(q.took, 1e6) < 2) return ok(); /* a field that people do not see is filled in, or it was written in under two seconds: a robot. It is told that all went well */
