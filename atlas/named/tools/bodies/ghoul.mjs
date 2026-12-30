@@ -6,7 +6,7 @@ import { face, hand, foot } from './parts.mjs';
 import { fb } from './wearkit.mjs';
 import { hands, ready, sword } from './gripkit.mjs';
 export default () => {
-  const B = giant('ghoul', { m: .20, w: .80, drop: .42, headS: .98, head: [0, 5.02, .98], tilt: .10, J: { hip: [.33, 2.92, -.10], knee: [.66, 1.74, .42], ankle: [.72, .36, -.16], sh: [.76, 4.62, .42], el: [1.30, 3.62, .16], wr: [1.40, 2.62, .70] }, slots: {
+  const B = giant('ghoul', { hunch: true, m: .20, w: .80, drop: .42, headS: .98, head: [0, 5.02, .98], tilt: .10, J: { hip: [.33, 2.92, -.10], knee: [.66, 1.74, .42], ankle: [.72, .36, -.16], sh: [.76, 4.62, .42], el: [1.30, 3.62, .16], wr: [1.40, 2.62, .70] }, slots: {
     skin: { c: '#6b542c', kind: 'skin', grain: 2.4 }, shirt: { c: '#24333f', kind: 'cloth', grain: 1.6 }, eyes: { c: '#ffd24a', kind: 'glow' }, teeth: { c: '#a89a6c', kind: 'bone' }, nail: { c: '#3a2c1c', kind: 'horn' }, steel: { c: '#9a90a0', kind: 'metal', rough: .24, grain: .5 }, hilt: { c: '#7c1210', kind: 'leather' } } }), T = B.T, J = B.J;
   // it leans forward: everything above the hips is pushed out in front
   const lean = (y) => .52 * smooth(2.7, 4.9, y) ** 1.15, bent = (P) => ({ add(f, b, k) { P.add((x, y, z) => f(x, y, z - lean(y)), b, k); return this; } });
