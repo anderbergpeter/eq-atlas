@@ -294,10 +294,10 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-120 | Dwarf and halfling women still have thin arms and small heads beside the men and beside the figures of the game | 0.1.134 | open, minor | |
 | QA-121 | Search: "high pass" does not find Highpass Hold, and "ak anon" does not find Ak'Anon | 0.1.134 | fixed | 0.1.136 |
 | QA-122 | East Freeport: waves of the sea wash in over the floor of the house where Raltur Caliskon stands (-17, -249); they come and go, and cover the feet | 0.1.136 | open | |
-| QA-123 | Everfrost (849, -606): a gnoll pup and a wooly spiderling stand in the very same spot, one inside the other | 0.1.136 | open, minor | |
-| QA-124 | Tolon Nurbyte (and likely others in the same plate): ragged black holes in the plates of the thighs, seen from the side | 0.1.136 | open, minor | |
+| QA-123 | Everfrost (849, -606): a gnoll pup and a wooly spiderling stand in the very same spot, one inside the other | 0.1.136 | mended in 0.1.148, to be confirmed |  |
+| QA-124 | Tolon Nurbyte (and likely others in the same plate): ragged black holes in the plates of the thighs, seen from the side | 0.1.136 | mended in 0.1.148, to be confirmed |  |
 | QA-125 | Halfling women in long skirts (Hendi Mrubble, Charlotte Diggs): small loose pieces hang in the air beside the waist | 0.1.136 | open, minor | |
-| QA-126 | Elf women in the long skirt (Merchant Issynal): the slit at the front shows a plain black block instead of legs | 0.1.136 | open, minor | |
+| QA-126 | Elf women in the long skirt (Merchant Issynal): the slit at the front shows a plain black block instead of legs | 0.1.136 | mended in 0.1.148, to be confirmed |  |
 | QA-127 | On a phone a visit to Daenor Casthopur (South Qeynos) or Enpero Mesog (North Qeynos) stands so close that the head is outside the picture; on a computer both are seen whole | 0.1.137 | fixed | 0.1.140 |
 | QA-128 | On a phone a visit to Tykar Renlin (East Freeport) shows a wall and only the edge of the head and shoulder | 0.1.137 | fixed | 0.1.140 |
 | QA-129 | On a phone a visit to some people in small rooms shows their back, so no face is seen: Historian Baenek (Crystal Caverns), Fodin Frugrin (Steamfont), a clockwork tanner (Ak'Anon), a dark ass`t librarian (Mistmoore). By the camera angles in the data 24 of the 101 seen from a side are viewed from behind. Where there is no room in front, the figure could perhaps be turned to face the camera | 0.1.146 | mended in 0.1.148, to be confirmed |  |
