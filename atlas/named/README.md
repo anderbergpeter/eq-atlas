@@ -256,7 +256,8 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `sarnak-warrior` | the captains, foremen and masters of Chardok, The Kly; `gear` blade |
 | `sarnak-golem` | Construct of Sathir and The Bridge Keeper |
 | `hand-iksar` | Hangnail of Karnor's Castle: a hand taller than a man, with a ring and a spiked dome over the wrist |
-| `mermaid`, `shark` | the kelpmaidens and the sharks of Kedge Keep |
+| `mermaid`, `shark` | the kelpmaidens and the sharks of Kedge Keep; `gear` hammer: a hammerhead |
+| `dervish`, `dervish-snow` | the whirling blades about a shield; the lump of ice with bones and sticks |
 | `tentacle`, `wisp` | the tentacle terrors of Unrest; will-o'-the-wisps |
 | `barracuda` | the corrupted barracuda of the Lake of Ill Omen |
 | `piranha` | the piranhas and the minnows: in the game they are the same fish, in two sizes |
@@ -297,7 +298,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `fighter` | men of the towns who go armed: `cuirass` and `banded`, or `hauberk` and `mailhose`, or `chain`, `trousers` and `greaves`; `belt`, `bracers`, `shoes`, `boots`; the monks: `gi` and `harness` |
 | `guard` | the town watch: `qeynos`, `highpass` or `freeport`; `boots` (Qeynos and Highpass), `helm`, `sword`, `shield` |
 | `ogress`, `trollwoman` | the women of Oggok and Grobb; `ogress` has `gear` tunic, hide, mesh, none is the dress of the shops; `trollwoman` is built on `troll` (`troll(name, { lady: true })`) and is bald as he is |
-| `othmir` | the otters of Cobalt Scar in their white hooded coats; `hat`: a tall black hat and a chequered waistcoat instead, as Chief Kalan and his kin |
+| `othmir` | the otters of Cobalt Scar in their white hooded coats; `hat`: a tall black hat and a chequered waistcoat instead, as Chief Kalan and his kin; `bare`: an otter without clothes |
 | `bulthar`, `walrus` | the horned beasts of Cobalt Scar, and the walruses of the Eastern Wastes |
 | `manticore`, `geonid` | the red faced lion with a scorpion's tail of the Eastern Wastes, and the people of rock and crystal in the Crystal Caverns and the Wakening Land |
 | `drachnid`, `elephant`, `swordfish` | the drachnid spy of Firiona Vie, a grey green man grown out of a black spider with red bands, `gear` elf for the points of his ears; the elephants of the Karanas; the lancers of Kedge Keep |
