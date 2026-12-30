@@ -1,0 +1,22 @@
+{
+ "id": "skeleton-killing",
+ "name": "Skeleton Killing",
+ "also": ["Lumi Stergnon", "Box For Bones", "Bone Chips Erudin"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Lumi Stergnon", "erudnext"],
+ "rewards": ["Backpack", "Belt Pouch", "Hematite", "Raw-hide Gloves", "Raw-hide Sleeves", "Raw-hide Wristbands", "Rusty Mace", "Rusty Morning Star", "Worn Great Staff", "Spell: Cure Poison", "Spell: Divine Aura", "Spell: Flash of Light", "Spell: Lull", "Spell: Spook the Dead", "Spell: Strike", "Spell: True North", "Spell: Yaulp"],
+ "source": "https://wiki.project1999.com/Skeleton_Killing",
+ "checked": "2026-12-30",
+ "about": "More and more dead walk in the forest outside Erudin. Young priests get a box to fill, and somebody else will have to find out who raises them.",
+ "parts": [
+  { "title": "The bones", "steps": [
+   {"do": "Talk to Lumi Stergnon", "at": [["Lumi Stergnon", "erudnext", [-652, -94]]], "say": ["Hail, Lumi Stergnon", "I am a new acolyte of peace.", "I will battle the undead."], "get": ["Box For Bones"], "note": "In the Temple of Divine Light."},
+   {"do": "Kill decaying skeletons for six bone chips", "at": [["a decaying skeleton", "tox"]], "get": ["Bone Chips"], "note": "Level 1."},
+   {"do": "Put the six bone chips in the box in [the forest]", "at": [["", "tox"]], "give": ["Bone Chips"], "get": ["Box of Bones"], "note": "One in each place, then press Combine."},
+   {"do": "Give the box to Lumi Stergnon", "at": [["Lumi Stergnon", "erudnext", [-652, -94]]], "give": ["Box of Bones"], "get": ["Backpack", "Belt Pouch", "Hematite", "Raw-hide Gloves", "Raw-hide Sleeves", "Raw-hide Wristbands", "Rusty Mace", "Rusty Morning Star", "Worn Great Staff", "Spell: Cure Poison", "Spell: Divine Aura", "Spell: Flash of Light", "Spell: Lull", "Spell: Spook the Dead", "Spell: Strike", "Spell: True North", "Spell: Yaulp"], "note": "Lumi must like you better than indifferent. You get one of them and 3 gold. You also get experience and a better name with the Peace Keepers."}
+  ] }
+ ]
+}

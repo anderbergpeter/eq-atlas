@@ -1,0 +1,25 @@
+{
+ "id": "peacekeeper-staff",
+ "name": "Peacekeeper Staff Quest",
+ "also": ["Lumi Stergnon", "Emil Parsini", "Treant Resin", "Pearl of Odus", "Rodgar the Tall"],
+ "kind": "quest",
+ "classes": ["Cleric", "Paladin"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Lumi Stergnon", "erudnext"],
+ "rewards": ["Peacekeeper Staff"],
+ "source": "https://wiki.project1999.com/Peacekeeper_Staff_Quest",
+ "checked": "2026-12-30",
+ "about": "The staffs of the Peacekeepers are cut by a woodworker in the forest, but a staff is only wood until it has a pearl and the resin of a living tree.",
+ "parts": [
+  { "title": "The staff", "steps": [
+   {"do": "Talk to Lumi Stergnon", "at": [["Lumi Stergnon", "erudnext", [-652, -94]]], "say": ["Hail, Lumi Stergnon", "I am a new acolyte of peace.", "I will retrieve the Peacekeeper staffs."], "get": ["A Sealed Letter"], "note": "In the Temple of Divine Light. Lumi must like you well (high amiable). Skeleton Killing helps with that."},
+   {"do": "Give the letter to Emil Parsini", "at": [["Emil Parsini", "tox", [2119, 423]]], "give": ["A Sealed Letter"], "get": ["Peacekeeper Staff"], "note": "In a hut just outside Erudin. What you get is an unfinished staff that works as a bag with two places."},
+   {"do": "Dive for five pearls in the harbor of [Erudin]", "at": [["Pearl of Odus", "erudnext", [-275, -460]], ["Pearl of Odus", "erudnext", [-215, -475]], ["Pearl of Odus", "erudnext", [5, -485]]], "get": ["Pearl of Odus"], "note": "They lie on the bottom and look like small bags. A sand shark, about level 8, guards each one."},
+   {"do": "Give four pearls to Rodgar the Tall", "at": [["Rodgar the Tall", "qeynos2", [-80, -10]]], "say": ["Hail, Rodgar the Tall", "I need treant wood.", "What favor?"], "give": ["Pearl of Odus"], "get": ["Wooden Shards"], "note": "Upstairs in the Cobbler in North Qeynos. Keep the fifth pearl. Treants in the Karanas can have the shards too."},
+   {"do": "Give the shards to Emil Parsini", "at": [["Emil Parsini", "tox", [2119, 423]]], "give": ["Wooden Shards"], "get": ["Treant Resin"], "note": "One at a time. You also get experience and a better name with the merchants and the guards of Erudin."},
+   {"do": "Put the resin and the fifth pearl in the staff at [the hut]", "at": [["", "tox"]], "give": ["Treant Resin", "Pearl of Odus"], "get": ["Peacekeeper Staff"], "note": "Press Combine. Now it is a weapon."},
+   {"do": "Give the staff to Lumi Stergnon", "at": [["Lumi Stergnon", "erudnext", [-652, -94]]], "give": ["Peacekeeper Staff"], "get": ["A piece of patchwork armor"], "optional": true, "note": "Most people keep it. You get coins, armor and a better name with the Peace Keepers."}
+  ] }
+ ]
+}

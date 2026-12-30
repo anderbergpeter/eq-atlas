@@ -1,0 +1,22 @@
+{
+ "id": "zombie-flesh",
+ "name": "Zombie Flesh Quest",
+ "also": ["Dleria Mausrel", "Zombie Skin"],
+ "kind": "quest",
+ "classes": ["Cleric", "Paladin"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Dleria Mausrel", "erudnext"],
+ "rewards": ["Backpack", "Belt Pouch", "Raw-hide Sleeves", "Spell: Divine Aura", "Spell: Flash of Light", "Spell: Lull", "Spell: Spook the Dead"],
+ "source": "https://wiki.project1999.com/Zombie_Flesh_Quest",
+ "checked": "2026-12-30",
+ "about": "Sailors who drowned at Erud's Crossing have not stayed down. The priests of the Ocean Lord hand out a bag, and hold their noses when it comes back.",
+ "parts": [
+  { "title": "The flesh", "steps": [
+   {"do": "Talk to Dleria Mausrel", "at": [["Dleria Mausrel", "erudnext", [-1070, -415]]], "say": ["Hail, Dleria Mausrel", "I am a new priest.", "I will protect the depths."], "get": ["Empty Bag"], "note": "In the Temple of Deepwater Knights."},
+   {"do": "Kill zombies for four skins", "at": [["a zombie sailor", "erudsxing"], ["a zombie", "commons"]], "get": ["Zombie Skin"], "note": "Level 7 to 10. It is the skin you need, not the flesh. Skins of zombies from other places work too."},
+   {"do": "Put the four skins in the bag at [the crossing]", "at": [["", "erudsxing"]], "give": ["Zombie Skin"], "get": ["Bag of Zombie Flesh"], "note": "Press Combine."},
+   {"do": "Give the full bag to Dleria Mausrel", "at": [["Dleria Mausrel", "erudnext", [-1070, -415]]], "give": ["Bag of Zombie Flesh"], "get": ["Backpack", "Belt Pouch", "Raw-hide Sleeves", "Spell: Divine Aura", "Spell: Flash of Light", "Spell: Lull", "Spell: Spook the Dead"], "note": "You get one of them and some gold. You also get experience and a better name with the Deepwater Knights."}
+  ] }
+ ]
+}

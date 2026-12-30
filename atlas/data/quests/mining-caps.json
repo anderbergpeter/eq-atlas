@@ -1,0 +1,24 @@
+{
+ "id": "mining-caps",
+ "name": "Mining Caps",
+ "also": ["Talrigar Eklorin", "abandoned heretic pet", "Useless Cloth Cap", "skeleton miners"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "2+",
+ "era": "Classic",
+ "start": ["abandoned heretic pet", "tox"],
+ "rewards": ["Bone Shield", "Fractured Femur", "A gem", "Bone Chips", "Zombie Skin"],
+ "source": "https://wiki.project1999.com/Mining_Caps",
+ "checked": "2026-12-30",
+ "about": "At the back door of Paineel a few skeletons dig a tunnel and complain about falling rocks. Someone has stolen their caps, and all of them pay to get one back.",
+ "parts": [
+  { "title": "The caps", "steps": [
+   {"do": "Talk to Talrigar Eklorin", "at": [["Talrigar Eklorin", "tox"]], "say": ["Hail, Talrigar Eklorin", "I am a practitioner of the black arts", "I will seek out two mining caps"], "optional": true, "note": "Walks on the side of the river where Paineel lies. Level 34."},
+   {"do": "Kill kobold scouts for the caps", "at": [["a kobold scout", "tox"]], "get": ["Useless Cloth Cap"], "note": "Level 2. Not every one has a cap."},
+   {"do": "Give a cap to the abandoned heretic pet", "at": [["abandoned heretic pet", "tox"]], "give": ["Useless Cloth Cap"], "get": ["A gem"], "optional": "one", "note": "Walks between the wall and the porch at the way in to Paineel. Works even for good erudites. You get a gem, such as amber, jade or hematite, and experience."},
+   {"do": "Give a cap to [the skeleton miner on the right]", "at": [["a skeleton", "tox"]], "give": ["Useless Cloth Cap"], "get": ["Bone Shield", "Fractured Femur", "Bone Chips", "Zombie Skin"], "optional": "one", "note": "In the tunnel. The one on the left gives gems. They attack if you hail them or come too close and are not liked, so sneak."},
+   {"do": "Give two caps to Talrigar Eklorin", "at": [["Talrigar Eklorin", "tox"]], "give": ["Useless Cloth Cap"], "get": ["A small thing"], "optional": "one", "note": "The heretics will like you better, and all the guilds of Erudin less. That is hard to mend for a good character."}
+  ] }
+ ],
+ "unsure": "The wiki does not say exactly what Talrigar gives."
+}

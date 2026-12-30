@@ -1,0 +1,22 @@
+{
+ "id": "lorekeepers-scrolls",
+ "name": "The Lorekeeper's Scrolls",
+ "also": ["Weltria Ostriss", "Lorekeeper Roggik", "Dusty Kobold Scroll"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "22+",
+ "era": "Velious",
+ "start": ["Weltria Ostriss", "erudnext"],
+ "rewards": ["50 platinum"],
+ "source": "https://wiki.project1999.com/The_Lorekeeper's_Scrolls",
+ "checked": "2026-12-30",
+ "about": "The kobolds have written down their whole history. The library in Erudin would like to have it, and pays better than for any other book.",
+ "parts": [
+  { "title": "Seven scrolls", "steps": [
+   {"do": "Talk to Weltria Ostriss", "at": [["Weltria Ostriss", "erudnext", [-1111, -242]]], "say": ["Hail, Weltria Ostriss", "I am capable of obtaining the scrolls"], "get": ["Large Scroll Case"], "note": "On the top floor of the library."},
+   {"do": "Kill Lorekeeper Roggik until you have seven scrolls", "at": [["Lorekeeper Roggik", "warrens", [327, 163]]], "get": ["Dusty Kobold Scroll"], "note": "Level 18. Not often there, and comes back after 48 minutes. There are seven different scrolls, and they look the same. Identify shows which is which."},
+   {"do": "Put the seven scrolls in the case in [the Warrens]", "at": [["", "warrens"]], "give": ["Dusty Kobold Scroll"], "get": ["Kobold History Collection"], "note": "Press Combine. You keep the case."},
+   {"do": "Give the collection to Weltria Ostriss", "at": [["Weltria Ostriss", "erudnext", [-1111, -242]]], "give": ["Kobold History Collection"], "get": ["50 platinum"], "note": "You also get experience and a better name with the merchants and the guards of Erudin."}
+  ] }
+ ]
+}

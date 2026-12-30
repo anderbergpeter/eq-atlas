@@ -1,0 +1,20 @@
+{
+ "id": "shondo-and-the-tonic",
+ "name": "Shondo and the Tonic",
+ "also": ["Shondo Billin", "Vasty Deep Ale"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Shondo Billin", "erudnint"],
+ "rewards": ["Experience and faction"],
+ "source": "https://wiki.project1999.com/Shondo_and_the_Tonic",
+ "checked": "2026-12-30",
+ "about": "A gnome sits in the cell under the palace for carrying a bottle out of the city. A drink helps the memory.",
+ "parts": [
+  { "title": "The gnome in the cell", "steps": [
+   {"do": "Buy a Vasty Deep Ale from [Geoard Bluehawk]", "at": [["Geoard Bluehawk", "erudnext", [-1175, -331]], ["Cleonae Kalen", "oot", [503, -9253]]], "get": ["Vasty Deep Ale"]},
+   {"do": "Give the ale to Shondo Billin", "at": [["Shondo Billin", "erudnint", [603, 814]]], "say": ["Hail, Shondo Billin", "What tonic?"], "give": ["Vasty Deep Ale"], "get": ["Experience and faction"], "note": "Under the city office in the palace. Tells you about the heretic who escaped. The gnomes of Ak'Anon will like you better, and it can be done again."}
+  ] }
+ ]
+}

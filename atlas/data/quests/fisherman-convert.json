@@ -1,0 +1,23 @@
+{
+ "id": "fisherman-convert",
+ "name": "Fisherman Convert",
+ "also": ["Dleria Mausrel", "Bait Masterson", "Snapped Pole"],
+ "kind": "quest",
+ "classes": ["Cleric", "Paladin"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Dleria Mausrel", "erudnext"],
+ "rewards": ["A small thing", "5 gold"],
+ "source": "https://wiki.project1999.com/Fisherman_Convert",
+ "checked": "2026-12-30",
+ "about": "The followers of the Ocean Lord think that no one should pull fish out of the sea. In Qeynos there are many who do, and one of them can be talked out of it.",
+ "parts": [
+  { "title": "The fishermen", "steps": [
+   {"do": "Talk to Dleria Mausrel", "at": [["Dleria Mausrel", "erudnext", [-1070, -415]]], "say": ["Hail, Dleria Mausrel", "I am a new priest.", "I will convert fishermen in Qeynos."], "note": "In the Temple of Deepwater Knights."},
+   {"do": "Talk to Marlin Bizmite", "at": [["Marlin Bizmite", "qeynos", [0, 55]]], "say": ["Hail, Marlin Bizmite", "Do you wish the Blessing of Prexus?"], "optional": true, "note": "Says no, but tells you about the pond in the north."},
+   {"do": "Give your guild tunic to Bait Masterson", "at": [["Bait Masterson", "qcat", [865, 90]]], "say": ["Hail, Bait Masterson", "Do you wish the Blessing of Prexus?"], "give": ["Old Blue Tunic*"], "get": ["Snapped Pole"], "note": "Under Qeynos. Dive into the north pond to get there. The tunic is the one you get for your first note in the Deepwater temple."},
+   {"do": "Give the pole to Dleria Mausrel", "at": [["Dleria Mausrel", "erudnext", [-1070, -415]]], "give": ["Snapped Pole"], "get": ["A small thing", "5 gold"], "note": "You also get experience and a better name with the Deepwater Knights."}
+  ] }
+ ],
+ "unsure": "The wiki does not list what you can get, nor if there are more fishermen who say yes."
+}

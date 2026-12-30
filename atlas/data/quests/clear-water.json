@@ -1,0 +1,22 @@
+{
+ "id": "clear-water",
+ "name": "Clear Water Quest",
+ "also": ["Agryn Moonfield", "Peacekeeper Token", "Vasty Deep water"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Agryn Moonfield", "erudnint"],
+ "rewards": ["Clear Water"],
+ "source": "https://wiki.project1999.com/Clear_Water_Quest",
+ "checked": "2026-12-30",
+ "about": "The bank of Erudin keeps the holy water of the Vasty Deep behind the counter. It is not for sale, but a coin from the right guild opens the cupboard.",
+ "parts": [
+  { "title": "The coin", "steps": [
+   {"do": "Talk to Agryn Moonfield", "at": [["Agryn Moonfield", "erudnint", [735, 835]]], "say": ["Hail, Agryn Moonfield", "Do you have Vasty Deep water?", "What guild coin?"], "optional": true, "note": "In the bank in the palace."},
+   {"do": "Talk to Leraena Shelyrak", "at": [["Leraena Shelyrak", "erudnext", [-640, -94]]], "say": ["Hail, Leraena Shelyrak", "I need a guild coin."], "get": ["Peacekeeper Token"], "note": "In the Temple of Divine Light."},
+   {"do": "Give the token to Agryn Moonfield", "at": [["Agryn Moonfield", "erudnint", [735, 835]]], "give": ["Peacekeeper Token"], "get": ["Clear Water"]}
+  ] }
+ ],
+ "unsure": "The wiki does not say how well Leraena must like you."
+}

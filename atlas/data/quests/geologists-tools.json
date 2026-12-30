@@ -1,0 +1,28 @@
+{
+ "id": "geologists-tools",
+ "name": "The Geologist's Purloined Tools",
+ "also": ["Gans Paust", "Yelesom Paust", "Midnight Sea Mail Sleeves", "frantic kerran"],
+ "kind": "quest",
+ "classes": ["Cleric", "Paladin"],
+ "level": "18+",
+ "era": "Velious",
+ "start": ["Gans Paust", "erudnext"],
+ "rewards": ["Midnight Sea Mail Sleeves"],
+ "source": "https://wiki.project1999.com/The_Geologist's_Purloined_Tools",
+ "checked": "2026-12-30",
+ "about": "A scholar measures stones on an island in the middle of the sea, and has stopped writing home. A cat has taken the tools and lost them one by one on the way.",
+ "parts": [
+  { "title": "The brother", "steps": [
+   {"do": "Talk to Gans Paust", "at": [["Gans Paust", "erudnext", [-1045, -384]]], "say": ["Hail, Gans Paust", "What of your brother?", "I will check on him for you."], "get": ["Gans's note to Yelesom"], "note": "In the Temple of Deepwater Knights. Comes after Kobold Shaman Artifacts."},
+   {"do": "Give the note to Yelesom Paust", "at": [["Yelesom Paust", "erudsxing", [-1175, 1239]]], "say": ["I will help you.", "Where is your camp?"], "give": ["Gans's note to Yelesom"], "note": "On the wall of the crater in the middle of the island in Erud's Crossing. Give the note first, then say the lines."}
+  ] },
+  { "title": "The tools", "steps": [
+   {"do": "Pick up [the magnifying glass]", "at": [["Magnifying Glass", "erudsxing", [-600, 2000]]], "get": ["Magnifying Glass"], "note": "Looks like a bag on the ground, not far from the shore."},
+   {"do": "Pick up [the hammer]", "at": [["Geologist's Hammer", "erudsxing", [-526, 2287]]], "get": ["Geologist's Hammer"], "note": "On the bottom of the sea, down the steep drop. You need to breathe under water."},
+   {"do": "Kill the frantic kerran", "at": [["a frantic kerran", "erudsxing", [33, 3165]]], "get": ["Incomplete Tool Kit"], "note": "Level 19, on the bottom far from the shore, with sharks around. Has the kit about every other time. The kit weighs 25."},
+   {"do": "Put the glass and the hammer in the kit on [the island]", "at": [["", "erudsxing"]], "give": ["Magnifying Glass", "Geologist's Hammer"], "get": ["Yelesom's Tools"], "note": "Press Combine."},
+   {"do": "Give the tools to Yelesom Paust", "at": [["Yelesom Paust", "erudsxing", [-1175, 1239]]], "give": ["Yelesom's Tools"], "get": ["Yelesom's Reports"]},
+   {"do": "Give the reports to Gans Paust", "at": [["Gans Paust", "erudnext", [-1045, -384]]], "give": ["Yelesom's Reports"], "get": ["Midnight Sea Mail Sleeves"], "note": "Only erudites can wear them. You also get a better name with the Deepwater Knights."}
+  ] }
+ ]
+}

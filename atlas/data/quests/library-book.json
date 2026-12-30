@@ -1,0 +1,31 @@
+{
+ "id": "library-book",
+ "name": "Library Book",
+ "also": ["Rarnan Lapice", "Testament of Vanear", "Moodoro Finharn", "Ran Flamespinner", "Dyllin Starsine", "Jester card"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "16+",
+ "era": "Classic",
+ "start": ["Rarnan Lapice", "erudnext"],
+ "rewards": ["Testament of Vanear", "Spell: Languid Pace"],
+ "source": "https://wiki.project1999.com/Library_Book",
+ "checked": "2026-12-30",
+ "about": "A priest wants to borrow a book, but the book was stolen by a man who was executed for it. The man is alive, the book is torn, and two of its pages are at the other end of the world.",
+ "parts": [
+  { "title": "The stolen book", "steps": [
+   {"do": "Talk to Rarnan Lapice", "at": [["Rarnan Lapice", "erudnext", [-725, -85]]], "say": ["Hail, Rarnan Lapice", "I am a cleric of Quellious."], "note": "Outside the Temple of Divine Light."},
+   {"do": "Talk to Illithi Nollith", "at": [["Illithi Nollith", "erudnext", [-1075, -220]]], "say": ["Hail, Illithi Nollith", "I need the Testament of Vanear."], "optional": true, "note": "In the library."},
+   {"do": "Talk to Tol Nicelot", "at": [["Tol Nicelot", "erudnext", [-1096, -232]]], "say": ["Hail, Tol Nicelot", "Did you know Moodoro?"], "optional": true, "note": "Walks around in the library."},
+   {"do": "Give 2 gold to Moodoro Finharn", "at": [["Moodoro Finharn", "qeynos2", [165, 325]]], "say": ["Hail, Moodoro Finharn", "What Testament of Vanear?"], "give": ["2 gold"], "get": ["Testament of Vanear"], "note": "Outside Crow's in North Qeynos. The book is a bag with two pages missing."},
+   {"do": "Talk to Ran Flamespinner", "at": [["Ran Flamespinner", "highkeep", [-45, -345]]], "say": ["Hail, Ran Flamespinner", "What Testament of Vanear?"], "optional": true, "note": "In the library of High Keep."}
+  ] },
+  { "title": "The two pages", "steps": [
+   {"do": "Kill Dyllin Starsine for page 30", "at": [["Dyllin Starsine", "highpass", [39, 126]]], "get": ["Page 30 of a Book"], "note": "Level 16, among the smugglers. Swim through the tunnel near the Tiger's Roar. Comes back after seven hours, and many wait for it. Has the page about every other time."},
+   {"do": "Give 4 gold to Moodoro Finharn for a card", "at": [["Moodoro Finharn", "qeynos2", [165, 325]]], "say": ["I want page 34."], "give": ["4 gold"], "get": ["Jester"], "note": "Each time you get one of several cards. Go on until it is the jester."},
+   {"do": "Give the jester to Moodoro Finharn", "at": [["Moodoro Finharn", "qeynos2", [165, 325]]], "give": ["Jester"], "get": ["Page 34 of a Book"]},
+   {"do": "Put both pages in the book in [North Qeynos]", "at": [["", "qeynos2"]], "give": ["Page 30 of a Book", "Page 34 of a Book"], "get": ["Testament of Vanear"], "note": "Press Combine. The whole book can be held in the off hand and is worth more than the scroll to most, so think before you give it away."},
+   {"do": "Give the whole book to Rarnan Lapice", "at": [["Rarnan Lapice", "erudnext", [-725, -85]]], "give": ["Testament of Vanear"], "get": ["Spell: Languid Pace"], "optional": true, "note": "Rarnan must like you better than indifferent. You get a scroll. You also get experience and a better name with the Peace Keepers."}
+  ] }
+ ],
+ "unsure": "The wiki gives two places for Dyllin, close to each other."
+}
