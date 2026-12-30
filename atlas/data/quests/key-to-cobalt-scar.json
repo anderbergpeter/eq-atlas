@@ -1,0 +1,21 @@
+{
+ "id": "key-to-cobalt-scar",
+ "name": "Key to Cobalt Scar",
+ "also": ["Ziglark Whisperwing", "Wenglawks", "Shrine Key"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "45+",
+ "era": "Velious",
+ "start": ["Ziglark Whisperwing", "skyshrine"],
+ "rewards": ["Shrine Key"],
+ "source": "https://wiki.project1999.com/Key_to_Cobalt_Scar",
+ "checked": "2026-12-30",
+ "about": "A door in Skyshrine leads down to the bay of Cobalt Scar. The one with the key wants a secret letter carried first.",
+ "parts": [
+  { "title": "Two letters", "steps": [
+   {"do": "Talk to Ziglark Whisperwing", "at": [["Ziglark Whisperwing", "skyshrine", [175, -680]]], "say": ["Hail, Ziglark Whisperwing", "What mundane trivial tasks?", "I am worthy"], "get": ["Message to Wenglawks"], "note": "You must be amiable with the dragons of Skyshrine."},
+   {"do": "Give the message and 200 platinum to Wenglawks", "at": [["Wenglawks", "kael", [328, 1887]]], "give": ["Message to Wenglawks"], "get": ["Message to Herald"], "note": "In Kael Drakkel."},
+   {"do": "Give the Message to Herald to Ziglark Whisperwing", "at": [["Ziglark Whisperwing", "skyshrine", [175, -680]]], "give": ["Message to Herald"], "get": ["Shrine Key"], "note": "The key also drops from Ziglark when killed."}
+  ] }
+ ]
+}

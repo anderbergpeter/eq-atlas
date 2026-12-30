@@ -1,0 +1,20 @@
+{
+ "id": "storm-giant-toes",
+ "name": "Storm Giant Toes",
+ "also": ["Sentry Kcor"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Sentry Kcor", "skyshrine"],
+ "rewards": ["Standing with the dragons"],
+ "source": "https://wiki.project1999.com/Storm_Giant_Toes_to_Sentry_Kcor",
+ "checked": "2026-12-30",
+ "about": "The same guard also counts toes.",
+ "parts": [
+  { "title": "Toes", "steps": [
+   {"do": "Kill the storm giants of [Kael Drakkel] for Storm Giant Toes", "at": [["", "kael"]], "get": ["Storm Giant Toes"]},
+   {"do": "Give the Storm Giant Toes to Sentry Kcor", "at": [["Sentry Kcor", "skyshrine", [49, -637]]], "give": ["Storm Giant Toes"], "get": ["Standing with the dragons"], "note": "One at a time."}
+  ] }
+ ]
+}

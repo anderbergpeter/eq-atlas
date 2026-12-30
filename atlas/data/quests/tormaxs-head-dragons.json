@@ -1,0 +1,26 @@
+{
+ "id": "tormaxs-head-dragons",
+ "name": "Tormax's Head for the Dragons",
+ "also": ["Lord Yelinak", "King Tormax", "Clawed Griffin Sword"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "60",
+ "era": "Velious",
+ "start": ["Lord Yelinak", "skyshrine"],
+ "rewards": ["Clawed Griffin Sword", "White Dragonscale Boots", "White Dragon Helm"],
+ "source": "https://wiki.project1999.com/Tormax's_Head_-_Dragons",
+ "checked": "2026-12-30",
+ "about": "The lord of Skyshrine wants the head of the king who sits on the skull of his mate.",
+ "parts": [
+  { "title": "The king", "steps": [
+   {"do": "Talk to Lord Yelinak", "at": [["Lord Yelinak", "skyshrine", [2645, 1977]]], "say": ["Hail, Lord Yelinak", "I wish to prove my worth", "What treasure?"], "note": "At the top of Skyshrine. You must be amiable with the dragons of Skyshrine."},
+   {"do": "Kill King Tormax for his head", "at": [["King Tormax", "kael", [-1521, 1700]]], "get": ["King Tormax's Head"], "note": "In Kael Drakkel, a fight for a big raid."},
+   {"do": "Give King Tormax's Head to Lord Yelinak", "at": [["Lord Yelinak", "skyshrine", [2645, 1977]]], "give": ["King Tormax's Head"], "get": ["Clawed Griffin Sword"]}
+  ] },
+  { "title": "Trade it for another", "steps": [
+   {"do": "Give the Clawed Griffin Sword to Lord Yelinak for the boots", "at": [["Lord Yelinak", "skyshrine", [2645, 1977]]], "give": ["Clawed Griffin Sword"], "get": ["White Dragonscale Boots"], "optional": true},
+   {"do": "Give the White Dragonscale Boots to Lord Yelinak for the helm", "at": [["Lord Yelinak", "skyshrine", [2645, 1977]]], "give": ["White Dragonscale Boots"], "get": ["White Dragon Helm"], "optional": true},
+   {"do": "Give the White Dragon Helm to Lord Yelinak for the sword", "at": [["Lord Yelinak", "skyshrine", [2645, 1977]]], "give": ["White Dragon Helm"], "get": ["Clawed Griffin Sword"], "optional": true}
+  ] }
+ ]
+}

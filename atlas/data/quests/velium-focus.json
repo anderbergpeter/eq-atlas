@@ -1,0 +1,37 @@
+{
+ "id": "velium-focus",
+ "name": "The Velium Focus",
+ "also": ["Normon Stonetooth", "Hakon Brightsteel", "Phenocryst", "Bloodpriest Ioukond", "accolyte of Zek", "Phenocryst's Focus", "Elbaite Focus", "Azurite Focus"],
+ "kind": "quest",
+ "classes": ["Necromancer", "Wizard", "Enchanter", "Magician"],
+ "level": "45+",
+ "era": "Velious",
+ "start": ["Normon Stonetooth", "thurgadina"],
+ "rewards": ["Phenocryst's Focus"],
+ "source": "https://wiki.project1999.com/The_Velium_Focus",
+ "checked": "2026-12-30",
+ "about": "An old miner talks to stones, and the stones have begun to answer. They want to find out who made them.",
+ "parts": [
+  { "title": "The old miner", "steps": [
+   {"do": "Talk to Normon Stonetooth", "at": [["Normon Stonetooth", "thurgadina", [-116, -310]]], "say": ["Hail, Normon Stonetooth", "I will do a favor"], "get": ["Normon's axe"], "note": "At the bottom of the mines of Thurgadin."},
+   {"do": "Give the axe and a Small Piece of Velium to Hakon Brightsteel", "at": [["Hakon Brightsteel", "thurgadina", [-440, 78]]], "say": ["Stonetooth sent me"], "give": ["Normon's axe", "Small Piece of Velium"], "get": ["Pick Axe"], "note": "In the weapon shop. The velium comes from the orcs of the Crystal Caverns."},
+   {"do": "Give the Pick Axe to Normon Stonetooth", "at": [["Normon Stonetooth", "thurgadina", [-116, -310]]], "give": ["Pick Axe"], "get": ["Velium Focus"]}
+  ] },
+  { "title": "The stones", "steps": [
+   {"do": "Give the Velium Focus to Phenocryst", "at": [["Phenocryst", "wakening", [-3218, -407]]], "give": ["Velium Focus"], "get": ["Velium Focus"], "say": ["How can I help you?"], "note": "In the caves of the geonids in the Wakening Land. You get it back a little changed."},
+   {"do": "Give the Velium Focus to a geonid", "at": [["a geonid", "crystal"]], "give": ["Velium Focus"], "get": ["Velium Focus"], "note": "Any of them at the back of the Crystal Caverns, past the dwarves and the spiders."},
+   {"do": "Give the Velium Focus to Phenocryst again", "at": [["Phenocryst", "wakening", [-3218, -407]]], "say": ["Find what?", "I will gather these stones for you"], "give": ["Velium Focus"], "get": ["Elbaite Focus"], "note": "You should be amiable with the geonids now. If someone makes Phenocryst amiable with a spell, you can begin here."}
+  ] },
+  { "title": "Three crystals", "steps": [
+   {"do": "Pick up the Bent Metallic Crystal in the [caves of the wurms]", "at": [["", "greatdivide", [-4948, -699]]], "get": ["Bent Metallic Crystal"], "note": "Behind glowing crystals in the Great Divide."},
+   {"do": "Pick up the Heavy Metallic Crystal by the [meteor of the Burning Woods]", "at": [["", "burningwood", [-842, -1179]]], "get": ["Heavy Metallic Crystal"]},
+   {"do": "Pick up the Reddish Crystal in [Splitpaw]", "at": [["", "paw", [690, -17]]], "get": ["Reddish Crystal"], "note": "Near the way into the tunnel under water."},
+   {"do": "Give the crystals and the Elbaite Focus to Phenocryst", "at": [["Phenocryst", "wakening", [-3218, -407]]], "give": ["Bent Metallic Crystal", "Heavy Metallic Crystal", "Reddish Crystal", "Elbaite Focus"], "get": ["Azurite Focus"], "note": "Only when amiable or better. Three giants come a few minutes later, so bring a group."}
+  ] },
+  { "title": "The giants", "steps": [
+   {"do": "Kill both of the [accolytes of Zek] for their holy symbols", "at": [["accolyte of Zek", "wakening", [408, -690]], ["accolyte of Zek", "wakening", [-564, -985]]], "get": ["Holy Symbol of Zek"], "note": "They walk toward the north way into the caves. Take these two first."},
+   {"do": "Kill Bloodpriest Ioukond for the third symbol", "at": [["Bloodpriest Ioukond", "wakening", [303, 254]]], "get": ["Holy Symbol of Zek"], "note": "A cleric who heals. He leaves after a while outside the cave."},
+   {"do": "Give the three symbols and the Azurite Focus to Phenocryst", "at": [["Phenocryst", "wakening", [-3218, -407]]], "give": ["Holy Symbol of Zek", "Azurite Focus"], "get": ["Phenocryst's Focus"], "note": "Warn the zone first: all geonids walk out together."}
+  ] }
+ ]
+}

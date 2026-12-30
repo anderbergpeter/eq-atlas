@@ -1,0 +1,23 @@
+{
+ "id": "souvenir-mugs",
+ "name": "Souvenir Mugs",
+ "also": ["Tobart Dirkins", "Doogle McBanick", "Adia Coldbeard", "Loremaster Fronden"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Tobart Dirkins", "thurgadina"],
+ "rewards": ["The Broken Glacier Souvenir Mug", "Doogle's Signature Souvenir Mug", "The Icy Mug Souvenir"],
+ "source": "https://wiki.project1999.com/Souvenir_Mugs",
+ "checked": "2026-12-30",
+ "about": "The three taverns of Thurgadin sell a mug to those who ask for nothing and just pay.",
+ "parts": [
+  { "title": "Three mugs", "steps": [
+   {"do": "Give 1 platinum to Tobart Dirkins", "at": [["Tobart Dirkins", "thurgadina", [-332, -9]]], "get": ["The Broken Glacier Souvenir Mug"], "optional": true, "note": "In The Broken Glacier, the first shop of the city."},
+   {"do": "Give 3 gold to Doogle McBanick", "at": [["Doogle McBanick", "thurgadina", [-56, -311]]], "get": ["Doogle's Signature Souvenir Mug"], "optional": true},
+   {"do": "Give 5 gold to Adia Coldbeard", "at": [["Adia Coldbeard", "thurgadina", [-57, 107]]], "get": ["The Icy Mug Souvenir"], "optional": true},
+   {"do": "Give 1 platinum to Loremaster Fronden", "at": [["Loremaster Fronden", "thurgadina", [-394, 452]]], "note": "The wiki lists this too, but no use is known.", "optional": true}
+  ] }
+ ],
+ "unsure": "No one knows if the mugs can be used for anything."
+}

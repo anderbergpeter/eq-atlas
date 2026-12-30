@@ -1,0 +1,28 @@
+{
+ "id": "leuzs-task",
+ "name": "Leuz's Task",
+ "also": ["Commander Leuz", "Scout Charisa", "Robe of Benevolence", "Talisman of Benevolence", "Bracer of Benevolence"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "46+",
+ "era": "Velious",
+ "start": ["Commander Leuz", "skyshrine"],
+ "rewards": ["Robe of Benevolence", "Bracer of Benevolence", "Talisman of Benevolence"],
+ "source": "https://wiki.project1999.com/Leuz's_Task",
+ "checked": "2026-12-30",
+ "about": "A scout of the dragons is watching the giants in the far west and waits for her tools.",
+ "parts": [
+  { "title": "The scout", "steps": [
+   {"do": "Talk to Commander Leuz", "at": [["Commander Leuz", "skyshrine", [301, -279]]], "say": ["Hail, Commander Leuz", "What task?", "I will accept this task"], "get": ["Scout Tools"], "note": "You must be amiable with the dragons of Skyshrine."},
+   {"do": "Give the Scout Tools to Scout Charisa", "at": [["Scout Charisa", "westwastes", [-4705, -3900]]], "give": ["Scout Tools"], "note": "In the southwest of the Western Wastes. Eight giants come when she has them, so bring a group."},
+   {"do": "Kill a Kromzek Captain for the Broken Disk", "at": [["a Kromzek Captain", "westwastes", [-4705, -3900]]], "get": ["Broken Disk"], "note": "He comes by the shore with seven warriors. They and the scout are gone after about fifteen minutes."},
+   {"do": "Give the Broken Disk to Scout Charisa", "at": [["Scout Charisa", "westwastes", [-4705, -3900]]], "give": ["Broken Disk"], "get": ["Scout Report", "Robe of Benevolence"], "note": "Take off any illusion first, such as the shape of a wolf."},
+   {"do": "Give the Scout Report to Commander Leuz", "at": [["Commander Leuz", "skyshrine", [301, -279]]], "give": ["Scout Report"], "note": "For standing with the dragons.", "optional": true}
+  ] },
+  { "title": "Trade the robe", "steps": [
+   {"do": "Give the Robe of Benevolence to Scout Charisa for the bracer", "at": [["Scout Charisa", "westwastes", [-4705, -3900]]], "give": ["Robe of Benevolence"], "get": ["Bracer of Benevolence"], "optional": true},
+   {"do": "Give the Bracer of Benevolence to Scout Charisa for the talisman", "at": [["Scout Charisa", "westwastes", [-4705, -3900]]], "give": ["Bracer of Benevolence"], "get": ["Talisman of Benevolence"], "optional": true}
+  ] }
+ ],
+ "unsure": "The players of the server have an agreement on who may do it when. Read it on the wiki before you begin."
+}

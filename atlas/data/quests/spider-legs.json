@@ -1,0 +1,21 @@
+{
+ "id": "spider-legs",
+ "name": "Spider Legs",
+ "also": ["Sentry Kale", "Velium Spider Leg", "Ring of the Chameleon"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "45+",
+ "era": "Velious",
+ "start": ["Sentry Kale", "skyshrine"],
+ "rewards": ["Ring of the Chameleon"],
+ "source": "https://wiki.project1999.com/Spider_Legs",
+ "checked": "2026-12-30",
+ "about": "Something that no one can see has moved into the halls of Skyshrine.",
+ "parts": [
+  { "title": "Unseen spiders", "steps": [
+   {"do": "Talk to Sentry Kale", "at": [["Sentry Kale", "skyshrine", [190, -459]]], "say": ["Hail, Sentry Kale", "I wish to prove myself"]},
+   {"do": "Kill a crystal spider for four Velium Spider Legs", "at": [["a crystal spider", "skyshrine", [563, -597]], ["a crystal spider", "skyshrine", [336, -231]], ["a crystal spider", "skyshrine", [624, -328]], ["a crystal spider", "skyshrine", [303, -636]]], "get": ["Velium Spider Leg"], "note": "In Skyshrine. They are invisible, so you must be able to see such things."},
+   {"do": "Give the four legs to Sentry Kale", "at": [["Sentry Kale", "skyshrine", [190, -459]]], "give": ["Velium Spider Leg"], "get": ["Ring of the Chameleon"], "note": "You do not get the ring every time."}
+  ] }
+ ]
+}
