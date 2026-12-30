@@ -1,0 +1,20 @@
+{
+ "id": "bandages-for-honeybugger",
+ "name": "Bandages for Honeybugger",
+ "also": ["Joogl Honeybugger", "Bandages"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Joogl Honeybugger", "misty"],
+ "rewards": ["A better name in Rivervale"],
+ "source": "https://wiki.project1999.com/Bandages_for_Honeybugger",
+ "checked": "2026-12-30",
+ "about": "Joogl Honeybugger gathers honey for a living, and has come too close to a queen. A bandage is all it takes, and many strangers win the trust of Rivervale this way.",
+ "parts": [
+  { "title": "The bandage", "steps": [
+   {"do": "Give Bandages to Joogl Honeybugger", "at": [["Joogl Honeybugger", "misty", [-852, -2264]]], "say": ["Hail, Joogl Honeybugger", "What hurts?"], "give": ["Bandages"], "get": ["A better name in Rivervale"], "note": "In a hut close to Rivervale. Merchants in most cities sell bandages. Up to four at a time, unstacked, count as four. There is no experience in it."}
+  ] }
+ ],
+ "unsure": "Players have handed them in with a standing as low as dubious."
+}

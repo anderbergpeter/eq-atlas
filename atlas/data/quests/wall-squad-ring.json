@@ -1,0 +1,20 @@
+{
+ "id": "wall-squad-ring",
+ "name": "Wall Squad Ring",
+ "also": ["Marshal Ghobber", "Hendi Mrubble", "Squad Ring"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "8+",
+ "era": "Classic",
+ "start": ["Marshal Ghobber", "rivervale"],
+ "rewards": ["Squad Ring"],
+ "source": "https://wiki.project1999.com/Wall_Squad_Ring",
+ "checked": "2026-12-30",
+ "about": "Those who have fought long for the great wall may wear the ring of the squad. It holds one healing, and the healer of the church can fill it again.",
+ "parts": [
+  { "title": "The ring", "steps": [
+   {"do": "Talk to Marshal Ghobber", "at": [["Marshal Ghobber", "rivervale", [126, -205]]], "say": ["Hail, Marshal Ghobber", "Am I one with the Wall?"], "get": ["Squad Ring"], "note": "On the ground floor of the bank building. The guards of Rivervale must like you a lot (warmly or better). The belts for Deputy Budo in Misty Thicket help. When you get the ring, your name with the guards falls by 500, which looks like a fault in the game."},
+   {"do": "Give the used ring to Hendi Mrubble", "at": [["Hendi Mrubble", "rivervale", [-231, -380]]], "give": ["Squad Ring"], "optional": true, "note": "Hendi fills the ring and gives it back.", "unsure": "If Hendi only is indifferent to you, you lose the ring. Amiable is said to be enough, but nobody has made sure of it on this server."}
+  ] }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "bug-collection",
+ "name": "Bug Collection",
+ "also": ["Blixkin Entopop", "Ember", "Bug Collection Box"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "14+",
+ "era": "Classic",
+ "start": ["Blixkin Entopop", "misty"],
+ "rewards": ["Bracelet of Beetlekind", "Potion of Poison Warding", "Silver Bracelet", "Spider Venom", "Stalking Probe"],
+ "source": "https://wiki.project1999.com/Bug_Collection",
+ "checked": "2026-12-30",
+ "about": "Blixkin walks round the thicket with a tame beetle and dreams of the finest collection of insects in the land. Six parts from six kinds of crawlers fill a box.",
+ "parts": [
+  { "title": "The box", "steps": [
+   {"do": "Talk to Blixkin Entopop", "at": [["Blixkin Entopop", "misty", [100, -2300]]], "say": ["Hail, Blixkin Entopop", "What bug collection?", "I don't have a bug collection box", "What list?"], "get": ["Bug Collection Box", "Want List"], "note": "Walks in the southeast of the thicket with the beetle Ember, and stops when you hail. Ask for both the box and the list."}
+  ] },
+  { "title": "The bugs", "steps": [
+   {"do": "Kill spiderlings for an eye and some silk", "at": [["a spiderling", "commons"], ["a spiderling", "ecommons"], ["a spiderling", "nektulos"]], "get": ["Spiderling Eye", "Spiderling Silk"], "note": "Level 1 to 4. You need one of each."},
+   {"do": "Kill fire beetles for an eye", "at": [["a fire beetle", "misty"]], "get": ["Fire Beetle Eye"], "note": "Level 2. About one in four has it."},
+   {"do": "Kill giant scarabs for an egg sack", "at": [["a giant scarab", "misty"]], "get": ["Giant Scarab Egg Sack"], "note": "Level 7 to 11, beyond the wall near Runnyeye. About one in ten has it."},
+   {"do": "Kill Queen Klaknak for a beetle leg", "at": [["Queen Klaknak", "misty", [884, -2148]], ["Queen Klaknak", "kithicor", [1404, 3092]]], "get": ["Giant Fire Beetle Leg"], "note": "Level 9. Does not always have it. Queen Klicnik in North Qeynos can have one too."},
+   {"do": "Kill giant wasps for a wing", "at": [["a giant wasp", "misty"]], "get": ["Giant Wasp Wing"], "note": "Level 8 to 10. They are gone at night."}
+  ] },
+  { "title": "The collection", "steps": [
+   {"do": "Combine the six parts in the box in [Misty Thicket]", "at": [["", "misty"]], "give": ["Spiderling Eye", "Spiderling Silk", "Fire Beetle Eye", "Giant Scarab Egg Sack", "Giant Fire Beetle Leg", "Giant Wasp Wing"], "get": ["Bug Collection Box"], "note": "Wherever you are."},
+   {"do": "Give the full box and the list to Blixkin Entopop", "at": [["Blixkin Entopop", "misty", [100, -2300]]], "give": ["Bug Collection Box", "Want List"], "get": ["Bracelet of Beetlekind", "Potion of Poison Warding", "Silver Bracelet", "Spider Venom", "Stalking Probe"], "note": "Both in the same trade, or you lose them. You get one of these at random."}
+  ] }
+ ]
+}

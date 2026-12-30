@@ -1,0 +1,25 @@
+{
+ "id": "cure-for-lempeck",
+ "name": "Cure for Lempeck Hargrin",
+ "also": ["Astaed Wemor", "Lempeck Hargrin", "Honey Jum", "Shining Star of Light"],
+ "kind": "quest",
+ "classes": ["Cleric", "Paladin"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Astaed Wemor", "qeynos2"],
+ "rewards": ["Shining Star of Light"],
+ "source": "https://wiki.project1999.com/Cure_for_Lempeck_Hargrin",
+ "checked": "2026-12-30",
+ "about": "A farmer in the plains is losing all sense to a strange disease. The healers in Qeynos can help, but one thing in the potion is only made in Rivervale.",
+ "parts": [
+  { "title": "The potion", "steps": [
+   {"do": "Talk to Astaed Wemor", "at": [["Astaed Wemor", "qeynos2", [-175, -471]]], "say": ["Hail, Astaed Wemor", "I am here to assist the temple", "I will be traveling afar"], "optional": true, "note": "In the Temple of Life."},
+   {"do": "Get Honey Jum from Kizzie Mintopp", "at": [["Kizzie Mintopp", "rivervale", [-229, -217]]], "get": ["Honey Jum"], "note": "This is the quest Honey Jum: three honeycombs and 30 gold."},
+   {"do": "Give the honey jum to Astaed Wemor", "at": [["Astaed Wemor", "qeynos2", [-175, -471]]], "give": ["Honey Jum"], "get": ["Prime Healer Potion"], "note": "Astaed must like you at least a little (amiable), or keeps the jar and gives you nothing."}
+  ] },
+  { "title": "The cure", "steps": [
+   {"do": "Give the potion to Lempeck Hargrin", "at": [["Lempeck Hargrin", "qey2hh1", [-3898, -5576]]], "say": ["Hail, Lempeck Hargrin"], "give": ["Prime Healer Potion"], "get": ["Lempeck's Rusty Scythe"], "note": "In a house between the river and the fields. Identify the potion first: it should say Potion of Disease Warding. If it says Ochre Potion Disease Ward, Lempeck attacks you."},
+   {"do": "Give the scythe to Astaed Wemor", "at": [["Astaed Wemor", "qeynos2", [-175, -471]]], "give": ["Lempeck's Rusty Scythe"], "get": ["Shining Star of Light"], "note": "It is called Rusty Scythe like any other, but cannot be traded, and only this one will do. You also get experience and a better name in Qeynos."}
+  ] }
+ ]
+}

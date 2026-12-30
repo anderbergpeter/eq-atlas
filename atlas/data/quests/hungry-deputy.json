@@ -1,0 +1,21 @@
+{
+ "id": "hungry-deputy",
+ "name": "Hungry Deputy",
+ "also": ["Daleen Leafsway", "Deputy Eigon", "Sack of Turnips"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Daleen Leafsway", "rivervale"],
+ "rewards": ["A few coins"],
+ "source": "https://wiki.project1999.com/Hungry_Deputy",
+ "checked": "2026-12-30",
+ "about": "A deputy on patrol was promised turnips, and nobody has come with them. The one who forgot is ashamed, and in need of quick feet.",
+ "parts": [
+  { "title": "The turnips", "steps": [
+   {"do": "Talk to Daleen Leafsway", "at": [["Daleen Leafsway", "rivervale", [-87, -343]]], "say": ["Who is starving?", "I will take the turnips."], "get": ["Sack of Turnips"], "note": "At the vegetables by the druids' guild. Daleen must like you at least a little (amiable)."},
+   {"do": "Give the sack to Deputy Eigon", "at": [["Deputy Eigon", "misty", [-127, -24]]], "give": ["Sack of Turnips"], "get": ["A few coins"], "note": "By the gate in the wall. Shares the place with Deputy Poolt, so you may have to wait about 20 minutes. You also get experience and a better name in Rivervale."}
+  ] }
+ ],
+ "unsure": "The wiki does not say for certain which of the groups in Rivervale has to like you."
+}

@@ -1,0 +1,25 @@
+{
+ "id": "shakeys-stuffing",
+ "name": "Shakey's Stuffing",
+ "also": ["Shakey Scarecrow", "Sack of Hay", "Nomsoe Jusagta", "Roror", "Blessed Oil Flask"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Shakey Scarecrow", "rivervale"],
+ "rewards": ["Belt of the River", "Wee Harvester"],
+ "source": "https://wiki.project1999.com/Shakey's_Stuffing",
+ "checked": "2026-12-30",
+ "about": "The scarecrow in the fields of Rivervale is alive, but the stuffing is old and thin. New hay must be cursed by a priest of fear and then blessed by the healers of Qeynos.",
+ "parts": [
+  { "title": "The hay", "steps": [
+   {"do": "Pick up a Sack of Hay in [the Miller farm]", "at": [["", "qey2hh1", [-2306, -5770]], ["", "qey2hh1", [-3280, -5470]], ["", "qey2hh1", [-3855, -5770]]], "get": ["Sack of Hay"], "note": "It lies on the ground here and there in the fields. The scarecrows there, level 14 to 17, can have it, but it takes a magic weapon to hurt them.", "unsure": "One player killed fifty scarecrows in 2025 and got none."},
+   {"do": "Give the hay and 66 gold to Roror", "at": [["Roror", "feerrott", [-1002, 2496]]], "say": ["Hail, Roror", "I fear", "bless my hay"], "give": ["Sack of Hay", "66 gold"], "get": ["Sack of Cursed Hay"], "note": "Level 49, runs about in the southwest of the zone. Never answer that you do not fear, for then Roror attacks. Give the hay quickly, before Roror runs on."}
+  ] },
+  { "title": "The oil", "steps": [
+   {"do": "Talk to Nomsoe Jusagta", "at": [["Nomsoe Jusagta", "qeynos2", [-233, -261]]], "say": ["Hail, Nomsoe Jusagta", "I am a new disciple of life.", "I will deliver a flask."], "get": ["Blessed Oil Flask"], "note": "By the pond outside the Temple of Life."},
+   {"do": "Combine the cursed hay and the oil in a forge in [Rivervale]", "at": [["", "rivervale"]], "give": ["Sack of Cursed Hay", "Blessed Oil Flask"], "get": ["Sack of Writhing Hay"], "note": "Any forge will do that is not made for one people only. It never fails."},
+   {"do": "Give the writhing hay to Shakey Scarecrow", "at": [["Shakey Scarecrow", "rivervale", [-140, -410]]], "give": ["Sack of Writhing Hay"], "get": ["Belt of the River", "Wee Harvester"], "note": "In the garden by the druids' guild. You get one of the two, and the belt is very rare. You also get experience and a better name in Rivervale."}
+  ] }
+ ]
+}

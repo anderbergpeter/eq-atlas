@@ -1,0 +1,21 @@
+{
+ "id": "nillipuss",
+ "name": "Nillipuss the Brownie",
+ "also": ["Reebo Leafsway", "Jumjum Stalk", "jumjum"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "17+",
+ "era": "Classic",
+ "start": ["Reebo Leafsway", "rivervale"],
+ "rewards": ["Anti-Poison Amulet", "Arrow of Contagion", "Arrow of Frost", "Compass", "Earring of Disease Reflection", "Earring of Fire Reflection", "Earring of Frost Reflection", "Earring of Magic Reflection", "Earring of Poison Reflection", "Eye of Disvan", "Pierce's Pouch of Storing", "Rod of Identification", "Runners Ring", "Travelers Pack", "Travelers Pouch", "Wand of Frost Bolts"],
+ "source": "https://wiki.project1999.com/Nillipuss_the_Brownie",
+ "checked": "2026-12-30",
+ "about": "A brownie runs through the streets of Rivervale and shouts that nobody can win the race. The fields lose jumjum every day, and the druids want it back.",
+ "parts": [
+  { "title": "The thief", "steps": [
+   {"do": "Talk to Reebo Leafsway", "at": [["Reebo Leafsway", "rivervale", [-128, -423]]], "say": ["Hail, Reebo Leafsway", "What crops?", "What about Nillipuss?", "What lesson?"], "optional": true, "note": "Walks about in the garden by the druids' guild."},
+   {"do": "Kill Nillipuss for four Jumjum Stalks", "at": [["Nillipuss", "rivervale", [417, -431]]], "get": ["Jumjum Stalk"], "note": "Level 17. Starts by the lake and runs around the town, faster than you. It takes several times, for often there is no jumjum. The stalks that the merchants sell look the same, but will not do."},
+   {"do": "Give the four stalks to Reebo Leafsway", "at": [["Reebo Leafsway", "rivervale", [-128, -423]]], "give": ["Jumjum Stalk"], "get": ["Anti-Poison Amulet", "Arrow of Contagion", "Arrow of Frost", "Compass", "Earring of Disease Reflection", "Earring of Fire Reflection", "Earring of Frost Reflection", "Earring of Magic Reflection", "Earring of Poison Reflection", "Eye of Disvan", "Pierce's Pouch of Storing", "Rod of Identification", "Runners Ring", "Travelers Pack", "Travelers Pouch", "Wand of Frost Bolts"], "note": "You get 15 silver, and may get one of these things at random. You also get experience and a better name in Rivervale."}
+  ] }
+ ]
+}

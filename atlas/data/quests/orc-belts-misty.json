@@ -1,0 +1,21 @@
+{
+ "id": "orc-belts-misty",
+ "name": "Orc Belts (Misty Thicket)",
+ "also": ["Deputy Budo", "Deathfist Slashed Belt"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "2+",
+ "era": "Classic",
+ "start": ["Deputy Budo", "misty"],
+ "rewards": ["Tagglefoot Tingle Drink", "9 gold"],
+ "source": "https://wiki.project1999.com/Orc_Belts",
+ "checked": "2026-12-30",
+ "about": "The deputies on the great wall pay for every belt that is taken from the orcs in the Commonlands. The pay is good for a beginner.",
+ "parts": [
+  { "title": "The belts", "steps": [
+   {"do": "Kill orc centurions for a belt", "at": [["orc centurion", "commons"], ["orc centurion", "ecommons"]], "get": ["Deathfist Slashed Belt"], "note": "Of the Deathfist clan. The legionnaires, the apprentices and the oracles can have it too, but not the pawns."},
+   {"do": "Give the belt to Deputy Budo", "at": [["Deputy Budo", "misty", [-236, -146]]], "say": ["Hail, Deputy Budo"], "give": ["Deathfist Slashed Belt"], "get": ["Tagglefoot Tingle Drink", "9 gold"], "note": "In the tower just south of the gate in the wall. One belt at a time, for the pay is the same for more. You also get experience and a better name in Rivervale.", "unsure": "The page of the quest has the loc -256, 561, but Budo's own page has the tower."}
+  ] }
+ ],
+ "unsure": "Players have handed them in with a standing as low as dubious."
+}

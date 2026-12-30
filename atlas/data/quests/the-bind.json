@@ -1,0 +1,21 @@
+{
+ "id": "the-bind",
+ "name": "The Bind",
+ "also": ["Ilscent Tagglefoot", "Xanuusus", "Case of Jumjum Juice"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "3+",
+ "era": "Classic",
+ "start": ["Ilscent Tagglefoot", "rivervale"],
+ "rewards": ["A few coins"],
+ "source": "https://wiki.project1999.com/The_Bind",
+ "checked": "2026-12-30",
+ "about": "An old treant far out in the plains is fond of jumjum juice. Someone has to carry the case all the way there.",
+ "parts": [
+  { "title": "The juice", "steps": [
+   {"do": "Talk to Ilscent Tagglefoot", "at": [["Ilscent Tagglefoot", "rivervale", [-29, -419]]], "say": ["I will take the Jumjum Juice"], "get": ["Case of Jumjum Juice"], "note": "By the druids' guild."},
+   {"do": "Give the case to Xanuusus", "at": [["Xanuusus", "northkarana", [1354, 499]]], "give": ["Case of Jumjum Juice"], "get": ["A few coins"], "note": "A treant by the mountains in the north. Follow the river, and then the foot of the mountains. Xanuusus is there about half the time. You also get some small thing and a better name in Rivervale."}
+  ] }
+ ],
+ "unsure": "The page in the wiki is short, and does not tell what the small thing is."
+}

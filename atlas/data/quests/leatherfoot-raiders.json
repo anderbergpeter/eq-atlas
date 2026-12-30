@@ -1,0 +1,28 @@
+{
+ "id": "leatherfoot-raiders",
+ "name": "Leatherfoot Raiders",
+ "also": ["Marshal Anrey", "Leatherfoot Skullcap", "Dragoon Dirk", "Ring of Commons"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Marshal Anrey", "rivervale"],
+ "rewards": ["Leatherfoot Raider Skullcap"],
+ "source": "https://wiki.project1999.com/Leatherfoot_Raiders",
+ "checked": "2026-12-30",
+ "about": "The boldest halflings of all sneak into Neriak itself. Those who want to join bring four skins from four corners of the world, and then the blade of a dark elf. The cap takes you to the Commonlands in an instant, once.",
+ "parts": [
+  { "title": "Four skins", "steps": [
+   {"do": "Talk to Marshal Anrey", "at": [["Marshal Anrey", "rivervale", [99, -137]]], "say": ["Hail, Marshal Anrey", "I am petitioning.", "I am from Rivervale."], "optional": true, "note": "In the bank building, upstairs."},
+   {"do": "Kill sharks for a skin", "at": [["a shark", "oot"], ["a shark", "freporte", [-403, -1153]], ["a shark", "qcat", [780, -250]]], "get": ["Shark Skin"], "note": "Level 3 to 17. Fewer than one in five has it. There is another shark skin that does not stack and will not do."},
+   {"do": "Kill grizzly bears for a skin", "at": [["a grizzly bear", "northkarana"], ["a grizzly bear", "qey2hh1"], ["a grizzly bear", "rathemtn"]], "get": ["Grizzly Bear Skin"], "note": "Level 9 to 11. Very rare, perhaps one in twenty."},
+   {"do": "Kill polar bear cubs for a skin", "at": [["a polar bear cub", "everfrost", [1265, 634]]], "get": ["Polar Bear Skin"], "note": "Level 2, around Halas. The merchants there often have one."},
+   {"do": "Kill a [bull alligator] or a [fat alligator|1] for a skin", "at": [["a bull alligator", "innothule", [1798, 528]], ["a fat alligator", "innothule", [587, -3]]], "get": ["Alligator Skin"], "note": "Level 8 to 10, in many places in the north of the swamp. About one in twenty has it."},
+   {"do": "Give the four skins to Marshal Anrey", "at": [["Marshal Anrey", "rivervale", [99, -137]]], "give": ["Shark Skin", "Grizzly Bear Skin", "Polar Bear Skin", "Alligator Skin"], "get": ["Leatherfoot Skullcap"], "note": "All four in the same trade. Anrey must like you at least a little (amiable), and well over the limit, or you may lose the skins."}
+  ] },
+  { "title": "The dirk", "steps": [
+   {"do": "Get a dirk from [Ambassador DVinn], [Ambassador K`Ryn|1] or [Dorn B`Dynn|2]", "at": [["Ambassador DVinn", "crushbone", [76, -72]], ["Ambassador K`Ryn", "oggok", [352, 1139]], ["Dorn B`Dynn", "nro", [1311, -391]]], "get": ["Dragoon Dirk"], "note": "K`Ryn, level 24 to 26, always has it but is only there from 8 in the morning to 8 in the evening. DVinn is level 20. Dorn is level 14 to 16, and very seldom has it. The dragoons in Nektulos can have it too."},
+   {"do": "Give the cap and the dirk to Marshal Anrey", "at": [["Marshal Anrey", "rivervale", [99, -137]]], "give": ["Leatherfoot Skullcap", "Dragoon Dirk"], "get": ["Leatherfoot Raider Skullcap"], "note": "You also get experience and a better name in Rivervale."}
+  ] }
+ ]
+}
