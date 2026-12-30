@@ -19,7 +19,7 @@
   // the first word with the graphics card can take half a second, and nothing on the page answers meanwhile. A worker says it now, while the rest is on its way. js/gfx.js, contact(), waits for it. Not on a phone: a second context is memory it may not have
   if (typeof OffscreenCanvas !== 'undefined' && !matchMedia('(pointer: coarse)').matches) try { const u = URL.createObjectURL(new Blob(["const g=new OffscreenCanvas(1,1).getContext('webgl2',{alpha:true,depth:true,stencil:false,antialias:false,powerPreference:'high-performance'});if(g){g.getExtension('EXT_color_buffer_float');g.getParameter(g.VERSION)}postMessage(1);onmessage=()=>{g&&g.getExtension('WEBGL_lose_context')?.loseContext();close()}"], { type: 'text/javascript' })), w = new Worker(u), p = new Promise((k) => { w.onmessage = w.onerror = k; setTimeout(k, 4000); }); window.hello = async () => { await p; URL.revokeObjectURL(u); setTimeout(() => w.postMessage(0), 1500); setTimeout(() => w.terminate(), 3500); }; } catch {}
 </script>
-<link rel="stylesheet" href="./css/atlas.css?v=b26398d722">
+<link rel="stylesheet" href="./css/atlas.css?v=8161148cee">
 </head>
 <body>
 <div id="view"></div>
@@ -55,7 +55,7 @@
   <button id="b-more" aria-expanded="false" title="Time of day, trees, graphics, help and more">More</button>
 </footer>
 
-<details id="about"><summary>About · <span id="ver">v0.1.115</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p><p class="fine">Visits are counted with Cloudflare Web Analytics, without cookies</p></div></details>
+<details id="about"><summary>About · <span id="ver">v0.1.116</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p><p class="fine">Visits are counted without cookies, and nothing is saved in your browser for it: time in use, loading time, zones, quests and shopkeepers opened, phone or computer, graphics level, country, version and faults. Your IP address and what you search for are never saved</p></div></details>
 
 <div id="stick" aria-hidden="true"><i></i></div>
 <button id="jump" title="Jump. In water: rise">Jump</button>
@@ -66,8 +66,10 @@
 <form id="say" hidden>
   <label for="saytext">What could be better here?</label>
   <textarea id="saytext" maxlength="1500" rows="5" required placeholder="For example: the bridge ends in the air, or a house is missing"></textarea>
-  <p class="cred">This place and view are added for you: <b id="saywhere"></b>. Next, a page on GitHub opens where you can add a picture and press the button to send. It needs a free GitHub account, and anyone can read it, so leave out personal details.</p>
-  <div class="act"><button class="pill go" type="submit">Continue</button><button class="pill" type="button" id="sayno">Cancel</button></div>
+  <p class="cred">This place and view are added for you: <b id="saywhere"></b>. Your name and address are not asked for, so please leave out personal details.</p>
+  <input class="trap" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <p class="cred" id="sayerr" role="alert"></p>
+  <div class="act"><button class="pill go" type="submit">Send</button><button class="pill" type="button" id="sayno">Cancel</button></div>
 </form>
 
 <div id="help" hidden>
@@ -103,8 +105,8 @@
 <div id="intro"><h1>EQ Atlas</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
-<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=b26398d722","./js/gfx.js":"./js/gfx.js?v=b26398d722","./js/hollow.js":"./js/hollow.js?v=b26398d722","./js/labels.js":"./js/labels.js?v=b26398d722","./js/lines.js":"./js/lines.js?v=b26398d722","./js/mobs.js":"./js/mobs.js?v=b26398d722","./js/paint.js":"./js/paint.js?v=b26398d722","./js/plants.js":"./js/plants.js?v=b26398d722","./js/quests.js":"./js/quests.js?v=b26398d722","./js/sky.js":"./js/sky.js?v=b26398d722","./js/structs.js":"./js/structs.js?v=b26398d722","./js/terrain.js":"./js/terrain.js?v=b26398d722","./js/ui.js":"./js/ui.js?v=b26398d722","./js/ultra.js":"./js/ultra.js?v=b26398d722","./js/walk.js":"./js/walk.js?v=b26398d722","./named/figures.js":"./named/figures.js?v=b26398d722","./named/idle.js":"./named/idle.js?v=b26398d722","./named/facts.js":"./named/facts.js?v=b26398d722"}}</script>
-<script>window.V = {"js":"b26398d722","data":"987a5845ce","tex":"5bbd169e2a","version":"0.1.115"};</script>
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=8161148cee","./js/gfx.js":"./js/gfx.js?v=8161148cee","./js/hollow.js":"./js/hollow.js?v=8161148cee","./js/labels.js":"./js/labels.js?v=8161148cee","./js/lines.js":"./js/lines.js?v=8161148cee","./js/mobs.js":"./js/mobs.js?v=8161148cee","./js/paint.js":"./js/paint.js?v=8161148cee","./js/plants.js":"./js/plants.js?v=8161148cee","./js/quests.js":"./js/quests.js?v=8161148cee","./js/sky.js":"./js/sky.js?v=8161148cee","./js/structs.js":"./js/structs.js?v=8161148cee","./js/terrain.js":"./js/terrain.js?v=8161148cee","./js/ui.js":"./js/ui.js?v=8161148cee","./js/ultra.js":"./js/ultra.js?v=8161148cee","./js/visit.js":"./js/visit.js?v=8161148cee","./js/walk.js":"./js/walk.js?v=8161148cee","./named/figures.js":"./named/figures.js?v=8161148cee","./named/idle.js":"./named/idle.js?v=8161148cee","./named/facts.js":"./named/facts.js?v=8161148cee"}}</script>
+<script>window.V = {"js":"8161148cee","data":"c17296c4ad","tex":"5bbd169e2a","version":"0.1.116"};</script>
 <!-- /stamp -->
 <script>
   // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
@@ -112,12 +114,14 @@
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js?v=b26398d722" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=8161148cee" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 <script id="count">
   // visits are counted on the public address only, and not those of our own test browsers; after the page has loaded, so that it holds nothing up
   // whoever made the page opens it once with ?mine in each browser, and is not counted there from then on; ?mine=0 takes it back. Nothing is kept in the browser of anybody else
   const own = (() => { try { const v = new URLSearchParams(location.search).get('mine'); if (v !== null) { v === '0' ? localStorage.removeItem('norrath-mine') : localStorage.setItem('norrath-mine', '1'); const t = setInterval(() => { if (!window.atlas?.ready) return; clearInterval(t); atlas.ui.brief(v === '0' ? 'Visits from this browser are counted again.' : 'Visits from this browser are not counted from now on.', 9000); }, 500); } return localStorage.getItem('norrath-mine') === '1'; } catch { return false; } })();
-  addEventListener('load', () => { if (location.hostname !== 'eq-atlas.abacs.workers.dev' || own || /headless/i.test(navigator.userAgent)) return; const s = document.createElement('script'); s.type = 'module'; s.src = 'https://static.cloudflareinsights.com/beacon.min.js'; s.dataset.cfBeacon = '{"token":"ed9241e22a4b45f8b080ea00f9154df3","spa":false}'; document.body.append(s); });
+  // ?test marks a visit that tries the counting out: it is kept apart from the others
+  const trial = new URLSearchParams(location.search).has('test'), here = location.hostname === 'eq-atlas.abacs.workers.dev';
+  { const t = setInterval(() => { if (!window.atlas) return; clearInterval(t); atlas.testing = trial; if (trial || (here && !own && !/headless/i.test(navigator.userAgent))) import('./js/visit.js').then((m) => m.visit(atlas, trial)).catch(() => {}); }, 100); }
 </script>
 </body>
 </html>

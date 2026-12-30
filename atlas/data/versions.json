@@ -1,5 +1,15 @@
 [
  {
+  "v": "0.1.116",
+  "at": "2026-12-30T09:00Z",
+  "new": [
+   "Feedback is sent straight from the page, with the place and the view you are at. No GitHub account is needed, and your name is not asked for",
+   "The search finds everybody who sells a thing: one row for each zone, and a word for the zone may be added, such as peridot freeport",
+   "36 new quests in Erudin and the forest round it",
+   "Visits are counted by our own small program, without cookies. What is counted stands under About"
+  ]
+ },
+ {
   "v": "0.1.115",
   "at": "2026-12-30T08:52Z",
   "new": [
