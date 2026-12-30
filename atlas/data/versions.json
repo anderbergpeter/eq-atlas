@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.154",
+  "at": "2026-12-30T17:29Z",
+  "new": [
+   "On foot you no longer sink into the floor in Lavastorm: the bottoms of the ravines carry you there and in the other zones that have them",
+   "You no longer get stuck in the pit between West Commonlands and Kithicor Forest"
+  ]
+ },
+ {
   "v": "0.1.153",
   "at": "2026-12-30T17:06Z",
   "new": [
