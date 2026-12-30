@@ -1,0 +1,78 @@
+{
+ "id": "monk-shackles",
+ "name": "Monk Shackle Quests",
+ "also": ["Shackle of Dust", "Shackle of Clay", "Shackle of Stone", "Shackle of Rock", "Shackle of Copper", "Shackle of Bronze", "Shackle of Steel", "Master Raska", "Master Niska", "Rinmark", "Talon Southpaw", "Veltar"],
+ "kind": "quest",
+ "classes": ["Monk"],
+ "level": "1-35",
+ "era": "Kunark",
+ "start": ["Grand Master Glox", "cabeast"],
+ "rewards": ["Shackle of Dust", "Shackle of Clay", "Shackle of Stone", "Shackle of Rock", "Shackle of Copper", "Shackle of Bronze", "Shackle of Steel"],
+ "source": "https://wiki.project1999.com/Monk_Shackle_Quests",
+ "checked": "2026-12-30",
+ "about": "The monks of Cabilis wear their rank around the wrist. Seven shackles, from dust to steel, and the road goes from the city gate to a goblin jail.",
+ "parts": [
+  { "title": "Dust", "steps": [
+   {"do": "Give your guild summons to Grand Master Glox", "at": [["Grand Master Glox", "cabeast", [420, -30]]], "give": ["Guild Summons"], "get": ["Shackle of Dust"], "note": "In the Court of Pain, the house of the monks. Lost the shackle? The Penance gives a new one."}
+  ] },
+  { "title": "Clay", "steps": [
+   {"do": "Talk to Master Raska", "at": [["Master Raska", "cabeast", [387, 122]]], "say": ["Hail, Master Raska", "What is a whiff?", "I want to earn the second shackle."], "get": ["First Rite Pack"], "note": "Raska must like you (amiable or better)."},
+   {"do": "Kill goblin scouts for the beads", "at": [["a goblin scout", "lakeofillomen"], ["a goblin scout", "warslikswood"]], "get": ["Goblin Scout Beads"]},
+   {"do": "Kill large scorpions for a pincer", "at": [["a large scorpion", "fieldofbone"]], "get": ["Large Scorpion Pincer"]},
+   {"do": "Kill froglok skippers for a flat stone", "at": [["a froglok skipper", "swampofnohope"]], "get": ["Skipping Stone"], "note": "Level 4. The stone is rare; the merchants in the ruin at the gate may have one."},
+   {"do": "Kill sabertooth cubs for a tooth", "at": [["a sabertooth cub", "lakeofillomen"]], "get": ["Sabertooth Cub Canine"]},
+   {"do": "Put the four things in the pack in [Cabilis]", "at": [["", "cabeast"]], "give": ["Goblin Scout Beads", "Large Scorpion Pincer", "Skipping Stone", "Sabertooth Cub Canine"], "get": ["Full First Rite Pack"], "note": "Press Combine."},
+   {"do": "Give the pack to Master Raska", "at": [["Master Raska", "cabeast", [387, 122]]], "give": ["Full First Rite Pack"], "get": ["Shackle of Clay"], "note": "You also get experience and a better name in Cabilis."}
+  ] },
+  { "title": "Stone", "steps": [
+   {"do": "Talk to Master Raska", "at": [["Master Raska", "cabeast", [387, 122]]], "say": ["Tell me about the shackle of stone", "I am ready to perform the task of cleansing"]},
+   {"do": "Kill iksar bandits for two masks", "at": [["an iksar bandit", "fieldofbone"]], "get": ["Iksar Bandit Mask"], "note": "Level 8 to 10, around the pit and near Kaesora."},
+   {"do": "Give the masks and both shackles to Master Raska", "at": [["Master Raska", "cabeast", [387, 122]]], "give": ["Iksar Bandit Mask", "Shackle of Dust", "Shackle of Clay"], "get": ["Shackle of Stone"], "note": "You also get experience and a better name in Cabilis."}
+  ] },
+  { "title": "Rock", "steps": [
+   {"do": "Talk to Master Niska", "at": [["Master Niska", "cabeast", [458, 37]]], "say": ["Hail, Master Niska", "I want the Shackle of Rock.", "What are the Fists of Talon?"]},
+   {"do": "Talk to the Iksar master", "at": [["an Iksar master", "timorous", [-5061, 2799]]], "say": ["Are you Master Rinmark?", "Who was Talon Southpaw?", "Who is Gomoz?", "I will return the hand to Cabilis."], "get": ["Tattered Sack from Rinmark"], "note": "On the top of a mountain north of the chessboard. This is Rinmark."},
+   {"do": "Kill burynai excavators for the claws", "at": [["a burynai excavator", "kurn"], ["a burynai excavator", "fieldofbone"]], "get": ["Excavator Claws"], "note": "Level 12 to 16."},
+   {"do": "Kill a skulking brutling for whole teeth", "at": [["a skulking brutling", "warslikswood", [-1920, 1719]]], "get": ["Intact Brutling Choppers"], "note": "Level 13. They walk around, and there are only a few of them."},
+   {"do": "Kill the young ronin for the sash", "at": [["a young ronin", "oasis", [-1475, 1396]]], "get": ["Torn Sash"], "note": "Level 16. Not always there."},
+   {"do": "Kill the goblin pit fighter for the gloves", "at": [["a goblin pit fighter", "warslikswood", [2928, -26]]], "get": ["Goblin Sparring Gloves"], "note": "Level 16. Not the one named Dob."},
+   {"do": "Put the four things in the sack in [the Timorous Deep]", "at": [["", "timorous"]], "give": ["Excavator Claws", "Intact Brutling Choppers", "Torn Sash", "Goblin Sparring Gloves"], "get": ["Full Sack for Master"], "note": "Press Combine."},
+   {"do": "Give the sack to the Iksar master", "at": [["an Iksar master", "timorous", [-5061, 2799]]], "give": ["Full Sack for Master"], "get": ["Iksar Right Hand"]},
+   {"do": "Give 5 gold to The Great Oowomp", "at": [["The Great Oowomp", "timorous", [5724, 3119]]], "say": ["Hail, The Great Oowomp", "I want to see the dancing skeleton."], "give": ["5 gold"], "note": "On the island of the ogres. A dancing skeleton comes."},
+   {"do": "Talk to the dancing skeleton", "at": [["a dancing skeleton", "timorous", [5724, 3119]]], "say": ["Are you Gomoz?", "Who was Talon Southpaw?", "I will return the hand to Cabilis."], "get": ["Hand With Only a Thumb"]},
+   {"do": "Kill fingered skeletons for four fingers", "at": [["a fingered skeleton", "kurn", [0, 31]]], "get": ["Withered 2.5 Inch Finger", "Withered 3 Inch Finger", "Withered 3.1 Inch Finger", "Withered 4 Inch Finger"], "note": "Level 11, in the cellar. One finger at a time."},
+   {"do": "Put the four fingers in the hand in [Kurn's Tower]", "at": [["", "kurn"]], "give": ["Withered 2.5 Inch Finger", "Withered 3 Inch Finger", "Withered 3.1 Inch Finger", "Withered 4 Inch Finger"], "get": ["Iksar Left Hand"], "note": "Press Combine."},
+   {"do": "Kill the sarnak courier for another left hand", "at": [["a sarnak courier", "lakeofillomen", [-70, -2840]]], "get": ["Iksar Left Hand"], "note": "Level 14, near the ruin at the lake. Rare."},
+   {"do": "Give the three hands to Master Niska", "at": [["Master Niska", "cabeast", [458, 37]]], "give": ["Iksar Right Hand", "Iksar Left Hand"], "get": ["Shackle of Rock"], "note": "To Niska in Cabilis, not to the master on the mountain. You also get experience and a better name in Cabilis."}
+  ] },
+  { "title": "Copper", "steps": [
+   {"do": "Talk to Master Niska", "at": [["Master Niska", "cabeast", [458, 37]]], "say": ["What troubles with an outlander?"]},
+   {"do": "Talk to Klok Ephmir", "at": [["Klok Ephmir", "cabeast", [129, -127]]], "say": ["Hail, Klok Ephmir", "What outlander?"], "optional": true},
+   {"do": "Kill Kwinn the Outlander", "at": [["Kwinn the Outlander", "firiona", [2499, -2854]]], "get": ["An Outlander's Head"], "note": "Level 30. Rare, walks with the drolvargs in the east, and is often killed by them."},
+   {"do": "Give the head and both shackles to Master Niska", "at": [["Master Niska", "cabeast", [458, 37]]], "give": ["An Outlander's Head", "Shackle of Stone", "Shackle of Rock"], "get": ["Shackle of Copper"], "note": "You also get 15 gold. You also get experience and a better name in Cabilis."}
+  ] },
+  { "title": "Bronze", "steps": [
+   {"do": "Talk to Master Niska", "at": [["Master Niska", "cabeast", [458, 37]]], "say": ["I will be your personal courier."], "get": ["Tin Box"]},
+   {"do": "Give the box to the Iksar master", "at": [["an Iksar master", "timorous", [-5061, 2799]]], "say": ["I will assist old Rinmark in completing his rock garden."], "give": ["Tin Box"], "get": ["Empty Tin Box (Bronze Shackle)"], "note": "Say the words after you have given the box."},
+   {"do": "Forage a Radiant Meteorite in [the Burning Woods]", "at": [["", "burningwood"]], "get": ["Radiant Meteorite"]},
+   {"do": "Forage a Gold Nugget in [Frontier Mountains]", "at": [["", "frontiermtns"]], "get": ["Gold Nugget"], "note": "The right one is fool's gold: it stacks, and no merchant buys it."},
+   {"do": "Forage Rile's Sand Coin in [the Timorous Deep]", "at": [["", "timorous"]], "get": ["Rile's Sand Coin"]},
+   {"do": "Forage a Plains Pebble on [the plains of Karana]", "at": [["", "northkarana"], ["", "southkarana"], ["", "eastkarana"], ["", "qey2hh1"]], "get": ["Plains Pebble"]},
+   {"do": "Forage Petrified Redwood in [Warsliks Woods]", "at": [["", "warslikswood"], ["a thorny succulent", "overthere"]], "get": ["Petrified Redwood"], "note": "The cactus people in the Overthere have it too."},
+   {"do": "Kill the drolvarg scavenger for the red stone", "at": [["a drolvarg scavenger", "firiona", [1513, -1390]]], "get": ["A Scarlet Stone"], "note": "Level 26. Kill the three drolvargs at the two tents until it comes."},
+   {"do": "Kill burynai miners for the green stone", "at": [["a burynai miner", "frontiermtns"]], "get": ["Jade Magma"], "note": "Level 25, near the way to the lake."},
+   {"do": "Kill icebone skeletons for the Heart of Ice", "at": [["an icebone skeleton", "lakeofillomen"], ["an icebone skeleton", "swampofnohope", [-382, 823]]], "get": ["Heart of Ice"], "note": "Level 22 to 24."},
+   {"do": "Kill goblin priests for the Unholy Coldstone", "at": [["a goblin priest", "permafrost"]], "get": ["Unholy Coldstone"], "note": "Level 18 to 22."},
+   {"do": "Give two Carnelian to Tektite", "at": [["Tektite", "overthere", [2361, 2431]]], "give": ["Carnelian"], "get": ["Tektite (Item)"], "note": "A gargoyle of stone in the outpost. Merchants there sell the gems. If they hate you, be invisible."},
+   {"do": "Put the ten stones in the box in [the Timorous Deep]", "at": [["", "timorous"]], "give": ["Radiant Meteorite", "Gold Nugget", "Rile's Sand Coin", "Plains Pebble", "Petrified Redwood", "A Scarlet Stone", "Jade Magma", "Heart of Ice", "Unholy Coldstone", "Tektite (Item)"], "get": ["Pebble Filled Box"], "note": "Press Combine."},
+   {"do": "Give the box to the Iksar master", "at": [["an Iksar master", "timorous", [-5061, 2799]]], "give": ["Pebble Filled Box"], "get": ["Shackle of Bronze"], "note": "You also get experience and a better name in Cabilis."}
+  ] },
+  { "title": "Steel", "steps": [
+   {"do": "Talk to the Iksar master", "at": [["an Iksar master", "timorous", [-5061, 2799]]], "say": ["Where is your student?", "What legendary whistling fists?"], "get": ["Part of a Large Key"]},
+   {"do": "Kill the coerced penkeeper for a key", "at": [["a coerced penkeeper", "dalnir", [150, -340]]], "get": ["A Nickel Key"], "note": "Level 27 to 28, on the third floor."},
+   {"do": "Kill the goblin interrogator for a key", "at": [["a goblin interrogator", "droga", [-260, 1177]]], "get": ["A Copper Key"], "note": "Level 35, in the jail."},
+   {"do": "Put both keys in the large key in [Droga]", "at": [["", "droga"]], "give": ["A Nickel Key", "A Copper Key"], "get": ["Coppernickel Key"], "note": "Press Combine."},
+   {"do": "Give the key and both shackles to the iksar slave", "at": [["an iksar slave", "frontiermtns", [-2196, 1664]], ["an iksar slave", "droga"]], "say": ["Hail, an Iksar slave", "Are you Veltar?", "Master Rinmark sent me"], "give": ["Coppernickel Key", "Shackle of Copper", "Shackle of Bronze"], "get": ["Shackle of Steel"], "note": "This is Veltar. The crazed slaves look alike, attack you and keep what you give: talk first and wait for an answer.", "unsure": "The wiki has two places: the goblin caves in Frontier Mountains, and the jail in Droga."}
+  ] }
+ ]
+}

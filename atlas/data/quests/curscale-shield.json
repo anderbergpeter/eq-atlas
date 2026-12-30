@@ -1,0 +1,25 @@
+{
+ "id": "curscale-shield",
+ "name": "Curscale Shield",
+ "also": ["Drill Master Dal", "Curscale Buckler", "Partisan Pack"],
+ "kind": "quest",
+ "classes": ["Warrior", "Shadow Knight", "Monk", "Shaman"],
+ "level": "5+",
+ "era": "Kunark",
+ "start": ["Drill Master Dal", "cabeast"],
+ "rewards": ["Curscale Buckler"],
+ "source": "https://wiki.project1999.com/Curscale_Shield",
+ "checked": "2026-12-30",
+ "about": "The drill master in Cabilis gives new recruits a pack to fill. What comes back is a small shield, and it can be done again and again.",
+ "parts": [
+  { "title": "The pack", "steps": [
+   {"do": "Talk to Drill Master Dal", "at": [["Drill Master Dal", "cabeast", [-248, -124]]], "say": ["Hail, Drill Master Dal", "I am a new recruit.", "I am ready for my task."], "get": ["Partisan Pack"], "note": "In Fortress Talishan, the house of the warriors."},
+   {"do": "Kill goblin scouts for the beads", "at": [["a goblin scout", "lakeofillomen"], ["a goblin scout", "warslikswood"]], "get": ["Goblin Scout Beads"], "note": "Level 3 to 4."},
+   {"do": "Kill sabertooth kittens for a tooth", "at": [["a sabertooth kitten", "lakeofillomen"]], "get": ["Sabertooth Kitten Canine"], "note": "Level 2, near Cabilis."},
+   {"do": "Kill giant swamp leeches for a blood sac", "at": [["a giant swamp leech", "swampofnohope", [3139, 2317]]], "get": ["A Giant Blood Sac"], "note": "Level 3."},
+   {"do": "Kill [skeletons] for three bone chips", "at": [["a decaying skeleton", "fieldofbone"]], "get": ["Bone Chips"]},
+   {"do": "Put all six things in the pack in [Cabilis]", "at": [["", "cabeast"]], "give": ["Goblin Scout Beads", "Sabertooth Kitten Canine", "A Giant Blood Sac", "Bone Chips"], "get": ["Full Partisan Pack"], "note": "Press Combine."},
+   {"do": "Give the pack to Drill Master Dal", "at": [["Drill Master Dal", "cabeast", [-248, -124]]], "give": ["Full Partisan Pack"], "get": ["Curscale Buckler"], "note": "You also get experience and a better name in Cabilis."}
+  ] }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "necromancer-spells-cabilis",
+ "name": "Necromancer Spells (Cabilis)",
+ "also": ["Izarod Fristan", "Minion of Shadows", "Sacrifice", "Scent of Terris", "Shadowbond"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "51+",
+ "era": "Kunark",
+ "start": ["Izarod Fristan", "cabwest"],
+ "rewards": ["Spell: Minion of Shadows", "Spell: Sacrifice", "Spell: Scent of Terris", "Spell: Shadowbond"],
+ "source": "https://wiki.project1999.com/Necromancer_Spells_(Cabilis)",
+ "checked": "2026-12-30",
+ "about": "Izarod in the tower of the necromancers trades one rare spell for another.",
+ "parts": [
+  { "title": "One for another", "steps": [
+   {"do": "Talk to Izarod Fristan", "at": [["Izarod Fristan", "cabwest", [325, 790]]], "say": ["Hail, Izarod Fristan", "What scrolls?"], "note": "High up in the tower."},
+   {"do": "Find one of four scrolls in [the ruins of Kunark]", "at": [["", "sebilis"], ["", "charasis"], ["", "karnor"]], "get": ["Spell: Convergence", "Spell: Defoliation", "Spell: Splurt", "Spell: Thrall of Bones"], "note": "Only one is needed. Strong monsters have them, and players sell them."},
+   {"do": "Give the scroll to Izarod Fristan", "at": [["Izarod Fristan", "cabwest", [325, 790]]], "give": ["Spell: Convergence", "Spell: Defoliation", "Spell: Splurt", "Spell: Thrall of Bones"], "get": ["Spell: Minion of Shadows", "Spell: Sacrifice", "Spell: Scent of Terris", "Spell: Shadowbond"], "note": "You get one of the four, not one you choose."}
+  ] }
+ ],
+ "unsure": "The wiki has level 1 on its page, but these are spells for level 51 and up."
+}

@@ -1,0 +1,20 @@
+{
+ "id": "cabilis-pale-ale",
+ "name": "Cabilis Pale Ale (Cabilis)",
+ "also": ["Grype", "Blue Talon", "Tink 'N Babble"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Grype", "cabeast"],
+ "rewards": ["A burp and 1 copper"],
+ "source": "https://wiki.project1999.com/Cabilis_Pale_Ale_(Cabilis)",
+ "checked": "2026-12-30",
+ "about": "At night an old bruiser sits in the tavern of Cabilis with an empty glass.",
+ "parts": [
+  { "title": "Four bottles", "steps": [
+   {"do": "Buy four Cabilis Pale Ale in [the Tink 'N Babble]", "at": [["", "cabeast", [913, -85]]], "get": ["Cabilis Pale Ale"]},
+   {"do": "Give the four bottles to Grype", "at": [["Grype", "cabeast", [876, -74]]], "say": ["Hail, Grype"], "give": ["Cabilis Pale Ale"], "get": ["A burp and 1 copper"], "note": "Only there at night. In the daytime Clerk Doval has the seat."}
+  ] }
+ ]
+}

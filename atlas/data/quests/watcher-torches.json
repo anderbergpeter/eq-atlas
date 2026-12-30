@@ -1,0 +1,21 @@
+{
+ "id": "watcher-torches",
+ "name": "Watcher Torches",
+ "also": ["Captain Gideen", "Watcher Signal Torch"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "3+",
+ "era": "Kunark",
+ "start": ["Captain Gideen", "warslikswood"],
+ "rewards": ["Aloe Swatch"],
+ "source": "https://wiki.project1999.com/Watcher_Torches",
+ "checked": "2026-12-30",
+ "about": "Goblins signal to each other with torches. The captain at the gate wants them put out.",
+ "parts": [
+  { "title": "The torches", "steps": [
+   {"do": "Talk to Captain Gideen", "at": [["Captain Gideen", "warslikswood", [-2206, -583]]], "say": ["Hail, Captain Gideen", "What goblin watchers?"], "note": "On a balcony, in the second house to the west outside the gate."},
+   {"do": "Kill goblin watchers for three torches", "at": [["a goblin watcher", "lakeofillomen"], ["a goblin watcher", "warslikswood"]], "get": ["Watcher Signal Torch"], "note": "Level 4 to 5."},
+   {"do": "Give the three torches to Captain Gideen", "at": [["Captain Gideen", "warslikswood", [-2206, -583]]], "give": ["Watcher Signal Torch"], "get": ["Aloe Swatch"], "note": "You also get 7 silver. You also get experience and a better name in Cabilis."}
+  ] }
+ ]
+}

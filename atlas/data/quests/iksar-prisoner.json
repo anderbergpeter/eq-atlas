@@ -1,0 +1,23 @@
+{
+ "id": "iksar-prisoner",
+ "name": "Iksar Prisoner Quest",
+ "also": ["an Iksar prisoner", "Greenmist Icon", "Serrated Wire", "Geanik"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "25+",
+ "era": "Kunark",
+ "start": ["an Iksar prisoner", "dalnir"],
+ "rewards": ["Greenmist Icon"],
+ "source": "https://wiki.project1999.com/Iksar_Prisoner_Quest",
+ "checked": "2026-12-30",
+ "about": "A deserter hangs in chains under Dalnir and begs for help. This is the wrong answer to a test: let him go, and Cabilis will like you less.",
+ "parts": [
+  { "title": "The chains", "steps": [
+   {"do": "Talk to an Iksar prisoner", "at": [["an Iksar prisoner", "dalnir", [158, -735]]], "say": ["Hail, an Iksar prisoner", "How can I help you?"], "note": "On the second floor, toward the way out."},
+   {"do": "Kill [coerced dwarves] for the wire", "at": [["a coerced dwarf", "dalnir"]], "get": ["Serrated Wire"], "note": "Level 26 to 29. The wire is rare."},
+   {"do": "Give the wire to an Iksar prisoner", "at": [["an Iksar prisoner", "dalnir", [158, -735]]], "give": ["Serrated Wire"], "get": ["Greenmist Icon"], "note": "The prisoner must not dislike you (indifferent or better)."},
+   {"do": "Give the icon to Arch Duke Xog", "at": [["Arch Duke Xog", "cabeast", [1014, -189]]], "give": ["Greenmist Icon"], "note": "Only if you want to see what happens: it is thrown away, and your name in Cabilis gets worse.", "optional": true}
+  ] }
+ ],
+ "unsure": "The other way is to kill the prisoner and take the heart to Arch Duke Xog. That is a part of Trooper Scale Armor."
+}

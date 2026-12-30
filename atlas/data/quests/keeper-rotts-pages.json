@@ -1,0 +1,22 @@
+{
+ "id": "keeper-rotts-pages",
+ "name": "Keeper Rott's Pages",
+ "also": ["Keeper Rott", "Illegible Note", "Intensify Death"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "18+",
+ "era": "Kunark",
+ "start": ["Keeper Rott", "cabwest"],
+ "rewards": ["Spell: Intensify Death"],
+ "source": "https://wiki.project1999.com/Keeper_Rott's_Pages",
+ "checked": "2026-12-30",
+ "about": "Keeper Rott has notes for a spell, but goblins took the first four pages. This one was switched off on Project 1999 in November 2025.",
+ "parts": [
+  { "title": "Four pages", "steps": [
+   {"do": "Talk to Keeper Rott", "at": [["Keeper Rott", "cabwest", [-441, 233]]], "say": ["I am the chosen occultist", "What additional mission?", "Where did you lose the second two pages?"], "note": "Rott must like you a lot (high amiable)."},
+   {"do": "Kill goblin soothsayers for four pages", "at": [["a goblin soothsayer", "warslikswood"], ["a goblin spirit caller", "warslikswood"]], "get": ["An Illegible Note"], "note": "Level 20 to 24.", "unsure": "The pages do not drop any more since 12 November 2025."},
+   {"do": "Give the four pages to Keeper Rott", "at": [["Keeper Rott", "cabwest", [-441, 233]]], "give": ["An Illegible Note"], "get": ["Spell: Intensify Death"], "note": "If Rott does not like you enough, the pages are lost. You also get experience and a better name in Cabilis."}
+  ] }
+ ],
+ "unsure": "Switched off on Project 1999 since 12 November 2025, because it did not work like this in 1999."
+}

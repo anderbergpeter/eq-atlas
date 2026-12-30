@@ -1,0 +1,22 @@
+{
+ "id": "curscale-armor",
+ "name": "Curscale Armor Quest",
+ "also": ["Klok Mugruk", "Scaled Curskin"],
+ "kind": "quest",
+ "classes": ["Warrior", "Monk", "Shadow Knight", "Shaman"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Klok Mugruk", "cabeast"],
+ "rewards": ["Curscale Belt", "Curscale Boots", "Curscale Cape", "Curscale Choker", "Curscale Gloves", "Curscale Leggings", "Curscale Shawl", "Curscale Skullcap", "Curscale Sleeves", "Curscale Snout Mount", "Curscale Tunic"],
+ "source": "https://wiki.project1999.com/Curscale_Armor_Quest",
+ "checked": "2026-12-30",
+ "about": "The first armor of many young Iksar. The tailor wants skins from wolf pups and pays with one piece at a time, so many bags are needed for a whole suit.",
+ "parts": [
+  { "title": "The skins", "steps": [
+   {"do": "Talk to Klok Mugruk", "at": [["Klok Mugruk", "cabeast", [386, -215]]], "say": ["Hail, Klok Mugruk", "What is curscale armor?", "What small service?", "I will perform a small service"], "get": ["Empty Curskin Bag"], "note": "In the Haggle Baron, across from the house of the monks."},
+   {"do": "Kill scaled wolf pups for eight skins", "at": [["a scaled wolf pup", "fieldofbone"], ["a scaled wolf cub", "fieldofbone"]], "get": ["Scaled Curskin"], "note": "Level 1. The cubs have them too."},
+   {"do": "Put the eight skins in the bag in [the Field of Bone]", "at": [["", "fieldofbone"]], "give": ["Scaled Curskin"], "get": ["Full Curskin Bag"], "note": "Press Combine."},
+   {"do": "Give the bag to Klok Mugruk", "at": [["Klok Mugruk", "cabeast", [386, -215]]], "give": ["Full Curskin Bag"], "get": ["Curscale Belt", "Curscale Boots", "Curscale Cape", "Curscale Choker", "Curscale Gloves", "Curscale Leggings", "Curscale Shawl", "Curscale Skullcap", "Curscale Sleeves", "Curscale Snout Mount", "Curscale Tunic"], "note": "You get one piece, not one you choose. You also get experience and a better name in Cabilis."}
+  ] }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "cursed-wafers",
+ "name": "Cursed Wafers Quest",
+ "also": ["Hierophant Oxyn", "Component Mortar"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Hierophant Oxyn", "cabeast"],
+ "rewards": ["Cursed Wafers"],
+ "source": "https://wiki.project1999.com/Cursed_Wafers_Quest",
+ "checked": "2026-12-30",
+ "about": "The first small chore for shamans in the Temple of Terror. After it Oxyn starts to talk about lost skulls.",
+ "parts": [
+  { "title": "The mortar", "steps": [
+   {"do": "Talk to Hierophant Oxyn", "at": [["Hierophant Oxyn", "cabeast", [1052, -176]]], "say": ["Hail, Hierophant Oxyn", "What temple tasks?", "I will perform daily tasks."], "get": ["Component Mortar"], "note": "In the Temple of Terror, the house of the shamans and the shadow knights."},
+   {"do": "Kill mosquitoes for [two small wings]", "at": [["a mosquito", "swampofnohope"]], "get": ["Small Mosquito Wing"], "note": "Level 1."},
+   {"do": "Kill [skeletons] for bone chips", "at": [["a decaying skeleton", "fieldofbone"]], "get": ["Bone Chips"]},
+   {"do": "Forage Mud Crabs in [the Lake of Ill Omen]", "at": [["", "lakeofillomen"]], "get": ["Mud Crabs"], "note": "Iksar can forage from the start."},
+   {"do": "Put all four things in the mortar in [Cabilis]", "at": [["", "cabeast"]], "give": ["Small Mosquito Wing", "Bone Chips", "Mud Crabs"], "get": ["Full Component Mortar"], "note": "One in each place, then press Combine."},
+   {"do": "Give the mortar to Hierophant Oxyn", "at": [["Hierophant Oxyn", "cabeast", [1052, -176]]], "give": ["Full Component Mortar"], "get": ["Cursed Wafers"], "note": "You get two. You also get experience and a better name in Cabilis."}
+  ] }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "bone-chips-field-of-bone",
+ "name": "Bone Chips Field of Bone",
+ "also": ["Trooper Mozo"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Trooper Mozo", "fieldofbone"],
+ "rewards": ["Experience and coin"],
+ "source": "https://wiki.project1999.com/Bone_Chips_Field_of_Bone",
+ "checked": "2026-12-30",
+ "about": "Trooper Mozo bets that you cannot kill four skeletons. Other peoples use this one to become welcome in Cabilis, but it takes thousands of bones.",
+ "parts": [
+  { "title": "The bet", "steps": [
+   {"do": "Talk to Trooper Mozo", "at": [["Trooper Mozo", "fieldofbone", [-2559, 3565]]], "say": ["Hail, Trooper Mozo", "I can kill the decaying skeletons."], "note": "At the gate to East Cabilis."},
+   {"do": "Kill decaying skeletons for four bone chips", "at": [["a decaying skeleton", "fieldofbone"]], "get": ["Bone Chips"], "note": "Level 1."},
+   {"do": "Give the four bone chips to Trooper Mozo", "at": [["Trooper Mozo", "fieldofbone", [-2559, 3565]]], "give": ["Bone Chips"], "get": ["Experience and coin"], "note": "One in each place. You also get experience and a better name in Cabilis. If you are hated here, look out for Crusader Quarg and the other crusader who come to the gate."}
+  ] }
+ ]
+}

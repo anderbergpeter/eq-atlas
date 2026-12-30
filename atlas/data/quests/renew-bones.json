@@ -1,0 +1,29 @@
+{
+ "id": "renew-bones",
+ "name": "Renew Bones Quest",
+ "also": ["Keeper Pain", "Wand of Pain", "Revenant Vytrix"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "25+",
+ "era": "Kunark",
+ "start": ["Keeper Pain", "cabwest"],
+ "rewards": ["Spell: Renew Bones"],
+ "source": "https://wiki.project1999.com/Renew_Bones_Quest",
+ "checked": "2026-12-30",
+ "about": "Keeper Pain lent a wand to a friend who never came back. Find it, and four things from four corners of the world, and there is a spell in it for you.",
+ "parts": [
+  { "title": "The wand", "steps": [
+   {"do": "Talk to Keeper Pain", "at": [["Keeper Pain", "cabwest", [-453, 253]]], "say": ["Hail, Keeper Pain", "What about the Wand of Pain?"]},
+   {"do": "Kill the coerced revenant for the wand", "at": [["a coerced revenant", "dalnir", [150, -340]]], "get": ["Wand of Pain"], "note": "Level 29 to 30, on the third floor."},
+   {"do": "Give the wand to Keeper Pain", "at": [["Keeper Pain", "cabwest", [-453, 253]]], "give": ["Wand of Pain"], "get": ["Component Chest"], "note": "You also get 4 gold."}
+  ] },
+  { "title": "The chest", "steps": [
+   {"do": "Forage a Frost Crystal in [the Dreadlands]", "at": [["", "dreadlands"]], "get": ["Frost Crystal"], "note": "All four can be bought from other players."},
+   {"do": "Forage a Plains Pebble on [the plains of Karana]", "at": [["", "northkarana"], ["", "southkarana"], ["", "eastkarana"], ["", "qey2hh1"]], "get": ["Plains Pebble"]},
+   {"do": "Forage a Cockatrice Egg in [the Overthere]", "at": [["", "overthere"], ["a stonegazer cockatrice", "overthere"]], "get": ["Cockatrice Egg"]},
+   {"do": "Forage a Giant Hornet Egg in [the Burning Woods]", "at": [["", "burningwood"]], "get": ["Giant Hornet Egg"]},
+   {"do": "Put the four things in the chest in [Cabilis]", "at": [["", "cabwest"]], "give": ["Frost Crystal", "Plains Pebble", "Cockatrice Egg", "Giant Hornet Egg"], "get": ["Full Components Chest"], "note": "Press Combine."},
+   {"do": "Give the chest to Keeper Pain", "at": [["Keeper Pain", "cabwest", [-453, 253]]], "give": ["Full Components Chest"], "get": ["Spell: Renew Bones"], "note": "You also get experience and a better name in Cabilis."}
+  ] }
+ ]
+}

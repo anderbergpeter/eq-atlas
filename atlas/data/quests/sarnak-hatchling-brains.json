@@ -1,0 +1,21 @@
+{
+ "id": "sarnak-hatchling-brains",
+ "name": "Sarnak Hatchling Brains",
+ "also": ["Warlord Geot", "Dried Froglok Leg"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "2+",
+ "era": "Kunark",
+ "start": ["Warlord Geot", "lakeofillomen"],
+ "rewards": ["Dried Froglok Leg"],
+ "source": "https://wiki.project1999.com/Sarnak_Hatchling_Brains",
+ "checked": "2026-12-30",
+ "about": "Young sarnak have been seen near the lake. The warlord at the gate counts them by their brains.",
+ "parts": [
+  { "title": "The brains", "steps": [
+   {"do": "Talk to Warlord Geot", "at": [["Warlord Geot", "lakeofillomen", [5980, -6582]]], "say": ["Hail, Warlord Geot"], "note": "Upstairs in the leftmost house as you come out of Cabilis."},
+   {"do": "Kill sarnak hatchlings for four brains", "at": [["a sarnak hatchling", "lakeofillomen", [5748, -5462]]], "get": ["Sarnak Hatchling Brain"], "note": "Level 3 to 4."},
+   {"do": "Give the four brains to Warlord Geot", "at": [["Warlord Geot", "lakeofillomen", [5980, -6582]]], "give": ["Sarnak Hatchling Brain"], "get": ["Dried Froglok Leg"], "note": "One in each place. You also get experience and a better name in Cabilis."}
+  ] }
+ ]
+}
