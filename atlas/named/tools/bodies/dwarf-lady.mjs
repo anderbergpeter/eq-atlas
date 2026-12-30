@@ -10,7 +10,7 @@ import { kit, cloth, layers, bands, stroke, strip } from './dresskit.mjs';
 import { DRESS } from './stancekit.mjs';
 import { stout, plump } from './stoutkit.mjs';
 export default () => {
-  const B = strip(townswoman('dwarf-lady', { pose: { ...DRESS, stepL: [-.02, 0, .02], stepR: [.01, .01, .05] }, body: { w: .615, headS: 1.0, head: [0, 5.77, .09] }, face: { nose: 1.25, cheek: 1.15, jaw: 1.12, ear: .9 } }), ['long', 'bob', 'fringe', 'bare', 'elf'], {
+  const B = strip(townswoman('dwarf-lady', { pose: { ...DRESS, stepL: [-.02, 0, .02], stepR: [.01, .01, .05] }, body: { w: .615, headS: 1.0, head: [0, 5.77, .09] }, face: { nose: 1.45, cheek: 1.2, jaw: 1.24, ear: .8, eye: .055, open: .0185 } }), ['long', 'bob', 'fringe', 'bare', 'elf'], {
     shirt: { c: '#3a4a22', kind: 'cloth', grain: 1.8 }, smock: { c: '#6a90a4', kind: 'cloth', grain: 1.7 }, tan: { c: '#7a5a30', kind: 'leather', grain: 2 }, trousers: { c: '#2e2010', kind: 'cloth', grain: 1.8 }, boot: { c: '#5a3216', kind: 'leather', grain: 2.6 }, fur: { c: '#c8c4b8', kind: 'cloth', grain: 1.2 }, leather: { c: '#2c2016', kind: 'leather', grain: 1.8 }, sleeve: { c: '#1c2636', kind: 'cloth', grain: 1.8 }, belt: { c: '#120f10', kind: 'leather', grain: 3 }, gold: { c: '#b08a3a', kind: 'metal', rough: .36 } });
   const K = kit(B), S = B.S, J = B.J, T = B.T;
   { const H = sweep(B, { back: 0, brow: .22, full: 1.02 }); H.name = 'hair-bun'; H.part = 'bun'; H.tris = [4400, 800]; for (const s of [0, 1]) H.add(T.tube(Array.from({ length: 23 }, (_, i) => { const u = i / 22 * 2 - 1, a = u * 2.75; return [Math.sin(a) * .315, .325 - .10 * Math.cos(a) * -1 - .13 * smooth(.6, 1, Math.abs(u)) + .022 * Math.sin(i * 2.1 + s * 3.14), -.10 + Math.cos(a) * .33 + .018 * Math.cos(i * 2.1 + s * 3.14)]; }), .052, { n: 60 }), 'head', .012); H.add(T.egg([0, -.06, -.42], [.16, .15, .11]), 'head', .03); }
@@ -39,5 +39,5 @@ export default () => {
   Gf.warp = (x, y, z, d) => Math.abs(d) < .1 ? .014 * Math.sin(y * 34 + 5 * noise(x * 6, y * 5, z * 6)) : 0; const Gb = K.piece('gown-belt', 'belt', 'gown', { cell: .016, tris: [1900, 360], k: 0, paint: wear(5, .8, .5) }); K.girdle(Gb, [Gt, Gs, S], .040, .026, 3.62, 3.80);
   const Ht = K.piece('hat', 'sleeve', 'hat', { cell: .018, tris: [2600, 520], k: .03, paint: cloth(.70, .46) }), Hb = K.piece('hat-brim', 'fur', 'hat', { cell: .018, tris: [2400, 460], k: .02, paint: wear(7, .74, .52) }); Ht.add(T.egg([0, .20, -.07], [.375, .30, .43]), 'head').add(T.limb([0, .36, -.08], [0, 1.02, -.20], .27, .03), 'head', .10).keep((x, y, z) => { const l = mul(sub([x, y, z], T([0, 0, 0])), 1 / T.s); return ((l[2] > .05 ? .17 : -.02) - l[1]) * T.s; }, .01);
   Hb.add(T.tube(Array.from({ length: 25 }, (_, i) => { const a = i / 24 * 6.2832; return [Math.sin(a) * .375, .10 + .10 * Math.cos(a), -.07 + Math.cos(a) * .435]; }), .062, { n: 60 }), 'head').add(T.ball([0, 1.06, -.21], .070), 'head'); Hb.warp = Gf.warp;
-  return stout(plump(B), { legs: [.50, 2.30, 1.14], wide: 1.46, deep: 1.32, head: 1.63, face: 1.70, foot: 1.5 });
+  return stout(plump(B, 1.24), { legs: [.50, 2.30, 1.14], wide: 1.62, deep: 1.44, head: 1.44, face: 1.54, foot: 1.5 });
 };
