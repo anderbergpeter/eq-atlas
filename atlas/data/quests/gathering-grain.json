@@ -1,0 +1,21 @@
+{
+ "id": "gathering-grain",
+ "name": "Gathering Grain",
+ "also": ["Henina Miller", "Cleet Miller", "Sack of Hay"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "Any",
+ "era": "Classic",
+ "start": ["Henina Miller", "qey2hh1"],
+ "rewards": ["A few coins"],
+ "source": "https://wiki.project1999.com/Gathering_Grain",
+ "checked": "2026-12-30",
+ "about": "Cleet Miller cuts the hay, and nobody carries it home.",
+ "parts": [
+  { "title": "The hay", "steps": [
+   {"do": "Talk to Henina Miller", "at": [["Henina Miller", "qey2hh1", [-2854, -5840]]], "say": ["Hail, Henina Miller", "Who is Cleet?", "What scarecrows?"]},
+   {"do": "Follow Cleet Miller and pick up a sack of hay", "at": [["Cleet Miller", "qey2hh1", [-2265, -5547]], ["a scarecrow", "qey2hh1", [-3190, -5715]]], "get": ["Sack of Hay"], "note": "Now and then Cleet stops for half a minute and leaves a sack on the ground. It is gone quickly. The scarecrows can have one too."},
+   {"do": "Give the hay to Henina Miller", "at": [["Henina Miller", "qey2hh1", [-2854, -5840]]], "give": ["Sack of Hay"], "get": ["A few coins"], "note": "One gold, five silver and four copper. The Karana Residents and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

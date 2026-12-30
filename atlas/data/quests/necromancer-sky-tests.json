@@ -1,0 +1,59 @@
+{
+ "id": "necromancer-sky-tests",
+ "name": "Necromancer Plane of Sky Tests",
+ "also": ["Drakis Bloodcaster", "Jzil GSix", "Dugaas Helpyre", "Sky quests", "Test of Finger"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "46+",
+ "era": "Classic",
+ "start": ["Drakis Bloodcaster", "airplane"],
+ "rewards": ["Bloody Griffon-Hide Wrist Guard", "Cloak of Spiroc Feathers", "Bloodsoaked Raiment", "Sphinx Heart Amulet", "Gorgon Head Staff", "Band of Wailing Winds"],
+ "source": "https://wiki.project1999.com/Necromancer_Plane_of_Sky_Tests",
+ "checked": "2026-12-30",
+ "about": "Six tests in the sky for those who serve the dead, and a staff with the head of a gorgon.",
+ "parts": [
+  { "title": "The tester", "steps": [
+   {"do": "Talk to Drakis Bloodcaster", "at": [["Drakis Bloodcaster", "airplane", [1305, 655]]], "say": ["Hail, Drakis Bloodcaster", "I am ready to begin"], "note": "In the room of the quests, below the first island. The key to it is given out by the Key Master."},
+   {"do": "Choose Jzil and hand the book back to Drakis Bloodcaster", "at": [["Drakis Bloodcaster", "airplane", [1305, 655]]], "say": ["I choose Jzil", "Hail, Jzil GSix"], "note": "You get a book. Give it back, and Jzil GSix comes. Then name the test: flight, power, mind."},
+   {"do": "Choose Dugaas and hand the book back to Drakis Bloodcaster", "at": [["Drakis Bloodcaster", "airplane", [1305, 655]]], "say": ["I wish to be tested by Dugaas", "Hail, Dugaas Helpyre"], "note": "You get a book. Give it back, and Dugaas Helpyre comes. Then name the test: heart, hands, finger."}
+  ] },
+  { "title": "Flight", "steps": [
+   {"do": "Kill a thunder spirit for the Verdant Tessera", "at": [["a thunder spirit", "airplane"]], "get": ["Verdant Tessera"], "note": "Island 1."},
+   {"do": "Kill Protector of Sky for the Ebon Shard", "at": [["Protector of Sky", "airplane"]], "get": ["Ebon Shard"], "note": "Island 2, the lord of the island."},
+   {"do": "Kill Gorgalosk for the Griffon's Beak", "at": [["Gorgalosk", "airplane"]], "get": ["Griffon's Beak"], "note": "Island 3, the lord of the island."},
+   {"do": "Give the three things to Jzil GSix", "at": [["Jzil GSix", "airplane"]], "give": ["Verdant Tessera", "Ebon Shard", "Griffon's Beak"], "get": ["Bloody Griffon-Hide Wrist Guard"]}
+  ] },
+  { "title": "Power", "steps": [
+   {"do": "Kill an azarack for the Silver Disc", "at": [["an azarack", "airplane", [-391, -738]]], "get": ["Silver Disc"], "note": "Island 2."},
+   {"do": "Kill a gorgalask or [a watchful guard|1] for the Spiroc Feathers", "at": [["a gorgalask", "airplane", [410, 470]], ["a watchful guard", "airplane", [880, 309]]], "get": ["Spiroc Feathers"], "note": "Island 3. Also from a sprited harpie, an avenging gazer."},
+   {"do": "Kill Keeper of Souls for the Black Silk Cape", "at": [["Keeper of Souls", "airplane"]], "get": ["Black Silk Cape"], "note": "Island 4, the lord of the island."},
+   {"do": "Give the three things to Jzil GSix", "at": [["Jzil GSix", "airplane"]], "give": ["Silver Disc", "Spiroc Feathers", "Black Silk Cape"], "get": ["Cloak of Spiroc Feathers"]}
+  ] },
+  { "title": "Mind", "steps": [
+   {"do": "Kill a crystalline cloud or [a shimmering meteor|1] for the Rugous Globe", "at": [["a crystalline cloud", "airplane"], ["a shimmering meteor", "airplane"]], "get": ["Rugous Globe"], "note": "Island 3. Also from a gust of wind."},
+   {"do": "Kill a soul carrier or [an essence carrier|1] for the Djinni Blood", "at": [["a soul carrier", "airplane"], ["an essence carrier", "airplane"]], "get": ["Djinni Blood"], "note": "Island 4. Also from a soul tamer, an essence tamer."},
+   {"do": "Kill The Spiroc Lord for the Fine Cloth Raiment", "at": [["The Spiroc Lord", "airplane"]], "get": ["Fine Cloth Raiment"], "note": "Island 5, the lord of the island."},
+   {"do": "Give the three things to Jzil GSix", "at": [["Jzil GSix", "airplane"]], "give": ["Rugous Globe", "Djinni Blood", "Fine Cloth Raiment"], "get": ["Bloodsoaked Raiment"]}
+  ] },
+  { "title": "Heart", "steps": [
+   {"do": "Kill a soul harvester or [an essence harvester|1] for the Imp Statuette", "at": [["a soul harvester", "airplane"], ["an essence harvester", "airplane"]], "get": ["Imp Statuette"], "note": "Island 4."},
+   {"do": "Kill a spiroc banisher or [The Spiroc Guardian|1] for the Obsidian Amulet", "at": [["a spiroc banisher", "airplane"], ["The Spiroc Guardian", "airplane"]], "get": ["Obsidian Amulet"], "note": "Island 5."},
+   {"do": "Kill Bazzt Zzzt for the Pulsating Ruby", "at": [["Bazzt Zzzt", "airplane"]], "get": ["Pulsating Ruby"], "note": "Island 6, the lord of the island."},
+   {"do": "Give the three things to Dugaas Helpyre", "at": [["Dugaas Helpyre", "airplane"]], "give": ["Imp Statuette", "Obsidian Amulet", "Pulsating Ruby"], "get": ["Sphinx Heart Amulet"]}
+  ] },
+  { "title": "Hands", "steps": [
+   {"do": "Kill Bzzazzt or [Bazzzazzt|1] for the Aged Nectar", "at": [["Bzzazzt", "airplane"], ["Bazzzazzt", "airplane"]], "get": ["Aged Nectar"], "note": "Island 6."},
+   {"do": "Kill Gorgalosk for the Gorgon Head", "at": [["Gorgalosk", "airplane"]], "get": ["Gorgon Head"], "note": "Island 3, the lord of the island."},
+   {"do": "Kill a heartsbane drake or [an undine spirit|1] for the Glowing Black Pearl", "at": [["a heartsbane drake", "airplane", [-814, -1035]], ["an undine spirit", "airplane", [-1039, -912]]], "get": ["Glowing Black Pearl"], "note": "Island 7."},
+   {"do": "Kill Noble Dojorn or [Overseer of Air|1] for the Efreeti Great Staff", "at": [["Noble Dojorn", "airplane"], ["Overseer of Air", "airplane"]], "get": ["Efreeti Great Staff"], "note": "From Noble Dojorn on side island 1.5, Overseer of Air on island 4, The Hand of Veeshan on island 8."},
+   {"do": "Give the four things to Dugaas Helpyre", "at": [["Dugaas Helpyre", "airplane"]], "give": ["Aged Nectar", "Gorgon Head", "Glowing Black Pearl", "Efreeti Great Staff"], "get": ["Gorgon Head Staff"]}
+  ] },
+  { "title": "Finger", "steps": [
+   {"do": "Kill a spiroc arbiter or [a spiroc banisher|1] for the White Spiroc Feather", "at": [["a spiroc arbiter", "airplane"], ["a spiroc banisher", "airplane"]], "get": ["White Spiroc Feather"], "note": "Island 5. Also from a spiroc caller, a spiroc expulser."},
+   {"do": "Kill Bazzzazzt or [Bizazzzt|1] for the Nebulous Ruby", "at": [["Bazzzazzt", "airplane"], ["Bizazzzt", "airplane"]], "get": ["Nebulous Ruby"], "note": "Island 6. Also from Bzzzt."},
+   {"do": "Kill Sister of the Spire for the Ring of Veeshan", "at": [["Sister of the Spire", "airplane"]], "get": ["Ring of Veeshan"], "note": "Island 7, the lord of the island."},
+   {"do": "Give the three things to Dugaas Helpyre", "at": [["Dugaas Helpyre", "airplane"]], "give": ["White Spiroc Feather", "Nebulous Ruby", "Ring of Veeshan"], "get": ["Band of Wailing Winds"]}
+  ] }
+ ],
+ "unsure": "Which monsters can have which thing is not fully known: the wiki marks some of the names as not confirmed."
+}

@@ -1,0 +1,60 @@
+{
+ "id": "ranger-sky-tests",
+ "name": "Ranger Plane of Sky Tests",
+ "also": ["Ranger Spirit", "Relinin Skyrunner", "Gordon Treecaller", "Sky quests", "Test of Ranged Attack"],
+ "kind": "quest",
+ "classes": ["Ranger"],
+ "level": "46+",
+ "era": "Classic",
+ "start": ["Ranger Spirit", "airplane"],
+ "rewards": ["Griffon Talon Necklace", "Dark Cloak of the Sky", "Earthshaker's Mantle", "Thunderforged Earring", "Arydryidriyorn", "Windstriker"],
+ "source": "https://wiki.project1999.com/Ranger_Plane_of_Sky_Tests",
+ "checked": "2026-12-30",
+ "about": "Six tests for the servants of the pine. The last one gives the bow Windstriker.",
+ "parts": [
+  { "title": "The tester", "steps": [
+   {"do": "Talk to Ranger Spirit", "at": [["Ranger Spirit", "airplane"]], "say": ["Hail, Ranger Spirit", "I am a true servant of the pine"], "note": "In the room of the quests, below the first island. The key to it is given out by the Key Master."},
+   {"do": "Choose Relinin and hand the book back to Ranger Spirit", "at": [["Ranger Spirit", "airplane"]], "say": ["I choose Relinin Skyrunner", "Hail, Relinin Skyrunner"], "note": "You get a book. Give it back, and Relinin Skyrunner comes. Then name the test: body, defense, the earth."},
+   {"do": "Choose Gordon and hand the book back to Ranger Spirit", "at": [["Ranger Spirit", "airplane"]], "say": ["I choose Gordon Treecaller", "Hail, Gordon Treecaller"], "note": "You get a book. Give it back, and Gordon Treecaller comes. Then name the test: thunder, blade, ranged attack."}
+  ] },
+  { "title": "Body", "steps": [
+   {"do": "Kill a thunder spirit for the Auburn Tessera", "at": [["a thunder spirit", "airplane"]], "get": ["Auburn Tessera"], "note": "Island 1."},
+   {"do": "Kill Protector of Sky for the Ysgaril Root", "at": [["Protector of Sky", "airplane"]], "get": ["Ysgaril Root"], "note": "Island 2, the lord of the island."},
+   {"do": "Kill Gorgalosk for the Griffon Talon", "at": [["Gorgalosk", "airplane"]], "get": ["Griffon Talon"], "note": "Island 3, the lord of the island."},
+   {"do": "Give the three things to Relinin Skyrunner", "at": [["Relinin Skyrunner", "airplane"]], "give": ["Auburn Tessera", "Ysgaril Root", "Griffon Talon"], "get": ["Griffon Talon Necklace"]}
+  ] },
+  { "title": "Defense", "steps": [
+   {"do": "Kill an azarack for the Mithril Disc", "at": [["an azarack", "airplane", [-391, -738]]], "get": ["Mithril Disc"], "note": "Island 2."},
+   {"do": "Kill a gorgalask or [a watchful guard|1] for the Harpy Tongue", "at": [["a gorgalask", "airplane", [410, 470]], ["a watchful guard", "airplane", [880, 309]]], "get": ["Harpy Tongue"], "note": "Island 3. Also from a sprited harpie, an avenging gazer, a heart harpie."},
+   {"do": "Kill Keeper of Souls for the Fine Velvet Cloak", "at": [["Keeper of Souls", "airplane"]], "get": ["Fine Velvet Cloak"], "note": "Island 4, the lord of the island."},
+   {"do": "Give the three things to Relinin Skyrunner", "at": [["Relinin Skyrunner", "airplane"]], "give": ["Mithril Disc", "Harpy Tongue", "Fine Velvet Cloak"], "get": ["Dark Cloak of the Sky"]}
+  ] },
+  { "title": "The Earth", "steps": [
+   {"do": "Kill a crystalline cloud or [a shimmering meteor|1] for the Gridelin Globe", "at": [["a crystalline cloud", "airplane"], ["a shimmering meteor", "airplane"]], "get": ["Gridelin Globe"], "note": "Island 3. Also from a gust of wind."},
+   {"do": "Kill an essence carrier or [a soul tamer|1] for the Dragon Hide Mantle", "at": [["an essence carrier", "airplane"], ["a soul tamer", "airplane"]], "get": ["Dragon-hide Mantle"], "note": "Island 4. Also from an essence tamer, a soul carrier, a soul harvester."},
+   {"do": "Kill The Spiroc Lord for the Spiroc Earth Totem", "at": [["The Spiroc Lord", "airplane"]], "get": ["Spiroc Earth totem"], "note": "Island 5, the lord of the island."},
+   {"do": "Give the three things to Relinin Skyrunner", "at": [["Relinin Skyrunner", "airplane"]], "give": ["Gridelin Globe", "Dragon-hide Mantle", "Spiroc Earth totem"], "get": ["Earthshaker's Mantle"]}
+  ] },
+  { "title": "Thunder", "steps": [
+   {"do": "Kill a soul harvester or [an essence harvester|1] for the Djinni Statuette", "at": [["a soul harvester", "airplane"], ["an essence harvester", "airplane"]], "get": ["Djinni Statuette"], "note": "Island 4. Also from a soul carrier, an essence carrier."},
+   {"do": "Kill a spiroc expulser or [a spiroc revolter|1] for the Spiroc Thunder Totem", "at": [["a spiroc expulser", "airplane"], ["a spiroc revolter", "airplane"]], "get": ["Spiroc Thunder Totem"], "note": "Island 5. Also from a spiroc walker, The Spiroc Guardian."},
+   {"do": "Kill Bazzt Zzzt for the White Gold Earring", "at": [["Bazzt Zzzt", "airplane"]], "get": ["White Gold Earring"], "note": "Island 6, the lord of the island."},
+   {"do": "Give the three things to Gordon Treecaller", "at": [["Gordon Treecaller", "airplane"]], "give": ["Djinni Statuette", "Spiroc Thunder Totem", "White Gold Earring"], "get": ["Thunderforged Earring"]}
+  ] },
+  { "title": "Blade", "steps": [
+   {"do": "Kill a spiroc arbiter or [a spiroc banisher|1] for the Emerald Spiroc Feather", "at": [["a spiroc arbiter", "airplane"], ["a spiroc banisher", "airplane"]], "get": ["Emerald Spiroc Feather"], "note": "Island 5. Also from a spiroc caller, a spiroc expulser, The Spiroc Guardian."},
+   {"do": "Kill Bazzzazzt or [Bizazzzt|1] for the Bitter Honey", "at": [["Bazzzazzt", "airplane"], ["Bizazzzt", "airplane"]], "get": ["Bitter Honey"], "note": "Island 6."},
+   {"do": "Kill Sister of the Spire for the Circlet of Brambles", "at": [["Sister of the Spire", "airplane"]], "get": ["Circlet of Brambles"], "note": "Island 7, the lord of the island."},
+   {"do": "Kill Noble Dojorn or [Overseer of Air|1] for the Efreeti Long Sword", "at": [["Noble Dojorn", "airplane"], ["Overseer of Air", "airplane"]], "get": ["Efreeti Long Sword"], "note": "From Noble Dojorn on side island 1.5, Overseer of Air on island 4, The Hand of Veeshan on island 8."},
+   {"do": "Give the four things to Gordon Treecaller", "at": [["Gordon Treecaller", "airplane"]], "give": ["Emerald Spiroc Feather", "Bitter Honey", "Circlet of Brambles", "Efreeti Long Sword"], "get": ["Arydryidriyorn"]}
+  ] },
+  { "title": "Ranged Attack", "steps": [
+   {"do": "Kill Bzzazzt or [Bazzzazzt|1] for the Thickened Nectar", "at": [["Bzzazzt", "airplane"], ["Bazzzazzt", "airplane"]], "get": ["Thickened Nectar"], "note": "Island 6."},
+   {"do": "Kill a fatestealer drake or [a heartsbane drake|1] for the Sphinx Tallow", "at": [["a fatestealer drake", "airplane", [-1187, -1085]], ["a heartsbane drake", "airplane", [-814, -1035]]], "get": ["Sphinx Tallow"], "note": "Island 7. Also from a windrider drake, a greater sphinx, an undine spirit."},
+   {"do": "Kill Eye of Veeshan for the Shimmering Pearl", "at": [["Eye of Veeshan", "airplane", [-267, -1370]]], "get": ["Shimmering Pearl"], "note": "Island 8, the lord of the island."},
+   {"do": "Kill Noble Dojorn or [Overseer of Air|1] for the Efreeti War Bow", "at": [["Noble Dojorn", "airplane"], ["Overseer of Air", "airplane"]], "get": ["Efreeti War Bow"], "note": "From Noble Dojorn on side island 1.5, Overseer of Air on island 4, The Hand of Veeshan on island 8."},
+   {"do": "Give the four things to Gordon Treecaller", "at": [["Gordon Treecaller", "airplane"]], "give": ["Thickened Nectar", "Sphinx Tallow", "Shimmering Pearl", "Efreeti War Bow"], "get": ["Windstriker"]}
+  ] }
+ ],
+ "unsure": "Which monsters can have which thing is not fully known: the wiki marks some of the names as not confirmed."
+}

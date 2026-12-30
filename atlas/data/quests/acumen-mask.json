@@ -1,0 +1,24 @@
+{
+ "id": "acumen-mask",
+ "name": "Acumen Mask",
+ "also": ["Vilissia", "Patch of Shadow", "Bonechipped Mask", "Darkbone Skull"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "26+",
+ "era": "Classic",
+ "start": ["Vilissia", "soltemple"],
+ "rewards": ["Acumen Mask"],
+ "source": "https://wiki.project1999.com/Acumen_Mask_Quest",
+ "checked": "2026-12-30",
+ "about": "Vilissia makes a mask that gives a wizard insight, out of two other masks, a skull and a patch of shadow.",
+ "parts": [
+  { "title": "The mask", "steps": [
+   {"do": "Talk to Vilissia", "at": [["Vilissia", "soltemple", [434, -80]]], "say": ["Hail, Vilissia", "I wish to know of the acumen mask.", "I am interested in obtaining a mask."]},
+   {"do": "Kill a skeleton monk or [a froglok scryer|1] for the mask", "at": [["a skeleton monk", "guktop", [740, -42]], ["a froglok scryer", "guktop", [244, -465]]], "get": ["Glowing Mask"]},
+   {"do": "Kill a shadowed man for the patch", "at": [["a shadowed man", "commons", [-839, 3746]], ["a shadowed man", "lavastorm", [-920, 735]], ["a shadowed man", "lfaydark", [1784, -505]], ["a shadowed man", "nektulos", [-1565, 788]]], "get": ["Patch of Shadow"]},
+   {"do": "Kill a greater dark bone for the skull", "at": [["a greater dark bone", "unrest", [663, 99]]], "get": ["Darkbone Skull"]},
+   {"do": "Kill a goblin headmaster for the other mask", "at": [["a goblin headmaster", "oot", [-1206, -8574]]], "get": ["Bonechipped Mask"]},
+   {"do": "Give the four things to Vilissia", "at": [["Vilissia", "soltemple", [434, -80]]], "give": ["Glowing Mask", "Patch of Shadow", "Darkbone Skull", "Bonechipped Mask"], "get": ["Acumen Mask"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ]
+}

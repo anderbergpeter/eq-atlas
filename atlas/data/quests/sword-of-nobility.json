@@ -1,0 +1,30 @@
+{
+ "id": "sword-of-nobility",
+ "name": "The Sword of Nobility",
+ "also": ["Ghoulbane", "Ryshon Hunsti", "Kanthuk Ogrebane", "Llara", "Ruathey", "Nobleman's Bag", "Amstaf's Scroll"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "30+",
+ "era": "Velious",
+ "start": ["Ryshon Hunsti", "qey2hh1"],
+ "rewards": ["Ghoulbane"],
+ "source": "https://wiki.project1999.com/The_Sword_of_Nobility",
+ "checked": "2026-12-30",
+ "about": "The story of the paladin Amstaf, told by three people who knew him, and the pieces of the sword he left behind. Also a way to Ghoulbane without the lord of the frogloks.",
+ "parts": [
+  { "title": "The story", "steps": [
+   {"do": "Talk to Ryshon Hunsti", "at": [["Ryshon Hunsti", "qey2hh1", [-4240, -15170]]], "say": ["Hail, Ryshon Hunsti", "I seek enlightenment", "What sword?", "What power?", "I seek the sword of nobility"], "get": ["Note to Kanthuk"], "optional": true, "note": "By the shore in the south east. You can skip the story and go to Ruathey at once."},
+   {"do": "Give the note to Kanthuk Ogrebane", "at": [["Kanthuk Ogrebane", "butcher", [2185, 2995]]], "give": ["Note to Kanthuk"], "say": ["Who is Amstaf Trunolis?", "What battle?", "What courage?", "Who is Ambreen?", "What snowstorm?", "What happened next?", "How did he save you?", "What shelter?", "What slumber?", "What strange image?"], "get": ["A Pendant"], "optional": true, "note": "North of the docks, along the shore."},
+   {"do": "Give the pendant to Llara", "at": [["Llara", "cauldron", [-1750, -940]]], "give": ["A Pendant"], "say": ["Kanthuk gave it to me", "Who was Amstaf?", "What was unusual?", "What did you learn?", "What did you see?", "Who is Ruathey?"], "get": ["Note to Ruathey"], "optional": true, "note": "On a rock outside Unrest."},
+   {"do": "Talk to Ruathey", "at": [["Ruathey", "lavastorm", [-1512, 275]]], "say": ["Hail, Ruathey", "What sword?", "What bag?"], "get": ["Nobleman's Bag"], "note": "Near the way to the Nektulos Forest. Give the note if you have it, but the bag comes without it too."}
+  ] },
+  { "title": "The sword", "steps": [
+   {"do": "Kill [goblins in the keep] for the scroll", "at": [["", "highkeep"]], "get": ["Amstaf's Scroll"], "note": "In the cellar. Any goblin there can have it."},
+   {"do": "Kill a crazed goblin for the blade", "at": [["a crazed goblin", "butcher"]], "get": ["Blade of Nobility"], "note": "At the camp by the stones. Three places."},
+   {"do": "Kill a crazed ghoul for the heart", "at": [["a crazed ghoul", "unrest", [663, 39]]], "get": ["A Ghoul's Heart"], "note": "Very rare. Three places in the house."},
+   {"do": "Kill [skeletons] for the hilt", "at": [["", "najena"]], "get": ["Hilt of the Nobleman"]},
+   {"do": "Combine the four in [the bag]", "at": [["", "lavastorm"]], "give": ["Amstaf's Scroll", "Blade of Nobility", "A Ghoul's Heart", "Hilt of the Nobleman"], "get": ["Ghoulbane"]}
+  ] }
+ ],
+ "unsure": "Came with the Warrens, in the time of Velious."
+}

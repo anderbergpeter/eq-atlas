@@ -1,0 +1,32 @@
+{
+ "id": "monks-of-the-whistling-fist",
+ "name": "Monks of the Whistling Fist",
+ "also": ["Robe of the Lost Circle", "Brother Qwinn", "Brother Zephyl", "Code of Zan Fi", "The Idol", "Targin the Rock", "Raster of Guk"],
+ "kind": "quest",
+ "classes": ["Monk"],
+ "level": "30+",
+ "era": "Classic",
+ "start": ["Brother Qwinn", "southkarana"],
+ "rewards": ["Robe of the Lost Circle"],
+ "source": "https://wiki.project1999.com/Monks_of_The_Whistling_Fist",
+ "checked": "2026-12-30",
+ "about": "Two brothers of a forgotten order wander the world. Give them back a book and an idol, together with your purple headband and red sash, and you may sew their robe. It is also the start of the way to the monk's epic.",
+ "parts": [
+  { "title": "The needle", "steps": [
+   {"do": "Talk to Brother Qwinn", "at": [["Brother Qwinn", "southkarana", [-4833, 3176]]], "say": ["Hail, Brother Qwinn", "What about the Brotherhood of the Lost Circle?", "What Monks of the Whistling Fist?", "What is the Code of Zan Fi?", "I am an interested monk"], "note": "Walks all over the zone, and is not always there."},
+   {"do": "Kill Targin the Rock for the book", "at": [["Targin the Rock", "soldungb", [-533, -345]]], "get": ["Code of Zan Fi"], "note": "To the left of the throne in the room of the kobold king. Rare."},
+   {"do": "Give the book and the purple headband to Brother Qwinn", "at": [["Brother Qwinn", "southkarana", [-4833, 3176]]], "give": ["Code of Zan Fi", "Purple Headband"], "get": ["Needle of the Void"], "note": "See Monk Headband Quests. Brother Qwinn gives the headband back for the needle or the finished robe: Return the headband?"}
+  ] },
+  { "title": "The pattern", "steps": [
+   {"do": "Talk to Brother Zephyl", "at": [["Brother Zephyl", "rathemtn", [-15, -2085]]], "say": ["Hail, Brother Zephyl", "What about the Lost Circle?", "What is the Idol of Zan Fi?", "I am an interested monk"], "note": "Rare. Shares the place with Hasten Bootstrutter."},
+   {"do": "Kill Raster of Guk for the idol", "at": [["Raster of Guk", "gukbottom", [944, -387]]], "get": ["The Idol"], "note": "Very rare, in the room of the minotaur elder. People wait for days."},
+   {"do": "Give the idol and the red sash to Brother Zephyl", "at": [["Brother Zephyl", "rathemtn", [-15, -2085]]], "give": ["The Idol", "Red Sash of Order"], "get": ["Rare Robe Pattern"], "note": "See Monk Sash Quests. Brother Zephyl gives the sash back for the pattern or the robe: Can you return the sash?"}
+  ] },
+  { "title": "The robe", "steps": [
+   {"do": "Kill [shadow wolves] for a pelt", "at": [["a shadow wolf", "ecommons", [645, 2508]], ["a shadow wolf", "nektulos", [2098, 626]]], "get": ["Shadow Wolf Pelt"], "note": "One for each silk, two for the large one."},
+   {"do": "Sew the shadow silk at [a sewing kit]", "at": [["", "soltemple"]], "give": ["Shadow Wolf Pelt", "Silk Swatch", "Spell: Gather Shadows"], "get": ["Shadow Silk"], "note": "One scroll, one swatch and one pelt. Trivial at 36. Two spider silks make the swatch."},
+   {"do": "Sew the robe at [a sewing kit]", "at": [["", "southkarana"]], "give": ["Needle of the Void", "Rare Robe Pattern", "Shadow Silk", "Song: Jonthan's Whistling Warsong"], "get": ["Robe of the Lost Circle"], "note": "The song is sold by the bards. Be good enough at tailoring first: a miss loses it all. A monk with a skill of 36 made it."}
+  ] }
+ ],
+ "unsure": "Since 6 November 2020 the sewing can fail. How much skill it takes is not known: some say trivial at 27, others 36."
+}

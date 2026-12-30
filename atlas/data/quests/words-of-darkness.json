@@ -1,0 +1,24 @@
+{
+ "id": "words-of-darkness",
+ "name": "Words of Darkness",
+ "also": ["Vurgo", "Shadowed Book", "Book of Darkness", "Book of Frost"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "Any",
+ "era": "Classic",
+ "start": ["Vurgo", "soltemple"],
+ "rewards": ["Words of Darkness"],
+ "source": "https://wiki.project1999.com/Words_of_Darkness_Quest",
+ "checked": "2026-12-30",
+ "about": "Vurgo writes a book for necromancers out of three others: one of shadow, one of darkness and one of frost.",
+ "parts": [
+  { "title": "Three books", "steps": [
+   {"do": "Talk to Vurgo", "at": [["Vurgo", "soltemple", [356, 91]]], "say": ["Hail, Vurgo", "What Words of Darkness?", "What word components?"]},
+   {"do": "Kill a shadowed man for the book", "at": [["a shadowed man", "commons", [-839, 3746]], ["a shadowed man", "lavastorm", [-920, 735]], ["a shadowed man", "lfaydark", [1784, -505]], ["a shadowed man", "nektulos", [-1565, 788]]], "get": ["Shadowed Book"], "note": "Very rare, any shadowed man in any zone. Can take hours."},
+   {"do": "Give the book to Vurgo", "at": [["Vurgo", "soltemple", [356, 91]]], "give": ["Shadowed Book"], "get": ["A note"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."},
+   {"do": "Kill Cyanelle for the second book", "at": [["Cyanelle", "lakerathe", [2597, -564]]], "get": ["Book of Darkness"], "note": "In the tower on the island to the north. Eldreth, a wizard of level 49, stands beside and helps."},
+   {"do": "Kill an icy goblin for the third book", "at": [["an icy goblin", "permafrost", [45, -270]]], "get": ["Book of Frost"], "note": "In the middle cell of the jail, one time in five instead of another goblin. The book is rare."},
+   {"do": "Give note, both books and 300 gold to Vurgo", "at": [["Vurgo", "soltemple", [356, 91]]], "give": ["A note", "Book of Darkness", "Book of Frost"], "get": ["Words of Darkness"], "note": "It must be gold. The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ]
+}

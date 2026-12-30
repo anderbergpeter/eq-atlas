@@ -1,0 +1,23 @@
+{
+ "id": "caduceus-of-sacrament",
+ "name": "Caduceus of Sacrament",
+ "also": ["Gavel the Temperant", "Icon of Sacrament", "Ingot of Sacrament"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "Any",
+ "era": "Classic",
+ "start": ["Gavel the Temperant", "soltemple"],
+ "rewards": ["Caduceus of Sacrament"],
+ "source": "https://wiki.project1999.com/Caduceus_of_Sacrament_Quest",
+ "checked": "2026-12-30",
+ "about": "A holy staff from the clerics of the temple. The icon lies in the jail of a castle full of vampires.",
+ "parts": [
+  { "title": "The staff", "steps": [
+   {"do": "Pick up the icon in [the jail]", "at": [["", "mistmoore", [-68, 280]]], "get": ["Icon of Sacrament"]},
+   {"do": "Kill a giant skeleton for the ingot", "at": [["a giant skeleton", "rathemtn", [-600, -1600]]], "get": ["Ingot of Sacrament"], "note": "In the ruins, and darker than the skeletons that usually stand there."},
+   {"do": "Give two enchanted platinum bars, one at a time, to Ostorm", "at": [["Ostorm", "soltemple", [437, -79]]], "give": ["Enchanted Platinum Bar"], "get": ["Magnetized Platinum Bar"], "note": "An enchanter makes them from platinum bars."},
+   {"do": "Give icon, ingot and both bars to Gavel the Temperant", "at": [["Gavel the Temperant", "soltemple", [417, 36]]], "give": ["Icon of Sacrament", "Ingot of Sacrament", "Magnetized Platinum Bar"], "get": ["Caduceus of Sacrament"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ],
+ "unsure": "The wiki does not write out what you say to Gavel."
+}

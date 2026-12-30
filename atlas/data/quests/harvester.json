@@ -1,0 +1,25 @@
+{
+ "id": "harvester",
+ "name": "Harvester",
+ "also": ["Vurgo", "Shadowed Scythe", "A shadowed knife", "A fungus eye"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Vurgo", "soltemple"],
+ "rewards": ["Harvester"],
+ "source": "https://wiki.project1999.com/Harvester_Quest",
+ "checked": "2026-12-30",
+ "about": "Vurgo in the temple can forge a scythe for a necromancer, but first wants one from a shadowed man.",
+ "parts": [
+  { "title": "The scythe", "steps": [
+   {"do": "Talk to Vurgo", "at": [["Vurgo", "soltemple", [356, 91]]], "say": ["Hail, Vurgo", "What harvester?", "What scythe components?"]},
+   {"do": "Kill a shadowed man for the scythe", "at": [["a shadowed man", "commons", [-839, 3746]], ["a shadowed man", "lavastorm", [-920, 735]], ["a shadowed man", "lfaydark", [1784, -505]], ["a shadowed man", "nektulos", [-1565, 788]]], "get": ["Shadowed Scythe"], "note": "It fades away when you log out, so hand it in the same evening."},
+   {"do": "Give the scythe to Vurgo", "at": [["Vurgo", "soltemple", [356, 91]]], "give": ["Shadowed Scythe"], "get": ["A note"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."},
+   {"do": "Kill Mortuary Fungus for the eye", "at": [["Mortuary Fungus", "unrest", [661, 83]]], "get": ["A fungus eye"], "note": "In the cellar, behind the false wall."},
+   {"do": "Kill a goblin headmaster for the knife", "at": [["a goblin headmaster", "oot", [-1206, -8574]]], "get": ["A shadowed knife"]},
+   {"do": "Buy a fire opal from Genni", "at": [["Genni", "soltemple", [434, -65]]], "get": ["Fire Opal"], "note": "Give Genni 550 gold: gold, not platinum."},
+   {"do": "Give note, eye, knife and opal to Vurgo", "at": [["Vurgo", "soltemple", [356, 91]]], "give": ["A note", "A fungus eye", "A shadowed knife", "Fire Opal"], "get": ["Harvester"], "note": "All at once."}
+  ] }
+ ]
+}

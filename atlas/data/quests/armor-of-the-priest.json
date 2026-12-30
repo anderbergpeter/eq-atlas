@@ -1,0 +1,52 @@
+{
+ "id": "armor-of-the-priest",
+ "name": "Armor of the Priest Quests",
+ "also": ["Gavel the Temperant", "Blaize the Radiant", "Icon of the Penitent", "Ingot of the Penitent", "Lianna's Flute", "Turgan's Note"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "35+",
+ "era": "Classic",
+ "start": ["Gavel the Temperant", "soltemple"],
+ "rewards": ["Greaves of the Penitent", "Vambraces of the Fervent", "Boots of the Reliant", "Gauntlets of the Ardent", "Chestplate of the Constant", "Bracers of the Reverent"],
+ "source": "https://wiki.project1999.com/Armor_of_the_Priest_Quests",
+ "checked": "2026-12-30",
+ "about": "Two clerics in the Temple of Solusek Ro make six pieces of armor. Each wants an icon and an ingot, hidden far apart, and platinum bars that the wizards of the temple have worked on.",
+ "parts": [
+  { "title": "Greaves", "steps": [
+   {"do": "Kill Maugarim for the icon", "at": [["Maugarim", "kerraridge", [-470, -285]]], "get": ["Icon of the Penitent"], "note": "A necromancer on the island of the tigers. Hits hard."},
+   {"do": "Pick up the ingot in [Upper Guk]", "at": [["", "guktop", [200, -500]]], "get": ["Ingot of the Penitent"]},
+   {"do": "Give an enchanted platinum bar to Ostorm", "at": [["Ostorm", "soltemple", [437, -79]]], "give": ["Enchanted Platinum Bar"], "get": ["Magnetized Platinum Bar"], "note": "An enchanter makes them from platinum bars."},
+   {"do": "Give icon, ingot and bar to Blaize the Radiant", "at": [["Blaize the Radiant", "soltemple", [417, -23]]], "give": ["Icon of the Penitent", "Ingot of the Penitent", "Magnetized Platinum Bar"], "get": ["Greaves of the Penitent"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Vambraces", "steps": [
+   {"do": "Give a Tumpy Tonic to Jovan", "at": [["Jovan", "highpass", [-199, 24]]], "give": ["Tumpy Tonic"], "get": ["Icon of the Fervent"], "note": "Upstairs in the inn called The Lumberyard."},
+   {"do": "Kill Gull Skytalon for the ingot", "at": [["Gull Skytalon", "oot", [1785, 4071]]], "get": ["Ingot of the Fervent"], "note": "The largest aviak on their island. Comes back after eight hours."},
+   {"do": "Give an enchanted platinum bar to Vilissia", "at": [["Vilissia", "soltemple", [434, -80]]], "give": ["Enchanted Platinum Bar"], "get": ["Vulcanized Platinum Bar"], "note": "An enchanter makes them from platinum bars."},
+   {"do": "Give icon, ingot and bar to Blaize the Radiant", "at": [["Blaize the Radiant", "soltemple", [417, -23]]], "give": ["Icon of the Fervent", "Ingot of the Fervent", "Vulcanized Platinum Bar"], "get": ["Vambraces of the Fervent"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Boots", "steps": [
+   {"do": "Pick up the note in [the burnt hut]", "at": [["", "kithicor", [1700, 1100]]], "get": ["Turgan's Note"]},
+   {"do": "Give the note to Turgan", "at": [["Turgan", "lakerathe", [3641, 149]]], "give": ["Turgan's Note"], "get": ["Icon of the Reliant"]},
+   {"do": "Pick up the ingot on [a tree stump]", "at": [["", "kithicor", [-90, 3300]]], "get": ["Ingot of the Reliant"], "note": "Jump to the stump from the fallen tree beside it."},
+   {"do": "Give icon, ingot and an enchanted platinum bar to Blaize the Radiant", "at": [["Blaize the Radiant", "soltemple", [417, -23]]], "give": ["Icon of the Reliant", "Ingot of the Reliant", "Enchanted Platinum Bar"], "get": ["Boots of the Reliant"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Gauntlets", "steps": [
+   {"do": "Kill Boondin Babbinsbort for the icon", "at": [["Boondin Babbinsbort", "befallen", [-814, -206]]], "get": ["Icon of the Ardent"], "note": "A gnome necromancer on the third floor."},
+   {"do": "Pick up the ingot on [the river bed]", "at": [["", "everfrost", [2984, -5716]]], "get": ["Ingot of the Ardent"], "note": "Very hard to see. Bring something to breathe with."},
+   {"do": "Give an enchanted platinum bar to Genni", "at": [["Genni", "soltemple", [434, -65]]], "give": ["Enchanted Platinum Bar"], "get": ["Galvanized Platinum Bar"], "note": "An enchanter makes them from platinum bars."},
+   {"do": "Give icon, ingot and bar to Blaize the Radiant", "at": [["Blaize the Radiant", "soltemple", [417, -23]]], "give": ["Icon of the Ardent", "Ingot of the Ardent", "Galvanized Platinum Bar"], "get": ["Gauntlets of the Ardent"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Chestplate", "steps": [
+   {"do": "Kill Sludge Dankmire for the icon", "at": [["Sludge Dankmire", "runnyeye", [9, -1]]], "get": ["Icon of the Constant"], "note": "Under water in the fountain on the fourth level."},
+   {"do": "Kill Dwigus Lowater for the ingot", "at": [["Dwigus Lowater", "cauldron", [-558, -463]]], "get": ["Ingot of the Constant"], "note": "Walks on the island in the middle, instead of a scalded rat."},
+   {"do": "Give two enchanted platinum bars, one at a time, to Genni", "at": [["Genni", "soltemple", [434, -65]]], "give": ["Enchanted Platinum Bar"], "get": ["Galvanized Platinum Bar"], "note": "An enchanter makes them from platinum bars."},
+   {"do": "Give icon, ingot and both bars to Gavel the Temperant", "at": [["Gavel the Temperant", "soltemple", [417, 36]]], "give": ["Icon of the Constant", "Ingot of the Constant", "Galvanized Platinum Bar"], "get": ["Chestplate of the Constant"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Bracers", "steps": [
+   {"do": "Kill Regis the Reverent for the ingot", "at": [["Regis the Reverent", "northkarana", [1450, -1560]]], "get": ["Ingot of the Reverent"], "note": "Comes when Zahal the Vile is killed. Has the flute for the next step too."},
+   {"do": "Give the flute to Lianna Ferasa", "at": [["Lianna Ferasa", "rathemtn", [3989, 1477]]], "give": ["Lianna's Flute"], "get": ["Icon of the Reverent"], "note": "Only the flute! Anything else you give is lost."},
+   {"do": "Give icon, ingot and two enchanted platinum bars to Gavel the Temperant", "at": [["Gavel the Temperant", "soltemple", [417, 36]]], "give": ["Icon of the Reverent", "Ingot of the Reverent", "Enchanted Platinum Bar"], "get": ["Bracers of the Reverent"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ],
+ "unsure": "The wiki does not write out what you say to the two clerics."
+}

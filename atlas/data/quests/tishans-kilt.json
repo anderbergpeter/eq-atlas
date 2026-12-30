@@ -1,0 +1,25 @@
+{
+ "id": "tishans-kilt",
+ "name": "Tishan's Kilt",
+ "also": ["Vilissia", "Trankia", "Martar IceBear", "Warthread Kilt", "Shadowed Ball"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "32+",
+ "era": "Classic",
+ "start": ["Vilissia", "soltemple"],
+ "rewards": ["Tishan's Kilt"],
+ "source": "https://wiki.project1999.com/Tishan's_Kilt_Quest",
+ "checked": "2026-12-30",
+ "about": "The kilt of a great wizard is kept by a barbarian in the snow, whose brother was betrayed in the caverns of Guk.",
+ "parts": [
+  { "title": "The brother", "steps": [
+   {"do": "Talk to Vilissia", "at": [["Vilissia", "soltemple", [434, -80]]], "say": ["Hail, Vilissia", "What Tishan's kilt?"]},
+   {"do": "Kill a shadowed man for the ball", "at": [["a shadowed man", "commons", [-839, 3746]], ["a shadowed man", "lavastorm", [-920, 735]], ["a shadowed man", "lfaydark", [1784, -505]], ["a shadowed man", "nektulos", [-1565, 788]]], "get": ["Shadowed Ball"]},
+   {"do": "Give the ball to Trankia", "at": [["Trankia", "everfrost", [3031, -2381]]], "say": ["I will avenge your brother."], "give": ["Shadowed Ball"], "get": ["A Tattered Note"], "note": "In the north. Keep the note."},
+   {"do": "Kill a froglok shinta warrior for the head", "at": [["a froglok shinta warrior", "guktop", [1424, 344]]], "get": ["Barbarian Head"], "note": "This head is that of Wulfthan."},
+   {"do": "Give the head to Trankia", "at": [["Trankia", "everfrost", [3031, -2381]]], "give": ["Barbarian Head"], "get": ["A Tattered Note"], "note": "A second note. Keep this one too."},
+   {"do": "Kill Martar IceBear for the kilt", "at": [["Martar IceBear", "everfrost", [2356, -5320]]], "get": ["Warthread Kilt"], "note": "Level 32. Mostly not there, and walks all over the zone."},
+   {"do": "Give the kilt and both notes to Trankia", "at": [["Trankia", "everfrost", [3031, -2381]]], "give": ["Warthread Kilt", "A Tattered Note"], "get": ["Tishan's Kilt"]}
+  ] }
+ ]
+}

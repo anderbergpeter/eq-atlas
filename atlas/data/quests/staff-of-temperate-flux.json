@@ -1,0 +1,24 @@
+{
+ "id": "staff-of-temperate-flux",
+ "name": "Staff of Temperate Flux",
+ "also": ["Gardern", "Heart of Fire", "Heart of Frost", "Rod of Bone"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Gardern", "soltemple"],
+ "rewards": ["Staff of Temperate Flux"],
+ "source": "https://wiki.project1999.com/Staff_of_Temperate_Flux_Quest",
+ "checked": "2026-12-30",
+ "about": "The staff that every wizard wants: it makes a creature weaker against fire and cold, again and again, without mana.",
+ "parts": [
+  { "title": "The staff", "steps": [
+   {"do": "Talk to Gardern", "at": [["Gardern", "soltemple", [433, -61]]], "say": ["Hail, Gardern", "What lore to the staff?", "I am interested in the staff."]},
+   {"do": "Give a lambent stone to Romar Sunto", "at": [["Romar Sunto", "soltemple", [393, 90]]], "give": ["Lambent Stone"], "get": ["Darkwood Staff"], "note": "Hill giants and griffons drop the stone."},
+   {"do": "Kill inferno goblin wizard for the heart", "at": [["inferno goblin wizard", "soldunga", [-743, -614]]], "get": ["Heart of Fire"], "note": "Beyond the bridge, and sees the invisible."},
+   {"do": "Kill a goblin wizard for the other heart", "at": [["a goblin wizard", "permafrost", [357, 340]]], "get": ["Heart of Frost"]},
+   {"do": "Kill a stone skeleton for the rod", "at": [["a stone skeleton", "lakerathe", [-45, -1231]]], "get": ["Rod of Bone"], "note": "The hardest part. Two of them in a tower in the south east, each with an elemental that roots you. Bring a friend."},
+   {"do": "Give staff, both hearts and the rod to Gardern", "at": [["Gardern", "soltemple", [433, -61]]], "give": ["Darkwood Staff", "Heart of Fire", "Heart of Frost", "Rod of Bone"], "get": ["Staff of Temperate Flux"], "note": "You can use it from level 20. The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ]
+}
