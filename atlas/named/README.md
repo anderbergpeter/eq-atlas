@@ -279,9 +279,9 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `kerran`, `basilisk`, `rat` | Shazda Kaekwon; Petrifin of the Rathe Mountains; Flotsam and Jetsam of Dagnor's Cauldron |
 | `armadillo`, `wasp` | Dunedigger of the Northern Desert of Ro; Crookstinger of the Lesser Faydark |
 | `person-vampire`, `person-vampiress` | the vampires of Castle Mistmoore; `gear` coat or shirt, elf, fangs, sword |
-| `person-knight`, `person-mage`, `person-lady` | people and elves in plate, in a buttoned robe, and in a gown, a red dress or mail; `gear` elf (pointed ears), sword, tabard, gown, sleeves, hood, red, mail, dagger |
-| `townsman` | the men who keep a shop, a man of 8.0 at `size` 1.24; `gear` tunic or shirt, apron (crest), vest, jerkin, scroll, cord, sash, cuffs, knee or long (breeches), shoes, boots, gaiters, straps, hair short, bowl or mane, `elf` ears, `bare` breast, beard, tache, goatee, patch, axe, bow, shield |
-| `townswoman` | the women who keep a shop, 8.0 at `size` 1.29; `gear` blouse, bodice, skirt, apron, sash, buckle, drape, jacket, ends (of the sash), corset, collar, breeches, hair long or bob (fringe), diadem, choker, flute, `elf` ears |
+| `person-knight`, `person-mage`, `person-lady` | people and elves in plate, in a buttoned robe, and in a gown, a red dress or mail; `gear` elf (pointed ears), sword, tabard, `helm` (with two horns), gown, sleeves, hood, red, mail, dagger |
+| `townsman` | the men who keep a shop, a man of 8.0 at `size` 1.24; `gear` tunic or shirt, apron (crest), vest, jerkin, scroll, cord, sash, cuffs, knee or long (breeches), shoes, boots, gaiters, straps, hair short, bowl or mane, `elf` ears, `bare` breast, beard, tache, goatee, patch, axe, bow, shield; on a shirt with long breeches: `studs` (rows of studs, a red laced strip and stripes, the leather of the dark elves), `yoke` (pale strips and a red piece, their chain), `star` (of a crusader) |
+| `townswoman` | the women who keep a shop, 8.0 at `size` 1.29; `gear` blouse, bodice, skirt, apron, sash, buckle, drape, jacket, ends (of the sash), corset, collar, breeches, hair long or bob (fringe), diadem, choker, flute, `elf` ears, `gilt` (bands of gold on corset and breeches), `hose` |
 | `shortman`, `shortwoman` | the same clothes on dwarves and coldain, 5.5 at `size` .93; the men have a `longbeard` too |
 | `ogress`, `trollwoman` | the women of Oggok and Grobb; `trollwoman` is built on `troll` (`troll(name, { lady: true })`) and is bald as he is |
 | `othmir` | the otters of Cobalt Scar in their white hooded coats |

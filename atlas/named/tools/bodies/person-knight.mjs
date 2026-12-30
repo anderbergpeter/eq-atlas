@@ -1,5 +1,5 @@
 // A dark elf in full plate, as Ambassador D'Vinn: blue black skin, white hair swept back, a breastplate with a ridge, plates on arms and legs, and a red
-// tabard from the belt. gear: `elf`, `sword`, `tabard`.
+// tabard from the belt. gear: `elf`, `sword`, `tabard`, `helm` (with horns, as Dragoon Szorn).
 import { add, sub, mul, norm, lerp, clamp, smooth, ball, egg, limb, tube, ring, frame } from '../sculpt.mjs';
 import { man, sweep, over, X, both } from './folkkit.mjs';
 import { fb, wear, front, line, belt, boots, cuff, robe, folds } from './wearkit.mjs';
@@ -24,6 +24,9 @@ export default () => {
   const Ga = B.piece('gauntlets', { cell: .019, slot: 'plate', tris: [3600, 720], soft: .04, k: .02 }); B.hands(Ga, null, .64, 1.18, [.75, 1.0], 0, { hold: { sword: { h: .036, carry: ready() } } }); both((q, z) => { const e = X(q, J.el), w = X(q, J.wr); Ga.add(limb(lerp(e, w, .84), w, .128, .098), 'farm' + z, .03); }); Ga.paint = wear(8, 1.0, .9);
   const Le = B.piece('belt', { cell: .017, slot: 'leather', tris: [1400, 280], k: 0 }); belt(Le, 3.62, .525, .060, .030, .90); E.add(ring([0, 3.60, .515], [0, 0, 1], .075, .020), 'root');
   const Ta = B.piece('tabard', { cell: .022, slot: 'cloth', tris: [2200, 440], soft: .07, part: 'tabard' }); robe(Ta, { y1: 3.60, y0: 1.60, w: [.58, .66], d: [.60, .66], th: .020, folds: .03, n: 13 }); Ta.keep((x, y, z) => Math.abs(x) - .25 - .04 * smooth(3.4, 1.8, y)); Ta.paint = folds(17, .62, .6, .30);
+  // a helmet with two horns that stand up from the brow
+  { const T = B.T, H = B.piece('helm', { cell: .017, slot: 'plate', tris: [3400, 640], soft: .03, k: .01, part: 'helm' }), G = B.piece('helm-horns', { cell: .013, slot: 'edge', tris: [1600, 300], k: 0, part: 'helm' }), a = T.egg([0, .13, -.07], [.375, .405, .445]), b = T.egg([0, .13, -.07], [.345, .375, .415]); H.add((x, y, z) => Math.max(a(x, y, z), -b(x, y, z), T([0, -.20, 0])[1] - y), 'head').add(T.limb([0, .10, -.10], [0, -.30, -.16], .34, .32), 'head', .02).cut(T.limb([0, .10, -.10], [0, -.60, -.16], .315, .30), 0).cut(T.egg([0, -.16, .36], [.225, .285, .30]), .01).add(T.tube([[0, .42, .27], [0, .22, .365], [0, -.02, .385]], [.045, .036, .026], { n: 12 }), 'head', .01); H.paint = P.paint;
+    G.add(T.tube([[-.24, .02, .27], [-.17, .15, .335], [0, .20, .372], [.17, .15, .335], [.24, .02, .27]], .022, { n: 18 }), 'head'); for (const q of [-1, 1]) G.add(T.tube([[q * .15, .40, .18], [q * .23, .56, .20], [q * .235, .72, .17], [q * .19, .86, .12]], [.070, .056, .036, .004], { n: 16 }), 'head'); G.paint = E.paint; }
   sword(B, B.grip.swordR, { L: 2.35, w: .068, guard: .22, tip: .30 });
   return B;
 };
