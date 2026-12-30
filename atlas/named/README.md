@@ -356,10 +356,13 @@ One unit is one foot and the feet stand at `y`.
 With the button on *Original* the people of a zone wear the bodies of the game itself. Those files are Daybreak's: they lie in `atlas/orig/people/`, which git ignores, and
 never come into this repository. What is here is only how to read and draw them.
 
-- `client.json` says who wears what: `"sylia-windlehands": ["ELF", 1, 0, 5, 5.0]` is body, dress, head, face and size, and after that, for those who hold something, what is in
-  the right and in the left hand (the numbers of the client's `IT…` models). Dress 0 is plain clothes, 1 leather, 2 chain, 3 plate; for a monster it is the kind.
+- `client.json` says who wears what: `"sylia-windlehands": ["ELF", 1, 0, 5, 5.0]` is body, dress, head, face and size. After that, for those who need it: what is in the right
+  and in the left hand (the numbers of the client's `IT...` models), the dress of chest, arms, wrists, hands, legs and feet where they differ from each other, and the colours that
+  the cloth is dyed in, seven times six hex digits (helmet, chest, arms, wrists, hands, legs, feet; `ffffff` is undyed). Dress 0 is plain clothes, 1 leather, 2 chain, 3 plate,
+  10 to 16 robes, 17 to 23 the armour of Velious; for a monster it is the kind. `from` names the file of the client for a body that lies in several.
 - `node atlas/tools/orig/people.mjs gfaydark` reads the bodies, their standing movement and their textures out of the client on this computer and writes them to `atlas/orig/people/`.
-  Name every zone that is to be there. It tells who has no body in `client.json` yet.
+  Name every zone that is to be there, all in one call: bodies and textures are shared between zones. It tells who has no body in `client.json` yet.
+  A zone may have its own pictures for a body (the fairy dragons of the Plane of Sky are pink); such a look has `@zone` in its name.
 - `original.js` draws them. `figures.js` asks it first, and it gives nothing back for whoever keeps our own look. A body is drawn at size / 5, as ours are.
 - `?orig` in the address of the gallery shows them there, and beside `?open` in the address of the atlas.
 
