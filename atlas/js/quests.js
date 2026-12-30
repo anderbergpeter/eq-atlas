@@ -36,13 +36,13 @@ export class Quests {
   _fill(box, title, at) { this.load().then(() => { if (!box?.isConnected) return; const l = this.list.map((q) => [q, at(q)]).filter((x) => x[1]?.length); if (!l.length) return; box.innerHTML = `<h3>${title}</h3><div class="links">${l.map(([q, n]) => `<button data-q="${esc(q.id)}" data-n="${n[0]}"><span></span>${esc(q.name)}<small>${steps(n)}</small></button>`).join('')}</div>`; box.querySelectorAll('[data-q]').forEach((b) => { b.onclick = () => this.open(b.dataset.q, +b.dataset.n, false); }); this.hints(box); }).catch((e) => console.error('quests', e)); }
 
   // ---- the search: [rank, row], as the other finds in ui.js
-  find(t) { if (!this.list || t.length < 2) return []; const w = t.split(/\s+/), fits = (s) => { const k = plain(s); return w.every((x) => k.includes(x)); }, out = [], few = [];
+  find(t) { if (!this.list || t.length < 2) return []; const w = t.split(/\s+/), fits = (s) => { const k = plain(s); return w.every((x) => k.includes(x)); }, out = [], few = [], gifts = []; /* the last are gathered by _one() in ui.js, one row for each item */
     if (t.length > 2 && ['quests', 'epics', 'all quests'].some((k) => k.startsWith(t))) out.push([0, { long: 'All quests', quests: true, small: `${this.list.length} so far` }]);
-    for (const q of this.list) { const n = plain(q.name); if (w.every((x) => q.key.includes(x))) out.push([n.startsWith(t) ? 0 : n.split(' ').some((x) => x.startsWith(t)) ? 1 : 2, { long: q.name, quest: q.id, small: `${KIND[q.kind] || 'Quest'}, ${q.rewards.join(', ') || 'no reward known'}` }]);
-      if (t.length < 3) continue; for (const r of q.rewards) if (fits(r) && r !== q.name) out.push([1.4, { long: r, quest: q.id, small: `Reward of ${q.name}` }]);
+    for (const q of this.list) { const n = plain(q.name); if (w.every((x) => q.key.includes(x))) out.push([n.startsWith(t) ? 0 : n.split(' ').some((x) => x.startsWith(t)) ? 1 : 2, { long: q.name, quest: q.id, key: n, small: `${KIND[q.kind] || 'Quest'}, ${q.rewards.join(', ') || 'no reward known'}` }]);
+      if (t.length < 3) continue; for (const r of q.rewards) if (fits(r)) gifts.push([1.4, { long: r, quest: q.id, gives: true, of: q.name }]);
       for (const z in q.who) for (const [who, n] of Object.entries(q.who[z])) if (who && fits(who) && !this.figure(who, z)) few.push([2.2, { long: who, quest: q.id, step: n[0], small: `${q.name}, ${this.app.Z[z].long}` }]);
-      for (const i of q.items) if (fits(i)) few.push([2.6, { long: i, quest: q.id, item: i, small: `Needed for ${q.name}` }]); }
-    return out.concat(few.slice(0, 12)); }
+      for (const i of q.items) if (fits(i)) gifts.push([2.6, { long: i, quest: q.id, item: i, of: q.name }]); }
+    return out.concat(few.slice(0, 12), gifts); }
   async pick(z) { if (z.quests) return this.book(); let n = z.step || 0; if (z.item) { const q = await this.quest(z.quest); n = q.steps.findIndex((s) => s.get?.includes(z.item) || s.give?.includes(z.item)) + 1; } this.open(z.quest, n, n > 0); }
 
   // ---- the steps ticked off. They are kept only in this browser, written at the first tick and removed with the last, and never sent anywhere
