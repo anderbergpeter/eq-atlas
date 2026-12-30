@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.165",
+  "at": "2026-12-30T22:06Z",
+  "new": [
+   "Find from zone line: the card of everybody named in Old Sebilis has a button that flies you from the zone line to where they live, along a yellow line. The line stays, so you can walk it yourself, and it says where to drop down and where to go through a wall",
+   "On foot you see from the height of a human again"
+  ]
+ },
+ {
   "v": "0.1.164",
   "at": "2026-12-30T21:45Z",
   "new": [
