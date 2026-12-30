@@ -230,7 +230,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `treant`, `satyr`, `unicorn`, `totem`, `brownie` | Fayl Everstrong and the other treants, Prince Thirneg, Galiel Spirithoof, Undogo Digolo and Ordro of the Plane of Growth; Lithiniath |
 | `icekobold`, `gargoyle` | the Icepaw kobolds and the gargoyles of Velketor's Labyrinth |
 | `raptor`, `drixie`, `holgresh` | Rapticor, Lord Prismwing and Grand Vizier Poolakacha`tei of the Wakening Land |
-| `halfling` | Bristlebane and the thieves of the Plane of Mischief; `gear` tunic, bowl (smooth hair), or laced, vest, sash, gloves, hat, mask, short; the shopkeepers of Rivervale coat, waistcoat, bow, thin |
+| `halfling` | Bristlebane and the thieves of the Plane of Mischief; `gear` tunic, bowl (a shaggy mop), grin (the face of Bristlebane), shoes, or laced, vest, sash, gloves, hat, mask, short; the shopkeepers of Rivervale coat, waistcoat, bow, thin |
 | `flower` | Posie the Librarian and the man eating plants of Kunark |
 | `ratman` | the Chetari and the Paebala of the Dragon Necropolis; `gear` vest, hook |
 | `ulthork`, `seahorse` | Ulth the Enraged and Fellspine of the Siren's Grotto |
