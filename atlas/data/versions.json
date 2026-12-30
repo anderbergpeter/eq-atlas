@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.153",
+  "at": "2026-12-30T17:06Z",
+  "new": [
+   "43 small creatures have the size they have in the game: bats, spiders, beetles and piranhas are larger, most fish smaller",
+   "Nobody is hidden by mistake any more while the land around them is still loading"
+  ]
+ },
+ {
   "v": "0.1.152",
   "at": "2026-12-30T15:50Z",
   "new": [

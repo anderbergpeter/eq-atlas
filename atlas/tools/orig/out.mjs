@@ -1,0 +1,13 @@
+// What of the original look goes out with the site: the zones named in data/original.json, and nothing at all while that list is empty.
+// The files themselves are not in git (see .gitignore), so the site takes them from this computer: site.mjs asks files() for them, stamp.mjs asks stamp().
+import fs from 'node:fs'; import path from 'node:path'; import { createHash } from 'node:crypto';
+const A = path.resolve(import.meta.dirname, '../..'), O = path.join(A, 'orig'), J = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
+export const zones = () => J(path.join(A, 'data/original.json')).zones;
+/** [{ to: 'orig/…', from: a file } or { to, text }]: the houses of these zones, and those who stand there with their bodies and pictures. The two lists say only what goes out */
+export function files() { const Z = zones(), out = []; if (!Z.length) return out; const add = (f) => { const from = path.join(O, f); if (!fs.existsSync(from)) throw new Error('orig/' + f + ' is not there'); out.push({ to: 'orig/' + f, from }); };
+  const S = J(path.join(O, 's/index.json')); for (const z of Z) { if (!S[z]) throw new Error('no original houses of ' + z); add(`s/${z}.bin`); add(`s/raw/${z}.webp`); add(`s/fine/${z}.webp`); } out.push({ to: 'orig/s/index.json', text: JSON.stringify(Object.fromEntries(Z.map((z) => [z, S[z]]))) });
+  const P = J(path.join(O, 'people/index.json')), at = new Map(); for (const f of ['named', 'vendors', 'quests']) { const p = path.join(A, 'named', f + '.json'); if (fs.existsSync(p)) for (const l of Object.values(J(p))) if (Array.isArray(l)) for (const e of l) if (e?.id && e.zone) at.set(e.id, e.zone); }
+  const who = Object.fromEntries(Object.entries(P.who).filter(([id]) => Z.includes(at.get(id)))), bodies = {}, pics = new Set(); for (const [code, , , look] of Object.values(who)) { const B = P.bodies[code], b = bodies[code] ||= { ...B, looks: {} }; b.looks[look] = B.looks[look]; for (const n of B.looks[look]) if (n) pics.add(n); }
+  for (const c in bodies) add(`people/${c}.bin`); for (const n of pics) { add(`people/raw/${n}.png`); if (P.fine) add(`people/fine/${n}.${P.fine}`); } out.push({ to: 'orig/people/index.json', text: JSON.stringify({ who, bodies, ...(P.fine ? { fine: P.fine } : {}) }) }); return out; }
+export function stamp() { const l = files(); if (!l.length) return; const h = createHash('sha1'); for (const f of l) { h.update(f.to); h.update(f.text ?? fs.readFileSync(f.from)); } return h.digest('hex').slice(0, 10); }
+if (process.argv[1] === import.meta.filename) { const l = files(); console.log(zones().length, 'zones,', l.length, 'files,', (l.reduce((a, f) => a + (f.text?.length ?? fs.statSync(f.from).size), 0) / 1e6).toFixed(1), 'MB, stamp', stamp()); }
