@@ -174,7 +174,7 @@ Places come from the P99 wiki. Seventeen in the Plane of Mischief have no usable
 
 A spawn of the game has a size, and the client draws its figure at **size / 5** of the figure's own measure. Most figures are 6 to 7 feet at that
 measure, so a man (size 6) is 8 feet high in the world of the game, a gnome (3) 4, an ogre (9) 11.5, a hill giant (24) 32, King Tormax (25) 33 and
-Allizewsaur (35) about 60. The rule was found by others ([zonewright](https://github.com/rbraunm/zonewright)) and holds here: spawns stand
+Allizewsaur (35) about 70: the client draws a lizard man half as large again while it stands. The rule was found by others ([zonewright](https://github.com/rbraunm/zonewright)) and holds here: spawns stand
 3.125 × size / 5 over their floor, and the rooms of the zones are just high enough for those who live in them.
 
 The dragons of the old kind, the wurms and the shade of Jaled Dar have one size whatever their spawn says: 80 feet long and 36 high for the
@@ -289,7 +289,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `ranger-lady` | women in leather: wood elves (`halter`, `tights`; or `corset`, `sleeves`, `bracers`, `trousers`, `boots`), dark elves (`coat`, `gilt`, `slashed`), humans (`corset`, `gloves`, `trousers`, `wraps`, `shoes`) and `mail` |
 | `barbarian-lady` | the women of Halas: `top`, `skirt`, `belt`, `shoes`; or `wrap`, `rings`, `tartan`, `boots`, `paint`; armed `leather` or `cuirass`, `greaves`, `edge`, `trews` |
 | `dwarf-man`, `dwarf-lady` | Kaladim: `shirt`, `overall`, `plaid`, `stockings`, `shoes`, or `vest`, `wraps`, `belt`, `trousers`; she `shirt`, `smock`, `flaps`, `trousers`, `fur`, `boots`, or `vest`, `yoke`, `gloves`. Thurgadin: `tee`, `furvest`, `bandages`, `cuffs`, `tattoo`; she `tank`, `sleeves`, `belt`, `shorts`, `hose`, `necklace` |
-| `fighter` | men of the towns who go armed: `cuirass` and `banded`, or `chain`, `trousers` and `greaves`; `belt`, `bracers`, `shoes`, `boots` |
+| `fighter` | men of the towns who go armed: `cuirass` and `banded`, or `hauberk` and `mailhose`, or `chain`, `trousers` and `greaves`; `belt`, `bracers`, `shoes`, `boots` |
 | `ogress`, `trollwoman` | the women of Oggok and Grobb; `ogress` has `gear` tunic, hide, mesh, none is the dress of the shops; `trollwoman` is built on `troll` (`troll(name, { lady: true })`) and is bald as he is |
 | `othmir` | the otters of Cobalt Scar in their white hooded coats |
 | `goblin` | the goblins of Solusek's Eye; `gear` sword |
