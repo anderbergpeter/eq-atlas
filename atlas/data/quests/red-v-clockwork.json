@@ -1,0 +1,23 @@
+{
+ "id": "red-v-clockwork",
+ "name": "Red V Clockwork",
+ "also": ["Manik Compolten", "Drekon Vebnebber", "Red V", "Red 5", "Bull Smasher", "Iony's Absorber", "obsolete model"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "8+",
+ "era": "Classic",
+ "start": ["Manik Compolten", "akanon"],
+ "rewards": ["Bull Smasher", "Iony's Absorber", "A piece of small patchwork armor"],
+ "source": "https://wiki.project1999.com/Red_V_Clockwork",
+ "checked": "2026-12-29",
+ "about": "They say that a broken clockwork has put itself together again and lives in the scrapyard. If you are lucky, its black box is worth a weapon that small warriors want.",
+ "parts": [
+  { "title": "The box", "steps": [
+   {"do": "Give the log to Drekon Vebnebber", "at": [["Drekon Vebnebber", "akanon", [866, -475]]], "say": ["what about red 5?"], "give": ["Daily Log"], "optional": true, "note": "The one with number 5663172, from the quest Series C Black Boxes. You can also go straight for Red V."},
+   {"do": "Kill Red V", "at": [["Red V", "akanon", [2020, -628]]], "get": ["Incomplete Blackbox"], "note": "Level 5, deep in the Mines of Malfunction. Comes about one time in four, in the place of an obsolete model, every eight minutes. Large people cannot stand up in there, and so not fight. The necromancers in the mines attack those they hate, so take the right hand wall."},
+   {"do": "Kill obsolete models for four Blackbox Fragments", "at": [["obsolete model", "akanon", [2020, -532]], ["obsolete model", "akanon", [2083, -485]]], "get": ["Blackbox Fragment"], "note": "Level 3, in the same mines."},
+   {"do": "Combine the four fragments in the box in [Ak'Anon]", "at": [["", "akanon"]], "give": ["Incomplete Blackbox", "Blackbox Fragment"], "get": ["Rusted Blackbox"], "note": "Wherever you are."},
+   {"do": "Give the box to Manik Compolten", "at": [["Manik Compolten", "akanon", [902, -470]]], "give": ["Rusted Blackbox"], "get": ["Bull Smasher", "Iony's Absorber", "A piece of small patchwork armor"], "note": "In the warriors' guild. You must be liked better than indifferent. Most often you get armor, and the first two are rare. The boxes from the rogue clockworks in Steamfont look the same but belong to another quest."}
+  ] }
+ ]
+}

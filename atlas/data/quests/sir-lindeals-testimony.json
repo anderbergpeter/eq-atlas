@@ -1,0 +1,22 @@
+{
+ "id": "sir-lindeals-testimony",
+ "name": "Sir Lindeal's Testimony",
+ "also": ["Loveal S`Nez", "Sir Lindeal", "Testimony"],
+ "kind": "quest",
+ "classes": ["Cleric", "Shadow Knight", "Necromancer"],
+ "level": "15+",
+ "era": "Classic",
+ "start": ["Loveal S`Nez", "neriakc"],
+ "rewards": ["Cloak of the Undead Eye", "About 14 gold"],
+ "source": "https://wiki.project1999.com/Sir_Lindeal's_Testimony",
+ "checked": "2026-12-30",
+ "about": "A lone paladin among the lava is in the way of the Dead of Neriak. Whoever removes the paladin gets a cloak that hides from the undead.",
+ "parts": [
+  { "title": "The paladin", "steps": [
+   {"do": "Talk to Loveal S`Nez", "at": [["Loveal S`Nez", "neriakc", [1255, -1270]]], "say": ["Hail, Loveal S`Nez", "What delegated duties?", "I will perform a test."], "note": "In the Lodge of the Dead, on the second floor. If you do not get to hear about the paladin, Loveal does not like you enough, and will take the proof and give nothing for it."},
+   {"do": "Kill Sir Lindeal", "at": [["Sir Lindeal", "lavastorm"]], "get": ["Testimony"], "note": "Level 10. The guards of Qeynos and the priests of life will like you less.", "unsure": "Players say that Sir Lindeal is there only about one time in five, with others in the same place. The wiki gives a place that players say is wrong, and it lies outside the zone, so none is shown here."},
+   {"do": "Give the proof to Loveal S`Nez", "at": [["Loveal S`Nez", "neriakc", [1255, -1270]]], "give": ["Testimony"], "get": ["Cloak of the Undead Eye", "About 14 gold"], "note": "You also get experience and a better name with the Dead, but a worse one with the king's own people."}
+  ] }
+ ],
+ "unsure": "The symbols of Innoruuk make the Dead like you less. A cleric who has made them many times may not be liked enough for this."
+}

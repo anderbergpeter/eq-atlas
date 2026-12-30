@@ -1,0 +1,25 @@
+{
+ "id": "the-emissary",
+ "name": "The Emissary",
+ "also": ["Marda", "Emissary Glib", "Slayer Captain", "Frog Eye Necklace"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Marda", "oggok"],
+ "rewards": ["Forager Bag", "Hopper Spear", "Rusty Halberd", "Short Sword"],
+ "source": "https://wiki.project1999.com/The_Emissary",
+ "checked": "2026-12-30",
+ "about": "One of the few clever ogres in Norrath has a secret guest: a froglok from Guk, who asks for help against the trolls that hunt its people.",
+ "parts": [
+  { "title": "The guest", "steps": [
+   {"do": "Talk to Marda", "at": [["Marda", "oggok", [653, 1096]]], "say": ["Hail, Marda", "I am one of the smart ogres", "What secret mission?"], "note": "In the shamans' guild. You must be level 5. If Marda does not answer, say: Where is Emissary Glib?"},
+   {"do": "Talk to Emissary Glib", "at": [["Emissary Glib", "oggok"]], "say": ["Hail, Emissary Glib", "The Greenblood Shaman sent me"], "note": "At the top of the guard tower near the way into the city. Comes when Marda has spoken, looks at the view for about two minutes and walks out to the Feerrott. A hail makes Glib stop for about a minute."}
+  ] },
+  { "title": "The slayers", "steps": [
+   {"do": "Kill the Slayer Captain", "at": [["Slayer Captain", "innothule", [110, 100]], ["a troll slayer", "innothule", [110, 100]]], "get": ["Frog Eye Necklace"], "note": "Level 14 to 16. Comes now and then in place of a troll slayer, level 7 to 11, every six minutes. The slayers have a necklace too, but mostly the plain one, which gives only 7 silver."},
+   {"do": "Give the captain's necklace to Emissary Glib", "at": [["Emissary Glib", "oggok"]], "give": ["Frog Eye Necklace"], "get": ["Forager Bag", "Hopper Spear", "Rusty Halberd", "Short Sword"], "note": "Ask Marda again to make Glib come. You get one of them. Now you can go on with Marda's Secret Mission."}
+  ] }
+ ],
+ "unsure": "The two necklaces have the same name. Identify shows which is the captain's."
+}

@@ -1,0 +1,21 @@
+{
+ "id": "teirdal-courier",
+ "name": "Teir`Dal Courier",
+ "also": ["Seloxia Punox", "Ambassador K`Ryn", "Sealed Letter"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Seloxia Punox", "neriakb"],
+ "rewards": ["Bronze Short Sword"],
+ "source": "https://wiki.project1999.com/Teir%60Dal_Courier",
+ "checked": "2026-12-30",
+ "about": "The leader of the warriors wants a report from the ogres' city, far away in the swamps. The road is the whole test, and most who got it before you never came back.",
+ "parts": [
+  { "title": "The report", "steps": [
+   {"do": "Talk to Seloxia Punox", "at": [["Seloxia Punox", "neriakb", [24, -1127]]], "say": ["Hail, Seloxia Punox", "Mistress", "What little test?", "I will venture to Oggok"], "get": ["Sealed Letter"], "note": "In the warriors' guild. Seloxia must like you at least a little (amiable)."},
+   {"do": "Give the letter to Ambassador K`Ryn", "at": [["Ambassador K`Ryn", "oggok", [352, 1139]]], "give": ["Sealed Letter"], "get": ["Sealed Letter"], "note": "Near the shamans' guild in Oggok, only by day, from 8 in the morning to 7 or 8 in the evening. You get another letter back, some coin and experience."},
+   {"do": "Give the new letter to Seloxia Punox", "at": [["Seloxia Punox", "neriakb", [24, -1127]]], "give": ["Sealed Letter"], "get": ["Bronze Short Sword"], "note": "You also get experience and a better name with the Indigo Brotherhood."}
+  ] }
+ ]
+}

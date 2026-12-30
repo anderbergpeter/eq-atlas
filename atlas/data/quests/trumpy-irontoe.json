@@ -1,0 +1,21 @@
+{
+ "id": "trumpy-irontoe",
+ "name": "Trumpy Irontoe",
+ "also": ["Byzar Bloodforge", "Bloodforge Hammer", "Dwarf Head"],
+ "kind": "quest",
+ "classes": ["Cleric", "Druid", "Monk", "Paladin", "Ranger", "Shadow Knight", "Shaman", "Warrior"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Byzar Bloodforge", "kaladima"],
+ "rewards": ["Bloodforge Hammer"],
+ "source": "https://wiki.project1999.com/Trumpy_Irontoe",
+ "checked": "2026-12-29",
+ "about": "Trumpy Irontoe left a bride at the altar, and the bride was the sister of Byzar Bloodforge. The trail ends in a tavern in Qeynos.",
+ "parts": [
+  { "title": "The groom", "steps": [
+   {"do": "Talk to Byzar Bloodforge", "at": [["Byzar Bloodforge", "kaladima", [-38, 400]]], "say": ["I will take a little trip."], "optional": true, "note": "Walks between two rooms in the warriors' guild. The Ogre Heads come before this. Byzar must like you at least a little (amiable)."},
+   {"do": "Kill Trumpy Irontoe", "at": [["Trumpy Irontoe", "qeynos", [-309, -261]]], "say": ["Sragg"], "get": ["Dwarf Head"], "note": "Level 5, by the tavern Fish's Ale. There are friends inside, and corrupt guards who help. Ask about Sragg and Trumpy leaves the place in anger. Follow, and strike when you are alone.", "unsure": "The wiki says to ask about Sragg, but does not give the exact words."},
+   {"do": "Give the head to Byzar Bloodforge", "at": [["Byzar Bloodforge", "kaladima", [-38, 400]]], "give": ["Dwarf Head"], "get": ["Bloodforge Hammer"], "note": "The head cannot be traded, so Byzar must like you, not just your friend. You also get experience and a better name in Kaladim."}
+  ] }
+ ]
+}

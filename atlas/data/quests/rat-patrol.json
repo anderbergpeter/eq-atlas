@@ -1,0 +1,21 @@
+{
+ "id": "rat-patrol",
+ "name": "Rat Patrol",
+ "also": ["Jeet", "Giant Rat Pelt", "Miner's Guild 628"],
+ "kind": "quest",
+ "classes": ["Bard", "Cleric", "Druid", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Shaman", "Warrior"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Jeet", "kaladimb"],
+ "rewards": ["Small Tattered Belt", "Small Tattered Gloves", "Small Tattered Mask", "Small Tattered Skullcap", "Small Tattered Wristbands"],
+ "source": "https://wiki.project1999.com/Rat_Patrol",
+ "checked": "2026-12-29",
+ "about": "Miner's Guild 628 is what the thieves of Kaladim call themselves. New members begin at the bottom, with the rats in the mines.",
+ "parts": [
+  { "title": "The rats", "steps": [
+   {"do": "Talk to Jeet", "at": [["Jeet", "kaladimb", [563, 193]]], "say": ["Hail, Jeet", "I am a member of Miner's Guild 628", "I will volunteer to exterminate the rats"], "optional": true, "note": "Outside the bank."},
+   {"do": "Kill giant rats for four pelts", "at": [["a giant rat", "kaladimb", [762, 295]]], "get": ["Giant Rat Pelt"], "note": "In the mines right below. Beno Targnarle in South Kaladim takes the same pelts."},
+   {"do": "Give the four pelts to Jeet", "at": [["Jeet", "kaladimb", [563, 193]]], "give": ["Giant Rat Pelt"], "get": ["Small Tattered Belt", "Small Tattered Gloves", "Small Tattered Mask", "Small Tattered Skullcap", "Small Tattered Wristbands"], "note": "Unstacked. You get one of the five. Jeet must not dislike you (indifferent or better). You also get experience and a better name in Kaladim."}
+  ] }
+ ]
+}

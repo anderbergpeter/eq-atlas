@@ -1,0 +1,20 @@
+{
+ "id": "preserved-meat-delivery",
+ "name": "Preserved Meat Delivery",
+ "also": ["Chef Dooga", "The Gobbler", "Preserved Leg"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "4+",
+ "era": "Classic",
+ "start": ["Chef Dooga", "oggok"],
+ "rewards": ["Ogre Butcher Gloves", "Ogre Meat Cleaver", "Star Rose Quartz"],
+ "source": "https://wiki.project1999.com/Preserved_Meat_Delivery",
+ "checked": "2026-12-30",
+ "about": "The cook in Oggok and the butcher in Neriak are old friends. The butcher is out of frog legs, and someone has to carry them there.",
+ "parts": [
+  { "title": "The delivery", "steps": [
+   {"do": "Talk to Chef Dooga", "at": [["Chef Dooga", "oggok", [201, -243]]], "say": ["Hail, Chef Dooga", "What is HEHE meat?", "Who is the Gobbler?", "I will deliver froglok legs"], "get": ["Preserved Leg"], "note": "In the tavern."},
+   {"do": "Give the leg to The Gobbler", "at": [["The Gobbler", "neriaka", [-323, -125]]], "give": ["Preserved Leg"], "get": ["Ogre Butcher Gloves", "Ogre Meat Cleaver", "Star Rose Quartz"], "note": "In the foreign quarter of Neriak. You get one of them, and the gloves are very rare. You also get experience and 1 to 5 gold."}
+  ] }
+ ]
+}

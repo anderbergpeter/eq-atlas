@@ -1,0 +1,21 @@
+{
+ "id": "tadpole-fleshies",
+ "name": "Froglock Tadpole Fleshies",
+ "also": ["Zulort", "Froglok Tadpole Flesh"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Zulort", "oggok"],
+ "rewards": ["Spell: Burst of Flame"],
+ "source": "https://wiki.project1999.com/Froglock_Tadpole_Fleshies",
+ "checked": "2026-12-30",
+ "about": "The god of war is said to be very fond of small frogs. The shamans of Oggok pay for four of them with a first spell.",
+ "parts": [
+  { "title": "The tadpoles", "steps": [
+   {"do": "Talk to Zulort", "at": [["Zulort", "oggok", [630, 983]]], "say": ["me Gonna Help!"], "note": "In the shamans' guild. Zulort must like you better than indifferent."},
+   {"do": "Kill froglok tads for four pieces", "at": [["a froglok tad", "innothule", [550, -295]], ["a froglok tad", "feerrott"]], "get": ["Froglok Tadpole Flesh"], "note": "Level 1 to 2. Very common in the swamp."},
+   {"do": "Give the four pieces to Zulort", "at": [["Zulort", "oggok", [630, 983]]], "give": ["Froglok Tadpole Flesh"], "get": ["Spell: Burst of Flame"], "note": "Hand in things of one kind one by one, not in a stack. You also get experience and a better name with the shamans of Oggok. Now you can ask for the symbol in Rallos Zek Symbol Quests."}
+  ] }
+ ]
+}

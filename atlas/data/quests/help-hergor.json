@@ -1,0 +1,23 @@
+{
+ "id": "help-hergor",
+ "name": "Help Hergor Get Fatter",
+ "also": ["Hergor", "Carver Cagrek", "Fungus Dung Pie", "A Spore Mushroom"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Hergor", "grobb"],
+ "rewards": ["A piece of large raw-hide armor", "A piece of large tattered armor"],
+ "source": "https://wiki.project1999.com/Help_Hergor_Get_Fatter",
+ "checked": "2026-12-30",
+ "about": "A master of Da Bashers believes that the fattest is the strongest. The pie Hergor wants is made of mushrooms, and of something it is better not to ask about.",
+ "parts": [
+  { "title": "The pie", "steps": [
+   {"do": "Talk to Hergor", "at": [["Hergor", "grobb", [310, -125]]], "say": ["Hail, Hergor", "I help Hergor get fatter"], "note": "By the first large crossroads in Grobb."},
+   {"do": "Talk to Carver Cagrek", "at": [["Carver Cagrek", "grobb", [377, -458]]], "say": ["Hail, Carver Cagrek", "Hergor wants his fungus dung pie"], "note": "In front of the shamans' guild."},
+   {"do": "Kill fungus spores for four mushrooms", "at": [["a fungus spore", "innothule"]], "get": ["A Spore Mushroom"], "note": "Level 1, all over the swamp and mostly near Grobb."},
+   {"do": "Give the four mushrooms to Carver Cagrek", "at": [["Carver Cagrek", "grobb", [377, -458]]], "give": ["A Spore Mushroom"], "get": ["Fungus Dung Pie"], "note": "You also get 5 gold. You also get experience and a better name with Da Bashers of Grobb."},
+   {"do": "Give the pie to Hergor", "at": [["Hergor", "grobb", [310, -125]]], "give": ["Fungus Dung Pie"], "get": ["A piece of large raw-hide armor", "A piece of large tattered armor"], "note": "You get one of them and 2 gold. You also get experience and a better name with Da Bashers of Grobb."}
+  ] }
+ ]
+}

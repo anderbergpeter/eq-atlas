@@ -1,0 +1,23 @@
+{
+ "id": "duster-models",
+ "name": "Duster Models",
+ "also": ["Drekon Vebnebber", "Duster V", "Duster X", "Sanfyrd Featherhead", "Daily Log"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "6+",
+ "era": "Classic",
+ "start": ["Drekon Vebnebber", "akanon"],
+ "rewards": ["Bootstrutter's Framed Pack", "Forging Hammer"],
+ "source": "https://wiki.project1999.com/Duster_Models",
+ "checked": "2026-12-29",
+ "about": "Two old cleaning machines should have been shut down but are still running around in Ak'Anon. Find them before they hurt somebody, and take the scrap to the scrapyard.",
+ "parts": [
+  { "title": "The machines", "steps": [
+   {"do": "Give the log to Drekon Vebnebber", "at": [["Drekon Vebnebber", "akanon", [866, -475]]], "give": ["Daily Log"], "note": "The one with number 5673172, from the quest Series C Black Boxes. Duster X starts one minute later and only then, so be ready."},
+   {"do": "Kill Duster X", "at": [["Duster X", "akanon", [1679, -226]], ["Duster X", "akanon", [1916, -372]], ["Duster X", "akanon", [1508, -302]]], "get": ["Scrap Metal"], "note": "Level 8. Runs back and forth between the wall over the Mines of Malfunction, the bridge and the end of the pier. The guides of the city may take the kill from you."},
+   {"do": "Kill Duster V", "at": [["Duster V", "akanon", [788, -177]], ["Duster V", "akanon", [-27, 20]], ["Duster V", "akanon", [763, 165]]], "get": ["Scrap Metal"], "note": "Level 6. Starts in the palace, walks to the way out and to the loom, and runs back. Most often Scrubber IV or Cleaner X comes instead. Leave those alone, since Scrubber IV costs you your good name."},
+   {"do": "Give the two pieces of scrap to Sanfyrd Featherhead", "at": [["Sanfyrd Featherhead", "akanon", [2020, -231]]], "give": ["Scrap Metal"], "get": ["Bootstrutter's Framed Pack", "Forging Hammer"], "note": "In the scrapyard, across the river from the mines. It must be the scrap of the two dusters. You also get 7 silver."}
+  ] }
+ ],
+ "unsure": "The wiki lists the pack and the hammer, but does not say if you get one or both."
+}

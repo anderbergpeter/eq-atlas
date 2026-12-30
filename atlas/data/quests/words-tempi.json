@@ -1,0 +1,40 @@
+{
+ "id": "words-tempi",
+ "name": "Necromancer Words - X`Ta Tempi",
+ "also": ["X`Ta Tempi", "Sisters Dark", "Words of Possession", "Words of Haunting", "Words of Collection (Beza)", "Words of Collection (Caza)"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["X`Ta Tempi", "neriaka"],
+ "rewards": ["Words of Possession", "Words of Haunting", "Words of Collection (Beza)", "Words of Collection (Caza)"],
+ "source": "https://wiki.project1999.com/Necromancer_Words_-_X%60Ta_Tempi",
+ "checked": "2026-12-30",
+ "about": "Three sisters in Neriak study the old words that call the dead, and this one trades four of them. Each part below is a small quest of its own, so take the one you need. The three sisters stand together in the Foreign Quarter. The words often drop from monsters as well, which is mostly easier.",
+ "parts": [
+  { "title": "Words of Possession", "steps": [
+   {"do": "Kill barbed bone skeletons for two chips", "at": [["a barbed bone skeleton", "unrest"], ["a barbed bone skeleton", "rathemtn"]], "get": ["Barbed Bone Chips"], "note": "Level 24 to 26, and it hurts to hit them. Rare. You need two."},
+   {"do": "Kill a carrion ghoul", "at": [["a carrion ghoul", "unrest", [616, 63]]], "get": ["Charred Dagger"], "note": "Level 20 to 24, in the cellar. Rare."},
+   {"do": "Buy Bloodstone from Katha Firespinner", "at": [["Katha Firespinner", "ecommons", [234, 4731]]], "get": ["Bloodstone"], "note": "Many jewelers sell it."},
+   {"do": "Give the chips, the dagger and the bloodstone to X`Ta Tempi", "at": [["X`Ta Tempi", "neriaka", [0, -30]]], "give": ["Barbed Bone Chips", "Charred Dagger", "Bloodstone"], "get": ["Words of Possession"], "say": ["Hail, X`Ta Tempi", "What about Words of Possession?"], "note": "You also get experience and a better name with the Dead, but a worse one with the king's own people."}
+  ] },
+  { "title": "Words of Haunting", "steps": [
+   {"do": "Kill greater dark bones for two chips", "at": [["a greater dark bone", "unrest", [663, 99]], ["a greater dark bone", "unrest", [497, 102]]], "get": ["Dark Bone Chips"], "note": "Level 26 to 30. Seldom there. You need two."},
+   {"do": "Kill a dry bone skeleton", "at": [["a dry bone skeleton", "unrest"]], "get": ["Ebon Dagger"], "note": "Level 20 to 22. Rare."},
+   {"do": "Buy Jasper from Katha Firespinner", "at": [["Katha Firespinner", "ecommons", [234, 4731]]], "get": ["Jasper"], "note": "Many jewelers sell it."},
+   {"do": "Give the chips, the dagger and the jasper to X`Ta Tempi", "at": [["X`Ta Tempi", "neriaka", [0, -30]]], "give": ["Dark Bone Chips", "Ebon Dagger", "Jasper"], "get": ["Words of Haunting"], "say": ["What about Words of Haunting?"]}
+  ] },
+  { "title": "Words of Collection (Beza)", "steps": [
+   {"do": "Kill Garanel Rucksif or [an undead barkeep|1]", "at": [["Garanel Rucksif", "unrest", [485, 147]], ["an undead barkeep", "unrest", [668, -39]]], "get": ["Sphere of Unrest"], "note": "Level 35 in the cellar, or level 25 behind the bar on the third floor. Rare in both."},
+   {"do": "Kill a kor ghoul wizard", "at": [["a kor ghoul wizard", "gukbottom"]], "get": ["Eye of Kor"], "note": "Level 41 to 43, near the ghoul arch magus. One in four has it."},
+   {"do": "Buy Amber from Katha Firespinner", "at": [["Katha Firespinner", "ecommons", [234, 4731]]], "get": ["Amber"], "note": "Many jewelers sell it."},
+   {"do": "Give the sphere, the eye and the amber to X`Ta Tempi", "at": [["X`Ta Tempi", "neriaka", [0, -30]]], "give": ["Sphere of Unrest", "Eye of Kor", "Amber"], "get": ["Words of Collection (Beza)"], "say": ["What about Words of Collection?"]}
+  ] },
+  { "title": "Words of Collection (Caza)", "steps": [
+   {"do": "Kill a spectre", "at": [["a spectre", "oot"], ["a spectre", "oasis"], ["a spectre", "feerrott"]], "get": ["Globe of Fear"], "note": "Level 33 to 37. Rare."},
+   {"do": "Kill a guk ghoul wizard", "at": [["a guk ghoul wizard", "gukbottom", [1542, -765]]], "get": ["Eye of Guk"], "note": "Level 46 to 49, beside the ghoul lord's throne."},
+   {"do": "Buy Jade from Telnor D`Unnar", "at": [["Telnor D`Unnar", "neriakc", [807, -1418]]], "get": ["Jade"], "note": "Many jewelers sell it."},
+   {"do": "Give the globe, the eye and the jade to X`Ta Tempi", "at": [["X`Ta Tempi", "neriaka", [0, -30]]], "give": ["Globe of Fear", "Eye of Guk", "Jade"], "get": ["Words of Collection (Caza)"], "say": ["What about Words of Collection?"]}
+  ] }
+ ]
+}

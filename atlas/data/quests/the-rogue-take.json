@@ -1,0 +1,22 @@
+{
+ "id": "the-rogue-take",
+ "name": "The Rogue Take",
+ "also": ["Eolorn J`Axx", "Giz Dinree", "A Locked Chest"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Eolorn J`Axx", "neriakc"],
+ "rewards": ["Rat Pelt Cape", "A few coins"],
+ "source": "https://wiki.project1999.com/The_Rogue_Take",
+ "checked": "2026-12-30",
+ "about": "The thieves of Neriak have people in Freeport, and once a month the loot has to go home. The last courier met a shark.",
+ "parts": [
+  { "title": "The chest", "steps": [
+   {"do": "Talk to Eolorn J`Axx", "at": [["Eolorn J`Axx", "neriakc", [628, -1318]]], "say": ["Hail, Eolorn J`Axx", "What foreign take?", "I will retrieve the chest."], "get": ["Sealed Letter"], "note": "In the rogues' guild. The thieves must like you at least a little (amiable)."},
+   {"do": "Give the letter to Giz Dinree", "at": [["Giz Dinree", "freporte", [-361, -1100]]], "give": ["Sealed Letter"], "note": "By the docks, only from 7 in the evening to 5 in the morning. By day Bait Masterson stands there, and attacks dark elves, ogres and trolls."},
+   {"do": "Pick up the locked chest in [the water off the docks]", "at": [["", "freporte", [-406, -1150]]], "get": ["A Locked Chest"], "note": "On the bottom, a short swim out. A shark of level 3 to 17 guards it."},
+   {"do": "Give the chest to Eolorn J`Axx", "at": [["Eolorn J`Axx", "neriakc", [628, -1318]]], "give": ["A Locked Chest"], "get": ["Rat Pelt Cape", "A few coins"], "note": "The cape or another small thing. You also get experience and a better name with the thieves of Neriak."}
+  ] }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "exotic-drinks",
+ "name": "Exotic Drinks",
+ "also": ["Stein of Moggok", "Clurg", "Gregor Nasin", "Barkeep Compendium", "Enchanter stein"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "4+",
+ "era": "Classic",
+ "start": ["Clurg", "oggok"],
+ "rewards": ["Stein of Moggok"],
+ "source": "https://wiki.project1999.com/Exotic_Drinks",
+ "checked": "2026-12-30",
+ "about": "Long ago the barkeep of Oggok lost a book of drinks in Freeport. The one who found it wants four rare ingredients for it. For the book you get the stein that every young enchanter dreams of.",
+ "parts": [
+  { "title": "The lost book", "steps": [
+   {"do": "Talk to Clurg", "at": [["Clurg", "oggok", [262, -249]]], "say": ["Hail, Clurg", "What unique drinks?", "What barkeeps in Freeport?", "What special book?"], "optional": true, "note": "In the tavern."},
+   {"do": "Talk to Gregor Nasin", "at": [["Gregor Nasin", "freporte", [-238, -835]]], "say": ["Hail, Gregor Nasin", "What exotic drinks?", "What exotic ingredients?"], "optional": true, "note": "Behind the bar in the Seafarer's Roost. By day an ogre in there attacks dark elves."}
+  ] },
+  { "title": "Four ingredients", "steps": [
+   {"do": "Buy a Kiola Nut from [Cleonae Kalen]", "at": [["Cleonae Kalen", "oot", [503, -9253]]], "get": ["Kiola Nut"], "note": "On Sister Isle, the second stop of the boat from Freeport. About 2 gold. The elf does not sell to those the elves dislike."},
+   {"do": "Kill bixies for three honeycombs", "at": [["a bixie", "kithicor"], ["a bixie", "misty", [600, -50]]], "get": ["Honeycomb"], "note": "Level 1 to 5. Rare. There are more of them in Kithicor Forest, but go there only by day."},
+   {"do": "Give the honeycombs and 30 gold to Kizzie Mintopp", "at": [["Kizzie Mintopp", "rivervale", [-229, -217]]], "give": ["Honeycomb", "30 gold"], "get": ["Honey Jum"], "note": "In a burrow south of the Fool's Gold. It must be gold, not platinum. This is a quest of its own, Honey Jum Quest."},
+   {"do": "Buy Innoruuk's Kiss of Death from [Gregor Nasin]", "at": [["Gregor Nasin", "freporte", [-238, -835]], ["Geoard Bluehawk", "erudnext", [-1175, -331]]], "get": ["Innoruuk's Kiss of Death"], "note": "Geoard has it too, close to the next step."},
+   {"do": "Give the bottle to Sinnkin Highbrow", "at": [["Sinnkin Highbrow", "erudnext", [-1053, -255]]], "give": ["Innoruuk's Kiss of Death"], "get": ["Erud's Tonic"], "note": "On the third floor of the library in Erudin."},
+   {"do": "Kill a koalindl for its fish", "at": [["a koalindl", "qeynos2", [-114, -392]], ["a koalindl", "qeynos2", [-55, -454]], ["Frostbite", "qey2hh1", [-3532, -2236]]], "get": ["Koalindl Fish"], "note": "Level 1, in the pool of the Temple of Life. About one in seven has it. The temple hates you for it, so many let a new character of the temple's own faith do the killing. Now and then the fish is the god in disguise, and that one kills you. The wolf Frostbite has it about one time in four, but the people of Halas do not like that."}
+  ] },
+  { "title": "The book", "steps": [
+   {"do": "Give all four to Gregor Nasin", "at": [["Gregor Nasin", "freporte", [-238, -835]]], "give": ["Kiola Nut", "Honey Jum", "Erud's Tonic", "Koalindl Fish"], "get": ["Barkeep Compendium"], "note": "At the same time, or you get nothing. You also get a little platinum."},
+   {"do": "Give the book to Clurg", "at": [["Clurg", "oggok", [262, -249]]], "give": ["Barkeep Compendium"], "get": ["Stein of Moggok"], "note": "Clurg must not dislike you (indifferent or better). Enchanters often go as a dark elf. If you already have a stein, also in the bank, the book is lost and you get nothing."}
+  ] }
+ ],
+ "unsure": "The wiki says in one place that Clurg must be indifferent to you, in another amiable."
+}

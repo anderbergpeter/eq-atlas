@@ -1,0 +1,21 @@
+{
+ "id": "orc-pawn-picks",
+ "name": "Orc Pawn Picks",
+ "also": ["Trizam N`Tan", "Orc Pawn Pick"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Trizam N`Tan", "neriakb"],
+ "rewards": ["Neriak Nectar", "Rotgrub Rye", "1 gold and 4 to 6 silver"],
+ "source": "https://wiki.project1999.com/Orc_Pawn_Picks",
+ "checked": "2026-12-30",
+ "about": "The orcs in the Commonlands are digging for something, and the king of Neriak wants it to stop. The warriors' guild pays for their picks.",
+ "parts": [
+  { "title": "The picks", "steps": [
+   {"do": "Talk to Trizam N`Tan", "at": [["Trizam N`Tan", "neriakb", [-21, -1143]]], "say": ["Hail, Trizam N`Tan", "What Deathfist Agendas?", "I wish to collect pawn kills"], "optional": true, "note": "In the warriors' guild."},
+   {"do": "Kill orc pawns for four picks", "at": [["orc pawn", "ecommons"]], "get": ["Orc Pawn Pick"], "note": "Level 1 to 2. About one in three has a pick."},
+   {"do": "Give the four picks to Trizam N`Tan", "at": [["Trizam N`Tan", "neriakb", [-21, -1143]]], "give": ["Orc Pawn Pick"], "get": ["Neriak Nectar", "Rotgrub Rye", "1 gold and 4 to 6 silver"], "note": "Not always food or drink. You also get experience and a better name with the Indigo Brotherhood."}
+  ] }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "the-gnome-take",
+ "name": "The Gnome Take",
+ "also": ["Jeet", "clockwork scrubber", "Gnome Take", "628"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Jeet", "kaladimb"],
+ "rewards": ["Bloodstone", "Copper Amulet", "Copper Band", "Golden Ear Stud", "Lapis Lazuli", "Malachite", "Silver Earring", "Silver Stud"],
+ "source": "https://wiki.project1999.com/The_Gnome_Take",
+ "checked": "2026-12-29",
+ "about": "The thieves of Kaladim have a helper in the city of the gnomes. It looks like any little machine that sweeps the streets, but this one answers to a number.",
+ "parts": [
+  { "title": "The take", "steps": [
+   {"do": "Talk to Jeet", "at": [["Jeet", "kaladimb", [563, 193]]], "say": ["I will run to the gnome city", "I will collect the gnome profit"], "note": "Outside the bank. You get a key. Jeet must like you at least a little (amiable)."},
+   {"do": "Give the key to a clockwork scrubber", "at": [["a clockwork scrubber", "akanon", [336, 21]], ["a clockwork scrubber", "akanon", [1290, -735]], ["a clockwork scrubber", "akanon", [1456, -197]]], "say": ["Hail, clockwork scrubber", "628"], "get": ["Gnome Take"], "note": "There are several. Hail one so that it stops, then say the number. Give the key only to the one that answers with 628."},
+   {"do": "Give the take to Jeet", "at": [["Jeet", "kaladimb", [563, 193]]], "give": ["Gnome Take"], "get": ["Bloodstone", "Copper Amulet", "Copper Band", "Golden Ear Stud", "Lapis Lazuli", "Malachite", "Silver Earring", "Silver Stud"], "note": "You get one of these as your cut."}
+  ] }
+ ]
+}

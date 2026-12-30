@@ -1,0 +1,22 @@
+{
+ "id": "cleric-supplies",
+ "name": "Cleric Supplies",
+ "also": ["Beek Guinders", "Ruined Wolf Pelt", "Black Wolf Skin", "Berries"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Beek Guinders", "rivervale"],
+ "rewards": ["A scroll for clerics"],
+ "source": "https://wiki.project1999.com/Cleric_Supplies",
+ "checked": "2026-12-30",
+ "about": "The clerics of Rivervale have started to tan hides, and would rather not fetch the wolves themselves. A bad foot is to blame, says one of them.",
+ "parts": [
+  { "title": "The supplies", "steps": [
+   {"do": "Talk to Beek Guinders", "at": [["Beek Guinders", "rivervale", [-224, -387]]], "say": ["Hail, Beek Guinders", "What help?", "I will gather some things."], "optional": true, "note": "In the clerics' guild."},
+   {"do": "Kill [black wolves] for two pelts and a skin", "at": [["a black wolf", "misty"], ["a black wolf", "commons"], ["a black wolf", "gfaydark"]], "get": ["Ruined Wolf Pelt", "Black Wolf Skin"], "note": "Level 1. Two Ruined Wolf Pelts and one Black Wolf Skin, which is the rare one."},
+   {"do": "Pick up Berries in [Misty Thicket]", "at": [["", "misty"]], "get": ["Berries"], "note": "They lie on the ground in a small canyon near the lone tower."},
+   {"do": "Give the pelts, the skin and the berries to Beek Guinders", "at": [["Beek Guinders", "rivervale", [-224, -387]]], "give": ["Ruined Wolf Pelt", "Black Wolf Skin", "Berries"], "get": ["A scroll for clerics"], "note": "You get a simple scroll at random, from Courage to Stun, and some coins. You also get experience and a better name in Rivervale."}
+  ] }
+ ]
+}

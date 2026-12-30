@@ -1,0 +1,21 @@
+{
+ "id": "gearheart",
+ "name": "Gearheart",
+ "also": ["Baxok Curhunter", "Blackbox XIVD", "fairy"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Baxok Curhunter", "akanon"],
+ "rewards": ["Small Leather Wristbands", "Another small thing"],
+ "source": "https://wiki.project1999.com/Gearheart_(Quest)",
+ "checked": "2026-12-29",
+ "about": "The fairies of Lesser Faydark have stolen a clockwork from the gnomes. Ak'Anon would rather see it broken than in their hands, but the fairies guard it well.",
+ "parts": [
+  { "title": "The clockwork", "steps": [
+   {"do": "Talk to Baxok Curhunter", "at": [["Baxok Curhunter", "akanon", [848, -429]]], "say": ["Hail, Baxok Curhunter", "I am a new recruit.", "I will serve the Crown."], "optional": true, "note": "In the warriors' guild."},
+   {"do": "Kill Gearheart", "at": [["Gearheart", "lfaydark", [1094, 3618]]], "get": ["Blackbox XIVD"], "note": "Level 26, among the fairies. Does not always have the box."},
+   {"do": "Give the box to Baxok Curhunter", "at": [["Baxok Curhunter", "akanon", [848, -429]]], "give": ["Blackbox XIVD"], "get": ["Small Leather Wristbands", "Another small thing"], "note": "You get one simple thing at random, 4 silver and experience."}
+  ] }
+ ]
+}

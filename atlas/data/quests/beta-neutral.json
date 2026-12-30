@@ -1,0 +1,19 @@
+{
+ "id": "beta-neutral",
+ "name": "Beta Neutral",
+ "also": ["Mizr N`Mar", "Rune of Fortune"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Mizr N`Mar", "neriakc"],
+ "rewards": ["A better name with Beta Neutral"],
+ "source": "https://wiki.project1999.com/Beta_Neutral",
+ "checked": "2026-12-30",
+ "about": "Hardly a quest, but the wiki counts it as one. A scribe in the library sells a rune, and the purchase itself raises your standing with a faction called Beta Neutral.",
+ "parts": [
+  { "title": "The rune", "steps": [
+   {"do": "Give 50 gold to Mizr N`Mar", "at": [["Mizr N`Mar", "neriakc", [913, -1314]]], "give": ["50 gold"], "get": ["Rune of Fortune", "A better name with Beta Neutral"], "note": "In the library. This is the bottom one of three runes with the same name, and enchanters need it for the Incandescent Mask."}
+  ] }
+ ]
+}

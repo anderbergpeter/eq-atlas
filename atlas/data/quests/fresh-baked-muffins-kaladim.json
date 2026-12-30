@@ -1,0 +1,22 @@
+{
+ "id": "fresh-baked-muffins-kaladim",
+ "name": "Fresh Baked Muffins (Kaladim)",
+ "also": ["Gretta Mottle", "Muffin Crate", "Irontoe's Eats"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Gretta Mottle", "kaladima"],
+ "rewards": ["7 gold"],
+ "source": "https://wiki.project1999.com/Fresh_Baked_Muffins_(Kaladim)",
+ "checked": "2026-12-29",
+ "about": "The baker in Irontoe's Eats runs out of muffins faster than they can be made. If you can bake, fill a crate for the shop.",
+ "parts": [
+  { "title": "The muffins", "steps": [
+   {"do": "Talk to Gretta Mottle", "at": [["Gretta Mottle", "kaladima", [196, 298]]], "say": ["Hail, Gretta Mottle", "I will help to bake", "I will help bake muffins"], "get": ["Muffin Crate"], "note": "From 6 in the morning to 8 in the evening. At night Buggle Palkin stands there, who is no help."},
+   {"do": "Combine ten muffins in the crate in [South Kaladim]", "at": [["", "kaladima"]], "give": ["Muffin Crate", "Muffin"], "get": ["Full Muffin Crate"], "note": "Unstacked, one in each slot. They should be ones that a player has baked."},
+   {"do": "Give the full crate to Gretta Mottle", "at": [["Gretta Mottle", "kaladima", [196, 298]]], "give": ["Full Muffin Crate"], "get": ["7 gold"], "note": "Bakers in other cities take the crate too. You also get experience and a better name in Kaladim."}
+  ] }
+ ],
+ "unsure": "The wiki counts the quest to the time when the Warrens opened."
+}

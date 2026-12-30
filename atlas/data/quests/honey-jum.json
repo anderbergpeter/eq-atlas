@@ -1,0 +1,21 @@
+{
+ "id": "honey-jum",
+ "name": "Honey Jum Quest",
+ "also": ["Kizzie Mintopp", "Honeycomb", "Joogl Honeybugger"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Kizzie Mintopp", "rivervale"],
+ "rewards": ["Honey Jum"],
+ "source": "https://wiki.project1999.com/Honey_Jum_Quest",
+ "checked": "2026-12-30",
+ "about": "Only one herbalist in the world knows how to make honey jum, and guards the recipe well. The honeycombs you must find yourself.",
+ "parts": [
+  { "title": "The honey", "steps": [
+   {"do": "Talk to Kizzie Mintopp", "at": [["Kizzie Mintopp", "rivervale", [-229, -217]]], "say": ["Hail, Kizzie Mintopp", "What honey jum?", "Make honey jum for me"], "optional": true, "note": "In a burrow south of the Fool's Gold."},
+   {"do": "Kill bixies for three honeycombs", "at": [["a bixie", "misty", [600, -50]], ["a bixie", "misty", [400, -1250]], ["a bixie", "misty", [-385, 675]], ["a bixie", "kithicor"]], "get": ["Honeycomb"], "note": "Level 1 to 5. Rare. There are more of them in Kithicor Forest, but go there only by day. Merchants sometimes have honeycombs that others have sold."},
+   {"do": "Give the three honeycombs and 30 gold to Kizzie Mintopp", "at": [["Kizzie Mintopp", "rivervale", [-229, -217]]], "give": ["Honeycomb", "30 gold"], "get": ["Honey Jum"], "note": "You also get experience and a better name in Rivervale. The jar is used in Cure for Lempeck Hargrin and Exotic Drinks."}
+  ] }
+ ]
+}

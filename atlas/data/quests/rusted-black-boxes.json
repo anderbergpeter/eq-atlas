@@ -1,0 +1,22 @@
+{
+ "id": "rusted-black-boxes",
+ "name": "Rusted Black Boxes",
+ "also": ["Manik Compolten", "Rusted Blackbox", "rogue clockwork"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "4+",
+ "era": "Classic",
+ "start": ["Manik Compolten", "akanon"],
+ "rewards": ["1 to 2 gold"],
+ "source": "https://wiki.project1999.com/Rusted_Black_Boxes",
+ "checked": "2026-12-29",
+ "about": "The gnomes sent out machines that went mad and never came home. Smash them and bring the boxes, so that nobody else learns how they are made.",
+ "parts": [
+  { "title": "The boxes", "steps": [
+   {"do": "Talk to Manik Compolten", "at": [["Manik Compolten", "akanon", [902, -470]]], "say": ["Hail, Manik Compolten", "I am an experienced fighter"], "optional": true, "note": "In the warriors' guild."},
+   {"do": "Kill rogue clockworks for two boxes", "at": [["rogue clockwork", "steamfont", [-264, 246]]], "get": ["Rusted Blackbox"], "note": "Level 3 to 9, by the minotaur caves and the windmills. Two in three have a box. Save the scrap metal for Sanfyrd Featherhead."},
+   {"do": "Give the two boxes to Manik Compolten", "at": [["Manik Compolten", "akanon", [902, -470]]], "give": ["Rusted Blackbox"], "get": ["1 to 2 gold"], "note": "You also get experience and a better name in Ak'Anon."}
+  ] }
+ ],
+ "unsure": "Players do not agree on how much Manik must like you. At apprehensive the boxes have been lost, at indifferent they were paid for."
+}

@@ -1,0 +1,21 @@
+{
+ "id": "lizard-tails",
+ "name": "Lizard Tails",
+ "also": ["Horgus", "Lizard Tail", "Raw-hide armor"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Horgus", "oggok"],
+ "rewards": ["A piece of raw-hide armor"],
+ "source": "https://wiki.project1999.com/Lizard_Tails",
+ "checked": "2026-12-30",
+ "about": "Both guilds in Oggok want the tails of the lizards. Horgus wants the warriors to get them first, and pays in armor.",
+ "parts": [
+  { "title": "The tails", "steps": [
+   {"do": "Talk to Horgus", "at": [["Horgus", "oggok", [-67, 39]]], "say": ["Hail, Horgus", "i craknek"], "optional": true, "note": "In the warriors' guild, Fortress Craknek."},
+   {"do": "Kill lizardman mystics for four tails", "at": [["a lizardman mystic", "feerrott"], ["a lizard man broodling", "feerrott"]], "get": ["Lizard Tail"], "note": "Mystics, level 3 to 11, always have a tail. Of the broodlings only about one in eight has one."},
+   {"do": "Give the four tails to Horgus", "at": [["Horgus", "oggok", [-67, 39]]], "give": ["Lizard Tail"], "get": ["A piece of raw-hide armor"], "note": "Hand in things of one kind one by one, not in a stack. You also get experience and a better name with the Craknek warriors of Oggok. The Greenblood knights will like you less."}
+  ] }
+ ]
+}

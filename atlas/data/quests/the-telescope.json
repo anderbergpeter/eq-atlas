@@ -1,0 +1,21 @@
+{
+ "id": "the-telescope",
+ "name": "The Telescope",
+ "also": ["Brona Frugrin", "Borxx", "Evil Eye Lens", "Staff of the Observers"],
+ "kind": "quest",
+ "classes": ["Cleric", "Druid", "Enchanter", "Magician", "Shaman", "Wizard"],
+ "level": "30+",
+ "era": "Classic",
+ "start": ["Brona Frugrin", "steamfont"],
+ "rewards": ["Staff of the Observers"],
+ "source": "https://wiki.project1999.com/The_Telescope",
+ "checked": "2026-12-29",
+ "about": "Brona Frugrin grinds lenses for the telescopes in Steamfont, and dreams of one that sees further than any other. For that it takes the eye of an evil eye named Borxx.",
+ "parts": [
+  { "title": "The eye", "steps": [
+   {"do": "Talk to Brona Frugrin", "at": [["Brona Frugrin", "steamfont", [1869, -197]]], "say": ["Hail, Brona Frugrin", "What are your duties?", "What are evil eyes?"], "optional": true, "note": "In the observatory past the windmills."},
+   {"do": "Kill Borxx", "at": [["Borxx", "runnyeye"]], "get": ["Evil Eye Lens"], "note": "Level 30 to 35, an enchanter who walks around. Does not always have the lens.", "unsure": "One page of the wiki says the second level of Runnyeye, another the fourth."},
+   {"do": "Give the lens to Brona Frugrin", "at": [["Brona Frugrin", "steamfont", [1869, -197]]], "give": ["Evil Eye Lens"], "get": ["Staff of the Observers"], "note": "Brona must not dislike you (indifferent or better). You also get a better name in Ak'Anon."}
+  ] }
+ ]
+}

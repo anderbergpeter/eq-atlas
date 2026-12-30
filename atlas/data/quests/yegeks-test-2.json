@@ -1,0 +1,21 @@
+{
+ "id": "yegeks-test-2",
+ "name": "Yegek's Test, Part 2",
+ "also": ["Yegek B`Larin", "Teir`Dal Coward", "Teir`Dal Head"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "4+",
+ "era": "Classic",
+ "start": ["Yegek B`Larin", "neriakb"],
+ "rewards": ["Sullied Two Handed Sword"],
+ "source": "https://wiki.project1999.com/Yegek's_Test%2C_Part_2",
+ "checked": "2026-12-30",
+ "about": "The last test is a duel in the arena against a coward. It costs the sword you started with and gives a bigger one.",
+ "parts": [
+  { "title": "The second test", "steps": [
+   {"do": "Give your first short sword to Yegek B`Larin", "at": [["Yegek B`Larin", "neriakb", [-51, -1217]]], "say": ["I am ready for the second test"], "give": ["Newbie Short Sword"], "note": "After Part 1. It must be the one you had from the start, that cannot be traded. The coward appears in the arena at once."},
+   {"do": "Kill the Teir`Dal Coward", "at": [["Teir`Dal Coward", "neriakb", [-51, -1217]]], "get": ["Teir`Dal Head"], "note": "Yegek wants you to fight without a blade, but you may use one. Can be done from level 4. A friend may help, as long as you take the head."},
+   {"do": "Give the head to Yegek B`Larin", "at": [["Yegek B`Larin", "neriakb", [-51, -1217]]], "give": ["Teir`Dal Head"], "get": ["Sullied Two Handed Sword"], "note": "You also get experience and a better name with the Indigo Brotherhood."}
+  ] }
+ ]
+}

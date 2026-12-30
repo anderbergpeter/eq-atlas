@@ -1,0 +1,22 @@
+{
+ "id": "clurgs-revenge",
+ "name": "Clurg's Revenge",
+ "also": ["Clurg", "Pungla", "Flaming Clurg", "Flaming Pungla"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "14+",
+ "era": "Classic",
+ "start": ["Clurg", "oggok"],
+ "rewards": ["A Crude Stein", "Ogre War Maul", "Pearl", "Warhammer"],
+ "source": "https://wiki.project1999.com/Clurg's_Revenge",
+ "checked": "2026-12-30",
+ "about": "The barkeep of Oggok is proud of a drink that bears Clurg's own name. In Neriak someone sells a copy, and Clurg has put a price on the head behind that bar.",
+ "parts": [
+  { "title": "The copy", "steps": [
+   {"do": "Talk to Clurg", "at": [["Clurg", "oggok", [262, -249]]], "say": ["Hail, Clurg", "Bouncers?", "Flaming Clurg?", "Imposter drink?"], "note": "In the tavern. Clurg does not say more until the warriors, the Greenblood knights and Chef Dooga like you well enough. Lizard Meat and Lizard Tails help with that."},
+   {"do": "Kill Pungla", "at": [["Pungla", "neriaka", [-336, -338]]], "get": ["Ogre Head"], "note": "By the bar beside the arena in the foreign quarter. Level 14, but fast, and hits much harder than that. The merchants of Neriak will like you a lot less."},
+   {"do": "Give the head to Clurg", "at": [["Clurg", "oggok", [262, -249]]], "give": ["Ogre Head"], "get": ["A Crude Stein", "Ogre War Maul", "Pearl", "Warhammer"], "note": "You get one of them."}
+  ] }
+ ],
+ "unsure": "The wiki page is not finished: how the hand-in changes your name with each side is not known."
+}

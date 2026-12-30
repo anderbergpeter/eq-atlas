@@ -1,0 +1,22 @@
+{
+ "id": "honeybugger-assassin",
+ "name": "Honeybugger Assassin",
+ "also": ["Pazin Punox", "Lil Honeybugger"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "15+",
+ "era": "Classic",
+ "start": ["Pazin Punox", "neriakc"],
+ "rewards": ["A few worthless things"],
+ "source": "https://wiki.project1999.com/Honeybugger_Assassin",
+ "checked": "2026-12-30",
+ "about": "A master thief promises the reward of a king for one small head from the halflings' land. Whoever goes there finds out afterwards why it was so important.",
+ "parts": [
+  { "title": "The head", "steps": [
+   {"do": "Talk to Pazin Punox", "at": [["Pazin Punox", "neriakc", [677, -1362]]], "say": ["Hail, Pazin Punox"], "note": "In the rogues' guild. Pazin must like you at least a little (amiable).", "unsure": "The wiki does not have the words for this talk."},
+   {"do": "Kill Lil Honeybugger", "at": [["Lil Honeybugger", "misty", [-853, -2272]]], "get": ["Halfling Head", "Bandages", "Case of Jumjum Juice"], "note": "Level 1, in a hut close to Rivervale. Shares it with Joogl Honeybugger, who is stronger. Rivervale will like you less, and the bandages can mend that if you give them to Joogl later."},
+   {"do": "Give the head to Pazin Punox", "at": [["Pazin Punox", "neriakc", [677, -1362]]], "give": ["Halfling Head"], "get": ["A few worthless things"]}
+  ] }
+ ],
+ "unsure": "The wiki does not know what the reward is, only that it is rubbish."
+}

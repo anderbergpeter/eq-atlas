@@ -1,0 +1,20 @@
+{
+ "id": "jillins-stew",
+ "name": "Jillin's Stew",
+ "also": ["Blinza Toepopal", "Deputy Lowmot", "Carrot Stew"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Blinza Toepopal", "rivervale"],
+ "rewards": ["A few coins"],
+ "source": "https://wiki.project1999.com/Jillin's_Stew",
+ "checked": "2026-12-30",
+ "about": "The mayor's stew is ready, but the courier is nowhere to be seen. It has to cross the town before it is cold.",
+ "parts": [
+  { "title": "The stew", "steps": [
+   {"do": "Talk to Blinza Toepopal", "at": [["Blinza Toepopal", "rivervale", [-49, -177]]], "say": ["Who is Jillin?", "I will take the stew."], "get": ["Carrot Stew"], "note": "In the Fool's Gold."},
+   {"do": "Give the stew to Deputy Lowmot", "at": [["Deputy Lowmot", "rivervale", [130, -147]]], "give": ["Carrot Stew"], "get": ["A few coins"], "note": "In the bank building, upstairs. You also get experience and a better name in Rivervale."}
+  ] }
+ ]
+}

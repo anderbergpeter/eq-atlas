@@ -1,0 +1,23 @@
+{
+ "id": "majik-power",
+ "name": "Majik Power",
+ "also": ["Kaglari", "Burst of Flame"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Kaglari", "grobb"],
+ "rewards": ["Spell: Burst of Flame"],
+ "source": "https://wiki.project1999.com/Majik_Power",
+ "checked": "2026-12-30",
+ "about": "The high priest of the Dark Ones offers young shamans a choice: show some skill, or be given to the god as a gift.",
+ "parts": [
+  { "title": "The gift", "steps": [
+   {"do": "Talk to Kaglari", "at": [["Kaglari", "grobb", [20, -490]]], "say": ["Hail Kaglari", "I wish majik power."], "optional": true, "note": "In the shamans' guild."},
+   {"do": "Kill froglok tads for two pieces of flesh", "at": [["a froglok tad", "innothule", [550, -295]], ["a froglok tad", "feerrott"]], "get": ["Froglok Tadpole Flesh"], "note": "Level 1 to 2. Very common in the swamp."},
+   {"do": "Kill decaying skeletons for two bone chips", "at": [["a decaying skeleton", "innothule"]], "get": ["Bone Chips"], "note": "Level 1. Most of them have some."},
+   {"do": "Give all four to Kaglari", "at": [["Kaglari", "grobb", [20, -490]]], "give": ["Froglok Tadpole Flesh", "Bone Chips"], "get": ["Spell: Burst of Flame"], "note": "Kaglari must like you at least a little (amiable). You also get experience and a better name with the shamans of Grobb. The frogloks of Guk will like you less. You can go on with More Help for Innoruuk."}
+  ] }
+ ],
+ "unsure": "Kaglari asks for snake scales, but the wiki says that it is tadpole flesh Kaglari takes."
+}

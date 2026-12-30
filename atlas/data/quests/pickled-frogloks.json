@@ -1,0 +1,23 @@
+{
+ "id": "pickled-frogloks",
+ "name": "Pickled Frogloks",
+ "also": ["Chef Dooga", "Pickled Froglok", "Ogre Butcher Apron"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "2+",
+ "era": "Classic",
+ "start": ["Chef Dooga", "oggok"],
+ "rewards": ["Ogre Butcher Apron"],
+ "source": "https://wiki.project1999.com/Pickled_Frogloks",
+ "checked": "2026-12-30",
+ "about": "A cooking test in the kitchen of Oggok. It is also the way many strangers become welcome in the city, one plate at a time.",
+ "parts": [
+  { "title": "The pickles", "steps": [
+   {"do": "Kill frogloks in the swamp for three pieces of meat", "at": [["a froglok fisherman", "innothule"], ["a froglok", "innothule"]], "get": ["Froglok Meat"], "note": "Level 3 to 6, near the way into Guk."},
+   {"do": "Buy a Jug of Sauces and Vinegar from Bup", "at": [["Bup", "feerrott", [1182, 117]]], "get": ["Jug of Sauces", "Vinegar"], "note": "One of each for every piece of meat."},
+   {"do": "Bake the three meats in an oven in [Oggok]", "at": [["", "oggok"]], "give": ["Froglok Meat", "Jug of Sauces", "Vinegar"], "get": ["Pickled Froglok"], "note": "One meat, one jug and one vinegar at a time, in any oven. A baker with skill 51 never fails. The dish can be traded, so someone else can bake it for you."},
+   {"do": "Give the three dishes and 10 gold to Chef Dooga", "at": [["Chef Dooga", "oggok", [201, -243]]], "give": ["Pickled Froglok", "10 gold"], "get": ["Ogre Butcher Apron"], "note": "Hand in things of one kind one by one, not in a stack. You also get experience and a better name in most of Oggok. Dooga buys the apron back for more than 8 gold, so you can do it again."}
+  ] }
+ ],
+ "unsure": "A warrior from Halas needed 33 rounds before Clurg and the guards let them be, and a halfling about a hundred."
+}

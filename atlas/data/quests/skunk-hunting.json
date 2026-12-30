@@ -1,0 +1,21 @@
+{
+ "id": "skunk-hunting",
+ "name": "Skunk Hunting",
+ "also": ["Nultal Malfoot", "Skunk Scent Gland", "large skunk"],
+ "kind": "quest",
+ "classes": ["Cleric", "Druid", "Enchanter", "Magician", "Necromancer", "Paladin", "Ranger", "Shadow Knight", "Shaman", "Wizard"],
+ "level": "2+",
+ "era": "Classic",
+ "start": ["Nultal Malfoot", "kaladimb"],
+ "rewards": ["Spell: Cure Poison", "Spell: Divine Aura", "Spell: Fear", "Spell: Flash of Light", "Spell: Furor", "Spell: Gate", "Spell: Holy Armor", "Spell: Lull", "Spell: Stun"],
+ "source": "https://wiki.project1999.com/Skunk_Hunting",
+ "checked": "2026-12-29",
+ "about": "The clerics of Kaladim have a use for the glands of skunks, and prefer that somebody else does the hunting. In return they open their library.",
+ "parts": [
+  { "title": "The glands", "steps": [
+   {"do": "Talk to Nultal Malfoot", "at": [["Nultal Malfoot", "kaladimb", [798, 158]]], "say": ["Hail, Nultal Malfoot", "I am here to return skunk glands"], "optional": true, "note": "In the clerics' guild. Nultal must like you at least a little (amiable)."},
+   {"do": "Kill large skunks for four glands", "at": [["a large skunk", "butcher"]], "get": ["Skunk Scent Gland"], "note": "Level 2, all over Butcherblock. Their spray takes away your charisma for some minutes. There are skunks in Toxxulia Forest too."},
+   {"do": "Give the four glands to Nultal Malfoot", "at": [["Nultal Malfoot", "kaladimb", [798, 158]]], "give": ["Skunk Scent Gland"], "get": ["Spell: Cure Poison", "Spell: Divine Aura", "Spell: Fear", "Spell: Flash of Light", "Spell: Furor", "Spell: Gate", "Spell: Holy Armor", "Spell: Lull", "Spell: Stun"], "note": "Unstacked. You get one of these scrolls for clerics, and 5 silver. You also get experience and a better name in Kaladim."}
+  ] }
+ ]
+}

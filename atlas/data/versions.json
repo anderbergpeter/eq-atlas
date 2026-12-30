@@ -1,5 +1,16 @@
 [
  {
+  "v": "0.1.115",
+  "at": "2026-12-30T08:52Z",
+  "new": [
+   "124 new quests: Kaladim, Ak'Anon, Rivervale, Neriak, Oggok and Grobb",
+   "Hold the mouse over a quest to see its reward. Quests you have begun stand first, and the name and the cross stay in view while you scroll",
+   "New figures for the people and monsters of those quests, all trolls made anew, better dwarves and gnomes",
+   "The hall of the shamans in Halas is open: down the ramp from the yard, with its shopkeepers",
+   "Kelethin: the high platform in the north-west lies level with its ramps again, and the camera no longer cuts through figures up in the trees"
+  ]
+ },
+ {
   "v": "0.1.114",
   "at": "2026-12-30T07:34Z",
   "new": [

@@ -1,0 +1,23 @@
+{
+ "id": "ogre-heads",
+ "name": "Ogre Heads",
+ "also": ["Byzar Bloodforge", "Corflunk", "Zarchoomi", "Bloodforge Armor"],
+ "kind": "quest",
+ "classes": ["Cleric", "Paladin", "Warrior"],
+ "level": "7+",
+ "era": "Classic",
+ "start": ["Byzar Bloodforge", "kaladima"],
+ "rewards": ["Bloodforge Armplates", "Bloodforge Boots", "Bloodforge Bracers", "Bloodforge Gauntlets", "Bloodforge Helm", "Bloodforge Legplates", "Bloodforge Mail"],
+ "source": "https://wiki.project1999.com/Ogre_Heads",
+ "checked": "2026-12-29",
+ "about": "Byzar Bloodforge cannot stand to hear the names of two ogres in Butcherblock. For their heads you get a piece of Bloodforge armor, which only dwarves can wear.",
+ "parts": [
+  { "title": "The heads", "steps": [
+   {"do": "Talk to Byzar Bloodforge", "at": [["Byzar Bloodforge", "kaladima", [-38, 400]]], "say": ["What about Corflunk"], "optional": true, "note": "Walks between two rooms in the warriors' guild."},
+   {"do": "Kill Corflunk", "at": [["Corflunk", "butcher", [-2001, -202]]], "get": ["Ogre Head"], "note": "Level 7. Starts by the goblin camp near the way to Dagnor's Cauldron and walks along the road to Greater Faydark. Most often a goblin comes instead. Kill it and wait about seven minutes."},
+   {"do": "Kill Zarchoomi", "at": [["Zarchoomi", "butcher", [-1970, -200]]], "get": ["Ogre Head"], "note": "Level 10, a shaman, and rarer still. Walks to the hills west of the road."},
+   {"do": "Give both heads to Byzar Bloodforge", "at": [["Byzar Bloodforge", "kaladima", [-38, 400]]], "give": ["Ogre Head"], "get": ["Bloodforge Armplates", "Bloodforge Boots", "Bloodforge Bracers", "Bloodforge Gauntlets", "Bloodforge Helm", "Bloodforge Legplates", "Bloodforge Mail"], "note": "The two heads look the same, but you need one from each. You get one piece at random. If it is a second helm, you get nothing, so leave your helm with a friend. You also get experience and a better name in Kaladim."}
+  ] }
+ ],
+ "unsure": "The wiki has two places for Zarchoomi. Players found both ogres at the same spot, and think that they are never there at the same time."
+}

@@ -1,0 +1,33 @@
+{
+ "id": "scarab-armor",
+ "name": "Scarab Armor Quests",
+ "also": ["Vacto Molunel", "Small Scarab Helm", "Small Scarab Breastplate", "Small Scarab Boots", "giant scarab"],
+ "kind": "quest",
+ "classes": ["Cleric", "Druid", "Paladin", "Rogue", "Warrior"],
+ "level": "2+",
+ "era": "Classic",
+ "start": ["Vacto Molunel", "kaladima"],
+ "rewards": ["Small Scarab Helm", "Small Scarab Breastplate", "Small Scarab Boots"],
+ "source": "https://wiki.project1999.com/Scarab_Armor_Quests",
+ "checked": "2026-12-29",
+ "about": "Vacto Molunel makes armor out of the shells of beetles. Bring the shells and the pay, and take a helm, boots or a breastplate. All of it fits dwarves, halflings and gnomes only.",
+ "parts": [
+  { "title": "The smith", "steps": [
+   {"do": "Talk to Vacto Molunel", "at": [["Vacto Molunel", "kaladima", [33, 408]]], "say": ["Hail, Vacto Molunel", "What rare talent", "What scarab helms", "What scarab breastplates", "What scarab boots"], "optional": true, "note": "Just inside the warriors' guild."}
+  ] },
+  { "title": "The helm", "steps": [
+   {"do": "Kill worker scarabs for two carapaces", "at": [["a worker scarab", "butcher"]], "get": ["Scarab Carapace"], "note": "All over Butcherblock."},
+   {"do": "Give two carapaces and 5 gold to Vacto Molunel", "at": [["Vacto Molunel", "kaladima", [33, 408]]], "give": ["Scarab Carapace", "5 gold"], "get": ["Small Scarab Helm"], "note": "Vacto must not dislike you (indifferent or better)."}
+  ] },
+  { "title": "The boots", "steps": [
+   {"do": "Kill giant scarabs for a cracked carapace", "at": [["a giant scarab", "butcher"]], "get": ["Cracked Giant Scarab Carapace"], "note": "Level 7 to 11, between the crossroads and the way to Greater Faydark. They help each other. Fewer than one in ten has it."},
+   {"do": "Kill worker scarabs for two Scarab Legs", "at": [["a worker scarab", "butcher"]], "get": ["Scarab Legs"], "note": "The legs of giant scarabs are another thing and will not do."},
+   {"do": "Give the carapace, the legs and 17 gold to Vacto Molunel", "at": [["Vacto Molunel", "kaladima", [33, 408]]], "give": ["Cracked Giant Scarab Carapace", "Scarab Legs", "17 gold"], "get": ["Small Scarab Boots"], "note": "Vacto must not dislike you (indifferent or better)."}
+  ] },
+  { "title": "The breastplate", "steps": [
+   {"do": "Kill giant scarabs for a pristine carapace", "at": [["a giant scarab", "butcher"]], "get": ["Pristine Giant Scarab Carapace"], "note": "About one in eleven has it."},
+   {"do": "Give the carapace and 23 gold to Vacto Molunel", "at": [["Vacto Molunel", "kaladima", [33, 408]]], "give": ["Pristine Giant Scarab Carapace", "23 gold"], "get": ["Small Scarab Breastplate"], "note": "Vacto must like you at least a little (amiable)."}
+  ] }
+ ],
+ "unsure": "Players have now and then got the wrong piece. It seems to happen when somebody before them gave the shells but not the gold."
+}
