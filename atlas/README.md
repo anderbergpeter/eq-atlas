@@ -100,4 +100,4 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 - Named mobs and ground spawns: [wiki.project1999.com](https://wiki.project1999.com) (notable NPC lists, raid encounters and item pages) and Brewall's maps.
 - Ground, bark, leaves and building materials in `tex/`: [Poly Haven](https://polyhaven.com) and [ambientCG](https://ambientcg.com), CC0.
 
-Unofficial fan project, not affiliated with Daybreak Game Company. EverQuest is a trademark of Daybreak.
+EQ Atlas is a free, unofficial fan project. It is not affiliated with or endorsed by Daybreak Game Company or Project 1999. EverQuest is a registered trademark of Daybreak Game Company LLC. The original textures and models belong to Daybreak Game Company; the rest are our own or CC0. The shapes of the zones are measured from the game and the design of the world belongs to its owners. If you hold rights to anything here and want it changed, use the Feedback button and we will fix it.
