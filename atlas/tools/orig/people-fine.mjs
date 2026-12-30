@@ -1,0 +1,9 @@
+// The finer pictures of the people and monsters: node people-fine.mjs <realesrgan-ncnn-vulkan.exe> <folder for what lies between>
+// orig/people/raw/*.png -> orig/people/fine/*.webp, four times as large and in the same colours (see refine.mjs). Only those that are not there yet.
+import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import { packer } from './webp.mjs';
+const [exe, work] = process.argv.slice(2), P = path.resolve(import.meta.dirname, '../../orig/people'), F = path.join(P, 'fine'), IDX = path.join(P, 'index.json'); fs.mkdirSync(F, { recursive: true });
+const todo = fs.readdirSync(path.join(P, 'raw')).filter((f) => f.endsWith('.png') && !fs.existsSync(path.join(F, f.replace('.png', '.webp')))), A = path.join(work, 'people'), B = path.join(work, 'people-fine');
+if (todo.length) { for (const d of [A, B]) fs.rmSync(d, { recursive: true, force: true }); fs.mkdirSync(A, { recursive: true }); for (const f of todo) fs.copyFileSync(path.join(P, 'raw', f), path.join(A, f));
+  const said = execFileSync(process.execPath, [path.join(import.meta.dirname, 'refine.mjs'), A, B, exe, path.join(work, 'people-tmp'), 'each'], { encoding: 'utf8' }); console.log(said.trim()); if (!(+/off by ([\d.]+)/.exec(said)?.[1] < .8)) throw new Error('the colours are off');
+  const { webp, end } = await packer(); try { await Promise.all(todo.map((f) => webp(path.join(B, f), path.join(F, f.replace('.png', '.webp')), .92))); } finally { await end(); } for (const d of [A, B, path.join(work, 'people-tmp')]) fs.rmSync(d, { recursive: true, force: true }); }
+const I = JSON.parse(fs.readFileSync(IDX)); I.fine = 'webp'; fs.writeFileSync(IDX, JSON.stringify(I)); const l = fs.readdirSync(F); console.log(l.length, 'finer pictures', (l.reduce((a, f) => a + fs.statSync(path.join(F, f)).size, 0) / 1e6).toFixed(1), 'MB'); process.exit(0);
