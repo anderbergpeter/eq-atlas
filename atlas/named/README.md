@@ -73,7 +73,7 @@ wiki we take facts only, each with a link.
 - `gear`: loose parts to show, for example `["sword"]`. The `greatdragon` body has a choice of heads: `ringed` (the usual),
   `wide` (Lord Yelinak), `crown` (the red ones), `antler` (Lord Vyemm) and `hook` (Zlandicar). `dragon-green` has a `crest` of
   hair, `dragon-metal` a `beard` for the black ones. `sarnak` and `efreeti` have horns, clothes and weapons to choose from,
-  `dwarf` an `axe`, a `shield` and a vest that is `plain` instead of red, `zombie` a `mace`, `ogre` the `skull` breastplate of the bouncers, `troll` a suit of `plate` or a `top`, `hillgiant` a `cap`
+  `dwarf` an `axe`, a `pick`, a `shield`, a vest that is `plain` instead of red, `plate` over it all, and `bare` for no horned cap, alone or with a `hood`, a `coif` or a `helm`, `zombie` a `mace`, `ogre` the `skull` breastplate of the bouncers, `troll` a suit of `plate` or a `top`, `hillgiant` a `cap`
 - `frost`: from 0 to 1, pale scales with coloured edges, as the ice dragons have
 - `ghost`: `true` for a see-through one, or from 0 to 1 how much, `tone` for the colour of its glow
 
