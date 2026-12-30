@@ -33,7 +33,7 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 | W A S D, Q E | Move and turn |
 | F | Fly freely: mouse and WASD, E or space up, Q down, Shift is faster |
 | V, the Walk button | Go on foot at natural size: mouse and WASD, Shift runs, space jumps. Floors, stairs and walls are solid. In water you swim: look down or press Q to dive, space to rise. V takes off again |
-| Find from zone line, on the card of a named mob | A yellow line from the zone line to where it lives, and a flight along it. W or Walk puts you on your feet right there, Esc skips to the end. Old Sebilis so far |
+| Find from zone line, on the card of a named mob | Puts you on your feet at the zone line, with a yellow line to follow to where it lives. You walk it yourself. Old Sebilis and both parts of Guk so far |
 | Arrow down / up | Go down into the nearest dungeon, change floor |
 | T, the Trees slider | Trees off and on, or how many are shown |
 | P | Named mobs, bosses and ground spawns off and on |

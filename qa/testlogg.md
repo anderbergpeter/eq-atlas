@@ -202,6 +202,8 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.162 | 12-30, night | East Cabilis shafts climbed with the W key really held down, landing by landing; the ladder at 291, 0, -1015 from every side; two ladders in Unrest and one in Lower Guk that stopped | computer (headless), published site | Both shafts climbed to the top floor, one steps off and stands. No floor east of the ladder at 291. Guk leads into water, the Unrest webs end under a whole floor: no faults |
 | 0.1.163-0.1.164 | 12-30, night | Figures in our own look from several sides: Master Whoopal, Wallin Slyfoot, Bristlebane, Nella Stonebraids, Kafia Ratsbone, Seril Kettletop, a dwarven slave, Fugla, Lopuka, the frogloks of Innothule in the water; Lady Vox beside the game's model (local copy) | computer (headless) | QA-114, 116, 120 and 135 fixed. No ogre woman through a roof or door seen. QA-019 still open for Lady Vox. New: QA-150 |
 | 0.1.164 | 12-30, night | The fourteen gnome women of PR 112 in our own look, close, from the front and from behind on both sides; thirteen also beside the game's own figure (local copy; Gabbie Mardoddle not) | computer (headless) | All have the new body, clothes in the game's colours, no skin through the robes seen. New: QA-151, QA-152 |
+| 0.1.165-0.1.167 | 12-31, night | Original look (local build, not on the site except Greater Faydark): the way West Cabilis to the Lake of Ill Omen, both directions | computer (headless) | Passable both ways. The first place of QA-148 and the floor of QA-149 as in our look |
+| 0.1.167 | 12-31, night | Original look (local build): the last stretch over one zone line of each of the 130 connections, on the game's ground, planned with the walker's own tests | computer (headless) | 113 passable in at least one direction; 17 cannot be judged this way (not reachable straight ahead in either look); the other end of each connection not tested. New: QA-153 |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -230,7 +232,7 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-016 | Kael: places one cannot get out of | 0.1.14 | fixed | 0.1.83 or earlier | building session |
 | QA-017 | Highpass Hold in the wrong place, meadow instead of gorges | 0.1.15 | fixed | 0.1.18 | building session |
 | QA-018 | Zone joins misplaced | 0.1.15 | cannot be fixed (at their exact places Misty Thicket would lie over Highpass and Rathe Mountains over South Karana, and no zone may lie over another) | | building session |
-| QA-019 | Boss models with wrong colour or pattern 2026-12-30: Lady Vox beside the model of the game in the same spot: ours is dark slate blue with brownish pink wings and stands taller, the game's is white and pale blue. | 0.1.15 | open | | Modelbuilder |
+| QA-019 | Boss models with wrong colour or pattern 2026-12-30: Lady Vox beside the model of the game in the same spot: ours is dark slate blue with brownish pink wings and stands taller, the game's is white and pale blue. 2026-12-31, from the modelling session: she follows the P99 wiki picture and the user wants no change to the dragons. | 0.1.15 | closed, no change | | Modelbuilder |
 | QA-020 | At zone lines the game's corridor is gone or filled | 0.1.15 | open (partly better in 0.1.18) | | building session |
 | QA-021 | Wakening Land: the way into Skyshrine does not zone | 0.1.15 | fixed | 0.1.18 | building session |
 | QA-022 | Four pockets one walks into. On 0.1.85 one is moved from the Solusek's Eye pocket (loc about -457, -544) back inside. Nurga and Qeynos are gone. The Crystal Caverns niche still holds someone put there, but was not reached on foot | 0.1.16 | fixed | 0.1.85 | building session |
@@ -365,6 +367,7 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-150 | Master Whoopal: a patch of skin shows through the back of the shirt just under the collar, seen from behind on both sides | 0.1.164 | open, minor | |
 | QA-151 | Gnome women (all fourteen of PR 112): from behind, an ear tip sticks out through the hair at the back of the head on both sides | 0.1.164 | open, minor | |
 | QA-152 | Gnome women in robes: a black oval hole shows in the skirt at one hip, seen from the front (Brackin Nartoise, Vira). The game's figures have none | 0.1.164 | open, minor | |
+| QA-153 | Original look (local build): between Swamp of No Hope and Trakanon's Teeth, at the zone line at map 74116, -23248, the game's ground rises and falls by up to 110 units where ours is nearly level. No way gets through from further than 45 units out, in either direction; in our own look it does | 0.1.167 | open | |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
