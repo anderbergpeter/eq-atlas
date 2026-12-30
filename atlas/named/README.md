@@ -304,7 +304,9 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `chokidai` | Deathfang of Chardok |
 | `drolvarg` | the warlord and the captain of Karnor's Castle |
 | `iksar`, `iksar-flayed`, `skeleton-iksar` | the sentry of Sathir, the ghosts of the City of Mist and, with `gear` plate, High Scale Kirn and Haggle Baron Dalnir, and with `vest` and `trousers` the shopkeepers of Cabilis; the undead jailer; the iksar skeletons of Karnor's Castle and Kurn's Tower, `gear` sword, mace |
-| `burynai` | Bargynn; `gear` cap |
+| `iksar-cabilis` | the iksar of Cabilis and their kin, `gear` one whole dress: `troop` for troopers and crusaders, `scale` for warlords and hierophants, `scout`, `swift` for the monks, `robe` for the necromancers, `straps` with `slave` or `bandit`; and `sword` |
+| `burynai` | Bargynn; `gear` cap, and without the shirt: `bare`, with `cords` the slaves of Nurga, with `armour` the miners |
+| `scorpion`, `rhino`, `succulent` | the scorpions of the Field of Bone, the Kunark rhinoceros and the walking cacti of the Overthere |
 | `skeleton`, `person` | the undead knight; the man that shows the size in the gallery |
 | `skunk`, `scarecrow`, `sphinx`, `bunny`, `horse`, `chest`, `shrieker` | the inhabitants of the Plane of Mischief: Guard Roses, Keel, Ferjeneror, Stomples, a white stallion, the mimics, a puckish mushroom |
 | `halfling-lady` | Peachy D`Vicci and the others; with `gear` blouse (blouse, bodice, skirt) or leather and cap (a jerkin and a pointed cap). A shift is always worn under it |
