@@ -300,10 +300,10 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-126 | Elf women in the long skirt (Merchant Issynal): the slit at the front shows a plain black block instead of legs | 0.1.136 | open, minor | |
 | QA-127 | On a phone a visit to Daenor Casthopur (South Qeynos) or Enpero Mesog (North Qeynos) stands so close that the head is outside the picture; on a computer both are seen whole | 0.1.137 | fixed | 0.1.140 |
 | QA-128 | On a phone a visit to Tykar Renlin (East Freeport) shows a wall and only the edge of the head and shoulder | 0.1.137 | fixed | 0.1.140 |
-| QA-129 | On a phone a visit to some people in small rooms shows their back, so no face is seen: Historian Baenek (Crystal Caverns), Fodin Frugrin (Steamfont), a clockwork tanner (Ak'Anon), a dark ass`t librarian (Mistmoore). By the camera angles in the data 24 of the 101 seen from a side are viewed from behind. Where there is no room in front, the figure could perhaps be turned to face the camera | 0.1.146 | open, minor | |
+| QA-129 | On a phone a visit to some people in small rooms shows their back, so no face is seen: Historian Baenek (Crystal Caverns), Fodin Frugrin (Steamfont), a clockwork tanner (Ak'Anon), a dark ass`t librarian (Mistmoore). By the camera angles in the data 24 of the 101 seen from a side are viewed from behind. Where there is no room in front, the figure could perhaps be turned to face the camera | 0.1.146 | mended in 0.1.148, to be confirmed |  |
 | QA-130 | On a phone a visit to a crystal spider (Skyshrine) is so close that only its clear legs are seen, which look like a heap of ice; on a computer the whole spider is seen | 0.1.146 | open, minor | |
 | QA-131 | In a small browser window (640 x 400) the window beside the search list covers most of the list, also the row that is pointed at | 0.1.145 | open, minor | |
-| QA-132 | A visit to Normon Stonetooth (Thurgadin) shows a wall in front of him. Found by the building session; the QA session has not yet looked | 0.1.146 | open, minor | |
+| QA-132 | A visit to Normon Stonetooth (Thurgadin) shows a wall in front of him. Found by the building session; the QA session has not yet looked | 0.1.146 | mended in 0.1.148, to be confirmed |  |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
