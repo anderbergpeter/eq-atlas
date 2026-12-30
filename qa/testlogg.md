@@ -151,6 +151,10 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.136 | 12-30 about 13:40 | QA-113, QA-115 and QA-121 retested; rewards shown from the card of a person | computer (headless), published site; simulated phone 375 x 812 | fixed |
 | 0.1.136 | 12-30 about 13:45 to 14:00 | 30 of the 156 new quest people and beasts of the West, the monks, the lion, sharks and guards, visited: floor, view, picture; Allizewsaur on its island | computer (headless), published site | all stand on a floor or swim; QA-122, QA-123 |
 | 0.1.136 | 12-30 about 13:45 to 14:05 | Hands and clothes of 28 townspeople, 4 guards, 2 monks, a lion and a shark in the gallery from front, side and back (Kelethin, Neriak, Kaladim, Halas, Thurgadin, Felwithe, Erudin, Rivervale) | computer (headless), published site | both hands on all; QA-124 to QA-126; speed of drawing not compared with before |
+| 0.1.137 | 12-30, afternoon | Visits to 44 of the about 90 people in small rooms who are seen from the side, with their card open, about half of them in Ak'Anon, Qeynos, Thurgadin and Mistmoore | simulated phone 375 x 812 (headless); three also on the computer | 40 are seen well; Bidl Frugrin known; QA-127, QA-128 |
+| 0.1.137 | 12-30, afternoon | Those who step aside on a visit (beside Danus Kelmun and Phaeril Nightshire): drawn again when the card is shut and on starting to walk | computer (headless); simulated phone 375 x 812 | passed |
+| 0.1.137 | 12-30, afternoon | Long quests with Next all the way: Druid Epic (54 steps, also with quick presses), Scaled Mystic Armor (48), Warrior Pike (47), Totemic Armor (31) | simulated phone 375 x 812 (headless) | no restart and no note, memory stays level; the limits of a real iPhone are not reproduced |
+| 0.1.138 | 12-30, afternoon | Ranger Epic from the first step to the last (48) with Next, the flight waited out at each step, with what the page holds | simulated phone 375 x 812 (headless Chrome) | no restart and no note; page process 174 MB at the start, 335 in the middle, 278 at the end, peaks to about 470; graphics process 543, 780 and 673 MB; it does not grow step by step. A real iPhone's limit is not reproduced |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -288,6 +292,8 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-124 | Tolon Nurbyte (and likely others in the same plate): ragged black holes in the plates of the thighs, seen from the side | 0.1.136 | open, minor | |
 | QA-125 | Halfling women in long skirts (Hendi Mrubble, Charlotte Diggs): small loose pieces hang in the air beside the waist | 0.1.136 | open, minor | |
 | QA-126 | Elf women in the long skirt (Merchant Issynal): the slit at the front shows a plain black block instead of legs | 0.1.136 | open, minor | |
+| QA-127 | On a phone a visit to Daenor Casthopur (South Qeynos) or Enpero Mesog (North Qeynos) stands so close that the head is outside the picture; on a computer both are seen whole | 0.1.137 | mended in 0.1.140, to be confirmed | |
+| QA-128 | On a phone a visit to Tykar Renlin (East Freeport) shows a wall and only the edge of the head and shoulder | 0.1.137 | mended in 0.1.140, to be confirmed | |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
