@@ -1,7 +1,7 @@
 // What stands in each picture of the item window. The numbers are those that the game gives its own pictures, so that a thing looks like
 // itself; the shapes, colours and stuffs are built here by us, after the look of the game and with nothing taken from it.
 import { at, put, cut, and, or, melt, rough, slab, poly, bend, blade, add, sub, mul, norm, clamp, smooth, ball, egg, box, limb, tube, ring, curve, noise, fbm } from './draw.mjs';
-import { wares } from './wares.mjs'; import { headAt, face } from '../bodies/parts.mjs'; import { Piece } from '../sculpt.mjs';
+import { wares } from './wares.mjs'; import { trinkets } from './trinkets.mjs'; import { goods } from './goods.mjs'; import { headAt, face } from '../bodies/parts.mjs'; import { Piece } from '../sculpt.mjs';
 const P = (f, c, k, p, o) => ({ f, c, k, p, ...o }), Q = Math.PI / 4, TL = { rz: Q }, TR = { rz: -Q }, steel = '#aeb4bc', dark = '#3a3a40', gold = '#d9a02e', wood = '#6b4424', bone = '#d8d2b0', leather = '#5a3a20';
 const cyl = (r, y0, y1, r1 = r) => (x, y, z) => { const t = clamp((y - y0) / (y1 - y0)); return Math.max((Math.hypot(x, z) - r - (r1 - r) * t) * .95, y0 - y, y - y1); }, band = (R, t, h, o = 0) => (x, y, z) => Math.max(Math.abs(Math.hypot(x, z) - R - o * y) - t, Math.abs(y) - h) - .012, ang = (p) => Math.atan2(p[0], p[2]);
 const leaf = (w, k = .12) => (t) => w * (t < k ? .55 + .45 * t / k : 1) * (t > .82 ? Math.sqrt(Math.max(0, (1 - t) / .18)) : 1), leafy = (w) => (t) => w * (.35 + 1.5 * t * (1.25 - t)) * (t > .75 ? Math.max(0, (1 - t) / .25) ** .7 : 1), wrap = (c, d = .45, s = 26) => (p) => d + (1 - d) * smooth(-.5, .5, Math.sin(p[1] * s + p[0] * 9));
@@ -252,3 +252,5 @@ export const THINGS = {
   1087: () => put([P(tube([[.42, .86, 0], [-.10, .78, 0], [-.42, .30, 0], [-.40, -.30, 0], [-.22, -.92, 0]], [.16, .24, .27, .22, .05], { n: 26, flat: [[0, 0, 1], .55] }), '#b85444', 'skin', (p) => .8 + .3 * noise(p[0] * 13, p[1] * 13, 1)), P(tube([[.10, .74, .13], [-.28, .32, .15], [-.30, -.30, .12], [-.22, -.76, .06]], .022, { n: 18 }), '#7c2c24', 'skin')], { p: [.12, 0, 0] }),
 };
 Object.assign(THINGS, wares({ P, cyl, leafy, pouch, strap, helm, coif, cloakI, shieldR, bow, axe, flask, vial, wine, mug, RR, steel }));
+Object.assign(THINGS, trinkets({ P, cyl, band, ang, finger, chain, beads, bangle, studs, keyI, sword, pole, axe, collar, strap, hoodI, trousers, arm, greaves, boots, shirt, robe, flask, shieldR, trophy, pouch, scales, RR, page, steel, gold, wood, bone, leather }));
+Object.assign(THINGS, goods({ P, cyl, band, ang, finger, bangle, sword, cloakI, robe, vial, hide, card, coinI, trophy, keyI, leafy, RR, steel, wood }));

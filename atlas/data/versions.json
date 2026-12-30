@@ -1,5 +1,27 @@
 [
  {
+  "v": "0.1.152",
+  "at": "2026-12-30T15:50Z",
+  "new": [
+   "Press an item in the search and you fly straight to who drops it, sells it or gives it; where there are several, the little button on the row shows them all",
+   "On a phone the list of the search can be rolled without choosing something by accident"
+  ]
+ },
+ {
+  "v": "0.1.151",
+  "at": "2026-12-30T15:45Z",
+  "new": [
+   "On foot your eyes are a little lower still: you meet the elves of Kelethin eye to eye"
+  ]
+ },
+ {
+  "v": "0.1.150",
+  "at": "2026-12-30T15:40Z",
+  "new": [
+   "216 more pictures of items: everything that drops, is sold or is asked for in a quest now has the picture it has in the game, only drawn anew"
+  ]
+ },
+ {
   "v": "0.1.149",
   "at": "2026-12-30T15:29Z",
   "new": [
