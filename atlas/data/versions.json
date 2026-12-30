@@ -1,5 +1,50 @@
 [
  {
+  "v": "0.1.144",
+  "at": "2026-12-30T14:03Z",
+  "new": [
+   "The living figure in the search stands to the right of the facts, as part of the card, and the card is lower"
+  ]
+ },
+ {
+  "v": "0.1.143",
+  "at": "2026-12-30T13:58Z",
+  "new": [
+   "On a computer, pointing at somebody in the search now also shows a small living figure of them, over the facts"
+  ]
+ },
+ {
+  "v": "0.1.142",
+  "at": "2026-12-30T13:54Z",
+  "new": [
+   "In the search, a row with the name of an item always shows the item's own window, also where the row leads to a quest that gives it or asks for it"
+  ]
+ },
+ {
+  "v": "0.1.141",
+  "at": "2026-12-30T13:44Z",
+  "new": [
+   "Every item in the search shows its window: 1494 more, dropped by those who have no figure yet"
+  ]
+ },
+ {
+  "v": "0.1.140",
+  "at": "2026-12-30T13:42Z",
+  "new": [
+   "On a phone, a visit to somebody in a narrow place shows the head: the camera looks up, and for 19 people it stands on a side with more room",
+   "Better bodies for the halflings, the dwarves, the troll women and the slaves of Crushbone"
+  ]
+ },
+ {
+  "v": "0.1.139",
+  "at": "2026-12-30T13:35Z",
+  "new": [
+   "Hold the mouse over a row in the search, or step to it with the arrow keys: an item shows its window as in the game, and people, quests and zones show their main facts",
+   "262 more people and beasts of the quests in Kunark, among them the troopers and warlords of Cabilis, and new bodies for rhinos, scorpions and succulents",
+   "Tall people behind a counter or a low wall are seen with their heads on"
+  ]
+ },
+ {
   "v": "0.1.138",
   "at": "2026-12-30T13:10Z",
   "new": [

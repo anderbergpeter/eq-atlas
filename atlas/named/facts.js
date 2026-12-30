@@ -67,10 +67,11 @@ export class Facts {
     const i = this.items[n], row = (l) => `<div>${/  /.test(l) ? l.split(/ {2,}/).map((x) => `<span>${esc(x)}</span>`).join(' ') : esc(l)}</div>`;
     return `<div class="nf-bar"><i aria-hidden="true">O</i><b>${esc(n)}</b>${href ? '<button type="button" aria-label="Close">X</button>' : '<i aria-hidden="true">X</i>'}</div><div class="nf-win">${this.icon(n, i)}${i.lines.map(row).join('')}${href ? `<a href="${esc(href)}" target="_blank" rel="noopener">Open on the P99 wiki</a>` : ''}</div>`;
   }
-  show(a, held = false) {
-    const n = a.dataset.nfItem, i = this.items[n]; if (!i) return; this.hide(); this.of = a; this.held = held;
+  /** `html`: something else than an item in the same window, such as a person in the search */
+  show(a, held = false, html = '') {
+    const n = a.dataset.nfItem, i = this.items[n]; if (!i && !html) return; this.hide(); this.of = a; this.held = held;
     const t = this.tip = document.createElement('div'); t.className = 'nf-tip' + (held ? ' held' : ''); t.setAttribute('role', 'tooltip'); t.id = 'nf-tip'; a.setAttribute('aria-describedby', 'nf-tip');
-    t.innerHTML = this.face(n, held && a.href); document.body.append(t);
+    t.innerHTML = html || this.face(n, held && a.href); document.body.append(t);
     const x0 = t.querySelector('button'); if (x0) x0.onclick = () => this.hide();
     // beside the whole card, so that the list can still be read; where there is no room, over or under the item
     const r = a.getBoundingClientRect(), c = (this.root?.contains(a) ? this.root : a.closest('aside') || a).getBoundingClientRect(), w = t.offsetWidth, h = t.offsetHeight, side = c.left - w - 10 >= 8 ? c.left - w - 10 : c.right + w + 10 <= innerWidth - 8 ? c.right + 10 : null;
