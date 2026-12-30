@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.132",
+  "at": "2026-12-30T11:49Z",
+  "new": [
+   "An arrow back out of a quest: to the list where one left it, or to the person, zone or quest one came from",
+   "The list of quests without exclamation marks"
+  ]
+ },
+ {
   "v": "0.1.131",
   "at": "2026-12-30T11:46Z",
   "new": [
