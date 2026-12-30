@@ -1,0 +1,22 @@
+{
+ "id": "ranjors-test",
+ "name": "Ranjor's Test",
+ "also": ["Ranjor", "Froglok Meat", "Froglok Tadpole Flesh"],
+ "kind": "quest",
+ "classes": ["Warrior", "Paladin", "Ranger", "Shadow Knight"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Ranjor", "grobb"],
+ "rewards": ["Rusty Two Handed Battle Axe"],
+ "source": "https://wiki.project1999.com/Ranjor's_Test",
+ "checked": "2026-12-30",
+ "about": "Ranjor cannot decide whether to train the new ones or eat them. A little frog helps with the choice.",
+ "parts": [
+  { "title": "The test", "steps": [
+   {"do": "Talk to Ranjor", "at": [["Ranjor", "grobb", [308, -162]]], "say": ["Hail, Ranjor", "I willin ta test."], "optional": true, "note": "Up the stairs near the bridge to the tavern."},
+   {"do": "Kill a froglok in the swamp for its meat", "at": [["a froglok fisherman", "innothule"], ["a froglok", "innothule"]], "get": ["Froglok Meat"], "note": "Level 3 to 6, near the way into Guk."},
+   {"do": "Kill froglok tads for two pieces of flesh", "at": [["a froglok tad", "innothule", [550, -295]], ["a froglok tad", "feerrott"]], "get": ["Froglok Tadpole Flesh"], "note": "Level 1 to 2. Very common in the swamp."},
+   {"do": "Give the meat and the flesh to Ranjor", "at": [["Ranjor", "grobb", [308, -162]]], "give": ["Froglok Meat", "Froglok Tadpole Flesh"], "get": ["Rusty Two Handed Battle Axe"], "note": "Ranjor must like you at least a little (amiable). Hand in things of one kind one by one, not in a stack. You also get experience and a better name with Da Bashers of Grobb."}
+  ] }
+ ]
+}

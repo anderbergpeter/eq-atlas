@@ -1,0 +1,20 @@
+{
+ "id": "lynugas-gem-collection",
+ "name": "Lynuga's Gem Collection",
+ "also": ["Lynuga", "Ruby", "Ivandyr's Hoop", "Midnight Mallet", "Brutechopper"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Lynuga", "innothule"],
+ "rewards": ["Ivandyr's Hoop", "Midnight Mallet", "Brutechopper"],
+ "source": "https://wiki.project1999.com/Lynuga's_Gem_Collection",
+ "checked": "2026-12-30",
+ "about": "A troll walks around in the swamp and collects gems, most of all rubies. For one ruby you get something that belonged to someone who tried to steal the others.",
+ "parts": [
+  { "title": "The ruby", "steps": [
+   {"do": "Buy a ruby from [Aimie Moonspin]", "at": [["Aimie Moonspin", "freportn", [-53, -245]], ["Uzak", "grobb", [563, -318]]], "get": ["Ruby"], "note": "About 131 platinum. Many jewelers sell them."},
+   {"do": "Give the ruby to Lynuga", "at": [["Lynuga", "innothule", [-181, -340]]], "say": ["Hail, Lynuga", "Collecting what?"], "give": ["Ruby"], "get": ["Brutechopper", "Midnight Mallet", "Ivandyr's Hoop"], "note": "Often near the way into Guk. One ruby, one thing: most often the axe, now and then the mallet, and the hoop is extremely rare. You can have only one of each, so give one ruby at a time. Da Bashers and the shadow knights of Grobb will like you less."}
+  ] }
+ ]
+}

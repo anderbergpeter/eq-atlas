@@ -1,0 +1,28 @@
+{
+ "id": "hehe-meat",
+ "name": "HEHE Meat Quest",
+ "also": ["Carver Cagrek", "Chef Dooga", "The Gobbler", "Nerbilik", "Grobb Cleaver"],
+ "kind": "quest",
+ "classes": ["Warrior", "Shadow Knight"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Carver Cagrek", "grobb"],
+ "rewards": ["Grobb Cleaver"],
+ "source": "https://wiki.project1999.com/HEHE_Meat_Quest",
+ "checked": "2026-12-30",
+ "about": "The trolls complain about the food. The ogres are said to have a better meat, and the carver of Grobb wants both a taste and the recipe.",
+ "parts": [
+  { "title": "The meat", "steps": [
+   {"do": "Talk to Carver Cagrek", "at": [["Carver Cagrek", "grobb", [377, -458]]], "say": ["Hail, Carver Cagrek", "HEHE meat"], "optional": true, "note": "On a platform near the bank."},
+   {"do": "Buy three HEHE Meat from [Chef Dooga]", "at": [["Chef Dooga", "oggok", [201, -243]]], "get": ["HEHE Meat"], "note": "In the tavern in Oggok."}
+  ] },
+  { "title": "The recipe", "steps": [
+   {"do": "Talk to The Gobbler", "at": [["The Gobbler", "neriaka", [-323, -125]]], "say": ["Hail, The Gobbler", "Who is Nerbilik?", "I will deliver grub locker"], "get": ["Grub Locker"], "optional": true, "note": "In the foreign quarter of Neriak. Not needed for the cleaver."},
+   {"do": "Give the locker to Nerbilik", "at": [["Nerbilik", "oot", [116, 9317]]], "give": ["Grub Locker"], "get": ["2 platinum"], "optional": true, "note": "Do it before the next step. You also get experience and a better name with Da Bashers."},
+   {"do": "Kill Nerbilik", "at": [["Nerbilik", "oot", [116, 9317]]], "get": ["Tattered Recipe"], "note": "Level 20, in the far west of the Ocean of Tears. Da Bashers of Grobb will like you less."}
+  ] },
+  { "title": "The cleaver", "steps": [
+   {"do": "Give the three meats and the recipe to Carver Cagrek", "at": [["Carver Cagrek", "grobb", [377, -458]]], "give": ["HEHE Meat", "Tattered Recipe"], "get": ["Grobb Cleaver"], "note": "All at once. You also get 3 platinum. You also get experience and a better name with Da Bashers of Grobb."}
+  ] }
+ ]
+}

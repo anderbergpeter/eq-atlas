@@ -1,0 +1,21 @@
+{
+ "id": "bone-chips-grobb",
+ "name": "Bone Chips (Grobb)",
+ "also": ["Hukulk", "Bone Chips Grobb"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Hukulk", "grobb"],
+ "rewards": ["Rusty Two Handed Sword"],
+ "source": "https://wiki.project1999.com/Bone_Chips_Grobb",
+ "checked": "2026-12-30",
+ "about": "The shadow knights of Grobb do not like dead things that they do not own themselves. Four bone chips prove that you have done something about it.",
+ "parts": [
+  { "title": "The bones", "steps": [
+   {"do": "Talk to Hukulk", "at": [["Hukulk", "grobb", [507, -956]]], "say": ["Hail, Hukulk", "I want join Nightkeep"], "optional": true, "note": "In the shadow knights' guild, Night Keep, far in."},
+   {"do": "Kill decaying skeletons for four bone chips", "at": [["a decaying skeleton", "innothule"]], "get": ["Bone Chips"], "note": "Level 1. Most of them have some."},
+   {"do": "Give the four bone chips to Hukulk", "at": [["Hukulk", "grobb", [507, -956]]], "give": ["Bone Chips"], "get": ["Rusty Two Handed Sword"], "note": "Hukulk must like you better than indifferent. You also get experience and a better name with the shadow knights of Grobb."}
+  ] }
+ ]
+}

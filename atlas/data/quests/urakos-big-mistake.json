@@ -1,0 +1,44 @@
+{
+ "id": "urakos-big-mistake",
+ "name": "Urako's Big Mistake",
+ "also": ["Urako", "Kaglari Mana Doll", "The Baker", "The Butcher", "The Captain", "The Minstrel", "Kaglari's closet"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Urako", "grobb"],
+ "rewards": ["Kaglari Mana Doll"],
+ "source": "https://wiki.project1999.com/Urako's_Big_Mistake",
+ "checked": "2026-12-30",
+ "about": "Urako was told never to open the closet. Now four skeletons are loose in Grobb, each with a dream of another life, and they have to be back before Kaglari finds out.",
+ "parts": [
+  { "title": "The baker", "steps": [
+   {"do": "Talk to Urako", "at": [["Urako", "grobb", [0, -500]]], "say": ["Hail, Urako", "I am shaman Darkone", "What big mistake?", "I will collect Kaglari skeletons"], "note": "Far in in the shamans' guild. Now the first skeleton comes."},
+   {"do": "Talk to [the skeleton behind the bar]", "at": [["a skeleton", "grobb"]], "say": ["Hail, a skeleton", "Come back to the closet"], "note": "In the tavern, Gunthak's Belch. Wants oven mittens."},
+   {"do": "Kill frogloks in the swamp for three pieces of meat", "at": [["a froglok fisherman", "innothule"], ["a froglok", "innothule"]], "get": ["Froglok Meat"], "note": "Level 3 to 6, near the way into Guk. Take three more for the apron."},
+   {"do": "Give the three meats and 10 gold to Carver Cagrek", "at": [["Carver Cagrek", "grobb", [377, -458]]], "give": ["Froglok Meat", "10 gold"], "get": ["Grobb Oven Mittens"], "note": "Hand in things of one kind one by one, not in a stack."},
+   {"do": "Give the mittens to [the skeleton behind the bar]", "at": [["a skeleton", "grobb"]], "give": ["Grobb Oven Mittens"], "get": ["The Baker"]}
+  ] },
+  { "title": "The butcher", "steps": [
+   {"do": "Talk to Basher Nanrum", "at": [["Basher Nanrum", "grobb", [-7, -67]]], "say": ["Hail, Basher Nanrum", "Wheres the skeleton"], "note": "In a cave near the way in. Write it without the apostrophe, or Nanrum does not answer."},
+   {"do": "Talk to [the skeleton beside the carver]", "at": [["a skeleton", "grobb", [377, -458]]], "say": ["Hail, a skeleton", "Come back to the closet"], "note": "On the platform of Carver Cagrek. Wants an ogre apron."},
+   {"do": "Give three Pickled Froglok and 10 gold to Chef Dooga", "at": [["Chef Dooga", "oggok", [201, -243]]], "give": ["Pickled Froglok", "10 gold"], "get": ["Ogre Butcher Apron"], "note": "In the tavern in Oggok. See Pickled Frogloks for how to make them, or buy them from a baker."},
+   {"do": "Buy a Ship in a Bottle from Clurg", "at": [["Clurg", "oggok", [262, -249]]], "get": ["Ship in a Bottle"], "note": "In the same tavern. You need it for the captain."},
+   {"do": "Give the apron to [the skeleton beside the carver]", "at": [["a skeleton", "grobb", [377, -458]]], "give": ["Ogre Butcher Apron"], "get": ["The Butcher"]}
+  ] },
+  { "title": "The captain", "steps": [
+   {"do": "Talk to Basher Sklama", "at": [["Basher Sklama", "innothule", [-2568, -321]]], "say": ["Hail, Basher Sklama", "Have you seen the captain?"], "note": "To the left outside the gate. The other guards there do not answer."},
+   {"do": "Talk to [the skeleton in the swamp]", "at": [["a skeleton", "innothule", [-1640, 800]]], "say": ["Hail, a skeleton", "Come back to the closet"], "note": "Northwest of Sklama. Wants a ship."},
+   {"do": "Give the ship to [the skeleton in the swamp]", "at": [["a skeleton", "innothule", [-1640, 800]]], "give": ["Ship in a Bottle"], "get": ["The Captain"]}
+  ] },
+  { "title": "The minstrel", "steps": [
+   {"do": "Talk to Basher Avisk", "at": [["Basher Avisk", "grobb", [263, -49]]], "say": ["Hail, Basher Avisk", "What tune?"], "note": "Walks through Grobb, between Da Bashin' Place and the platform of Carver Cagrek."},
+   {"do": "Talk to [the skeleton on the throne]", "at": [["a skeleton", "grobb"]], "say": ["Hail, a skeleton", "Come back to the closet"], "note": "At the top of the shamans' guild, near Urako. Mind your step: if you fall into the pool you can die."},
+   {"do": "Kill lizardman scouts for four fifes", "at": [["a lizardman scout", "feerrott"]], "get": ["Lizardman Scout Fife"], "note": "Level 3, in the jungle outside Oggok. Not every one has a fife."},
+   {"do": "Give the four fifes to [the skeleton on the throne]", "at": [["a skeleton", "grobb"]], "give": ["Lizardman Scout Fife"], "get": ["The Minstrel"]}
+  ] },
+  { "title": "Back in the closet", "steps": [
+   {"do": "Give all four to Urako", "at": [["Urako", "grobb", [0, -500]]], "give": ["The Baker", "The Butcher", "The Captain", "The Minstrel"], "get": ["Kaglari Mana Doll"], "note": "You also get 5 platinum. You also get experience and a better name with the shamans of Grobb."}
+  ] }
+ ]
+}

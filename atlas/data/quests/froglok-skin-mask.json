@@ -1,0 +1,21 @@
+{
+ "id": "froglok-skin-mask",
+ "name": "Froglok Skin Mask Quest",
+ "also": ["Treskar", "Spore Guardian", "Huge Mushroom Head"],
+ "kind": "quest",
+ "classes": ["Warrior", "Cleric", "Shadow Knight", "Rogue", "Shaman", "Wizard", "Necromancer", "Magician", "Enchanter"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Treskar", "grobb"],
+ "rewards": ["Froglok Skin Mask"],
+ "source": "https://wiki.project1999.com/Froglok_Skin_Mask_Quest",
+ "checked": "2026-12-30",
+ "about": "Somewhere in the swamp a big mushroom man guards the small ones until they grow up. Treskar would rather not wait for that.",
+ "parts": [
+  { "title": "The guardian", "steps": [
+   {"do": "Talk to Treskar", "at": [["Treskar", "grobb", [483, -905]]], "say": ["Hail, Treskar", "I sent by Hukulk", "What secret mission?"], "note": "In the shadow knights' guild, Night Keep. Treskar has to like you well enough."},
+   {"do": "Kill the Spore Guardian", "at": [["Spore Guardian", "innothule", [85, -385]]], "get": ["Huge Mushroom Head"], "note": "Level 10, walks a small round outside Guk. Rare: most often a fungus man tracker stands there instead. Not always with the head."},
+   {"do": "Give the head to Treskar", "at": [["Treskar", "grobb", [483, -905]]], "give": ["Huge Mushroom Head"], "get": ["Froglok Skin Mask"], "note": "You also get a little coin. You also get experience and a better name with the shadow knights of Grobb. The Greenblood knights of Oggok will like you less."}
+  ] }
+ ]
+}

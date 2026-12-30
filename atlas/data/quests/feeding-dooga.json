@@ -1,0 +1,26 @@
+{
+ "id": "feeding-dooga",
+ "name": "Feeding Dooga",
+ "also": ["Chef Dooga", "Human Flesh", "High Elf Flesh"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "14+",
+ "era": "Classic",
+ "start": ["Chef Dooga", "oggok"],
+ "rewards": ["5 to 9 copper", "5 silver"],
+ "source": "https://wiki.project1999.com/Feeding_Dooga",
+ "checked": "2026-12-30",
+ "about": "The cook of Oggok has a secret recipe, and it is better not to ask what is in it. The nobles who hunt in the swamp are about to find out. You can do the two parts one without the other.",
+ "parts": [
+  { "title": "Human flesh", "steps": [
+   {"do": "Talk to Chef Dooga", "at": [["Chef Dooga", "oggok", [201, -243]]], "say": ["Hail, Chef Dooga", "What is HEHE meat?"], "optional": true, "note": "In the tavern."},
+   {"do": "Kill Zepin Winsle", "at": [["Zepin Winsle", "innothule", [-1470, 47]]], "get": ["Human Flesh"], "note": "Level 9. One of the noble hunters, who come one at a time."},
+   {"do": "Give the flesh to Chef Dooga", "at": [["Chef Dooga", "oggok", [201, -243]]], "give": ["Human Flesh"], "get": ["5 to 9 copper"], "note": "Dooga must not dislike you (indifferent or better). You also get experience and a better name in most of Oggok."}
+  ] },
+  { "title": "High elf flesh", "steps": [
+   {"do": "Kill Hogus Durmas", "at": [["Hogus Durmas", "innothule", [-306, -519]], ["Jyle Windstorm", "innothule", [-991, -610]]], "get": ["High Elf Flesh"], "note": "Level 12. About one in three has it. Jyle Windstorm, level 8, can have it too."},
+   {"do": "Give the elf flesh to Chef Dooga", "at": [["Chef Dooga", "oggok", [201, -243]]], "give": ["High Elf Flesh"], "get": ["5 silver"], "note": "You also get experience and a better name in most of Oggok."}
+  ] }
+ ],
+ "unsure": "Dooga also asks for the flesh of an Erudite, but nobody seems to have found any. The ordinary human and high elf parts do not work."
+}

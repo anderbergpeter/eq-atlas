@@ -1,0 +1,21 @@
+{
+ "id": "greenblood-tunic",
+ "name": "Greenblood Shadowknight Tunic",
+ "also": ["Bonlarg", "Black Shadow Tunic", "Lizardman Scout Fife"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "3+",
+ "era": "Classic",
+ "start": ["Bonlarg", "oggok"],
+ "rewards": ["Black Shadow Tunic"],
+ "source": "https://wiki.project1999.com/Greenblood_Shadowknight_Tunic",
+ "checked": "2026-12-30",
+ "about": "The knights of Oggok change their first stained tunic for a better one. The price is three small flutes that the lizards play.",
+ "parts": [
+  { "title": "The tunic", "steps": [
+   {"do": "Kill lizardman scouts for three fifes", "at": [["a lizardman scout", "feerrott"]], "get": ["Lizardman Scout Fife"], "note": "Level 3. Not every one has a fife."},
+   {"do": "Give the fifes and your first tunic to Bonlarg", "at": [["Bonlarg", "oggok"]], "give": ["Lizardman Scout Fife", "Green Stained Skin Tunic*"], "get": ["Black Shadow Tunic"], "note": "In the shadow knights' guild, Greenblood Rock. Bonlarg must like you at least a little (amiable). The first tunic is the one Soonog gives new ogre knights for their note."}
+  ] }
+ ],
+ "unsure": "The wiki does not say where in the guild Bonlarg stands."
+}

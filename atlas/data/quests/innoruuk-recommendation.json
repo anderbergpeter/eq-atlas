@@ -1,0 +1,25 @@
+{
+ "id": "innoruuk-recommendation",
+ "name": "Innoruuk Recommendation",
+ "also": ["Savarixsa Zexus", "Saxarivza Zaxun", "Perrir Zexus", "Spires of Innoruuk"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Savarixsa Zexus", "grobb"],
+ "rewards": ["A better name with the Spires of Innoruuk"],
+ "source": "https://wiki.project1999.com/Innoruuk_Recommendation",
+ "checked": "2026-12-30",
+ "about": "The high priest in Neriak has family in other places, and they look for those with enough hate in them. A note from one of them opens the door to the priests of Innoruuk.",
+ "parts": [
+  { "title": "The note", "steps": [
+   {"do": "Talk to Savarixsa Zexus", "at": [["Savarixsa Zexus", "grobb", [-58, -428]], ["Saxarivza Zaxun", "freporte", [-93, -175]]], "say": ["I am devoted to Innoruuk"], "get": ["Note to Perrir"], "note": "In the shamans' guild in Grobb. Saxarivza Zaxun, in the tunnels under East Freeport, gives the same note, and hears you even if you stand in the street above."},
+   {"do": "Give the note to Perrir Zexus", "at": [["Perrir Zexus", "neriakc", [408, -789]]], "give": ["Note to Perrir"], "get": ["A better name with the Spires of Innoruuk"], "note": "In the clerics' guild in Neriak. The priests of the good gods will like you less. You can get more notes and do it again."}
+  ] },
+  { "title": "The cap", "steps": [
+   {"do": "Kill [halflings] in Nektulos for a cap", "at": [["Forley", "nektulos", [-1045, 1264]], ["Cannix", "nektulos", [-1055, 1231]], ["Initiate Abber", "nektulos", [1, 944]]], "get": ["Leatherfoot Raider Skullcap (drop)"], "optional": true, "note": "Level 1 to 10."},
+   {"do": "Give the cap to Perrir Zexus", "at": [["Perrir Zexus", "neriakc", [408, -789]]], "give": ["Leatherfoot Raider Skullcap (drop)"], "get": ["A few coins"], "optional": true, "note": "Your name gets better by a little more."}
+  ] }
+ ],
+ "unsure": "How much one note helps differs. Some players were well liked after two, others were still hated."
+}

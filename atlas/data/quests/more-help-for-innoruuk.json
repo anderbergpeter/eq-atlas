@@ -1,0 +1,21 @@
+{
+ "id": "more-help-for-innoruuk",
+ "name": "More Help for Innoruuk",
+ "also": ["Kaglari", "Deathfist Slashed Belt", "Spirit Pouch"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Kaglari", "grobb"],
+ "rewards": ["Spell: Spirit Pouch"],
+ "source": "https://wiki.project1999.com/More_Help_for_Innoruuk",
+ "checked": "2026-12-30",
+ "about": "The orcs of Deathfist are gathering an army, and Neriak has asked the trolls to do something about it. Belts are counted in Grobb too.",
+ "parts": [
+  { "title": "The belt", "steps": [
+   {"do": "Talk to Kaglari", "at": [["Kaglari", "grobb", [20, -490]]], "say": ["Meez more help Innoruuk."], "optional": true, "note": "In the shamans' guild. Comes after Majik Power."},
+   {"do": "Kill [orc centurions], apprentices, oracles or legionnaires", "at": [["orc centurion", "nro"], ["orc centurion", "commons"], ["orc centurion", "ecommons"]], "get": ["Deathfist Slashed Belt"], "note": "Level 3 to 10, legionnaires 15. About one in four has a belt. Ordinary orc pawns have none."},
+   {"do": "Give the belt to Kaglari", "at": [["Kaglari", "grobb", [20, -490]]], "give": ["Deathfist Slashed Belt"], "get": ["Spell: Spirit Pouch"], "note": "Kaglari may be apprehensive to you, but not worse. You also get experience and a better name with the shamans of Grobb. The frogloks of Guk will like you less."}
+  ] }
+ ]
+}

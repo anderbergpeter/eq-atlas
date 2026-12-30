@@ -1,0 +1,21 @@
+{
+ "id": "lizard-dolls",
+ "name": "Lizard Dolls",
+ "also": ["Grevak", "Mystic Doll"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Grevak", "oggok"],
+ "rewards": ["Backpack", "Spell: Leering Corpse", "Spell: Disease Cloud", "Spell: Invisibility versus Undead", "4 gold"],
+ "source": "https://wiki.project1999.com/Lizard_Dolls",
+ "checked": "2026-12-30",
+ "about": "The shamans of the lizards carry small dolls with them. A Greenblood knight gives a better reward for two of those than for any number of tails.",
+ "parts": [
+  { "title": "The dolls", "steps": [
+   {"do": "Kill lizardman mystics for two dolls", "at": [["a lizardman mystic", "feerrott"]], "get": ["Mystic Doll"], "note": "Level 3 to 11, in the lizard camps near Oggok. The doll is rare, but you see it in the hand of the one who has it."},
+   {"do": "Give the two dolls to Grevak", "at": [["Grevak", "oggok", [311, 27]]], "say": ["Hail, Grevak", "I am a new peon"], "give": ["Mystic Doll"], "get": ["Backpack", "Spell: Leering Corpse", "Spell: Disease Cloud", "Spell: Invisibility versus Undead", "4 gold"], "note": "In the shadow knights' guild, Greenblood Rock. You get one of the things and the coins. You also get experience and a better name with the Greenblood knights of Oggok."}
+  ] }
+ ],
+ "unsure": "The wiki does not know if there are other rewards."
+}

@@ -1,0 +1,31 @@
+{
+ "id": "crude-stein",
+ "name": "Crude Stein Quest",
+ "also": ["Lork", "Uglan", "Nork", "Gatorsmash Maul", "Ambassador DVinn", "Ambassador K`Ryn"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "26+",
+ "era": "Classic",
+ "start": ["Lork", "oggok"],
+ "rewards": ["A Crude Stein", "Gatorsmash Maul"],
+ "source": "https://wiki.project1999.com/Crude_Stein_Quest",
+ "checked": "2026-12-30",
+ "about": "A warrior of Oggok has lost a brother to an alligator. Whoever brings back what is left is trusted with more: a spy in Neriak, a letter on a running orc, and two ambassadors who should not see another morning.",
+ "parts": [
+  { "title": "The brother", "steps": [
+   {"do": "Talk to Lork", "at": [["Lork", "oggok", [36, -66]]], "say": ["Hail, Lork", "I will help crakneks"], "note": "In the warriors' guild, Fortress Craknek. Lork has to like you very well (warmly)."},
+   {"do": "Kill fat alligators until one has the arm", "at": [["a fat alligator", "innothule", [587, -3]]], "get": ["Ogre Arm"], "note": "Level 9, in the northern half of the swamp. They come now and then in place of kobold hunters, snakes and other alligators."},
+   {"do": "Give the arm to Lork", "at": [["Lork", "oggok", [36, -66]]], "give": ["Ogre Arm"], "get": ["A Cracked Stein"], "note": "You also get experience and a better name with the Craknek warriors of Oggok."}
+  ] },
+  { "title": "The letter", "steps": [
+   {"do": "Give the cracked stein to Uglan", "at": [["Uglan", "neriaka", [-372, -317]]], "give": ["A Cracked Stein"], "note": "In the foreign quarter of Neriak. Uglan attacks many ogres who follow Rallos Zek, so be careful."},
+   {"do": "Kill the orc runner for the letter", "at": [["orc runner", "butcher", [-955, -2840]], ["orc runner", "nektulos", [-303, 877]]], "get": ["Sealed Letter"], "note": "Level 7 and very fast. Does not always have the letter.", "unsure": "One text on the wiki has Uglan send you to the mountains of the dwarves, another to Nektulos Forest. Both have a runner with a letter."},
+   {"do": "Give the letter to Lork", "at": [["Lork", "oggok", [36, -66]]], "give": ["Sealed Letter"], "note": "You get a small random thing, at times a bronze weapon."}
+  ] },
+  { "title": "Two hearts", "steps": [
+   {"do": "Kill Ambassador K`Ryn", "at": [["Ambassador K`Ryn", "oggok", [352, 1139]]], "get": ["Black Heart"], "note": "Level 24 to 26, in the caves near the shamans' guild, only from 8 in the morning to 8 in the evening. The warriors of Neriak will like you a lot less. Always has the heart."},
+   {"do": "Kill Ambassador DVinn", "at": [["Ambassador DVinn", "crushbone", [76, -72]]], "get": ["Black Heart"], "note": "Level 20, in the castle of Crushbone, and hits much harder than that. Usually has the heart. The two hearts look the same but are not."},
+   {"do": "Give both hearts to Lork", "at": [["Lork", "oggok", [36, -66]]], "give": ["Black Heart"], "get": ["A Crude Stein", "Gatorsmash Maul"], "note": "At the same time. The stein and the maul are rare. Most often you get something poor, such as patchwork armor."}
+  ] }
+ ]
+}

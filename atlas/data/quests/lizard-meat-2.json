@@ -1,0 +1,22 @@
+{
+ "id": "lizard-meat-2",
+ "name": "Lizard Meat No 2",
+ "also": ["Soonog", "Lizard Meat"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Soonog", "oggok"],
+ "rewards": ["Rusty Two Handed Sword"],
+ "source": "https://wiki.project1999.com/Lizard_Meat_No_2",
+ "checked": "2026-12-30",
+ "about": "The Greenblood knights eat lizard too, and they pay with a sword instead of an axe.",
+ "parts": [
+  { "title": "The meat", "steps": [
+   {"do": "Talk to Soonog", "at": [["Soonog", "oggok", [335, -42]]], "say": ["Hail, Soonog", "Me Greenblood"], "optional": true, "note": "In the shadow knights' guild, Greenblood Rock."},
+   {"do": "Kill lizard man broodlings for four pieces of meat", "at": [["a lizard man broodling", "feerrott"], ["a lizardman mystic", "feerrott"]], "get": ["Lizard Meat"], "note": "Level 1. Most of them have meat."},
+   {"do": "Give the meat to Soonog", "at": [["Soonog", "oggok", [335, -42]]], "give": ["Lizard Meat"], "get": ["Rusty Two Handed Sword"], "note": "Soonog must like you better than indifferent. Hand in things of one kind one by one, not in a stack. You also get experience and a better name with the Greenblood knights of Oggok."}
+  ] }
+ ],
+ "unsure": "The wiki thinks that only young shadow knights are liked well enough for this."
+}

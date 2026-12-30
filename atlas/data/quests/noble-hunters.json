@@ -1,0 +1,27 @@
+{
+ "id": "noble-hunters",
+ "name": "Noble Hunters",
+ "also": ["Guntrik", "A Noble's Crest", "Sven Drinn", "Philicia Drinn", "Bunk Odon", "Gwynn Marthank"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "14+",
+ "era": "Classic",
+ "start": ["Guntrik", "oggok"],
+ "rewards": ["Bronze Two Handed Battle Axe", "Bronze Two Handed Hammer", "Ogre War Maul"],
+ "source": "https://wiki.project1999.com/Noble_Hunters",
+ "checked": "2026-12-30",
+ "about": "Fine folk from the great houses hunt for sport in the swamp. The warriors of Oggok have decided that the hunters are the sport.",
+ "parts": [
+  { "title": "The crests", "steps": [
+   {"do": "Talk to Guntrik", "at": [["Guntrik", "oggok", [26, 74]]], "say": ["Hail, Guntrik", "Me wanna help Crakneks"], "optional": true, "note": "In the warriors' guild, Fortress Craknek."},
+   {"do": "Kill noble hunters for a crest, such as Gwynn Marthank", "at": [["Gwynn Marthank", "innothule", [-37, -494]], ["Bunk Odon", "innothule", [216, -319]], ["Hogus Durmas", "innothule", [-306, -519]], ["Jars Legola", "innothule", [110, -499]], ["Tann Cellus", "innothule", [362, -436]], ["Rell Ostodl", "innothule", [-1470, 47]], ["Tal Godin", "innothule", [-1470, 47]], ["Zepin Winsle", "innothule", [-1470, 47]]], "get": ["A Noble's Crest"], "note": "Level 9 to 14, most of them outside Guk. Only one is there at a time. Several of the good cities will like you less."},
+   {"do": "Give the crest to Guntrik", "at": [["Guntrik", "oggok", [26, 74]]], "give": ["A Noble's Crest"], "get": ["Bronze Two Handed Battle Axe", "Bronze Two Handed Hammer"], "note": "Guntrik must like you at least a little (amiable). You get one large bronze weapon for each crest. You also get experience and a better name with the Craknek warriors of Oggok."}
+  ] },
+  { "title": "The inn", "steps": [
+   {"do": "Kill more nobles until one has the parchment, such as Rell Ostodl", "at": [["Rell Ostodl", "innothule", [-1470, 47]]], "get": ["Tattered Parchment"], "note": "Rare.", "unsure": "A parchment with the same name belongs to another quest. If it speaks of Zimel's Blades it is the wrong one."},
+   {"do": "Give the parchment to Guntrik", "at": [["Guntrik", "oggok", [26, 74]]], "give": ["Tattered Parchment"], "note": "Sends you to the inn in the Rathe Mountains."},
+   {"do": "Kill Sven Drinn and Philicia Drinn", "at": [["Sven Drinn", "rathemtn", [3992, -1383]], ["Philicia Drinn", "rathemtn", [4002, -1359]]], "get": ["Human Scalp"], "note": "Level 21 and 16, in their inn. One scalp from each: they have the same name but are not the same."},
+   {"do": "Give both scalps to Guntrik", "at": [["Guntrik", "oggok", [26, 74]]], "give": ["Human Scalp"], "get": ["Ogre War Maul"], "note": "At the same time. You also get experience and a better name with the Craknek warriors of Oggok."}
+  ] }
+ ]
+}

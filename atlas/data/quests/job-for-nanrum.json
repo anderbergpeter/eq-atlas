@@ -1,0 +1,21 @@
+{
+ "id": "job-for-nanrum",
+ "name": "A Job for Nanrum",
+ "also": ["Basher Nanrum", "Fire Beetle Eye"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Basher Nanrum", "grobb"],
+ "rewards": ["Brass Earring", "Cat's Eye Agate", "Chunk of Metal Ore", "Hematite", "Silver Earring", "Turquoise"],
+ "source": "https://wiki.project1999.com/A_Job_for_Nanrum",
+ "checked": "2026-12-30",
+ "about": "Nanrum should be making torches for the guards, but thinks the work beneath a Basher. The eyes of fire beetles glow by themselves, and that is close enough.",
+ "parts": [
+  { "title": "The eyes", "steps": [
+   {"do": "Talk to Basher Nanrum", "at": [["Basher Nanrum", "grobb", [-7, -67]]], "say": ["Hail, Basher Nanrum", "What job?"], "optional": true, "note": "In a cave around the corner from the Priest of Discord, near the way in."},
+   {"do": "Kill fire beetles for three eyes", "at": [["a fire beetle", "ecommons"], ["a fire beetle", "commons"], ["a fire beetle", "rathemtn"]], "get": ["Fire Beetle Eye"], "note": "Level 2. About one in four has an eye. They live in many zones."},
+   {"do": "Give the three eyes to Basher Nanrum", "at": [["Basher Nanrum", "grobb", [-7, -67]]], "give": ["Fire Beetle Eye"], "get": ["Brass Earring", "Cat's Eye Agate", "Chunk of Metal Ore", "Hematite", "Silver Earring", "Turquoise"], "note": "You get one of these or another small thing. You also get experience and a better name with Da Bashers of Grobb."}
+  ] }
+ ]
+}
