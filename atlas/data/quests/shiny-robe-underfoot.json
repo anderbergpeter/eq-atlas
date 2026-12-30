@@ -1,0 +1,21 @@
+{
+ "id": "shiny-robe-underfoot",
+ "name": "Shiny Robe of the Underfoot Quest",
+ "also": ["Kejar the Mighty", "Shining Metallic Robes", "ghoul arch magus", "Shiny Hunk of Metal"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "45+",
+ "era": "Classic",
+ "start": ["Kejar the Mighty", "hole"],
+ "rewards": ["Shiny Robe of the Underfoot", "Shiny Hunk of Metal"],
+ "source": "https://wiki.project1999.com/Shiny_Robe_of_the_Underfoot_Quest",
+ "checked": "2026-12-30",
+ "about": "Deep in the Hole sits an imp who collects robes that shine. Sometimes you get a better one back, more often a lump of metal.",
+ "parts": [
+  { "title": "The robe", "steps": [
+   {"do": "Kill the ghoul arch magus", "at": [["the ghoul arch magus", "gukbottom", [1184, -832]]], "get": ["Shining Metallic Robes"], "note": "Level 45, on the dead side of Lower Guk. There about one time in four, and has the robe about one time in four."},
+   {"do": "Give the robe to Kejar the Mighty", "at": [["Kejar the Mighty", "hole", [-43, 228]]], "give": ["Shining Metallic Robes"], "get": ["Shiny Robe of the Underfoot", "Shiny Hunk of Metal"], "note": "Level 41 to 42. There for 20 minutes, then gone for 20 minutes. You get one of the two, most often the lump: eight robes gave one player two. Kejar hates almost everyone, so an enchanter may have to charm him."}
+  ] }
+ ],
+ "unsure": "A player lost the robe when Kejar was only held still with a spell. The wiki thinks that he must be charmed."
+}

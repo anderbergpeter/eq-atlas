@@ -1,0 +1,21 @@
+{
+ "id": "first-test-of-kejaar",
+ "name": "First Test of Kejaar",
+ "also": ["Shazda Asad", "Erudin Emissary", "Kejaar Totem", "Sejah"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Shazda Asad", "kerraridge"],
+ "rewards": ["Kejaar Totem"],
+ "source": "https://wiki.project1999.com/First_Test_of_Kejaar",
+ "checked": "2026-12-30",
+ "about": "The cats on Kerra Isle have lost most of their land to the erudites. Whoever wants to be their friend must show it on an envoy from Erudin.",
+ "parts": [
+  { "title": "The envoy", "steps": [
+   {"do": "Talk to Shazda Asad", "at": [["Shazda Asad", "kerraridge", [397, -270]]], "say": ["Hail, Shazda Asad", "What Sejah?"], "note": "Shazda must not dislike you (indifferent)."},
+   {"do": "Kill an Erudin Emissary", "at": [["an Erudin Emissary", "tox", [1620, 1000]], ["an Erudin Emissary", "tox", [1475, 875]]], "get": ["Emissary Head"], "note": "Level 22. Walks between the bridge and the hut of the magician. Has the head about one time in three. Erudin will like you less."},
+   {"do": "Give the head to Shazda Asad", "at": [["Shazda Asad", "kerraridge", [397, -270]]], "give": ["Emissary Head"], "get": ["Kejaar Totem"], "note": "You also get experience and a better name with the cats of Kerra Isle. The second test comes next."}
+  ] }
+ ]
+}

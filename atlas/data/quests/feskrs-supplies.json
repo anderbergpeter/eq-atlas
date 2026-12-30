@@ -1,0 +1,24 @@
+{
+ "id": "feskrs-supplies",
+ "name": "Feskr's Supplies",
+ "also": ["Feskr Drinkmaker", "Wela Muselender", "Thunderhoof Mushroom", "Rough Leather Sack"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Feskr Drinkmaker", "kerraridge"],
+ "rewards": ["Rough Leather Sack"],
+ "source": "https://wiki.project1999.com/Feskr's_Supplies",
+ "checked": "2026-12-30",
+ "about": "A ship has gone down with everything the innkeeper on Kerra Isle had ordered. Until the next one comes, somebody has to walk.",
+ "parts": [
+  { "title": "The order", "steps": [
+   {"do": "Talk to Feskr Drinkmaker", "at": [["Feskr Drinkmaker", "kerraridge", [109, 42]]], "say": ["Hail, Feskr Drinkmaker", "What problem?"]},
+   {"do": "Buy Tunare's Finest from [Wela Muselender]", "at": [["Wela Muselender", "felwithea", [102, -343]]], "get": ["Tunare's Finest"], "note": "In Tovania's Venom in North Felwithe."},
+   {"do": "Forage a Thunderhoof Mushroom in [South Karana]", "at": [["", "southkarana"]], "get": ["Thunderhoof Mushroom"]},
+   {"do": "Forage Tea Leaves in [East Karana]", "at": [["", "eastkarana"]], "get": ["Tea Leaves"]},
+   {"do": "Get a Hand Made Backpack from [a tailor]", "at": [["", "erudnext"]], "get": ["Hand Made Backpack"], "note": "Made of a High Quality Bear Skin and a Backpack Pattern in a sewing kit. Skill 88 makes it safe."},
+   {"do": "Give all four to Feskr Drinkmaker", "at": [["Feskr Drinkmaker", "kerraridge", [109, 42]]], "give": ["Tunare's Finest", "Thunderhoof Mushroom", "Tea Leaves", "Hand Made Backpack"], "get": ["Rough Leather Sack"], "note": "You also get experience and a better name with the cats of Kerra Isle."}
+  ] }
+ ]
+}

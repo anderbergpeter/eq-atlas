@@ -1,0 +1,21 @@
+{
+ "id": "rognarogs-head",
+ "name": "Rognarog's Head",
+ "also": ["Shazda Kaekwon", "Rognarog the Infuriated", "Titan Blessed Bokken", "Titan Blessed Tachi", "Titan Blessed Tanto"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "28+",
+ "era": "Velious",
+ "start": ["Shazda Kaekwon", "stonebrunt"],
+ "rewards": ["Titan Blessed Bokken", "Titan Blessed Tachi", "Titan Blessed Tanto"],
+ "source": "https://wiki.project1999.com/Rognarog's_Head",
+ "checked": "2026-12-30",
+ "about": "A kobold warrior prayed too much to the wrong god and went mad. Now he walks the mountains and kills whatever comes in his way.",
+ "parts": [
+  { "title": "The mad kobold", "steps": [
+   {"do": "Talk to Shazda Kaekwon", "at": [["Shazda Kaekwon", "stonebrunt", [1227, -379]]], "say": ["Hail, Shazda Kaekwon", "What trying times?", "Who is Rognarog?"], "note": "In Kejek, the village of the cats in the Stonebrunt Mountains."},
+   {"do": "Kill Rognarog the Infuriated", "at": [["Rognarog the Infuriated", "stonebrunt"]], "get": ["Kobold Head"], "note": "Level 30, and takes long to kill. Can come in place of nearly any kobold in the mountains. Does not always have the head."},
+   {"do": "Give the head to Shazda Kaekwon", "at": [["Shazda Kaekwon", "stonebrunt", [1227, -379]]], "give": ["Kobold Head"], "get": ["Titan Blessed Bokken", "Titan Blessed Tachi", "Titan Blessed Tanto"], "note": "You get one of the three, most often the bokken. If you are hated the head is gone, and Shazda sees you even if you are invisible. You also get experience and a better name with Kejek and with the Peace Keepers."}
+  ] }
+ ]
+}

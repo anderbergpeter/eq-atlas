@@ -1,0 +1,21 @@
+{
+ "id": "rat-teeth",
+ "name": "Rat Teeth",
+ "also": ["Thalith Mamluk", "Fang Tooth", "Sharp Tooth", "Fishbone Necklace"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "15+",
+ "era": "Classic",
+ "start": ["Thalith Mamluk", "kerraridge"],
+ "rewards": ["Fishbone Necklace"],
+ "source": "https://wiki.project1999.com/Rat_Teeth",
+ "checked": "2026-12-30",
+ "about": "A fisher on the wharf cannot keep the rats from the bait, and cannot leave the rod either.",
+ "parts": [
+  { "title": "The rats", "steps": [
+   {"do": "Talk to Thalith Mamluk", "at": [["Thalith Mamluk", "kerraridge", [-175, 106]]], "say": ["Hail, Thalith Mamluk", "What rats?"]},
+   {"do": "Kill Fang Tooth for the tooth", "at": [["Fang Tooth", "kerraridge"]], "get": ["Sharp Tooth"], "note": "Level 15, a large rat in the big hut that faces the docks. Attacks everyone and hits hard and fast. The wharf rat in the same hut, also level 15, has the tooth too."},
+   {"do": "Give the tooth to Thalith Mamluk", "at": [["Thalith Mamluk", "kerraridge", [-175, 106]]], "give": ["Sharp Tooth"], "get": ["Fishbone Necklace"], "note": "You also get experience and a better name with the cats of Kerra Isle."}
+  ] }
+ ]
+}

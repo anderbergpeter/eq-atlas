@@ -1,0 +1,30 @@
+{
+ "id": "summoning-of-dread",
+ "name": "The Summoning of Dread",
+ "also": ["Nivold Predd", "Khrix Fritchoff", "Khrix Abomination", "The Ishva Mal", "Avatar of Dread", "Dread Forged Shield"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "40+",
+ "era": "Classic",
+ "start": ["Nivold Predd", "paineel"],
+ "rewards": ["Dread Forged Shield"],
+ "source": "https://wiki.project1999.com/The_Summoning_of_Dread",
+ "checked": "2026-12-30",
+ "about": "The priests in Paineel want to call the servants of fear to them, one after another. Dread is the hardest, and forges a shield for the one who made it possible.",
+ "parts": [
+  { "title": "The powder", "steps": [
+   {"do": "Talk to Nivold Predd", "at": [["Nivold Predd", "paineel", [1116, 519]]], "say": ["Hail, Nivold Predd", "I will assist in the summoning of Dread.", "What is powder of reanimation?"], "note": "In the Tabernacle of Terror. Nivold must like you at least a little (amiable)."},
+   {"do": "Kill a fire beetle for the eye", "at": [["a fire beetle", "tox"], ["a fire beetle", "paineel"]], "get": ["Fire Beetle Eye"]},
+   {"do": "Give the eye to Khrix Fritchoff", "at": [["Khrix Fritchoff", "unrest", [595, 61]]], "say": ["Hail, Khrix Fritchoff", "I require a powder of reanimation"], "give": ["Fire Beetle Eye"], "note": "On the second floor of Unrest: through the southwest door in the room with the fireplace, then at once back to the right. Takes it even at dubious. The Abomination comes in the room behind.", "unsure": "On some servers Khrix wanted a Greater Lightstone instead. In January 2026 it was the eye."},
+   {"do": "Kill the Khrix Abomination", "at": [["Khrix Abomination", "unrest", [620, 56]]], "get": ["Powder of Reanimation"], "note": "Level 38 to 40."}
+  ] },
+  { "title": "Three more parts", "steps": [
+   {"do": "Kill griffons for the eye", "at": [["a griffon", "northkarana", [1069, 414]], ["a griffon", "eastkarana"]], "get": ["Griffon Eye"], "note": "Level 35 to 37. Rare."},
+   {"do": "Kill ice giants for the toes", "at": [["an ice giant", "everfrost", [1834, -6865]], ["an ice giant", "everfrost", [1752, -6465]], ["an ice giant", "permafrost"]], "get": ["Ice Giant Toes"], "note": "Level 38 to 42. They guard the way in to Permafrost."},
+   {"do": "Kill the Ishva Mal for the brain", "at": [["The Ishva Mal", "paw", [719, -450]]], "get": ["Brain of the Ishva Mal"], "note": "Level 40. Not always there, another gnoll stands there first."},
+   {"do": "Give all four to Nivold Predd", "at": [["Nivold Predd", "paineel", [1116, 519]]], "give": ["Powder of Reanimation", "Griffon Eye", "Ice Giant Toes", "Brain of the Ishva Mal"], "get": ["Mundane Shield"], "note": "You also get 6 platinum. You also get experience and a better name with the heretics. The guilds of Erudin will like you less. The avatar comes at once in a room close by."},
+   {"do": "Give the shield to the Avatar of Dread", "at": [["Avatar of Dread", "paineel"]], "give": ["Mundane Shield"], "get": ["Dread Forged Shield"], "note": "Hurry, it does not stay long."}
+  ] }
+ ],
+ "unsure": "The wiki does not agree with itself on whether several people can help with the hand-in."
+}
