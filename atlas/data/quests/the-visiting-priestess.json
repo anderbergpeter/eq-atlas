@@ -1,0 +1,35 @@
+{
+ "id": "the-visiting-priestess",
+ "name": "The Visiting Priestess",
+ "also": ["a visiting priestess", "Zanotix Ixtaz", "Nallar Q`Tentu", "Blued Two-Handed Hammer", "vengeful spirit", "Ice Crystal Staff", "Water Crystal Staff", "Slime Crystal Staff", "Fire Crystal Staff"],
+ "kind": "quest",
+ "classes": ["Warrior", "Cleric", "Paladin", "Ranger", "Shadow Knight", "Druid", "Monk", "Shaman"],
+ "level": "30+",
+ "era": "Velious",
+ "start": ["a visiting priestess", "najena"],
+ "rewards": ["Blued Two-Handed Hammer"],
+ "source": "https://wiki.project1999.com/The_Visiting_Priestess",
+ "checked": "2026-12-30",
+ "about": "A priestess of hate waits in Najena for a champion with four staffs. What she really is after is a staff that broke an empire, and what you get in the end comes out of a blue fire in Neriak.",
+ "parts": [
+  { "title": "Four staffs", "steps": [
+   {"do": "Kill King Xorbb for the slime staff", "at": [["King Xorbb", "beholder", [672, -207]], ["King Xorbb", "beholder", [867, -920]]], "get": ["Slime Crystal Staff"], "note": "Level 35. By far the rarest of the four, so do not start without it."},
+   {"do": "Kill a goblin scryer for the ice staff", "at": [["a goblin scryer", "permafrost", [187, -589]]], "get": ["Ice Crystal Staff"], "note": "Level 25 and rare, at the back, in front of the frozen king."},
+   {"do": "Kill Webclaw Murkwave for the water staff", "at": [["Webclaw Murkwave", "lakerathe", [2624, 1072]]], "get": ["Water Crystal Staff"], "note": "Level 25, among the goblins."},
+   {"do": "Kill a goblin drunkard for the fire staff", "at": [["goblin drunkard", "soldunga", [-790, -710]]], "get": ["Fire Crystal Staff"], "note": "Level 26. Stands still."}
+  ] },
+  { "title": "The priestess", "steps": [
+   {"do": "Talk to a visiting priestess", "at": [["a visiting priestess", "najena"]], "say": ["Hail, a visiting priestess", "I am the champion.", "I have heard of this relic."], "optional": true, "note": "By the captain of the guard, and rare. An ogre guard stands there otherwise. Apprehensive or sneak is enough."},
+   {"do": "Give the four staffs to a visiting priestess", "at": [["a visiting priestess", "najena"]], "give": ["Ice Crystal Staff", "Water Crystal Staff", "Slime Crystal Staff", "Fire Crystal Staff"], "note": "One at a time if you like. She goes away in a flash."},
+   {"do": "Pick up the scroll where [the priestess] stood", "at": [["a visiting priestess", "najena"]], "get": ["Scroll of Flayed Goblin Skin"], "note": "A small bag on the ground."}
+  ] },
+  { "title": "The blue flame", "steps": [
+   {"do": "Give the scroll and a star ruby to Nallar Q`Tentu", "at": [["Nallar Q`Tentu", "neriakc", [913, -1317]]], "say": ["What about the blue flame?", "What about the flayed?", "What vengeance?"], "give": ["Scroll of Flayed Goblin Skin", "Star Ruby"], "get": ["Scroll of Flayed Goblin Skin"], "optional": true, "note": "In the library. Only for the story."},
+   {"do": "Give 75 platinum to Zanotix Ixtaz", "at": [["Zanotix Ixtaz", "neriakb", [81, -868]]], "say": ["What about the blue flame?", "What is the ritual?"], "optional": true, "note": "Only for the story. The librarian then answers to: Denouncer Ixtaz sent me."},
+   {"do": "Kill a fallen noble for the blood", "at": [["a fallen noble", "mistmoore", [23, 105]]], "get": ["Vial of Noble's Blood"], "note": "Level 28 and rare, in the yard before the fountain."},
+   {"do": "Give the blood to Zanotix Ixtaz", "at": [["Zanotix Ixtaz", "neriakb", [81, -868]]], "give": ["Vial of Noble's Blood"], "note": "Behind the big blue fire. Apprehensive or sneak is enough."},
+   {"do": "Give the scroll to the spirit in [the flames]", "at": [["Zanotix Ixtaz", "neriakb", [81, -868]]], "give": ["Scroll of Flayed Goblin Skin"], "get": ["Blued Two-Handed Hammer"], "note": "A vengeful spirit that cannot be seen without a spell for it. Indifferent, with sneak, was enough."}
+  ] }
+ ],
+ "unsure": "The wiki is not sure which faction counts for the last step, and the place it gives for the priestess lies outside the dungeon."
+}

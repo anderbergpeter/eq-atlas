@@ -1,0 +1,20 @@
+{
+ "id": "green-and-blue",
+ "name": "The Test of the Green and Blue",
+ "also": ["Cain Darkmoore", "Bunker Battle Blade"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Cain Darkmoore", "freportw"],
+ "rewards": ["Bunker Battle Blade"],
+ "source": "https://wiki.project1999.com/The_Test_of_the_Green_and_Blue",
+ "checked": "2026-12-30",
+ "about": "Once the Steel Warriors of Freeport gave a sword to those who brought them the shoulder pads of two clans of orcs. The swords ran out.",
+ "parts": [
+  { "title": "A closed test", "steps": [
+   {"do": "Talk to Cain Darkmoore", "at": [["Cain Darkmoore", "freportw", [-321, -42]]], "say": ["Hail, Cain Darkmoore", "What Clan Deathfist?", "What is the green and blue?", "What bunker battle blade?"], "get": ["Bunker Battle Blade"], "note": "You only hear that there are no more blades to give away. They are had in another way now, see Corrupt Guards."}
+  ] }
+ ],
+ "unsure": "Taken out early in the old game. A player in 1999 wrote that it took two Deathfist and two Crushbone pads."
+}

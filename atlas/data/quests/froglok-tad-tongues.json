@@ -1,0 +1,21 @@
+{
+ "id": "froglok-tad-tongues",
+ "name": "Froglok Tad Tongues",
+ "also": ["Captain Nedar", "Froglok Tad Tongue"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Captain Nedar", "swampofnohope"],
+ "rewards": ["7 copper"],
+ "source": "https://wiki.project1999.com/Froglok_Tad_Tongues",
+ "checked": "2026-12-30",
+ "about": "The captain on the balcony outside Cabilis wants the young frogloks gone before they grow up, and counts them by their tongues.",
+ "parts": [
+  { "title": "Four tongues", "steps": [
+   {"do": "Talk to Captain Nedar", "at": [["Captain Nedar", "swampofnohope", [2645, 3030]]], "say": ["Hail, Captain Nedar"], "note": "On the second floor balcony, only in the daytime."},
+   {"do": "Kill froglok tads for four tongues", "at": [["a froglok tad", "swampofnohope"]], "get": ["Froglok Tad Tongue"]},
+   {"do": "Give the four tongues to Captain Nedar", "at": [["Captain Nedar", "swampofnohope", [2645, 3030]]], "give": ["Froglok Tad Tongue"], "get": ["7 copper"], "note": "The Legion of Cabilis and the Scaled Mystics will like you better."}
+  ] }
+ ]
+}

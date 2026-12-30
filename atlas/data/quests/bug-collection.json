@@ -13,7 +13,7 @@
  "about": "Blixkin walks round the thicket with a tame beetle and dreams of the finest collection of insects in the land. Six parts from six kinds of crawlers fill a box.",
  "parts": [
   { "title": "The box", "steps": [
-   {"do": "Talk to Blixkin Entopop", "at": [["Blixkin Entopop", "misty", [100, -2300]]], "say": ["Hail, Blixkin Entopop", "What bug collection?", "I don't have a bug collection box", "What list?"], "get": ["Bug Collection Box", "Want List"], "note": "Walks in the southeast of the thicket with the beetle Ember, and stops when you hail. Ask for both the box and the list."}
+   {"do": "Talk to Blixkin Entopop", "at": [["Blixkin Entopop", "misty", [-297, -1123]]], "say": ["Hail, Blixkin Entopop", "What bug collection?", "I don't have a bug collection box", "What list?"], "get": ["Bug Collection Box", "Want List"], "note": "Walks about in the thicket with the beetle Ember, and stops when you hail. Ask for both the box and the list."}
   ] },
   { "title": "The bugs", "steps": [
    {"do": "Kill spiderlings for an eye and some silk", "at": [["a spiderling", "commons"], ["a spiderling", "ecommons"], ["a spiderling", "nektulos"]], "get": ["Spiderling Eye", "Spiderling Silk"], "note": "Level 1 to 4. You need one of each."},
@@ -24,7 +24,7 @@
   ] },
   { "title": "The collection", "steps": [
    {"do": "Combine the six parts in the box in [Misty Thicket]", "at": [["", "misty"]], "give": ["Spiderling Eye", "Spiderling Silk", "Fire Beetle Eye", "Giant Scarab Egg Sack", "Giant Fire Beetle Leg", "Giant Wasp Wing"], "get": ["Bug Collection Box"], "note": "Wherever you are."},
-   {"do": "Give the full box and the list to Blixkin Entopop", "at": [["Blixkin Entopop", "misty", [100, -2300]]], "give": ["Bug Collection Box", "Want List"], "get": ["Bracelet of Beetlekind", "Potion of Poison Warding", "Silver Bracelet", "Spider Venom", "Stalking Probe"], "note": "Both in the same trade, or you lose them. You get one of these at random."}
+   {"do": "Give the full box and the list to Blixkin Entopop", "at": [["Blixkin Entopop", "misty", [-297, -1123]]], "give": ["Bug Collection Box", "Want List"], "get": ["Bracelet of Beetlekind", "Potion of Poison Warding", "Silver Bracelet", "Spider Venom", "Stalking Probe"], "note": "Both in the same trade, or you lose them. You get one of these at random."}
   ] }
  ]
 }

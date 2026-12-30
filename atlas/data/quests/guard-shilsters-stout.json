@@ -1,0 +1,20 @@
+{
+ "id": "guard-shilsters-stout",
+ "name": "Guard Shilster's Stout",
+ "also": ["Guard Shilster", "Black Burrow Stout", "Bloodsabers faction"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Guard Shilster", "northkarana"],
+ "rewards": ["Black Burrow Stout"],
+ "source": "https://wiki.project1999.com/Guard_Shilster's_Stout",
+ "checked": "2026-12-30",
+ "about": "A guard far out on the plains sells a drink brewed by gnolls that is forbidden in Qeynos. People with too many enemies under the city buy it by the hundred.",
+ "parts": [
+  { "title": "Five gold", "steps": [
+   {"do": "Talk to Guard Shilster", "at": [["Guard Shilster", "northkarana", [1380, -2764]]], "say": ["Hail, Guard Shilster", "Who is Antonius?", "Why is it considered contraband?"], "note": "Goes for a few minutes to the bridge to South Karana now and then."},
+   {"do": "Give 5 gold to Guard Shilster", "at": [["Guard Shilster", "northkarana", [1380, -2764]]], "get": ["Black Burrow Stout"], "note": "As often as you like, in gold. One of the fastest and safest ways to the Bloodsabers. Each time counts little. The Bloodsabers and the corrupt guards of Qeynos will like you better, and the guards of Qeynos less."}
+  ] }
+ ]
+}

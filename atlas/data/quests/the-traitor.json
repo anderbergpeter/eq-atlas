@@ -1,0 +1,21 @@
+{
+ "id": "the-traitor",
+ "name": "The Traitor",
+ "also": ["Sir Lucan D`Lere", "Guard Alayle", "Slashed Militia Tunic"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Sir Lucan D`Lere", "freportw"],
+ "rewards": ["7 gold"],
+ "source": "https://wiki.project1999.com/The_Traitor",
+ "checked": "2026-12-30",
+ "about": "Somebody in the militia of Freeport works for the other side. Sir Lucan already knows who, and wants to see the tunic.",
+ "parts": [
+  { "title": "The tunic", "steps": [
+   {"do": "Do Message Intercept for [Sir Lucan]", "at": [["Sir Lucan D`Lere", "freportw", [29, -178]]], "optional": true, "note": "After it Sir Lucan tells you about the traitor."},
+   {"do": "Kill Guard Alayle for the tunic", "at": [["Guard Alayle", "freportw", [-107, -89]]], "get": ["Slashed Militia Tunic"], "note": "Level 9, in the yard behind the militia house, under the deck. It may take several tries."},
+   {"do": "Give the tunic to Sir Lucan D`Lere", "at": [["Sir Lucan D`Lere", "freportw", [29, -178]]], "give": ["Slashed Militia Tunic"], "get": ["7 gold"], "note": "Works from dubious. The Freeport Militia will like you better, and the Knights of Truth less."}
+  ] }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "tartons-wheel",
+ "name": "Tarton's Wheel",
+ "also": ["Sulgar", "Staff of the Wheel", "Star of Eyes", "Rune of Frost", "Rune of The Astral", "Ice Comet", "Glowing Chest"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "35+",
+ "era": "Classic",
+ "start": ["Sulgar", "everfrost"],
+ "rewards": ["Rune of Frost", "Rune of The Astral", "Staff of the Wheel", "Star of Eyes"],
+ "source": "https://wiki.project1999.com/Tarton's_Wheel",
+ "checked": "2026-12-30",
+ "about": "Tarton built a wheel to travel between the planes, and it broke into ten spokes that fell all over the world. Most of them lie under water. For a wizard they are the way to the spell Ice Comet.",
+ "parts": [
+  { "title": "The case", "steps": [
+   {"do": "Talk to Sulgar", "at": [["Sulgar", "everfrost", [3032, -2395]]], "say": ["Hail, Sulgar", "What is Tartons Wheel?", "What reward?", "What is the Staff of the Wheel?", "What wheel case?", "I am interested in helping you assemble it."], "get": ["Glowing Chest"], "note": "The case goes away when you camp, with all that is in it. So fetch the ten spokes first and the case last."}
+  ] },
+  { "title": "Ten spokes", "steps": [
+   {"do": "Pick up Azia in [Erud's Crossing]", "at": [["", "erudsxing", [-1159, 2329]]], "get": ["Rod of Azia"], "note": "On the sea bed past the wreck with the drowned sailors, just after the ledge. You can stay invisible."},
+   {"do": "Pick up Beza in [Everfrost]", "at": [["", "everfrost", [5000, -5100]]], "get": ["Rod of Beza"], "note": "On the floor of the house in the hidden cave behind the frozen river. Mind the Lich of Miragul."},
+   {"do": "Pick up Caza in [Lake Rathetear]", "at": [["", "lakerathe", [2782, 142]]], "get": ["Rod of Caza"], "note": "Under water, on the top floor of the stone tower in the cave beneath the first island."},
+   {"do": "Pick up Dena in [Dagnor's Cauldron]", "at": [["", "cauldron", [-890, -740]]], "get": ["Rod of Dena"], "note": "In a small hollow on the lake bed, left of Kedge Keep."},
+   {"do": "Pick up Ena in [Lower Guk]", "at": [["", "gukbottom", [1145, -690]]], "get": ["Rod of Ena"], "note": "On the floor of the room of the reanimated hand. Most need a group."},
+   {"do": "Pick up Fana in [the Oasis]", "at": [["", "oasis", [-790, -60]]], "get": ["Rod of Fana"], "note": "Under water, on the top floor of the tower in the lake."},
+   {"do": "Pick up Geza in [Highpass]", "at": [["", "highpass", [-180, 445]]], "get": ["Rod of Geza"], "note": "Under the waterfall by the Tiger's Roar."},
+   {"do": "Pick up Heda in [the Qeynos aqueducts]", "at": [["", "qcat", [670, 60]]], "get": ["Rod of Heda"], "note": "On the floor of the pit with the shark."},
+   {"do": "Pick up Izah in [Neriak Commons]", "at": [["", "neriakb", [1, -804]]], "get": ["Rod of Izah"], "note": "On the river bed outside the windows of the Blind Fish."},
+   {"do": "Pick up Jaka in [Unrest]", "at": [["", "unrest", [520, -285]]], "get": ["Rod of Jaka"], "note": "On the floor of the hidden cave to the right of the house."}
+  ] },
+  { "title": "The wheel", "steps": [
+   {"do": "Combine the ten in the case near [Sulgar]", "at": [["Sulgar", "everfrost", [3032, -2395]]], "get": ["Staff of the Wheel", "Star of Eyes"], "note": "It can fail if your research is low, and then all is lost. The case is used up, and nobody asks for it back."},
+   {"do": "Give the staff and the star to Sulgar", "at": [["Sulgar", "everfrost", [3032, -2395]]], "give": ["Staff of the Wheel", "Star of Eyes"], "get": ["Rune of Frost", "Rune of The Astral"], "note": "These two runes cannot be given away, and work only for Ice Comet. You do not get the staff back, so think first."}
+  ] }
+ ]
+}

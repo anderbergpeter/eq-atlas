@@ -1,0 +1,21 @@
+{
+ "id": "left-goblin-ears",
+ "name": "Left Goblin Ears",
+ "also": ["Captain Bosec", "Left Goblin Ear", "Pickclaw goblins"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Captain Bosec", "highkeep"],
+ "rewards": ["1 to 5 gold"],
+ "source": "https://wiki.project1999.com/Left_Goblin_Ears",
+ "checked": "2026-12-30",
+ "about": "They dug a cellar under High Keep and found that somebody already lived there. The captain pays for left ears, so that nobody is paid twice.",
+ "parts": [
+  { "title": "By the ear", "steps": [
+   {"do": "Talk to Captain Bosec", "at": [["Captain Bosec", "highkeep", [33, -305]]], "say": ["Hail, Captain Bosec", "What goblins?", "Who are the Pickclaw Clan?"], "note": "Walks round the bank in the cellar."},
+   {"do": "Kill Pickclaw [goblins] for left ears", "at": [["a pickclaw warrior", "highkeep", [-63, -213]], ["a pickclaw raider", "highkeep", [-23, -303]]], "get": ["Left Goblin Ear"], "note": "Level 28 to 34, deeper down. The ears can be bought from others."},
+   {"do": "Give the ears to Captain Bosec", "at": [["Captain Bosec", "highkeep", [33, -305]]], "give": ["Left Goblin Ear"], "get": ["1 to 5 gold"], "note": "Up to four at a time. The guards of Highpass, the corrupt guards of Qeynos and the militia of Freeport will like you better."}
+  ] }
+ ]
+}

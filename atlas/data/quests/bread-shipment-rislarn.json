@@ -1,0 +1,22 @@
+{
+ "id": "bread-shipment-rislarn",
+ "name": "The Bread Shipment (W Karana Rislarn)",
+ "also": ["Innkeep Rislarn", "Bag of Bread Loaves", "Jarlen Meadowgreen"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Innkeep Rislarn", "qey2hh1"],
+ "rewards": ["1 to 3 platinum"],
+ "source": "https://wiki.project1999.com/The_Bread_Shipment_(W_Karana_Rislarn)",
+ "checked": "2026-12-30",
+ "about": "The food is running out in the inns of the world. The innkeeper pays well for a bag of bread, but the baker who sold it is gone, so now the goblins of Runnyeye must part with it.",
+ "parts": [
+  { "title": "The bread", "steps": [
+   {"do": "Talk to Innkeep Rislarn", "at": [["Innkeep Rislarn", "qey2hh1", [326, -4417]]], "say": ["Hail, Innkeep Rislarn", "be a baker", "shipment of bread"], "note": "In the inn on the plains.", "optional": true},
+   {"do": "Kill [goblins and sporali] in Runnyeye", "at": [["a Pickclaw Ambushbaiter", "runnyeye"], ["a Sporali Miner", "runnyeye"]], "get": ["Bag of Bread Loaves"], "note": "Not often. You can carry only one."},
+   {"do": "Give the bread to Innkeep Rislarn", "at": [["Innkeep Rislarn", "qey2hh1", [326, -4417]]], "give": ["Bag of Bread Loaves"], "get": ["1 to 3 platinum"], "note": "The merchants and guards of Qeynos will like you better."}
+  ] }
+ ],
+ "unsure": "You are sent to Jarlen Meadowgreen in South Karana, but that baker was there only for a time, and the wiki says that he is gone from the Blue and Green servers."
+}

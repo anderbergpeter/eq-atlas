@@ -1,0 +1,27 @@
+{
+ "id": "thex-dagger",
+ "name": "Thex Dagger Quest",
+ "also": ["Tearon Bleanix", "Princess Lenya", "Tolon Nurbyte", "Innkeeper Freegraze"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Tearon Bleanix", "highkeep"],
+ "rewards": ["Thex Dagger"],
+ "source": "https://wiki.project1999.com/Thex_Dagger_Quest",
+ "checked": "2026-12-30",
+ "about": "A princess hides behind a painting in High Keep, and a friend of her father wants her home. The first half of this quest was taken away long ago, so today it is mostly a story.",
+ "parts": [
+  { "title": "The princess", "steps": [
+   {"do": "Talk to Tearon Bleanix", "at": [["Tearon Bleanix", "highkeep", [15, 50]]], "say": ["I will become a hero"], "get": ["Tearon's Bracer"], "note": "By the yard, near the way in. The clerics of Tunare must like you kindly."},
+   {"do": "Give the bracer to Princess Lenya", "at": [["Princess Lenya", "highkeep", [85, -200]]], "say": ["Hail, Princess Lenya"], "give": ["Tearon's Bracer"], "get": ["Tearon's Bracer"], "note": "On the fourth floor, through a painting and down the hall. It is Lenya with a y, not Lenia. You get the bracer back."},
+   {"do": "Give the bracer to Tearon Bleanix", "at": [["Tearon Bleanix", "highkeep", [15, 50]]], "give": ["Tearon's Bracer"], "get": ["Princess Lenya's Amulet"], "note": "Another Lenya now stands beside him for a moment."},
+   {"do": "Give the amulet to Lenya beside [Tearon]", "at": [["Tearon Bleanix", "highkeep", [15, 50]]], "give": ["Princess Lenya's Amulet"], "get": ["A Sealed Letter"], "note": "Quickly. If you are too slow, you must start over."}
+  ] },
+  { "title": "The dagger", "steps": [
+   {"do": "Talk to Inkeeper Freegraze", "at": [["Inkeeper Freegraze", "felwithea", [147, -374]]], "say": ["Where is Tolon Nurbyte?"], "note": "By the door of the Traveller's Home in Felwithe."},
+   {"do": "Give the letter to Tolon Nurbyte", "at": [["Tolon Nurbyte", "felwithea", [147, -374]]], "give": ["A Sealed Letter"], "get": ["Thex Dagger"], "note": "Upstairs, far in."}
+  ] }
+ ],
+ "unsure": "Taken away in October 1999 in the old game, and so also on Project 1999. A player who had kept the letter could still do the last step on Green in 2022."
+}

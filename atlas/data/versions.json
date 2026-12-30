@@ -1,5 +1,37 @@
 [
  {
+  "v": "0.1.134",
+  "at": "2026-12-30T12:07Z",
+  "new": [
+   "A name in a quest opens the card of that person beside the quest, and it follows from step to step. On a phone it lies over the quest until it is shut"
+  ]
+ },
+ {
+  "v": "0.1.133",
+  "at": "2026-12-30T12:04Z",
+  "new": [
+   "88 new quests from Freeport to the Rathe Mountains, 560 in all: Tarton's Wheel, the dragonscale cloaks, Totemic and Ivy Etched armor, the winter quests of the Icestar and more",
+   "No grass through the floors of the houses in 19 more zones, the Rathe Mountains and Firiona Vie among them"
+  ]
+ },
+ {
+  "v": "0.1.132",
+  "at": "2026-12-30T11:49Z",
+  "new": [
+   "An arrow back out of a quest: to the list where one left it, or to the person, zone or quest one came from",
+   "The list of quests without exclamation marks"
+  ]
+ },
+ {
+  "v": "0.1.131",
+  "at": "2026-12-30T11:46Z",
+  "new": [
+   "509 people of the towns have their hands back; they were missing since 0.1.129",
+   "Allizewsaur in the Ocean of Tears is 70 feet high instead of 61, with white plates down the belly",
+   "29 more people in the clothes of their own people, and kerrans, aviaks and people in mail closer to the game"
+  ]
+ },
+ {
   "v": "0.1.130",
   "at": "2026-12-30T11:23Z",
   "new": [

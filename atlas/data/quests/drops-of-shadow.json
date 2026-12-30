@@ -1,0 +1,29 @@
+{
+ "id": "drops-of-shadow",
+ "name": "Collect Drops of Shadow",
+ "also": ["Ssynthi", "Penumbral Rod", "Vial of Shadow", "Ytyrs the Reborn", "Cauldron of Shadow Essence"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "35+",
+ "era": "Classic",
+ "start": ["Ssynthi", "mistmoore"],
+ "rewards": ["Penumbral Rod"],
+ "source": "https://wiki.project1999.com/Collect_Drops_of_Shadow",
+ "checked": "2026-12-30",
+ "about": "A new kind of shadowed man walks the world, and calls itself deathspeaker. Ssynthi wants a drop of the shadow of each, from seven camps and a mountain.",
+ "parts": [
+  { "title": "Eight vials", "steps": [
+   {"do": "Talk to Ssynthi", "at": [["Ssynthi", "mistmoore", [-55, 385]]], "say": ["A new breed of shadowed man walks Norrath. What can you tell me of the deathspeakers?", "Could it concern the Burning Dead's plan to resurrect Marnek?", "I will help you."], "get": ["Cauldron of Shadow Essence"]},
+   {"do": "Kill shadowed men in [Innothule] for a vial", "at": [["a shadowed man", "innothule", [-438, 986]]], "get": ["Vial of Shadow"], "note": "A rare drop."},
+   {"do": "Kill shadowed men in [Nektulos] for a vial", "at": [["a shadowed man", "nektulos", [-1565, 788]]], "get": ["Vial of Shadow"], "note": "A rare drop."},
+   {"do": "Kill shadowed men in [Lavastorm] for a vial", "at": [["a shadowed man", "lavastorm", [-920, 735]]], "get": ["Vial of Shadow"], "note": "A rare drop."},
+   {"do": "Kill shadowed men in [Lesser Faydark] for a vial", "at": [["a shadowed man", "lfaydark", [1784, -505]]], "get": ["Vial of Shadow"], "note": "A rare drop."},
+   {"do": "Kill shadowed men in [South Karana] for a vial", "at": [["a shadowed man", "southkarana", [-4500, 2900]]], "get": ["Vial of Shadow"], "note": "A rare drop."},
+   {"do": "Kill shadowed men in [the Commonlands] for a vial", "at": [["a shadowed man", "commons", [-839, 3746]]], "get": ["Vial of Shadow"], "note": "A rare drop."},
+   {"do": "Kill shadowed men in [Kithicor] for a vial", "at": [["", "kithicor"]], "get": ["Vial of Shadow"], "note": "A rare drop."},
+   {"do": "Kill Ytyrs the Reborn twice for the last vial", "at": [["Ytyrs the Reborn", "rathemtn", [-750, -1580]]], "get": ["Vial of Shadow"], "note": "Once dead, Ytyrs Reborn comes with several minions."},
+   {"do": "Combine the eight and give the concoction to Ssynthi", "at": [["Ssynthi", "mistmoore", [-55, 385]]], "give": ["Concoction of Shadow"], "get": ["Penumbral Rod"], "note": "Three charges."}
+  ] }
+ ],
+ "unsure": "The wiki has neither the places of the camps nor a window for the rod, and does not say that anybody has done it here."
+}

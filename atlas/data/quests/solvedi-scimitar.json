@@ -1,0 +1,22 @@
+{
+ "id": "solvedi-scimitar",
+ "name": "Solvedi Scimitar Quest",
+ "also": ["Solvedi Aldeberan", "Timbur the Tiny", "Groi Gutblade", "Giant Laceless Sandal", "Lionhide Backpack"],
+ "kind": "quest",
+ "classes": ["Druid"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Solvedi Aldeberan", "rathemtn"],
+ "rewards": ["Solvedi Scimitar"],
+ "source": "https://wiki.project1999.com/Solvedi_Scimitar_Quest",
+ "checked": "2026-12-30",
+ "about": "The druids of the bear preserve point out two enemies of nature on the plains. The blade is given for a sandal and a backpack, and some say the backpack is worth more.",
+ "parts": [
+  { "title": "Two trophies", "steps": [
+   {"do": "Talk to Solvedi Aldeberan", "at": [["Solvedi Aldeberan", "rathemtn", [5118, 1748]]], "say": ["Hail, Solvedi Aldeberan", "What defilers?"], "note": "In the ring of the druids. Talk until you hear about the blade, or what you give is lost."},
+   {"do": "Kill Timbur the Tiny for the sandal", "at": [["Timbur the Tiny", "northkarana"]], "get": ["Giant Laceless Sandal"], "note": "Level 20 giant. Comes in many places."},
+   {"do": "Kill Groi Gutblade for the backpack", "at": [["Groi Gutblade", "southkarana"]], "get": ["Lionhide Backpack"], "note": "Level 25 troll. Comes in many places."},
+   {"do": "Give the sandal and backpack to Solvedi Aldeberan", "at": [["Solvedi Aldeberan", "rathemtn", [5118, 1748]]], "give": ["Giant Laceless Sandal", "Lionhide Backpack"], "get": ["Solvedi Scimitar"]}
+  ] }
+ ]
+}

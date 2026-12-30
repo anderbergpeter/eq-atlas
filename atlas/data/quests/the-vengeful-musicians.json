@@ -1,0 +1,21 @@
+{
+ "id": "the-vengeful-musicians",
+ "name": "The Vengeful Musicians",
+ "also": ["Thadres Thyme", "Garsen's Brewing List", "vengeful soloist", "vengeful composer", "vengeful lyricist"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "8+",
+ "era": "Classic",
+ "start": ["Thadres Thyme", "halas"],
+ "rewards": ["Garsen's Brewing List"],
+ "source": "https://wiki.project1999.com/The_Vengeful_Musicians",
+ "checked": "2026-12-30",
+ "about": "A mild man travelled with a friend who spoke only in rhyme, and one day it was too much. His diary lacks three pages, and three dead musicians have them.",
+ "parts": [
+  { "title": "Three pages", "steps": [
+   {"do": "Talk to Thadres Thyme", "at": [["Thadres Thyme", "halas", [105, -202]]], "say": ["Hail, Thadres Thyme", "What journey?", "Who was your brother?", "What about his diary?", "What pages?"], "note": "In McQuaid's Dark Stout."},
+   {"do": "Kill the vengeful soloist, [composer|1] and [lyricist|2]", "at": [["a vengeful soloist", "everfrost"], ["a vengeful composer", "everfrost"], ["a vengeful lyricist", "everfrost"]], "get": ["Delius Thyme's Diary Pg. 74", "Delius Thyme's Diary Pg. 75", "Delius Thyme's Diary Pg. 76"], "note": "Three skeletons of about level 10 that walk where the beginners hunt. The pages go away when you camp."},
+   {"do": "Give the three pages to Thadres Thyme", "at": [["Thadres Thyme", "halas", [105, -202]]], "give": ["Delius Thyme's Diary Pg. 74", "Delius Thyme's Diary Pg. 75", "Delius Thyme's Diary Pg. 76"], "get": ["Garsen's Brewing List"], "note": "All three at once."}
+  ] }
+ ]
+}

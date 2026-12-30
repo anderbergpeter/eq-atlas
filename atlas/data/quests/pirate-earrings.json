@@ -1,0 +1,21 @@
+{
+ "id": "pirate-earrings",
+ "name": "Pirate Earrings",
+ "also": ["Styria Fearnon", "Pirate's Earring", "Pirates of Gunthak"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Styria Fearnon", "oot"],
+ "rewards": ["Aviak Feather", "Conch Shell", "Fishing Spear", "Kiola Nut"],
+ "source": "https://wiki.project1999.com/Pirate_Earrings",
+ "checked": "2026-12-30",
+ "about": "The Sisters of Erollisi have got new neighbours, who sank with their ship and now look at everybody else's. Each of them wears an earring.",
+ "parts": [
+  { "title": "By the ear", "steps": [
+   {"do": "Talk to Styria Fearnon", "at": [["Styria Fearnon", "oot", [578, -9357]]], "say": ["Hail, Styria Fearnon", "What Pirates of Gunthak?", "I wish to hunt the pirates."], "note": "Walks on the hill by the dock of the island."},
+   {"do": "Kill pirates for an earring", "at": [["Capt Surestout", "oot", [779, -5387]], ["a pirate", "oot", [780, -5440]]], "get": ["Pirate's Earring"], "note": "Around level 21, on the island of Seafury."},
+   {"do": "Give the earring to Styria Fearnon", "at": [["Styria Fearnon", "oot", [578, -9357]]], "give": ["Pirate's Earring"], "get": ["Aviak Feather", "Conch Shell", "Fishing Spear", "Kiola Nut"], "note": "One small thing by chance. The elves of Faydark will like you better."}
+  ] }
+ ]
+}

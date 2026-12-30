@@ -1,0 +1,20 @@
+{
+ "id": "xelhas-cyclops-eye",
+ "name": "Xelha's Cyclops Eye",
+ "also": ["Xelha Nevagon", "Cyclops Eye"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "30+",
+ "era": "Classic",
+ "start": ["Xelha Nevagon", "freporte"],
+ "rewards": ["Nothing on Project 1999"],
+ "source": "https://wiki.project1999.com/Xelha's_Cyclops_Eye",
+ "checked": "2026-12-30",
+ "about": "After the silk Xelha asks for the eye of a cyclops, and in the old game she promised good spells for it. But no cyclops has ever dropped one.",
+ "parts": [
+  { "title": "It stops here", "steps": [
+   {"do": "Talk to Xelha Nevagon", "at": [["Xelha Nevagon", "freporte", [-168, -235]]], "say": ["Hail, Xelha Nevagon"], "get": ["Nothing on Project 1999"], "note": "The eye never drops here, as it did not in the old game until 2003. If a cyclops has nothing for you, this is why."}
+  ] }
+ ],
+ "unsure": "Cannot be finished on Project 1999."
+}

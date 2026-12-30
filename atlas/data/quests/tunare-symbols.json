@@ -1,0 +1,36 @@
+{
+ "id": "tunare-symbols",
+ "name": "Tunare Symbol Quests",
+ "also": ["Yeolarn Bronzeleaf", "Initiate Symbol of Tunare", "Disciple Symbol of Tunare", "Warden Symbol of Tunare", "Larik Z`Vole", "Trilani Parlone"],
+ "kind": "quest",
+ "classes": ["Cleric", "Druid"],
+ "level": "8+",
+ "era": "Kunark",
+ "start": ["Yeolarn Bronzeleaf", "felwithea"],
+ "rewards": ["Initiate Symbol of Tunare", "Disciple Symbol of Tunare", "Warden Symbol of Tunare"],
+ "source": "https://wiki.project1999.com/Tunare_Symbol_Quests",
+ "checked": "2026-12-30",
+ "about": "Someone raises the dead of the forest right outside Felwithe. The trail goes from four rotten hearts to a necromancer, a courier with a crate, and a black candlestick that only the scholars of Erudin understand.",
+ "parts": [
+  { "title": "Initiate", "steps": [
+   {"do": "Talk to Yeolarn Bronzeleaf", "at": [["Yeolarn Bronzeleaf", "felwithea", [13, -435]]], "say": ["Hail, Yeolarn Bronzeleaf", "I will protect the Mother", "I will be an initiate of Tunare."], "note": "In the temple of the clerics. Yeolarn also takes four bone chips, which is good for the faction."},
+   {"do": "Kill rancorous ghasts for four hearts", "at": [["a rancorous ghast", "lfaydark", [32, 2257]]], "get": ["Putrescent Heart"], "note": "Only from 8 in the evening to 6 in the morning, in the place of the other dead that walk there."},
+   {"do": "Give the four hearts to Yeolarn Bronzeleaf", "at": [["Yeolarn Bronzeleaf", "felwithea", [13, -435]]], "give": ["Putrescent Heart"], "get": ["Initiate Symbol of Tunare"], "note": "The Clerics of Tunare will like you better."}
+  ] },
+  { "title": "Disciple", "steps": [
+   {"do": "Kill Larik Z`Vole for the head", "at": [["Larik Z`Vole", "lfaydark", [46, 2245]]], "say": ["I will slay the Necromancer"], "get": ["Larik Z`Vole's Head"], "note": "You say it to Yeolarn. Level 17, at the haunted shrine, on the lowest step, only at night and rare. Pull him to the camp of the dark elves before you kill him, as the courier starts to run at once."},
+   {"do": "Kill a dark elf courier for the head and crate", "at": [["a dark elf courier", "lfaydark", [-733, 1001]]], "get": ["Teir`Dal Courier's Head", "Teir`Dal Crate"], "note": "Level 16. Runs in from the north east, and is there within a minute and a half. If you miss it you must kill Larik again."},
+   {"do": "Give the two heads, crate and symbol to Yeolarn Bronzeleaf", "at": [["Yeolarn Bronzeleaf", "felwithea", [13, -435]]], "give": ["Larik Z`Vole's Head", "Teir`Dal Courier's Head", "Teir`Dal Crate", "Initiate Symbol of Tunare"], "get": ["Disciple Symbol of Tunare"], "note": "The Clerics of Tunare will like you better."}
+  ] },
+  { "title": "Warden", "steps": [
+   {"do": "Ask Yeolarn Bronzeleaf for the candlestick", "at": [["Yeolarn Bronzeleaf", "felwithea", [13, -435]]], "say": ["I am ready to become a Warden of Tunare."], "get": ["Black Stone Candlestick"]},
+   {"do": "Give the candlestick to Trilani Parlone", "at": [["Trilani Parlone", "erudnint", [531, 722]]], "give": ["Black Stone Candlestick"], "get": ["Magical Suspension Fluid"], "note": "On the second floor of the Craft Keepers."},
+   {"do": "Kill [gnolls] in Splitpaw for the hellebore", "at": [["a Nisch Mas gnoll", "paw"]], "get": ["White Hellebore"]},
+   {"do": "Kill [fire goblins] for the red dust", "at": [["a fire goblin", "soldunga"], ["a fire goblin", "lavastorm"]], "get": ["Pouch of Red Dust"]},
+   {"do": "Kill a werebat for the fluid", "at": [["a werebat", "unrest"], ["a dark offerer", "mistmoore", [-161, -126]]], "get": ["Thick Caustic Fluid"], "note": "In the cellar of Unrest. A dark offerer in Mistmoore can have it too."},
+   {"do": "Brew the four and give the concoction to Trilani Parlone", "at": [["Trilani Parlone", "erudnint", [531, 722]]], "give": ["Divinatory concoction"], "get": ["Powder of Unanimation"], "note": "In a brew barrel, and it cannot fail. There is one in Erudin, upstairs in the house behind Erudin Surplus."},
+   {"do": "Give the powder and symbol to Yeolarn Bronzeleaf", "at": [["Yeolarn Bronzeleaf", "felwithea", [13, -435]]], "give": ["Powder of Unanimation", "Disciple Symbol of Tunare"], "get": ["Warden Symbol of Tunare"], "note": "The Clerics of Tunare will like you better."}
+  ] }
+ ],
+ "unsure": "The last symbol is newer than the first two and belongs to the time of Velious."
+}

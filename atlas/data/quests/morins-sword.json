@@ -1,0 +1,22 @@
+{
+ "id": "morins-sword",
+ "name": "Morin's Sword",
+ "also": ["Morin Shadowbane", "Short Sword of Morin", "Ghoul Messenger", "Ebony Bladed Sword", "Strategic Map of Kithicor"],
+ "kind": "quest",
+ "classes": ["Ranger"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Morin Shadowbane", "kithicor"],
+ "rewards": ["Short Sword of Morin"],
+ "source": "https://wiki.project1999.com/Morin's_Sword",
+ "checked": "2026-12-30",
+ "about": "The rangers of Kithicor are losing the forest, a tree at a time. A ghoul runs with orders between the camps on the plains, and Morin gives away his own sword to know what they say.",
+ "parts": [
+  { "title": "The messenger", "steps": [
+   {"do": "Talk to Morin Shadowbane", "at": [["Morin Shadowbane", "kithicor", [1522, 2315]]], "say": ["Hail, Morin Shadowbane", "What darkness?", "What fine weapons?", "I will acquire some information"]},
+   {"do": "Kill the Ghoul Messenger for the map", "at": [["Ghoul Messenger", "qey2hh1"]], "get": ["A Strategic Map of Kithicor"], "optional": "one", "note": "Level 27. Walks all over the plains between the camps of bandits. A stronger friend may do the killing."},
+   {"do": "Kill a minotaur patriarch for the black sword", "at": [["a minotaur patriarch", "gukbottom", [592, 80]]], "get": ["Ebony Bladed Sword"], "optional": "one", "note": "Level 34. A rare drop, and a good sword in itself."},
+   {"do": "Give the map to Morin Shadowbane", "at": [["Morin Shadowbane", "kithicor", [1522, 2315]]], "give": ["A Strategic Map of Kithicor"], "get": ["Short Sword of Morin"], "note": "The map or the sword. No lowest level."}
+  ] }
+ ]
+}

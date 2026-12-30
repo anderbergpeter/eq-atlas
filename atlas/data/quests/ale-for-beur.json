@@ -1,0 +1,21 @@
+{
+ "id": "ale-for-beur",
+ "name": "Ale for Beur",
+ "also": ["Beur Tenlah", "Dwarven Ale", "Used Merchants Gloves"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Beur Tenlah", "freporte"],
+ "rewards": ["Used Merchants Gloves"],
+ "source": "https://wiki.project1999.com/Ale_for_Beur",
+ "checked": "2026-12-30",
+ "about": "The guard of the secret tunnels under Freeport has been up all night and is thirsty. An ale from the bar above will do.",
+ "parts": [
+  { "title": "Something to drink", "steps": [
+   {"do": "Talk to Beur Tenlah", "at": [["Beur Tenlah", "freporte", [-332, -836]]], "say": ["Hail, Beur Tenlah", "What dwarven ale?"], "note": "In the tunnels under Freeport. The way in is behind the crates in the cellar of the Seafarer's Roost."},
+   {"do": "Buy an ale at [the Seafarer's Roost]", "at": [["", "freporte", [-211, -884]]], "get": ["Dwarven Ale"]},
+   {"do": "Give the ale to Beur Tenlah", "at": [["Beur Tenlah", "freporte", [-332, -836]]], "give": ["Dwarven Ale"], "get": ["Used Merchants Gloves"], "note": "Harkin beside him has something more for you, see Note for Janam."}
+  ] }
+ ]
+}

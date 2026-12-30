@@ -1,0 +1,23 @@
+{
+ "id": "message-intercept",
+ "name": "Message Intercept",
+ "also": ["Raltur Caliskon", "Sir Lucan D`Lere", "Mojax Hikspin", "Note to Hall of Truth"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Raltur Caliskon", "freporte"],
+ "rewards": ["10 silver"],
+ "source": "https://wiki.project1999.com/Message_Intercept",
+ "checked": "2026-12-30",
+ "about": "A messenger from Qeynos sits by a lake with a letter to the paladins of Freeport. Two men in the city would like to read it first.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Talk to Raltur Caliskon", "at": [["Raltur Caliskon", "freporte", [-18, -250]]], "say": ["Hail, Raltur Caliskon", "I wish to serve Innoruuk."], "note": "In the tunnels under Freeport. The way in is behind the crates in the cellar of the Seafarer's Roost."},
+   {"do": "Report to Sir Lucan D`Lere", "at": [["Sir Lucan D`Lere", "freportw", [29, -178]]], "say": ["I am from the Shrine of Innoruuk"], "optional": true, "note": "In the militia house, when he is alive."},
+   {"do": "Kill Mojax Hikspin for the note", "at": [["Mojax Hikspin", "commons", [-307, 2770]]], "get": ["Note To Hall Of Truth"], "note": "Level 3, on the south side of the lake by the inn."},
+   {"do": "Give the note to Sir Lucan D`Lere", "at": [["Sir Lucan D`Lere", "freportw", [29, -178]]], "give": ["Note To Hall Of Truth"], "get": ["10 silver"], "optional": "one", "note": "The Freeport Militia will like you better, and the Knights of Truth less. Leads on to The Traitor."},
+   {"do": "Give the note to Raltur Caliskon", "at": [["Raltur Caliskon", "freporte", [-18, -250]]], "give": ["Note To Hall Of Truth"], "optional": "one", "note": "Experience and no coin. The Dismal Rage will like you better, and the Knights of Truth less. Leads on to The Bayle List."}
+  ] }
+ ]
+}

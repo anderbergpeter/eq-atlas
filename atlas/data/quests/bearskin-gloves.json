@@ -1,0 +1,22 @@
+{
+ "id": "bearskin-gloves",
+ "name": "Bearskin Gloves Quest",
+ "also": ["Ged Twigborn", "Bearskin Gloves"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "7+",
+ "era": "Classic",
+ "start": ["Ged Twigborn", "kithicor"],
+ "rewards": ["Bearskin Gloves"],
+ "source": "https://wiki.project1999.com/Bearskin_Gloves_Quest",
+ "checked": "2026-12-30",
+ "about": "Warm, heavy and a good deal dearer than the wolf.",
+ "parts": [
+  { "title": "Gloves", "steps": [
+   {"do": "Talk to Ged Twigborn", "at": [["Ged Twigborn", "kithicor", [102, 2353]]], "say": ["Hail, Ged Twigborn", "What garments?", "What bearskin gloves?"], "note": "Walks between five places in the forest, often along the wall to the Commonlands."},
+   {"do": "Kill [bears] for a fine skin", "at": [["a brown bear", "qey2hh1"], ["a polar bear", "everfrost"], ["a grizzly bear", "blackburrow"]], "get": ["High Quality Bear Skin"]},
+   {"do": "Give the skin and 25 gold to Ged Twigborn", "at": [["Ged Twigborn", "kithicor", [102, 2353]]], "give": ["High Quality Bear Skin"], "get": ["Bearskin Gloves"], "note": "The people of Kithicor and the rangers of Surefall Glade will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki does not write out what Ged says about these gloves."
+}

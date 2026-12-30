@@ -1,0 +1,21 @@
+{
+ "id": "healing-dismal-rage",
+ "name": "Healing (Dismal Rage)",
+ "also": ["Vesagar Nekio"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Vesagar Nekio", "freporte"],
+ "rewards": ["A light healing"],
+ "source": "https://wiki.project1999.com/Healing_(Dismal_Rage)",
+ "checked": "2026-12-30",
+ "about": "Even the church of hate heals its own, if they pay.",
+ "parts": [
+  { "title": "Ten gold", "steps": [
+   {"do": "Talk to Vesagar Nekio", "at": [["Vesagar Nekio", "freporte", [-176, -230]]], "say": ["Hail, Vesagar Nekio", "I require healing"], "note": "In the tunnels under Freeport. The way in is behind the crates in the cellar of the Seafarer's Roost. They must be at least indifferent to you."},
+   {"do": "Give 10 gold to Vesagar Nekio", "at": [["Vesagar Nekio", "freporte", [-176, -230]]], "get": ["A light healing"]}
+  ] }
+ ],
+ "unsure": "Vesagar also speaks of curing poison and disease, but the wiki does not say at what price."
+}

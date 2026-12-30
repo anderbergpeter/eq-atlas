@@ -1,0 +1,22 @@
+{
+ "id": "shakeys-head",
+ "name": "Shakey the Scarecrow's Head",
+ "also": ["Shakey Scarecrow", "Reebo Leafsway", "Sornita Eltern"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Shakey Scarecrow", "rivervale"],
+ "rewards": ["Nothing on Project 1999"],
+ "source": "https://wiki.project1999.com/Shakey_the_Scarecrow's_Head",
+ "checked": "2026-12-30",
+ "about": "The old scarecrow of Rivervale is losing not only the stuffing but the head too. A page from a forbidden book tells how such a head is made, and there the trail ends.",
+ "parts": [
+  { "title": "As far as it goes", "steps": [
+   {"do": "Talk to Shakey Scarecrow", "at": [["Shakey Scarecrow", "rivervale", [-140, -410]]], "say": ["Hail, Shakey Scarecrow"]},
+   {"do": "Ask Reebo Leafsway about the head", "at": [["Reebo Leafsway", "rivervale", [-85, -355]]], "say": ["Hail, Reebo Leafsway", "Who is Shakey?", "What about his Head?", "What research?"]},
+   {"do": "Give 20 gold to Sornita Eltern", "at": [["Sornita Eltern", "erudnext", [-1100, -230]]], "say": ["Hail, Sornita Eltern", "What rare tomes?"], "get": ["Torn Parchment", "Nothing on Project 1999"], "note": "On the top floor, with those who sell spells to wizards. Nobody wants the page. Shakey's Stuffing does work."}
+  ] }
+ ],
+ "unsure": "Cannot be finished. It was broken in the old game too, and only came to use long after Velious."
+}

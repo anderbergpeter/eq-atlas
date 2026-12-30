@@ -1,0 +1,21 @@
+{
+ "id": "bracers-of-erollisi",
+ "name": "Bracers of Erollisi Quest",
+ "also": ["Styria Fearnon", "Capt Surestout", "Bracers of Erollisi"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Styria Fearnon", "oot"],
+ "rewards": ["Aviak Feather", "Conch Shell", "Fishing Spear", "Kiola Nut"],
+ "source": "https://wiki.project1999.com/Bracers_of_Erollisi_Quest",
+ "checked": "2026-12-30",
+ "about": "The captain of the pirates wears bracers that belong to the sisters. You may give them back, but look at them first, as most would rather keep them.",
+ "parts": [
+  { "title": "The captain", "steps": [
+   {"do": "Talk to Styria Fearnon", "at": [["Styria Fearnon", "oot", [578, -9357]]], "say": ["Hail, Styria Fearnon", "Who are the Pirates of Gunthak?", "I will hunt the pirates!"]},
+   {"do": "Kill Capt Surestout for the bracers", "at": [["Capt Surestout", "oot", [779, -5387]]], "get": ["Bracers of Erollisi"], "note": "Level 21."},
+   {"do": "Give the bracers to Styria Fearnon", "at": [["Styria Fearnon", "oot", [578, -9357]]], "give": ["Bracers of Erollisi"], "get": ["Aviak Feather", "Conch Shell", "Fishing Spear", "Kiola Nut"], "note": "The same small things as for the earrings. The elves of Faydark will like you better."}
+  ] }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "poison-sales",
+ "name": "Poison Sales",
+ "also": ["Conium Darkblade", "Giant Wasp Venom", "Giant Wasp Venom Sac"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "8+",
+ "era": "Classic",
+ "start": ["Conium Darkblade", "cauldron"],
+ "rewards": ["Giant Wasp Venom"],
+ "source": "https://wiki.project1999.com/Poison_Sales",
+ "checked": "2026-12-30",
+ "about": "On a peak in the lake of Dagnor's Cauldron stands somebody who tries out poison on the goblins, and sells some to those who bring the wasps.",
+ "parts": [
+  { "title": "Wasps", "steps": [
+   {"do": "Talk to Conium Darkblade", "at": [["Conium Darkblade", "cauldron", [-236, -826]]], "say": ["Hail, Conium Darkblade", "What is wasp poison?"], "note": "On top of the island."},
+   {"do": "Kill giant wasps for three venom sacs", "at": [["a giant wasp", "gfaydark"]], "get": ["Giant Wasp Venom Sac"]},
+   {"do": "Give the three sacs and 30 gold to Conium Darkblade", "at": [["Conium Darkblade", "cauldron", [-236, -826]]], "give": ["Giant Wasp Venom Sac"], "get": ["Giant Wasp Venom"]}
+  ] }
+ ]
+}

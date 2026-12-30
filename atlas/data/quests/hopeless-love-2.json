@@ -1,0 +1,21 @@
+{
+ "id": "hopeless-love-2",
+ "name": "Hopeless Love, Part 2",
+ "also": ["Plagus Ladeson", "Toala Nehron", "Cain Darkmoore", "Opal Darkbriar"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Plagus Ladeson", "freportw"],
+ "rewards": ["A story, nothing more"],
+ "source": "https://wiki.project1999.com/Hopeless_Love,_Part_2",
+ "checked": "2026-12-30",
+ "about": "Plagus loves Toala too, but she loves Cain, and Cain loves somebody else entirely. There is nothing to win here but the gossip.",
+ "parts": [
+  { "title": "Who loves whom", "steps": [
+   {"do": "Talk to Plagus Ladeson", "at": [["Plagus Ladeson", "freportw", [-234, 77]]], "say": ["Hail, Plagus Ladeson", "Toala"], "note": "In the yard behind the house of the Steel Warriors."},
+   {"do": "Talk to Toala Nehron", "at": [["Toala Nehron", "freportw", [-247, -193]]], "say": ["Who is Cain Darkmoore?"], "get": ["A story, nothing more"]}
+  ] }
+ ],
+ "unsure": "The wiki knows of no reward, and thinks it is only a story."
+}

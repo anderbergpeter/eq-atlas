@@ -1,0 +1,23 @@
+{
+ "id": "journal-strongbox",
+ "name": "Journal Strongbox",
+ "also": ["Nusk Treton", "Lenka Stoutheart"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Nusk Treton", "freportw"],
+ "rewards": ["A little coin and experience"],
+ "source": "https://wiki.project1999.com/Journal_Strongbox",
+ "checked": "2026-12-30",
+ "about": "A scholar lent out a journal in a locked box, and the box was sent home by ship. The skipper dropped it in the sea on the way.",
+ "parts": [
+  { "title": "The box", "steps": [
+   {"do": "Talk to Nusk Treton", "at": [["Nusk Treton", "freportw", [72, -649]]], "say": ["Hail, Nusk Treton", "I am an arcane scientist.", "What locked journal?", "I will seek out Lenka"], "note": "In the guild of the magic users."},
+   {"do": "Ask Lenka Stoutheart about the box", "at": [["Lenka Stoutheart", "freporte", [-226, -819]]], "say": ["Hail, Lenka Stoutheart"], "optional": true, "note": "At the Seafarer's Roost in the daytime. The box was dropped off an island in the Ocean of Tears."},
+   {"do": "Pick up the strongbox by [the sisters' island]", "at": [["", "oot", [-400, -9200]]], "get": ["Journal Strongbox"], "note": "In the water straight out from the dock of the Sisters of Erollisi."},
+   {"do": "Give the box to Nusk Treton", "at": [["Nusk Treton", "freportw", [72, -649]]], "give": ["Journal Strongbox"], "get": ["A little coin and experience"]}
+  ] }
+ ],
+ "unsure": "The wiki does not write out how much coin, nor what Lenka says."
+}

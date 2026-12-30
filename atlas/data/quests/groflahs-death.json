@@ -1,0 +1,21 @@
+{
+ "id": "groflahs-death",
+ "name": "Groflah Steadirt's Death",
+ "also": ["Netuk Phenzon", "Groflah Steadirt", "Tattered Flier", "Siphon Strength"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "15+",
+ "era": "Classic",
+ "start": ["Netuk Phenzon", "freporte"],
+ "rewards": ["Spell: Siphon Strength", "6 gold"],
+ "source": "https://wiki.project1999.com/Groflah_Steadirt's_Death",
+ "checked": "2026-12-30",
+ "about": "A smith in North Freeport was given a piece of paper that the Dismal Rage wants back. They do not want the smith to be able to tell what was on it.",
+ "parts": [
+  { "title": "The flier", "steps": [
+   {"do": "Talk to Netuk Phenzon", "at": [["Netuk Phenzon", "freporte", [-73, -287]]], "say": ["Hail, Netuk Phenzon", "What mission?"], "note": "Just past the hidden way in to the tunnels under Freeport."},
+   {"do": "Kill Groflah Steadirt for the flier", "at": [["Groflah Steadirt", "freporte", [-211, -884]], ["Groflah Steadirt", "freportn", [-16, 529]]], "get": ["Tattered Flier"], "note": "Easiest at the bar of the Seafarer's Roost, some nights from 9 in the evening to 9 in the morning. The one on the second floor of the forge in North Freeport is of a higher level. In the daytime there are guests at the bar who do not like evil visitors."},
+   {"do": "Give the flier to Netuk Phenzon", "at": [["Netuk Phenzon", "freporte", [-73, -287]]], "give": ["Tattered Flier"], "get": ["Spell: Siphon Strength", "6 gold"], "note": "The Dismal Rage will like you better, and the Knights of Truth less."}
+  ] }
+ ]
+}

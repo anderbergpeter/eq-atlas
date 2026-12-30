@@ -5,6 +5,9 @@ __pycache__/
 # Norrath: byggs lokalt ur den egna EverQuest-installationen (Daybreaks material, ska inte delas)
 atlas/world/
 
+# the original graphics of the game (Daybreak's, used with their permission): on the site, never in this repository
+atlas/orig/
+
 # the site for another host, built by atlas/tools/site.mjs
 /dist/
 /.wrangler/

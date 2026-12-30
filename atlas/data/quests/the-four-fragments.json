@@ -1,0 +1,25 @@
+{
+ "id": "the-four-fragments",
+ "name": "The Four Fragments",
+ "also": ["Windscribe Thaloria", "Forgotten Page 1", "Forgotten Page 2", "Forgotten Page 3", "Forgotten Page 4"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "30+",
+ "era": "Velious",
+ "start": ["Windscribe Thaloria", "greatdivide"],
+ "rewards": ["Chapter III, When Stars Forget Their Light", "Holiday Gift"],
+ "source": "https://wiki.project1999.com/The_Four_Fragments",
+ "checked": "2026-12-30",
+ "about": "Four pages blew into a tower of ice and shadow, one to each floor.",
+ "parts": [
+  { "title": "Four pages", "steps": [
+   {"do": "Talk to Windscribe Thaloria", "at": [["Windscribe Thaloria", "greatdivide", [-1950, -2650]]], "say": ["Hail, Windscribe Thaloria", "What pages?", "Scattered where?"]},
+   {"do": "Kill anything on floor one of [the tower]", "at": [["", "frozenshadow"]], "get": ["Forgotten Page 1"], "note": "The skeletons on floor three can have it too."},
+   {"do": "Kill [ghosts] on floor two", "at": [["", "frozenshadow"]], "get": ["Forgotten Page 2"]},
+   {"do": "Kill [an armored shadow] on floor three", "at": [["an armored shadow", "frozenshadow"]], "get": ["Forgotten Page 3"]},
+   {"do": "Kill anything on [floor four]", "at": [["", "frozenshadow"]], "get": ["Forgotten Page 4"]},
+   {"do": "Give the four pages to Windscribe Thaloria", "at": [["Windscribe Thaloria", "greatdivide", [-1950, -2650]]], "give": ["Forgotten Page 1", "Forgotten Page 2", "Forgotten Page 3", "Forgotten Page 4"], "get": ["Chapter III, When Stars Forget Their Light", "Holiday Gift"]}
+  ] }
+ ],
+ "unsure": "An event of the winter 2025. The wiki does not say if it comes back."
+}

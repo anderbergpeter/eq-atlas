@@ -1,0 +1,22 @@
+{
+ "id": "wolf-meat-for-wista",
+ "name": "Wolf Meat for Wista",
+ "also": ["Wista", "Large Bag"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Wista", "grobb"],
+ "rewards": ["Large Bag"],
+ "source": "https://wiki.project1999.com/Wolf_Meat_for_Wista",
+ "checked": "2026-12-30",
+ "about": "The cook in Grobb can make many good dishes, but lacks something to put in them.",
+ "parts": [
+  { "title": "Dinner", "steps": [
+   {"do": "Talk to Wista", "at": [["Wista", "grobb", [135, -375]]], "say": ["Hail, Wista", "I get sum wolf meat."]},
+   {"do": "Kill [wolves] for two wolf meats", "at": [["a black wolf", "nektulos"], ["a black wolf", "qey2hh1"]], "get": ["Wolf Meat"]},
+   {"do": "Give the two meats to Wista", "at": [["Wista", "grobb", [135, -375]]], "give": ["Wolf Meat"], "get": ["Large Bag"], "note": "The merchants of Grobb will like you better. People from the good cities have used this for it."}
+  ] }
+ ],
+ "unsure": "The wiki says that it did not work on the Green server in May 2025."
+}

@@ -1,0 +1,21 @@
+{
+ "id": "solusek-flower",
+ "name": "Solusek's Flower",
+ "also": ["Ssynthi", "Flower", "Scepter", "Temple of Solusek Ro faction"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Ssynthi", "mistmoore"],
+ "rewards": ["Scepter"],
+ "source": "https://wiki.project1999.com/Solusek's_Flower",
+ "checked": "2026-12-30",
+ "about": "Behind the tomb in Mistmoore stands a shadowed man who left the others for the fire god. There is a flower on the coffin inside that is dear to him.",
+ "parts": [
+  { "title": "The flower", "steps": [
+   {"do": "Talk to Ssynthi", "at": [["Ssynthi", "mistmoore", [-55, 385]]], "say": ["Hail, Ssynthi", "A Warder of Ro?", "What service can I do for you?"], "note": "In the graveyard."},
+   {"do": "Pick up the flower in [the tomb]", "at": [["", "mistmoore", [-25, 375]]], "get": ["Flower"], "note": "A small bag on top of the coffin. Comes back every minute. Do not step to the sides, there are holes down to the cellar."},
+   {"do": "Give the flower to Ssynthi", "at": [["Ssynthi", "mistmoore", [-55, 385]]], "give": ["Flower"], "get": ["Scepter"], "note": "About twenty times from amiable to kindly. The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ]
+}

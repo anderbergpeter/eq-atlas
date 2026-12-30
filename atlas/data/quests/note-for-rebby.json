@@ -1,0 +1,21 @@
+{
+ "id": "note-for-rebby",
+ "name": "Note for Rebby",
+ "also": ["Nestral TGaza", "Rebby Willend", "Rebby's Rat Whiskers"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Nestral TGaza", "freporte"],
+ "rewards": ["7 copper"],
+ "source": "https://wiki.project1999.com/Note_for_Rebby",
+ "checked": "2026-12-30",
+ "about": "Two merchants stand outside the theater in West Freeport with nothing to sell. The thieves in the tunnels send them a note now and then.",
+ "parts": [
+  { "title": "There and back", "steps": [
+   {"do": "Talk to Nestral TGaza", "at": [["Nestral TGaza", "freporte", [-194, -836]]], "say": ["Hail, Nestral TGaza", "I will help", "I can run to Janam and Rebby's"], "get": ["Message to Rebby"], "note": "In the tunnels under Freeport. The way in is behind the crates in the cellar of the Seafarer's Roost."},
+   {"do": "Give the message to Rebby Willend", "at": [["Rebby Willend", "freportw", [-156, -720]]], "say": ["Hail, Rebby Willend"], "give": ["Message to Rebby"], "get": ["Rebby's Rat Whiskers"], "note": "In front of the Theater of the Tranquil. Works from dubious."},
+   {"do": "Give the whiskers to Nestral TGaza", "at": [["Nestral TGaza", "freporte", [-194, -836]]], "give": ["Rebby's Rat Whiskers"], "get": ["7 copper"], "note": "The smugglers and the militia of Freeport will like you better."}
+  ] }
+ ]
+}
