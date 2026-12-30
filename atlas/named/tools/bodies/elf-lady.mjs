@@ -12,7 +12,7 @@ import { DRESS } from './stancekit.mjs';
 export default () => {
   const B = strip(townswoman('elf-lady', { pose: DRESS, body: { w: .585, headS: .80, full: .60 } }), ['long', 'bob', 'fringe', 'elf', 'bare'], {
     band: { c: '#1c6a76', kind: 'cloth', grain: 1.8 }, skirt: { c: '#1f5a78', kind: 'cloth', grain: 1.7 }, girdle: { c: '#9a5a1e', kind: 'cloth', grain: 1.8 }, coat: { c: '#0c0b0e', kind: 'leather', grain: 1.4 }, trim: { c: '#7a1c1c', kind: 'cloth', grain: 1.8 }, gold: { c: '#b8923c', kind: 'metal', rough: .36 }, white: { c: '#c8c0b0', kind: 'cloth', grain: 1.7 }, shoe: { c: '#2a1c14', kind: 'leather', grain: 3 }, scarf: { c: '#17161a', kind: 'cloth', grain: 1.7 } });
-  const K = kit(B), S = B.S, J = B.J, T = B.T, slit = (y) => y < 1.62 ? .080 + .02 * smooth(1.5, .4, y) : -1;
+  const K = kit(B), S = B.S, J = B.J, T = B.T, slit = (y) => y < 1.80 ? .010 + .235 * Math.pow(smooth(1.95, .1, y), .8) : -1;
   // ---------- the band over the breast ----------
   K.top('band', 'band', 'band', { g: .030, y0: 4.44, neck: (x, z) => 4.83 - (z > 0 ? .03 * Math.cos(x * 10) : 0), paint: layers(cloth(.66, .50, 5), (p) => 1 + .55 * smooth(.022, .012, Math.abs(p[1] - 4.62)), (p) => 1 - .30 * smooth(4.50, 4.45, p[1])) });
   // ---------- the long skirt ----------
