@@ -80,7 +80,8 @@ export function gather(s, { skip, skipFace, tunnel = true } = {}) {
 }
 function build(s) { const { l, main, prop, layers, floors, nObj, miss } = gather(s);
   // files
-  const TS = layers.length > 110 ? 128 : 256;
+  const TS = layers.length > 110 && !process.env.NORRATH_S ? 128 : 256; /* the original look keeps every texture in full, and each in its own size besides, for tools/orig/refine.mjs */
+  if (process.env.NORRATH_S) { const D = path.join(OUT, s); fs.rmSync(D, { recursive: true, force: true }); fs.mkdirSync(D, { recursive: true }); layers.forEach(({ im, masked }, n) => { const d = Uint8Array.from(im.data.subarray(0, im.w * im.h * 4)); if (!masked) for (let i = 3; i < d.length; i += 4) d[i] = 255; fs.writeFileSync(path.join(D, String(n).padStart(3, '0') + '.png'), png(im.w, im.h, d)); }); }
   const enc = (B) => { const v = Buffer.alloc(B.n * 24); for (let i = 0; i < B.n; i++) { for (let k = 0; k < 5; k++) v.writeFloatLE(B.v[i * 6 + k], i * 24 + k * 4); v.writeUInt32LE(B.v[i * 6 + 5] >>> 0, i * 24 + 20); } return [v, Buffer.from(Uint32Array.from(B.i).buffer)]; };
   let b0 = [1e9, 1e9, 1e9], b1 = [-1e9, -1e9, -1e9]; for (let i = 0; i < main.n; i++) for (let k = 0; k < 3; k++) { b0[k] = Math.min(b0[k], main.v[i * 6 + k]); b1[k] = Math.max(b1[k], main.v[i * 6 + k]); }
   const parts = [...enc(main), ...enc(prop)]; const head = { zone: s, kind: l.kind, layers: layers.length, ts: TS, main: [main.n, main.i.length], prop: [prop.n, prop.i.length], min: b0, max: b1, floors }; const hj = Buffer.from(JSON.stringify(head)); const hl = Buffer.alloc(8); hl.writeUInt32LE(hj.length); const pad = Buffer.alloc((4 - hj.length % 4) % 4, 32); hl.writeUInt32LE(hj.length + pad.length); if (main.n + prop.n) fs.writeFileSync(path.join(OUT, s + '.bin'), zlib.gzipSync(Buffer.concat([hl, hj, pad, ...parts]), { level: 7 }));
