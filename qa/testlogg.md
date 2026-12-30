@@ -170,6 +170,8 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.152 | 12-30, evening | Quests left from before: Bard Armor of Kael and of Skyshrine, Plane of Mischief Faction, Going Postal, Sad Klandicar, Terrorantula, Monk Headbands step 10, Coldain Rings steps 1 and 14 | computer (headless) | Cards open whole, reward windows and Copy work, the figure of each flown step is out. Sad Klandicar and Terrorantula say None known and have no item window |
 | 0.1.152 | 12-30, evening | Older figure faults looked at again: troll women, halfling men and women, a dwarven slave, Ayen Rundlor, Silverwing, the goblin runner | computer (headless), gallery and visit | QA-014, 111, 117, 118, 119 and 125 are fixed. QA-116: only the ear tip through the hair is left. QA-120: halfling women are now in proportion with the men, the dwarf woman is still slimmer in face and arms than the dwarf man (not compared with the game). QA-110 still 2.6 above the ground (measured). New: QA-135 |
 | 0.1.152 | 12-30, evening | A press on an item in the search: eight items straight to a source, the button all N with its list, back, the last source; the first row on a phone | computer and simulated phone | Works, and QA-133 is fixed. A thing that is both dropped and sold (Water Flask) leads to one that drops it, not to a shop |
+| 0.1.152 | 12-30, evening | The new item pictures: the sheet before and after, all 216 new pictures beside the names of their items, ten item windows from the search and four from the loot of named; the race of a dusty werebat | computer (headless) | All 487 older pictures are unchanged and the ten windows show the right thing; a dusty werebat says Kobold. A matter of taste, not numbered: the pictures of Rhino Hoof, Drop of Grease, Twice-Woven Cloak (reads as trousers) and Ice Burrower Skin are hard to recognise |
+| 0.1.152 | 12-30, evening | The search list rolled with a finger, the first list and the lists behind all N; a press on a row afterwards | simulated phone | The list rolls, nothing is chosen while rolling, and a press afterwards leads right |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -316,6 +318,7 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-133 | On a phone a tap on the first row of the search also presses the zone name that lies under it: the card of the zone one was in opens over the person or thing chosen (tried: Lady Vox and Lord Nagafen, from North Qeynos and Permafrost) | 0.1.149 | fixed | 0.1.152 |
 | QA-134 | The living figure in the search is hard to see for dark ones (Corrupter of Life, Abec Ianor) against the black window | 0.1.149 | open, minor | |
 | QA-135 | A dwarven slave: a patch of skin shows through the trousers on the left buttock | 0.1.152 | open, minor | |
+| QA-136 | Halas: in McDonald's cider shop and Elona McMahon's house one sees the back of the outer walls from inside (the shop sign reads mirrored, snow and branches on the walls): the inner walls are missing | 0.1.151 | open | |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
