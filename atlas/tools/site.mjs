@@ -2,7 +2,7 @@
 //   node atlas/tools/site.mjs build [https://new.address]      fills dist/ in the project folder; the address goes into the page's own links
 //   node atlas/tools/site.mjs moved https://new.address        the pages on GitHub send everyone on to the new address, with place and view kept
 //   node atlas/tools/site.mjs back                             and no longer
-import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process';
+import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import { files as original } from './orig/out.mjs';
 const ROOT = path.join(import.meta.dirname, '../..'), OUT = path.join(ROOT, 'dist'), OLD = 'https://anderbergpeter.github.io/eq-atlas', [, , job, to] = process.argv;
 const site = to && new URL(to).href.replace(/\/$/, ''), PAGES = ['index.html', 'atlas/index.html', 'greater-faydark/index.html'], MARK = /<script data-moved>.*?<\/script>\r?\n?/s;
 if (job === 'build') {
@@ -12,9 +12,10 @@ if (job === 'build') {
   fs.rmSync(OUT, { recursive: true, force: true }); let bytes = 0, big = 0, n = 0;
   for (const f of files) { const a = path.join(ROOT, f), b = path.join(OUT, f), s = fs.statSync(a).size; if (s > 25 * 1024 * 1024) throw new Error(f + ' is larger than the host takes (25 MiB)'); fs.mkdirSync(path.dirname(b), { recursive: true });
     if (f.endsWith('.html')) { let t = fs.readFileSync(a, 'utf8').replace(MARK, ''); if (site) t = t.replaceAll(OLD, site); fs.writeFileSync(b, t); } else try { fs.linkSync(a, b); } catch { fs.copyFileSync(a, b); } bytes += s; big = Math.max(big, s); n++; }
+  for (const { to: f, from, text } of original()) { const b = path.join(OUT, 'atlas', f), s = text?.length ?? fs.statSync(from).size; if (s > 25 * 1024 * 1024) throw new Error(f + ' is larger than the host takes (25 MiB)'); fs.mkdirSync(path.dirname(b), { recursive: true }); if (text !== undefined) fs.writeFileSync(b, text); else try { fs.linkSync(from, b); } catch { fs.copyFileSync(from, b); } bytes += s; big = Math.max(big, s); n++; } /* what goes out of the original look: data/original.json */
   // in the first minute after an upload the host can answer with the new page but the old program, under the new name. So js and css have no line here: they are asked for anew each time, which is a 304 when unchanged, and a reload puts such a mix right
   // the world is kept for ten minutes and then asked for anew, which costs nothing when it is unchanged. Not for good: the host puts the same line on its 404s, and in the first minute after an upload some of the new files answer 404. The pages and version.json are asked for anew each time
-  fs.writeFileSync(path.join(OUT, '_headers'), ['open', 'tex', 'named/models'].map((d) => `/atlas/${d}/*\n  Cache-Control: public, max-age=600, stale-while-revalidate=604800\n`).join('') + '/vendor/*\n  Cache-Control: public, max-age=86400\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n');
+  fs.writeFileSync(path.join(OUT, '_headers'), ['open', 'tex', 'named/models', 'orig'].map((d) => `/atlas/${d}/*\n  Cache-Control: public, max-age=600, stale-while-revalidate=604800\n`).join('') + '/vendor/*\n  Cache-Control: public, max-age=86400\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n');
   // the host itself sends the front page on, not the page's own script: so the atlas still sees which site a visitor came from
   fs.writeFileSync(path.join(OUT, '_redirects'), '/ /atlas/ 302\n');
   fs.writeFileSync(path.join(ROOT, 'wrangler.jsonc'), JSON.stringify({ name: 'eq-atlas', main: './atlas/api/api.mjs', compatibility_date: '2026-12-01', assets: { directory: './dist', binding: 'ASSETS', html_handling: 'auto-trailing-slash', run_worker_first: ['/api/*'] /* the map itself never goes through the program */ }, analytics_engine_datasets: [{ binding: 'VISITS', dataset: 'eq_atlas_visits' }], analytics: { binding: 'NUMBERS' }, durable_objects: { bindings: [{ name: 'KEEPER', class_name: 'Keeper' }] }, migrations: [{ tag: 'v1', new_sqlite_classes: ['Keeper'] }] }, null, 2) + '\n');
