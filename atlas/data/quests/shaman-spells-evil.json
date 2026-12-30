@@ -1,0 +1,21 @@
+{
+ "id": "shaman-spells-evil",
+ "name": "Shaman Spells (Evil)",
+ "also": ["Bukuku Wolffeetz", "Insidious Decay", "Shroud of the Spirits", "Talisman of Shadoo", "Torrent of Poison"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "51+",
+ "era": "Kunark",
+ "start": ["Bukuku Wolffeetz", "overthere"],
+ "rewards": ["Spell: Insidious Decay", "Spell: Shroud of the Spirits", "Spell: Talisman of Shadoo", "Spell: Torrent of Poison"],
+ "source": "https://wiki.project1999.com/Shaman_Spells_(Evil)",
+ "checked": "2026-12-30",
+ "about": "Bukuku cannot read, but knows the names of four scrolls by heart. Almost.",
+ "parts": [
+  { "title": "One for another", "steps": [
+   {"do": "Talk to Bukuku Wolffeetz", "at": [["Bukuku Wolffeetz", "overthere", [2767, 2393]]], "say": ["Hail, Bukuku Wolffeetz", "What smarty writin's?"], "note": "In the circle of the casters in the outpost."},
+   {"do": "Find one of four scrolls in [the ruins of Kunark]", "at": [["", "sebilis"], ["", "charasis"], ["", "karnor"]], "get": ["Spell: Cannibalize III", "Spell: Cripple", "Spell: Spirit of Scale", "Spell: Talisman of Jasinth"], "note": "Only one is needed. Strong monsters in the later parts of Kunark have them, and players sell them."},
+   {"do": "Give the scroll to Bukuku Wolffeetz", "at": [["Bukuku Wolffeetz", "overthere", [2767, 2393]]], "give": ["Spell: Cannibalize III", "Spell: Cripple", "Spell: Spirit of Scale", "Spell: Talisman of Jasinth"], "get": ["Spell: Insidious Decay", "Spell: Shroud of the Spirits", "Spell: Talisman of Shadoo", "Spell: Torrent of Poison"], "note": "You get one of the four, not one you choose."}
+  ] }
+ ]
+}

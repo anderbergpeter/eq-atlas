@@ -1,0 +1,21 @@
+{
+ "id": "granite-pebbles",
+ "name": "Granite Pebbles",
+ "also": ["The Toilmaster", "Pile of Granite Pebbles", "Busted Froglok Slave Shackles"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "3+",
+ "era": "Kunark",
+ "start": ["The Toilmaster", "cabeast"],
+ "rewards": ["Pile of Granite Pebbles"],
+ "source": "https://wiki.project1999.com/Granite_Pebbles",
+ "checked": "2026-12-30",
+ "about": "The Toilmaster has lost slaves, and pays in crushed stone for proof that they are dead. Monks, shamans and necromancers in Cabilis all need the stone for other quests.",
+ "parts": [
+  { "title": "The shackles", "steps": [
+   {"do": "Talk to The Toilmaster", "at": [["The Toilmaster", "cabeast", [825, -28]]], "say": ["Hail, The Toilmaster", "I need granite pebbles."], "note": "With the froglok slaves or in the tavern. After 8 in the evening near the gate to the Field of Bone."},
+   {"do": "Kill escaped frogloks for two broken shackles", "at": [["an escaped froglok", "swampofnohope"], ["escaped froglok slave", "swampofnohope", [2473, 2368]]], "get": ["Busted Froglok Slave Shackles"], "note": "Level 4 to 5 and rare. Find a froglok escort and keep it alive: the slaves come to it."},
+   {"do": "Give the two shackles to The Toilmaster", "at": [["The Toilmaster", "cabeast", [825, -28]]], "give": ["Busted Froglok Slave Shackles"], "get": ["Pile of Granite Pebbles"], "note": "You also get experience and a better name in Cabilis."}
+  ] }
+ ]
+}

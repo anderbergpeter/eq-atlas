@@ -1,0 +1,23 @@
+{
+ "id": "long-iron-rod",
+ "name": "Long Iron Rod Quest",
+ "also": ["Rod Segment", "Forge of Dalnir", "Tattered Memo"],
+ "kind": "quest",
+ "classes": ["Warrior", "Cleric", "Shadow Knight", "Druid", "Monk", "Shaman", "Necromancer", "Wizard", "Magician", "Enchanter"],
+ "level": "25+",
+ "era": "Kunark",
+ "start": ["a coerced revenant", "dalnir"],
+ "rewards": ["Long Iron Rod"],
+ "source": "https://wiki.project1999.com/Long_Iron_Rod_Quest",
+ "checked": "2026-12-30",
+ "about": "Nobody hands this one out. Two halves of an old staff lie in the Crypt of Dalnir, and the forge that can join them is there too.",
+ "parts": [
+  { "title": "Two halves", "steps": [
+   {"do": "Kill the coerced revenant for the first half", "at": [["a coerced revenant", "dalnir", [150, -340]]], "get": ["Rod Segment 'I'", "Tattered Memo"], "note": "Level 29 to 30, on the third floor. The memo tells the story."},
+   {"do": "Kill a kly imprecator for the second half", "at": [["a kly imprecator", "dalnir", [249, -244]], ["a kly imprecator", "dalnir", [259, -887]]], "get": ["Rod Segment 'II'"], "note": "Level 30 to 33."},
+   {"do": "Kill the undead blacksmith for the hammer", "at": [["an undead blacksmith", "dalnir", [-46, -695]]], "get": ["Forge Hammer of Dalnir"], "note": "Level 25 to 27, on the third floor, in the room with three statues."},
+   {"do": "Forge the rod in [Dalnir]", "at": [["", "dalnir", [-230, 30]]], "give": ["Rod Segment 'I'", "Rod Segment 'II'", "Forge Hammer of Dalnir"], "get": ["Long Iron Rod"], "note": "In the Grand Forge. It never fails."}
+  ] }
+ ],
+ "unsure": "What the rod is for, nobody knows."
+}

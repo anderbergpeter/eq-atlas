@@ -1,0 +1,20 @@
+{
+ "id": "odd-items",
+ "name": "Odd Items",
+ "also": ["Guard Frandan"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Guard Frandan", "firiona"],
+ "rewards": ["Only a story"],
+ "source": "https://wiki.project1999.com/Odd_Items",
+ "checked": "2026-12-30",
+ "about": "A guard in Firiona Vie has heard of a toothpick that a giant has used.",
+ "parts": [
+  { "title": "The talk", "steps": [
+   {"do": "Talk to Guard Frandan", "at": [["Guard Frandan", "firiona", [-3541, 3471]]], "say": ["Hail, Guard Frandan", "What odd items?"], "get": ["Only a story"], "note": "Walks fast along the wall by the sea in the northwest."}
+  ] }
+ ],
+ "unsure": "The wiki thinks that this is only talk, with no quest behind it."
+}

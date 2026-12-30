@@ -1,0 +1,21 @@
+{
+ "id": "shaman-spells-good",
+ "name": "Shaman Spells (Good)",
+ "also": ["Alex McDarnin", "Insidious Decay", "Shroud of the Spirits", "Talisman of Shadoo", "Torrent of Poison"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "51+",
+ "era": "Kunark",
+ "start": ["Alex McDarnin", "firiona"],
+ "rewards": ["Spell: Insidious Decay", "Spell: Shroud of the Spirits", "Spell: Talisman of Shadoo", "Spell: Torrent of Poison"],
+ "source": "https://wiki.project1999.com/Shaman_Spells_(Good)",
+ "checked": "2026-12-30",
+ "about": "A shaman from Halas stands on the docks, longs for the cold and trades scrolls.",
+ "parts": [
+  { "title": "One for another", "steps": [
+   {"do": "Talk to Alex McDarnin", "at": [["Alex McDarnin", "firiona", [-3797, 1654]]], "say": ["Hail, Alex McDarnin", "What new writings?", "I want to help."], "note": "On the docks. Belongs to the people of Halas, not to the outpost. The trade works even if you are only dubious."},
+   {"do": "Find one of four scrolls in [the ruins of Kunark]", "at": [["", "sebilis"], ["", "charasis"], ["", "karnor"]], "get": ["Spell: Cannibalize III", "Spell: Cripple", "Spell: Spirit of Scale", "Spell: Talisman of Jasinth"], "note": "Only one is needed. Strong monsters in the later parts of Kunark have them, and players sell them."},
+   {"do": "Give the scroll to Alex McDarnin", "at": [["Alex McDarnin", "firiona", [-3797, 1654]]], "give": ["Spell: Cannibalize III", "Spell: Cripple", "Spell: Spirit of Scale", "Spell: Talisman of Jasinth"], "get": ["Spell: Insidious Decay", "Spell: Shroud of the Spirits", "Spell: Talisman of Shadoo", "Spell: Torrent of Poison"], "note": "You get one of the four, not one you choose."}
+  ] }
+ ]
+}

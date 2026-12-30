@@ -1,0 +1,21 @@
+{
+ "id": "druid-spells",
+ "name": "Druid Spells",
+ "also": ["Samitha Lightheart", "Call of Karana", "Egress", "Glamour of Tunare", "Upheaval"],
+ "kind": "quest",
+ "classes": ["Druid"],
+ "level": "51+",
+ "era": "Kunark",
+ "start": ["Samitha Lightheart", "firiona"],
+ "rewards": ["Spell: Call of Karana", "Spell: Egress", "Spell: Glamour of Tunare", "Spell: Upheaval"],
+ "source": "https://wiki.project1999.com/Druid_Spells",
+ "checked": "2026-12-30",
+ "about": "A druid from Surefall Glade looks for four scrolls and has four others to give.",
+ "parts": [
+  { "title": "One for another", "steps": [
+   {"do": "Talk to Samitha Lightheart", "at": [["Samitha Lightheart", "firiona", [-3229, 2291]]], "say": ["Hail, Samitha Lightheart", "What wonderful powers?", "I will help you."], "note": "In the outpost."},
+   {"do": "Find one of four scrolls in [the ruins of Kunark]", "at": [["", "sebilis"], ["", "charasis"], ["", "karnor"]], "get": ["Spell: Circle of Summer", "Spell: Circle of Winter", "Spell: Form of the Howler", "Spell: Spirit of Scale"], "note": "Only one is needed. Strong monsters in the later parts of Kunark have them, and players sell them."},
+   {"do": "Give the scroll to Samitha Lightheart", "at": [["Samitha Lightheart", "firiona", [-3229, 2291]]], "give": ["Spell: Circle of Summer", "Spell: Circle of Winter", "Spell: Form of the Howler", "Spell: Spirit of Scale"], "get": ["Spell: Call of Karana", "Spell: Egress", "Spell: Glamour of Tunare", "Spell: Upheaval"], "note": "You get one of the four, not one you choose."}
+  ] }
+ ]
+}

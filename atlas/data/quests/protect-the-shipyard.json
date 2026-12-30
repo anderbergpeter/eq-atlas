@@ -1,0 +1,22 @@
+{
+ "id": "protect-the-shipyard",
+ "name": "Protect the Shipyard",
+ "also": ["Captain Rottgrime", "Guard of the Marines", "Danak shipyards", "Sarnak War Braid"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "30+",
+ "era": "Kunark",
+ "start": ["Captain Rottgrime", "overthere"],
+ "rewards": ["Guard of the Marines", "Experience and coin"],
+ "source": "https://wiki.project1999.com/Protect_the_Shipyard",
+ "checked": "2026-12-30",
+ "about": "A dead captain with holes in the skull wants the sarnak kept away from the ships. The slow way to be liked by the undead of the outpost.",
+ "parts": [
+  { "title": "The braids", "steps": [
+   {"do": "Talk to Captain Rottgrime", "at": [["Captain Rottgrime", "overthere", [2452, 2162]]], "say": ["Hail, Captain Rottgrime", "I shall not allow those sarnak to overtake the Danak shipyards."]},
+   {"do": "Kill sarnak berzerkers for four braids", "at": [["a sarnak berzerker", "overthere"], ["a sarnak berzerker", "frontiermtns"]], "get": ["A Sarnak War Braid"], "note": "Level 29 to 33, mostly in the west and the south. They hold the braid in the hand."},
+   {"do": "Give the four braids to Captain Rottgrime", "at": [["Captain Rottgrime", "overthere", [2452, 2162]]], "give": ["A Sarnak War Braid"], "get": ["Guard of the Marines", "Experience and coin"], "note": "You must be dubious or better. Throw away the shield before you do it again, or you may lose the braids. The dead who serve Venril Sathir will like you a little better."}
+  ] }
+ ],
+ "unsure": "One player did not have to throw away the shield between the turns."
+}

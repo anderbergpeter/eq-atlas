@@ -1,0 +1,23 @@
+{
+ "id": "handy-shillelagh",
+ "name": "Handy Shillelagh",
+ "also": ["Shrub Marwood", "Dark Oak Shillelagh", "Tump Stump"],
+ "kind": "quest",
+ "classes": ["Druid"],
+ "level": "30+",
+ "era": "Kunark",
+ "start": ["Shrub Marwood", "firiona"],
+ "rewards": ["Dark Oak Shillelagh"],
+ "source": "https://wiki.project1999.com/Handy_Shillelagh",
+ "checked": "2026-12-30",
+ "about": "Two kinds of giants carry two kinds of stumps, and the druid in the outpost wants one of each. The stick you get can make plants follow you, three times.",
+ "parts": [
+  { "title": "Two stumps and a root", "steps": [
+   {"do": "Talk to Shrub Marwood", "at": [["Shrub Marwood", "firiona", [-3253, 2267]]], "say": ["Hail, Shrub Marwood", "I am a druid looking for work."], "note": "In the eastern house of the outpost."},
+   {"do": "Kill a forest giant arbor for the Kromdul stump", "at": [["a forest giant arbor", "firiona", [2438, -2953]], ["a forest giant arbor", "burningwood"]], "get": ["A Tump Stump"], "note": "Level 38."},
+   {"do": "Kill a mountain giant tump for the Kromdek stump", "at": [["a mountain giant tump", "frontiermtns", [-407, -804]]], "get": ["A Tump Stump"], "note": "Level 28 to 31. The two stumps look alike. Look closer to see which is which."},
+   {"do": "Kill an erollisi mantrap for the root", "at": [["an erollisi mantrap", "trakanon"], ["an erollisi mantrap", "emeraldjungle"], ["a weeping mantrap", "swampofnohope"]], "get": ["Mantrap Root"], "note": "Level 33. Trakanon's Teeth is best."},
+   {"do": "Give the three things to Shrub Marwood", "at": [["Shrub Marwood", "firiona", [-3253, 2267]]], "give": ["A Tump Stump", "Mantrap Root"], "get": ["Dark Oak Shillelagh"], "note": "The outpost of Firiona Vie will like you better, and Cabilis will like you less."}
+  ] }
+ ]
+}

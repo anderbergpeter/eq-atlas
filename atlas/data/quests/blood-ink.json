@@ -1,0 +1,21 @@
+{
+ "id": "blood-ink",
+ "name": "Blood Ink",
+ "also": ["War Historian Kobl"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "8+",
+ "era": "Kunark",
+ "start": ["War Historian Kobl", "cabeast"],
+ "rewards": ["Blood Ink"],
+ "source": "https://wiki.project1999.com/Blood_Ink",
+ "checked": "2026-12-30",
+ "about": "The war historian of Cabilis makes a red ink that nobody else can make. The talk about it is in the game, but nobody is known to have got a bottle.",
+ "parts": [
+  { "title": "The ink", "steps": [
+   {"do": "Talk to War Historian Kobl", "at": [["War Historian Kobl", "cabeast", [-596, -242]]], "say": ["Hail, War Historian Kobl", "What unique writing materials?", "What is Blood Ink?"], "note": "In Fortress Talishan, the house of the warriors."},
+   {"do": "Give the drops of blood to War Historian Kobl", "at": [["War Historian Kobl", "cabeast", [-596, -242]]], "get": ["Blood Ink"], "unsure": "Kobl asks for blood from the plants that eat, the leeches and the mosquitoes. Nobody has shown that they have any on Project 1999."}
+  ] }
+ ],
+ "unsure": "The wiki says it does not know if this quest works on Project 1999, and that it never did in the old game."
+}

@@ -1,0 +1,23 @@
+{
+ "id": "tome-raider",
+ "name": "The Tome Raider",
+ "also": ["tortured librarian", "Large Tassel Bookmark", "Dom K`Perl"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "35+",
+ "era": "Kunark",
+ "start": ["tortured librarian", "kaesora"],
+ "rewards": ["Large Tassel Bookmark"],
+ "source": "https://wiki.project1999.com/The_Tome_Raider",
+ "checked": "2026-12-30",
+ "about": "Someone has stolen from the library in Kaesora, and the librarian is still at work, though dead.",
+ "parts": [
+  { "title": "Two books", "steps": [
+   {"do": "Talk to the tortured librarian", "at": [["tortured librarian", "kaesora", [115, -395]]], "say": ["Hail, tortured librarian"], "note": "Level 35, in the library."},
+   {"do": "Kill the iksar tomb raider for a book", "at": [["an iksar tomb raider", "emeraldjungle", [1914, 2682]]], "get": ["Venril the Chief"], "note": "Level 33 to 35, on the high ground in the northwest. Rare. The right book is gone if you log out; the ones in the shops are another kind."},
+   {"do": "Give an Emerald to Dom K`Perl", "at": [["Dom K`Perl", "overthere", [3017, 2193]]], "give": ["Emerald"], "get": ["Before Green"], "note": "In the outpost of the dark elves. This book is also gone if you log out."},
+   {"do": "Give both books to the tortured librarian", "at": [["tortured librarian", "kaesora", [115, -395]]], "give": ["Venril the Chief", "Before Green"], "get": ["Large Tassel Bookmark"], "note": "Not there? Kill what is in the library until the librarian comes."}
+  ] }
+ ],
+ "unsure": "The bookmark was meant for the eighth cap of the necromancers, which cannot be had on Project 1999."
+}

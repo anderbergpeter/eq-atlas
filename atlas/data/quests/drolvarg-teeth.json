@@ -1,0 +1,21 @@
+{
+ "id": "drolvarg-teeth",
+ "name": "Drolvarg Teeth",
+ "also": ["Captain Nealith", "A Canine"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Kunark",
+ "start": ["Captain Nealith", "firiona"],
+ "rewards": ["Elven Trail Mix", "Experience and coin"],
+ "source": "https://wiki.project1999.com/Drolvarg_Teeth",
+ "checked": "2026-12-30",
+ "about": "Four teeth of dog men for food, gold and good experience. Many levels in Kunark have been made with this one.",
+ "parts": [
+  { "title": "The teeth", "steps": [
+   {"do": "Talk to Captain Nealith", "at": [["Captain Nealith", "firiona", [-3920, 2613]]], "say": ["Hail, Captain Nealith", "I will join the defense of the outpost."], "note": "It works even if you are only dubious here."},
+   {"do": "Kill [drolvargs] for four teeth", "at": [["a drolvarg savage", "firiona"], ["a drolvarg growler", "dreadlands"], ["a drolvarg snarler", "dreadlands"], ["a coerced Teir`Dal", "dalnir"]], "get": ["A Canine"], "note": "Level 26 to 36. The right teeth are called Drolvarg Tooth when you look closer."},
+   {"do": "Give the four teeth to Captain Nealith", "at": [["Captain Nealith", "firiona", [-3920, 2613]]], "give": ["A Canine"], "get": ["Elven Trail Mix", "Experience and coin"], "note": "You get up to 9 gold and some silver. You can do it again and again. The outpost of Firiona Vie will like you better, and Cabilis will like you less."}
+  ] }
+ ]
+}

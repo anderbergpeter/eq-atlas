@@ -1,0 +1,55 @@
+{
+ "id": "shaman-skull-quests",
+ "name": "Shaman Skull Quests",
+ "also": ["Iron Cudgel of the Petitioner", "Iron Cudgel of the Clairvoyant", "Iron Cudgel of the Seer", "Iron Cudgel of the Mystic", "Iron Cudgel of the Prophet", "Iron Cudgel of the Channeler", "Hierophant Oxyn", "Hierophant Zand", "Crusader Quarg", "Mystic Dovan", "Rok Nilok", "Di Nozok"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "5-40",
+ "era": "Kunark",
+ "start": ["Hierophant Oxyn", "cabeast"],
+ "rewards": ["Iron Cudgel of the Clairvoyant", "Iron Cudgel of the Seer", "Iron Cudgel of the Mystic", "Iron Cudgel of the Prophet", "Iron Cudgel of the Channeler"],
+ "source": "https://wiki.project1999.com/Shaman_Skull_Quests",
+ "checked": "2026-12-30",
+ "about": "The skulls of the old ones have been lost from the Temple of Terror. A shaman who brings them back gets a better cudgel each time. Five steps are in the game here.",
+ "parts": [
+  { "title": "The Trilac brothers: Clairvoyant", "steps": [
+   {"do": "Talk to Hierophant Oxyn", "at": [["Hierophant Oxyn", "cabeast", [1052, -176]]], "say": ["What Iron Cudgel of the Clairvoyant?", "What lost skulls?"], "note": "In the Temple of Terror, the house of the shamans and the shadow knights."},
+   {"do": "Kill the iksar outcast for three skulls", "at": [["an iksar outcast", "cabeast", [487, -861]], ["an iksar outcast", "swampofnohope"]], "get": ["Logrin Skull", "Morgl Skull", "Waz Skull"], "note": "Level 3, in the tunnels under the city. Swim in under the docks on the east side of the lake, or fall through the pit in the house of the shamans. The one in the swamp is much harder."},
+   {"do": "Give the skulls and the cudgel to Hierophant Oxyn", "at": [["Hierophant Oxyn", "cabeast", [1052, -176]]], "give": ["Logrin Skull", "Morgl Skull", "Waz Skull", "Iron Cudgel of the Petitioner"], "get": ["Iron Cudgel of the Clairvoyant"], "note": "You also get experience and a better name in Cabilis."}
+  ] },
+  { "title": "The Cleansers: Seer", "steps": [
+   {"do": "Talk to Hierophant Oxyn", "at": [["Hierophant Oxyn", "cabeast", [1052, -176]]], "say": ["What much larger problem?", "I will assist in collecting the ancient skulls."]},
+   {"do": "Kill the rogue shaman for the skull", "at": [["a rogue shaman", "warslikswood", [2815, -2855]]], "get": ["Jawless Skull"], "note": "Level 8 to 9. A bandit or a brigand may be there instead."},
+   {"do": "Kill the rogue shaman for the jaw", "at": [["a rogue shaman", "fieldofbone", [1100, 400]]], "get": ["A Mandible"], "note": "Level 8 to 9, northeast of Kurn's Tower."},
+   {"do": "Forage Mendglow Clay in [the Burning Woods]", "at": [["", "burningwood"]], "get": ["Mendglow Clay"], "note": "Players sell it too."},
+   {"do": "Mend the skull on a pottery wheel in [Cabilis]", "at": [["", "cabeast"]], "give": ["Jawless Skull", "A Mandible", "Mendglow Clay"], "get": ["Skull with II"], "note": "Train some pottery first. If it fails you only get the skull back."},
+   {"do": "Kill the stuffed barracuda for the other skull", "at": [["a stuffed barracuda", "lakeofillomen", [6, -267]]], "get": ["Skull with I"], "note": "Level 10, around the dome in the lake. Stay near the surface."},
+   {"do": "Give both skulls and the cudgel to Hierophant Oxyn", "at": [["Hierophant Oxyn", "cabeast", [1052, -176]]], "give": ["Skull with I", "Skull with II", "Iron Cudgel of the Clairvoyant"], "get": ["Iron Cudgel of the Seer"], "note": "You also get experience and a better name in Cabilis."}
+  ] },
+  { "title": "The Bone Brethren: Mystic", "steps": [
+   {"do": "Talk to Hierophant Zand", "at": [["Hierophant Zand", "cabeast", [1055, -200]]], "say": ["I am the chosen savior"]},
+   {"do": "Kill the goblin hextracer for the doll", "at": [["a goblin hextracer", "warslikswood", [-2000, 1000]]], "get": ["A Froglok Hex Doll"], "note": "Level 7 to 8, near the lake south of the giant fort."},
+   {"do": "Give the doll to Hierophant Zand", "at": [["Hierophant Zand", "cabeast", [1055, -200]]], "give": ["A Froglok Hex Doll"], "get": ["Note to Crusader Quarg"]},
+   {"do": "Give the note to Crusader Quarg", "at": [["Crusader Quarg", "fieldofbone", [-2548, 3138]]], "give": ["Note to Crusader Quarg"], "get": ["A Skull Chest"], "note": "Walks around the houses outside the gate."},
+   {"do": "Kill the undead crusader for six skulls", "at": [["an undead crusader", "kurn", [-40, -121]]], "get": ["Iksar Skull with an 'X' (Leader)", "Iksar Skull with an 'X' (Caste)"], "note": "Level 16, on the third floor. You need one of the leader and five of the others."},
+   {"do": "Put the six skulls in the chest in [Kurn's Tower]", "at": [["", "kurn"]], "give": ["Iksar Skull with an 'X' (Leader)", "Iksar Skull with an 'X' (Caste)"], "get": ["Full C.O.B.B. Chest"], "note": "Press Combine."},
+   {"do": "Give the chest and the cudgel to Crusader Quarg", "at": [["Crusader Quarg", "fieldofbone", [-2548, 3138]]], "give": ["Full C.O.B.B. Chest", "Iron Cudgel of the Seer"], "get": ["Iron Cudgel of the Mystic"], "note": "You also get experience and a better name in Cabilis."}
+  ] },
+  { "title": "Rok Nilok: Prophet", "steps": [
+   {"do": "Talk to Crusader Quarg", "at": [["Crusader Quarg", "fieldofbone", [-2548, 3138]]], "say": ["I will collect the crusaders of Rok Nilok"], "get": ["A Skull Chest"]},
+   {"do": "Kill goblin bloodtracers for six small skulls", "at": [["a goblin bloodtracer", "warslikswood", [3190, -336]]], "get": ["Tiny Glowing Skull"], "note": "Level 18, at three of the ruins. You need one of the leader and five of the others."},
+   {"do": "Put the six skulls in the chest in [Warsliks Woods]", "at": [["", "warslikswood"]], "give": ["Tiny Glowing Skull"], "get": ["Full C.O.R.N. Chest"], "note": "Press Combine."},
+   {"do": "Give the chest and the cudgel to Mystic Dovan", "at": [["Mystic Dovan", "swampofnohope", [2645, 3031]]], "say": ["Hail, Mystic Dovan", "What of the crusaders of Rok Nilok?"], "give": ["Full C.O.R.N. Chest", "Iron Cudgel of the Mystic"], "get": ["Iron Cudgel of the Prophet"], "note": "Only there after 9 in the evening. You also get experience and a better name in Cabilis."}
+  ] },
+  { "title": "Di Nozok: Channeler", "steps": [
+   {"do": "Talk to Hierophant Zand", "at": [["Hierophant Zand", "cabeast", [1055, -200]]], "say": ["What skulls of Di Nozok?"]},
+   {"do": "Kill sarnak adherents for the first skull", "at": [["a sarnak adherent", "lakeofillomen", [-2229, 4137]]], "get": ["Iksar Skull Helm"], "note": "Level 14 to 25, inside the sarnak fort."},
+   {"do": "Kill Overseer Dlubish for the jar", "at": [["Overseer Dlubish", "nurga", [-1550, -550]]], "get": ["Dai Nozok skull canopic"], "note": "Level 29."},
+   {"do": "Kill froglok ton warriors for the totem and three pieces", "at": [["a froglok ton warrior", "swampofnohope"], ["a froglok ton warrior", "firiona"]], "get": ["Ton Warrior Totem", "Piece of Totem"], "note": "The whole totem is one key. The three pieces make the other."},
+   {"do": "Mend the pieces on a pottery wheel in [Cabilis]", "at": [["", "cabeast"]], "give": ["Piece of Totem", "Mendglow Clay"], "get": ["Ton Warrior Totem"], "note": "This one never fails."},
+   {"do": "Give jar, both totems and 400 gold to Galdon Vok Nir", "at": [["Galdon Vok Nir", "overthere", [3149, 2039]]], "give": ["Dai Nozok skull canopic", "Ton Warrior Totem", "400 gold"], "get": ["Iksar Skull"], "note": "In the outpost of the dark elves, by the eastern wall. Many need someone to charm Galdon first."},
+   {"do": "Give both skulls and the cudgel to Hierophant Zand", "at": [["Hierophant Zand", "cabeast", [1055, -200]]], "give": ["Iksar Skull Helm", "Iksar Skull", "Iron Cudgel of the Prophet"], "get": ["Iron Cudgel of the Channeler"], "note": "You also get experience and a better name in Cabilis."}
+  ] }
+ ],
+ "unsure": "More skull quests came with Luclin and are not on Project 1999."
+}

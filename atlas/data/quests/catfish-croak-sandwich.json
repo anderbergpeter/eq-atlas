@@ -1,0 +1,28 @@
+{
+ "id": "catfish-croak-sandwich",
+ "name": "Catfish Croak Sandwich Quest",
+ "also": ["Klok Foob", "Klok Ephmir", "Foobscale Coif"],
+ "kind": "quest",
+ "classes": ["Warrior", "Cleric", "Paladin", "Shadow Knight", "Shaman"],
+ "level": "10+",
+ "era": "Kunark",
+ "start": ["Klok Foob", "lakeofillomen"],
+ "rewards": ["Foobscale Coif"],
+ "source": "https://wiki.project1999.com/Catfish_Croak_Sandwich_Quest",
+ "checked": "2026-12-30",
+ "about": "The armor merchant at the lake is hungry. It cannot be done on Project 1999, because two of the things that go in the sandwich are not in the game yet.",
+ "parts": [
+  { "title": "The sandwich", "steps": [
+   {"do": "Talk to Klok Foob", "at": [["Klok Foob", "lakeofillomen", [6133, -6454]]], "say": ["Hail, Klok Foob", "What is your munch break favorite?", "I will fetch the catfish croak sandwich.", "How do I make the sandwich?"]},
+   {"do": "Talk to Klok Ephmir", "at": [["Klok Ephmir", "cabeast", [129, -127]]], "say": ["Hail, Klok Ephmir", "I need thinly sliced froglok.", "I can sharpen the dull cutting disk."], "get": ["Dull Cutting Disk"]},
+   {"do": "Sharpen the disk in a forge in [Cabilis]", "at": [["", "cabeast"]], "give": ["Dull Cutting Disk"], "get": ["Sharp Cutting Disk"], "note": "With a sharpening stone."},
+   {"do": "Give the disk to Klok Ephmir", "at": [["Klok Ephmir", "cabeast", [129, -127]]], "give": ["Sharp Cutting Disk"], "get": ["Thin Sliced Froglok Meat"], "unsure": "You do not get the meat on Project 1999."},
+   {"do": "Kill man eating shrubs for the lettuce", "at": [["a man eating shrub", "swampofnohope", [2240, 725]]], "get": ["Shrub Lettuce"], "note": "Level 6."},
+   {"do": "Buy Honey Mush Bread from Klok Bygle", "at": [["Klok Bygle", "swampofnohope", [2714, 2816]]], "get": ["Honey Mush Bread"]},
+   {"do": "Fish for a Sewer Catfish in [Cabilis]", "at": [["", "cabeast"]], "get": ["Sewer Catfish"], "unsure": "This fish came to the game in 2003 and is not on Project 1999."},
+   {"do": "Bake two sandwiches in [Cabilis]", "at": [["", "cabeast"]], "give": ["Thin Sliced Froglok Meat", "Shrub Lettuce", "Honey Mush Bread", "Sewer Catfish"], "get": ["Catfish Croak Sandwich"]},
+   {"do": "Give the two sandwiches to Klok Foob", "at": [["Klok Foob", "lakeofillomen", [6133, -6454]]], "give": ["Catfish Croak Sandwich"], "get": ["Foobscale Coif"]}
+  ] }
+ ],
+ "unsure": "Cannot be finished on Project 1999."
+}

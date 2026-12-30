@@ -1,0 +1,24 @@
+{
+ "id": "cannibalize-ii-good",
+ "name": "Cannibalize II (Good)",
+ "also": ["Marlyn McMerin", "McMerin's Feast"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "39+",
+ "era": "Kunark",
+ "start": ["Marlyn McMerin", "firiona"],
+ "rewards": ["McMerin's Feast"],
+ "source": "https://wiki.project1999.com/Cannibalize_II_(Good)",
+ "checked": "2026-12-30",
+ "about": "The McMerins of the north made a spell that turns blood into mana. One of them has a house in Firiona Vie and lacks four things.",
+ "parts": [
+  { "title": "Four rare powders", "steps": [
+   {"do": "Talk to Marlyn McMerin", "at": [["Marlyn McMerin", "firiona", [-3813, 1668]]], "say": ["Hail, Marlyn McMerin", "What rare alchemy components?"]},
+   {"do": "Kill army behemoths for the clay", "at": [["an army behemoth", "citymist"]], "get": ["Strange Ochre Clay"], "note": "Level 42, mostly by the moat."},
+   {"do": "Pick up the diamonds in [the Timorous Deep]", "at": [["", "timorous", [-8850, -6040]]], "get": ["Crushed Diamonds"], "note": "On the ground on the island of the golras. Go there invisible. There is a harder way too, with a dufrenite and the gem cutter skeleton in the Dreadlands."},
+   {"do": "Kill froglok yun shamans for the powder", "at": [["a froglok yun shaman", "trakanon"]], "get": ["Yun Shaman Powder"], "note": "Level 41. The powder from Firiona Vie looks the same but is the wrong one."},
+   {"do": "Kill the skeletal warlord for the bones", "at": [["skeletal warlord", "karnor", [102, -611]]], "get": ["Greyish Bone Chips"], "note": "Level 44, in the castle. Many come here for a staff, and let you have the bones if you ask."},
+   {"do": "Give the four things to Marlyn McMerin", "at": [["Marlyn McMerin", "firiona", [-3813, 1668]]], "give": ["Strange Ochre Clay", "Crushed Diamonds", "Yun Shaman Powder", "Greyish Bone Chips"], "get": ["McMerin's Feast"], "note": "The scroll turns into Cannibalize II. The outpost of Firiona Vie will like you better, and Cabilis will like you less."}
+  ] }
+ ]
+}

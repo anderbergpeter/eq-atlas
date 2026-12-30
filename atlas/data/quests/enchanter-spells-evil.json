@@ -1,0 +1,21 @@
+{
+ "id": "enchanter-spells-evil",
+ "name": "Enchanter Spells (Evil)",
+ "also": ["Siladdarae N`Riese", "Boon of the Clear Mind", "Clarity II", "Recant Magic", "Wake of Tranquility"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "51+",
+ "era": "Kunark",
+ "start": ["Siladdarae N`Riese", "overthere"],
+ "rewards": ["Spell: Boon of the Clear Mind", "Spell: Clarity II", "Spell: Recant Magic", "Spell: Wake of Tranquility"],
+ "source": "https://wiki.project1999.com/Enchanter_Spells_(Evil)",
+ "checked": "2026-12-30",
+ "about": "Siladdarae wants to go home, and four scrolls stand in the way.",
+ "parts": [
+  { "title": "One for another", "steps": [
+   {"do": "Talk to Siladdarae N`Riese", "at": [["Siladdarae N`Riese", "overthere", [2796, 2417]]], "say": ["Hail, Siladdarae N`Riese", "What missing scrolls?"], "note": "In the circle of the casters in the outpost."},
+   {"do": "Find one of four scrolls in [the ruins of Kunark]", "at": [["", "sebilis"], ["", "charasis"], ["", "karnor"]], "get": ["Spell: Color Slant", "Spell: Cripple", "Spell: Dementia", "Spell: Theft of Thought"], "note": "Only one is needed. Strong monsters in the later parts of Kunark have them, and players sell them."},
+   {"do": "Give the scroll to Siladdarae N`Riese", "at": [["Siladdarae N`Riese", "overthere", [2796, 2417]]], "give": ["Spell: Color Slant", "Spell: Cripple", "Spell: Dementia", "Spell: Theft of Thought"], "get": ["Spell: Boon of the Clear Mind", "Spell: Clarity II", "Spell: Recant Magic", "Spell: Wake of Tranquility"], "note": "You get one of the four, not one you choose."}
+  ] }
+ ]
+}

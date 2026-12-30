@@ -1,0 +1,26 @@
+{
+ "id": "brain-bite-evil",
+ "name": "Brain Bite (Evil)",
+ "also": ["Dyth X`Teria", "Concussion", "Bottle of Swirling Smoke", "Hampton", "Ryla", "Mardon"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "37+",
+ "era": "Kunark",
+ "start": ["Dyth X`Teria", "overthere"],
+ "rewards": ["Spell: Concussion"],
+ "source": "https://wiki.project1999.com/Brain_Bite_(Evil)",
+ "checked": "2026-12-30",
+ "about": "The other side of the same story: a wizard from Neriak had three thieves killed, but forgot to have their souls put in bottles.",
+ "parts": [
+  { "title": "Three bottles", "steps": [
+   {"do": "Talk to Dyth X`Teria", "at": [["Dyth X`Teria", "overthere", [3138, 2253]]], "say": ["Hail, Dyth X`Teria", "What new spells?", "What is Brain Bite?", "I will gather a few souls.", "I will take the bottles."], "note": "In the house to the north in the outpost of the dark elves."},
+   {"do": "Give a peridot, an onyx and a star rose quartz to Dyth X`Teria", "at": [["Dyth X`Teria", "overthere", [3138, 2253]]], "give": ["Peridot", "Onyx", "Star Rose Quartz"], "get": ["Three ornate bottles"], "note": "One at a time. All three can be bought. Look at the bottles: each has a name, Hampton, Ryla or Mardon."}
+  ] },
+  { "title": "Three souls", "steps": [
+   {"do": "Give Hampton's bottle to a human skeleton", "at": [["a human skeleton", "trakanon", [275, -3802]]], "say": ["Hail, a human skeleton"], "get": ["Hampton's soul"], "note": "By the wall north of the ruins. Friendly."},
+   {"do": "Give Ryla's bottle to a human skeleton", "at": [["a human skeleton", "karnor", [100, -590]]], "get": ["Ryla's soul"], "note": "In a cell of the jail, up the stairs and past the room with the hands. May attack, so let someone charm it first."},
+   {"do": "Give Mardon's bottle to a human skeleton", "at": [["a human skeleton", "citymist", [136, -641]]], "get": ["Mardon's soul"], "note": "In the tower of the reavers. Attacks: let someone charm it first."},
+   {"do": "Give the three bottles of smoke to Dyth X`Teria", "at": [["Dyth X`Teria", "overthere", [3138, 2253]]], "give": ["Hampton's soul", "Ryla's soul", "Mardon's soul"], "get": ["Spell: Concussion"], "note": "The scroll is called Brain Bite until it is in your book."}
+  ] }
+ ]
+}

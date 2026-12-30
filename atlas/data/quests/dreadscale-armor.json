@@ -1,0 +1,72 @@
+{
+ "id": "dreadscale-armor",
+ "name": "Dreadscale Armor",
+ "also": ["Sirtha Scarscale", "Sarth Scarscale", "Shadow knight armor", "Child of Rile"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "23+",
+ "era": "Kunark",
+ "start": ["Sirtha Scarscale", "cabeast"],
+ "rewards": ["Dreadscale Helm", "Dreadscale Gauntlets", "Dreadscale Boots", "Dreadscale Vambraces", "Dreadscale Bracer", "Dreadscale Greaves", "Dreadscale Mask", "Dreadscale Breastplate"],
+ "source": "https://wiki.project1999.com/Dreadscale_Armor",
+ "checked": "2026-12-30",
+ "about": "Two smiths under the Temple of Terror make black armor for Iksar shadow knights. Each piece asks for something from a beast far out in Kunark. Take the pieces in the order you like.",
+ "parts": [
+  { "title": "Two smiths", "steps": [
+   {"do": "Talk to Sirtha Scarscale", "at": [["Sirtha Scarscale", "cabeast", [999, -274]]], "say": ["Hail, Sirtha Scarscale", "I am a child of Rile", "What armor?"], "note": "At the bottom of the eastern tower. Makes helm, gauntlets, boots and vambraces."},
+   {"do": "Talk to Sarth Scarscale", "at": [["Sarth Scarscale", "cabeast", [999, -274]]], "say": ["Hail, Sarth Scarscale", "I will bear the mantle of a crusader"], "note": "Makes bracers, greaves, mask and breastplate. Only one of the two may be there at a time."}
+  ] },
+  { "title": "Helm", "steps": [
+   {"do": "Kill a sarnak berzerker for the head", "at": [["a sarnak berzerker", "overthere"]], "get": ["Sarnak Berserker Head"], "note": "Level 29 to 33."},
+   {"do": "Kill a Sarnak Knight for the sword", "at": [["a Sarnak Knight", "burningwood", [-98, -2654]]], "get": ["Sarnak Knight's Sword"], "note": "Level 33 to 37. Only the ones here have the sword."},
+   {"do": "Buy a Ruby in [Cabilis]", "at": [["", "cabeast"]], "get": ["Ruby"], "note": "From a merchant who sells gems."},
+   {"do": "Get [Banded Helm] from a smith", "at": [["", "cabeast"]], "get": ["Banded Helm"], "note": "A smith makes it out of metal sheets. Players sell them too."},
+   {"do": "Give all of it to Sirtha Scarscale", "at": [["Sirtha Scarscale", "cabeast", [999, -274]]], "say": ["What helms?"], "give": ["Sarnak Berserker Head", "Sarnak Knight's Sword", "Ruby", "Banded Helm"], "get": ["Dreadscale Helm"], "note": "You must not be disliked by them."}
+  ] },
+  { "title": "Gauntlets", "steps": [
+   {"do": "Kill charbone skeletons for a hand", "at": [["a charbone skeleton", "lakeofillomen"]], "get": ["Skeletal Hand"], "note": "Level 23 to 27, around the sarnak fort."},
+   {"do": "Buy two of Star Ruby in [Cabilis]", "at": [["", "cabeast"]], "get": ["Star Ruby"], "note": "From a merchant who sells gems."},
+   {"do": "Get [Banded Gauntlets] from a smith", "at": [["", "cabeast"]], "get": ["Banded Gauntlets"], "note": "A smith makes it out of metal sheets. Players sell them too."},
+   {"do": "Give all of it to Sirtha Scarscale", "at": [["Sirtha Scarscale", "cabeast", [999, -274]]], "say": ["What gauntlets?"], "give": ["Skeletal Hand", "Star Ruby", "Banded Gauntlets"], "get": ["Dreadscale Gauntlets"], "note": "You must not be disliked by them."}
+  ] },
+  { "title": "Boots", "steps": [
+   {"do": "Kill a thorny succulent for the quills", "at": [["a thorny succulent", "overthere"], ["a spiked succulent", "overthere"]], "get": ["Cactus Quills"], "note": "Level 29 to 36."},
+   {"do": "Kill skeletons in [Kurn's Tower] for the feet", "at": [["", "kurn"]], "get": ["Skeletal Feet"], "note": "Level 15."},
+   {"do": "Buy a Fire Emerald in [Cabilis]", "at": [["", "cabeast"]], "get": ["Fire Emerald"], "note": "From a merchant who sells gems."},
+   {"do": "Get [Banded Boots] from a smith", "at": [["", "cabeast"]], "get": ["Banded Boots"], "note": "A smith makes it out of metal sheets. Players sell them too."},
+   {"do": "Give all of it to Sirtha Scarscale", "at": [["Sirtha Scarscale", "cabeast", [999, -274]]], "say": ["What boots?"], "give": ["Cactus Quills", "Skeletal Feet", "Fire Emerald", "Banded Boots"], "get": ["Dreadscale Boots"], "note": "You must not be disliked by them."}
+  ] },
+  { "title": "Vambraces", "steps": [
+   {"do": "Kill hulking golras for a skin", "at": [["a hulking golra", "timorous", [-9322, -5304]]], "get": ["Golra Skin"], "note": "Level 34 to 35, on the iceberg. The skin is rare."},
+   {"do": "Buy two of Sapphire in [Cabilis]", "at": [["", "cabeast"]], "get": ["Sapphire"], "note": "From a merchant who sells gems."},
+   {"do": "Get [Banded Sleeves] from a smith", "at": [["", "cabeast"]], "get": ["Banded Sleeves"], "note": "A smith makes it out of metal sheets. Players sell them too."},
+   {"do": "Give all of it to Sirtha Scarscale", "at": [["Sirtha Scarscale", "cabeast", [999, -274]]], "say": ["What vambraces?"], "give": ["Golra Skin", "Sapphire", "Banded Sleeves"], "get": ["Dreadscale Vambraces"], "note": "You must not be disliked by them."}
+  ] },
+  { "title": "Bracer", "steps": [
+   {"do": "Kill bloodgill goblins for the scales", "at": [["a bloodgill goblin", "lakeofillomen", [64, -450]]], "get": ["Bloodgill Scales"], "note": "Level 35 to 39, under water. You must be able to breathe there."},
+   {"do": "Buy a Sapphire in [Cabilis]", "at": [["", "cabeast"]], "get": ["Sapphire"], "note": "From a merchant who sells gems."},
+   {"do": "Get [Banded Bracer] from a smith", "at": [["", "cabeast"]], "get": ["Banded Bracer"], "note": "A smith makes it out of metal sheets. Players sell them too."},
+   {"do": "Give all of it to Sarth Scarscale", "at": [["Sarth Scarscale", "cabeast", [999, -274]]], "say": ["What bracers?"], "give": ["Bloodgill Scales", "Sapphire", "Banded Bracer"], "get": ["Dreadscale Bracer"], "note": "You must not be disliked by them."}
+  ] },
+  { "title": "Greaves", "steps": [
+   {"do": "Kill Grachnist the Destroyer", "at": [["Grachnist the Destroyer", "warslikswood", [2884, -86]]], "get": ["Grachnist's Head"], "note": "Level 32. May stand in the place of any goblin."},
+   {"do": "Kill Zorash for the boots", "at": [["Zorash", "overthere", [-1660, 749]]], "get": ["Boots of Zorash"], "note": "Level 37."},
+   {"do": "Buy a Star Ruby in [Cabilis]", "at": [["", "cabeast"]], "get": ["Star Ruby"], "note": "From a merchant who sells gems."},
+   {"do": "Get [Banded Leggings] from a smith", "at": [["", "cabeast"]], "get": ["Banded Leggings"], "note": "A smith makes it out of metal sheets. Players sell them too."},
+   {"do": "Give all of it to Sarth Scarscale", "at": [["Sarth Scarscale", "cabeast", [999, -274]]], "say": ["What greaves?"], "give": ["Grachnist's Head", "Boots of Zorash", "Star Ruby", "Banded Leggings"], "get": ["Dreadscale Greaves"], "note": "You must not be disliked by them."}
+  ] },
+  { "title": "Mask", "steps": [
+   {"do": "Kill the Drixie Queen for the wings", "at": [["Drixie Queen", "firiona"]], "get": ["Wings of the Drixie Queen"], "note": "Level 25."},
+   {"do": "Buy a Fire Emerald in [Cabilis]", "at": [["", "cabeast"]], "get": ["Fire Emerald"], "note": "From a merchant who sells gems."},
+   {"do": "Get [Banded Mask] from a smith", "at": [["", "cabeast"]], "get": ["Banded Mask"], "note": "A smith makes it out of metal sheets. Players sell them too."},
+   {"do": "Give all of it to Sarth Scarscale", "at": [["Sarth Scarscale", "cabeast", [999, -274]]], "say": ["What mask?"], "give": ["Wings of the Drixie Queen", "Fire Emerald", "Banded Mask"], "get": ["Dreadscale Mask"], "note": "You must not be disliked by them."}
+  ] },
+  { "title": "Breastplate", "steps": [
+   {"do": "Kill a large heartsting scorpion for the shell", "at": [["a large heartsting scorpion", "fieldofbone", [-361, 237]]], "get": ["Scorpion Chitin"], "note": "Level 17."},
+   {"do": "Kill a sarnak berzerker for the braid", "at": [["a sarnak berzerker", "overthere"]], "get": ["Sarnak War Braid"], "note": "Level 29 to 33."},
+   {"do": "Buy a Ruby in [Cabilis]", "at": [["", "cabeast"]], "get": ["Ruby"], "note": "From a merchant who sells gems."},
+   {"do": "Get [Banded Mail] from a smith", "at": [["", "cabeast"]], "get": ["Banded Mail"], "note": "A smith makes it out of metal sheets. Players sell them too."},
+   {"do": "Give all of it to Sarth Scarscale", "at": [["Sarth Scarscale", "cabeast", [999, -274]]], "say": ["What breastplate?"], "give": ["Scorpion Chitin", "Sarnak War Braid", "Ruby", "Banded Mail"], "get": ["Dreadscale Breastplate"], "note": "You must not be disliked by them."}
+  ] }
+ ]
+}

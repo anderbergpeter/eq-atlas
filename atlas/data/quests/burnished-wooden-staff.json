@@ -1,0 +1,22 @@
+{
+ "id": "burnished-wooden-staff",
+ "name": "Burnished Wooden Staff Quest",
+ "also": ["Ssolet Dnaas", "Obulus", "Burnished Wooden Stave"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "45+",
+ "era": "Kunark",
+ "start": ["Ssolet Dnaas", "warslikswood"],
+ "rewards": ["Upper piece of the Obulus medallion"],
+ "source": "https://wiki.project1999.com/Burnished_Wooden_Staff_Quest",
+ "checked": "2026-12-30",
+ "about": "Someone far away has sent Ssolet to look for a staff. The one who brings it gets a shard: the top of the Medallion of the Obulus, for the key to Sebilis and beyond.",
+ "parts": [
+  { "title": "The staff", "steps": [
+   {"do": "Talk to Ssolet Dnaas", "at": [["Ssolet Dnaas", "warslikswood", [4014, 402]]], "say": ["Hail, Ssolet Dnaas", "What search?"], "note": "On a small island. Attacks most who are not Iksar."},
+   {"do": "Kill reanimated berserkers for the staff", "at": [["a Reanimated Berserker", "chardok"]], "get": ["Burnished Wooden Stave"], "note": "Level 55. Rare. The other reanimated ones may have it too."},
+   {"do": "Give the staff to Ssolet Dnaas", "at": [["Ssolet Dnaas", "warslikswood", [4014, 402]]], "give": ["Burnished Wooden Stave"], "get": ["Upper piece of the Obulus medallion"], "note": "Ssolet takes it even if you are only apprehensive. Rogues can sneak, others can be charmed in."}
+  ] }
+ ],
+ "unsure": "The wiki warns that some shapes, such as Lich, did not work for the hand-in."
+}

@@ -1,0 +1,41 @@
+{
+ "id": "greenmist",
+ "name": "Crusaders of Greenmist",
+ "also": ["Greenmist", "Librarian Zimor", "Tynnonium", "Hammer of 1406", "Haggle Baron Dalnir", "Drusella Sathir"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Librarian Zimor", "cabeast"],
+ "rewards": ["Greenmist"],
+ "source": "https://wiki.project1999.com/Crusader's_Tests",
+ "checked": "2026-12-30",
+ "about": "The blade of Rile was broken long ago. A shadow knight who has come all the way to Lord of Pain can have it made again, by the ghost of the smith who made it the first time.",
+ "parts": [
+  { "title": "The history", "steps": [
+   {"do": "Talk to Librarian Zimor", "at": [["Librarian Zimor", "cabeast", [1037, -206]]], "say": ["Hail, Librarian Zimor"], "note": "In the Temple of Terror, the house of the shamans and the shadow knights, on the top floor."},
+   {"do": "Kill Loremaster Piza`tak for the book", "at": [["Loremaster Piza`tak", "chardok", [-819, 975]], ["Grand Lorekeeper Kino Shai`din", "chardok", [-819, 975]]], "get": ["The History of the Greenmist"], "note": "Level 58, in the library. Either one of the two may be there."},
+   {"do": "Give the book to Librarian Zimor", "at": [["Librarian Zimor", "cabeast", [1037, -206]]], "give": ["The History of the Greenmist"], "get": ["Note to Oxyn"]},
+   {"do": "Give the note to Hierophant Oxyn", "at": [["Hierophant Oxyn", "cabeast", [1052, -176]]], "give": ["Note to Oxyn"], "get": ["Bottle of Liquid Deklium"], "note": "Downstairs in the same house."}
+  ] },
+  { "title": "The metal", "steps": [
+   {"do": "Give the bottle to Alchemist Granika", "at": [["Alchemist Granika", "overthere", [2488, 1930]]], "say": ["Hail, Alchemist Granika"], "give": ["Bottle of Liquid Deklium"], "note": "Outside the eastern wall of the outpost. Have your group ready: the golem comes at once."},
+   {"do": "Kill the glowing cliff golem", "at": [["a glowing cliff golem", "overthere"]], "get": ["Chunk of Tynnonium"], "note": "Level 55, with five skeletons as guards. It hits several people at a time and is gone after 45 minutes."},
+   {"do": "Give the metal to Hierophant Oxyn", "at": [["Hierophant Oxyn", "cabeast", [1052, -176]]], "give": ["Chunk of Tynnonium"], "get": ["Note to Librarian Zimor", "Chunk of Tynnonium"], "note": "You get the metal back."},
+   {"do": "Give the note to Librarian Zimor", "at": [["Librarian Zimor", "cabeast", [1037, -206]]], "give": ["Note to Librarian Zimor"], "get": ["Notes from the Greenmist Tome"]}
+  ] },
+  { "title": "Four old things", "steps": [
+   {"do": "Kill Weaponsmith Ko`Zirr for the hammer", "at": [["Weaponsmith Ko`Zirr", "lakeofillomen", [-2058, 4704]]], "get": ["Hammer of 1406"], "note": "Level 45, in the sarnak fort."},
+   {"do": "Kill an Alchemist`s Acolyte for the green shard", "at": [["Alchemist`s Acolyte", "chardok"], ["an Apprentice Herbalist", "chardok", [159, 88]]], "get": ["Greenish Metal Shard"], "note": "In the caves at the bottom.", "unsure": "The wiki is not sure which one of the two has it."},
+   {"do": "Pick up the broken blade in [Karnor's Castle]", "at": [["", "karnor"]], "get": ["Rile's Shattered Blade"], "note": "On top of a large wooden box near the jail, where the drolvarg warlord stands. It looks like a dagger."},
+   {"do": "Kill Drusella Sathir for the mirror", "at": [["Drusella Sathir", "charasis", [279, -534]]], "get": ["Mirror of Self-loathing"], "note": "Level 55, in the east wing. Bring a raid."},
+   {"do": "Buy Piece of Parchment and Quill from Visar Glolith", "at": [["Visar Glolith", "cabwest", [330, 753]]], "get": ["Piece of Parchment", "Quill"], "note": "On the second floor of the tower of the necromancers."}
+  ] },
+  { "title": "The ghost and the forge", "steps": [
+   {"do": "Give the mirror to the tormented tradesman", "at": [["a tormented tradesman", "dalnir", [-217, 38]]], "give": ["Mirror of Self-loathing"], "get": ["Cracked Mirror of Self-Loathing"], "note": "Level 26. Keep the room with the forge empty until the tradesman comes. The mirror brings Haggle Baron Dalnir for ten minutes."},
+   {"do": "Give blade, parchment and quill to Haggle Baron Dalnir", "at": [["Haggle Baron Dalnir", "dalnir", [-217, 38]]], "say": ["Hail, Haggle Baron Dalnir"], "give": ["Rile's Shattered Blade", "Piece of Parchment", "Quill"], "get": ["Greenmist Design Pattern"]},
+   {"do": "Forge the blade in [Dalnir]", "at": [["", "dalnir", [-230, 30]]], "give": ["Greenmist Design Pattern", "Chunk of Tynnonium", "Hammer of 1406", "Notes from the Greenmist Tome"], "get": ["Greenmist Khukri Blade", "Hammer of 1406", "Notes from the Greenmist Tome"], "note": "In the Grand Forge. You get the hammer and the notes back."},
+   {"do": "Forge Greenmist in [Dalnir]", "at": [["", "dalnir", [-230, 30]]], "give": ["Lord of Pain's Khukri", "Greenish Metal Shard", "Greenmist Khukri Blade", "Notes from the Greenmist Tome", "Hammer of 1406"], "get": ["Greenmist"], "note": "In the same forge."}
+  ] }
+ ]
+}

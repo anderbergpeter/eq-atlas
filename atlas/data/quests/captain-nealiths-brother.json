@@ -1,0 +1,21 @@
+{
+ "id": "captain-nealiths-brother",
+ "name": "Captain Nealith's Brother",
+ "also": ["Marltek", "Bloodsoaked Note"],
+ "kind": "quest",
+ "classes": ["Warrior", "Ranger", "Druid", "Rogue"],
+ "level": "26+",
+ "era": "Kunark",
+ "start": ["Captain Nealith", "firiona"],
+ "rewards": ["Glaive of Marltek"],
+ "source": "https://wiki.project1999.com/Captain_Nealith's_Brother",
+ "checked": "2026-12-30",
+ "about": "Marltek is missing, and there is dog hair in the tent. It is worse than the captain thinks.",
+ "parts": [
+  { "title": "Marltek", "steps": [
+   {"do": "Talk to Captain Nealith", "at": [["Captain Nealith", "firiona", [-3920, 2613]]], "say": ["Hail, Captain Nealith", "What about your sibling?"]},
+   {"do": "Kill the drolvarg scavenger for the note", "at": [["a drolvarg scavenger", "firiona", [1513, -1390]]], "get": ["Blood soaked note"], "note": "Level 26. Kill the three drolvargs at the two tents until it comes. It does not have the note every time, and the ones that walk around never have it."},
+   {"do": "Give the note to Captain Nealith", "at": [["Captain Nealith", "firiona", [-3920, 2613]]], "give": ["Blood soaked note"], "get": ["Glaive of Marltek"], "note": "You also get some gold. The outpost of Firiona Vie will like you better, and Cabilis will like you less."}
+  ] }
+ ]
+}

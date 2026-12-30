@@ -1,0 +1,23 @@
+{
+ "id": "necro-spells",
+ "name": "Necro Spells",
+ "also": ["Keeper Bile", "Brittle Iksar Skull"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "6+",
+ "era": "Kunark",
+ "start": ["Keeper Bile", "cabwest"],
+ "rewards": ["A low spell for necromancers", "A few coins"],
+ "source": "https://wiki.project1999.com/Necro_Spells",
+ "checked": "2026-12-30",
+ "about": "Keeper Bile tests spells and always needs more to test them with. You get coins, and a scroll that was left over.",
+ "parts": [
+  { "title": "The parts", "steps": [
+   {"do": "Talk to Keeper Bile", "at": [["Keeper Bile", "cabwest", [-381, 263]]], "say": ["Hail, Keeper Bile", "I will collect components"]},
+   {"do": "Kill sabertooth cubs for a tooth", "at": [["a sabertooth cub", "lakeofillomen"]], "get": ["Sabertooth Cub Canine"], "note": "Level 3 to 5."},
+   {"do": "Kill large scorpions for a pincer", "at": [["a large scorpion", "fieldofbone"]], "get": ["Large Scorpion Pincer"], "note": "Level 4 to 6."},
+   {"do": "Kill [skeletons] for two brittle skulls", "at": [["a decaying skeleton", "fieldofbone"]], "get": ["Brittle Iksar Skull"]},
+   {"do": "Give all four things to Keeper Bile", "at": [["Keeper Bile", "cabwest", [-381, 263]]], "give": ["Sabertooth Cub Canine", "Large Scorpion Pincer", "Brittle Iksar Skull"], "get": ["A low spell for necromancers", "A few coins"], "note": "One in each place. You also get experience and a better name in Cabilis. You can do it again."}
+  ] }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "the-penance",
+ "name": "The Penance",
+ "also": ["Crusader Zixo", "Rites of Exoneration", "Hammer of Exoneration", "Lost newbie weapon"],
+ "kind": "quest",
+ "classes": ["Monk", "Necromancer", "Shaman", "Shadow Knight", "Warrior"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["The Toilmaster", "cabeast"],
+ "rewards": ["Drape of the Brood", "Shackle of Dust", "Pawn's Khukri", "Iron Cudgel of the Petitioner", "Partisan's Pike"],
+ "source": "https://wiki.project1999.com/The_Penance",
+ "checked": "2026-12-30",
+ "about": "An Iksar who loses the first robe or weapon has to suffer to get a new one. It is long and dull, and that is the point.",
+ "parts": [
+  { "title": "The shame", "steps": [
+   {"do": "Talk to [Master Niska], [Hierophant Zand|1], [Squire Gristle|2], [Nihilist Zeegarn|3] or [Crusader Zixo|4]", "at": [["Master Niska", "cabeast", [458, 37]], ["Hierophant Zand", "cabeast", [1055, -200]], ["Squire Gristle", "cabeast", [1000, -105]], ["Nihilist Zeegarn", "cabwest", [263, 768]], ["Crusader Zixo", "cabeast", [-437, -34]]], "say": ["I do not have my shackle of dust", "I do not have my iron cudgel of the petitioner", "I do not have my pawn's khukri", "I do not have my drape of the brood", "I do not have my partisan's pike"], "get": ["A Ragged Book"], "note": "In this order: monk, shaman, shadow knight, necromancer and warrior. Say the line for the thing you have lost."},
+   {"do": "Give the book to The Toilmaster", "at": [["The Toilmaster", "cabeast", [825, -28]]], "give": ["A Ragged Book"], "get": ["Rites of Exoneration"]},
+   {"do": "Ask The Toilmaster for hammer and bag", "at": [["The Toilmaster", "cabeast", [825, -28]]], "say": ["I need the Hammer of Exoneration", "I need the bag"], "get": ["Hammer of Exoneration", "Penance Bag"]},
+   {"do": "Talk to a mortician", "at": [["a mortician", "cabwest", [161, 667]]], "say": ["Hail, a mortician", "I desire a mortar and pestle"], "get": ["Grotesque Mortar and Pestle"], "note": "A skeleton on the upper floor of the plain house near the tower of the necromancers. It does not attack."}
+  ] },
+  { "title": "The bones", "steps": [
+   {"do": "Hit things with the hammer in [the Lake of Ill Omen]", "at": [["", "lakeofillomen"]], "get": ["Bone Fragment"], "note": "Now and then the hammer makes a piece of bone. You need 56 of them."},
+   {"do": "Grind eight pieces at a time in [the Lake of Ill Omen]", "at": [["", "lakeofillomen"]], "give": ["Bone Fragment"], "get": ["Powdered Bone"], "note": "In the mortar. Do it seven times."},
+   {"do": "Get a Flask of Bloodwater in [Cabilis]", "at": [["", "cabeast"]], "get": ["Flask of Bloodwater"]},
+   {"do": "Put the seven powders and the flask in the bag in [Cabilis]", "at": [["", "cabeast"]], "give": ["Powdered Bone", "Flask of Bloodwater"], "get": ["Filled Penance Bag"], "note": "Press Combine."},
+   {"do": "Give bag and book to [Master Niska], [Hierophant Zand|1], [Squire Gristle|2], [Nihilist Zeegarn|3] or [Crusader Zixo|4]", "at": [["Master Niska", "cabeast", [458, 37]], ["Hierophant Zand", "cabeast", [1055, -200]], ["Squire Gristle", "cabeast", [1000, -105]], ["Nihilist Zeegarn", "cabwest", [263, 768]], ["Crusader Zixo", "cabeast", [-437, -34]]], "give": ["Filled Penance Bag", "Rites of Exoneration"], "get": ["Drape of the Brood", "Shackle of Dust", "Pawn's Khukri", "Iron Cudgel of the Petitioner", "Partisan's Pike"], "note": "The same one as before. You get back what you lost."}
+  ] }
+ ],
+ "unsure": "The wiki shows the necromancer's words in full. The lines for the other guilds follow the same form."
+}

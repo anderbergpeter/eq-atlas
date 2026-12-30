@@ -1,0 +1,21 @@
+{
+ "id": "mirgon-dowers-head",
+ "name": "Mirgon Dower's Head",
+ "also": ["a skeletal cook", "The Skull of Torture", "Glowing Skull"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Kunark",
+ "start": ["a skeletal cook", "kurn"],
+ "rewards": ["The Skull of Torture"],
+ "source": "https://wiki.project1999.com/Mirgon_Dower's_Head",
+ "checked": "2026-12-30",
+ "about": "The cook of Kurn's Tower lost his head. Bring one that glows and he can leave at last, and you may keep it around your neck.",
+ "parts": [
+  { "title": "The skull", "steps": [
+   {"do": "Kill greater scalebones for a glowing skull", "at": [["a greater scalebone", "kurn"], ["a lesser charbone skeleton", "kurn"], ["a lesser icebone skeleton", "kurn"]], "get": ["A Glowing Skull"], "note": "Level 14 to 19. The skull is gone if you log out, so stay in the tower."},
+   {"do": "Give the skull to a skeletal cook", "at": [["a skeletal cook", "kurn", [-30, 80]]], "give": ["A Glowing Skull"], "get": ["The Skull of Torture"], "note": "In the cellar. Not always there: other skeletons hold the place."}
+  ] }
+ ],
+ "unsure": "The long way, where you build the skull yourself of eyes, a tongue and a meal, does not work on Project 1999."
+}
