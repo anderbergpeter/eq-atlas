@@ -182,7 +182,8 @@ dragons, which is also how high over the floor they are set.
 
 `look.size` is how many times larger than its sculpted body one is shown. The sculpted bodies are not all equally high, so to set it:
 the client figure's height × size / 5, divided by the height of our body (`height` in the head of the `.bin`). That height is taken with the tallest hat of the body: for one without it, take the top of `body` and the hair. For long and low beasts the length says
-more than the height. The usual size of each race is in the [table of EQEmu](https://github.com/EQEmu/Server/blob/master/common/races.cpp); many of
+more than the height. Women are 7.3 where men are 8.0. Many beasts and monsters crouch in the game and stand upright here, or carry their tails high: put the two side by side in one scale and
+set the size by how large the body is, not by the highest point. Kobolds, for instance, stand 8 % higher than the game's, and are then as large. The usual size of each race is in the [table of EQEmu](https://github.com/EQEmu/Server/blob/master/common/races.cpp); many of
 the named are larger than their race. The sizes were checked against pictures with players beside them. Corrections are welcome.
 
 ## Bodies
