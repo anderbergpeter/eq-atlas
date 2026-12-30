@@ -1,0 +1,23 @@
+{
+ "id": "bulthar-trunks",
+ "name": "Bulthar Trunks",
+ "also": ["Chief Kalan", "a bulthar herdleader", "Runed Othmir Spear"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Chief Kalan", "cobaltscar"],
+ "rewards": ["Runed Othmir Spear", "Blue Diamond", "Black Sapphire", "Diamond", "Jacinth", "Fire Opal", "Fire Emerald", "Sapphire", "Star Ruby Earring", "Sapphire Necklace", "Ruby Crown", "Crystallized Sulfur", "Emerald Ring"],
+ "source": "https://wiki.project1999.com/Bulthar_Trunks",
+ "checked": "2026-12-30",
+ "about": "The sea elephants eat what the otters live on, and their leader is the worst of them.",
+ "parts": [
+  { "title": "Trunks", "steps": [
+   {"do": "Talk to Chief Kalan", "at": [["Chief Kalan", "cobaltscar", [-331, -1218]]], "say": ["Hail, Chief Kalan", "I will aid the warriors defending the beaches", "Who are the bulthar?"], "note": "On the beach north of the druid portal. You must be indifferent. At apprehensive he eats the trunks."},
+   {"do": "Kill a bulthar for two Bulthar Trunks", "at": [["a bulthar", "cobaltscar", [-729, 758]]], "get": ["Bulthar Trunk"], "note": "Under the tower of Skyshrine."},
+   {"do": "Give two Bulthar Trunks to Chief Kalan", "at": [["Chief Kalan", "cobaltscar", [-331, -1218]]], "give": ["Bulthar Trunk"], "get": ["Blue Diamond", "Black Sapphire", "Diamond", "Jacinth", "Fire Opal", "Fire Emerald", "Sapphire", "Star Ruby Earring", "Sapphire Necklace", "Ruby Crown", "Crystallized Sulfur", "Emerald Ring"], "note": "One gem or trinket by chance.", "optional": "one"},
+   {"do": "Kill a bulthar herdleader for his trunk", "at": [["a bulthar herdleader", "cobaltscar", [-729, 758]]], "get": ["Bulthar Trunk"], "note": "He comes now and then instead of one of the four. His trunk has the same name, but shows as the trunk of the herd leader when identified.", "optional": "one"},
+   {"do": "Give the trunk of the herdleader to Chief Kalan", "at": [["Chief Kalan", "cobaltscar", [-331, -1218]]], "give": ["Bulthar Trunk"], "get": ["Runed Othmir Spear"], "optional": "one"}
+  ] }
+ ]
+}

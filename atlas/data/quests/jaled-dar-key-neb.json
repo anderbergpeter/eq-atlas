@@ -1,0 +1,22 @@
+{
+ "id": "jaled-dar-key-neb",
+ "name": "Key to Jaled Dar's Lair (Neb)",
+ "also": ["Neb", "Vaniki", "Zlandicar", "Jaled Dar's Tomb Key", "Neb's Warbone"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Neb", "necropolis"],
+ "rewards": ["Jaled Dar's Tomb Key", "Neb's Warbone"],
+ "source": "https://wiki.project1999.com/Key_to_Jaled_Dar's_Lair_(Neb)",
+ "checked": "2026-12-30",
+ "about": "The leader of the rebel rats says everything twice. He wants the hearts of the witch and the dragon who rule the necropolis.",
+ "parts": [
+  { "title": "Two hearts", "steps": [
+   {"do": "Talk to Neb", "at": [["Neb", "necropolis", [504, 751]]], "say": ["Hail, Neb", "Paebala", "Chetari", "Goo", "Vaniki", "Zlandicar", "I will help you"], "note": "Deep in the tunnels of the Paebala. Dubious is enough."},
+   {"do": "Kill Vaniki for Vaniki's Heart", "at": [["Vaniki", "necropolis", [576, -701]]], "get": ["Vaniki's Heart"], "note": "In the tunnels of the Chetari, at one of five places. About five days between."},
+   {"do": "Kill Zlandicar for Zlandicar's Heart", "at": [["Zlandicar", "necropolis", [-269, -291]]], "get": ["Zlandicar's Heart"], "note": "At the bottom of the necropolis, a fight for a raid."},
+   {"do": "Give both hearts to Neb", "at": [["Neb", "necropolis", [504, 751]]], "give": ["Vaniki's Heart", "Zlandicar's Heart"], "get": ["Jaled Dar's Tomb Key", "Neb's Warbone"]}
+  ] }
+ ]
+}

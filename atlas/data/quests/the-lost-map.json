@@ -1,0 +1,33 @@
+{
+ "id": "the-lost-map",
+ "name": "The Lost Map",
+ "also": ["Ami", "a lost pirate", "Captain Nalot", "Eyepatch of Plunder", "Stormfeather", "Lodizal", "Bloodmaw", "bloody gnome captive"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "35+",
+ "era": "Velious",
+ "start": ["Ami", "iceclad"],
+ "rewards": ["Eyepatch of Plunder"],
+ "source": "https://wiki.project1999.com/The_Lost_Map",
+ "checked": "2026-12-30",
+ "about": "One of the shipwrecked gnomes drew a map of the island so that no one would get lost. Then he lost the map, and himself.",
+ "parts": [
+  { "title": "The lost pirate", "steps": [
+   {"do": "Talk to Ami", "at": [["Ami", "iceclad", [4504, 1332]]], "say": ["Hail, Ami", "What chapter is missing?"], "note": "In the camp of the gnomes. Not needed.", "optional": true},
+   {"do": "Talk to a lost pirate", "at": [["a lost pirate", "iceclad", [6356, 1015]]], "say": ["Hail, a lost pirate", "I am not lost.", "What map?", "Gone?", "What happened to the second part?", "What happened to the third part?", "I will find the parts."], "get": ["Map Binding"], "note": "On the northeast side of the island, on the lower ledge."}
+  ] },
+  { "title": "Four parts", "steps": [
+   {"do": "Kill the dire wolf stalker for the first part", "at": [["dire wolf stalker", "iceclad", [-2275, 6670]]], "get": ["First part of an Iceclad Map"], "note": "Rare. It comes where the dire wolves and frost giant scouts south of the druid portal are killed."},
+   {"do": "Kill Stormfeather for the second part", "at": [["Stormfeather", "iceclad", [5823, 728]]], "get": ["Second part of an Iceclad Map"], "note": "A griffin that comes back after about eighteen hours."},
+   {"do": "Kill a tizmak warrior for four Yakman Parts", "at": [["a tizmak warrior", "greatdivide", [-1517, 1706]]], "get": ["Yakman Parts"], "note": "All tizmaks can have them."},
+   {"do": "Give the four Yakman Parts to Bloodmaw", "at": [["Bloodmaw", "greatdivide", [-5940, 3202]]], "give": ["Yakman Parts"], "note": "A bear at the back of a maze of caves. It must not hate you, but the trade works while you sneak. It leaves, and the captive behind it comes anew."},
+   {"do": "Ask the bloody gnome captive for the map", "at": [["bloody gnome captive", "greatdivide", [-5929, 3172]]], "say": ["I want the map please"], "get": ["Third part of an Iceclad Map"], "note": "He attacks you if you look like a wolf."},
+   {"do": "Kill Lodizal for the fourth part", "at": [["Lodizal", "iceclad", [377, 2392]]], "get": ["Fourth part of an Iceclad Map"], "note": "A giant turtle, a fight for a few groups. It walks the island."}
+  ] },
+  { "title": "The whole map", "steps": [
+   {"do": "Combine the four parts in the Map Binding by a [lost pirate]", "at": [["a lost pirate", "iceclad", [6356, 1015]]], "give": ["First part of an Iceclad Map", "Second part of an Iceclad Map", "Third part of an Iceclad Map", "Fourth part of an Iceclad Map"], "get": ["Pieces of the Iceclad Map"]},
+   {"do": "Give the Pieces of the Iceclad Map to a lost pirate", "at": [["a lost pirate", "iceclad", [6356, 1015]]], "give": ["Pieces of the Iceclad Map"], "get": ["Completed Map of Iceclad"], "note": "A rabid snow cougar kills him at once and then turns to you."},
+   {"do": "Give the Completed Map of Iceclad to Captain Nalot", "at": [["Captain Nalot", "iceclad", [4638, 1324]]], "give": ["Completed Map of Iceclad"], "get": ["Eyepatch of Plunder"]}
+  ] }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "aid-the-dar-brood",
+ "name": "Aid the Dar Brood",
+ "also": ["Harla Dar", "Frakadar", "Zlandicar", "Shroud of the Dar Brood"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "28+",
+ "era": "Velious",
+ "start": ["Harla Dar", "westwastes"],
+ "rewards": ["Shroud of the Dar Brood"],
+ "source": "https://wiki.project1999.com/Aid_the_Dar_Brood",
+ "checked": "2026-12-30",
+ "about": "A dragon mother looks for her lost whelp. The answer lies at the bottom of the necropolis.",
+ "parts": [
+  { "title": "The lost whelp", "steps": [
+   {"do": "Talk to Harla Dar", "at": [["Harla Dar", "westwastes", [2199, -3077]]], "say": ["son", "Seen who?"], "note": "She walks in the northeast. Amiable is enough."},
+   {"do": "Kill Zlandicar for Frakadar's Talisman", "at": [["Zlandicar", "necropolis", [-269, -291]]], "get": ["Frakadar's Talisman"], "note": "Deep in the Dragon Necropolis, a fight for a raid."},
+   {"do": "Give Frakadar's Talisman to Harla Dar", "at": [["Harla Dar", "westwastes", [2199, -3077]]], "give": ["Frakadar's Talisman"], "get": ["Shroud of the Dar Brood"]}
+  ] }
+ ]
+}

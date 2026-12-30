@@ -1,0 +1,21 @@
+{
+ "id": "living-granite",
+ "name": "Living Granite",
+ "also": ["a storm giant architect", "a geonid shaman", "Gigantic Kromzek Pick", "Block of Living Granite"],
+ "kind": "quest",
+ "classes": ["Warrior", "Paladin", "Ranger", "Shadow Knight"],
+ "level": "45+",
+ "era": "Velious",
+ "start": ["a storm giant architect", "wakening"],
+ "rewards": ["A Gigantic Kromzek Pick"],
+ "source": "https://wiki.project1999.com/Living_Granite",
+ "checked": "2026-12-30",
+ "about": "The architect of the giants builds best with stone that has been alive.",
+ "parts": [
+  { "title": "Stone that lived", "steps": [
+   {"do": "Talk to a storm giant architect", "at": [["a storm giant architect", "wakening", [-755, -4193]]], "say": ["Hail, a storm giant architect", "I can make myself useful"], "note": "He comes to the camp outside Kael now and then. Dubious is enough."},
+   {"do": "Kill a geonid shaman or [Phenocryst|0] for four Blocks of Living Granite", "at": [["Phenocryst", "wakening", [-3218, -407]], ["a geonid shaman", "wakening", [-3218, -407]]], "get": ["Block of Living Granite"], "note": "In the caves of the geonids."},
+   {"do": "Give four Blocks of Living Granite to a storm giant architect", "at": [["a storm giant architect", "wakening", [-755, -4193]]], "give": ["Block of Living Granite"], "get": ["A Gigantic Kromzek Pick"], "note": "A good way to rise with the giants. It took one player 140 blocks from indifferent to warmly."}
+  ] }
+ ]
+}

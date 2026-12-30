@@ -1,0 +1,22 @@
+{
+ "id": "mighty-garou",
+ "name": "The Mighty Garou",
+ "also": ["Balix Misteyes", "Garou", "Midnight", "Garou Bone Club"],
+ "kind": "quest",
+ "classes": ["Cleric", "Shadow Knight", "Druid", "Shaman"],
+ "level": "35+",
+ "era": "Velious",
+ "start": ["Balix Misteyes", "iceclad"],
+ "rewards": ["Garou Bone Club"],
+ "source": "https://wiki.project1999.com/The_Mighty_Garou",
+ "checked": "2026-12-30",
+ "about": "A shaman of the Snowfang fasts and listens to the land. It tells him of an evil spirit made of dead wolves.",
+ "parts": [
+  { "title": "The evil spirit", "steps": [
+   {"do": "Talk to Balix Misteyes", "at": [["Balix Misteyes", "iceclad", [2921, 3230]]], "say": ["Hail, Balix Misteyes", "What shaman?", "Listening to what?", "What dangerous creatures?", "I will hunt it for you."]},
+   {"do": "Kill Garou for the Skin of the Garou", "at": [["Garou", "iceclad", [2700, 2975]]], "get": ["Skin of the Garou"], "note": "Comes back after about eighteen hours. It does not always have the skin."},
+   {"do": "Kill Midnight for the Bloody Cougar Bone", "at": [["Midnight", "iceclad", [2677, 2871]]], "get": ["Bloody Cougar Bone"], "note": "A black cougar around the Tower of Frozen Shadow."},
+   {"do": "Give the skin and the bone to Balix Misteyes", "at": [["Balix Misteyes", "iceclad", [2921, 3230]]], "give": ["Skin of the Garou", "Bloody Cougar Bone"], "get": ["Garou Bone Club"], "note": "Both at once. One at a time he eats them."}
+  ] }
+ ]
+}

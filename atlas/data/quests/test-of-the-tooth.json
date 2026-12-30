@@ -1,0 +1,25 @@
+{
+ "id": "test-of-the-tooth",
+ "name": "Test of the Tooth",
+ "also": ["Serrated Dragon Tooth", "Halls of Testing", "HoT quest"],
+ "kind": "quest",
+ "classes": ["Bard", "Monk", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Warrior"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Telkorenar", "templeveeshan"],
+ "rewards": ["Serrated Dragon Tooth"],
+ "source": "https://wiki.project1999.com/Test_of_the_Tooth",
+ "checked": "2026-12-30",
+ "about": "One of the four tests of Telkorenar for those who fight. It gives a tooth to stab with.",
+ "parts": [
+  { "title": "In the Halls of Testing", "steps": [
+   {"do": "Talk to Telkorenar", "at": [["Telkorenar", "templeveeshan", [-1350, -195]]], "say": ["Hail, Telkorenar", "How can I prove my strength?", "What test of the tooth?"], "note": "In the Temple of Veeshan. The dragon must not hate you, so work for the dragons first."},
+   {"do": "Kill Dozekar the Cursed for the White Tear", "at": [["Dozekar the Cursed", "templeveeshan", [-1080, -1281]]], "get": ["White Tear"], "note": "In the Halls of Testing. A fight for a raid. He has ten kinds of tears and only some at a time, so it may take more than one visit."},
+   {"do": "Kill Casalen or [Tavekalem|1] for the White Symbol", "at": [["Casalen", "templeveeshan", [-1322, -1439]], ["Tavekalem", "templeveeshan", [-1039, -1420]]], "get": ["White Symbol"]},
+   {"do": "Kill Essedera for the Silver Symbol", "at": [["Essedera", "templeveeshan", [-1339, -1079]]], "get": ["Silver Symbol"]},
+   {"do": "Kill Casalen, [Tavekalem|1] or another of the eight for the Glowing Drake Orb", "at": [["Casalen", "templeveeshan", [-1322, -1439]], ["Tavekalem", "templeveeshan", [-1039, -1420]]], "get": ["Glowing Drake Orb"], "note": "All eight named dragons of the Halls of Testing can have it."},
+   {"do": "Give all four to Telkorenar", "at": [["Telkorenar", "templeveeshan", [-1350, -195]]], "give": ["White Tear", "White Symbol", "Silver Symbol", "Glowing Drake Orb"], "get": ["Serrated Dragon Tooth"]}
+  ] }
+ ],
+ "unsure": "The wiki does not say how well the dragon must like you."
+}
