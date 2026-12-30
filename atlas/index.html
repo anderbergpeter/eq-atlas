@@ -19,7 +19,7 @@
   // the first word with the graphics card can take half a second, and nothing on the page answers meanwhile. A worker says it now, while the rest is on its way. js/gfx.js, contact(), waits for it. Not on a phone: a second context is memory it may not have
   if (typeof OffscreenCanvas !== 'undefined' && !matchMedia('(pointer: coarse)').matches) try { const u = URL.createObjectURL(new Blob(["const g=new OffscreenCanvas(1,1).getContext('webgl2',{alpha:true,depth:true,stencil:false,antialias:false,powerPreference:'high-performance'});if(g){g.getExtension('EXT_color_buffer_float');g.getParameter(g.VERSION)}postMessage(1);onmessage=()=>{g&&g.getExtension('WEBGL_lose_context')?.loseContext();close()}"], { type: 'text/javascript' })), w = new Worker(u), p = new Promise((k) => { w.onmessage = w.onerror = k; setTimeout(k, 4000); }); window.hello = async () => { await p; URL.revokeObjectURL(u); setTimeout(() => w.postMessage(0), 1500); setTimeout(() => w.terminate(), 3500); }; } catch {}
 </script>
-<link rel="stylesheet" href="./css/atlas.css?v=b0a45319dc">
+<link rel="stylesheet" href="./css/atlas.css?v=4432a36703">
 </head>
 <body>
 <div id="view"></div>
@@ -55,7 +55,7 @@
   <button id="b-more" aria-expanded="false" title="Time of day, trees, graphics, help and more">More</button>
 </footer>
 
-<details id="about"><summary>About · <span id="ver">v0.1.140</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p><p class="fine">This site does not use cookies</p></div></details>
+<details id="about"><summary>About · <span id="ver">v0.1.141</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p><p class="fine">This site does not use cookies</p></div></details>
 
 <div id="stick" aria-hidden="true"><i></i></div>
 <button id="jump" title="Jump. In water: rise">Jump</button>
@@ -108,8 +108,8 @@
 <div id="intro"><h1>EQ Atlas</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
-<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=b0a45319dc","./js/gfx.js":"./js/gfx.js?v=b0a45319dc","./js/hollow.js":"./js/hollow.js?v=b0a45319dc","./js/labels.js":"./js/labels.js?v=b0a45319dc","./js/lines.js":"./js/lines.js?v=b0a45319dc","./js/look.js":"./js/look.js?v=b0a45319dc","./js/mobs.js":"./js/mobs.js?v=b0a45319dc","./js/paint.js":"./js/paint.js?v=b0a45319dc","./js/plants.js":"./js/plants.js?v=b0a45319dc","./js/quests.js":"./js/quests.js?v=b0a45319dc","./js/sky.js":"./js/sky.js?v=b0a45319dc","./js/structs.js":"./js/structs.js?v=b0a45319dc","./js/terrain.js":"./js/terrain.js?v=b0a45319dc","./js/ui.js":"./js/ui.js?v=b0a45319dc","./js/ultra.js":"./js/ultra.js?v=b0a45319dc","./js/visit.js":"./js/visit.js?v=b0a45319dc","./js/walk.js":"./js/walk.js?v=b0a45319dc","./named/figures.js":"./named/figures.js?v=b0a45319dc","./named/idle.js":"./named/idle.js?v=b0a45319dc","./named/facts.js":"./named/facts.js?v=b0a45319dc"}}</script>
-<script>window.V = {"js":"b0a45319dc","data":"61e3694655","tex":"5bbd169e2a","version":"0.1.140"};</script>
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=4432a36703","./js/gfx.js":"./js/gfx.js?v=4432a36703","./js/hollow.js":"./js/hollow.js?v=4432a36703","./js/labels.js":"./js/labels.js?v=4432a36703","./js/lines.js":"./js/lines.js?v=4432a36703","./js/look.js":"./js/look.js?v=4432a36703","./js/mobs.js":"./js/mobs.js?v=4432a36703","./js/paint.js":"./js/paint.js?v=4432a36703","./js/plants.js":"./js/plants.js?v=4432a36703","./js/quests.js":"./js/quests.js?v=4432a36703","./js/sky.js":"./js/sky.js?v=4432a36703","./js/structs.js":"./js/structs.js?v=4432a36703","./js/terrain.js":"./js/terrain.js?v=4432a36703","./js/ui.js":"./js/ui.js?v=4432a36703","./js/ultra.js":"./js/ultra.js?v=4432a36703","./js/visit.js":"./js/visit.js?v=4432a36703","./js/walk.js":"./js/walk.js?v=4432a36703","./named/figures.js":"./named/figures.js?v=4432a36703","./named/idle.js":"./named/idle.js?v=4432a36703","./named/facts.js":"./named/facts.js?v=4432a36703"}}</script>
+<script>window.V = {"js":"4432a36703","data":"0e9b261c93","tex":"5bbd169e2a","version":"0.1.141"};</script>
 <!-- /stamp -->
 <script>
   // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
@@ -117,7 +117,7 @@
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js?v=b0a45319dc" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=4432a36703" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 <script id="count">
   // visits are counted on the public address only, and not those of our own test browsers; after the page has loaded, so that it holds nothing up
   // whoever made the page opens it once with ?mine in each browser, and is not counted there from then on; ?mine=0 takes it back. Nothing is kept in the browser of anybody else
