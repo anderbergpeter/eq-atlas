@@ -73,7 +73,7 @@ export class Facts {
     t.innerHTML = this.face(n, held && a.href); document.body.append(t);
     const x0 = t.querySelector('button'); if (x0) x0.onclick = () => this.hide();
     // beside the whole card, so that the list can still be read; where there is no room, over or under the item
-    const r = a.getBoundingClientRect(), c = (this.root?.contains(a) ? this.root : a).getBoundingClientRect(), w = t.offsetWidth, h = t.offsetHeight, side = c.left - w - 10 >= 8 ? c.left - w - 10 : c.right + w + 10 <= innerWidth - 8 ? c.right + 10 : null;
+    const r = a.getBoundingClientRect(), c = (this.root?.contains(a) ? this.root : a.closest('aside') || a).getBoundingClientRect(), w = t.offsetWidth, h = t.offsetHeight, side = c.left - w - 10 >= 8 ? c.left - w - 10 : c.right + w + 10 <= innerWidth - 8 ? c.right + 10 : null;
     const x = side ?? Math.max(8, Math.min(innerWidth - w - 8, r.left)), y = side !== null ? r.top + r.height / 2 - h / 2 : r.top - h - 8 >= 8 ? r.top - h - 8 : r.bottom + 8;
     t.style.left = x + 'px'; t.style.top = Math.max(8, Math.min(innerHeight - h - 8, y)) + 'px';
     if (held) { this.off = (e) => { if (!t.contains(e.target) && !a.contains(e.target)) this.hide(); }; addEventListener('pointerdown', this.off, true); }
