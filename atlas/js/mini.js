@@ -9,6 +9,7 @@ const KEEP = ['uCam', 'uSun', 'uSunC', 'uSkyC', 'uHorC', 'uGndC', 'uHaze', 'uInd
 const copy = (v) => v?.clone ? v.clone() : v, put = (k, v) => { if (U[k].value?.copy) U[k].value.copy(v); else U[k].value = v; };
 
 const DIM = .2; // how much light there is on the stage: a figure half in the dark looks best on the black card
+const OLD = 3.2; // how much more a figure in the original graphics gets: its shadows are painted into the picture already, and in that little light its colours went black
 const SEEN = 22; // and how bright, of 255, the brightest part of the picture must be
 export class Mini {
   constructor(app) { this.app = app; this.still = matchMedia('(prefers-reduced-motion: reduce)').matches; }
@@ -29,6 +30,6 @@ export class Mini {
   /** before the map is drawn */
   draw(dt) { const f = this.f; if (!f) return; if (!this.of?.isConnected) return this.hide(); const r = this.app.r, cv = r.domElement, p = this.cam.position, was = KEEP.map((k) => copy(U[k].value)); if (cv.width < this.w || cv.height < this.h) return; this.t += dt;
     const a = (this.broad ? .38 : .42) + (this.still ? 0 : (this.broad ? .40 : .62) * Math.sin(this.t * .55)); p.set(Math.sin(a), .10, Math.cos(a)).normalize().multiplyScalar(this.D); p.y += f.h * .49; this.cam.lookAt(0, f.h * .49, 0); this.cam.updateMatrixWorld();
-    for (const k in this.day) { put(k, this.day[k]); if (k !== 'uSun') U[k].value.multiplyScalar(this.lit || 1); } put('uCam', p); Object.assign(U.uHaze, { value: 0 }); for (const [k, v] of [['uIndoor', 0], ['uClip', 1e6], ['uNight', 0], ['uShOn', 0], ['uUltra', 0], ['uBare', 0], ['uSight', 0], ['uWet', 0], ['uFoot', 0], ['uPx', this.h / (2 * Math.tan(this.cam.fov * Math.PI / 360))]]) U[k].value = v;
+    for (const k in this.day) { put(k, this.day[k]); if (k !== 'uSun') U[k].value.multiplyScalar((this.lit || 1) * (f.how ? OLD : 1)); } put('uCam', p); Object.assign(U.uHaze, { value: 0 }); for (const [k, v] of [['uIndoor', 0], ['uClip', 1e6], ['uNight', 0], ['uShOn', 0], ['uUltra', 0], ['uBare', 0], ['uSight', 0], ['uWet', 0], ['uFoot', 0], ['uPx', this.h / (2 * Math.tan(this.cam.fov * Math.PI / 360))]]) U[k].value = v;
     const vp = r.getViewport(new THREE.Vector4()), k = r.getPixelRatio(); try { this.N.update(this.cam, U.uTime.value, dt, this.h); r.setRenderTarget(this.post.rt); r.setClearColor(0, 1); r.clear(); r.render(this.scene, this.cam); r.setRenderTarget(null); r.setViewport(0, 0, this.w / k, this.h / k); this.post.finish(); this.c.drawImage(cv, 0, cv.height - this.h, this.w, this.h, 0, 0, this.w, this.h); if (!this.lit) this.lit = this._need(); else this.of.classList.add('on'); } finally { r.setRenderTarget(null); r.setViewport(vp); KEEP.forEach((q, i) => put(q, was[i])); } }
 }
