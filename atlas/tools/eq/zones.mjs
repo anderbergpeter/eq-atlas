@@ -11,7 +11,7 @@ const ROOT = path.resolve(import.meta.dirname, '../..'); export const TMP = path
 export const TURN = new Set(['unrest', 'mistmoore', 'cazicthule']);
 // Unrest is entered through a square, zigzagging brick tunnel. Each zone holds one half and a copy of the other's; the real halves meet
 // at GATE (Unrest's own coordinates). Since Unrest is turned, its outer half is mirrored so that the way leads on to Cauldron instead of back.
-import { cut, gorges, seam, within } from './joints.mjs'; import { karnor, dreadlands } from './castle.mjs'; import { delve, delved } from './delve.mjs'; import { bores } from './bore.mjs'; import { linings } from './water.mjs'; import { river } from './river.mjs'; import { CRAG, crag, rise } from './crag.mjs';
+import { cut, gorges, seam, within } from './joints.mjs'; import { karnor, dreadlands } from './castle.mjs'; import { delve, delved } from './delve.mjs'; import { bores } from './bore.mjs'; import { linings, tops } from './water.mjs'; import { river } from './river.mjs'; import { CRAG, crag, rise } from './crag.mjs';
 export const TUNNEL_AT = [304, 2144, 90]; // Unrest's place seen from Cauldron
 /** centre line of the tunnel from the yard of Unrest to the open ground in Cauldron, each half in its own zone's coordinates */
 export const TUNNEL_WAY = { unrest: [[0, 70], [0, 30], [0, -40], [100, -40], [200, -10], [270, -10], [270, -77], [323, -77], [323, -107]], cauldron: [[627, 2005], [697, 2005], [697, 1935], [704, 1900], [690, 1860], [690, 1828], [684, 1800], [680, 1768], [680, 1715]] };
@@ -221,7 +221,7 @@ export function loadZone(z, raw) {
   // the way in from Greater Faydark is in both zones, bend for bend: Greater Faydark's is the one kept, and Felwithe's begins where that one ends
   if (z === 'felwithea' || z === 'gfaydark') for (const m of meshes) for (let t = 0; t < m.pmat.length; t++) { const v = [0, 1, 2].map((q) => m.idx[t * 3 + q] * 3).map((i) => [-m.pos[i + 1], m.pos[i + 2], -m.pos[i]]); if (z === 'felwithea' ? !v.every((p) => p[0] < -153.8) || v.every((p) => p[0] > -154.1) /* the wall where the two meet is Felwithe's: it leaves the way open */ : !v.every((p) => p[0] > 2693 && p[0] < 2693.5 && p[1] < 60 && p[2] > 1900 && p[2] < 2040)) continue; let k = m.mats.findIndex((q) => q?.gone); if (k < 0) k = m.mats.push({ gone: true, cls: { k: K.SKIP } }) - 1; m.pmat[t] = k; }
   if (HALF[z]) half(meshes, HALF[z]);
-  linings(z, meshes, K, G);
+  tops(z, meshes, K); linings(z, meshes, K, G);
   let inst = []; if (a.has('objects.wld')) inst = parseWLD(a.get('objects.wld')).instances().filter((i, k) => !(k === 0 && i.name === '') ); if (/^cab/.test(z)) { const [x0, x1, z0, z1, y1, at, side] = HALF[z]; inst = inst.filter((p) => !(-p.y > x0 && -p.y < x1 && -p.x > z0 && -p.x < z1 && p.z < y1 && (-p.y - at) * side < 0)); } if (!quick.whole) cut(z, meshes, inst, K.SKIP);
   // Freeport's floors, roofs and wall tops ("vltflor1", "brownrf1", "freetop1") carry shop names too: only its earth, grass and water beds are land
   if (/^freport/.test(z)) for (const m of meshes) for (const mt of m.mats) if (mt?.cls?.k === K.GROUND && !/^(dirt|grass|grs|aquaduc)/.test(mt.tex)) mt.cls = { k: K.STRUCT }; else if (/^aquad/.test(mt?.tex || '')) mt.cls = { k: K.GROUND, t: G.ROCK };
