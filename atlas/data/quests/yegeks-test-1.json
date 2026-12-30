@@ -1,0 +1,23 @@
+{
+ "id": "yegeks-test-1",
+ "name": "Yegek's Test, Part 1",
+ "also": ["Yegek B`Larin", "Bag of Eyes n Bones"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Yegek B`Larin", "neriakb"],
+ "rewards": ["Iron Ration", "Torch", "4 silver"],
+ "source": "https://wiki.project1999.com/Yegek's_Test%2C_Part_1",
+ "checked": "2026-12-30",
+ "about": "The warriors of Neriak begin their training with eyes and bones from the forest outside. The second test is a fight in the arena.",
+ "parts": [
+  { "title": "The first test", "steps": [
+   {"do": "Talk to Yegek B`Larin", "at": [["Yegek B`Larin", "neriakb", [-51, -1217]]], "say": ["Hail, Yegek B`Larin", "Seloxia Punox sent me"], "get": ["Empty Bag"], "note": "In the arena of the warriors' guild. Yegek must like you at least a little (amiable)."},
+   {"do": "Kill fire beetles for three eyes", "at": [["a fire beetle", "nektulos"]], "get": ["Fire Beetle Eye"], "note": "Level 2. About one in four has an eye."},
+   {"do": "Kill decaying skeletons for three bone chips", "at": [["a decaying skeleton", "nektulos"]], "get": ["Bone Chips"], "note": "Level 1 and up, and they attack."},
+   {"do": "Combine the six parts in the bag in [Nektulos Forest]", "at": [["", "nektulos"]], "give": ["Fire Beetle Eye", "Bone Chips"], "get": ["Bag of Eyes n Bones"], "note": "Wherever you are."},
+   {"do": "Give the full bag to Yegek B`Larin", "at": [["Yegek B`Larin", "neriakb", [-51, -1217]]], "give": ["Bag of Eyes n Bones"], "get": ["Iron Ration", "Torch", "4 silver"], "note": "You also get experience and a better name with the Indigo Brotherhood. Now you can go on with Yegek's Test, Part 2."}
+  ] }
+ ]
+}

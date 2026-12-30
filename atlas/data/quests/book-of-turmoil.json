@@ -1,0 +1,29 @@
+{
+ "id": "book-of-turmoil",
+ "name": "Book of Turmoil Quest",
+ "also": ["Lokar To`Biath", "Rysva To`Biath", "Oracle of K`Arnon", "Tome of Ages"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "40+",
+ "era": "Classic",
+ "start": ["Lokar To`Biath", "neriakc"],
+ "rewards": ["Book of Turmoil", "Glowing Torch"],
+ "source": "https://wiki.project1999.com/Book_of_Turmoil_Quest",
+ "checked": "2026-12-30",
+ "about": "Two of the old scribes still live in Neriak, brother and sister. One has gone over to the god of hate, the other keeps silent behind a bar, and the book you want costs one of them their life.",
+ "parts": [
+  { "title": "The brother", "steps": [
+   {"do": "Give Red Wine to Lokar To`Biath", "at": [["Lokar To`Biath", "neriakc", [894, -1246]]], "say": ["Hail, Lokar To`Biath"], "give": ["Red Wine"], "note": "In the library. Many innkeepers in the Commonlands sell the wine."},
+   {"do": "Give 70 gold to Lokar To`Biath", "at": [["Lokar To`Biath", "neriakc", [894, -1246]]], "say": ["what vow?"], "give": ["70 gold"], "get": ["Note"]}
+  ] },
+  { "title": "The sister", "steps": [
+   {"do": "Give the note to Rysva To`Biath", "at": [["Rysva To`Biath", "neriakb", [11, -848]]], "give": ["Note"], "get": ["Note"], "note": "Behind the bar in the Blind Fish. You get another note back. Keep it."},
+   {"do": "Kill Lokar To`Biath", "at": [["Lokar To`Biath", "neriakc", [894, -1246]]], "get": ["Dark Elf Decapitated Head"], "note": "Level 10, a necromancer. The merchants and guards of Neriak will like you less."},
+   {"do": "Give the head and the note to Rysva To`Biath", "at": [["Rysva To`Biath", "neriakb", [11, -848]]], "give": ["Dark Elf Decapitated Head", "Note"], "get": ["Book of Turmoil"], "note": "Rysva can make lost books for you again, for 1000 platinum."}
+  ] },
+  { "title": "The oracle", "steps": [
+   {"do": "Give the book to Oracle of K`Arnon", "at": [["Oracle of K`Arnon", "oot", [-529, -8843]], ["Oracle of K`Arnon", "oot", [-15, -6730]]], "say": ["Hail, Oracle of K`Arnon", "What about the Book of Turmoil?"], "give": ["Book of Turmoil"], "get": ["Glowing Torch"], "optional": true, "note": "On top of a mountain on an island in the Ocean of Tears. Comes back only every six hours or so."}
+  ] }
+ ],
+ "unsure": "The wiki has two different places for the oracle, and both are here."
+}

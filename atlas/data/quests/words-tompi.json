@@ -1,0 +1,43 @@
+{
+ "id": "words-tompi",
+ "name": "Necromancer Words - X`Ta Tompi",
+ "also": ["X`Ta Tompi", "Sisters Dark", "Words of Allure", "Words of Dark Paths", "Words of Obligation", "Words of Acquisition (Beza)"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "46+",
+ "era": "Classic",
+ "start": ["X`Ta Tompi", "neriaka"],
+ "rewards": ["Words of Allure", "Words of Dark Paths", "Words of Obligation", "Words of Acquisition (Beza)"],
+ "source": "https://wiki.project1999.com/Necromancer_Words_-_X%60Ta_Tompi",
+ "checked": "2026-12-30",
+ "about": "Three sisters in Neriak study the old words that call the dead, and this one trades four of them. Each part below is a small quest of its own, so take the one you need. The three sisters stand together in the Foreign Quarter. The words often drop from monsters as well, which is mostly easier.",
+ "parts": [
+  { "title": "Words of Allure", "steps": [
+   {"do": "Kill a carrion ghoul", "at": [["a carrion ghoul", "unrest", [616, 63]]], "get": ["Charred Pearl"], "note": "Level 20 to 24, in the cellar."},
+   {"do": "Buy Ruby from Telnor D`Unnar", "at": [["Telnor D`Unnar", "neriakc", [807, -1418]]], "get": ["Ruby"], "note": "Many jewelers sell it."},
+   {"do": "Kill a glyphed familiar", "at": [["a glyphed familiar", "mistmoore", [218, 446]]], "get": ["Wand"], "note": "Level 25."},
+   {"do": "Buy Bloodstone from Katha Firespinner", "at": [["Katha Firespinner", "ecommons", [234, 4731]]], "get": ["Bloodstone"], "note": "Many jewelers sell it."},
+   {"do": "Give the charred pearl, the ruby, the wand and the bloodstone to X`Ta Tompi", "at": [["X`Ta Tompi", "neriaka", [-13, -50]]], "give": ["Charred Pearl", "Ruby", "Wand", "Bloodstone"], "get": ["Words of Allure"], "say": ["Hail, X`Ta Tompi"], "note": "You also get experience and a better name with the Dead, but a worse one with the king's own people."}
+  ] },
+  { "title": "Words of Dark Paths", "steps": [
+   {"do": "Kill Garanel Rucksif or [an undead barkeep|1]", "at": [["Garanel Rucksif", "unrest", [485, 147]], ["an undead barkeep", "unrest", [668, -39]]], "get": ["Sphere of Unrest"], "note": "Level 35 in the cellar, or level 25 behind the bar on the third floor. Rare in both."},
+   {"do": "Kill an urd ghoul wizard", "at": [["an urd ghoul wizard", "gukbottom", [707, -635]], ["an urd ghoul wizard", "gukbottom", [587, -579]], ["an urd ghoul wizard", "gukbottom", [816, -1114]]], "get": ["Eye of Urd"], "note": "Level 33 to 37."},
+   {"do": "Buy Star Rose Quartz from Katha Firespinner", "at": [["Katha Firespinner", "ecommons", [234, 4731]]], "get": ["Star Rose Quartz"], "note": "Many jewelers sell it."},
+   {"do": "Give the sphere, the eye and the quartz to X`Ta Tompi", "at": [["X`Ta Tompi", "neriaka", [-13, -50]]], "give": ["Sphere of Unrest", "Eye of Urd", "Star Rose Quartz"], "get": ["Words of Dark Paths"]}
+  ] },
+  { "title": "Words of Obligation", "steps": [
+   {"do": "Kill a spectre", "at": [["a spectre", "oot"], ["a spectre", "oasis"], ["a spectre", "feerrott"]], "get": ["Globe of Fear"], "note": "Level 33 to 37. Rare."},
+   {"do": "Kill a jin ghoul wizard", "at": [["a jin ghoul wizard", "gukbottom", [1182, -834]]], "get": ["Eye of Jin"], "note": "Level 42 to 46. Now and then where the ghoul arch magus stands."},
+   {"do": "Buy Jade from Telnor D`Unnar", "at": [["Telnor D`Unnar", "neriakc", [807, -1418]]], "get": ["Jade"], "note": "Many jewelers sell it."},
+   {"do": "Give the globe, the eye and the jade to X`Ta Tompi", "at": [["X`Ta Tompi", "neriaka", [-13, -50]]], "give": ["Globe of Fear", "Eye of Jin", "Jade"], "get": ["Words of Obligation"]}
+  ] },
+  { "title": "Words of Acquisition (Beza)", "steps": [
+   {"do": "Kill a fetid fiend", "at": [["a fetid fiend", "fearplane"]], "get": ["Fetid Skin"], "note": "Level 51."},
+   {"do": "Kill a samhain", "at": [["a samhain", "fearplane", [-364, -1265]], ["a samhain", "fearplane", [-1276, 248]], ["a samhain", "fearplane", [-957, 414]]], "get": ["Scare Straw"], "note": "Level 51."},
+   {"do": "Kill a turmoil toad", "at": [["a turmoil toad", "fearplane"]], "get": ["Turmoil Warts"], "note": "Level 51, and it makes you run in fear."},
+   {"do": "Buy Pearl from Telnor D`Unnar", "at": [["Telnor D`Unnar", "neriakc", [807, -1418]]], "get": ["Pearl"], "note": "Many jewelers sell it."},
+   {"do": "Give the skin, the straw, the warts and the pearl to X`Ta Tompi", "at": [["X`Ta Tompi", "neriaka", [-13, -50]]], "give": ["Fetid Skin", "Scare Straw", "Turmoil Warts", "Pearl"], "get": ["Words of Acquisition (Beza)"]}
+  ] }
+ ],
+ "unsure": "The wiki does not have what Tompi says, only what the four words cost."
+}

@@ -1,0 +1,41 @@
+{
+ "id": "innoruuk-symbols",
+ "name": "Innoruuk Symbol Quests",
+ "also": ["Perrir Zexus", "Ithvol K`Jasn", "Draxiz N'Ryt", "Crusader Swiftmoon", "Initiate Symbol of Innoruuk", "Disciple Symbol of Innoruuk", "Regent Symbol of Innoruuk"],
+ "kind": "quest",
+ "classes": ["Cleric", "Shaman"],
+ "level": "5+",
+ "era": "Kunark",
+ "start": ["Perrir Zexus", "neriakc"],
+ "rewards": ["Initiate Symbol of Innoruuk", "Disciple Symbol of Innoruuk", "Regent Symbol of Innoruuk"],
+ "source": "https://wiki.project1999.com/Innoruuk_Symbol_Quests",
+ "checked": "2026-12-30",
+ "about": "The priests of hate wear their rank round their neck. Three symbols, each better than the last, take you from the halflings in the forest to a hidden spy, a camp overseas and a knight of the high elves.",
+ "parts": [
+  { "title": "The first symbol", "steps": [
+   {"do": "Talk to Perrir Zexus", "at": [["Perrir Zexus", "neriakc", [408, -789]]], "say": ["Hail, Perrir Zexus", "What hematite symbol of Innoruuk?"], "note": "In the clerics' guild, the Spires of Innoruuk, on the first floor. Humans who are not liked enough can say I am devoted to Innoruuk to Saxarivza Zaxun in the tunnels under East Freeport, and bring Perrir the note. Two or three times is enough."},
+   {"do": "Kill halflings for four amulets, such as Initiate Abber", "at": [["Initiate Abber", "nektulos", [1, 944]], ["Initiate Hart", "nektulos", [564, 1183]], ["Quester Dunden", "nektulos", [-929, 1238]], ["Leatherfoot Sergeant", "nektulos", [1047, 522]], ["Leatherfoot Scout", "nektulos", [1127, 137]]], "get": ["Woven Grass Amulet"], "note": "Level 1 to 13. About every other one has it, but some players have needed 30 kills for the first."},
+   {"do": "Give the four amulets to Perrir Zexus", "at": [["Perrir Zexus", "neriakc", [408, -789]]], "give": ["Woven Grass Amulet"], "get": ["Initiate Symbol of Innoruuk"], "note": "You also get experience and a better name with the priests and the king."}
+  ] },
+  { "title": "The second symbol", "steps": [
+   {"do": "Talk to Ithvol K`Jasn", "at": [["Ithvol K`Jasn", "neriakc", [447, -848]]], "say": ["Hail, Ithvol K`Jasn", "I am an initiate of Innoruuk", "I am willing"], "note": "On the third floor of the same guild."},
+   {"do": "Kill Master Whoopal", "at": [["Master Whoopal", "nektulos", [-929, 1238]]], "get": ["Halfling Druid Master's Head"], "note": "Level 13, at the top of the steps of the druids' temple. Quester Dunden often stands there instead, and one of them comes back every six minutes."},
+   {"do": "Give the head to Draxiz N'Ryt", "at": [["Draxiz N'Ryt", "neriakb", [120, -985]]], "give": ["Halfling Druid Master's Head"], "get": ["Skinned Halfling Face Mask"], "note": "Upstairs in the casters' guild. Stand in plain sight, and not when Draxiz is threatening, or you lose the head."},
+   {"do": "Put on the mask and talk to Wallin Slyfoot", "at": [["Wallin Slyfoot", "commons", [185, 3371]]], "say": ["Hail, Wallin Slyfoot", "Yes, I will assist you"], "get": ["Leatherfoot Raider Orders"], "note": "The mask works once and turns you into a halfling. Wallin does not answer without it."},
+   {"do": "Give the orders to Draxiz N'Ryt", "at": [["Draxiz N'Ryt", "neriakb", [120, -985]]], "give": ["Leatherfoot Raider Orders"], "note": "First when you are ready to fight: the spy appears at once, and if you do not kill it you have to do this step again from the mask."},
+   {"do": "Kill the leatherfoot spy", "at": [["a leatherfoot spy", "neriakb", [-180, -560]]], "get": ["Head of a Halfling Spy"], "note": "Level 20, attacks you and flees when it is hurt. In the hidden passage behind the waterfall. Swim up the waterfall, or go through a false wall in the Toadstool."},
+   {"do": "Give the spy's head and your first symbol to Ithvol K`Jasn", "at": [["Ithvol K`Jasn", "neriakc", [447, -848]]], "give": ["Head of a Halfling Spy", "Initiate Symbol of Innoruuk"], "get": ["Disciple Symbol of Innoruuk"], "note": "Both at the same time, to be safe."}
+  ] },
+  { "title": "The third symbol", "steps": [
+   {"do": "Get two Steel Boning, with what [Glazn D`Unnar] sells", "at": [["Glazn D`Unnar", "neriakb", [46, -795]]], "get": ["Steel Boning"], "note": "A smith can make them. In a forge, a file, a Water Flask and a Small Brick of Ore make one, and you keep the file. The file itself takes a File Mold, Metal Bits and a Water Flask."},
+   {"do": "Talk to Ithvol K`Jasn", "at": [["Ithvol K`Jasn", "neriakc", [447, -848]]], "say": ["Hail, Ithvol K`Jasn", "I am a disciple of Innoruuk.", "I will deliver the provisions."]},
+   {"do": "Give the two bonings to Dran `slug` Rembor", "at": [["Dran `slug` Rembor", "neriaka", [210, -244]]], "say": ["Ithvol sent me."], "give": ["Steel Boning"], "get": ["Crate of teir'dal provisions"], "note": "Downstairs in Slug's Tavern. Unstacked."},
+   {"do": "Give the crate to Dragoon Szorn", "at": [["Dragoon Szorn", "lfaydark", [-902, 1185]]], "say": ["missing shipment"], "give": ["Crate of teir'dal provisions"], "get": ["Receipt for Provisions Crate"], "note": "In a tent in the dark elves' camp, on the way to Castle Mistmoore."},
+   {"do": "Talk to Ennixy Frennor", "at": [["Ennixy Frennor", "steamfont", [1371, -836]]], "say": ["Hate be my guide"], "note": "On the eastern hillside. This brings the knight."},
+   {"do": "Kill Crusader Swiftmoon", "at": [["Crusader Swiftmoon", "steamfont", [1350, -850]], ["Crusader Swiftmoon", "steamfont", [728, 2000]]], "get": ["Missing Teir`Dal Crate", "Swiftmoon's Head"], "note": "Level 28, a paladin who heals. Comes from the way to Lesser Faydark and walks to Ennixy in five to eight minutes. The elves will like you less."},
+   {"do": "Give the lost crate to Dragoon Szorn", "at": [["Dragoon Szorn", "lfaydark", [-902, 1185]]], "give": ["Missing Teir`Dal Crate"], "get": ["Voucher of Service to Naythox"], "note": "You also get experience and a few platinum."},
+   {"do": "Give the voucher, the head, the receipt and your second symbol to Ithvol K`Jasn", "at": [["Ithvol K`Jasn", "neriakc", [447, -848]]], "give": ["Voucher of Service to Naythox", "Swiftmoon's Head", "Receipt for Provisions Crate", "Disciple Symbol of Innoruuk"], "get": ["Regent Symbol of Innoruuk"], "note": "You also get experience and a better name with the priests and the king."}
+  ] }
+ ],
+ "unsure": "The wiki has more than one place for Wallin Slyfoot and for where the knight comes from. They are close to each other."
+}

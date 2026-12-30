@@ -1,0 +1,22 @@
+{
+ "id": "moss-snakes",
+ "name": "Moss Snakes",
+ "also": ["Hekzin G`Zule", "Bag of Snake Parts"],
+ "kind": "quest",
+ "classes": ["Warrior", "Cleric", "Shadow Knight", "Rogue"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Hekzin G`Zule", "neriakc"],
+ "rewards": ["Dark Shield of Ebon", "3 to 12 silver"],
+ "source": "https://wiki.project1999.com/Moss_Snakes",
+ "checked": "2026-12-30",
+ "about": "The thieves of Neriak want armor of snakeskin, and newcomers get to catch the snakes. The shield you get in return makes this one of the best starts for a dark elf.",
+ "parts": [
+  { "title": "The snakes", "steps": [
+   {"do": "Talk to Hekzin G`Zule", "at": [["Hekzin G`Zule", "neriakc", [654, -1361]]], "say": ["Hail, Hekzin G`Zule", "I am interested in joining this house of rogues"], "get": ["Empty Bag"], "note": "In the rogues' guild."},
+   {"do": "Kill moss snakes for three scales and three fangs", "at": [["a moss snake", "nektulos"], ["a garter snake", "nektulos"]], "get": ["Snake Scales", "Snake Fang"], "note": "Level 1, close to the city gate."},
+   {"do": "Combine the six parts in the bag in [Nektulos Forest]", "at": [["", "nektulos"]], "give": ["Snake Scales", "Snake Fang"], "get": ["Bag of Snake Parts"], "note": "Wherever you are."},
+   {"do": "Give the full bag to Hekzin G`Zule", "at": [["Hekzin G`Zule", "neriakc", [654, -1361]]], "give": ["Bag of Snake Parts"], "get": ["Dark Shield of Ebon", "3 to 12 silver"], "note": "You also get experience and a better name with the thieves of Neriak. You can do it again and again up to level 11 or so."}
+  ] }
+ ]
+}

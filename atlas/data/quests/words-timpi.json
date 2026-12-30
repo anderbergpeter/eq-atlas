@@ -1,0 +1,41 @@
+{
+ "id": "words-timpi",
+ "name": "Necromancer Words - X`Ta Timpi",
+ "also": ["X`Ta Timpi", "Sisters Dark", "Words of Detachment", "Words of Requisition", "Words of Rupturing", "Words of the Suffering"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "46+",
+ "era": "Classic",
+ "start": ["X`Ta Timpi", "neriaka"],
+ "rewards": ["Words of Detachment", "Words of Rupturing", "Words of the Suffering", "Words of Requisition"],
+ "source": "https://wiki.project1999.com/Necromancer_Words_-_X%60Ta_Timpi",
+ "checked": "2026-12-30",
+ "about": "Three sisters in Neriak study the old words that call the dead, and this one trades four of them. Each part below is a small quest of its own, so take the one you need. The three sisters stand together in the Foreign Quarter. The words often drop from monsters as well, which is mostly easier.",
+ "parts": [
+  { "title": "Words of Detachment", "steps": [
+   {"do": "Kill a skeletal monk for two chips", "at": [["a skeletal monk", "unrest"], ["a skeletal monk", "rathemtn", [-696, -1704]]], "get": ["Dull Bone Chips"], "note": "Level 23 to 25. Rare. You need two."},
+   {"do": "Kill a carrion ghoul", "at": [["a carrion ghoul", "unrest", [616, 63]]], "get": ["Charred Dagger"], "note": "Level 20 to 24, in the cellar. Rare."},
+   {"do": "Buy Bloodstone from Katha Firespinner", "at": [["Katha Firespinner", "ecommons", [234, 4731]]], "get": ["Bloodstone"], "note": "Many jewelers sell it."},
+   {"do": "Give the chips, the dagger and the bloodstone to X`Ta Timpi", "at": [["X`Ta Timpi", "neriaka", [1, -37]]], "give": ["Dull Bone Chips", "Charred Dagger", "Bloodstone"], "get": ["Words of Detachment"], "say": ["Hail, X`Ta Timpi", "I want words of detachment"], "note": "You also get experience and a better name with the Dead, but a worse one with the king's own people."}
+  ] },
+  { "title": "Words of Rupturing", "steps": [
+   {"do": "Kill a festering hag", "at": [["a festering hag", "unrest"]], "get": ["Festering Cloak"], "note": "Level 28 to 30. Very rare."},
+   {"do": "Kill dry bone skeletons for two wands", "at": [["a dry bone skeleton", "unrest"]], "get": ["Ebon Wand"], "note": "Level 20 to 22. Rare. You need two."},
+   {"do": "Buy Jasper from Katha Firespinner", "at": [["Katha Firespinner", "ecommons", [234, 4731]]], "get": ["Jasper"], "note": "Many jewelers sell it."},
+   {"do": "Give the cloak, the wands and the jasper to X`Ta Timpi", "at": [["X`Ta Timpi", "neriaka", [1, -37]]], "give": ["Festering Cloak", "Ebon Wand", "Jasper"], "get": ["Words of Rupturing"], "say": ["I want words of rupturing"]}
+  ] },
+  { "title": "Words of the Suffering", "steps": [
+   {"do": "Kill a spectre", "at": [["a spectre", "oot"], ["a spectre", "oasis"], ["a spectre", "feerrott"]], "get": ["Globe of Fear"], "note": "Level 33 to 37. Rare."},
+   {"do": "Kill greater ice bones for two chips", "at": [["a greater ice bones", "gukbottom", [852, -719]], ["Ice Boned Skeleton", "everfrost", [-1279, -5630]], ["Ice Boned Skeleton", "befallen"]], "get": ["Iced Bone Chips"], "note": "Level 30 to 34. One in three has them, and you need two. The weaker ice boned skeletons in Everfrost and Befallen can have them too."},
+   {"do": "Buy Star Rose Quartz from Katha Firespinner", "at": [["Katha Firespinner", "ecommons", [234, 4731]]], "get": ["Star Rose Quartz"], "note": "Many jewelers sell it."},
+   {"do": "Give the globe, the chips and the quartz to X`Ta Timpi", "at": [["X`Ta Timpi", "neriaka", [1, -37]]], "give": ["Globe of Fear", "Iced Bone Chips", "Star Rose Quartz"], "get": ["Words of the Suffering"], "say": ["I want words of suffering"]}
+  ] },
+  { "title": "Words of Requisition", "steps": [
+   {"do": "Kill a boogeyman", "at": [["a boogeyman", "fearplane", [-176, -764]], ["a boogeyman", "fearplane", [-972, 447]]], "get": ["Eye of Fright"], "note": "Level 49 to 51."},
+   {"do": "Kill a worry wraith", "at": [["a worry wraith", "fearplane", [-762, -68]], ["a worry wraith", "fearplane", [-352, -1134]]], "get": ["Wraithstone"], "note": "Level 50 to 51. About one in eight has it."},
+   {"do": "Buy Pearl from Telnor D`Unnar", "at": [["Telnor D`Unnar", "neriakc", [807, -1418]]], "get": ["Pearl"], "note": "Many jewelers sell it."},
+   {"do": "Give the eye, the wraithstone and the pearl to X`Ta Timpi", "at": [["X`Ta Timpi", "neriaka", [1, -37]]], "give": ["Eye of Fright", "Wraithstone", "Pearl"], "get": ["Words of Requisition"], "say": ["I want words of requisition"]}
+  ] }
+ ],
+ "unsure": "Timpi may not answer the lines, but takes the things anyway."
+}

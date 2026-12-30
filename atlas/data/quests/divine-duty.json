@@ -1,0 +1,25 @@
+{
+ "id": "divine-duty",
+ "name": "Divine Duty",
+ "also": ["Ulazia W`Selo", "heal", "cure"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Ulazia W`Selo", "neriakc"],
+ "rewards": ["You are healed", "Cure Disease cast on you", "Cure Poison cast on you"],
+ "source": "https://wiki.project1999.com/Divine_Duty",
+ "checked": "2026-12-30",
+ "about": "The priests of hate heal those they like, as long as the gold is on the table first. Each trouble has its own price.",
+ "parts": [
+  { "title": "Healing", "steps": [
+   {"do": "Give 10 gold to Ulazia W`Selo", "at": [["Ulazia W`Selo", "neriakc", [414, -810]]], "say": ["I require healing"], "give": ["10 gold"], "get": ["You are healed"], "optional": "one", "note": "In the clerics' guild, the Spires of Innoruuk. The priests must like you."}
+  ] },
+  { "title": "Disease", "steps": [
+   {"do": "Give 6 gold to Ulazia W`Selo", "at": [["Ulazia W`Selo", "neriakc", [414, -810]]], "say": ["I require curing of disease"], "give": ["6 gold"], "get": ["Cure Disease cast on you"], "optional": "one"}
+  ] },
+  { "title": "Poison", "steps": [
+   {"do": "Give 8 gold to Ulazia W`Selo", "at": [["Ulazia W`Selo", "neriakc", [414, -810]]], "say": ["I require curing of poison"], "give": ["8 gold"], "get": ["Cure Poison cast on you"], "optional": "one"}
+  ] }
+ ]
+}

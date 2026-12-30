@@ -1,0 +1,22 @@
+{
+ "id": "messages-for-neriak",
+ "name": "Messages For Neriak",
+ "also": ["Noxhil V`Sek", "Kizdean Gix", "Loveal S`Nez", "A Sealed List"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "15+",
+ "era": "Classic",
+ "start": ["Noxhil V`Sek", "neriakc"],
+ "rewards": ["Bandages", "Iron Ration", "Torch", "Some coin"],
+ "source": "https://wiki.project1999.com/Messages_For_Neriak",
+ "checked": "2026-12-30",
+ "about": "The necromancers of Neriak have people out in the world, and somebody has to ask them for news. The news from the Commonlands is about a hammer that lies broken in Befallen.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Talk to Noxhil V`Sek", "at": [["Noxhil V`Sek", "neriakc", [1303, -1255]]], "say": ["Hail, Noxhil V`Sek", "What menial tasks?", "What courier duties?"], "get": ["A Sealed List"], "note": "At the top of the Lodge of the Dead. Noxhil must like you at least a little (amiable)."},
+   {"do": "Talk to Kizdean Gix", "at": [["Kizdean Gix", "commons", [-162, 262]]], "say": ["Hail, Kizdean Gix", "Do you have any messages for Neriak?"], "get": ["A Sealed Letter"], "note": "By the toll booth, or walking along the southern road. Does not always have a message. Come back after a while if there is none."},
+   {"do": "Give the letter to Loveal S`Nez", "at": [["Loveal S`Nez", "neriakc", [1255, -1270]]], "give": ["A Sealed Letter"], "get": ["Bandages", "Iron Ration", "Torch", "Some coin"], "note": "On the second floor of the Lodge of the Dead. You also get experience and a better name with the Dead, but a worse one with the king's own people."}
+  ] }
+ ],
+ "unsure": "The list also names Cytodl Krish in Highpass Hold and someone in Freeport, but the wiki does not know what they give."
+}
