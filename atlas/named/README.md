@@ -260,6 +260,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `barracuda` | the corrupted barracuda of the Lake of Ill Omen |
 | `piranha` | the piranhas and the minnows: in the game they are the same fish, in two sizes |
 | `fish` | the royal fish of Lake Rathetear |
+| `unseen` | the race of invisible men: the shadowed men, Ssynthi, the Shadowman Leader, a presence, Ytyrs the Reborn. As tall as a man, but only what they hold is drawn: `gear` book for the open book of the necromancers, without it there is nothing but the name |
 | `bat` | the bats of the Greater Faydark: small, with furred bodies and wide wings |
 | `undine` | the undine spirits of the Plane of Sky |
 | `harpy` | the sprited harpies of the Plane of Sky; they hang in the air |

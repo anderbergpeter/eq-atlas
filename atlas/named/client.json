@@ -1,5 +1,5 @@
-{"about":"The body of the client that each wears: [body, dress, head, face, size, right hand, left hand, the dress of chest, arms, wrists, hands, legs and feet where they differ, the colours of helmet, chest, arms, wrists, hands, legs and feet]. from: the file of the client where a body lies, if it is not to be looked for. Drawn only where orig/people/ holds the files.",
-"from":{"TIG":"cazicthule_chr","DRA":"skyfire_chr","FDA":"airplane_chr:FDR"},
+{"about":"The body of the client that each wears: [body, dress, head, face, size, right hand, left hand, the dress of chest, arms, wrists, hands, legs and feet where they differ, the colours of helmet, chest, arms, wrists, hands, legs and feet]. from: the file of the client where a body lies, if it is not to be looked for. IVM is the race of invisible men: they stand as a man does, and only what they hold is drawn. Drawn only where orig/people/ holds the files.",
+"from":{"TIG":"cazicthule_chr","DRA":"skyfire_chr","FDA":"airplane_chr:FDR","IVM":"global_chr:HUM"},
 "who":{
 "kerafyrm":["PRI",0,0,0,65],
 "lord-nagafen":["DRA",0,0,0,5],
@@ -4082,4 +4082,4 @@
 "klok-kogrin":["ICF",0,0,0,6],
 "klok-nogolin":["ICM",0,0,0,6],
 "klok-rogalin":["ICM",0,0,0,6],
-"klok-ryre":["ICF",0,0,0,6]}}
+"klok-ryre":["ICF",0,0,0,6],"a-shadowed-man-commons":["IVM",0,0,0,6,28],"a-shadowed-man-innothule":["IVM",0,0,0,6,28],"a-shadowed-man-lavastorm":["IVM",0,0,0,6,28],"a-shadowed-man-lfaydark":["IVM",0,0,0,6,28],"a-shadowed-man-nektulos":["IVM",0,0,0,6,28],"a-shadowed-man-southkarana":["IVM",0,0,0,6,28],"ssynthi":["IVM",0,0,0,6,28],"shadowman-leader":["IVM",0,0,0,6],"a-presence":["IVM",0,0,0,6],"ytyrs-the-reborn":["IVM",0,0,0,6]}}
