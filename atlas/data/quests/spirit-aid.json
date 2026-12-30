@@ -1,0 +1,36 @@
+{
+ "id": "spirit-aid",
+ "name": "Spirit Aid",
+ "also": ["Saemey Wirewhisker", "Emylie Steelclaws", "Mrowro Wirewhisker", "Giang Yin", "Soulforge Hammer", "Purified weapons", "spiritling"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "35+",
+ "era": "Velious",
+ "start": ["Saemey Wirewhisker", "stonebrunt"],
+ "rewards": ["Soulforge Hammer", "Purified Spirit Belt", "Purified Spirit Boots", "Purified Spirit Bracer", "Purified Spirit Gloves", "Purified Spirit Helm", "Purified Spirit Leggings", "Purified Spirit Sleeves", "Purified Spirit Tunic", "Purified Crystal Claymore", "Purified Crystal Dagger", "Purified Crystal Long Sword", "Purified Crystal Scimitar", "Purified Crystal Short Sword", "Purified Crystal Star", "Purified Claymore", "Purified Dagger", "Purified Long Sword", "Purified Rapier", "Purified Scimitar", "Purified Spear", "Purified Staff", "Purified Star", "Purified Warhammer"],
+ "source": "https://wiki.project1999.com/Spirit_Aid",
+ "checked": "2026-12-30",
+ "about": "The armor and the weapons in the Tower of Frozen Shadow were made with captured souls. In Kejek they can be beaten clean again, with a hammer that a giant panda has blessed.",
+ "parts": [
+  { "title": "The hammer", "steps": [
+   {"do": "Talk to Saemey Wirewhisker", "at": [["Saemey Wirewhisker", "stonebrunt", [1293, -628]]], "say": ["Hail, Saemey Wirewhisker", "What sort of atrocities?", "What crystalline shadow substance?", "What are soul orbs?", "What is kejek spirit powder?"], "note": "In Kejek, the village of the cats in the Stonebrunt Mountains."},
+   {"do": "Talk to Emylie Steelclaws", "at": [["Emylie Steelclaws", "stonebrunt", [1363, -584]]], "say": ["Hail, Emylie Steelclaws", "What kejek forge?", "What about the purification process?"]},
+   {"do": "Kill goblins for the ore, such as an elite goblin guard", "at": [["an elite goblin guard", "permafrost"], ["goblin raider", "highkeep"], ["an inferno goblin", "soldunga"]], "get": ["Large Brick of High Quality Ore"]},
+   {"do": "Buy an Oak Shaft from [the clockwork miner]", "at": [["a clockwork miner", "akanon", [760, -155]]], "get": ["Oak Shaft"], "note": "Other smiths' merchants have it too, in East Cabilis for example."},
+   {"do": "Give the ore and the shaft to Emylie Steelclaws", "at": [["Emylie Steelclaws", "stonebrunt", [1363, -584]]], "give": ["Large Brick of High Quality Ore", "Oak Shaft"], "get": ["Kejekan Smithy Hammer"], "note": "Works at apprehensive. You also get experience and a better name with Kejek and with the Peace Keepers."},
+   {"do": "Give the hammer to Giang Yin", "at": [["Giang Yin", "stonebrunt", [1822, -1364]]], "say": ["Hail, Giang Yin"], "give": ["Kejekan Smithy Hammer"], "get": ["Soulforge Hammer"], "note": "A giant panda, level 44, who runs through the mountains and is not always there. Do not attack him. The other giant beasts keep the hammer and give nothing back. You also get experience and a better name with Kejek and with the Peace Keepers."}
+  ] },
+  { "title": "The forge", "steps": [
+   {"do": "Put the hammer and a shadow weapon or armor in a forge in [Kejek]", "at": [["", "stonebrunt", [1363, -584]]], "give": ["Soulforge Hammer"], "get": ["Purified Spirit Belt", "Purified Spirit Boots", "Purified Spirit Bracer", "Purified Spirit Gloves", "Purified Spirit Helm", "Purified Spirit Leggings", "Purified Spirit Sleeves", "Purified Spirit Tunic", "Purified Crystal Claymore", "Purified Crystal Dagger", "Purified Crystal Long Sword", "Purified Crystal Scimitar", "Purified Crystal Short Sword", "Purified Crystal Star", "Purified Claymore", "Purified Dagger", "Purified Long Sword", "Purified Rapier", "Purified Scimitar", "Purified Spear", "Purified Staff", "Purified Star", "Purified Warhammer"], "note": "Any forge will do and it never fails. Crystallized Shadow armor gives Purified Spirit armor, Crystallized Shadow weapons give Purified Crystal weapons, and Fading Shadow weapons give the plain purified ones. The things come from the Tower of Frozen Shadow. You get the hammer back every time, and a soul orb."}
+  ] },
+  { "title": "The orbs", "steps": [
+   {"do": "Kill the valley spiritling", "at": [["a valley spiritling", "stonebrunt", [-2023, -2129]]], "get": ["Valley Spiritling Stone"], "optional": true, "note": "Level 15. About one in three has the stone."},
+   {"do": "Kill the jungle spiritling", "at": [["a jungle spiritling", "stonebrunt", [-4691, 2835]]], "get": ["Jungle Spiritling Stone"], "optional": true, "note": "Level 21."},
+   {"do": "Kill the mountain spiritling", "at": [["a mountain spiritling", "stonebrunt", [2606, -2145]]], "get": ["Mountain Spiritling Stone"], "optional": true, "note": "Level 25. About one in a hundred has the stone."},
+   {"do": "Give the three stones to Saemey Wirewhisker", "at": [["Saemey Wirewhisker", "stonebrunt", [1293, -628]]], "give": ["Valley Spiritling Stone", "Jungle Spiritling Stone", "Mountain Spiritling Stone"], "get": ["Kejek Spirit Powder"], "optional": true, "note": "You get one to four."},
+   {"do": "Give a powder and a Soul Orb to Saemey Wirewhisker", "at": [["Saemey Wirewhisker", "stonebrunt", [1293, -628]]], "give": ["Kejek Spirit Powder", "Soul Orb"], "get": ["Shattered Soul Orb"], "optional": true, "note": "The orb from the Crystallized Shadow things. You also get experience and a better name with Kejek and with the Peace Keepers."},
+   {"do": "Give a powder and a Fading Soul Orb to Mrowro Wirewhisker", "at": [["Mrowro Wirewhisker", "stonebrunt", [1281, -629]]], "give": ["Kejek Spirit Powder", "Fading Soul Orb"], "get": ["Shattered Soul Orb"], "optional": true, "note": "The orb from the Fading Shadow things. You also get experience and a better name with Kejek and with the Peace Keepers."}
+  ] }
+ ],
+ "unsure": "The wiki says that the last part is broken or has never been solved. The broken orbs have no known use, so most people stop at the forge."
+}

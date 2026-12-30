@@ -1,0 +1,22 @@
+{
+ "id": "bat-fur-and-beetle-legs",
+ "name": "Bat Fur and Beetle Legs",
+ "also": ["Dzan Amo"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Dzan Amo", "paineel"],
+ "rewards": ["Spell: Cure Poison", "Spell: Divine Aura", "Spell: Flash of Light", "Spell: Lull", "Spell: Spook the Dead", "Spell: Strike", "Spell: True North", "Spell: Yaulp"],
+ "source": "https://wiki.project1999.com/Bat_Fur_and_Beetle_Legs",
+ "checked": "2026-12-30",
+ "about": "The priests of fear in Paineel pay for small parts of small animals with the first scrolls a young cleric needs.",
+ "parts": [
+  { "title": "Fur and legs", "steps": [
+   {"do": "Talk to Dzan Amo", "at": [["Dzan Amo", "paineel", [1160, 476]]], "say": ["Hail, Dzan Amo", "What service?"], "note": "In the Tabernacle of Terror."},
+   {"do": "Kill bats for two pieces of fur", "at": [["a bat", "paineel"], ["a bat", "tox"]], "get": ["Bat Fur"], "note": "In the yard for beginners in Paineel, or in the forest outside."},
+   {"do": "Kill fire beetles for two legs", "at": [["a fire beetle", "paineel"], ["a fire beetle", "tox"]], "get": ["Fire Beetle Leg"]},
+   {"do": "Give the fur and the legs to Dzan Amo", "at": [["Dzan Amo", "paineel", [1160, 476]]], "give": ["Bat Fur", "Fire Beetle Leg"], "get": ["Spell: Cure Poison", "Spell: Divine Aura", "Spell: Flash of Light", "Spell: Lull", "Spell: Spook the Dead", "Spell: Strike", "Spell: True North", "Spell: Yaulp"], "note": "You get one of the scrolls. You also get experience and a better name with the heretics. The guilds of Erudin will like you less."}
+  ] }
+ ]
+}

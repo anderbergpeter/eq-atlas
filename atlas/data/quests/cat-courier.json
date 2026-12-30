@@ -1,0 +1,22 @@
+{
+ "id": "cat-courier",
+ "name": "Cat Courier",
+ "also": ["Antus Shelbra", "Kirran Mirrah", "Karran's Head"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "15+",
+ "era": "Classic",
+ "start": ["Antus Shelbra", "paineel"],
+ "rewards": ["Experience, faction and 2 platinum"],
+ "source": "https://wiki.project1999.com/Cat_Courier",
+ "checked": "2026-12-30",
+ "about": "The heretics have a cat on Kerra Isle who sells them news. This time the cat gets a bag that smells, and it is not a present.",
+ "parts": [
+  { "title": "The bag", "steps": [
+   {"do": "Talk to Antus Shelbra", "at": [["Antus Shelbra", "paineel", [762, 829]]], "say": ["Hail, Antus Shelbra", "I am an experienced heretic."], "get": ["A Smelly Sealed Bag"], "note": "On the third floor of the Abattoir."},
+   {"do": "Give the bag to Kirran Mirrah", "at": [["Kirran Mirrah", "kerraridge", [389, -652]]], "say": ["Hail, Kirran Mirrah"], "give": ["A Smelly Sealed Bag"], "get": ["Karran's Head"], "note": "Level 14 to 16, in the first hut to the left of the way in. Not always there: a kerran awrat stands there instead, and it takes about 18 minutes. Kirran attacks when the bag is opened."},
+   {"do": "Give the head to Antus Shelbra", "at": [["Antus Shelbra", "paineel", [762, 829]]], "give": ["Karran's Head"], "get": ["Experience, faction and 2 platinum"], "note": "The heretics will like you better, the guilds of Erudin less."}
+  ] }
+ ],
+ "unsure": "The wiki lists the head right after the bag. Most likely it is on the body of Kirran, but the page does not say it."
+}

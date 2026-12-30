@@ -1,0 +1,21 @@
+{
+ "id": "azzars-dreadful-hat",
+ "name": "Azzar's Dreadful Hat Quest",
+ "also": ["Azzar Habbib", "Cave Bat Lord", "Black Lace Sash"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Velious",
+ "start": ["Azzar Habbib", "paineel"],
+ "rewards": ["Black Lace Sash"],
+ "source": "https://wiki.project1999.com/Azzar's_Dreadful_Hat_Quest",
+ "checked": "2026-12-30",
+ "about": "A huge bat has taken a hat from the head of a heretic, and the heretic is still in a bad mood about it.",
+ "parts": [
+  { "title": "The hat", "steps": [
+   {"do": "Talk to Azzar Habbib", "at": [["Azzar Habbib", "paineel", [872, -129]]], "say": ["Hail, Azzar Habbib", "What hat?"], "note": "On the lookout over the yard for beginners."},
+   {"do": "Kill the Cave Bat Lord", "at": [["Cave Bat Lord", "warrens", [-107, 801]]], "get": ["Azzar's Dreadful Hat"], "note": "Level 22, past the throne room. Comes back after 48 minutes and has the hat about one time in four. The other bats do not help it."},
+   {"do": "Give the hat to Azzar Habbib", "at": [["Azzar Habbib", "paineel", [872, -129]]], "give": ["Azzar's Dreadful Hat"], "get": ["Black Lace Sash"], "note": "You also get experience and a better name with the heretics. The guilds of Erudin will like you less. Part 2 comes next."}
+  ] }
+ ]
+}

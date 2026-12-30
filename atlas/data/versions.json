@@ -1,5 +1,44 @@
 [
  {
+  "v": "0.1.120",
+  "at": "2026-12-30T09:23Z",
+  "new": [
+   "The card of a zone shows the named first, then the quests and then the shopkeepers"
+  ]
+ },
+ {
+  "v": "0.1.119",
+  "at": "2026-12-30T09:16Z",
+  "new": [
+   "A shorter text under About"
+  ]
+ },
+ {
+  "v": "0.1.118",
+  "at": "2026-12-30T09:11Z",
+  "new": [
+   "41 new quests in Paineel, on Kerra Isle and in the Stonebrunt Mountains, 316 in all",
+   "The name and the cross stay in view while you scroll the card of a zone, a figure or a shopkeeper, on a phone too"
+  ]
+ },
+ {
+  "v": "0.1.117",
+  "at": "2026-12-30T09:05Z",
+  "new": [
+   "64 new figures: the people and monsters of Neriak's quests, in clothes sewn after pictures from the game"
+  ]
+ },
+ {
+  "v": "0.1.116",
+  "at": "2026-12-30T09:00Z",
+  "new": [
+   "Feedback is sent straight from the page, with the place and the view you are at. No GitHub account is needed, and your name is not asked for",
+   "The search finds everybody who sells a thing: one row for each zone, and a word for the zone may be added, such as peridot freeport",
+   "36 new quests in Erudin and the forest round it",
+   "Visits are counted by our own small program, without cookies"
+  ]
+ },
+ {
   "v": "0.1.115",
   "at": "2026-12-30T08:52Z",
   "new": [

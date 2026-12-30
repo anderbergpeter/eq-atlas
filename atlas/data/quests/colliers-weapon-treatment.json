@@ -1,0 +1,26 @@
+{
+ "id": "colliers-weapon-treatment",
+ "name": "Collier's Weapon Treatment",
+ "also": ["Collier", "Bloodclaw weapons", "Thick Caustic Liquid", "Slyder the Ancient"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Velious",
+ "start": ["Collier", "erudnext"],
+ "rewards": ["Bloodclaw Battle Axe", "Bloodclaw Dagger", "Bloodclaw Long Sword", "Bloodclaw Mace", "Bloodclaw Rapier", "Bloodclaw Scimitar"],
+ "source": "https://wiki.project1999.com/Collier's_Weapon_Treatment",
+ "checked": "2026-12-30",
+ "about": "A quiet guest at the inn in Erudin buys rare poisons for someone who never gives a name. The pay is a liquid that turns a plain forged weapon into one that bites.",
+ "parts": [
+  { "title": "Four poisons", "steps": [
+   {"do": "Talk to Collier", "at": [["Collier", "erudnext", [-1170, -70]]], "say": ["Hail, Collier", "What is the proposition?", "What special weapon treatment?"], "note": "On the top floor of the Vasty Deep Inn. Collier must not dislike you (indifferent or better)."},
+   {"do": "Kill Slyder the Ancient for the fang and the poison", "at": [["Slyder the Ancient", "stonebrunt", [3517, 1165]]], "get": ["Ancient Snake Fang", "Ancient Venom Sack"], "note": "Level 40, a huge snake with a strong poison. Bring a group. Does not have both every time. The emerald adder that goes along the west wall is there until Slyder comes."},
+   {"do": "Kill venomous spikefish for the poison sac", "at": [["a venomous spikefish", "kerraridge", [397, -569]]], "get": ["Venomous Spikefish Poison Sac"], "note": "Level 13. Very rare: any spikefish may be there instead."},
+   {"do": "Kill a Heretic Invader for the blood", "at": [["Heretic Invader", "stonebrunt", [-1513, -2710]], ["Heretic Invader", "stonebrunt", [-1879, 2064]]], "get": ["Necromancer Blood"], "note": "Level 24. Two places, and each comes back after an hour. The hunter Jelquar may stand there instead."},
+   {"do": "Give all four to Collier", "at": [["Collier", "erudnext", [-1170, -70]]], "give": ["Venomous Spikefish Poison Sac", "Ancient Venom Sack", "Ancient Snake Fang", "Necromancer Blood"], "get": ["Thick Caustic Liquid"], "note": "The thieves of Qeynos will like you better, its guards and merchants less. Collier leaves afterwards."}
+  ] },
+  { "title": "The weapon", "steps": [
+   {"do": "Put the liquid and a forged weapon in a forge in [Erudin]", "at": [["", "erudnext"]], "give": ["Thick Caustic Liquid"], "get": ["Bloodclaw Battle Axe", "Bloodclaw Dagger", "Bloodclaw Long Sword", "Bloodclaw Mace", "Bloodclaw Rapier", "Bloodclaw Scimitar"], "note": "Any forge will do. A forged battle axe, dagger, long sword, mace, rapier or scimitar gives the Bloodclaw weapon of the same kind. A forged warhammer does not work. The liquid is enough for one, and it can be traded."}
+  ] }
+ ]
+}

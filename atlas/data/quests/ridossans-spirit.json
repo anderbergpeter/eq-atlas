@@ -1,0 +1,25 @@
+{
+ "id": "ridossans-spirit",
+ "name": "Ridossan's Spirit",
+ "also": ["a spirit", "Ridossan the Unliving", "Ghost of Ridossan", "lizard ritualist", "Disciple Okarote", "Soulfiend Lance"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "35+",
+ "era": "Velious",
+ "start": ["a spirit", "stonebrunt"],
+ "rewards": ["Soulfiend Lance"],
+ "source": "https://wiki.project1999.com/Ridossan's_Spirit",
+ "checked": "2026-12-30",
+ "about": "A small light hovers over the grass south of Kejek and whispers about revenge. It was a knight once, and it had a lance.",
+ "parts": [
+  { "title": "The lance", "steps": [
+   {"do": "Talk to the spirit", "at": [["a spirit", "stonebrunt", [470, -39]]], "say": ["Hail, a spirit", "What form?", "I will help you get revenge", "What earlier campaign?"], "note": "In the grass between two trees, just south of Kejek."},
+   {"do": "Kill lizard ritualists for the lance", "at": [["a lizard ritualist", "cazicthule", [-65, -492]]], "get": ["Grimy Lance"], "note": "Level 30 to 31, on the small pyramid in the maze."}
+  ] },
+  { "title": "The revenge", "steps": [
+   {"do": "Give the lance to the spirit", "at": [["a spirit", "stonebrunt", [470, -39]]], "give": ["Grimy Lance"], "get": ["Idol of Fear"], "note": "The spirit takes shape as Ridossan the Unliving and runs up to Kejek. Follow him."},
+   {"do": "Kill Disciple Okarote", "at": [["Disciple Okarote", "stonebrunt", [1224, -616]]], "note": "Level 35, in Kejek. The cats and the Peace Keepers will like you less. Ridossan may vanish in the fight, but his ghost comes when Okarote is dead."},
+   {"do": "Give the idol to [the ghost of Ridossan]", "at": [["Ghost of Ridossan", "stonebrunt", [1224, -616]]], "give": ["Idol of Fear"], "get": ["Soulfiend Lance"], "note": "Hurry, the ghost stays only about a minute. You also get experience and a better name with the heretics. The guilds of Erudin will like you less."}
+  ] }
+ ]
+}

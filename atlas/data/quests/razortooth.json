@@ -1,0 +1,21 @@
+{
+ "id": "razortooth",
+ "name": "Razortooth",
+ "also": ["Feren", "Razor Tooth", "Kerran Fishingpole"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "18+",
+ "era": "Classic",
+ "start": ["Feren", "kerraridge"],
+ "rewards": ["Kerran Fishingpole"],
+ "source": "https://wiki.project1999.com/Razortooth",
+ "checked": "2026-12-30",
+ "about": "Feren sits in a boat and thinks about one fish only, the one that eats the others and bites the boat.",
+ "parts": [
+  { "title": "The fish", "steps": [
+   {"do": "Talk to Feren", "at": [["Feren", "kerraridge", [-738, -196]]], "say": ["Hail, Feren", "What fish?", "Who is Razortooth?"], "note": "In a boat near the wharf. Go aboard and talk there."},
+   {"do": "Kill Razortooth", "at": [["Razortooth", "kerraridge", [632, -533]], ["Razortooth", "kerraridge", [574, -606]], ["Razortooth", "kerraridge", [-216, -1]], ["Razortooth", "kerraridge", [-170, -288]]], "get": ["Razor Tooth"], "note": "Level 25. Very rare, a spikefish is there instead. Kill it in the water: on land the body is gone at once."},
+   {"do": "Give the remains to Feren", "at": [["Feren", "kerraridge", [-738, -196]]], "give": ["Razor Tooth"], "get": ["Kerran Fishingpole"], "note": "Works even if Feren is apprehensive. You also get experience and a better name with the cats of Kerra Isle."}
+  ] }
+ ]
+}

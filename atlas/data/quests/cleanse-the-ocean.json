@@ -1,0 +1,21 @@
+{
+ "id": "cleanse-the-ocean",
+ "name": "Cleanse the Ocean",
+ "also": ["Laoni Reista", "Nicked Coin", "Grendin Maze"],
+ "kind": "quest",
+ "classes": ["Bard", "Cleric", "Druid", "Monk", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Shaman", "Warrior"],
+ "level": "2+",
+ "era": "Classic",
+ "start": ["Laoni Reista", "erudnext"],
+ "rewards": ["A piece of patchwork armor"],
+ "source": "https://wiki.project1999.com/Cleanse_the_Ocean",
+ "checked": "2026-12-30",
+ "about": "Thieves from Qeynos swim in the bay at Erudin and carry off its holy water. They are known by the coins in their pockets.",
+ "parts": [
+  { "title": "The swimmers", "steps": [
+   {"do": "Talk to Laoni Reista", "at": [["Laoni Reista", "erudnext", [-1109, -399]]], "say": ["Hail, Laoni Reista", "I am a new knight", "I will assist with the cleansing of the ocean"], "optional": true, "note": "In the Temple of Deepwater Knights, on the first floor."},
+   {"do": "Kill swimmers until one has the coin, such as Megan Tiglin", "at": [["Megan Tiglin", "erudnext", [470, -345]], ["Lenya Wisk", "erudnext", [272, -950]], ["Cenn Lostin", "erudnext"], ["Taler Bilge", "erudnext"], ["Zip Fendil", "erudnext"], ["Grendin Maze", "erudnext", [-468, -635]]], "get": ["A Nicked Coin"], "note": "Level 2. They come in from the sea, swim to the wall beside the dock and are gone. Grendin Maze, level 9, stands on a rock south of the docks. The thieves of Qeynos will like you less.", "unsure": "Now and then Buzzlin Bornahm, level 25, stands on the rock instead. The wiki says that this one has no coin."},
+   {"do": "Give the coin to Laoni Reista", "at": [["Laoni Reista", "erudnext", [-1109, -399]]], "give": ["A Nicked Coin"], "get": ["A piece of patchwork armor"], "note": "Laoni may be apprehensive to you, but not worse. You also get a little coin. You also get experience and a better name with the Deepwater Knights."}
+  ] }
+ ]
+}

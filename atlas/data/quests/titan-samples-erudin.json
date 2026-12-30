@@ -1,0 +1,34 @@
+{
+ "id": "titan-samples-erudin",
+ "name": "Titan Samples (good)",
+ "also": ["Akbaq Salid", "Snowbeast", "Prowler of the Jungle", "Old Ghostback", "Giang Yin", "Slyder the Ancient", "Astral Cloak of the Titans"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "45+",
+ "era": "Velious",
+ "start": ["Akbaq Salid", "erudnint"],
+ "rewards": ["Astral Cloak of the Titans", "Astral Leggings of the Titans", "Scaled Robe of the Elder Serpent"],
+ "source": "https://wiki.project1999.com/Titan_Samples_(good)",
+ "checked": "2026-12-30",
+ "about": "Five spirits walk in the Stonebrunt Mountains in the shape of giant beasts. A wizard in the palace wants their hides, and turns them into clothes that hold some of their power.",
+ "parts": [
+  { "title": "Akbaq", "steps": [
+   {"do": "Talk to Akbaq Salid", "at": [["Akbaq Salid", "erudnint", [892, 761]]], "say": ["Hail, Akbaq Salid", "What samples?", "What others?", "What ancient snake?"], "note": "On the second floor of the tower of the Crimson Hands. Akbaq must not dislike you (indifferent), or you must sneak. The hand-ins work at apprehensive."}
+  ] },
+  { "title": "The cloak", "steps": [
+   {"do": "Kill Snowbeast for the sabertooth hide", "at": [["Snowbeast", "stonebrunt", [3250, 1015]], ["Snowbeast", "stonebrunt", [1696, -2524]]], "get": ["Giant White Sabertooth Hide"], "note": "Level 40. Comes at once when the right tiger is killed. Has the hide about every other time."},
+   {"do": "Kill Prowler of the Jungle for the leopard hide", "at": [["Prowler of the Jungle", "stonebrunt", [2000, 2000]]], "get": ["Giant Leopard Hide"], "note": "Level 37. Comes when the leopardess that goes along the west wall is killed. Does not have the hide every time."},
+   {"do": "Give the two cat hides to Akbaq Salid", "at": [["Akbaq Salid", "erudnint", [892, 761]]], "give": ["Giant White Sabertooth Hide", "Giant Leopard Hide"], "get": ["Astral Cloak of the Titans"], "note": "You also get experience and a better name with the wizards of Erudin."}
+  ] },
+  { "title": "The leggings", "steps": [
+   {"do": "Kill Old Ghostback for the gorilla hide", "at": [["Old Ghostback", "stonebrunt", [1734, -2702]]], "get": ["Gigantic Gorilla Hide"], "note": "Level 42. Comes in place of the gorillas in the north."},
+   {"do": "Kill Giang Yin for the panda pelt", "at": [["Giang Yin", "stonebrunt", [1822, -1364]]], "get": ["Gargantuan Panda Pelt"], "note": "Level 44, runs fast through a large part of the mountains. Comes in place of other pandas."},
+   {"do": "Give the gorilla hide and the panda pelt to Akbaq Salid", "at": [["Akbaq Salid", "erudnint", [892, 761]]], "give": ["Gigantic Gorilla Hide", "Gargantuan Panda Pelt"], "get": ["Astral Leggings of the Titans"], "note": "You also get experience and a better name with the wizards of Erudin."}
+  ] },
+  { "title": "The robe", "steps": [
+   {"do": "Kill Slyder the Ancient for the snake skin", "at": [["Slyder the Ancient", "stonebrunt", [3517, 1165]]], "get": ["Ancient Snake Skin"], "note": "Level 40, with a strong poison. Has the skin about one time in three."},
+   {"do": "Buy Platinum Thread from [Galbasi Weaver]", "at": [["Galbasi Weaver", "erudnext", [-753, -105]]], "get": ["Platinum Thread"]},
+   {"do": "Give the skin and the thread to Akbaq Salid", "at": [["Akbaq Salid", "erudnint", [892, 761]]], "give": ["Ancient Snake Skin", "Platinum Thread"], "get": ["Scaled Robe of the Elder Serpent"], "note": "You also get experience and a better name with the wizards of Erudin."}
+  ] }
+ ]
+}

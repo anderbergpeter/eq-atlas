@@ -1,0 +1,24 @@
+{
+ "id": "summoning-of-fright",
+ "name": "The Summoning of Fright",
+ "also": ["Sern Adolia", "Obretl", "Kalayia Woodwhisper", "Avatar of Fright", "Fright Forged Helm"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Sern Adolia", "paineel"],
+ "rewards": ["Fright Forged Helm"],
+ "source": "https://wiki.project1999.com/The_Summoning_of_Fright",
+ "checked": "2026-12-30",
+ "about": "Fright is the first of the three avatars that the priests in Paineel want to call. He asks for a skin, some dust, the bones of a man who failed and the breath of a goddess.",
+ "parts": [
+  { "title": "Four parts", "steps": [
+   {"do": "Talk to Sern Adolia", "at": [["Sern Adolia", "paineel", [1130, 522]]], "say": ["What duties?", "I will assist you in summoning him", "Tell me about the charred bone chips", "And tell me about the rancid vial of Tunare's Breath"], "note": "In the Tabernacle of Terror. The talk goes on from Cazic Thule Symbol Quests, but you do not have to do that first. Sern must like you at least a little (amiable)."},
+   {"do": "Kill zombies and mummies for the skin and the dust, such as a sand mummy", "at": [["a sand mummy", "sro"], ["a zombie", "commons"]], "get": ["Zombie Skin", "Embalming Dust"], "note": "Zombies have the skin. Mummies in the desert of Ro have the dust. You will most likely get both while you wait for Obretl."},
+   {"do": "Kill Obretl", "at": [["Obretl", "sro", [-371, -230]]], "get": ["Charred Bone Chips"], "note": "Level 22, a skeleton in the buried tower. Can take hours."},
+   {"do": "Kill Kalayia Woodwhisper", "at": [["Kalayia Woodwhisper", "lfaydark", [-720, 1690]]], "get": ["Vial of Tunare's Breath"], "note": "Level 22, a druid who goes a round of about seven minutes. A fae drake or a faerie maiden goes there instead most of the time."},
+   {"do": "Give all four to Sern Adolia", "at": [["Sern Adolia", "paineel", [1130, 522]]], "give": ["Zombie Skin", "Embalming Dust", "Charred Bone Chips", "Vial of Tunare's Breath"], "get": ["Mundane Helm"], "note": "You also get experience and a better name with the heretics. The guilds of Erudin will like you less."},
+   {"do": "Give the helm to the Avatar of Fright", "at": [["Avatar of Fright", "paineel"]], "give": ["Mundane Helm"], "get": ["Fright Forged Helm"], "note": "Turn around, go out through the right door and across the hall. Hurry, it does not stay long."}
+  ] }
+ ]
+}

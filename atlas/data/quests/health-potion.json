@@ -1,0 +1,23 @@
+{
+ "id": "health-potion",
+ "name": "Health Potion",
+ "also": ["Errrak Thickshank", "Graalf", "Bone Talisman", "Aviak Charm", "Tiger Skin"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Errrak Thickshank", "kerraridge"],
+ "rewards": ["Bone Talisman"],
+ "source": "https://wiki.project1999.com/Health_Potion",
+ "checked": "2026-12-30",
+ "about": "A kitten lies sick, and the shamans have asked for three things: something brave, something from the sky and something with poison in it.",
+ "parts": [
+  { "title": "Three things", "steps": [
+   {"do": "Talk to Errrak Thickshank", "at": [["Errrak Thickshank", "kerraridge", [-96, 282]]], "say": ["Hail, Errrak Thickshank", "I cannot help?", "What talismans?"]},
+   {"do": "Kill large snakes for the fang, such as a kerra snake", "at": [["a kerra snake", "erudsxing"], ["a giant snake", "blackburrow"], ["an asp", "commons"]], "get": ["Giant Snake Fang"], "note": "Large snakes in many places have it."},
+   {"do": "Kill aviaks for the charm, such as an aviak avocet", "at": [["an aviak avocet", "southkarana"]], "get": ["Aviak Charm"], "note": "In the tree houses in South Karana."},
+   {"do": "Kill a tiger for the skin", "at": [["a tiger", "kerraridge"], ["a tiger", "akanon"], ["a raging tiger", "emeraldjungle"]], "get": ["Tiger Skin"], "note": "Errrak says that it may not come from the island, but the wild tigers in the fighting pit on the island of the heretics work, level 17. There is one in the zoo in Ak'Anon too."},
+   {"do": "Give all three to Errrak Thickshank", "at": [["Errrak Thickshank", "kerraridge", [-96, 282]]], "give": ["Giant Snake Fang", "Aviak Charm", "Tiger Skin"], "get": ["Bone Talisman"], "note": "You also get experience and a better name with the cats of Kerra Isle."}
+  ] }
+ ]
+}

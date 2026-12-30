@@ -1,0 +1,33 @@
+{
+ "id": "tunic-of-ridossan",
+ "name": "Tunic of Ridossan Quest",
+ "also": ["Royal Guard Sheltuin", "Lyris Moonbane", "Driana Poxsbourne", "Goblin Janitor", "Harbinger of Bertoxxulous"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "25+",
+ "era": "Velious",
+ "start": ["Royal Guard Sheltuin", "paineel"],
+ "rewards": ["Tunic of Ridossan"],
+ "source": "https://wiki.project1999.com/Tunic_of_Ridossan_Quest",
+ "checked": "2026-12-30",
+ "about": "The heretics have found out who arms the kobolds, and now they want the kobolds gone. The plague bringers in the sewers of Qeynos know how.",
+ "parts": [
+  { "title": "The chest", "steps": [
+   {"do": "Talk to Royal Guard Sheltuin", "at": [["Royal Guard Sheltuin", "paineel", [1308, 685]]], "say": ["What more important task?", "I will be the knight."], "get": ["Heavy Locked Chest"], "note": "Comes after Cold Iron."},
+   {"do": "Give the chest to Lyris Moonbane", "at": [["Lyris Moonbane", "qcat", [301, -445]]], "say": ["What assignment?", "What goblin source?", "What green river sludge?", "What portion of an experimental nature?"], "give": ["Heavy Locked Chest"], "get": ["Thick Glass Jar"], "note": "In the sewers under Qeynos. The jar is a bag with four places."}
+  ] },
+  { "title": "Four filthy things", "steps": [
+   {"do": "Kill the Goblin Janitor for two vile substances", "at": [["Goblin Janitor", "runnyeye", [-186, 111]]], "get": ["A Vile Substance"], "note": "Level 6, on the second level of Runnyeye. Has one each time."},
+   {"do": "Pick up [the green river sludge]", "at": [["Green river sludge", "feerrott", [135, 705]]], "get": ["Green river sludge"], "note": "On the bottom of the river, near Oggok."},
+   {"do": "Kill [magicians] in Najena for three pouches", "at": [["a magician", "najena"]], "get": ["Reagent pouch"]},
+   {"do": "Give the three pouches to Driana Poxsbourne", "at": [["Driana Poxsbourne", "freportw", [1372, -330]]], "say": ["Hail, Driana Poxsbourne"], "give": ["Reagent pouch"], "get": ["Putrid substance"], "note": "In the sewers under West Freeport. The plague bringers will like you better, the guards of Qeynos less."},
+   {"do": "Put the four things in the jar in [the sewers]", "at": [["", "qcat"]], "give": ["A Vile Substance", "Green river sludge", "Putrid substance"], "get": ["Sealed Jar"], "note": "Press Combine."},
+   {"do": "Give the full jar to Lyris Moonbane", "at": [["Lyris Moonbane", "qcat", [301, -445]]], "give": ["Sealed Jar"], "get": ["Harbinger of Bertoxxulous"]},
+   {"do": "Tell Lyris Moonbane", "at": [["Lyris Moonbane", "qcat", [301, -445]]], "say": ["I will deliver the substance."], "optional": true, "note": "Then Lyris says where to pour it."}
+  ] },
+  { "title": "The water", "steps": [
+   {"do": "Give the jar to [the spring in the Warrens]", "at": [["river source", "warrens", [355, -535]]], "give": ["Harbinger of Bertoxxulous"], "get": ["Empty Jar"], "note": "Where the kobolds get their water. Hand it over as you would to a person."},
+   {"do": "Give the empty jar to Royal Guard Sheltuin", "at": [["Royal Guard Sheltuin", "paineel", [1308, 685]]], "give": ["Empty Jar"], "get": ["Tunic of Ridossan"], "note": "You also get experience and a better name with the heretics. The guilds of Erudin will like you less."}
+  ] }
+ ]
+}

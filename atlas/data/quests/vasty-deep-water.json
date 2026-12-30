@@ -1,0 +1,32 @@
+{
+ "id": "vasty-deep-water",
+ "name": "Vasty Deep Water",
+ "also": ["Nolusia Finharn", "Moodoro Finharn", "Flynn Merrington", "Tol Nicelot", "Erud's Tonic"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Rarnan Lapice", "erudnext"],
+ "rewards": ["Splintering Club"],
+ "source": "https://wiki.project1999.com/Vasty_Deep_Water",
+ "checked": "2026-12-30",
+ "about": "A sister saved a brother from the executioner with a spell and a lie. Now he sells the holy water of Erudin in Qeynos, together with a halfling who has to go.",
+ "parts": [
+  { "title": "The brother who did not die", "steps": [
+   {"do": "Talk to Rarnan Lapice", "at": [["Rarnan Lapice", "erudnext", [-725, -85]]], "say": ["Hail, Rarnan Lapice", "I am a cleric of Quellious."], "optional": true, "note": "Outside the Temple of Divine Light. The same talk begins Library Book."},
+   {"do": "Talk to Tol Nicelot", "at": [["Tol Nicelot", "erudnext", [-1096, -232]]], "say": ["Hail, Tol Nicelot", "Did you know Moodoro?", "Who is Nolusia?"], "optional": true, "note": "In the library."},
+   {"do": "Talk to Nolusia Finharn at night", "at": [["Nolusia Finharn", "erudnext", [-1110, -105]], ["Nolusia Finharn", "erudnint", [695, 651]]], "say": ["Hail, Nolusia Finharn", "Who is your brother?", "Who is Flynn?", "What business?", "What doppelganger?", "Yes, I will help."], "note": "Outside the Vasty Deep Inn at night. By day Nolusia is in the palace and does not talk about it."}
+  ] },
+  { "title": "The bottles", "steps": [
+   {"do": "Buy two Innoruuk's Kiss of Death from Geoard Bluehawk", "at": [["Geoard Bluehawk", "erudnext", [-1175, -331]]], "get": ["Innoruuk's Kiss of Death"], "note": "About 5 silver each. You can carry one at a time, so do this and the next step once now and once later."},
+   {"do": "Give a bottle to Sinnkin Highbrow", "at": [["Sinnkin Highbrow", "erudnext", [-1053, -255]]], "give": ["Innoruuk's Kiss of Death"], "get": ["Erud's Tonic"], "note": "On the third floor of the library."},
+   {"do": "Give the tonic to Nolusia Finharn", "at": [["Nolusia Finharn", "erudnext", [-1110, -105]]], "give": ["Erud's Tonic"], "get": ["Erud's Tonic"], "note": "You get another tonic back, with poison on the seal. This one can be traded. You also get experience and a better name with the enchanters of Erudin."}
+  ] },
+  { "title": "Qeynos", "steps": [
+   {"do": "Give an ordinary tonic to Moodoro Finharn", "at": [["Moodoro Finharn", "qeynos2", [165, 325]]], "say": ["Hail, Moodoro Finharn", "What about Erud's Tonic?"], "give": ["Erud's Tonic"], "get": ["1 copper"], "optional": true, "note": "Outside Crow's. This is the second tonic from Sinnkin, not the poisoned one."},
+   {"do": "Give the poisoned tonic to Flynn Merrington", "at": [["Flynn Merrington", "qeynos2", [35, 340]]], "give": ["Erud's Tonic"], "get": ["Label of Erud's Tonic"], "note": "Inside Crow's. The merchants and guards of Qeynos will like you better, the thieves less."},
+   {"do": "Give the label to Nolusia Finharn", "at": [["Nolusia Finharn", "erudnext", [-1110, -105]]], "give": ["Label of Erud's Tonic"], "get": ["Splintering Club"], "note": "You get a small weapon and a few coins. You also get experience and a better name with the enchanters of Erudin."}
+  ] }
+ ],
+ "unsure": "The wiki page is not finished. It names a rusty long sword as another possible reward."
+}

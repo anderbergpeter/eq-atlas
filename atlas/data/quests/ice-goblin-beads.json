@@ -1,0 +1,23 @@
+{
+ "id": "ice-goblin-beads",
+ "name": "Ice Goblin Beads",
+ "also": ["Josper Kenshed", "Goblin Ice Necklace", "Servant's Staff"],
+ "kind": "quest",
+ "classes": ["Enchanter", "Magician", "Necromancer", "Wizard"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Josper Kenshed", "erudnint"],
+ "rewards": ["Servant's Staff", "7 gold"],
+ "source": "https://wiki.project1999.com/Ice_Goblin_Beads",
+ "checked": "2026-12-30",
+ "about": "A wizard under the hot sun of Erudin works on a great creation, and needs the beads of ice goblins for it. It turns out to be something to drink.",
+ "parts": [
+  { "title": "The beads", "steps": [
+   {"do": "Talk to Josper Kenshed", "at": [["Josper Kenshed", "erudnint", [910, 740]]], "say": ["Hail, Josper Kenshed", "I am a servant of wizardry.", "I can collect components."], "get": ["Bag for Ice Necklaces"], "note": "In the tower of the Crimson Hands."},
+   {"do": "Kill ice goblins for six necklaces, such as an ice goblin whelp", "at": [["an ice goblin whelp", "everfrost"], ["an ice goblin scout", "everfrost"], ["ice goblin diver", "everfrost"]], "get": ["Goblin Ice Necklace"], "note": "Level 1 to 3 near Halas. About one in four has it."},
+   {"do": "Put the six necklaces in the bag in [Everfrost]", "at": [["", "everfrost"]], "give": ["Goblin Ice Necklace"], "get": ["Bag of Ice Necklaces"], "note": "Press Combine."},
+   {"do": "Give the full bag to Josper Kenshed", "at": [["Josper Kenshed", "erudnint", [910, 740]]], "give": ["Bag of Ice Necklaces"], "get": ["Servant's Staff", "7 gold"], "note": "You also get experience and a better name with the wizards of Erudin."}
+  ] }
+ ],
+ "unsure": "A player with amiable faction lost two bags and got nothing, so it seems that Josper must like you better than that."
+}

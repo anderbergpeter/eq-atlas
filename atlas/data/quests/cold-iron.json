@@ -1,0 +1,28 @@
+{
+ "id": "cold-iron",
+ "name": "Cold Iron",
+ "also": ["Royal Guard Sheltuin", "Smithy Rrarrgin", "Keletha Nightweaver", "erudite traveler", "Eichvul", "Leggings of Ridossan"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "20+",
+ "era": "Velious",
+ "start": ["Royal Guard Sheltuin", "paineel"],
+ "rewards": ["Leggings of Ridossan"],
+ "source": "https://wiki.project1999.com/Cold_Iron",
+ "checked": "2026-12-30",
+ "about": "The kobolds under Odus have weapons of a metal that does not exist there. Somebody carries it to them, and somebody else pays for it.",
+ "parts": [
+  { "title": "The crate", "steps": [
+   {"do": "Talk to Royal Guard Sheltuin", "at": [["Royal Guard Sheltuin", "paineel", [1308, 685]]], "say": ["I wish an audience with the Overlord", "I am interested.", "What fool?"], "note": "In the palace of Paineel."},
+   {"do": "Kill Smithy Rrarrgin", "at": [["Smithy Rrarrgin", "warrens", [659, -856]]], "get": ["Large Empty Crate"], "note": "Level 14. There about one time in ten, looked at again every 20 minutes, and does not always have the crate."},
+   {"do": "Give the crate to Royal Guard Sheltuin", "at": [["Royal Guard Sheltuin", "paineel", [1308, 685]]], "give": ["Large Empty Crate"], "get": ["Envelope with dust sample"]},
+   {"do": "Give the envelope to Keletha Nightweaver", "at": [["Keletha Nightweaver", "paineel", [734, 861]]], "give": ["Envelope with dust sample"], "get": ["Heretic's Report"], "note": "In the Abattoir."},
+   {"do": "Give the report to Royal Guard Sheltuin", "at": [["Royal Guard Sheltuin", "paineel", [1308, 685]]], "give": ["Heretic's Report"], "note": "Now you are told to find the courier and the one who sells the ore."}
+  ] },
+  { "title": "Two heads", "steps": [
+   {"do": "Kill the erudite traveler", "at": [["erudite traveler", "qeytoqrg", [3489, 1039]]], "get": ["Courier's Head", "Crate full of Ore"], "note": "Level 20, by the lake in Qeynos Hills. The crate weighs 30."},
+   {"do": "Kill Eichvul", "at": [["Eichvul", "everfrost", [2816, -6278]]], "get": ["Supplier's Head", "Sealed Letter"], "note": "Level 22, in a tower near the way in to Permafrost. Two goblins come to help."},
+   {"do": "Give all four to Royal Guard Sheltuin", "at": [["Royal Guard Sheltuin", "paineel", [1308, 685]]], "give": ["Courier's Head", "Crate full of Ore", "Supplier's Head", "Sealed Letter"], "get": ["Leggings of Ridossan"], "note": "You also get experience and a better name with the heretics. The guilds of Erudin will like you less. The next part is Tunic of Ridossan Quest."}
+  ] }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "inert-potion",
+ "name": "Inert Potion Quest",
+ "also": ["Toresian Fhabel", "Slansin", "Slansin Denvin", "Inert Potion"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Toresian Fhabel", "erudnint"],
+ "rewards": ["Experience and faction"],
+ "source": "https://wiki.project1999.com/Inert_Potion_Quest",
+ "checked": "2026-12-30",
+ "about": "An enchanter in the palace sends you downstairs with a bottle. The one who takes it is not always the one it was meant for, and that is why people carry so many of them.",
+ "parts": [
+  { "title": "The bottle", "steps": [
+   {"do": "Talk to Toresian Fhabel", "at": [["Toresian Fhabel", "erudnint", [727, 804]]], "say": ["Hail, Toresian Fhabel", "I will study enchantment", "I wish to assist Toresian"], "get": ["Inert Potion"], "note": "Toresian must like you at least a little (amiable). The second line makes Slansin come, the third gives you the bottle."},
+   {"do": "Give the bottle to Slansin", "at": [["Slansin", "erudnint", [683, 575]]], "give": ["Inert Potion"], "get": ["Experience and faction"], "note": "Downstairs in Vials of Vitality. If it is a merchant with a cloth cap, the heretics like you better and Erudin less, and Slansin is gone. If the name is Slansin Denvin you get a better name with thieves, smugglers and the Freeport Militia, and can give more bottles as long as Denvin stays, at least twenty minutes."}
+  ] }
+ ],
+ "unsure": "Which of the two comes is chance. One player gave away about twenty bottles before Denvin came."
+}
