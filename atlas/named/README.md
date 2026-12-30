@@ -296,6 +296,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `othmir` | the otters of Cobalt Scar in their white hooded coats; `hat`: a tall black hat and a chequered waistcoat instead, as Chief Kalan and his kin |
 | `bulthar`, `walrus` | the horned beasts of Cobalt Scar, and the walruses of the Eastern Wastes |
 | `manticore`, `geonid` | the red faced lion with a scorpion's tail of the Eastern Wastes, and the people of rock and crystal in the Crystal Caverns and the Wakening Land |
+| `drachnid`, `elephant`, `swordfish` | the drachnid spy of Firiona Vie, a grey green man grown out of a black spider with red bands, `gear` elf for the points of his ears; the elephants of the Karanas; the lancers of Kedge Keep |
 | `goblin` | the goblins of Solusek's Eye; `gear` sword |
 | `goblin-kunark` | the goblins of Droga and Nurga; `gear` shell (plates of ridged horn) or paint (a painted mask and cuffs) |
 | `firegiant` | King Tranix and his court in Nagafen's Lair; `gear` skirt, sword |
