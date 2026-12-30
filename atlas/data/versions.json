@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.130",
+  "at": "2026-12-30T11:23Z",
+  "new": [
+   "The list of quests says how many there are",
+   "A quest with several rewards shows the item window of each of them under the mouse, side by side"
+  ]
+ },
+ {
   "v": "0.1.129",
   "at": "2026-12-30T11:18Z",
   "new": [
