@@ -234,7 +234,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `flower` | Posie the Librarian and the man eating plants of Kunark |
 | `ratman` | the Chetari and the Paebala of the Dragon Necropolis; `gear` vest, hook |
 | `ulthork`, `seahorse` | Ulth the Enraged and Fellspine of the Siren's Grotto |
-| `armor`, `lycanthrope` | Narmak Berreka, a suit of plate with nobody in it, and Xalgoti of the Tower of Frozen Shadow |
+| `armor`, `lycanthrope` | Narmak Berreka, a suit of plate with nobody in it (`crest`: banded with rust, a red crest on the helm, no shield, as the Armor of Zek), and Xalgoti of the Tower of Frozen Shadow |
 | `werewolf` | Grimtooth, Garou and the werewolves of the Karanas, the Commonlands and Castle Mistmoore |
 | `elemental` | Master Yael and Ixiblat Fer |
 | `djarn` | Efreeti Lord Djarn and the reckless efreeti: they hang in the air inside their own model, so the map still puts y = 0 on the floor |
@@ -289,11 +289,13 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `elf-lady` | the women of Felwithe (`band`, `skirt`, `girdle`; or `coat`, `skirt`, `pendant`, `hems`, `headcloth`) and of Erudin (`halter`, `sleeves`, `gloves`, `rings`, `skirt`, `border`, `belt`, `circlet`) |
 | `ranger-lady` | women in leather: wood elves (`halter`, `tights`; or `corset`, `sleeves`, `bracers`, `trousers`, `boots`), dark elves (`coat`, `gilt`, `slashed`), humans (`corset`, `gloves`, `trousers`, `wraps`, `shoes`), the women among the monks (`bandeau`) and `mail` |
 | `barbarian-lady` | the women of Halas: `top`, `skirt`, `belt`, `shoes`; or `wrap`, `rings`, `tartan`, `boots`, `paint`; armed `leather` or `cuirass`, `greaves`, `edge`, `trews` |
-| `dwarf-man`, `dwarf-lady` | Kaladim: `shirt`, `overall`, `plaid`, `stockings`, `shoes`, or `vest`, `wraps`, `belt`, `trousers`; she `shirt`, `smock`, `flaps`, `trousers`, `fur`, `boots`, or `vest`, `yoke`, `gloves`. Thurgadin: `tee`, `furvest`, `bandages`, `cuffs`, `tattoo`; she `tank`, `sleeves`, `belt`, `shorts`, `hose`, `necklace` |
+| `dwarf-man`, `dwarf-lady` | Kaladim: `shirt`, `overall`, `plaid`, `stockings`, `shoes`, or `vest`, `wraps`, `belt`, `trousers`; she `shirt`, `smock`, `flaps`, `trousers`, `fur`, `boots`, or `vest`, `yoke`, `gloves`. Thurgadin: `tee`, `furvest`, `bandages`, `cuffs`, `tattoo`; she `tank`, `sleeves`, `belt`, `shorts`, `hose`, `necklace`, or `gown` and `hat` |
 | `fighter` | men of the towns who go armed: `cuirass` and `banded`, or `hauberk` and `mailhose`, or `chain`, `trousers` and `greaves`; `belt`, `bracers`, `shoes`, `boots`; the monks: `gi` and `harness` |
 | `guard` | the town watch: `qeynos`, `highpass` or `freeport`; `boots` (Qeynos and Highpass), `helm`, `sword`, `shield` |
 | `ogress`, `trollwoman` | the women of Oggok and Grobb; `ogress` has `gear` tunic, hide, mesh, none is the dress of the shops; `trollwoman` is built on `troll` (`troll(name, { lady: true })`) and is bald as he is |
-| `othmir` | the otters of Cobalt Scar in their white hooded coats |
+| `othmir` | the otters of Cobalt Scar in their white hooded coats; `hat`: a tall black hat and a chequered waistcoat instead, as Chief Kalan and his kin |
+| `bulthar`, `walrus` | the horned beasts of Cobalt Scar, and the walruses of the Eastern Wastes |
+| `manticore`, `geonid` | the red faced lion with a scorpion's tail of the Eastern Wastes, and the people of rock and crystal in the Crystal Caverns and the Wakening Land |
 | `goblin` | the goblins of Solusek's Eye; `gear` sword |
 | `goblin-kunark` | the goblins of Droga and Nurga; `gear` shell (plates of ridged horn) or paint (a painted mask and cuffs) |
 | `firegiant` | King Tranix and his court in Nagafen's Lair; `gear` skirt, sword |
