@@ -189,7 +189,7 @@ the named are larger than their race. The sizes were checked against pictures wi
 
 `node atlas/named/tools/build.mjs [body …]` sculpts the bodies and writes `models/`. No packages are needed.
 A body is a file in `tools/bodies/` that puts together soft shapes with `tools/sculpt.mjs`. `dragonkit.mjs` builds
-every dragon, with or without wings, `headkit.mjs` holds the heads, one for each colour, `brutekit.mjs` the giants and `giantkit.mjs` plain people, men, women and dwarves. `wearkit.mjs` has clothes for them and `iksarkit.mjs` the head and scales of an iksar, `frogkit.mjs` frogloks, alive and dead, `furkit.mjs` fur, `beastkit.mjs` four-legged beasts with paws and a coat, `folkkit.mjs` slender men and women with hair, breeches, shoes and clothes that follow the body (`over`), `wingkit.mjs` the wings of birds, bats and insects, so a new kin is mostly a list of
+every dragon, with or without wings, `headkit.mjs` holds the heads, one for each colour, `brutekit.mjs` the giants and `giantkit.mjs` plain people, men, women and dwarves. `wearkit.mjs` has clothes for them and `iksarkit.mjs` the head and scales of an iksar, `frogkit.mjs` frogloks, alive and dead, `furkit.mjs` fur, `dresskit.mjs` a chest of clothes with patterns for the peoples of the towns, `beastkit.mjs` four-legged beasts with paws and a coat, `folkkit.mjs` slender men and women with hair, breeches, shoes and clothes that follow the body (`over`), `wingkit.mjs` the wings of birds, bats and insects, so a new kin is mostly a list of
 lengths and colours. In `giantkit.mjs` `slope` says how much the shoulders slope (0 for beasts with arms of their own) and `full` how broad a woman's ribs and shoulders are (less for fairies).
 `stancekit.mjs` gives a body its stance: `pose` in the options of `giant`, `brute`, `man` or `lady` (`EASY`, `READY`, `GRACE`, `DRESS`, `ROBED`,
 `BRUTE`, `CROUCH`, or your own) turns the bones when the model is built, with the feet kept on the ground. Sculpt the body upright; whatever it wears follows.
@@ -229,7 +229,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `treant`, `satyr`, `unicorn`, `totem`, `brownie` | Fayl Everstrong and the other treants, Prince Thirneg, Galiel Spirithoof, Undogo Digolo and Ordro of the Plane of Growth; Lithiniath |
 | `icekobold`, `gargoyle` | the Icepaw kobolds and the gargoyles of Velketor's Labyrinth |
 | `raptor`, `drixie`, `holgresh` | Rapticor, Lord Prismwing and Grand Vizier Poolakacha`tei of the Wakening Land |
-| `halfling` | Bristlebane and the thieves of the Plane of Mischief; `gear` tunic, bowl (smooth hair), or laced, vest, sash, gloves, hat, mask, short |
+| `halfling` | Bristlebane and the thieves of the Plane of Mischief; `gear` tunic, bowl (smooth hair), or laced, vest, sash, gloves, hat, mask, short; the shopkeepers of Rivervale coat, waistcoat, bow, thin |
 | `flower` | Posie the Librarian and the man eating plants of Kunark |
 | `ratman` | the Chetari and the Paebala of the Dragon Necropolis; `gear` vest, hook |
 | `ulthork`, `seahorse` | Ulth the Enraged and Fellspine of the Siren's Grotto |
@@ -248,7 +248,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `gorilla`, `yeti`, `bigfoot` | The Tangrin and, with raw patches (`rot`), Gullerback; Halara; Boogoog |
 | `griffin`, `centaur`, `aviak`, `bear` | Callowwing, Kroldir Thunderhoof, Knari Morawk, Iceberg and Bristletoe |
 | `fairy` | Mina Glimmerwing (with the gear `gown`) and Whimsy Larktwitter |
-| `barbarian`, `person-ranger`, `gnome-mage` | Martar and Karg IceBear, Marik Clubthorn and Brother Qwinn; Holly Windstalker and Atwin Keladryn; Jennus Lyklobar; the barbarian's `gear` axes, vest, kilt, and for Hadden tartan, woad (the blue paint) and pole |
+| `barbarian`, `person-ranger`, `gnome-mage` | Martar and Karg IceBear, Marik Clubthorn and Brother Qwinn; Holly Windstalker and Atwin Keladryn; Jennus Lyklobar; the barbarian's `gear` axes, vest, kilt, and for Hadden tartan, woad (the blue paint) and pole; the shopkeepers of Halas shirt, apron, tartan |
 | `troll`, `mummy` | Zahal the Vile and every troll man: no neck, the head thrust forward, the belly the widest, `gear` sword or cleaver in the hand; Rahotep |
 | `tad` | the froglok tads of the swamps: a flat head, two front legs and a finned tail |
 | `sarnak-warrior` | the captains, foremen and masters of Chardok, The Kly; `gear` blade |
@@ -284,6 +284,12 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `townsman` | the men who keep a shop, a man of 8.0 at `size` 1.24; `gear` tunic or shirt, apron (crest), vest, jerkin, scroll, cord, sash, cuffs, knee or long (breeches), shoes, boots, gaiters, straps, hair short, bowl or mane, `elf` ears, `bare` breast, beard, tache, goatee, patch, axe, bow, shield; on a shirt with long breeches: `studs` (rows of studs, a red laced strip and stripes, the leather of the dark elves), `yoke` (pale strips and a red piece, their chain), `star` (of a crusader) |
 | `townswoman` | the women who keep a shop, 8.0 at `size` 1.29; `gear` blouse, bodice, skirt, apron, sash, buckle, drape, jacket, ends (of the sash), corset, collar, breeches, hair long or bob (fringe), diadem, choker, flute, `elf` ears, `gilt` (bands of gold on corset and breeches), `hose` |
 | `shortman`, `shortwoman` | the same clothes on dwarves and coldain, 5.5 at `size` .93; the men have a `longbeard` too |
+| `elf-man` | the men of Neriak (`shirt`, `bib`, `trousers`, `boots`; or `doublet`, `hose`, `tails`), of Felwithe (`coat`, `girdle`, `loincloth`, `sandals`; or `quilt`, `bracers`, `trousers`, `shoes`) and of Kelethin (`smock`, `armbands`; or `tunic`, `tree`, `stripes`, `hose`, and `sleeves` of another colour) |
+| `elf-lady` | the women of Felwithe (`band`, `skirt`, `girdle`; or `coat`, `skirt`, `pendant`, `hems`, `headcloth`) and of Erudin (`halter`, `sleeves`, `gloves`, `rings`, `skirt`, `border`, `belt`, `circlet`) |
+| `ranger-lady` | women in leather: wood elves (`halter`, `tights`; or `corset`, `sleeves`, `bracers`, `trousers`, `boots`), dark elves (`coat`, `gilt`, `slashed`), humans (`corset`, `gloves`, `trousers`, `wraps`, `shoes`) and `mail` |
+| `barbarian-lady` | the women of Halas: `top`, `skirt`, `belt`, `shoes`; or `wrap`, `rings`, `tartan`, `boots`, `paint`; armed `leather` or `cuirass`, `greaves`, `edge`, `trews` |
+| `dwarf-man`, `dwarf-lady` | Kaladim: `shirt`, `overall`, `plaid`, `stockings`, `shoes`, or `vest`, `wraps`, `belt`, `trousers`; she `shirt`, `smock`, `flaps`, `trousers`, `fur`, `boots`, or `vest`, `yoke`, `gloves`. Thurgadin: `tee`, `furvest`, `bandages`, `cuffs`, `tattoo`; she `tank`, `sleeves`, `belt`, `shorts`, `hose`, `necklace` |
+| `fighter` | men of the towns who go armed: `cuirass` and `banded`, or `chain`, `trousers` and `greaves`; `belt`, `bracers`, `shoes`, `boots` |
 | `ogress`, `trollwoman` | the women of Oggok and Grobb; `ogress` has `gear` tunic, hide, mesh, none is the dress of the shops; `trollwoman` is built on `troll` (`troll(name, { lady: true })`) and is bald as he is |
 | `othmir` | the otters of Cobalt Scar in their white hooded coats |
 | `goblin` | the goblins of Solusek's Eye; `gear` sword |
