@@ -1,0 +1,30 @@
+// every panel of the atlas on a phone, one picture and one probe each: node phone-tour.mjs <size>
+import { phone } from './phone.mjs';
+const size = process.argv[2] || 'mid'; const p = await phone('http://localhost:8141/atlas/?q=0', size); const { ev, shot, sleep } = p;
+const ALL = 'header, #panel, footer, #here, #about, #about > div, #storeys, #help, #say, #note, #hits, .nf-tip, #stick, #intro';
+const report = async (state, wait = 900) => {
+  await sleep(wait); await shot(`${size}-${state}`);
+  const r = await ev(`__probe(${JSON.stringify(ALL)})`);
+  const ov = await ev(`[['header','#panel'],['header','#storeys'],['header','#note'],['header','#help'],['header','#say'],['#panel','footer'],['#panel','#storeys'],['#panel','#note'],['#note','footer'],['#here','footer'],['#about','footer'],['#about','#here'],['#stick','footer'],['#stick','#here'],['#stick','#note'],['#stick','#panel'],['#help','footer'],['#say','footer'],['#hits','footer'],['#about > div','header'],['#storeys','footer'],['#storeys','#here']].map(([a,b]) => [a,b,__over(a,b)]).filter(x => x[2])`);
+  console.log(`== ${state}`); if (Array.isArray(r)) for (const x of r) console.log(`  ${x.kind}: ${x.el} ${x.px}px "${x.text}"`); else console.log(r); if (Array.isArray(ov) && ov.length) console.log('  overlap: ' + ov.map((o) => o.join(' ')).join('; '));
+};
+await report('01-start', 2000);
+await ev(`document.querySelector('#q').focus()`); await ev(`(()=>{const q=document.querySelector('#q'); q.value='the'; q.dispatchEvent(new Event('input'));return 1})()`); await report('02-search');
+await ev(`(()=>{const q=document.querySelector('#q'); q.value=''; q.dispatchEvent(new Event('input')); q.blur(); return 1})()`);
+await ev(`atlas.ui.zone('qeynos')`); await report('03-zone');
+await ev(`atlas.ui.planes()`); await report('04-planes');
+await ev(`atlas.ui.mob(atlas.mobs.find('lord-nagafen'))`); await report('05-named', 2000);
+await ev(`(()=>{const a=document.querySelector('#panel [data-nf-item]'); if(a) a.scrollIntoView({block:'center'}); return 1})()`); await sleep(500);
+await ev(`(()=>{const a=document.querySelector('#panel [data-nf-item]'); if(!a) return 'none'; a.dispatchEvent(new PointerEvent('pointerdown',{pointerType:'touch',bubbles:true})); a.click(); return a.dataset.nfItem})()`); await report('06-item');
+await ev(`atlas.ui.hide()`);
+await ev(`document.querySelector('#b-help').click()`); await report('07-help'); await ev(`document.querySelector('#b-help').click()`);
+await ev(`document.querySelector('#b-say').click()`); await report('08-feedback'); await ev(`document.querySelector('#sayno').click()`);
+await ev(`document.querySelector('#about summary').click()`); await report('09-about', 1500); await ev(`document.querySelector('#about').open = false`);
+await ev(`(()=>{const f=document.querySelector('footer'); f.scrollLeft=9999; return f.scrollWidth - f.clientWidth})()`); await report('10-toolbar-end'); await ev(`document.querySelector('footer').scrollLeft=0`);
+await ev(`atlas.go('soldunga')`); await sleep(4000); await report('11-dungeon', 3000);
+await ev(`atlas.ui.zone('soldunga')`); await report('12-dungeon-card');
+await ev(`atlas.ui.hide(); atlas.home && atlas.leave && atlas.leave()`); await sleep(2500);
+await ev(`atlas.go('commons')`); await sleep(3500); await ev(`document.querySelector('#b-walk').click()`); await report('13-walk', 4000);
+await ev(`atlas.ui.zone('commons')`); await report('14-walk-card');
+if (p.errors.length) console.log('page errors: ' + p.errors.slice(0, 5).join(' | ').slice(0, 800));
+await p.close(); process.exit(0);

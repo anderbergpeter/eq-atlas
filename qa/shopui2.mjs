@@ -1,0 +1,17 @@
+const t = (await (await fetch('http://127.0.0.1:9760/json')).json()).find((x) => x.type === 'page'); const ws = new WebSocket(t.webSocketDebuggerUrl); await new Promise((r) => (ws.onopen = r));
+let id = 0; const pend = new Map(); ws.onmessage = (m) => { const d = JSON.parse(m.data); if (d.id) { pend.get(d.id)?.(d); pend.delete(d.id); } };
+const send = (method, params = {}) => new Promise((r) => { const i = ++id; pend.set(i, r); ws.send(JSON.stringify({ id: i, method, params })); });
+const ev = async (js) => { const r = await send('Runtime.evaluate', { expression: js, awaitPromise: true, returnByValue: true }); if (r.result?.exceptionDetails) return 'ERR ' + (r.result.exceptionDetails.exception?.description || '').slice(0, 300); return r.result?.result?.value; };
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+import fs from 'node:fs'; const shot = async (n) => { await ev('atlas.frame(); 1'); const s = await send('Page.captureScreenshot', { format: 'jpeg', quality: 75 }); fs.writeFileSync(`qa/pics/shot/${n}.jpg`, Buffer.from(s.result.data, 'base64')); };
+const key = async (code, k, vk) => { await send('Input.dispatchKeyEvent', { type: 'keyDown', code, key: k, windowsVirtualKeyCode: vk }); await send('Input.dispatchKeyEvent', { type: 'keyUp', code, key: k, windowsVirtualKeyCode: vk }); };
+const size = async (w, h, mobile) => { await send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile }); await send('Emulation.setTouchEmulationEnabled', { enabled: mobile }); };
+await send('Runtime.enable'); await send('Page.enable');
+await ev(`document.getElementById('qahide')?.remove(); atlas.walk.stop(); atlas.rig.setFree(false); 1`);
+await size(375, 812, true); await send('Page.reload'); await sleep(3000); for (let i = 0; i < 150 && (await ev('!!(window.atlas?.ready && atlas.mobs?.ready)')) !== true; i++) await sleep(300);
+console.log('phone list', await ev(`(async () => { const e = atlas.mobs.list.find((x) => x.shop && x.name === 'Barthal'); atlas.ui.mob(e); await new Promise((r) => setTimeout(r, 3000)); const at = document.querySelector('[data-facts]'); let n = at; while (n && !(n.scrollHeight > n.clientHeight + 4 && /auto|scroll/.test(getComputedStyle(n).overflowY))) n = n.parentElement; const rows = at.textContent.replace(/\\s+/g, ' ').slice(0, 160); const r = n && n.getBoundingClientRect(); const o = { rows: at.querySelectorAll('li, tr, button, .row').length, text: rows, scroller: n && (n.id || n.className), view: n && n.clientHeight, full: n && n.scrollHeight, box: r && [Math.round(r.top), Math.round(r.bottom)] }; if (n) n.scrollTop = 250; return JSON.stringify(o); })()`));
+await sleep(800); await shot('s-phone-scrolled');
+console.log('phone more', await ev(`(async () => { const b = [...document.querySelectorAll('button')].find((x) => x.textContent.trim() === 'More'); b.click(); await new Promise((r) => setTimeout(r, 1200)); const s = document.querySelector('#b-shops'), r = s.getBoundingClientRect(); return JSON.stringify({ shown: r.width > 0, box: [Math.round(r.left), Math.round(r.top), Math.round(r.right), Math.round(r.bottom)], pressed: s.getAttribute('aria-pressed') }); })()`));
+await shot('s-phone-more');
+await send('Emulation.clearDeviceMetricsOverride'); await send('Emulation.setTouchEmulationEnabled', { enabled: false });
+ws.close(); process.exit(0);

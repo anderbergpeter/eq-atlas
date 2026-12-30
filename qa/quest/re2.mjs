@@ -1,0 +1,5 @@
+import fs from 'node:fs'; import { page } from './lib.mjs';
+const P = await page(); await P.size(960, 540); await P.go(''); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+console.log(await P.ev(`fetch('./orig/people/index.json').then((r) => r.json()).then((I) => Object.entries(I.who || {}).filter(([k]) => /minnow|barracuda/.test(k)).map(([k, v]) => k + ' ' + JSON.stringify(v).slice(0, 80)).join(' | ') || 'no fish in the original people')`));
+console.log('minnow', await P.ev(`(async () => { const Q = window.Q, W = atlas.walk; const l = [93, -26.42, -127]; await Q.stand('freportn', l, { wait: 5000 }); await Q.frames(60); const p = Q.world('freportn', l), y0 = p[1] - l[1]; while (!W.gather(p[0], p[2], 10)); W.stop(); await Q.idle(); await new Promise((r) => setTimeout(r, 1500)); atlas.rig.update = () => {}; atlas.cam.position.set(p[0] + 14, p[1] + 16, p[2] + 14); atlas.cam.lookAt(p[0], p[1], p[2]); atlas.cam.updateMatrixWorld(); await new Promise((r) => setTimeout(r, 5000)); return 'figure at ' + l[1] + ', land ' + Math.round(W.land(p[0], p[2], p[1]) - y0); })()`)); await P.sleep(1500); await P.shot('minnow');
+P.done();

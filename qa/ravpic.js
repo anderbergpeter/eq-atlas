@@ -1,0 +1,1 @@
+window.__rav = async (z, x, zz, dx, dz, up = 60) => { const A = atlas, Z = A.W.zones[z], X = Z.off[0] + x, ZZ = Z.off[1] + zz; await Q.stand(z, [x, 100, zz], { wait: 2500 }); const l = A.land(X, ZZ); await Q.cam([X - dx, l + up, ZZ - dz], [X + dx * .3, l - 5, ZZ + dz * .3], 7000); for (let k = 0; k < 3; k++) atlas.frame(); return 1; };

@@ -1,0 +1,6 @@
+window.__un4 = async (ids, budget = 85000, from = 0) => { const A = atlas, W = A.walk, s = (ms) => new Promise((r) => setTimeout(r, ms)); const g0 = W._gate; W._gate = () => {}; const out = []; const t0 = performance.now(); let i = from;
+  for (; i < ids.length && performance.now() - t0 < budget; i++) { const e = A.mobs.list.find((m) => m.id === ids[i]); if (!e) { out.push(ids[i] + ' not in list'); continue; } const x = e.at.x, y = e.at.y, z = e.at.z, Z = A.W.zones[e.zone];
+    await Q.stand(e.zone, [x - Z.off[0], y - Z.y, z - Z.off[1]], { wait: 1500 }); for (let k = 0; k < 40 && !W.gather(x, z, 60); k++) await s(100); await s(400); W.gather(x, z, 60); const f = W.floor(x, z, y + 5), over = W.over(x, z, y + 1)[0];
+    W.p.set(x, y + .5, z); W.v.set(0, 0, 0); W.swim = false; W.wet = -100; W.rung = null; W.ground = false; W.from = null; W.hold = null; W.safe = W.p.clone(); await Q.frames(45);
+    out.push(`${ids[i]} ${e.zone} loc ${Math.round(-(z - Z.off[1]))},${Math.round(-(x - Z.off[0]))} ends ${Math.round(W.p.y - y)} floor ${f > -1e8 ? Math.round(y - f) : '-'} roof ${over < 1e8 ? Math.round(over - y) : '-'} hill ${Math.round(A.land(x, z) - y)}${W.swim ? ' swim' : ''}`); }
+  W._gate = g0; return { next: i, out }; };

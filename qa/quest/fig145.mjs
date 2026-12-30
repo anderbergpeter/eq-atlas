@@ -1,0 +1,22 @@
+// 0.1.139: the window beside a row of the search, by mouse, arrow keys and wheel, in three window sizes
+import fs from 'node:fs'; import { page } from './lib.mjs';
+const P = await page();
+const move = async (x, y) => { await P.send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: x - 1, y }); await P.send('Input.dispatchMouseEvent', { type: 'mouseMoved', x, y }); };
+const key = async (k, code) => { await P.send('Input.dispatchKeyEvent', { type: 'keyDown', key: k, code: k, windowsVirtualKeyCode: code }); await P.send('Input.dispatchKeyEvent', { type: 'keyUp', key: k, code: k, windowsVirtualKeyCode: code }); };
+const type = async (t) => { await P.ev(`(() => { const i = document.querySelector('#q'); i.blur(); })()`); await P.sleep(300); await P.ev(`(() => { const i = document.querySelector('#q'); i.value = ''; i.focus(); })()`); await P.send('Input.insertText', { text: t }); await P.sleep(1500); };
+const look = (hoverX, hoverY) => P.ev(`(() => { const tips = [...document.querySelectorAll('.nf-tip')].filter((t) => t.getClientRects().length), h = document.querySelector('#hits').getBoundingClientRect(); const under = ${hoverX == null} ? document.querySelector('#hits .sel') : document.elementFromPoint(${hoverX || 0}, ${hoverY || 0})?.closest('#hits button'); if (!tips.length) return { n: 0, row: under?.querySelector('span')?.textContent }; const t = tips[0].getBoundingClientRect(), b = under?.getBoundingClientRect(); const title = tips[0].querySelector('.nf-bar b')?.textContent, row = under?.querySelector('span')?.textContent; return { n: tips.length, row, title, match: !!row && !!title && (row.toLowerCase().includes(title.toLowerCase().replace(/^(spell|song): /, '')) || title.toLowerCase().includes(row.toLowerCase())), out: t.left < -1 || t.top < -1 || t.right > innerWidth + 1 || t.bottom > innerHeight + 1, onRow: !!b && Math.min(t.right, b.right) - Math.max(t.left, b.left) > 2 && Math.min(t.bottom, b.bottom) - Math.max(t.top, b.top) > 2, onList: Math.min(t.right, h.right) - Math.max(t.left, h.left) > 2 && Math.min(t.bottom, h.bottom) - Math.max(t.top, h.top) > 2, cut: tips[0].scrollHeight > tips[0].clientHeight + 2 || tips[0].getBoundingClientRect().height > innerHeight - 8, size: [Math.round(t.width), Math.round(t.height)] }; })()`);
+const shots = [];
+for (const [w, h, names] of [[1280, 720, ['Fippy Darkpaw', 'Lord Nagafen', 'Lady Vox', 'Danus Kelmun', 'Corrupter of Life', 'Redwind', 'Abec Ianor', 'Merchant Issynal', 'a bull elephant']]]) {
+  await P.send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: false }); await P.go();
+  for (const name of names) {
+    await type(name); const p = await P.ev(`(() => { const b = [...document.querySelectorAll('#hits button')].find((x) => /Named|Shopkeeper|Dragon/.test(x.querySelector('small')?.textContent) && x.querySelector('span').textContent.toLowerCase() === ${JSON.stringify(name.toLowerCase())}); if (!b) return null; b.scrollIntoView({ block: 'nearest' }); const r = b.getBoundingClientRect(); return [r.x + 60, r.y + r.height / 2]; })()`);
+    if (!p) { console.log(name, 'no person row'); continue; }
+    await move(p[0], p[1]); await P.sleep(3500); const r = await look(p[0], p[1]); console.log(w, name, JSON.stringify(r), 'canvases', await P.ev(`document.querySelectorAll('.nf-tip canvas').length`)); const id = 'fig-' + w + '-' + name.replace(/ /g, '-'); await P.shot(id); shots.push(id);
+    await move(w - 3, h - 3); await P.sleep(300); console.log('  away: tips', await P.ev(`document.querySelectorAll('.nf-tip').length`), 'canvases', await P.ev(`document.querySelectorAll('canvas').length`));
+  }
+}
+const set = shots.map((id) => [id, 'data:image/jpeg;base64,' + fs.readFileSync('qa/quest/pics/' + id + '.jpg').toString('base64')]);
+await P.send('Page.navigate', { url: 'about:blank' }); await P.sleep(500);
+const url = await P.ev(`(async (set) => { const c = document.createElement('canvas'); c.width = 1440; c.height = Math.ceil(set.length / 3) * 300; const g = c.getContext('2d'); for (let i = 0; i < set.length; i++) { const im = new Image(); im.src = set[i][1]; await im.decode(); const x = (i % 3) * 480, y = Math.floor(i / 3) * 300, k = Math.min(480 / im.width, 300 / im.height); g.drawImage(im, x, y, im.width * k, im.height * k); g.fillStyle = '#ff0'; g.font = '14px sans-serif'; g.fillText(set[i][0], x + 6, y + 292); } return c.toDataURL('image/jpeg', .9); })(${JSON.stringify(set)})`);
+fs.writeFileSync('qa/quest/pics/figs.jpg', Buffer.from(url.split(',')[1], 'base64'));
+P.done();

@@ -1,0 +1,7 @@
+// behind the false wall: walk in from the eight-sided room as a person does (hold forward), then look ahead, back and sideways
+import fs from 'node:fs'; import { page } from './lib.mjs';
+const P = await page(); await P.size(1280, 720); await P.go(''); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+await P.ev(`(async () => { const Q = window.Q, W = atlas.walk; await Q.stand('skyshrine', [751, 40, -290]); await Q.frames(120); Q.hideUI(); const a = Q.world('skyshrine', [325, 45, -350]); W.p.set(a[0], a[1] + .3, a[2]); W.safe = W.p.clone(); W.v.set(0, 0, 0); W.from = null; while (!W.gather(a[0], a[2], 20)); W.yaw = Math.PI / 2; W.pitch = 0; await Q.frames(30); })()`);
+const step = async (name, n, yaw) => { const at = await P.ev(`(async () => { const Q = window.Q, W = atlas.walk; W.yaw = Math.PI / 2; if (${n}) await Q.frames(${n}, ['KeyW']); await Q.frames(10); const y = W.yaw; W.yaw = ${yaw}; await Q.frames(2); const p = Q.pos().local.map(Math.round).join(); return p; })()`); await P.shot(name); await P.ev(`(async () => { atlas.walk.yaw = Math.PI / 2; await window.Q.frames(1); })()`); console.log(name, at); };
+await step('in-1', 30, 'Math.PI / 2'); await step('in-2', 20, 'Math.PI / 2'); await step('in-3', 20, 'Math.PI / 2'); await step('in-3back', 0, '-Math.PI / 2'); await step('in-4', 30, 'Math.PI / 2'); await step('in-4back', 0, '-Math.PI / 2'); await step('in-5', 30, 'Math.PI / 2'); await step('in-5left', 0, 'Math.PI');
+P.done();

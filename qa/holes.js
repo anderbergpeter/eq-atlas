@@ -1,0 +1,5 @@
+// Rivervale: the two spots where one fell through on 0.1.72 (found by the building session): walk at them from the square
+(async () => { const A = atlas, W = A.walk, Z = A.W.zones.rivervale; const P = (x, y, z) => [x + Z.off[0], y + Z.y, z + Z.off[1]]; const s = P(52, -8, 112); const out = [];
+  await Q.stand('rivervale', s, { world: true, wait: 1800 }); const g0 = W._gate; W._gate = () => {};
+  for (const [tx, tz] of [[56, 112], [52, 116]]) for (const jump of [0, 1]) for (const turn of [-.5, -.25, 0, .25, .5]) { const t = P(tx, -8, tz); W.rung = null; W.p.set(s[0], s[1] + .3, s[2]); W.v.set(0, 0, 0); W.safe = W.p.clone(); W.ground = false; W.swim = false; W.from = null; W.yaw = Math.atan2(-(t[0] - s[0]), -(t[2] - s[2])) + turn; await Q.frames(10); let low = W.p.y; for (let f = 0; f < 90; f++) { await Q.frames(1, ['KeyW', ...(jump && f % 22 < 4 ? ['Space'] : [])]); low = Math.min(low, W.p.y); } out.push({ low: Math.round(low - s[1]), end: Math.round(W.p.y - s[1]) }); }
+  W._gate = g0; return { walks: out.length, deepest: Math.min(...out.map((o) => o.low)), fell: out.filter((o) => o.low < -25).length, start: s.map(Math.round) }; })

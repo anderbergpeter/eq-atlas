@@ -1,0 +1,6 @@
+import { openS3D, parseWLD } from '../atlas/tools/eq/s3d.mjs';
+const EQ = 'C:/Program Files (x86)/Sony/EverQuest/', z = process.argv[2], a = openS3D(EQ + z + '.s3d'), w = parseWLD(a.get(z + '.wld')); const c = new Map();
+for (const m of w.meshes()) for (let t = 0; t < m.pmat.length; t++) { if (m.solid[t]) continue; const mt = m.mats[m.pmat[t]]; if (!mt?.tex) continue; const k = mt.tex + ' method=0x' + (mt.method >>> 0).toString(16); c.set(k, (c.get(k) || 0) + 1); }
+console.log([...c].map(([k, n]) => k + ' x' + n).join('\n'));
+const boxes = [['uppermost x170', [165, 175, 30, 80, -440, -410]], ['lower x157', [152, 162, 0, 52, -542, -510]], ['mid z-378', [355, 380, 15, 42, -382, -374]], ['griffan', [-156, -120, -66, -20, -227, -218]]];
+for (const [n, b] of boxes) { const out = []; for (const m of w.meshes()) for (let t = 0; t < m.pmat.length; t++) { const V = [0, 1, 2].map((q) => m.idx[t * 3 + q] * 3).map((i) => [-m.pos[i + 1], m.pos[i + 2], -m.pos[i]]); if (!V.every((p) => p[0] >= b[0] - 1 && p[0] <= b[1] + 1 && p[1] >= b[2] - 1 && p[1] <= b[3] + 1 && p[2] >= b[4] - 1 && p[2] <= b[5] + 1)) continue; const mt = m.mats[m.pmat[t]]; out.push(`${mt?.tex || '(none)'} ${mt ? (mt.method & 0xff) : '-'} ${m.solid[t] ? 'SOLID' : 'pass'}`); } const c = {}; for (const k of out) c[k] = (c[k] || 0) + 1; console.log(n, JSON.stringify(c)); }

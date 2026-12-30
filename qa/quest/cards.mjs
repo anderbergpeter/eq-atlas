@@ -1,0 +1,12 @@
+import { page } from './lib.mjs';
+const P = await page(); const [w = 1280, h = 720, quest = 'bard-epic'] = process.argv.slice(2); await P.size(+w, +h); await P.go('#quest/' + quest);
+await P.send('Browser.grantPermissions', { permissions: ['clipboardReadWrite', 'clipboardSanitizedWrite'] });
+const info = `(() => { const p = document.querySelector('#panel'), r = p.getBoundingClientRect(), li = p.querySelector('li.on'), lr = li?.getBoundingClientRect(), nav = p.querySelector('nav.walk')?.getBoundingClientRect(); return JSON.stringify({ hidden: p.hidden, panel: [r.x, r.y, r.width, r.height].map(Math.round), hash: location.hash, on: li?.dataset.step ?? null, onVis: lr ? lr.top >= r.top - 1 && lr.top < (nav?.top ?? r.bottom) : null, nav: nav ? [Math.round(nav.top), Math.round(nav.bottom)] : null, overflowX: p.scrollWidth > p.clientWidth + 1, small: [...p.querySelectorAll('button, a')].filter((b) => { const x = b.getBoundingClientRect(); return x.width && (x.height < 30) }).map((b) => (b.className || b.textContent.slice(0, 20)) + ':' + Math.round(b.getBoundingClientRect().height)).slice(0, 12) }); })()`;
+console.log('open', await P.ev(info)); await P.shot(`card-${quest}-${w}`);
+console.log('first say', await P.ev(`(async () => { const b = document.querySelector('#panel .say button'); b.scrollIntoView({ block: 'center' }); const before = b.textContent.replace(/\\s+/g, ' '); b.click(); await new Promise((r) => setTimeout(r, 300)); const after = b.textContent.replace(/\\s+/g, ' '); let clip; try { clip = await navigator.clipboard.readText(); } catch (e) { clip = 'ERR ' + e.message; } return JSON.stringify({ before, after, clip, hash: location.hash }); })()`));
+await P.shot(`say-${quest}-${w}`);
+console.log('next', await P.ev(`(async () => { const n = document.querySelector('#panel .walk [data-d="1"]'); const t = n.textContent; n.click(); await new Promise((r) => setTimeout(r, 2500)); return t; })()`)); console.log(await P.ev(info));
+for (let i = 0; i < 3; i++) await P.ev(`(async () => { document.querySelector('#panel .walk [data-d="1"]').click(); await new Promise((r) => setTimeout(r, 1500)); })()`);
+console.log('after 3 more', await P.ev(info)); await P.shot(`card4-${quest}-${w}`);
+console.log('texts', await P.ev(`[...document.querySelectorAll('#panel .quest li')].slice(3, 5).map((l) => l.innerText.replace(/\\s+/g, ' ')).join(' || ')`));
+P.done();

@@ -1,0 +1,6 @@
+// Skyshrine on the public site: what kind of place, where the pool exit and the people are
+import fs from 'node:fs'; import { page } from './lib.mjs';
+const P = await page(); await P.send('Network.enable'); await P.send('Network.setCacheDisabled', { cacheDisabled: true }); await P.size(1280, 720);
+await P.ev('localStorage.clear()'); await P.go(''); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+console.log(await P.ev(`(async () => { const Q = window.Q, W = atlas.walk; await Q.stand('skyshrine', [751, 40, -290]); await Q.frames(120); const Z = atlas.W.zones.skyshrine; const ex = atlas.exits.filter((e) => e.a === 'skyshrine' || e.b === 'skyshrine').map((e) => e.a + '>' + e.b + ' local ' + Q.local(e.a, [e.x, e.y, e.z]).map(Math.round)); return 'kind ' + Z.kind + ', mode ' + atlas.mode + ', zoneIn ' + atlas.zoneIn + ', original trees ' + (atlas.plants.old?.live.size) + ', feet ' + Q.pos().local.map(Math.round) + ' | exits ' + ex.join(' ; ') + ' | gates from the pool ' + JSON.stringify(W._exits().map((e) => e.b + ':' + Q.local('skyshrine', [e.x, e.y, e.z]).map(Math.round))) + ' | world offset ' + Q.world('skyshrine', [0, 0, 0]).map(Math.round) + ' x ' + Q.world('skyshrine', [100, 0, 100]).map(Math.round); })()`));
+P.done();

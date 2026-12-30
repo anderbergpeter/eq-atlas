@@ -1,0 +1,6 @@
+import fs from 'node:fs'; import { page } from './lib.mjs';
+const L = JSON.parse(fs.readFileSync('atlas/data/ladders.json')).cabeast;
+const P = await page(); await P.size(960, 540); await P.go(''); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+for (const i of [14, 1]) console.log('#' + i, await P.ev(`(async () => { const Q = window.Q, W = atlas.walk, l = ${JSON.stringify(L)}[${i}], a = Q.world('cabeast', l.slice(0, 3)), b = Q.world('cabeast', l.slice(3)); await Q.stand('cabeast', [l[0] + 6, l[1], l[2]], { wait: 3000 }); await Q.frames(60); const oy = a[1] - l[1]; const out = []; for (let k = 0; k < 4; k++) { const dx = Math.sin(k * 1.5708), dz = Math.cos(k * 1.5708); W.p.set(a[0] + dx * 4, a[1] + 1, a[2] + dz * 4); W.v.set(0, 0, 0); W.safe = W.p.clone(); W.from = null; W.rung = null; W.yaw = Math.atan2(dx, dz); for (let n = 0; n < 60; n++) await Q.frames(6, ['KeyW']); while (!W.gather(W.p.x, W.p.z, 30)); out.push('from side ' + k * 90 + ': height ' + Math.round(W.p.y - oy) + ' of ' + Math.round(l[4]) + ', rung ' + !!W.rung + ', ground ' + !!W.ground + ', roof over head ' + Math.round(W.over(W.p.x, W.p.z, W.p.y + .3)[0] - oy) + ', at ' + Math.round(W.p.x - a[0]) + ',' + Math.round(W.p.z - a[2]) + ' from the ladder'); } return out.join(' | '); })()`));
+await P.sleep(1000); await P.shot('shaft');
+P.done();

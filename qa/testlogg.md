@@ -187,6 +187,12 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.155 | 12-30, night | Skyshrine: in from the Wakening Land on foot and out again to open ground; the statue in the pool to Cobalt Scar and back with E | computer (headless) | Both work |
 | 0.1.155 | 12-30, night | Greater Faydark in the original look: all six Graphics steps in computer and phone format; on foot to Crushbone and Felwithe and back | computer (headless) | No errors at any step; both passages walk both ways |
 | 0.1.157 | 12-30, night | On foot between Butcherblock and Greater Faydark along the winding way, both directions, with Original on and off | computer (headless) | Shut in the middle of the way at the Faydark end (QA-146). The Butcherblock end walks |
+| 0.1.157 | 12-30 | Greater Faydark: V from the air with the camera on a platform (four people on three heights) | computer (headless) | Lands on the platform looked at |
+| 0.1.157 | 12-30 | Kael to the Eastern Wastes and back along the long way, holding forward; dived to and surfaced from the pool by Lord Koi`Doken; South Qeynos arena | computer (headless) | The way and the pool work. The arena's upper floors are there and can be walked, but no way up to them on foot was found (not compared with the game) |
+| 0.1.157 | 12-30 | Inside Blackburrow on a simulated phone | computer (headless, simulated phone) | Only Leave, no choice of floors |
+| 0.1.157 | 12-30 | Every ladder in the world climbed from up to eight sides | computer (headless) | They let one off at the top, a few only after turning. The exception is East Cabilis (QA-147) |
+| 0.1.159 | 12-30 | Retest: the Butcherblock way both directions with Original on and off; Skyshrine's panels, banners and false wall; the minnow of North Freeport, the pygmy barracuda of East Cabilis, the visit to Queen Klaknak | computer (headless) | QA-140, 141, 142, 144, 145 and 146 are fixed. East Cabilis ladders unchanged |
+| 0.1.159 | 12-30 | Kelethin: from one platform person to the next, 29 places on three heights | computer (headless) | 21 of 28 legs walked at once; the failed ones looked at again. No gap found in a bridge or platform (falls were the test walker cutting over an edge). For two legs (to Innkeep Anisyla from Horth Evergreen, and Merchant Laedar to Merchant Sylnis) the search found no way without dropping down; not compared with the game |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -337,13 +343,14 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-137 | Lavastorm, around the goblin runner (-2121, -198): the ground one walks on lies about 2.6 under the ground that is drawn, at least 40 units to every side. On foot one is sunk in the floor and looks from about 3.6 above it instead of 6.2 | 0.1.152 | fixed | 0.1.154 |
 | QA-138 | Original look (local build): nine body types stand a quarter turn sideways, among them the female dwarf, female gnome, female Coldain, two halfling bodies, the half-elf man, the clockwork gnomes and two golems. 221 placed people; seen on e.g. Aarina Ratsbone, Rueppy Kutpurse, Assistant Buford. Our look faces the right way | 0.1.154 | open | |
 | QA-139 | Original look (local build): Reko Saltamer in Erudin keeps our figure when the button is pressed, though the wiki shows an ordinary Erudite | 0.1.154 | open | |
-| QA-140 | North Freeport: a minnow lies on the grass inside the wall, beside the pool instead of in it | 0.1.154 | open | |
-| QA-141 | East Cabilis: a pygmy barracuda (loc 476, -596) lies on dry rock; no water is found within about 240 | 0.1.154 | open | |
-| QA-142 | Kithicor Forest: the visit to Queen Klaknak looks through the lower branches of a tree, which hide the body | 0.1.154 | open | |
+| QA-140 | North Freeport: a minnow lies on the grass inside the wall, beside the pool instead of in it | 0.1.154 | fixed | 0.1.157 |
+| QA-141 | East Cabilis: a pygmy barracuda (loc 476, -596) lies on dry rock; no water is found within about 240 | 0.1.154 | fixed | 0.1.157 |
+| QA-142 | Kithicor Forest: the visit to Queen Klaknak looks through the lower branches of a tree, which hide the body | 0.1.154 | fixed | 0.1.157 |
 | QA-143 | Our own figures' clothes differ from the wiki pictures: Genni (bright red robe there, ours very dark), Tergon Brenclog (yellow, ours brown), Najena (black with red and magenta, ours plain black), Visar Glolith (dark red robe, ours sleeveless black). The original look has them right | 0.1.154 | open | |
-| QA-144 | Skyshrine: the two carved dragon panels on the east and west walls of the eight-sided room below the pool hall are a patch of yellow-green rubble. The west one is the false wall one walks through to get down to the bank | 0.1.155 | open | |
-| QA-145 | Skyshrine: the banners are plain white; in the game they are blue with a black dragon | 0.1.155 | open | |
-| QA-146 | Butcherblock-Greater Faydark: at the Faydark end a block of rock walls stands across the open way. In the middle one cannot get past in either direction, only by edging along a side (Greater Faydark loc about x -2766, z 1454 on the atlas's own axes). Seen with Original on and off | 0.1.157 | open | |
+| QA-144 | Skyshrine: the two carved dragon panels on the east and west walls of the eight-sided room below the pool hall are a patch of yellow-green rubble. The west one is the false wall one walks through to get down to the bank | 0.1.155 | fixed | 0.1.158 |
+| QA-145 | Skyshrine: the banners are plain white; in the game they are blue with a black dragon | 0.1.155 | fixed | 0.1.158 |
+| QA-146 | Butcherblock-Greater Faydark: at the Faydark end a block of rock walls stands across the open way. In the middle one cannot get past in either direction, only by edging along a side (Greater Faydark loc about x -2766, z 1454 on the atlas's own axes). Seen with Original on and off | 0.1.157 | fixed | 0.1.159 |
+| QA-147 | East Cabilis: the ladders in the two shafts with ladders on alternating sides (atlas x 87 to 123 and 255 to 291, z -1015) cannot be climbed. Holding forward from the room side the climb stops under the landing above, at about 4 to 7 below the top. It went through only when the test put the walker behind the ladder, on the wall side | 0.1.157 | open | |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.

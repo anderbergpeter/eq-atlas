@@ -1,0 +1,4 @@
+// swim a list of [x,y,z] in a zone by the keys
+window.__swim = async (zone, pts, frames = 900) => { const A = atlas, W = A.walk, Z = A.W.zones[zone]; const L = () => [W.p.x - Z.off[0], W.p.y - Z.y, W.p.z - Z.off[1]].map(Math.round); let k = 0, sw = 0, n = 0; const trail = [];
+  for (let i = 0; i < frames && k < pts.length; i++) { const dx = Z.off[0] + pts[k][0] - W.p.x, dz = Z.off[1] + pts[k][2] - W.p.z, dy = Z.y + pts[k][1] - W.p.y, d = Math.hypot(dx, dz); if (d < 6 && Math.abs(dy) < 8) { k++; trail.push(L().join(',')); continue; } W.yaw = Math.atan2(-dx, -dz); W.pitch = 0; const keys = []; if (d >= 3) keys.push('KeyW'); if (W.swim && dy > 2) keys.push('Space'); if (W.swim && dy < -2) keys.push('KeyQ'); await Q.frames(1, keys); n++; if (W.swim) sw++; }
+  return { got: k + '/' + pts.length, end: L(), swimming: sw + '/' + n, trail }; };

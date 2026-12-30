@@ -1,0 +1,7 @@
+// from level ground west of the pit, walk west along lines: where does one drop, and is one thrown up?
+window.__fall = async (lines, x0 = -3040, x1 = -3170) => { const A = atlas, W = A.walk, s = (ms) => new Promise((r) => setTimeout(r, ms)), G = A.W.zones.greatdivide; const L = () => Q.local('greatdivide', [W.p.x, W.p.y, W.p.z]).map(Math.round);
+  const g0 = W._gate; W._gate = () => {}; const out = []; await Q.stand('greatdivide', [x0, -40, 6760], { wait: 8000 }); for (let i = 0; i < 80 && !W.gather(G.off[0] - 3110, G.off[1] + 6760, 120); i++) await s(100);
+  for (const [z, jump] of lines) { const f = W.floor(G.off[0] + x0, G.off[1] + z, G.y - 20); W.p.set(G.off[0] + x0, (f > -1e8 ? f : A.land(G.off[0] + x0, G.off[1] + z)) + .5, G.off[1] + z); W.v.set(0, 0, 0); W.swim = false; W.ground = false; W.from = null; W.hold = null; W.safe = W.p.clone(); await Q.frames(10); const start = L(); let drop = null, thrown = null, low = 999, prev = L();
+    for (let i = 0; i < 400 && W.p.x - G.off[0] > x1; i++) { W.yaw = Math.atan2(-(G.off[0] + x1 - 10 - W.p.x), -(G.off[1] + z - W.p.z)); await Q.frames(1, jump && i % 22 < 5 ? ['KeyW', 'Space'] : ['KeyW']); const p = L(); low = Math.min(low, p[1]); if (p[1] < -70 && !drop) drop = prev.join(' '); if (p[1] - prev[1] > 30 && !thrown) thrown = prev.join(' ') + ' > ' + p.join(' '); prev = p; }
+    out.push([z, jump ? 'jump' : 'walk', start.join(' '), L().join(' '), 'low ' + low, drop ? 'drop at ' + drop : '', thrown || '']); }
+  W._gate = g0; return out; };

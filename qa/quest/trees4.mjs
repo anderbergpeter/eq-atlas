@@ -1,0 +1,29 @@
+// Greater Faydark's original trees on the local server: which plants, trunks against floors and figures, trees one walks through
+import fs from 'node:fs'; import { page } from './lib.mjs';
+const D = JSON.parse(fs.readFileSync('atlas/data/named.json'));
+const L = [...JSON.parse(fs.readFileSync('atlas/named/vendors.json')).vendors, ...JSON.parse(fs.readFileSync('atlas/named/named.json')).named].filter((v) => D[v.id] && v.zone === 'gfaydark').map((v) => [v.id, D[v.id].slice(0, 3)]);
+const P = await page(); await P.send('Network.enable'); await P.send('Network.setCacheDisabled', { cacheDisabled: true }); await P.size(1280, 720); await P.go('&orig'); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+const high = L.slice().sort((a, b) => b[1][2] - a[1][2])[0];
+console.log('figures', L.length, 'highest', high.join(' '));
+console.log(await P.ev(`(async () => { const Q = window.Q, W = atlas.walk; await Q.stand('gfaydark', ${JSON.stringify(high[1])}); for (let i = 0; i < 100 && !atlas.plants.old.live.get('gfaydark')?.ready; i++) await Q.frames(20); const e = atlas.plants.old.live.get('gfaydark'); if (!e?.ready) return 'original trees never came up';
+  const b = await (await fetch('./orig/sky/index.json')).status; const I = atlas.plants.old.I; const r = await fetch('./orig/trees/gfaydark.bin'); const out = ['zones with original trees ' + Object.keys(I.zones).filter((z) => I.zones[z]).length + ', trunk kinds ' + e.models.length + ', trunks ' + e.models.reduce((s, m) => s + m.at.length / 8, 0) + ', meshes ' + e.list.length];
+  const T = []; for (const { M, at } of e.models) { const [tx, tz, tr] = M.trunk; for (let o = 0; o < at.length; o += 8) { const s = at[o + 3], a = at[o + 5], c = at[o + 7], cs = 1 - 2 * a * a, sn = 2 * a * c; T.push({ x: at[o] + (tx * cs + tz * sn) * s, z: at[o + 2] + (tz * cs - tx * sn) * s, y0: at[o + 1] + M.y[0] * s, y1: at[o + 1] + M.y[1] * s * .7, top: at[o + 1] + M.y[1] * s, base: at[o + 1], w: tr * s }); } }
+  window.TR = T; const F = ${JSON.stringify(L)}.map(([id, l]) => [id, Q.world('gfaydark', l)]);
+  const inside = []; for (const [id, p] of F) for (const t of T) { const d = Math.hypot(p[0] - t.x, p[2] - t.z); if (d < t.w + 1.5 && p[1] < t.y1 && p[1] > t.y0 - 8) inside.push(id + ' ' + (d - t.w).toFixed(1)); }
+  out.push('figures touching or inside a trunk: ' + (inside.join(', ') || 'none'));
+  const thru = []; let n = 0; for (const t of T) { while (!W.gather(t.x, t.z, t.w + 2)); const land = W.land(t.x, t.z); const f = W.floor(t.x, t.z, t.top); if (f > -1e8 && f > land + 15) thru.push({ x: Math.round(t.x), z: Math.round(t.z), floor: Math.round(f), up: Math.round(f - land), w: +t.w.toFixed(1) }); if (++n % 200 === 0) await new Promise((s) => setTimeout(s, 0)); }
+  window.THRU = thru; out.push('trunks that go through a floor above ground: ' + thru.length + ' of ' + T.length);
+  return out.join('\\n'); })()`));
+const shoot = async (name) => { const d = (await P.send('Page.captureScreenshot', { format: 'jpeg', quality: 78 })).result.data; fs.writeFileSync(`qa/quest/pics/${name}.jpg`, Buffer.from(d, 'base64')); };
+const sheet = async (names, out) => { const data = names.map((n) => fs.readFileSync(`qa/quest/pics/${n}.jpg`).toString('base64')); await P.ev(`window.I = []`); for (const b of data) await P.ev(`window.I.push('data:image/jpeg;base64,${b}')`); const d = await P.ev(`(async () => { const C = document.createElement('canvas'); C.width = 1280; C.height = Math.ceil(window.I.length / 2) * 360; const g = C.getContext('2d'); for (let i = 0; i < window.I.length; i++) { const im = new Image(); im.src = window.I[i]; await im.decode(); g.drawImage(im, (i % 2) * 640, Math.floor(i / 2) * 360, 640, 360); g.fillStyle = '#ff0'; g.font = '16px sans-serif'; g.fillText(${JSON.stringify(names)}[i], (i % 2) * 640 + 6, Math.floor(i / 2) * 360 + 18); } return C.toDataURL('image/jpeg', .9); })()`); fs.writeFileSync(`qa/quest/pics/${out}.jpg`, Buffer.from(d.split(',')[1], 'base64')); };
+// Kelethin from the air, and the same view with our own look
+await P.ev(`(async () => { const Q = window.Q, W = atlas.walk; await Q.stand('gfaydark', ${JSON.stringify(L.find((v) => v[0] === 'aleena-lightleaf')[1])}); await Q.frames(60); window.K0 = [W.p.x, W.p.y, W.p.z]; W.stop(); await Q.idle(); atlas.ground(); atlas.rig.setFree(false); window.RIG = atlas.rig.update; atlas.rig.update = () => {}; Q.hideUI(); })()`);
+const look = async (dx, dy, dz, name) => { await P.ev(`(async () => { const c = atlas.cam, k = window.K0; c.position.set(k[0] + ${dx}, k[1] + ${dy}, k[2] + ${dz}); c.lookAt(k[0], k[1], k[2]); c.updateMatrixWorld(); await new Promise((r) => setTimeout(r, 3500)); })()`); await shoot(name); };
+const views = [[260, 40, 200, 'air-a'], [-260, 40, -200, 'air-b'], [120, 260, 120, 'air-c'], [30, 420, 30, 'air-d']];
+for (const v of views) await look(...v);
+const press = () => P.ev(`(async () => { window.Q.hideUI(false); const b = [...document.querySelectorAll('button')].find((x) => /original/i.test(x.textContent)); if (!b) return 'no button'; b.click(); await new Promise((r) => setTimeout(r, 6000)); window.Q.hideUI(); return 'pressed ' + b.getAttribute('aria-pressed') + ', original trees up ' + atlas.plants.old.live.size + ', haze ' + (await import('./js/gfx.js')).U.uAir.value.w.toFixed(2); })()`);
+console.log(await press()); await look(...views[0].slice(0, 3), 'ours-a'); await look(...views[2].slice(0, 3), 'ours-c');
+console.log(await press()); await look(...views[0].slice(0, 3), 'again-a');
+for (let i = 0; i < 4; i++) { await press(); await press(); } await look(...views[2].slice(0, 3), 'again-c'); console.log('after eight quick rounds', await P.ev(`atlas.plants.old.live.size + ' original zones live, meshes ' + atlas.plants.old.plants.group.children.length`));
+await sheet(['air-a', 'ours-a', 'air-b', 'again-a', 'air-c', 'ours-c', 'air-d', 'again-c'], 'air');
+P.done();

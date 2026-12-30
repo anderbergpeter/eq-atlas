@@ -1,0 +1,14 @@
+// two client zones' floors in one picture, the second moved by dx,dz: node overlay.mjs zoneA zoneB dx dz x0 z0 x1 z1 out.png  (zone A coordinates; A red, B green, both yellow; white squares = zone lines)
+import path from 'node:path'; import { fileURLToPath } from 'node:url';
+import { tris, png } from './client.mjs'; import { lines } from '../atlas/tools/eq/gates.mjs';
+const [A, B, dx, dz, x0, z0, x1, z1, file] = process.argv.slice(2).map((v, i) => (i > 1 && i < 8 ? +v : v));
+const W = 800, H = Math.round(W * (z1 - z0) / (x1 - x0)), k = W / (x1 - x0), img = Buffer.alloc(W * H * 3, 20), hit = new Uint8Array(W * H);
+const DY = +(process.env.DY || 0), LO = +(process.env.LO || -1e9), HI = +(process.env.HI || 1e9);
+const paint = (zone, ox, oz, bit) => { for (const t of tris(zone)) { const my = (t[0][1] + t[1][1] + t[2][1]) / 3 + (bit === 2 ? DY : 0); if (my < LO || my > HI) continue; const [a, b, c] = t.map((p) => [(p[0] + ox - x0) * k, (p[2] + oz - z0) * k]); const n = (t[1][0] - t[0][0]) * (t[2][2] - t[0][2]) - (t[1][2] - t[0][2]) * (t[2][0] - t[0][0]); const u = [0, 1, 2].map((i) => t[1][i] - t[0][i]), v = [0, 1, 2].map((i) => t[2][i] - t[0][i]); const nr = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]]; if (Math.abs(nr[1]) / (Math.hypot(...nr) || 1) < .6) continue;
+  const d = (b[1] - c[1]) * (a[0] - c[0]) + (c[0] - b[0]) * (a[1] - c[1]); if (Math.abs(d) < 1e-9) continue;
+  for (let y = Math.max(0, Math.floor(Math.min(a[1], b[1], c[1]))); y <= Math.min(H - 1, Math.ceil(Math.max(a[1], b[1], c[1]))); y++) for (let x = Math.max(0, Math.floor(Math.min(a[0], b[0], c[0]))); x <= Math.min(W - 1, Math.ceil(Math.max(a[0], b[0], c[0]))); x++) { const s = ((b[1] - c[1]) * (x - c[0]) + (c[0] - b[0]) * (y - c[1])) / d, q = ((c[1] - a[1]) * (x - c[0]) + (a[0] - c[0]) * (y - c[1])) / d; if (s >= -1e-4 && q >= -1e-4 && s + q <= 1.0001) hit[y * W + x] |= bit; } } };
+paint(A, 0, 0, 1); paint(B, dx, dz, 2);
+for (let i = 0; i < W * H; i++) { const c = [[20, 20, 20], [210, 80, 60], [60, 170, 80], [235, 215, 70]][hit[i]]; img[i * 3] = c[0]; img[i * 3 + 1] = c[1]; img[i * 3 + 2] = c[2]; }
+const mark = (zone, ox, oz, col) => { for (const g of lines(zone)) { if (!/NTP/.test(g.n)) continue; const b = g.b, p = (x, y) => { if (x >= 0 && y >= 0 && x < W && y < H) { const i = (y * W + x) * 3; img[i] = col[0]; img[i + 1] = col[1]; img[i + 2] = col[2]; } }; const X0 = Math.round((b[0] + ox - x0) * k), X1 = Math.round((b[3] + ox - x0) * k), Z0 = Math.round((b[2] + oz - z0) * k), Z1 = Math.round((b[5] + oz - z0) * k); for (let x = X0; x <= X1; x++) for (let t = 0; t < 3; t++) { p(x, Z0 + t); p(x, Z1 - t); } for (let y = Z0; y <= Z1; y++) for (let t = 0; t < 3; t++) { p(X0 + t, y); p(X1 - t, y); } } };
+mark(A, 0, 0, [255, 255, 255]); mark(B, dx, dz, [120, 200, 255]);
+const here = path.dirname(fileURLToPath(import.meta.url)); png(path.join(here, 'pics', file), W, H, img);

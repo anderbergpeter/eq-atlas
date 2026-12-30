@@ -1,0 +1,14 @@
+// Kelethin: from one platform person to the next, always starting by being stood properly on the platform; up from the ground too
+import fs from 'node:fs'; import { page } from './lib.mjs';
+const D = JSON.parse(fs.readFileSync('atlas/data/named.json'));
+const L = [...JSON.parse(fs.readFileSync('atlas/named/vendors.json')).vendors, ...JSON.parse(fs.readFileSync('atlas/named/named.json')).named].filter((v) => D[v.id] && v.zone === 'gfaydark' && D[v.id][1] > 50).map((v) => [v.id, D[v.id].slice(0, 3)]);
+const P = await page(); await P.size(640, 360); await P.go(''); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+console.log('version', await P.ev(`fetch('version.json').then((r) => r.json()).then((v) => v.version)`));
+const pick = []; for (const q of L) if (pick.every((o) => Math.hypot(o[1][0] - q[1][0], o[1][2] - q[1][2]) > 130)) pick.push(q);
+console.log('platform places', pick.length, pick.map((p) => p[0] + ':' + Math.round(p[1][1])).join(' '));
+await P.ev(`(async () => { await window.Q.stand('gfaydark', ${JSON.stringify(pick[0][1])}, { wait: 5000 }); await window.Q.frames(120); })()`);
+const by = Object.fromEntries(L);
+for (const [a, b] of [['horth-evergreen', 'innkeep-anisyla'], ['merchant-laedar', 'merchant-sylnis'], ['devin-ashwood', 'laren']]) {
+  console.log(a, '->', b, await P.ev(`(async () => { const Q = window.Q, W = atlas.walk; const by = ${JSON.stringify(by)}; await Q.stand('gfaydark', by['${a}'], { wait: 600 }); await Q.frames(40); const T = Q.world('gfaydark', by['${b}']); const p = await Q.plan(T, { D: 3, max: 90000, drop: 30 }); if (!p.ok) return 'no way without a drop, ' + p.short + ' short'; const loc = (v) => Q.local('gfaydark', [v[0], v[1], v[2]]).map(Math.round).join(); const drops = []; for (let k = 1; k < p.path.length; k++) if (p.path[k - 1][1] - p.path[k][1] > 8) drops.push(loc(p.path[k - 1]) + ' down to ' + loc(p.path[k])); if (drops.length) return 'the way found steps down: ' + drops.slice(0, 4).join(' ; '); let i = 1, still = 0, best = 1e9, high = W.p.y, lastG = null; for (let n = 0; n < 9000; n++) { while (i < p.path.length - 1 && Math.hypot(p.path[i][0] - W.p.x, p.path[i][2] - W.p.z) < 1.3) { i++; still = 0; best = 1e9; } const t = p.path[i], dx = t[0] - W.p.x, dz = t[2] - W.p.z, d = Math.hypot(dx, dz); if (i === p.path.length - 1 && d < 3) return 'there, ' + p.path.length + ' steps of the way'; if (d < best - .1) { best = d; still = 0; } else if (++still > 90) return 'stands still at ' + loc([W.p.x, W.p.y, W.p.z]) + ' toward ' + loc(t); W.yaw = Math.atan2(-dx, -dz); W.pitch = 0; const before = [W.p.x, W.p.y, W.p.z]; await Q.frames(1, ['KeyW']); if (W.ground) { if (high - W.p.y > 25) return 'left the floor at ' + lastG + ' going to ' + loc(t) + ', landed ' + loc([W.p.x, W.p.y, W.p.z]); high = W.p.y; lastG = loc([W.p.x, W.p.y, W.p.z]); } } return 'not there in time, at ' + loc([W.p.x, W.p.y, W.p.z]); })()`));
+}
+P.done();

@@ -1,0 +1,13 @@
+import { page } from './lib.mjs'; import fs from 'node:fs';
+const P = await page(); await P.send('Emulation.setDeviceMetricsOverride', { width: 960, height: 600, deviceScaleFactor: 1, mobile: false }); await P.go(); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+const ids = ['angrog', 'brokk-boxtripper', 'cikoona', 'grop'];
+for (const id of ids) {
+  console.log(id, await P.ev(`(async () => { const A = atlas, M = A.mobs, W = A.walk, s = (ms) => new Promise((r) => setTimeout(r, ms)); const e = M.list.find((x) => x.id === '${id}'); Q.hideUI(false); W.stop(); A.rig.setFree(false); await s(300); await M.go(e); for (let k = 0; k < 150 && (A.busy || A.rig.anim); k++) await s(100); await s(5000); const f = M.out.get(e); const c = A.cam.position.clone(); const roof = W.over(f.pos.x, f.pos.z, f.pos.y + 1)[0]; const info = 'camera ' + (c.y - f.pos.y).toFixed(0) + ' above the feet, roof at ' + (roof - f.pos.y).toFixed(0) + ', height ' + f.h.toFixed(1) + ', shop ' + !!e.shop + ', mode ' + A.mode;
+    const yaw = f.yaw ?? f.g?.rotation?.y ?? e.yaw ?? 0; const l = Q.local(e.zone, [f.pos.x, f.pos.y, f.pos.z]); window.__l = [e.zone, l, yaw]; return info + ' at ' + l.map(Math.round) + ' yaw ' + (+yaw).toFixed(2); })()`));
+  await P.ev(`(async () => { const [z, l, yaw] = window.__l, f = atlas.mobs.out.get(atlas.mobs.list.find((x) => x.id === '${id}')); const q = (atlas.mobs.list.find((x) => x.id === '${id}')).yaw; let best = null; for (let k = 0; k < 16; k++) { const a = k * Math.PI / 8, p = f.pos; let d = 0; for (let r = .5; r < 16; r += .5) { if (atlas.walk.cross(p.x, p.z, p.x + Math.sin(a) * r, p.z + Math.cos(a) * r, p.y + f.h * .7)) break; d = r; } if (!best || d > best[1]) best = [a, d]; } Q.hideUI(); const [a, d] = best, D = Math.max(4, d - .5); await Q.eye(z, [l[0] + Math.sin(a) * D, l[1] + f.h * .8, l[2] + Math.cos(a) * D], [l[0], l[1] + f.h * .5, l[2]]); await Q.draw(3500); })()`);
+  await P.shot('og3-' + id);
+}
+await P.send('Page.navigate', { url: 'about:blank' }); await P.sleep(500);
+const set = ids.map((id) => [id, 'data:image/jpeg;base64,' + fs.readFileSync('qa/quest/pics/og3-' + id + '.jpg').toString('base64')]);
+const url = await P.ev(`(async (set) => { const c = document.createElement('canvas'); c.width = 960; c.height = 600; const g = c.getContext('2d'); for (let i = 0; i < set.length; i++) { const im = new Image(); im.src = set[i][1]; await im.decode(); const x = (i % 2) * 480, y = Math.floor(i / 2) * 300; g.drawImage(im, x, y, 480, 300); g.fillStyle = '#ff0'; g.font = '16px sans-serif'; g.fillText(set[i][0], x + 6, y + 18); } return c.toDataURL('image/jpeg', .85); })(${JSON.stringify(set)})`);
+fs.writeFileSync('qa/quest/pics/og3sheet.jpg', Buffer.from(url.split(',')[1], 'base64')); P.done();

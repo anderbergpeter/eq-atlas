@@ -1,0 +1,6 @@
+import { page } from './lib.mjs'; import fs from 'node:fs';
+const P = await page(); await P.send('Emulation.setDeviceMetricsOverride', { width: 960, height: 600, deviceScaleFactor: 1, mobile: false }); await P.go(); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+console.log(await P.ev(`(async () => { const Q = window.Q, A = atlas, M = A.mobs, s = (ms) => new Promise((r) => setTimeout(r, ms)); const e = M.list.find((x) => x.id === 'chancellor-of-di-zok'); await M.go(e); for (let k = 0; k < 150 && (A.busy || A.rig.anim); k++) await s(100); await s(8000); const f = M.out.get(e), c = A.cam.position; return 'out ' + !!f + ' cam ' + (f ? c.distanceTo(f.pos).toFixed(0) : '-') + ' cam local ' + Q.local('lakeofillomen', [c.x, c.y, c.z]).map(Math.round) + ' hollow on ' + A.hollow.on; })()`));
+await P.shot('loi-visit-chancellor');
+for (const [name, from, to] of [['stuck2000', [2480, -28, 1961], [2400, -36, 1961]], ['stuck2800', [3790, -55, 2799], [3700, -63, 2799]]]) { await P.ev(`(async () => { const Q = window.Q; await Q.stand('frontiermtns', ${JSON.stringify(from)}); await Q.eye('frontiermtns', ${JSON.stringify(from)}, ${JSON.stringify(to)}); await Q.draw(3000); })()`); await P.shot('loi-' + name); }
+P.done();

@@ -1,0 +1,4 @@
+(async (z, x, y, zz) => { const A = atlas, W = A.walk, s = (ms) => new Promise((r) => setTimeout(r, ms)); A.ground(); if (A.mode !== 'world') await A.leave(); await A.enter(z); for (let i = 0; i < 80 && (A.busy || A.rig.anim); i++) await s(100); await s(700); A.walk.stop(); for (let n = 0; n < 50 && !W.gather(x, zz, 20); n++) await s(20);
+  const f = W.floor(x, zz, y + 2); const col = (px, pz) => { let r = ''; for (let h = 0.4; h <= 20; h += 1) r += W._wet(px, f + h, pz) ? 'W' : '.'; return r; };
+  W.p.set(x, f, zz); W.swim = false; W.ground = true; W.t = 100; W.wet = -100;
+  return { f: Math.round(f * 10) / 10, over: W.over(x, zz, f + 4.5, true), roof: W.over(x, zz, f + .3)[0], L: W.water(W.p), old: W.__old ? W.__old(W.p) : null, here: col(x, zz), e: col(x + 3, zz), w: col(x - 3, zz), n: col(x, zz + 3), so: col(x, zz - 3) }; })

@@ -1,0 +1,5 @@
+// is there water on the valley floor before Kael, and a picture of it
+const W = atlas.walk; await Q.stand('eastwastes', [-6600, -300, 6249]); const out = []; let n = 0, wet = 0, deepest = 0;
+for (let x = -5400; x >= -7100; x -= 100) for (const z of [6100, 6180, 6249, 6320, 6400]) { const w = Q.world('eastwastes', [x, 0, z]); await Q.gather(w[0], w[2], 30); let fl = W.land(w[0], w[2], 0); const f = W.floor(w[0], w[2], w[1] + 200); if (f > fl) fl = f; const wl = W.water({ x: w[0], y: fl + .5, z: w[2] }); n++; if (wl > fl + .5) { wet++; deepest = Math.max(deepest, wl - fl); out.push([x, z, Math.round(wl - fl)].join(',')); } }
+const a = atlas, p = Q.world('eastwastes', [-6000, -270, 6249]), t = Q.world('eastwastes', [-7000, -300, 6249]); a.rig.setFree(true); const fr = a.rig.free, d = [t[0] - p[0], t[1] - p[1], t[2] - p[2]]; a.cam.position.set(...p); fr.yaw = Math.atan2(-d[0], -d[2]); fr.pitch = Math.atan2(d[1], Math.hypot(d[0], d[2])); fr.v.set(0, 0, 0); await Q.draw(3000);
+return 'wet ' + wet + ' of ' + n + ', deepest ' + Math.round(deepest) + ' | ' + out.slice(0, 20).join(' ');

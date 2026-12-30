@@ -1,0 +1,2 @@
+import fs from 'node:fs'; const l = fs.readFileSync(0, 'utf8'); const j = JSON.parse(l.slice(l.indexOf('{"start'))); let prev = null; const seg = []; for (const p of j.trace) { if (p[3] !== prev) { seg.push((p[3] ? 'water' : 'dry') + ' from ' + p.slice(0, 3).join(',')); prev = p[3]; } }
+console.log('end', j.end, 'swimming', j.swimming, 'floor', j.floorBelow, 'holding space', j.holdingSpace.join(' '), 'put back', JSON.stringify(j.putBack), '|', seg.slice(0, 8).join(' | '), 'lowest', Math.min(...j.trace.map((p) => p[1])));

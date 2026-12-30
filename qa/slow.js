@@ -1,0 +1,1 @@
+(() => { let n = 0; atlas.r.setAnimationLoop(() => { if (++n % 30 === 0 && atlas.awake()) atlas.frame(); }); const g = atlas.r.getContext(), e = g.getExtension('WEBGL_debug_renderer_info'); return (e ? g.getParameter(e.UNMASKED_RENDERER_WEBGL) : 'gpu?') + ' ' + atlas.ready; })()

@@ -1,0 +1,5 @@
+import { page } from './lib.mjs'; import fs from 'node:fs';
+const P = await page(); await P.send('Emulation.setDeviceMetricsOverride', { width: 800, height: 520, deviceScaleFactor: 1, mobile: false }); await P.go(); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+console.log(await P.ev(`(async () => { const Q = window.Q, W = atlas.walk; await Q.stand('paineel', [-470, -102, -640]); for (let i = 0; i < 200 && Q.pos().local[0] < -402; i++) await Q.follow([[W.p.x, W.p.y, W.p.z], [W.p.x + 30, W.p.y, W.p.z]], { frames: 2 }); const top = Q.pos().local.map(Math.round); await Q.look(-90, -15); window.__top = top;
+  const rows = []; for (let z = -580; z >= -700; z -= 10) { let s = z + ' '; for (let x = -480; x <= -300; x += 12) { const w = Q.world('paineel', [x, -30, z]); W.gather(w[0], w[2], 14); const f = W.floor(w[0], w[2], w[1] + 12); s += f < -1e8 ? '    .' : String(Math.round(f - 16)).padStart(5); } rows.push(s); } return 'top of the slope ' + top + '\\n' + rows.join('\\n'); })()`));
+await P.shot('pain-top'); P.done();

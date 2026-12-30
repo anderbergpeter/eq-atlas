@@ -1,0 +1,6 @@
+import { page } from './lib.mjs'; import fs from 'node:fs';
+const P = await page(); await P.send('Emulation.setDeviceMetricsOverride', { width: 960, height: 600, deviceScaleFactor: 1, mobile: false }); await P.go(); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+await P.ev(`(() => { const Q = window.Q, W = atlas.walk; window.L = () => Q.local('lakeofillomen', [W.p.x, W.p.y, W.p.z]).map(Math.round); window.leg = async (p) => { const f = await Q.follow([[W.p.x, W.p.y, W.p.z], Q.world('lakeofillomen', p)], { frames: 900 }); return p.join() + ' ' + f.r + ' @' + L(); }; })()`);
+console.log(await P.ev(`(async () => { const out = []; await Q.stand('lakeofillomen', [-3470, 225, 2482]); for (const p of [[-3350, 225, 2482], [-3300, 225, 2482], [-3320, 225, 2505], [-3370, 225, 2510]]) out.push(await leg(p)); return 'back way: ' + out.join(' ; '); })()`));
+console.log(await P.ev(`(async () => { const out = []; for (const z of [2482, 2500, 2520]) { await Q.stand('lakeofillomen', [-3370, 225, 2510]); const s = [String(z)]; for (const p of [[-3320, 225, 2505], [-3300, 225, ${'z'}], [-3500, 225, z], [-3720, 225, 2515], [-3855, 225, 2520]]) s.push(await leg(p)); out.push(s.join(' ; ')); } return out.join('\\n'); })()`));
+P.done();

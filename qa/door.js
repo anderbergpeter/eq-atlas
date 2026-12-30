@@ -1,0 +1,6 @@
+// Cazic-Thule main entrance (Feerrott local 70, 48, 1509): straight through with the forward key, from both sides
+(async () => { const A = atlas, W = A.walk, Z = A.W.zones.feerrott; const P = (x, y, z) => [x + Z.off[0], y + Z.y, z + Z.off[1]]; const out = [];
+  await Q.stand('feerrott', P(70, 49, 1509), { world: true, wait: 2500 }); const g0 = W._gate; W._gate = () => {}; await Q.frames(30); const mid = [W.p.x - Z.off[0], W.p.y - Z.y, W.p.z - Z.off[1]].map(Math.round);
+  for (const [dx, dz] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) for (const jump of [0, 1]) { const s = P(70 - dx * 45, 0, 1509 - dz * 45); W.gather(s[0], s[2], 30); const c = P(70, 49, 1509); W.rung = null; W.p.set(c[0], c[1] + .3, c[2]); W.v.set(0, 0, 0); W.safe = W.p.clone(); W.ground = false; W.yaw = Math.atan2(dx, dz); await Q.frames(10); for (let f = 0; f < 60; f++) await Q.frames(1, ['KeyW', ...(jump && f % 22 < 4 ? ['Space'] : [])]); const back = [W.p.x, W.p.y, W.p.z]; W.yaw = Math.atan2(-dx, -dz); W.v.set(0, 0, 0); for (let f = 0; f < 140; f++) await Q.frames(1, ['KeyW', ...(jump && f % 22 < 4 ? ['Space'] : [])]);
+    out.push({ axis: [dx, dz], jump, out: [back[0] - Z.off[0], back[1] - Z.y, back[2] - Z.off[1]].map(Math.round), then: [W.p.x - Z.off[0], W.p.y - Z.y, W.p.z - Z.off[1]].map(Math.round) }); }
+  W._gate = g0; return { mid, out }; })

@@ -1,0 +1,33 @@
+import { page } from './lib.mjs'; import fs from 'node:fs';
+const Qs = JSON.parse(fs.readFileSync('atlas/data/quests.json')); const full = Qs.map((q) => { const j = JSON.parse(fs.readFileSync(`atlas/data/quests/${q.id}.json`)); return { id: q.id, n: j.parts.flatMap((p) => p.steps).length, opt: j.parts.flatMap((p) => p.steps).some((s) => s.optional), r: q.rewards }; });
+const short = full.filter((q) => q.n === 2 && !q.opt)[0], long = full.sort((a, b) => b.n - a.n)[0], coins = full.find((q) => /box/.test(q.id) && /air/.test(q.id)) || full.find((q) => /plat|gold|coin/i.test(q.r.join()));
+console.log('quests', Qs.length, 'short', short.id, 'long', long.id, long.n, 'coins', coins?.id, coins?.r.join());
+const P = await page(); await P.size(1280, 720); await P.go(); await P.ev(`localStorage.removeItem('norrath-quests')`); await P.go();
+const wait = (ms) => P.sleep(ms), open = async () => { await P.ev(`atlas.ui.quests.book()`); await wait(900); };
+const hover = async (id) => { const c = await P.ev(`(() => { const b = document.querySelector('#panel [data-q="${id}"]'); if (!b) return null; b.scrollIntoView({ block: 'center' }); const r = b.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; })()`); if (!c) return 'no row ' + id; await wait(300); await P.send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: c[0] - 3, y: c[1] }); await P.send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: c[0], y: c[1] }); await wait(900); return c; };
+const tip = () => P.ev(`(() => { const t = document.querySelector('.nf-tip'), p = document.querySelector('#panel').getBoundingClientRect(); if (!t || !t.getClientRects().length) return 'no tip'; const r = t.getBoundingClientRect(); return JSON.stringify({ x: [Math.round(r.left), Math.round(r.right)], y: [Math.round(r.top), Math.round(r.bottom)], panelL: Math.round(p.left), view: innerWidth + 'x' + innerHeight, text: t.innerText.replace(/\\s+/g, ' ').slice(0, 120) }); })()`);
+await open();
+for (const id of ['bard-epic', 'warrior-epic', coins?.id]) { if (!id) continue; await hover(id); console.log('hover', id, await tip()); await P.shot('l72-hover-' + id); }
+// wheel with the mouse resting over the list
+const c = await hover('warrior-epic'); await P.send('Input.dispatchMouseEvent', { type: 'mouseWheel', x: c[0], y: c[1], deltaX: 0, deltaY: 260 }); await wait(900);
+console.log('after wheel row under mouse:', await P.ev(`(document.elementFromPoint(${c[0]}, ${c[1]})?.closest('[data-q]')?.dataset.q)`), await tip()); await P.shot('l72-wheel');
+await P.send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: 200, y: 400 }); await wait(500); console.log('mouse away:', await tip());
+// cards of a mob and a zone
+console.log('mobcard', await P.ev(`(async () => { atlas.ui.mob(atlas.mobs.list.find((e) => e.id === 'lord-nagafen') || atlas.mobs.list[0]); await new Promise((r) => setTimeout(r, 1500)); return [...document.querySelectorAll('#panel [data-q]')].map((b) => b.dataset.q).slice(0, 3).join(); })()`));
+const mq = await P.ev(`document.querySelector('#panel [data-q]')?.dataset.q`); if (mq) { await hover(mq); console.log('hover in mob card', mq, await tip()); await P.shot('l72-mobcard'); }
+// ticks: ongoing quests
+const tick = async (id, n) => { await P.ev(`atlas.ui.quests.open('${id}')`); await wait(900); await P.ev(`document.querySelector('#panel [data-tick="${n}"]').click()`); await wait(300); };
+const book = async () => { await open(); return P.ev(`(() => [...document.querySelectorAll('#panel h3')].slice(0, 2).map((h) => h.textContent + ': ' + [...h.nextElementSibling.querySelectorAll('[data-q]')].slice(0, 4).map((b) => b.dataset.q + ' (' + b.querySelector('small').textContent + ')').join(', ')).join(' | '))()`); };
+await tick('bard-epic', 1); await tick('warrior-epic', 2); await tick(short.id, 1); console.log('ticked bard, warrior, short', await book()); await P.shot('l72-ongoing');
+await tick('bard-epic', 2); console.log('bard ticked again', await book());
+await tick(short.id, 2); console.log('short completed', await book());
+console.log('completed stands', await P.ev(`(() => { const b = document.querySelector('#panel [data-q="${short.id}"]'); return b.closest('.links').previousElementSibling.textContent + ' / ' + b.querySelector('small').textContent; })()`));
+await tick(short.id, 2); console.log('unticked', await book());
+await P.ev(`atlas.ui.quests.open('warrior-epic')`); await wait(900); await P.ev(`document.querySelector('#panel [data-clear]').click()`); await wait(400); console.log('cleared warrior', await book());
+await P.ev(`atlas.ui.quests.open('warrior-epic')`); await wait(900); console.log('undo offered', await P.ev(`(async () => { const u = document.querySelector('#panel [data-undo]'); if (!u) return document.querySelector('#panel .ticks').innerText; u.click(); return 'used'; })()`)); await wait(300); console.log('after undo', await book());
+// long quest: name and cross stay
+for (const [w, h] of [[1280, 720], [375, 812]]) { await P.size(w, h); await P.go('#quest/' + long.id); await wait(1500);
+  console.log(w, 'long', await P.ev(`(async () => { const p = document.querySelector('#panel'); p.scrollTo(0, p.scrollHeight / 2); await new Promise((r) => setTimeout(r, 600)); const seen = (e) => { if (!e) return 'none'; const r = e.getBoundingClientRect(); if (!r.width) return 'hidden'; const t = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return t === e || e.contains(t) ? Math.round(r.top) + ' seen' : Math.round(r.top) + ' covered/outside'; }; return JSON.stringify({ name: seen(p.querySelector('.top h2')), cross: seen(p.querySelector('.top .x')), barCross: seen(p.querySelector('.walk [data-shut]')), panel: [Math.round(p.getBoundingClientRect().top), Math.round(p.getBoundingClientRect().bottom)] }); })()`)); await P.shot(`l72-long-mid-${w}`);
+  console.log(w, 'lit', await P.ev(`(async () => { const p = document.querySelector('#panel'), next = p.querySelector('[data-d="1"]'); for (let i = 0; i < 6; i++) { next.click(); await new Promise((r) => setTimeout(r, 500)); } await new Promise((r) => setTimeout(r, 1200)); const l = p.querySelector('.on').getBoundingClientRect(), t = p.querySelector('.top').getBoundingClientRect(), b = p.querySelector('.walk').getBoundingClientRect(); return JSON.stringify({ step: p.querySelector('.on').dataset.step, gapAbove: Math.round(l.top - t.bottom), gapBelow: Math.round(b.top - l.bottom) }); })()`)); await P.shot(`l72-long-lit-${w}`);
+  console.log(w, 'close', await P.ev(`(async () => { const p = document.querySelector('#panel'), x = ${w} < 500 ? p.querySelector('.walk [data-shut]') : p.querySelector('.top .x'); x.click(); await new Promise((r) => setTimeout(r, 600)); return p.hidden; })()`)); }
+P.done();

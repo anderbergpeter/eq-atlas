@@ -1,0 +1,5 @@
+// from the chamber at the door out through the tunnel and up to the surface
+const W = atlas.walk; const s = 'cauldron', o = atlas.W.zones[s]; const out = [];
+const e = atlas.exits.find((x) => x.a === s && x.b === 'kedge'); if (atlas.mode !== 'world') return 'not out';
+for (const q of [[1040, -332, 1170], [1040, -332, 1140], [1042, -332, 1100], [1045, -325, 1045], [1045, -12, 990]]) { const t = [q[0] + o.off[0], q[1] + o.y, q[2] + o.off[1]]; for (let n = 0; n < 600; n++) { const dx = t[0] - W.p.x, dy = t[1] - W.p.y, dz = t[2] - W.p.z, h = Math.hypot(dx, dz); if (h < 5 && Math.abs(dy) < 8) break; if (atlas.mode !== 'world') break; W.yaw = Math.atan2(-dx, -dz); const keys = []; if (h > 3) keys.push('KeyW'); if (dy < -4) keys.push('KeyQ'); else if (dy > 4) keys.push('Space'); W.pitch = 0; await Q.frames(1, keys); } out.push(q.join(',') + ' -> ' + (atlas.zoneIn || Q.pos().local.map(Math.round).join(',')) + (W.swim ? ' swim' : W.ground ? ' on foot' : ' in the air')); }
+return out.join('\n');

@@ -1,0 +1,5 @@
+// can the arena's gallery (height 30) be walked to from the city or from the gallery itself along?
+import fs from 'node:fs'; import { page } from './lib.mjs';
+const P = await page(); await P.size(960, 540); await P.go(''); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+for (const start of [[433, 0, 30], [330, 0, -50], [433, 30, -112]]) console.log(start.join(), await P.ev(`(async () => { const Q = window.Q, W = atlas.walk; await Q.stand('qeynos', ${JSON.stringify(start)}, { wait: 4000 }); await Q.frames(60); const y0 = Q.world('qeynos', [0, 0, 0])[1]; const at = Q.pos().local.map(Math.round).join(); await Q.plan([W.p.x + 3000, y0 + 900, W.p.z], { D: 3, max: 60000 }); let top = -99, n30 = 0, first = null; for (const [x, z, y] of Q.reached) { const l = Q.local('qeynos', [x, 0, z]); if (l[0] > 340 && l[0] < 520 && l[2] > -150 && l[2] < 50) { const h = y - y0; if (h > top) top = h; if (h > 24 && h < 38) { n30++; } } } return 'from ' + at + ': highest reached in the arena ' + Math.round(top) + ', places at about 30 reached ' + n30; })()`));
+P.done();

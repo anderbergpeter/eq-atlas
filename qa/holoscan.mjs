@@ -1,0 +1,5 @@
+import { openS3D, parseWLD } from '../atlas/tools/eq/s3d.mjs'; import fs from 'node:fs';
+const EQ = 'C:/Program Files (x86)/Sony/EverQuest/', out = {};
+for (const f of fs.readdirSync(EQ).filter((f) => /\.s3d$/i.test(f) && !/_|chequip|gequip|global/i.test(f))) { const z = f.replace(/\.s3d$/i, ''); try { const a = openS3D(EQ + f), b = a.get(z + '.wld'); if (!b) continue; const w = parseWLD(b); const F = [], names = new Set(); for (const m of w.meshes()) for (let t = 0; t < m.pmat.length; t++) { const mt = m.mats[m.pmat[t]]; if (mt && /holo|zonel|znline|blackness|^zone/i.test(mt.tex || '') && !mt.invisible) { names.add(mt.tex); F.push([0, 1, 2].map((q) => m.idx[t * 3 + q] * 3).map((i) => [-m.pos[i + 1], m.pos[i + 2], -m.pos[i]])); } } if (F.length) out[z] = { n: F.length, tex: [...names], faces: F.map((v) => v.map((p) => p.map(Math.round))) }; } catch (e) { out[z] = { err: String(e).slice(0, 80) }; } }
+fs.writeFileSync('qa/holo-all.json', JSON.stringify(out));
+for (const [z, v] of Object.entries(out)) console.log(z, v.err || (v.n + ' ' + v.tex.join(',')));

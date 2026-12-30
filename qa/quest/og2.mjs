@@ -1,0 +1,10 @@
+import { page } from './lib.mjs'; import fs from 'node:fs';
+const P = await page(); await P.send('Emulation.setDeviceMetricsOverride', { width: 960, height: 600, deviceScaleFactor: 1, mobile: false }); await P.go(); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+const ids = ['angrog', 'angrog', 'brokk-boxtripper', 'cikoona', 'grop', 'slayer-captain', 'basher-avisk', 'a-koalindl', 'orc-runner-nektulos', 'murga'];
+for (const id of ids) {
+  console.log(id, await P.ev(`(async () => { const A = atlas, M = A.mobs, W = A.walk, s = (ms) => new Promise((r) => setTimeout(r, ms)); const e = M.list.find((x) => x.id === '${id}'); Q.hideUI(false); W.stop(); A.rig.setFree(false); await s(500); await M.go(e); for (let k = 0; k < 150 && (A.busy || A.rig.anim); k++) await s(100); await s(7000); const f = M.out.get(e); Q.hideUI(); const c = A.cam.position; return f ? 'out, cam ' + c.distanceTo(f.pos).toFixed(0) + ' from figure, figure in wall-free line: ' + !W.cross(c.x, c.z, f.pos.x, f.pos.z, f.pos.y + f.h * .7) + ', card ' + (document.querySelector('#panel h2')?.textContent) : 'NOT OUT ' + JSON.stringify([e.zone, e.loc, e.when, e.hidden]); })()`)); await P.shot('og2-' + id);
+}
+await P.send('Page.navigate', { url: 'about:blank' }); await P.sleep(500);
+const set = [...new Set(ids)].map((id) => [id, 'data:image/jpeg;base64,' + fs.readFileSync('qa/quest/pics/og2-' + id + '.jpg').toString('base64')]);
+const url = await P.ev(`(async (set) => { const c = document.createElement('canvas'); c.width = 1440; c.height = 900; const g = c.getContext('2d'); for (let i = 0; i < set.length; i++) { const im = new Image(); im.src = set[i][1]; await im.decode(); const x = (i % 3) * 480, y = Math.floor(i / 3) * 300; g.drawImage(im, x, y, 480, 300); g.fillStyle = '#ff0'; g.font = '16px sans-serif'; g.fillText(set[i][0], x + 6, y + 18); } return c.toDataURL('image/jpeg', .85); })(${JSON.stringify(set)})`);
+fs.writeFileSync('qa/quest/pics/og2sheet.jpg', Buffer.from(url.split(',')[1], 'base64')); P.done();

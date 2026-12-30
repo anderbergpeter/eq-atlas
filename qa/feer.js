@@ -1,0 +1,1 @@
+window.__feer = async (from, to, ms = 7000) => { const A = atlas, Z = A.W.zones.feerrott, P = (p) => [Z.off[0] + p[0], Z.y + p[1], Z.off[1] + p[2]]; await Q.cam(P(from), P(to), ms); for (let i = 0; i < 3; i++) atlas.frame(); return 1; };

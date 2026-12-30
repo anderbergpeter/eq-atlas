@@ -1,0 +1,8 @@
+import { page } from './lib.mjs';
+const P = await page();
+for (const [w, h] of [[375, 812], [812, 375]]) {
+  await P.send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: true }); await P.send('Emulation.setTouchEmulationEnabled', { enabled: true }); await P.go('#lakerathe'); await P.sleep(1500);
+  console.log(w, await P.ev(`(async () => { const s = (ms) => new Promise((r) => setTimeout(r, ms)); const vis = (x) => x.getClientRects().length > 0; let b = [...document.querySelectorAll('button')].find((x) => /^help$/i.test(x.textContent.trim()) && vis(x)); if (!b) { document.querySelector('#b-more').click(); await s(400); b = [...document.querySelectorAll('button')].find((x) => /^help$/i.test(x.textContent.trim()) && vis(x)); } b.click(); await s(600); const e = document.querySelector('#help'); const sc = [e, ...e.querySelectorAll('*')].find((n) => n.scrollHeight > n.clientHeight + 4 && /auto|scroll/.test(getComputedStyle(n).overflowY)); sc.scrollTop = 1e6; await s(500); const l = [...e.querySelectorAll('p, dd, li')].filter(vis).at(-1), r = l.getBoundingClientRect(), box = sc.getBoundingClientRect(); return JSON.stringify({ last: l.textContent.slice(-60), top: Math.round(r.top), bottom: Math.round(r.bottom), boxBottom: Math.round(box.bottom), view: innerHeight }); })()`));
+  await P.shot(`help123-end-${w}`);
+}
+await P.send('Emulation.setDeviceMetricsOverride', { width: 1920, height: 950, deviceScaleFactor: 1, mobile: false }); await P.send('Emulation.setTouchEmulationEnabled', { enabled: false }); await P.go('#lakerathe'); await P.ev(`document.querySelector('#b-help').click()`); await P.sleep(800); await P.shot('help123-wide'); P.done();

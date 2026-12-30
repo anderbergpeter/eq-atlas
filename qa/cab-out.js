@@ -1,0 +1,4 @@
+// from the water, swim at the bank with Space held now and then: does one get up onto the ledge?
+window.__out = async (spots) => { const W = atlas.walk, o = atlas.W.zones.cabeast.off, res = [];
+  for (const [x, z, ways] of spots) { for (const [dx, dz] of ways) { W.p.set(o[0] + x, 94.8 - 19, o[1] + z); W.v.set(0, 0, 0); W.swim = true; W.rung = null; W.ground = false; W.from = null; W.hold = null; W.wet = -100; W.safe = W.p.clone(); W.pitch = 0; W.yaw = Math.atan2(-dx, -dz); await Q.frames(10); let top = -99, dry = false; for (let i = 0; i < 160; i++) { await Q.frames(1, i % 30 < 20 ? ['KeyW', 'Space'] : ['KeyW']); const y = W.p.y - 94.8; top = Math.max(top, y); if (!W.swim && W.ground && y > -2) { dry = true; break; } } res.push([x, z, dx + ',' + dz, dry ? 'up' : 'no', Math.round(W.p.y - 94.8), Math.round(top)]); } }
+  return res; };

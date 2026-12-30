@@ -1,0 +1,5 @@
+// what is at these screen spots of the present picture: x,y ...
+const a = atlas, THREE = await import('three').catch(() => null); const out = [];
+const RC = THREE ? new THREE.Raycaster() : null; if (!RC) return 'no three';
+for (const s of ARG) { const [x, y] = s.split(',').map(Number); RC.setFromCamera({ x: x / innerWidth * 2 - 1, y: 1 - y / innerHeight * 2 }, a.cam); const list = []; a.scene.traverseVisible((o) => { if (o.isMesh && !o.isInstancedMesh && o.geometry?.attributes?.position?.array?.length) list.push(o); }); const h = []; for (const o of list) { try { h.push(...RC.intersectObject(o, false)); } catch (e) {} } h.sort((p, q) => p.distance - q.distance); h.splice(2); out.push(s + ': ' + h.map((h) => { let o = h.object, n = []; while (o && o !== a.scene) { n.push(o.name || o.userData.zone || o.type); o = o.parent; } const p = Q.local('eastwastes', [h.point.x, h.point.y, h.point.z]); return n.join('<') + ' ' + JSON.stringify(h.object.userData).slice(0, 80) + ' ' + (h.object.material?.type || '') + ' @' + p.map(Math.round); }).join(' ; ')); }
+return out.join(' | ');

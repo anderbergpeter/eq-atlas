@@ -1,0 +1,5 @@
+import fs from 'node:fs'; import { page } from './lib.mjs';
+const P = await page(); await P.go(); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+console.log(await P.ev(`(async () => { const s = (ms) => new Promise((r) => setTimeout(r, ms)), A = atlas, e = A.mobs.list.find((x) => x.id === 'raltur-caliskon'); A.rig.setFree(false); await A.mobs.go(e); for (let k = 0; k < 150 && (A.busy || A.rig.anim); k++) await s(100); await s(3000); return JSON.stringify({ loc: e.loc, pos: e.pos && e.pos.toArray().map(Math.round), cam: A.cam.position.toArray().map(Math.round) }); })()`));
+await P.shot('raltur'); await P.ev('Q.hideUI()'); await P.sleep(2500); await P.shot('raltur2'); console.log(await P.ev(`(() => { const A = atlas, e = A.mobs.list.find((x) => x.id === 'raltur-caliskon'), f = A.mobs.out.get(e); return JSON.stringify({ fy: f && Math.round(f.pos.y * 10) / 10, at: e.at && Math.round(e.at.y * 10) / 10, cam: A.cam.position.toArray().map(Math.round), mode: A.mode, zone: A.zoneHere(A.rig.T.x, A.rig.T.z) }); })()`));
+P.done();

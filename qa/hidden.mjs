@@ -1,0 +1,15 @@
+// every zone: the client's passable but visible upright walls (not water, not flames), as groups at least 8 by 8
+import { openS3D, parseWLD } from '../atlas/tools/eq/s3d.mjs'; import fs from 'node:fs';
+const EQ = 'C:/Program Files (x86)/Sony/EverQuest/', out = [];
+const zones = fs.readdirSync('atlas/open/s').filter((f) => f.endsWith('.bin')).map((f) => f.slice(0, -4)).filter((z) => fs.existsSync(EQ + z + '.s3d'));
+for (const z of zones) { const w = parseWLD(openS3D(EQ + z + '.s3d').get(z + '.wld')); let G = [];
+  for (const m of w.meshes()) for (let t = 0; t < m.pmat.length; t++) { const mt = m.mats[m.pmat[t]]; if (m.solid[t] || !mt?.tex || (mt.method & 0xffff) === 0 || mt.method === 0 || mt.invisible) continue; if (/water|fall|fire|flame|torch|lava|agua|^w\d|^wf|smoke|smke/i.test(mt.tex)) continue;
+    const [p, q, r] = [0, 1, 2].map((k) => m.idx[t * 3 + k] * 3).map((i) => [-m.pos[i + 1], m.pos[i + 2], -m.pos[i]]), u = q.map((v, i) => v - p[i]), v = r.map((x, i) => x - p[i]), n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]], L = Math.hypot(...n); if (!L || Math.abs(n[1]) / L > .6) continue;
+    const meth = mt.method & 0xff, kind = meth === 0x13 || meth === 0x14 || meth === 0x17 ? 'cut-out' : meth === 0x0b || meth === 5 || meth === 9 ? 'see-through' : 'opaque';
+    let g = { mn: [0, 1, 2].map((i) => Math.min(p[i], q[i], r[i])), mx: [0, 1, 2].map((i) => Math.max(p[i], q[i], r[i])), tex: { [mt.tex]: 1 }, kind: { [kind]: 1 }, n: 1, area: L / 2 };
+    for (let k = G.length - 1; k >= 0; k--) { const h = G[k]; if ([0, 1, 2].every((i) => g.mn[i] <= h.mx[i] + 1 && g.mx[i] >= h.mn[i] - 1)) { g.mn = g.mn.map((x, i) => Math.min(x, h.mn[i])); g.mx = g.mx.map((x, i) => Math.max(x, h.mx[i])); for (const [a, c] of Object.entries(h.tex)) g.tex[a] = (g.tex[a] || 0) + c; for (const [a, c] of Object.entries(h.kind)) g.kind[a] = (g.kind[a] || 0) + c; g.n += h.n; g.area += h.area; G.splice(k, 1); } } G.push(g); }
+  for (const g of G) { const dx = g.mx[0] - g.mn[0], dy = g.mx[1] - g.mn[1], dz = g.mx[2] - g.mn[2]; if (dy < 8 || Math.max(dx, dz) < 8) continue; const top = (o) => Object.entries(o).sort((a, b) => b[1] - a[1]); out.push({ z, mn: g.mn.map(Math.round), mx: g.mx.map(Math.round), w: Math.round(Math.max(dx, dz)), h: Math.round(dy), area: Math.round(g.area), tex: top(g.tex).slice(0, 3).map((a) => a[0]), kind: top(g.kind)[0][0] }); } }
+fs.writeFileSync('qa/hidden.json', JSON.stringify(out));
+const by = {}; for (const g of out) { by[g.z] ||= { n: 0, opaque: 0, cut: 0, through: 0, big: 0 }; const b = by[g.z]; b.n++; b[g.kind === 'opaque' ? 'opaque' : g.kind === 'cut-out' ? 'cut' : 'through']++; }
+console.log('zones', zones.length, 'with any', Object.keys(by).length, 'groups', out.length, 'opaque', out.filter((g) => g.kind === 'opaque').length, 'cut-out', out.filter((g) => g.kind === 'cut-out').length, 'see-through', out.filter((g) => g.kind === 'see-through').length);
+console.log(Object.entries(by).sort((a, b) => b[1].opaque - a[1].opaque).map(([z, b]) => `${z} ${b.opaque}/${b.cut}/${b.through}`).join('; '));

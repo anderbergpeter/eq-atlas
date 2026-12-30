@@ -1,0 +1,4 @@
+import { page } from './lib.mjs'; import fs from 'node:fs';
+const P = await page(); await P.send('Emulation.setDeviceMetricsOverride', { width: 800, height: 520, deviceScaleFactor: 1, mobile: false }); await P.go(); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+console.log(await P.ev(`(async () => { const Q = window.Q, W = atlas.walk; await Q.stand('paineel', [-470, -102, -640]); let prev; for (let i = 0; i < 400; i++) { prev = Q.pos(); await Q.follow([[W.p.x, W.p.y, W.p.z], [W.p.x + 30, W.p.y, W.p.z]], { frames: 2 }); const q = Q.pos(); if (q.local[1] < -300) { await Q.idle(); await Q.draw(4000); return JSON.stringify({ before: prev, after: q, later: Q.pos(), floor: W.floor(W.p.x, W.p.z, W.p.y + 3) - 16, land: W.land(W.p.x, W.p.z, W.p.y) - 16, water: W.water(W.p), mode: atlas.mode + atlas.zoneIn }); } } return 'never'; })()`));
+await P.shot('pain-fell'); P.done();

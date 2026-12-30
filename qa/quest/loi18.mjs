@@ -1,0 +1,7 @@
+import { page } from './lib.mjs'; import fs from 'node:fs';
+const P = await page(); await P.send('Emulation.setDeviceMetricsOverride', { width: 960, height: 600, deviceScaleFactor: 1, mobile: false }); await P.go(); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+console.log(await P.ev(`(async () => { const Q = window.Q, W = atlas.walk, T = atlas.terrain; const F = () => Q.local('frontiermtns', [W.p.x, W.p.y, W.p.z]).map(Math.round); const gy = (x, z) => { const w = Q.world('frontiermtns', [x, 0, z]); return Math.round(T.height(w[0], w[2]) - Q.world('frontiermtns', [0, 0, 0])[1]); };
+  const out = ['ground under the hall ' + [2450, 2682, 3000, 3300, 3600].map((x) => x + ':' + gy(x, 2330)).join(' ')];
+  for (const z of [2330, 2600]) { await Q.stand('frontiermtns', [2300, gy(2300, z) + 6, z]); await Q.draw(800); const a = F(); let off = 0, hi = -1e9, n = 0; const bad = []; const f = await Q.follow([[W.p.x, W.p.y, W.p.z], Q.world('frontiermtns', [3900, 0, z])], { frames: 9000, step: () => { if (n++ % 10 === 0) { const l = F(); const d = l[1] - gy(l[0], l[2]); if (Math.abs(d) > Math.abs(off)) off = d; hi = Math.max(hi, l[1]); if (Math.abs(d) > 8) bad.push(l.join(' ') + ' d' + d + (W.ground ? ' on' : ' air')); } } }); out.push('bad ' + bad.filter((_, i) => i % 3 === 0).slice(0, 8).join(' | ')); out.push('line z ' + z + ': ' + a + ' -> ' + f.r + ' ' + F() + ' zone ' + Q.pos().zone + ' maxOffGround ' + off + ' highest ' + hi); }
+  return out.join('\\n'); })()`));
+P.done();

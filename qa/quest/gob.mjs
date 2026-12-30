@@ -1,0 +1,6 @@
+import { page } from './lib.mjs'; import fs from 'node:fs';
+const P = await page(); await P.send('Emulation.setDeviceMetricsOverride', { width: 1280, height: 720, deviceScaleFactor: 1, mobile: false }); await P.go(); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+for (const id of ['lil-honeybugger', 'goblin-runner']) {
+  console.log(id, await P.ev(`(async () => { const A = atlas, M = A.mobs, W = A.walk, s = (ms) => new Promise((r) => setTimeout(r, ms)); const e = M.list.find((x) => x.id === '${id}'); W.stop(); A.rig.setFree(false); await M.go(e); for (let k = 0; k < 120 && (A.busy || A.rig.anim); k++) await s(100); await s(7000); const f = M.out.get(e), p = f.pos; return JSON.stringify({ z: e.zone, loc: e.loc, y: p.y, land: W.land(p.x, p.z, p.y), floor: W.floor(p.x, p.z, p.y + 3), floor8: W.floor(p.x, p.z, p.y - .5), water: W.water(p) }); })()`)); await P.shot('g-' + id);
+}
+console.log(await P.ev(`(async () => { const Q = window.Q, A = atlas, e = A.mobs.list.find((x) => x.id === 'goblin-runner'), f = A.mobs.out.get(e); const p = f.pos.clone(); const l = Q.local('lavastorm', [p.x, p.y, p.z]); await Q.eye('lavastorm', [l[0] + 18, l[1] + 3, l[2]], [l[0], l[1] + 1, l[2]]); await Q.draw(4000); return JSON.stringify(l); })()`)); await P.shot('g-gob-side'); P.done();

@@ -1,0 +1,1 @@
+window.__low = async (n, dx, dy, dz, ty = 4) => { const e = atlas.mobs.list.find((x) => x.shop && x.name.startsWith(n)), at = e.at; await Q.cam([at.x + dx, at.y + dy, at.z + dz], [at.x, at.y + ty, at.z], 2500); atlas.frame(); atlas.frame(); return 1; };

@@ -1,0 +1,7 @@
+window.__probe = async (zone, a, b) => { const A = atlas, W = A.walk, Z = A.W.zones[zone], s = (ms) => new Promise((r) => setTimeout(r, ms)); await Q.stand(zone, a, { wait: 2500 }); const wx = Z.off[0] + (a[0] + b[0]) / 2, wz = Z.off[1] + (a[2] + b[2]) / 2; for (let i = 0; i < 60 && !W.gather(wx, wz, 60); i++) await s(100);
+  const T = W.T, out = {}; const ax = a[0] + Z.off[0], az = a[2] + Z.off[1], bx = b[0] + Z.off[0], bz = b[2] + Z.off[1];
+  for (let i = 0, o = 0; i < W.n; i++, o += 12) { const P = [0, 1, 2].map((k) => [T[o + k * 3], T[o + k * 3 + 1], T[o + k * 3 + 2]]); const n = [T[o + 9], T[o + 10], T[o + 11]]; if (Math.abs(n[1]) > .5) continue;
+    const side = (p) => (p[0] - ax) * (bx - ax) + (p[2] - az) * (bz - az), len2 = (bx - ax) ** 2 + (bz - az) ** 2, across = (p) => Math.abs((p[0] - ax) * (bz - az) - (p[2] - az) * (bx - ax)) / Math.sqrt(len2);
+    const ts = P.map((p) => side(p) / len2); if (Math.max(...ts) < 0 || Math.min(...ts) > 1) continue; if (P.every((p) => across(p) > 14) ) continue; const ys = P.map((p) => p[1] - Z.y); if (Math.max(...ys) < a[1] + 2 || Math.min(...ys) > a[1] + 7) continue;
+    const c = [0, 1, 2].map((k) => (P[0][k] + P[1][k] + P[2][k]) / 3); const key = `K${W.K[i]} at ${Math.round(c[0] - Z.off[0])},${Math.round(c[1] - Z.y)},${Math.round(c[2] - Z.off[1])} n ${n.map((v) => Math.round(v * 10) / 10)}`; out[key] = (out[key] || 0) + 1; }
+  return Object.entries(out).slice(0, 30).map(([k, v]) => k + ' x' + v); };

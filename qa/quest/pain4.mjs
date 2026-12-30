@@ -1,0 +1,8 @@
+import { page } from './lib.mjs'; import fs from 'node:fs';
+const P = await page(); await P.send('Emulation.setDeviceMetricsOverride', { width: 800, height: 520, deviceScaleFactor: 1, mobile: false }); await P.go(); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+const G3 = [-756, -80, -879], G4 = [-658, -40, -1074], G5 = [-658, -40, -1083], G6 = [-217, 44, -483], G2 = [-543, -78, -959];
+const run = async (name, start, goal, avoid = []) => { console.log(name, await P.ev(`(async () => { const Q = window.Q, W = atlas.walk; ${start ? `await Q.stand('paineel', ${JSON.stringify(start)});` : ''} const from = Q.pos().local, goal = Q.world('paineel', ${JSON.stringify(goal)}); const blocked = ${JSON.stringify(avoid)}.map(([x, y, z, r]) => { const w = Q.world('paineel', [x, y, z]); return [w[0], w[2], r, w[1]]; }); const p = await Q.plan(goal, { D: 4, max: 90000, blocked }); const f = await Q.follow(p.path, {}); await Q.idle(); await Q.draw(2500); return JSON.stringify({ from, plan: p.ok ? 'full' : 'short ' + p.short, r: f.r, now: Q.pos().local }); })()`)); await P.shot('pain-' + name.replace(/ /g, '_')); };
+console.log(await P.ev(`(async () => { const Q = window.Q, W = atlas.walk, out = []; await Q.stand('paineel', [-658, -42, -1059]);
+  for (const p of [[-685, -42, -1059], [-685, -42, -1102], [-658, -42, -1102], [-658, -41, -1082], [-217, 45, -470], [-217, 46, -483]]) { const t = Q.world('paineel', p); const f = await Q.follow([[W.p.x, W.p.y, W.p.z], t], { frames: 900 }); await Q.idle(); await Q.draw(1500); out.push(p.join() + ' -> ' + f.r + ' now ' + Q.pos().local.map(Math.round)); }
+  return out.join('\\n'); })()`));
+await P.shot('pain-obs-back'); P.done();

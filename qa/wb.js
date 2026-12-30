@@ -1,0 +1,1 @@
+window.__wb = async (z, from, to, ms = 7000) => { const Z = atlas.W.zones[z], P = (p) => [Z.off[0] + p[0], Z.y + p[1], Z.off[1] + p[2]]; await Q.stand(z, from, { wait: 3000 }); await Q.cam(P(from), P(to), ms); for (let i = 0; i < 3; i++) atlas.frame(); return 1; };

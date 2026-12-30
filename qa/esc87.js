@@ -1,0 +1,4 @@
+// from a spot: walk and jump sixteen ways; how far does one get each way?
+window.__esc = async (zone, p, n = 140) => { const A = atlas, W = A.walk, Z = A.W.zones[zone]; const L = () => Q.local(zone, [W.p.x, W.p.y, W.p.z]).map(Math.round); const g0 = W._gate; W._gate = () => {}; await Q.stand(zone, [p[0], p[1] + 1, p[2]], { wait: 2500 }); const out = [];
+  for (let k = 0; k < 16; k++) { W.p.set(Z.off[0] + p[0], Z.y + p[1] + .5, Z.off[1] + p[2]); W.v.set(0, 0, 0); W.swim = false; W.wet = -100; W.rung = null; W.ground = false; W.from = null; W.hold = null; W.safe = W.p.clone(); W.yaw = k * Math.PI / 8; await Q.frames(8); let far = 0, at = null; for (let i = 0; i < n; i++) { await Q.frames(1, i % 22 < 5 ? ['KeyW', 'Space'] : ['KeyW']); const q = L(), d = Math.hypot(q[0] - p[0], q[2] - p[2]); if (d > far) { far = d; at = q.join(' '); } } out.push([k * 22.5, Math.round(far), at]); }
+  W._gate = g0; return out; };

@@ -1,0 +1,11 @@
+// outside Skyshrine's door in the Wakening Land: from where one comes out, hold forward in eight directions, and picture the door
+import fs from 'node:fs'; import { page } from './lib.mjs';
+const P = await page(); await P.size(1280, 720); await P.go(''); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+const G = JSON.parse(fs.readFileSync('atlas/data/gates.json'));
+const inW = G['wakening,skyshrine,-34236,32935'][0].in;
+await P.ev(`(async () => { const Q = window.Q; await Q.stand('wakening', ${JSON.stringify(inW.slice(0, 3))}, { world: true, wait: 6000 }); await Q.frames(90); })()`);
+const put = `const W = atlas.walk, Q = window.Q; W.p.set(${inW[0]}, ${inW[1]} + .3, ${inW[2]}); W.safe = W.p.clone(); W.v.set(0, 0, 0); W.ground = false; W.from = W._exits().find((e) => Math.hypot(e.x - W.p.x, e.z - W.p.z) < 60) || null; while (!W.gather(W.p.x, W.p.z, 40)); await Q.frames(20);`;
+for (let d = 0; d < 8; d++) console.log(d * 45, 'deg', await P.ev(`(async () => { ${put} const a = ${d} * Math.PI / 4, s = W.p.clone(); const tr = []; for (let k = 0; k < 6; k++) { W.yaw = Math.atan2(-Math.cos(a), -Math.sin(a)); W.pitch = 0; while (!W.gather(W.p.x, W.p.z, 20)); await Q.frames(30, ['KeyW']); tr.push(Math.round(Math.hypot(W.p.x - s.x, W.p.z - s.z))); if (atlas.mode !== 'world') break; } return 'x' + Math.round(Math.cos(a) * 10) / 10 + ' z' + Math.round(Math.sin(a) * 10) / 10 + ' far after each second ' + tr.join(' ') + ' | now ' + [W.p.x, W.p.y, W.p.z].map(Math.round).join() + (atlas.mode !== 'world' ? ' inside ' + atlas.zoneIn : '') + (W.ground ? '' : ' in the air'); })()`));
+for (const [n, yaw, pitch] of [['door-out', -Math.PI / 2, 0], ['door-back', Math.PI / 2, .1]]) { await P.ev(`(async () => { ${put} Q.hideUI(); W.yaw = ${yaw}; W.pitch = ${pitch}; await Q.frames(10); return 1; })()`); await P.sleep(1500); await P.shot(n); }
+console.log('floor and land ahead', await P.ev(`(() => { const W = atlas.walk, out = []; for (let x = ${inW[0]}; x <= ${inW[0]} + 120; x += 10) { while (!W.gather(x, ${inW[2]}, 8)); out.push(Math.round(x - ${inW[0]}) + ':' + Math.round(W.floor(x, ${inW[2]}, ${inW[1]} + 30)) + '/' + Math.round(W.land(x, ${inW[2]}, ${inW[1]} + 30))); } return out.join(' '); })()`));
+P.done();

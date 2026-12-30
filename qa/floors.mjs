@@ -1,0 +1,8 @@
+// height of the floor near h over a grid, from the castle's own mesh and the Dreadlands' mesh together; "." = no floor
+import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+import { mesh } from './karnor-gaps.mjs';
+const HERE = path.dirname(fileURLToPath(import.meta.url)); const Z = JSON.parse(fs.readFileSync(path.join(HERE, '..', 'atlas', 'open', 'world.json'))).zones.karnor;
+const M = ['karnor', 'dreadlands'].map((z) => [z, mesh(z).tris.filter((t) => t.kind !== 1 && t.kind !== 9)]);
+export const under = (tris, X, Zz, lo, hi) => { let best = null; for (const t of tris) { const [a, b, c] = t.p; if (X < Math.min(a[0], b[0], c[0]) - .01 || X > Math.max(a[0], b[0], c[0]) + .01 || Zz < Math.min(a[2], b[2], c[2]) - .01 || Zz > Math.max(a[2], b[2], c[2]) + .01) continue; const d = (b[2] - c[2]) * (a[0] - c[0]) + (c[0] - b[0]) * (a[2] - c[2]); if (Math.abs(d) < 1e-9) continue; const l1 = ((b[2] - c[2]) * (X - c[0]) + (c[0] - b[0]) * (Zz - c[2])) / d, l2 = ((c[2] - a[2]) * (X - c[0]) + (a[0] - c[0]) * (Zz - c[2])) / d, l3 = 1 - l1 - l2; if (l1 < -1e-5 || l2 < -1e-5 || l3 < -1e-5) continue; const y = l1 * a[1] + l2 * b[1] + l3 * c[1]; if (y >= lo && y <= hi && (best === null || y > best)) best = y; } return best; };
+const [x0 = -310, x1 = -250, sx = 2, z0 = -58, z1 = 22, sz = 4] = process.argv.slice(2).map(Number);
+for (const [name, tris] of M) { console.log(name, '(columns: local x', x0, 'to', x1, 'step', sx + ')'); for (let z = z0; z <= z1; z += sz) { let s = String(z).padStart(5) + ' '; for (let x = x0; x <= x1; x += sx) { const y = under(tris, x + Z.off[0] + .03, z + Z.off[1] + .03, Z.y - 6, Z.y + 5); s += y === null ? '  .' : String(Math.round(y - Z.y)).padStart(3); } console.log(s); } }

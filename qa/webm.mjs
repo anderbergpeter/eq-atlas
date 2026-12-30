@@ -1,0 +1,3 @@
+import { openS3D, parseWLD } from '../atlas/tools/eq/s3d.mjs'; const EQ = 'C:/Program Files (x86)/Sony/EverQuest/';
+for (const [z, re] of [['dreadlands', /^web/], ['soldungb', /^web/], ['kaesora', /^ksweb/], ['crystal', /^web/], ['oggok', /^web/]]) { const M = parseWLD(openS3D(EQ + z + '_obj.s3d').get(z + '_obj.wld')).meshes().filter((m) => re.test(m.name.toLowerCase()));
+  const c = {}; for (const m of M) for (let t = 0; t < m.pmat.length; t++) { const mt = m.mats[m.pmat[t]], k = `${mt?.tex} method 0x${mt ? (mt.method & 0xff).toString(16) : '-'}`; c[k] = (c[k] || 0) + 1; } console.log(z, JSON.stringify(c)); }

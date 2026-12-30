@@ -1,0 +1,1 @@
+window.__sea = async (z, from, to, ms = 8000) => { const Z = atlas.W.zones[z], P = (p) => [Z.off[0] + p[0], Z.y + p[1], Z.off[1] + p[2]]; atlas.mobs && atlas.walk.stop(); await Q.cam(P(from), P(to), ms); for (let i = 0; i < 3; i++) atlas.frame(); return 1; };

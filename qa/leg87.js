@@ -1,0 +1,5 @@
+// walk (with jumps) from a spot towards another, then back: where does one end, how is one (swimming, standing)?
+window.__leg = async (zone, a, b, n = 300) => { const A = atlas, W = A.walk, Z = A.W.zones[zone]; const L = () => Q.local(zone, [W.p.x, W.p.y, W.p.z]).map(Math.round).join(' ') + (W.swim ? ' swim' : W.ground ? '' : ' air');
+  const g0 = W._gate; W._gate = () => {}; await Q.stand(zone, a, { wait: 2500 }); W.p.set(Z.off[0] + a[0], Z.y + a[1] + .5, Z.off[1] + a[2]); W.v.set(0, 0, 0); W.swim = false; W.wet = -100; W.ground = false; W.from = null; W.hold = null; W.safe = W.p.clone(); W.pitch = 0; await Q.frames(10); const out = { start: L() };
+  const go = async (to) => { const tr = []; for (let i = 0; i < n; i++) { const ux = Z.off[0] + to[0] - W.p.x, uz = Z.off[1] + to[2] - W.p.z; if (Math.hypot(ux, uz) < 4) break; W.yaw = Math.atan2(-ux, -uz); await Q.frames(1, i % 26 < 6 ? ['KeyW', 'Space'] : ['KeyW']); if (i % 40 === 39) tr.push(L()); } tr.push('end ' + L()); return tr.slice(-4); };
+  out.there = await go(b); out.back = await go(a); W._gate = g0; return out; };

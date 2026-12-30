@@ -1,0 +1,4 @@
+import fs from 'node:fs'; import { page } from './lib.mjs';
+const P = await page(); await P.size(640, 360); await P.go(''); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+console.log(await P.ev(`(async () => { const Q = window.Q, W = atlas.walk; await Q.stand('cabeast', [105, -27, -1015], { wait: 3000 }); await Q.frames(60); const y0 = Q.world('cabeast', [0, 0, 0])[1]; const out = []; for (const z of [-1015, -1010]) for (let x = 71; x <= 139; x += 4) { const p = Q.world('cabeast', [x, 0, z]); while (!W.gather(p[0], p[2], 6)); let top = y0 + 75; const f = []; for (let n = 0; n < 12; n++) { const h = W.floor(p[0], p[2], top); if (h < -1e8 || h - y0 < -40) break; f.push(Math.round(h - y0)); top = h - 1.5; } out.push('z' + z + ' x' + x + ': ' + f.join(' ')); } return out.join('\\n'); })()`));
+P.done();

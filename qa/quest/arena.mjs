@@ -1,0 +1,6 @@
+// South Qeynos arena: walk from the ground up to its floors, and picture it
+import fs from 'node:fs'; import { page } from './lib.mjs';
+const P = await page(); await P.size(1280, 720); await P.go(''); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+console.log(await P.ev(`(async () => { const Q = window.Q, W = atlas.walk; await Q.stand('qeynos', [433, 0, -51], { wait: 6000 }); await Q.frames(90); const y0 = Q.world('qeynos', [0, 0, 0])[1]; const at = Q.pos().local.map(Math.round).join(); await Q.plan([W.p.x + 3000, y0 + 500, W.p.z], { D: 3, max: 40000 }); const hi = {}; for (const [x, z, y] of Q.reached) { const l = Q.local('qeynos', [x, 0, z]); if (l[0] > 340 && l[0] < 520 && l[2] > -140 && l[2] < 40) { const h = Math.round((y - y0) / 7) * 7; hi[h] = (hi[h] || 0) + 1; } } const out = ['from the pit at ' + at + ', heights reached on foot inside the arena (rounded): ' + JSON.stringify(hi)]; return out.join(' | '); })()`));
+await P.ev(`(async () => { atlas.walk.stop(); await new Promise((r) => setTimeout(r, 1500)); const p = window.Q.world('qeynos', [433, 20, -51]); atlas.rig.update = () => {}; atlas.cam.position.set(p[0] + 110, p[1] + 130, p[2] + 110); atlas.cam.lookAt(p[0], p[1], p[2]); atlas.cam.updateMatrixWorld(); await new Promise((r) => setTimeout(r, 2500)); return 1; })()`); await P.shot('arena');
+P.done();

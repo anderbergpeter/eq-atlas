@@ -1,0 +1,11 @@
+import { page } from './lib.mjs'; import fs from 'node:fs';
+const P = await page(); await P.send('Emulation.setDeviceMetricsOverride', { width: 960, height: 600, deviceScaleFactor: 1, mobile: false }); await P.go(); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+console.log(await P.ev(`(async () => { const Q = window.Q, W = atlas.walk, cap = Q.world('lakeofillomen', [0, 262, 0])[1], out = []; const L = () => Q.local('lakeofillomen', [W.p.x, W.p.y, W.p.z]).map(Math.round); window.__L = L; window.__cap = cap;
+  await Q.stand('lakeofillomen', [-3370, 225, 2510]);
+  for (const p of [[-3320, 225, 2505], [-3300, 225, 2482], [-3350, 225, 2480], [-3450, 224, 2480], [-3500, 225, 2500], [-3600, 225, 2505], [-3720, 225, 2515], [-3855, 225, 2520]]) { const f = await Q.follow([[W.p.x, W.p.y, W.p.z], Q.world('lakeofillomen', p)], { frames: 900 }); out.push(p.join() + ' ' + f.r + ' @' + L()); }
+  for (let t = 0; t < 4 && Math.hypot(L()[0] + 4990, L()[2] - 2513) > 25; t++) { const p = await Q.plan(Q.world('lakeofillomen', [-4990, 225, 2513]), { D: 5, max: 150000, cap }); await Q.follow(p.path, {}); await Q.idle(); }
+  await Q.draw(4000); out.push('hall @' + L() + ' ground ' + W.ground + ' zoneAt ' + atlas.zoneAt(W.p.x, W.p.z) + ' zoneHere ' + atlas.zoneHere?.(W.p.x, W.p.z) + ' label ' + document.querySelector('#here, .herename, [class*=herename]')?.textContent.trim());
+  return out.join('\\n'); })()`));
+await P.shot('loi-hall-ui');
+console.log(await P.ev(`(async () => { const Q = window.Q, W = atlas.walk, L = window.__L, cap = window.__cap; await Q.plan(Q.world('lakeofillomen', [-4400, 225, 3600]), { D: 5, max: 90000, cap }); const r = Q.reached.map(([x, z, y]) => Q.local('lakeofillomen', [x, y, z]).map(Math.round)); const mm = (i) => [Math.min(...r.map((v) => v[i])), Math.max(...r.map((v) => v[i]))]; const by = {}; for (const [x, y, z] of r) { const k = Math.round(z / 100) * 100; if (k < 2600) continue; const b = by[k] ||= [1e9, -1e9, 0]; b[0] = Math.min(b[0], x); b[1] = Math.max(b[1], x); b[2]++; } const far = r.slice().sort((a, b) => b[2] - a[2])[0]; return 'from the hall: reached ' + r.length + ' x ' + mm(0) + ' y ' + mm(1) + ' z ' + mm(2) + ' south bands [xmin,xmax,n] ' + JSON.stringify(by) + ' southmost ' + far; })()`));
+P.done();

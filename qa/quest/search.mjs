@@ -1,0 +1,10 @@
+import { page } from './lib.mjs';
+const P = await page(); const [w = 1280, h = 720] = process.argv.slice(2).map(Number); await P.size(w, h); await P.go();
+const q = (t) => P.ev(`(async () => { const i = document.querySelector('#q'); i.focus(); i.value = ${JSON.stringify(t)}; i.dispatchEvent(new Event('input')); await new Promise((r) => setTimeout(r, 900)); return [...document.querySelectorAll('#hits button')].slice(0, 7).map((b) => [...b.children].map((c) => c.textContent).join(' — ')).join(' | ') + '  [' + document.querySelectorAll('#hits button').length + ']'; })()`);
+for (const t of ['epic', 'bard', 'quests', 'Singing Short Sword', 'singing', 'torch of misty', 'konia', 'baldric', 'monk epic', 'shaman', 'red dragon scales', 'nagafen', 'qeynos', 'cloak of flames', 'zzz']) console.log(t.padEnd(20), await q(t));
+await q('epic'); await P.shot(`search-${w}`);
+await P.ev(`document.querySelector('#q').blur(); document.querySelector('#hits').innerHTML=''; 1`);
+const btn = await P.ev(`(() => { const b = [...document.querySelectorAll('#conts button')].find((x) => x.textContent === 'Quests'); if (!b) return 'no button'; const r = b.getBoundingClientRect(), top = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return JSON.stringify({ box: [r.x, r.y, r.width, r.height].map(Math.round), vw: innerWidth, visible: r.right <= innerWidth && r.x >= 0 && b.contains(top) }); })()`);
+console.log('button', btn); await P.shot(`top-${w}`);
+console.log('book', await P.ev(`(async () => { [...document.querySelectorAll('#conts button')].find((x) => x.textContent === 'Quests').click(); await new Promise((r) => setTimeout(r, 1200)); const p = document.querySelector('#panel'); return p.hidden ? 'hidden' : p.querySelectorAll('[data-q]').length + ' quests; ' + p.innerText.replace(/\\s+/g, ' ').slice(0, 300); })()`)); await P.shot(`book-${w}`);
+P.done();

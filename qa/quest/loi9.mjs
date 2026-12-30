@@ -1,0 +1,13 @@
+import { page } from './lib.mjs'; import fs from 'node:fs';
+const P = await page(); await P.send('Emulation.setDeviceMetricsOverride', { width: 960, height: 600, deviceScaleFactor: 1, mobile: false }); await P.go(); await P.ev(fs.readFileSync('qa/inject.js', 'utf8'));
+await P.ev(`(() => { const Q = window.Q, W = atlas.walk, cap = Q.world('lakeofillomen', [0, 262, 0])[1];
+  window.L = () => Q.local('lakeofillomen', [W.p.x, W.p.y, W.p.z]).map(Math.round);
+  window.label = () => [...document.querySelectorAll('body *')].filter((e) => !e.children.length && e.getClientRects().length && /Frontier|Ill Omen/i.test(e.textContent)).map((e) => e.textContent.trim().slice(0, 40)).join(' | ');
+  window.walkTo = async (goal) => { const log = []; for (let t = 0; t < 6; t++) { const p = await Q.plan(Q.world('lakeofillomen', goal), { D: 5, max: 150000, cap }); const f = await Q.follow(p.path, {}); await Q.idle(); log.push((p.ok ? 'full' : 'short ' + p.short) + ' ' + f.r + ' @' + L()); if (Math.hypot(L()[0] - goal[0], L()[2] - goal[2]) < 25 || p.path.length < 3) break; } await Q.draw(3000); return log.join(' ; ') + ' | ground ' + W.ground + ' | label ' + label(); };
+  return 1; })()`);
+await P.ev(`Q.stand('lakeofillomen', [-3370, 225, 2510])`);
+console.log('to tunnel', await P.ev(`walkTo([-3855, 225, 2520])`)); await P.shot('loi-tunnel');
+console.log('to hall', await P.ev(`walkTo([-4990, 225, 2513])`)); await P.shot('loi-hall');
+console.log('south from hall', await P.ev(`(async () => { const p = await Q.plan(Q.world('lakeofillomen', [-4500, 225, 3200]), { D: 5, max: 150000 }); const r = Q.reached.map(([x, z, y]) => Q.local('lakeofillomen', [x, y, z]).map(Math.round)); const mm = (i) => [Math.min(...r.map((v) => v[i])), Math.max(...r.map((v) => v[i]))]; const by = {}; for (const v of r) { const k = Math.floor(v[2] / 100) * 100; const b = by[k] ||= [1e9, -1e9, 1e9, -1e9, 0]; b[0] = Math.min(b[0], v[0]); b[1] = Math.max(b[1], v[0]); b[2] = Math.min(b[2], v[1]); b[3] = Math.max(b[3], v[1]); b[4]++; } return 'ok ' + p.ok + ' short ' + p.short + ' reached ' + r.length + ' x ' + mm(0) + ' y ' + mm(1) + ' z ' + mm(2) + ' bands ' + JSON.stringify(by); })()`));
+console.log('back to yard', await P.ev(`(async () => (await walkTo([-3855, 225, 2520])) + ' || ' + (await walkTo([-3370, 225, 2510])))()`)); await P.shot('loi-back');
+P.done();

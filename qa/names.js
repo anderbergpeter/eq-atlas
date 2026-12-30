@@ -1,0 +1,2 @@
+// the corner's zone along a way: camera 6 above each step; the changes, in order
+window.__names = (path) => { const A = atlas, out = []; let last = '?'; const cam = A.cam.position.clone(); for (const q of path) { const p = Array.isArray(q) ? q : [q.x, q.y, q.z], y = p[1] + 6; A.cam.position.set(p[0], y, p[2]); const n = A.zoneHere(p[0], p[2]); if (n !== last) { out.push(n + (y < A.terrain.height(p[0], p[2]) - 1 ? ' (under)' : '')); last = n; } } A.cam.position.copy(cam); return out.join(' > '); };
