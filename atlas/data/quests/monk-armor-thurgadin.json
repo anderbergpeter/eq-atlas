@@ -1,0 +1,31 @@
+{
+ "id": "monk-armor-thurgadin",
+ "name": "Monk Armor of Thurgadin",
+ "also": ["Lorekeeper Einar", "Thurgadin Armor", "Monk Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Monk"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Lorekeeper Einar", "thurgadina"],
+ "rewards": ["Grand Master's Headband", "Grand Master's Chest Wraps", "Grand Master's Arm Wraps", "Grand Master's Wrist Wraps", "Fist of the Grand Master", "Grand Master's Leg Wraps", "Grand Master's Slippers"],
+ "source": "https://wiki.project1999.com/Monk_Thurgadin_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The Coldain of Thurgadin make a set of armor for each class. Bring old armor from the giants of Kael Drakkel and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Lorekeeper Einar", "at": [["Lorekeeper Einar", "thurgadina", [-650, 44]]], "say": ["Hail, Lorekeeper Einar", "I am a monk"], "note": "You must be kindly or better with the Coldain."},
+   {"do": "Collect the old armor from the giants of [Kael Drakkel]", "at": [["", "kael"], ["Adjutant Cryyrn", "kael", [1795, 1148]], ["Armor of Zek", "kael", [2709, 1280]]], "get": ["Eroded Leather Cap", "Eroded Leather Tunic", "Eroded Leather Sleeves", "Eroded Leather Bracelet", "Eroded Leather Gloves", "Eroded Leather Leggings", "Eroded Leather Boots"], "note": "The old armor drops from the stronger giants of Kael: the adjutants, the guardians, protectors and armors of Zek."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Coral", "Flawless Diamond", "Flawed Emerald", "Crushed Flame Emerald", "Crushed Topaz", "Flawed Sea Sapphire", "Crushed Black Marble"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Eroded Leather Cap and three Crushed Coral to Lorekeeper Einar", "at": [["Lorekeeper Einar", "thurgadina", [-650, 44]]], "give": ["Eroded Leather Cap", "Crushed Coral"], "get": ["Grand Master's Headband"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The chest piece: give the Eroded Leather Tunic and three Flawless Diamond to Lorekeeper Einar", "at": [["Lorekeeper Einar", "thurgadina", [-650, 44]]], "give": ["Eroded Leather Tunic", "Flawless Diamond"], "get": ["Grand Master's Chest Wraps"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The arms: give the Eroded Leather Sleeves and three Flawed Emerald to Lorekeeper Einar", "at": [["Lorekeeper Einar", "thurgadina", [-650, 44]]], "give": ["Eroded Leather Sleeves", "Flawed Emerald"], "get": ["Grand Master's Arm Wraps"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The wrist: give the Eroded Leather Bracelet and three Crushed Flame Emerald to Lorekeeper Einar", "at": [["Lorekeeper Einar", "thurgadina", [-650, 44]]], "give": ["Eroded Leather Bracelet", "Crushed Flame Emerald"], "get": ["Grand Master's Wrist Wraps"], "note": "One old piece and three gems of the same kind.", "say": ["I want bracers"]},
+   {"do": "The gloves: give the Eroded Leather Gloves and three Crushed Topaz to Lorekeeper Einar", "at": [["Lorekeeper Einar", "thurgadina", [-650, 44]]], "give": ["Eroded Leather Gloves", "Crushed Topaz"], "get": ["Fist of the Grand Master"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The legs: give the Eroded Leather Leggings and three Flawed Sea Sapphire to Lorekeeper Einar", "at": [["Lorekeeper Einar", "thurgadina", [-650, 44]]], "give": ["Eroded Leather Leggings", "Flawed Sea Sapphire"], "get": ["Grand Master's Leg Wraps"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The boots: give the Eroded Leather Boots and three Crushed Black Marble to Lorekeeper Einar", "at": [["Lorekeeper Einar", "thurgadina", [-650, 44]]], "give": ["Eroded Leather Boots", "Crushed Black Marble"], "get": ["Grand Master's Slippers"], "note": "One old piece and three gems of the same kind."}
+  ] }
+ ],
+ "unsure": "The wiki does not have the question for every piece. The trade is the same without it."
+}

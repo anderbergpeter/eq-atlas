@@ -146,6 +146,11 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.134 | 12-30 about 13:05 | Search with some forty ways of writing zones and goods | computer (headless), published site | zones come first and most slips are forgiven; QA-121 |
 | 0.1.133 to 0.1.134 | 12-30 about 13:10 to 13:20 | Twelve quests of 0.1.124 and 0.1.125: every step flown to on the computer, item windows and Copy also on a phone | computer (headless), published site; simulated phone 375 x 812 | no fault; a few things that only belong to a quest have no item window |
 | 0.1.134 | 12-30 about 13:25 | The house in the Rathe Mountains where grass grew through the floor at 0.1.128, and the hidden views again | computer (headless), published site | the grass is gone; QA-109, Murga of QA-113 and QA-115 remain |
+| 0.1.135 | 12-30 about 13:30 | The list of quests with Warrior Epic, Ranger Epic and Spirit Aid in a large and a small window; the arrow out of a quest by mixed ways (list, quest, person, search, zone); the card of a person beside the quest | computer (headless), published site; simulated phone 375 x 812 | passed; on a phone a tap opens the quest and shows no window |
+| 0.1.135 | 12-30 about 13:35 | Five of the 88 new quests (Tarton's Wheel, White Dragonscale Cloak, Totemic and Ivy Etched armor, Snowdrift Feast): steps flown to, item window, Copy | computer (headless), published site | passed |
+| 0.1.136 | 12-30 about 13:40 | QA-113, QA-115 and QA-121 retested; rewards shown from the card of a person | computer (headless), published site; simulated phone 375 x 812 | fixed |
+| 0.1.136 | 12-30 about 13:45 to 14:00 | 30 of the 156 new quest people and beasts of the West, the monks, the lion, sharks and guards, visited: floor, view, picture; Allizewsaur on its island | computer (headless), published site | all stand on a floor or swim; QA-122, QA-123 |
+| 0.1.136 | 12-30 about 13:45 to 14:05 | Hands and clothes of 28 townspeople, 4 guards, 2 monks, a lion and a shark in the gallery from front, side and back (Kelethin, Neriak, Kaladim, Halas, Thurgadin, Felwithe, Erudin, Rivervale) | computer (headless), published site | both hands on all; QA-124 to QA-126; speed of drawing not compared with before |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -265,19 +270,24 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-106 | A visit to the orc weaponsmith (East Commonlands, 1019, 2680) shows only the cloth of a tent, not the orc | 0.1.113 | open, minor | |
 | QA-107 | Celanie Xtoria (East Freeport, -204, -311) is shown up among the houses under the open sky, 53 above the floor of the shop (-112) where the neighbours stand | 0.1.114 | open, minor | |
 | QA-108 | Help on a computer is taller than the window: it grows up out of the picture and cannot be scrolled. At 1920 x 950 the box is 1270 high and its top 386 are lost; in a zoomed window most of it is lost. Phone sizes scroll as they should | 0.1.114 | fixed (computer) | 0.1.123 |
-| QA-109 | A visit to Lil Honeybugger (Misty Thicket, -852, -2271) puts the camera inside a tree crown: only leaves are seen, not the figure. Still so at 0.1.134 | 0.1.117 | open | |
+| QA-109 | A visit to Lil Honeybugger (Misty Thicket, -852, -2271) puts the camera inside a tree crown: only leaves are seen, not the figure. Still so at 0.1.134 | 0.1.117 | fixed | 0.1.135 |
 | QA-110 | The goblin runner in Lavastorm (-2121, -198) stands in the air, about 2.6 above the ground | 0.1.117 | open, minor | |
 | QA-111 | On troll women with the leather top (Raztara, Wista) the two shoulder straps end loose and stick out from the back | 0.1.117 | open, minor | |
 | QA-112 | On a phone the lower part of Help is hidden: the More panel stays on top of its lower third, and an open zone card covers it from the middle of the screen down | 0.1.123 | fixed | 0.1.127 |
-| QA-113 | A visit to Angrog, Brokk Boxtripper, Cikoona or Grop (shops in Oggok) shows only grey stone, though they stand well in their rooms; Murga is half hidden behind a wall. Retested: the four shops of Oggok are fixed (0.1.128), Murga is still half hidden (0.1.134) | 0.1.123 | open, minor | |
+| QA-113 | A visit to Angrog, Brokk Boxtripper, Cikoona or Grop (shops in Oggok) shows only grey stone, though they stand well in their rooms; Murga is half hidden behind a wall. Retested: the four shops of Oggok are fixed (0.1.128), Murga is still half hidden (0.1.134). Murga too is seen well at 0.1.136 | 0.1.123 | fixed | 0.1.136 |
 | QA-114 | A visit to a froglok or a froglok tad in the water of Innothule shows only the surface | 0.1.123 | open, minor | |
-| QA-115 | A visit is partly hidden: Innkeep Tizzy (Oasis of Marr) behind a bunk bed, Tissin Greybloom (South Kaladim) behind a wall, Danus Kelmun (Paineel) and Phaeril Nightshire (Toxxulia) behind another person close to the eye | 0.1.134 | open, minor | |
+| QA-115 | A visit is partly hidden: Innkeep Tizzy (Oasis of Marr) behind a bunk bed, Tissin Greybloom (South Kaladim) behind a wall, Danus Kelmun (Paineel) and Phaeril Nightshire (Toxxulia) behind another person close to the eye | 0.1.134 | fixed | 0.1.136 |
 | QA-116 | Halfling men in the plain shirt (Bristlebane, Master Whoopal): a slit on the chest and a gap at the waist behind show skin, and an ear tip comes through the hair | 0.1.134 | open, minor | |
 | QA-117 | Halfling women (Peachy D`Vicci): a small hole with skin on the shoulder of the blouse | 0.1.134 | open, minor | |
 | QA-118 | A dwarven slave: the open vest shows plain black where the chest should be | 0.1.134 | open, minor | |
 | QA-119 | Ayen Rundlor: a round knob sticks out behind the ankle above the shoe | 0.1.134 | open, minor | |
 | QA-120 | Dwarf and halfling women still have thin arms and small heads beside the men and beside the figures of the game | 0.1.134 | open, minor | |
-| QA-121 | Search: "high pass" does not find Highpass Hold, and "ak anon" does not find Ak'Anon | 0.1.134 | open, minor | |
+| QA-121 | Search: "high pass" does not find Highpass Hold, and "ak anon" does not find Ak'Anon | 0.1.134 | fixed | 0.1.136 |
+| QA-122 | East Freeport: waves of the sea wash in over the floor of the house where Raltur Caliskon stands (-17, -249); they come and go, and cover the feet | 0.1.136 | open | |
+| QA-123 | Everfrost (849, -606): a gnoll pup and a wooly spiderling stand in the very same spot, one inside the other | 0.1.136 | open, minor | |
+| QA-124 | Tolon Nurbyte (and likely others in the same plate): ragged black holes in the plates of the thighs, seen from the side | 0.1.136 | open, minor | |
+| QA-125 | Halfling women in long skirts (Hendi Mrubble, Charlotte Diggs): small loose pieces hang in the air beside the waist | 0.1.136 | open, minor | |
+| QA-126 | Elf women in the long skirt (Merchant Issynal): the slit at the front shows a plain black block instead of legs | 0.1.136 | open, minor | |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.

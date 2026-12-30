@@ -1,0 +1,21 @@
+{
+ "id": "giant-helmets",
+ "name": "Giant Helmets",
+ "also": ["Chamberlain Krystorf", "Giant Warrior Helmet"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "40+",
+ "era": "Velious",
+ "start": ["Chamberlain Krystorf", "thurgadinb"],
+ "rewards": ["Coldain Velium Morning Star", "Coldain Velium Short Sword", "Coldain Velium-Pick", "Coldain Velium Rapier"],
+ "source": "https://wiki.project1999.com/Giant_Helmets",
+ "checked": "2026-12-30",
+ "about": "The chamberlain of the dwarf king pays for the helmets of the giants.",
+ "parts": [
+  { "title": "Four helmets", "steps": [
+   {"do": "Kill the frost giants of [Kael Drakkel] for four Giant Warrior Helmets", "at": [["", "kael"]], "get": ["Giant Warrior Helmet"], "note": "The giants of the Great Divide and the Eastern Wastes have them too."},
+   {"do": "Give the four Giant Warrior Helmets to Chamberlain Krystorf", "at": [["Chamberlain Krystorf", "thurgadinb", [693, 12]]], "give": ["Giant Warrior Helmet"], "get": ["Coldain Velium Morning Star", "Coldain Velium Short Sword", "Coldain Velium-Pick", "Coldain Velium Rapier"], "note": "In Icewell Keep. You get 20 platinum and perhaps one of the weapons."}
+  ] }
+ ],
+ "unsure": "The wiki names both the coin and the weapons, but not how often a weapon comes."
+}

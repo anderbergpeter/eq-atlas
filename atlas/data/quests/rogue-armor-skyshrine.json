@@ -1,0 +1,30 @@
+{
+ "id": "rogue-armor-skyshrine",
+ "name": "Rogue Armor of Skyshrine",
+ "also": ["Crendatha Fe`Dhar", "Skyshrine Armor", "Rogue Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Crendatha Fe`Dhar", "skyshrine"],
+ "rewards": ["Shadow Crown", "Shadow Chestguard", "Shadow Vambraces", "Shadow Bracer", "Shadow Gauntlets", "Shadow Greaves", "Shadow Boots"],
+ "source": "https://wiki.project1999.com/Rogue_Skyshrine_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The dragons of Skyshrine make a set of armor for each class. Bring old armor from the Temple of Veeshan and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Crendatha Fe`Dhar", "at": [["Crendatha Fe`Dhar", "skyshrine", [1590, 1020]]], "say": ["Hail, Crendatha Fe`Dhar"], "note": "Near the top of the tower, past the second globe. You must be an ally of the Claws of Veeshan."},
+   {"do": "Collect the old armor in the east wing of the [Temple of Veeshan]", "at": [["", "templeveeshan"], ["an elder shard wyvern", "templeveeshan", [-880, -1520]], ["an ancient tigerclaw racnar", "templeveeshan", [-1240, -1451]]], "get": ["Unadorned Chain Coif", "Unadorned Chain Tunic", "Unadorned Chain Sleeves", "Unadorned Chain Bracer", "Unadorned Chain Gauntlets", "Unadorned Chain Leggings", "Unadorned Chain Boots"], "note": "The old armor drops from the wurms, wyverns and racnars of the east wing. A place for a raid."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Coral", "Flawless Diamond", "Flawed Emerald", "Crushed Flame Emerald", "Crushed Topaz", "Flawed Sea Sapphire", "Crushed Black Marble"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Unadorned Chain Coif and three Crushed Coral to Crendatha Fe`Dhar", "at": [["Crendatha Fe`Dhar", "skyshrine", [1590, 1020]]], "give": ["Unadorned Chain Coif", "Crushed Coral"], "get": ["Shadow Crown"], "note": "One old piece and three gems of the same kind.", "say": ["What coif?"]},
+   {"do": "The chest piece: give the Unadorned Chain Tunic and three Flawless Diamond to Crendatha Fe`Dhar", "at": [["Crendatha Fe`Dhar", "skyshrine", [1590, 1020]]], "give": ["Unadorned Chain Tunic", "Flawless Diamond"], "get": ["Shadow Chestguard"], "note": "One old piece and three gems of the same kind.", "say": ["What breastplate?"]},
+   {"do": "The arms: give the Unadorned Chain Sleeves and three Flawed Emerald to Crendatha Fe`Dhar", "at": [["Crendatha Fe`Dhar", "skyshrine", [1590, 1020]]], "give": ["Unadorned Chain Sleeves", "Flawed Emerald"], "get": ["Shadow Vambraces"], "note": "One old piece and three gems of the same kind.", "say": ["What armplates?"]},
+   {"do": "The wrist: give the Unadorned Chain Bracer and three Crushed Flame Emerald to Crendatha Fe`Dhar", "at": [["Crendatha Fe`Dhar", "skyshrine", [1590, 1020]]], "give": ["Unadorned Chain Bracer", "Crushed Flame Emerald"], "get": ["Shadow Bracer"], "note": "One old piece and three gems of the same kind.", "say": ["What bracer?"]},
+   {"do": "The gloves: give the Unadorned Chain Gauntlets and three Crushed Topaz to Crendatha Fe`Dhar", "at": [["Crendatha Fe`Dhar", "skyshrine", [1590, 1020]]], "give": ["Unadorned Chain Gauntlets", "Crushed Topaz"], "get": ["Shadow Gauntlets"], "note": "One old piece and three gems of the same kind.", "say": ["What gauntlets?"]},
+   {"do": "The legs: give the Unadorned Chain Leggings and three Flawed Sea Sapphire to Crendatha Fe`Dhar", "at": [["Crendatha Fe`Dhar", "skyshrine", [1590, 1020]]], "give": ["Unadorned Chain Leggings", "Flawed Sea Sapphire"], "get": ["Shadow Greaves"], "note": "One old piece and three gems of the same kind.", "say": ["What leggings?"]},
+   {"do": "The boots: give the Unadorned Chain Boots and three Crushed Black Marble to Crendatha Fe`Dhar", "at": [["Crendatha Fe`Dhar", "skyshrine", [1590, 1020]]], "give": ["Unadorned Chain Boots", "Crushed Black Marble"], "get": ["Shadow Boots"], "note": "One old piece and three gems of the same kind.", "say": ["What boots?"]}
+  ] }
+ ]
+}

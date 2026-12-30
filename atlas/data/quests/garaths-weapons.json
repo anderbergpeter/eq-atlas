@@ -1,0 +1,25 @@
+{
+ "id": "garaths-weapons",
+ "name": "Garath's Weapons to Trade",
+ "also": ["Garath the Trader", "Primal Velium", "Priceless Velium", "Sleeper's Tomb weapons"],
+ "kind": "quest",
+ "classes": ["Monk", "Paladin", "Shadow Knight"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Garath the Trader", "eastwastes"],
+ "rewards": ["Primal Velium Fist Wraps", "Primal Velium Knight's Sword", "Priceless Velium Fist Wraps", "Priceless Velium Knight's Sword"],
+ "source": "https://wiki.project1999.com/Garath's_Weapons_to_Trade",
+ "checked": "2026-12-30",
+ "about": "A dwarf took the wrong weapons out of the Sleeper's Tomb. He trades them with those who took the wrong ones for themselves.",
+ "parts": [
+  { "title": "Swap a weapon", "steps": [
+   {"do": "Talk to Garath the Trader", "at": [["Garath the Trader", "eastwastes", [-7412, 161]]], "say": ["Hail, Garath the Trader", "What weapons to trade?", "What monk?", "What knight?"]},
+   {"do": "Kill Nanzata the Warder for a primal weapon", "at": [["Nanzata the Warder", "sleeper", [-1966, -1059]]], "get": ["Primal Velium Battlehammer", "Primal Velium Warsword"], "note": "Any of the four warders. When the Sleeper has been woken, The Progenitor, The Final Arbiter and the Master of the Guard have them instead.", "optional": "one"},
+   {"do": "Kill an ancient sentry for a priceless weapon", "at": [["an ancient sentry", "sleeper"]], "get": ["Priceless Velium Battlehammer", "Priceless Velium Warsword"], "note": "The big golems of the tomb.", "optional": "one"},
+   {"do": "Give the Primal Velium Battlehammer to Garath the Trader", "at": [["Garath the Trader", "eastwastes", [-7412, 161]]], "give": ["Primal Velium Battlehammer"], "get": ["Primal Velium Fist Wraps"], "optional": "one"},
+   {"do": "Give the Primal Velium Warsword to Garath the Trader", "at": [["Garath the Trader", "eastwastes", [-7412, 161]]], "give": ["Primal Velium Warsword"], "get": ["Primal Velium Knight's Sword"], "optional": "one"},
+   {"do": "Give the Priceless Velium Battlehammer to Garath the Trader", "at": [["Garath the Trader", "eastwastes", [-7412, 161]]], "give": ["Priceless Velium Battlehammer"], "get": ["Priceless Velium Fist Wraps"], "optional": "one"},
+   {"do": "Give the Priceless Velium Warsword to Garath the Trader", "at": [["Garath the Trader", "eastwastes", [-7412, 161]]], "give": ["Priceless Velium Warsword"], "get": ["Priceless Velium Knight's Sword"], "optional": "one"}
+  ] }
+ ]
+}

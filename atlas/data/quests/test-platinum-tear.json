@@ -1,0 +1,25 @@
+{
+ "id": "test-platinum-tear",
+ "name": "Test of the Platinum Tear",
+ "also": ["Silver Bracelet of Speed", "Halls of Testing", "HoT quest"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Lendiniara the Keeper", "templeveeshan"],
+ "rewards": ["Silver Bracelet of Speed"],
+ "source": "https://wiki.project1999.com/Test_of_the_Platinum_Tear",
+ "checked": "2026-12-30",
+ "about": "One of three tests of the keeper that are open to all. This one gives a quick bracelet.",
+ "parts": [
+  { "title": "In the Halls of Testing", "steps": [
+   {"do": "Talk to Lendiniara the Keeper", "at": [["Lendiniara the Keeper", "templeveeshan", [-1070, 1135]]], "say": ["Hail, Lendiniara the Keeper", "What rewards?", "What tasks?", "What request of the three?", "What test of the platinum tear?"], "note": "In the Temple of Veeshan. She must not hate you, so work for the dragons first."},
+   {"do": "Kill Dozekar the Cursed for the Platinum Tear", "at": [["Dozekar the Cursed", "templeveeshan", [-1080, -1281]]], "get": ["Platinum Tear"], "note": "In the Halls of Testing. A fight for a raid. He has ten kinds of tears and only some at a time, so it may take more than one visit."},
+   {"do": "Kill Krigara or [Ymmeln|1] for the Black Symbol", "at": [["Krigara", "templeveeshan", [-1038, -1679]], ["Ymmeln", "templeveeshan", [-1039, -1903]]], "get": ["Black Symbol"]},
+   {"do": "Kill Lepethida for the Serrated Symbol", "at": [["Lepethida", "templeveeshan", [-1120, -1419]]], "get": ["Serrated Symbol"]},
+   {"do": "Kill Grozzmel or [Midayor|1] for the Runed Symbol", "at": [["Grozzmel", "templeveeshan", [-1340, -1599]], ["Midayor", "templeveeshan", [-659, -1699]]], "get": ["Runed Symbol"]},
+   {"do": "Give all four to Lendiniara the Keeper", "at": [["Lendiniara the Keeper", "templeveeshan", [-1070, 1135]]], "give": ["Platinum Tear", "Black Symbol", "Serrated Symbol", "Runed Symbol"], "get": ["Silver Bracelet of Speed"]}
+  ] }
+ ],
+ "unsure": "The wiki does not say how well the dragon must like you."
+}

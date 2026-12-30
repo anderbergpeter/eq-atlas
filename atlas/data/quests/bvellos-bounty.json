@@ -1,0 +1,23 @@
+{
+ "id": "bvellos-bounty",
+ "name": "Bvellos' Bounty",
+ "also": ["Captain Bvellos", "Coldain Head", "Icepaw Kobold's Paw"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Captain Bvellos", "kael"],
+ "rewards": ["Silvery Mask", "Antlered Mask", "Giant Scalemail Tunic"],
+ "source": "https://wiki.project1999.com/Bvellos'_Bounty",
+ "checked": "2026-12-30",
+ "about": "The captain of the watch in Kael pays for the heads of dwarves and the paws of kobolds.",
+ "parts": [
+  { "title": "Two bounties", "steps": [
+   {"do": "Talk to Captain Bvellos", "at": [["Captain Bvellos", "kael", [-274, 1428]]], "say": ["Hail, Captain Bvellos", "I will keep Kael safe.", "What about mercenaries?"], "note": "He walks between the arena, the bank and the palace."},
+   {"do": "Kill a coldain hunter or [a coldain warrior|1] for a Coldain Head", "at": [["a coldain hunter", "eastwastes", [-446, -3217]], ["a coldain warrior", "eastwastes", [-2630, -405]]], "get": ["Coldain Head"], "note": "Most of the Coldain outside Thurgadin drop it.", "optional": "one"},
+   {"do": "Give the Coldain Head to Captain Bvellos", "at": [["Captain Bvellos", "kael", [-274, 1428]]], "give": ["Coldain Head"], "note": "Some 8 platinum and a good step up with the giants, also with King Tormax. No experience.", "optional": "one"},
+   {"do": "Kill an Icepaw champion and other kobolds for four Icepaw Kobold's Paws", "at": [["an Icepaw champion", "velketor", [134, -322]]], "get": ["Icepaw Kobold's Paw"], "optional": "one"},
+   {"do": "Give four Icepaw Kobold's Paws to Captain Bvellos", "at": [["Captain Bvellos", "kael", [-274, 1428]]], "give": ["Icepaw Kobold's Paw"], "get": ["Silvery Mask", "Antlered Mask", "Giant Scalemail Tunic"], "note": "One of the three.", "optional": "one"}
+  ] }
+ ]
+}

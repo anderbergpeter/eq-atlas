@@ -7,13 +7,13 @@
  "level": "1+",
  "era": "Classic",
  "start": ["Yvonne Ani", "paineel"],
- "rewards": ["Nothing known"],
+ "rewards": [],
  "source": "https://wiki.project1999.com/Herb_Shop",
  "checked": "2026-12-30",
  "about": "A shopkeeper in Paineel likes to talk about the best customers in the city, the necromancers. As far as anyone knows it is only talk.",
  "parts": [
   { "title": "The shop", "steps": [
-   {"do": "Talk to Yvonne Ani", "at": [["Yvonne Ani", "paineel", [944, 753]]], "say": ["Hail, Yvonne Ani", "Who are the seekers of the Dark Truth?", "What herbs?"], "get": ["Nothing known"]}
+   {"do": "Talk to Yvonne Ani", "at": [["Yvonne Ani", "paineel", [944, 753]]], "say": ["Hail, Yvonne Ani", "Who are the seekers of the Dark Truth?", "What herbs?"]}
   ] }
  ],
  "unsure": "The wiki says that this is a story without a task or a reward."

@@ -1,0 +1,21 @@
+{
+ "id": "wage-war-coldain",
+ "name": "Wage War Upon The Coldain",
+ "also": ["a kromrif recruiter", "Coldain Head", "Kael faction"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["a kromrif recruiter", "kael"],
+ "rewards": ["Standing with the giants"],
+ "source": "https://wiki.project1999.com/Wage_War_Upon_The_Coldain",
+ "checked": "2026-12-30",
+ "about": "The first way into the favor of the giants: the heads of dwarves.",
+ "parts": [
+  { "title": "Heads for the recruiter", "steps": [
+   {"do": "Talk to a kromrif recruiter", "at": [["a kromrif recruiter", "kael", [-162, -628]]], "say": ["Hail, a kromrif recruiter", "I will prove myself as a friend", "What about the Coldain?"], "note": "He talks to you from dubious."},
+   {"do": "Kill a coldain hunter or [a coldain warrior|1] for Coldain Heads", "at": [["a coldain hunter", "eastwastes", [-446, -3217]], ["a coldain warrior", "eastwastes", [-2630, -405]]], "get": ["Coldain Head"]},
+   {"do": "Give the Coldain Heads to a kromrif recruiter", "at": [["a kromrif recruiter", "kael", [-162, -628]]], "give": ["Coldain Head"], "note": "One to four at a time. It raises you with both kinds of giants, and lowers you with the Coldain and the dragons. If he hates you he eats them, but not while you are unseen. Six heads make most people dubious. From there Captain Bvellos is the better one to give them to.", "get": ["Standing with the giants"]}
+  ] }
+ ]
+}

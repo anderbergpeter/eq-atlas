@@ -1,0 +1,23 @@
+{
+ "id": "vkjors-minor-task",
+ "name": "Vkjor's Minor Task",
+ "also": ["Vkjor", "Graktar Bluehammer", "Signet Ring", "Large Note"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Vkjor", "kael"],
+ "rewards": ["Graktar's Signet Ring"],
+ "source": "https://wiki.project1999.com/Vkjor's_Minor_Task",
+ "checked": "2026-12-30",
+ "about": "A friend of the arena master looks for his lost brother out in the ice.",
+ "parts": [
+  { "title": "The lost brother", "steps": [
+   {"do": "Talk to Vkjor", "at": [["Vkjor", "kael", [935, 1430]]], "say": ["Hail, Vkjor", "There is something else you can help me with", "What do you need taken care of?", "I fight like a ice wurm"], "get": ["Large Note"], "note": "In the arena."},
+   {"do": "Give the Large Note to Graktar Bluehammer", "at": [["Graktar Bluehammer", "iceclad", [-1369, 7034]]], "give": ["Large Note"], "get": ["Graktar's Signet Ring"], "note": "He does not answer a hail."},
+   {"do": "Kill an undead bridesmaid or [Daman|1] for the Signet Ring", "at": [["an undead bridesmaid", "frozenshadow", [298, -100]], ["Daman", "frozenshadow", [435, -149]]], "get": ["Signet Ring"], "note": "At the wedding in the Tower of Frozen Shadow."},
+   {"do": "Give the Signet Ring to Graktar Bluehammer", "at": [["Graktar Bluehammer", "iceclad", [-1369, 7034]]], "give": ["Signet Ring"], "note": "5 platinum, and a step up with the giants."}
+  ] }
+ ],
+ "unsure": "No one knows if there is more to it. The first ring he gives has no known use, and the arena master does not answer when you come back."
+}

@@ -1,0 +1,22 @@
+{
+ "id": "crustacean-shell-armor",
+ "name": "Crustacean Shell Armor",
+ "also": ["Qarrgy Scallopgobbler", "Bladder of Acidic Ooze"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "21+",
+ "era": "Velious",
+ "start": ["Qarrgy Scallopgobbler", "cobaltscar"],
+ "rewards": ["Bladder of Acidic Ooze"],
+ "source": "https://wiki.project1999.com/Crustacean_Shell_Armor_Quest",
+ "checked": "2026-12-30",
+ "about": "The head craftsman of the otters burns his shells clean with a juice of fish liver.",
+ "parts": [
+  { "title": "The burning juice", "steps": [
+   {"do": "Talk to Qarrgy Scallopgobbler", "at": [["Qarrgy Scallopgobbler", "cobaltscar", [-805, -399]]], "say": ["Hail, Qarrgy Scallopgobbler", "What crustacean shell armor?", "What burning process?"], "note": "In the westernmost camp of the otters."},
+   {"do": "Kill a coldwater barracuda for two Barracuda Livers", "at": [["a coldwater barracuda", "cobaltscar"]], "get": ["Barracuda Liver"], "note": "In the deep water. Very rare, about one in sixty."},
+   {"do": "Give two Barracuda Livers to Qarrgy Scallopgobbler", "at": [["Qarrgy Scallopgobbler", "cobaltscar", [-805, -399]]], "give": ["Barracuda Liver"], "get": ["Bladder of Acidic Ooze"], "note": "It is a part of Captain Nalot's Triple Strength Rum."}
+  ] }
+ ],
+ "unsure": "It gives no armor. No one has found a way to make the armor yourself."
+}

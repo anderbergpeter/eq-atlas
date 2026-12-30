@@ -1,0 +1,31 @@
+{
+ "id": "wizard-armor-kael",
+ "name": "Wizard Armor of Kael Drakkel",
+ "also": ["Ulkar Jollkarek", "Kael Drakkel Armor", "Wizard Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Ulkar Jollkarek", "kael"],
+ "rewards": ["Circlet of the Invoker", "Robe of the Invoker", "Sleeves of the Invoker", "Bangle of the Invoker", "Gloves of the Invoker", "Pants of the Invoker", "Boots of the Invoker"],
+ "source": "https://wiki.project1999.com/Wizard_Kael_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The storm giants of Kael Drakkel make a set of armor for each class. Bring old armor from the Temple of Veeshan and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Ulkar Jollkarek", "at": [["Ulkar Jollkarek", "kael", [-1767, 1820]]], "say": ["Hail, Ulkar Jollkarek"], "note": "In the rooms behind the throne. You must be an ally of King Tormax and the storm giants."},
+   {"do": "Collect the old armor in the west wing of the [Temple of Veeshan]", "at": [["", "templeveeshan"], ["an onyx sky drake", "templeveeshan", [-1079, -297]], ["a lava dancer", "templeveeshan", [-1130, 1221]]], "get": ["Ancient Silk Turban", "Ancient Silk Robe", "Ancient Silk Sleeves", "Ancient Silk Wristband", "Ancient Silk Gloves", "Ancient Silk Pantaloons", "Ancient Silk Boots"], "note": "The old armor drops from the drakes and guardians of the west wing. A place for a raid."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Flame Opal", "Pristine Emerald", "Flawed Topaz", "Crushed Onyx Sapphire", "Crushed Topaz", "Nephrite", "Crushed Jaundice Gem"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Ancient Silk Turban and three Crushed Flame Opal to Ulkar Jollkarek", "at": [["Ulkar Jollkarek", "kael", [-1767, 1820]]], "give": ["Ancient Silk Turban", "Crushed Flame Opal"], "get": ["Circlet of the Invoker"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The chest piece: give the Ancient Silk Robe and three Pristine Emerald to Ulkar Jollkarek", "at": [["Ulkar Jollkarek", "kael", [-1767, 1820]]], "give": ["Ancient Silk Robe", "Pristine Emerald"], "get": ["Robe of the Invoker"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The arms: give the Ancient Silk Sleeves and three Flawed Topaz to Ulkar Jollkarek", "at": [["Ulkar Jollkarek", "kael", [-1767, 1820]]], "give": ["Ancient Silk Sleeves", "Flawed Topaz"], "get": ["Sleeves of the Invoker"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The wrist: give the Ancient Silk Wristband and three Crushed Onyx Sapphire to Ulkar Jollkarek", "at": [["Ulkar Jollkarek", "kael", [-1767, 1820]]], "give": ["Ancient Silk Wristband", "Crushed Onyx Sapphire"], "get": ["Bangle of the Invoker"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The gloves: give the Ancient Silk Gloves and three Crushed Topaz to Ulkar Jollkarek", "at": [["Ulkar Jollkarek", "kael", [-1767, 1820]]], "give": ["Ancient Silk Gloves", "Crushed Topaz"], "get": ["Gloves of the Invoker"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The legs: give the Ancient Silk Pantaloons and three Nephrite to Ulkar Jollkarek", "at": [["Ulkar Jollkarek", "kael", [-1767, 1820]]], "give": ["Ancient Silk Pantaloons", "Nephrite"], "get": ["Pants of the Invoker"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The boots: give the Ancient Silk Boots and three Crushed Jaundice Gem to Ulkar Jollkarek", "at": [["Ulkar Jollkarek", "kael", [-1767, 1820]]], "give": ["Ancient Silk Boots", "Crushed Jaundice Gem"], "get": ["Boots of the Invoker"], "note": "One old piece and three gems of the same kind."}
+  ] }
+ ],
+ "unsure": "The wiki does not have the talk with Ulkar Jollkarek, so only the hail is given here."
+}

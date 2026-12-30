@@ -1,0 +1,25 @@
+{
+ "id": "spear-delivery",
+ "name": "Spear Delivery",
+ "also": ["Wenglawks Kkeak", "Bekerak Coldbones", "an angry shardwurm", "Bracer of Midnight"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "45+",
+ "era": "Velious",
+ "start": ["Wenglawks Kkeak", "kael"],
+ "rewards": ["Bracer of Midnight"],
+ "source": "https://wiki.project1999.com/Spear_Delivery",
+ "checked": "2026-12-30",
+ "about": "The second errand for Wenglawks. A frost giant in the Great Divide waits for his spear, and something waits for him.",
+ "parts": [
+  { "title": "A spear for Bekerak", "steps": [
+   {"do": "Talk to Wenglawks Kkeak", "at": [["Wenglawks Kkeak", "kael", [328, 1887]]], "say": ["I wish to undertake it"], "get": ["Voucher"], "note": "He gives you a note for Kellek."},
+   {"do": "Give the note to Kellek Felhammer for the spear", "at": [["Kellek Felhammer", "kael", [267, 1867]]], "give": ["Voucher"]},
+   {"do": "Give the spear to Bekerak Coldbones", "at": [["Bekerak Coldbones", "greatdivide", [-3011, -2776]]], "note": "In the fort of the frost giants. As soon as he has it an angry shardwurm comes."},
+   {"do": "Kill an angry shardwurm for the Giant Shard Wurm Tooth", "at": [["an angry shardwurm", "greatdivide", [-3011, -2776]]], "get": ["Giant Shard Wurm Tooth"], "note": "Level 55, with a lot of life but light blows."},
+   {"do": "Give the Giant Shard Wurm Tooth to Bekerak Coldbones", "at": [["Bekerak Coldbones", "greatdivide", [-3011, -2776]]], "give": ["Giant Shard Wurm Tooth"], "get": ["Giant Icewurm Talisman"]},
+   {"do": "Give the Giant Icewurm Talisman to Wenglawks Kkeak", "at": [["Wenglawks Kkeak", "kael", [328, 1887]]], "give": ["Giant Icewurm Talisman"], "get": ["Bracer of Midnight"]}
+  ] }
+ ],
+ "unsure": "The wiki does not name the note or the spear."
+}

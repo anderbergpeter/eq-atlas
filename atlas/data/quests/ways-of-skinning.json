@@ -1,0 +1,21 @@
+{
+ "id": "ways-of-skinning",
+ "name": "Learn the Ways of Skinning and Tailoring",
+ "also": ["Errgriz", "Wolf Fur Earcovers"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Errgriz", "iceclad"],
+ "rewards": ["Wolf Fur Earcovers"],
+ "source": "https://wiki.project1999.com/Learn_the_Ways_of_Skinning_and_Tailoring",
+ "checked": "2026-12-30",
+ "about": "The apprentice of the gnoll skinner wants to make his first hat.",
+ "parts": [
+  { "title": "A first hat", "steps": [
+   {"do": "Talk to Errgriz", "at": [["Errgriz", "iceclad", [1064, 2409]]], "say": ["Hail, Errgriz", "What are you learning?", "You clean furs?", "What things do you make?"], "note": "In a hut in the camp of the gnolls."},
+   {"do": "Kill a dire wolf for a High Quality Dire Wolf Fur", "at": [["a dire wolf", "iceclad"], ["a dire wolf", "eastwastes"]], "get": ["High Quality Dire Wolf Fur"]},
+   {"do": "Give the fur to Errgriz", "at": [["Errgriz", "iceclad", [1064, 2409]]], "give": ["High Quality Dire Wolf Fur"], "get": ["Wolf Fur Earcovers"], "note": "They are a part of Captain Nalot's Triple Strength Rum."}
+  ] }
+ ]
+}

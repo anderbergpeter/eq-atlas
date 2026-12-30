@@ -1,0 +1,23 @@
+{
+ "id": "helm-of-the-tracker",
+ "name": "Helm of the Tracker",
+ "also": ["Tunarean Earthmelder", "Frostgiant Overseer", "Kallis Stormcaller", "A Protector of Zek"],
+ "kind": "quest",
+ "classes": ["Ranger"],
+ "level": "46+",
+ "era": "Velious",
+ "start": ["Tunarean Earthmelder", "growthplane"],
+ "rewards": ["Helm of the Tracker"],
+ "source": "https://wiki.project1999.com/Helm_of_the_Tracker_Quest",
+ "checked": "2026-12-30",
+ "about": "The giants are building in the Wakening Land. An outrider is needed to take the heads of those who lead the work.",
+ "parts": [
+  { "title": "Four heads", "steps": [
+   {"do": "Talk to Tunarean Earthmelder", "at": [["Tunarean Earthmelder", "growthplane", [-447, -2484]]], "say": ["Hail, Tunarean Earthmelder", "What giants?", "I am an outrider."], "note": "In the Plane of Growth. Indifferent is enough."},
+   {"do": "Kill the Frostgiant Overseer for his head", "at": [["Frostgiant Overseer", "wakening", [-733, -4064]]], "get": ["Frostgiant Overseers Head"], "note": "In front of Kael Drakkel in the Wakening Land."},
+   {"do": "Kill Kallis Stormcaller for Kallis' Head", "at": [["Kallis Stormcaller", "kael", [1778, 1289]]], "get": ["Kallis' Head"], "note": "In the arena of Kael Drakkel. Two protectors stand beside him."},
+   {"do": "Kill both of A Protector of Zek for their heads", "at": [["A Protector of Zek", "kael", [1782, 1337]]], "get": ["A smashed protector of Zek's Head", "A bloody protector of Zek's Head"], "note": "Only the two beside Kallis, whose names begin with a big letter."},
+   {"do": "Give the four heads to Tunarean Earthmelder", "at": [["Tunarean Earthmelder", "growthplane", [-447, -2484]]], "give": ["Frostgiant Overseers Head", "Kallis' Head", "A smashed protector of Zek's Head", "A bloody protector of Zek's Head"], "get": ["Helm of the Tracker"]}
+  ] }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "coldain-skulls",
+ "name": "Coldain Skulls",
+ "also": ["Slaggak the Trainer", "Coldain Head", "Giant Scalemail Armor"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "45+",
+ "era": "Velious",
+ "start": ["Slaggak the Trainer", "kael"],
+ "rewards": ["Giant Scalemail Tunic", "Giant Scalemail Sleeves", "Giant Scalemail Leggings", "Giant Scalemail Boots", "Giant Scalemail Gauntlets", "Giant Scalemail Mantle", "Giant Scalemail Belt", "Giant Scalemail Cloak", "Giant Scalemail Mask", "Giant Scalemail Gorget"],
+ "source": "https://wiki.project1999.com/Coldain_Skulls",
+ "checked": "2026-12-30",
+ "about": "The trainer of the frost giants wants to make talismans out of the skulls of dwarves.",
+ "parts": [
+  { "title": "Four heads", "steps": [
+   {"do": "Talk to Slaggak the Trainer", "at": [["Slaggak the Trainer", "kael", [242, 1344]]], "say": ["Hail, Slaggak the Trainer", "I will serve King Tormax", "What Coldain?", "What about their skulls?"]},
+   {"do": "Kill a coldain hunter or [a coldain warrior|1] for four Coldain Heads", "at": [["a coldain hunter", "eastwastes", [-446, -3217]], ["a coldain warrior", "eastwastes", [-2630, -405]]], "get": ["Coldain Head"], "note": "Most of the Coldain outside Thurgadin drop it."},
+   {"do": "Give four Coldain Heads to Slaggak the Trainer", "at": [["Slaggak the Trainer", "kael", [242, 1344]]], "give": ["Coldain Head"], "get": ["Giant Scalemail Tunic", "Giant Scalemail Sleeves", "Giant Scalemail Leggings", "Giant Scalemail Boots", "Giant Scalemail Gauntlets", "Giant Scalemail Mantle", "Giant Scalemail Belt", "Giant Scalemail Cloak", "Giant Scalemail Mask", "Giant Scalemail Gorget"], "note": "One piece of Giant Scalemail, never the same for sure. The trade raises you with the giants of Kael and lowers you with the Coldain and the dragons."}
+  ] }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "mask-of-war",
+ "name": "Mask of War",
+ "also": ["Captain Bvellos", "Chetari Courier", "Wurmscale Scroll", "dragons letter to wenglawks"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "45+",
+ "era": "Velious",
+ "start": ["Captain Bvellos", "kael"],
+ "rewards": ["Mask of War"],
+ "source": "https://wiki.project1999.com/Mask_of_War_Quest",
+ "checked": "2026-12-30",
+ "about": "The captain thinks that a noble of Kael trades with the dragons. He needs proof.",
+ "parts": [
+  { "title": "Proof against Wenglawks", "steps": [
+   {"do": "Talk to Captain Bvellos", "at": [["Captain Bvellos", "kael", [-274, 1428]]], "say": ["I am looking for work", "What proof?"], "note": "He walks between the arena, the bank and the palace."},
+   {"do": "Kill the Chetari Courier for the Wurmscale Scroll", "at": [["Chetari Courier", "necropolis", [608, -1325]]], "get": ["Wurmscale Scroll"], "note": "It turns out to be a letter from the dragons to Wenglawks."},
+   {"do": "Give the Wurmscale Scroll to Captain Bvellos", "at": [["Captain Bvellos", "kael", [-274, 1428]]], "give": ["Wurmscale Scroll"], "get": ["Mask of War"], "note": "Indifferent is not enough here."}
+  ] }
+ ],
+ "unsure": "The least standing that works is not on the wiki, only that indifferent does not."
+}

@@ -1,0 +1,21 @@
+{
+ "id": "ulthork-tusks",
+ "name": "Ulthork Tusks",
+ "also": ["Chief Kalan", "Othmir"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "28+",
+ "era": "Velious",
+ "start": ["Chief Kalan", "cobaltscar"],
+ "rewards": ["Blue Diamond", "Black Sapphire", "Diamond", "Jacinth", "Fire Opal", "Fire Emerald", "Sapphire", "Star Ruby Earring", "Sapphire Necklace", "Ruby Crown", "Crystallized Sulfur", "Ruby", "Star Ruby", "Fire Emerald Ring"],
+ "source": "https://wiki.project1999.com/Ulthork_Tusks_Quest",
+ "checked": "2026-12-30",
+ "about": "The otters of the bay fight the walrus people over the fishing. Their craftsmen need the ivory.",
+ "parts": [
+  { "title": "Ivory for the otters", "steps": [
+   {"do": "Talk to Chief Kalan", "at": [["Chief Kalan", "cobaltscar", [-331, -1218]]], "say": ["Hail, Chief Kalan", "I will aid the warriors", "What ulthork?"], "note": "On the beach north of the druid portal. Dubious is enough."},
+   {"do": "Kill an ulthork hunter or [an Ulthork Man O War|1] for four Ulthork Tusks", "at": [["an ulthork hunter", "eastwastes"], ["An Ulthork Man O War", "eastwastes", [-7217, 4628]]], "get": ["Ulthork Tusks"], "note": "In the Eastern Wastes. Those in the Siren's Grotto have them too."},
+   {"do": "Give the four Ulthork Tusks to Chief Kalan", "at": [["Chief Kalan", "cobaltscar", [-331, -1218]]], "give": ["Ulthork Tusks"], "get": ["Blue Diamond", "Black Sapphire", "Diamond", "Jacinth", "Fire Opal", "Fire Emerald", "Sapphire", "Star Ruby Earring", "Sapphire Necklace", "Ruby Crown", "Crystallized Sulfur", "Ruby", "Star Ruby", "Fire Emerald Ring"], "note": "One gem or trinket by chance. He asks for four pairs, but four things are what you give."}
+  ] }
+ ]
+}

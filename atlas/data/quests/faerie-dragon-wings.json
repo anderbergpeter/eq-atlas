@@ -1,0 +1,23 @@
+{
+ "id": "faerie-dragon-wings",
+ "name": "Faerie Dragon Wings",
+ "also": ["a storm giant foreman", "A Gossamer Wing", "Prismatic Wing", "Holgresh Air Wand"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["A Storm Giant Foreman", "wakening"],
+ "rewards": ["Holgresh Mojo Stick (Water)"],
+ "source": "https://wiki.project1999.com/Faerie_Dragon_Wings",
+ "checked": "2026-12-30",
+ "about": "The foreman of the giants is tired of the fairies of the court.",
+ "parts": [
+  { "title": "Two pairs of wings", "steps": [
+   {"do": "Talk to A Storm Giant Foreman", "at": [["A Storm Giant Foreman", "wakening", [-1377, -4383]]], "say": ["Hail, a storm giant foreman", "What task?"], "note": "At the camp outside Kael."},
+   {"do": "Kill Lord Gossimerwind for A Gossamer Wing", "at": [["Lord Gossimerwind", "wakening", [947, 776]]], "get": ["A Gossamer Wing"], "note": "Near the caves of the geonids. Any faerie dragon may be there instead."},
+   {"do": "Kill Lord Prismwing for the Prismatic Wing", "at": [["Lord Prismwing", "wakening", [611, 449]]], "get": ["Prismatic Wing"], "note": "Where the drixies are."},
+   {"do": "Give both wings to A Storm Giant Foreman", "at": [["A Storm Giant Foreman", "wakening", [-1377, -4383]]], "give": ["A Gossamer Wing", "Prismatic Wing"], "get": ["Holgresh Mojo Stick (Water)"], "note": "It lowers you with the court."}
+  ] }
+ ],
+ "unsure": "The wiki names two different sticks as the reward: the one of air in the list, the one with Frost Shock in the walkthrough."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "second-arcane-test",
+ "name": "The Second Arcane Test",
+ "also": ["Boots of Deep Thought", "Halls of Testing", "HoT quest"],
+ "kind": "quest",
+ "classes": ["Enchanter", "Magician", "Necromancer", "Wizard"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Gozzrem", "templeveeshan"],
+ "rewards": ["Boots of Deep Thought"],
+ "source": "https://wiki.project1999.com/The_Second_Arcane_Test",
+ "checked": "2026-12-30",
+ "about": "Gozzrem has two tests for those who study the arcane. The second gives boots.",
+ "parts": [
+  { "title": "In the Halls of Testing", "steps": [
+   {"do": "Talk to Gozzrem", "at": [["Gozzrem", "templeveeshan", [-691, -210]]], "say": ["Hail, Gozzrem", "I seek the arcane.", "What is the second quest?"], "note": "In the Temple of Veeshan. The dragon must not hate you, so work for the dragons first."},
+   {"do": "Kill Dozekar the Cursed for the Ruby Tear and the Black Tear", "at": [["Dozekar the Cursed", "templeveeshan", [-1080, -1281]]], "get": ["Ruby Tear", "Black Tear"], "note": "In the Halls of Testing. A fight for a raid. He has ten kinds of tears and only some at a time, so it may take more than one visit."},
+   {"do": "Kill Lepethida for the Ruby Symbol", "at": [["Lepethida", "templeveeshan", [-1120, -1419]]], "get": ["Ruby Symbol"]},
+   {"do": "Kill Casalen or [Tavekalem|1] for the White Symbol", "at": [["Casalen", "templeveeshan", [-1322, -1439]], ["Tavekalem", "templeveeshan", [-1039, -1420]]], "get": ["White Symbol"]},
+   {"do": "Give all four to Gozzrem", "at": [["Gozzrem", "templeveeshan", [-691, -210]]], "give": ["Ruby Tear", "Black Tear", "Ruby Symbol", "White Symbol"], "get": ["Boots of Deep Thought"]}
+  ] }
+ ],
+ "unsure": "The wiki does not say how well the dragon must like you."
+}

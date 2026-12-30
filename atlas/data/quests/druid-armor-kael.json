@@ -1,0 +1,31 @@
+{
+ "id": "druid-armor-kael",
+ "name": "Druid Armor of Kael Drakkel",
+ "also": ["Jaglorm Ygorr", "Kael Drakkel Armor", "Druid Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Druid"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Jaglorm Ygorr", "kael"],
+ "rewards": ["Nature Walker's Circlet", "Nature Walker's Chestguard", "Nature Walker's Vambraces", "Nature Walker's Bracer", "Nature Walker's Gauntlets", "Nature Walker's Greaves", "Nature Walker's Boots"],
+ "source": "https://wiki.project1999.com/Druid_Kael_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The storm giants of Kael Drakkel make a set of armor for each class. Bring old armor from the Temple of Veeshan and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Jaglorm Ygorr", "at": [["Jaglorm Ygorr", "kael", [-1767, 1740]]], "say": ["Hail, Jaglorm Ygorr"], "note": "In the rooms behind the throne. You must be an ally of King Tormax and the storm giants."},
+   {"do": "Collect the old armor in the west wing of the [Temple of Veeshan]", "at": [["", "templeveeshan"], ["an onyx sky drake", "templeveeshan", [-1079, -297]], ["a lava dancer", "templeveeshan", [-1130, 1221]]], "get": ["Ancient Leather Cap", "Ancient Leather Tunic", "Ancient Leather Sleeves", "Ancient Leather Bracelet", "Ancient Leather Gloves", "Ancient Leather Leggings", "Ancient Leather Boots"], "note": "The old armor drops from the drakes and guardians of the west wing. A place for a raid."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Onyx Sapphire", "Black Marble", "Jaundice Gem", "Crushed Opal", "Crushed Lava Ruby", "Chipped Onyx Sapphire", "Crushed Flame Emerald"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Ancient Leather Cap and three Crushed Onyx Sapphire to Jaglorm Ygorr", "at": [["Jaglorm Ygorr", "kael", [-1767, 1740]]], "give": ["Ancient Leather Cap", "Crushed Onyx Sapphire"], "get": ["Nature Walker's Circlet"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The chest piece: give the Ancient Leather Tunic and three Black Marble to Jaglorm Ygorr", "at": [["Jaglorm Ygorr", "kael", [-1767, 1740]]], "give": ["Ancient Leather Tunic", "Black Marble"], "get": ["Nature Walker's Chestguard"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The arms: give the Ancient Leather Sleeves and three Jaundice Gem to Jaglorm Ygorr", "at": [["Jaglorm Ygorr", "kael", [-1767, 1740]]], "give": ["Ancient Leather Sleeves", "Jaundice Gem"], "get": ["Nature Walker's Vambraces"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The wrist: give the Ancient Leather Bracelet and three Crushed Opal to Jaglorm Ygorr", "at": [["Jaglorm Ygorr", "kael", [-1767, 1740]]], "give": ["Ancient Leather Bracelet", "Crushed Opal"], "get": ["Nature Walker's Bracer"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The gloves: give the Ancient Leather Gloves and three Crushed Lava Ruby to Jaglorm Ygorr", "at": [["Jaglorm Ygorr", "kael", [-1767, 1740]]], "give": ["Ancient Leather Gloves", "Crushed Lava Ruby"], "get": ["Nature Walker's Gauntlets"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The legs: give the Ancient Leather Leggings and three Chipped Onyx Sapphire to Jaglorm Ygorr", "at": [["Jaglorm Ygorr", "kael", [-1767, 1740]]], "give": ["Ancient Leather Leggings", "Chipped Onyx Sapphire"], "get": ["Nature Walker's Greaves"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The boots: give the Ancient Leather Boots and three Crushed Flame Emerald to Jaglorm Ygorr", "at": [["Jaglorm Ygorr", "kael", [-1767, 1740]]], "give": ["Ancient Leather Boots", "Crushed Flame Emerald"], "get": ["Nature Walker's Boots"], "note": "One old piece and three gems of the same kind."}
+  ] }
+ ],
+ "unsure": "The wiki does not have the talk with Jaglorm Ygorr, so only the hail is given here."
+}

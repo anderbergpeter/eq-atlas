@@ -1,0 +1,23 @@
+{
+ "id": "strategies-ancient-dragons",
+ "name": "Strategies of the Ancient Dragons",
+ "also": ["Semkak Prophet of Vallon", "Golden Tablet of Draconic Strategy", "Scroll of Scaled Tactics"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Semkak Prophet of Vallon", "kael"],
+ "rewards": ["Book of Strategy", "Circlet of Vallon", "Shield of Battle", "Steel Wristband of Strategy"],
+ "source": "https://wiki.project1999.com/Strategies_of_the_Ancient_Dragons",
+ "checked": "2026-12-30",
+ "about": "The priest of Vallon Zek wants to know how the dragons fight. Their old writings lie in the Dragon Necropolis.",
+ "parts": [
+  { "title": "Writings of the dragons", "steps": [
+   {"do": "Talk to Semkak Prophet of Vallon", "at": [["Semkak Prophet of Vallon", "kael", [1180, 1558]]], "say": ["Hail, Semkak Prophet of Vallon", "Will you teach me?", "I will serve the temple of Tallon Zek"], "note": "In the rooms by the arena."},
+   {"do": "Kill a dragon construct for a tablet or a scroll", "at": [["a dragon construct", "necropolis", [938, -2020]]], "get": ["Golden Tablet of Draconic Strategy", "Scroll of Scaled Tactics"], "note": "One of them is enough."},
+   {"do": "Give the Golden Tablet of Draconic Strategy to Semkak Prophet of Vallon", "at": [["Semkak Prophet of Vallon", "kael", [1180, 1558]]], "give": ["Golden Tablet of Draconic Strategy"], "get": ["Book of Strategy"], "optional": "one"},
+   {"do": "Give the Scroll of Scaled Tactics to Semkak Prophet of Vallon", "at": [["Semkak Prophet of Vallon", "kael", [1180, 1558]]], "give": ["Scroll of Scaled Tactics"], "get": ["Circlet of Vallon", "Shield of Battle", "Steel Wristband of Strategy"], "note": "One of the three.", "optional": "one"}
+  ] }
+ ],
+ "unsure": "The wiki does not know what decides which thing a scroll gives."
+}

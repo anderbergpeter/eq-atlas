@@ -1,0 +1,67 @@
+{
+ "id": "friend-tunarean-court",
+ "name": "Friend of the Tunarean Court",
+ "also": ["Shamus Aghllsews", "Eysa Florawhisper", "Lady Gelistial", "Lord Gossimerwind", "Lord Prismwing", "Countess Silveana", "Tunarean Signet Ring", "Crest of the Wood Nymphs Quest", "Crest of the Fauns Quest", "Crest of the Unicorn Quest", "Crest of the Sifaye Quest", "Crest of the Faerie Dragons Quest", "Crest of the Drixie Quest"],
+ "kind": "quest",
+ "classes": ["Ranger", "Druid"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Shamus Aghllsews", "wakening"],
+ "rewards": ["Tunarean Signet Ring", "Crest of the Wood Nymphs", "Crest of the Fauns", "Crest of the Unicorn", "Crest of the Sifaye", "Crest of the Faerie Dragons", "Crest of the Drixie"],
+ "source": "https://wiki.project1999.com/Friend_of_the_Tunarean_Court",
+ "checked": "2026-12-30",
+ "about": "The fauns, nymphs, fairies and unicorns of the Wakening Land have a court of their own. To be its friend you need a crest from each of six peoples.",
+ "parts": [
+  { "title": "An oath", "steps": [
+   {"do": "Talk to Shamus Aghllsews", "at": [["Shamus Aghllsews", "wakening", [444, -1074]]], "say": ["Hail, Shamus Aghllsews", "I pledge friendship."], "note": "In the house of the fauns that leads to the Plane of Growth."},
+   {"do": "Kill a frost giant laborer for four Kromrif Laborer Picks", "at": [["a frost giant laborer", "wakening", [-1377, -4383]], ["Korzak Stonehammer", "wakening", [-1377, -4426]]], "get": ["Kromrif Laborer Pick"], "note": "At the camp of the giants outside Kael."},
+   {"do": "Give the four Kromrif Laborer Picks to Shamus Aghllsews", "at": [["Shamus Aghllsews", "wakening", [444, -1074]]], "give": ["Kromrif Laborer Pick"], "get": ["Empty Crest Case"], "note": "The six crests can be won in any order."}
+  ] },
+  { "title": "Crest of the Wood Nymphs", "steps": [
+   {"do": "Talk to Eysa Florawhisper", "at": [["Eysa Florawhisper", "wakening", [-962, -1697]]], "say": ["Hail, Eysa Florawhisper", "I am a friend of the court.", "I will gather seeds for you."], "get": ["Empty Seed Collection Bag"]},
+   {"do": "Forage Misty Acorn in [Misty Thicket]", "at": [["", "misty"]], "get": ["Misty Acorn"], "note": "It also lies on the ground."},
+   {"do": "Forage Emerald Orange in [the Emerald Jungle]", "at": [["", "emeraldjungle"]], "get": ["Emerald Orange"]},
+   {"do": "Forage Bag of Caynar Nuts in [Toxxulia Forest]", "at": [["", "tox"]], "get": ["Bag of Caynar Nuts"]},
+   {"do": "Forage Vineclinger Berries in [the Butcherblock Mountains]", "at": [["", "butcher"]], "get": ["Vineclinger Berries"], "note": "Cannot be traded."},
+   {"do": "Forage Ripened Heartfruit in [Greater Faydark]", "at": [["", "gfaydark"]], "get": ["Ripened Heartfruit"], "note": "Cannot be traded."},
+   {"do": "Forage Rathe Berries in [Lake Rathetear]", "at": [["", "lakerathe"]], "get": ["Rathe Berries"]},
+   {"do": "Forage Marr Cherries in [the Ocean of Tears]", "at": [["", "oot"]], "get": ["Marr Cherries"]},
+   {"do": "Forage Flarefire Seeds in [the Field of Bone]", "at": [["", "fieldofbone"]], "get": ["Flarefire Seeds"], "note": "Cannot be traded."},
+   {"do": "Combine the eight in the bag and go to [Eysa Florawhisper]", "at": [["Eysa Florawhisper", "wakening", [-962, -1697]]], "give": ["Misty Acorn", "Emerald Orange", "Bag of Caynar Nuts", "Vineclinger Berries", "Ripened Heartfruit", "Rathe Berries", "Marr Cherries", "Flarefire Seeds"], "get": ["Bag of Seeds"]},
+   {"do": "Give the Bag of Seeds to Eysa Florawhisper", "at": [["Eysa Florawhisper", "wakening", [-962, -1697]]], "give": ["Bag of Seeds"], "get": ["Crest of the Wood Nymphs"]}
+  ] },
+  { "title": "Crest of the Fauns", "steps": [
+   {"do": "Kill a storm giant architect for the Kromzek Architect Blueprints", "at": [["a storm giant architect", "wakening", [-755, -4193]]], "get": ["Kromzek Architect Blueprints"], "note": "He comes to the camp outside Kael now and then."},
+   {"do": "Give the blueprints to Shamus Aghllsews", "at": [["Shamus Aghllsews", "wakening", [444, -1074]]], "give": ["Kromzek Architect Blueprints"], "get": ["Empty Sulfur Collection Bag", "Bag of Crushed Herbs"]},
+   {"do": "Fill the bag with four Crystallized Sulfur by [Shamus Aghllsews]", "at": [["Shamus Aghllsews", "wakening", [444, -1074]]], "give": ["Crystallized Sulfur"], "get": ["Bag of Sulfur"], "note": "The sulfur drops from many monsters above level 40, such as the hornets and sarnaks of the Burning Woods."},
+   {"do": "Blow up the bags of supplies in the [ruined houses of Kael]", "at": [["", "kael", [-560, 2500]]], "give": ["Bag of Sulfur", "Bag of Crushed Herbs"], "get": ["Pile of Rubble"], "note": "Two bags lie on the floor of one of four ruined houses. Drop your bag on them and a trade opens. The blast can kill you, so protect yourself from fire, then pick up the rubble. You are seen when you do it."},
+   {"do": "Give the Pile of Rubble to Shamus Aghllsews", "at": [["Shamus Aghllsews", "wakening", [444, -1074]]], "give": ["Pile of Rubble"], "get": ["Crest of the Fauns"]}
+  ] },
+  { "title": "Crest of the Unicorn", "steps": [
+   {"do": "Talk to Lady Gelistial", "at": [["Lady Gelistial", "wakening", [1862, 1484]]], "say": ["Hail, Lady Gelistial", "I am a friend", "Who is Lithiniath?", "Who is Prince Thirneg?"]},
+   {"do": "Talk to Prince Thirneg", "at": [["Prince Thirneg", "growthplane", [1491, -1561]]], "say": ["Hail, Prince Thirneg", "Lady Gelistial sent me", "I seek a cure for the line of Lithiniath"], "note": "At the bottom of the great tree in the Plane of Growth. The talk is only for the story.", "optional": true},
+   {"do": "Kill Lithiniath for the horn", "at": [["Lithiniath", "mischiefplane", [509, -847]]], "get": ["Lithiniaths Horn"], "note": "The black unicorn in the room of black and white in the Plane of Mischief."},
+   {"do": "Give the horn to a white stallion", "at": [["a white stallion", "mischiefplane", [-116, 519]]], "give": ["Lithiniaths Horn"], "get": ["Crest of the Unicorn"], "note": "On the white side of the same room."}
+  ] },
+  { "title": "Crest of the Sifaye", "steps": [
+   {"do": "Talk to Countess Silveana", "at": [["Countess Silveana", "wakening", [1748, -65]]], "say": ["Hail, Countess Silveana", "What tunarean court?", "What giants?"], "note": "In the middle of the village. If a knight or a chancellor stands there instead, let someone else kill it: it lowers you with the court."},
+   {"do": "Kill a storm giant surveyor for the Kromzek Surveyor Scope", "at": [["a storm giant surveyor", "wakening", [-1377, -4383]]], "get": ["Kromzek Surveyor Scope"], "note": "At the camp outside Kael."},
+   {"do": "Give the Kromzek Surveyor Scope to Countess Silveana", "at": [["Countess Silveana", "wakening", [1748, -65]]], "give": ["Kromzek Surveyor Scope"], "get": ["Crest of the Sifaye"]}
+  ] },
+  { "title": "Crest of the Faerie Dragons", "steps": [
+   {"do": "Talk to Lord Gossimerwind", "at": [["Lord Gossimerwind", "wakening", [947, 776]]], "say": ["Hail, Lord Gossimerwind", "I wish to assist."], "note": "Near the caves of the geonids. He is rare, and any faerie dragon may be there instead."},
+   {"do": "Kill A Storm Giant Foreman for the Kromzek Foreman Helm", "at": [["A Storm Giant Foreman", "wakening", [-1377, -4383]]], "get": ["Kromzek Foreman Helm"], "note": "At the camp outside Kael."},
+   {"do": "Give the Kromzek Foreman Helm to Lord Gossimerwind", "at": [["Lord Gossimerwind", "wakening", [947, 776]]], "give": ["Kromzek Foreman Helm"], "get": ["Crest of the Faerie Dragons"]}
+  ] },
+  { "title": "Crest of the Drixie", "steps": [
+   {"do": "Talk to Lord Prismwing", "at": [["Lord Prismwing", "wakening", [611, 449]]], "say": ["Hail, Lord Prismwing", "I am a friend of the court"], "note": "He can be anywhere the drixies are."},
+   {"do": "Kill Yvolcarn for the Drixie Remains", "at": [["Yvolcarn", "cobaltscar", [-843, -1321]]], "get": ["Drixie Remains"], "note": "A wyvern of level 52 that no spell slows down. It lowers you with the dragons a good deal."},
+   {"do": "Give the Drixie Remains to Lord Prismwing", "at": [["Lord Prismwing", "wakening", [611, 449]]], "give": ["Drixie Remains"], "get": ["Crest of the Drixie"]}
+  ] },
+  { "title": "The ring", "steps": [
+   {"do": "Combine the six crests in the case and go to [Shamus Aghllsews]", "at": [["Shamus Aghllsews", "wakening", [444, -1074]]], "give": ["Crest of the Wood Nymphs", "Crest of the Fauns", "Crest of the Unicorn", "Crest of the Sifaye", "Crest of the Faerie Dragons", "Crest of the Drixie"], "get": ["Case of Tunarean Crests"]},
+   {"do": "Give the Case of Tunarean Crests to Shamus Aghllsews", "at": [["Shamus Aghllsews", "wakening", [444, -1074]]], "give": ["Case of Tunarean Crests"], "get": ["Tunarean Signet Ring"]}
+  ] }
+ ],
+ "unsure": "Lord Gossimerwind and Lord Prismwing move about, so the wiki has no exact place for them."
+}

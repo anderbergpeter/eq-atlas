@@ -1,0 +1,25 @@
+{
+ "id": "wisdom-short-battle",
+ "name": "Wisdom: The Short Battle",
+ "also": ["White Dragon Idol", "Halls of Testing", "HoT quest"],
+ "kind": "quest",
+ "classes": ["Cleric", "Druid", "Shaman"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Gozzrem", "templeveeshan"],
+ "rewards": ["White Dragon Idol"],
+ "source": "https://wiki.project1999.com/Wisdom_-_The_Short_Battle",
+ "checked": "2026-12-30",
+ "about": "Gozzrem has two battles for those who seek wisdom. The short one gives an idol.",
+ "parts": [
+  { "title": "In the Halls of Testing", "steps": [
+   {"do": "Talk to Gozzrem", "at": [["Gozzrem", "templeveeshan", [-691, -210]]], "say": ["Hail, Gozzrem", "I seek wisdom", "I seek the short battle"], "note": "In the Temple of Veeshan. The dragon must not hate you, so work for the dragons first."},
+   {"do": "Kill Dozekar the Cursed for the Platinum Tear", "at": [["Dozekar the Cursed", "templeveeshan", [-1080, -1281]]], "get": ["Platinum Tear"], "note": "In the Halls of Testing. A fight for a raid. He has ten kinds of tears and only some at a time, so it may take more than one visit."},
+   {"do": "Kill Essedera for the Platinum Symbol", "at": [["Essedera", "templeveeshan", [-1339, -1079]]], "get": ["Platinum Symbol"]},
+   {"do": "Kill Grozzmel or [Midayor|1] for the Emerald Symbol", "at": [["Grozzmel", "templeveeshan", [-1340, -1599]], ["Midayor", "templeveeshan", [-659, -1699]]], "get": ["Emerald Symbol"]},
+   {"do": "Kill Essedera for the Silver Symbol", "at": [["Essedera", "templeveeshan", [-1339, -1079]]], "get": ["Silver Symbol"]},
+   {"do": "Give all four to Gozzrem", "at": [["Gozzrem", "templeveeshan", [-691, -210]]], "give": ["Platinum Tear", "Platinum Symbol", "Emerald Symbol", "Silver Symbol"], "get": ["White Dragon Idol"]}
+  ] }
+ ],
+ "unsure": "The wiki does not say how well the dragon must like you."
+}

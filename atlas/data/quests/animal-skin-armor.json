@@ -1,0 +1,44 @@
+{
+ "id": "animal-skin-armor",
+ "name": "Animal Skin Armor",
+ "also": ["Ergrez Shortpaw", "Cougarskin Mask Quest", "Direwolf Fur Hood Quest", "Direwolf Fur Cloak Quest", "Cougarskin Sleeves Quest", "Cougarskin Boots Quest"],
+ "kind": "quest",
+ "classes": ["Warrior", "Cleric", "Paladin", "Ranger", "Shadow Knight", "Druid", "Monk", "Bard", "Rogue", "Shaman"],
+ "level": "27+",
+ "era": "Velious",
+ "start": ["Ergrez Shortpaw", "iceclad"],
+ "rewards": ["Cougarskin Sleeves", "Cougarskin Boots", "Cougarskin Mask", "Direwolf Fur Hood", "Direwolf Fur Cloak"],
+ "source": "https://wiki.project1999.com/Animal_Skin_Armor",
+ "checked": "2026-12-30",
+ "about": "The skinner of the Snowfang gnolls makes clothes for his whole clan. Bring him twice what a thing takes, and he makes one for you.",
+ "parts": [
+  { "title": "The skinner", "steps": [
+   {"do": "Talk to Ergrez Shortpaw", "at": [["Ergrez Shortpaw", "iceclad", [1064, 2409]]], "say": ["Are you skinning those?", "Why is it important?", "What armor?", "What favor?"], "note": "In a hut in the camp of the gnolls. He may not answer you, but he takes the things anyway."}
+  ] },
+  { "title": "Cougarskin Sleeves", "steps": [
+   {"do": "Kill a snow cougar for a Low Quality Cougarskin", "at": [["a snow cougar", "iceclad"], ["a snow cougar", "eastwastes"]], "get": ["Low Quality Cougarskin"], "note": "In the Iceclad Ocean and the Eastern Wastes.", "optional": "one"},
+   {"do": "Kill a walrus for Fatty Walrus Meat", "at": [["a walrus", "eastwastes", [-8927, 4260]]], "get": ["Fatty Walrus Meat"], "note": "A bulthar in Cobalt Scar has it too.", "optional": "one"},
+   {"do": "Give the skin and the meat to Ergrez Shortpaw", "at": [["Ergrez Shortpaw", "iceclad", [1064, 2409]]], "say": ["I have a Low Quality Cougarskin."], "give": ["Low Quality Cougarskin", "Fatty Walrus Meat"], "get": ["Cougarskin Sleeves"], "note": "One of each.", "optional": "one"}
+  ] },
+  { "title": "Cougarskin Boots", "steps": [
+   {"do": "Kill a snow cougar for a Medium Quality Cougarskin", "at": [["a snow cougar", "iceclad"], ["a snow cougar", "eastwastes"]], "get": ["Medium Quality Cougarskin"], "note": "In the Iceclad Ocean and the Eastern Wastes.", "optional": "one"},
+   {"do": "Pick up two Cutting Shells in the water of [Cobalt Scar]", "at": [["", "cobaltscar", [432, 434]]], "get": ["Cutting Shells"], "note": "They lie on the bottom in seven places of the bay.", "optional": "one"},
+   {"do": "Give the skin and two Cutting Shells to Ergrez Shortpaw", "at": [["Ergrez Shortpaw", "iceclad", [1064, 2409]]], "say": ["I have Medium Quality Cougarskin."], "give": ["Medium Quality Cougarskin", "Cutting Shells"], "get": ["Cougarskin Boots"], "note": "One skin and two shells.", "optional": "one"}
+  ] },
+  { "title": "Cougarskin Mask", "steps": [
+   {"do": "Kill a snow cougar for a High Quality Cougarskin", "at": [["a snow cougar", "iceclad"], ["a snow cougar", "eastwastes"]], "get": ["High Quality Cougarskin"], "note": "In the Iceclad Ocean and the Eastern Wastes.", "optional": "one"},
+   {"do": "Kill a tundra mammoth for two Mammoth Meat", "at": [["a tundra mammoth", "eastwastes"]], "get": ["Mammoth Meat"], "note": "The mammoths of Everfrost have it too.", "optional": "one"},
+   {"do": "Give the skin and two Mammoth Meat to Ergrez Shortpaw", "at": [["Ergrez Shortpaw", "iceclad", [1064, 2409]]], "say": ["I have High Quality Cougarskin."], "give": ["High Quality Cougarskin", "Mammoth Meat"], "get": ["Cougarskin Mask"], "note": "One skin and two pieces of meat, not in a stack.", "optional": "one"}
+  ] },
+  { "title": "Direwolf Fur Hood", "steps": [
+   {"do": "Kill a dire wolf for a Low Quality Dire Wolf Fur", "at": [["a dire wolf", "iceclad"], ["a dire wolf", "eastwastes"]], "get": ["Low Quality Dire Wolf Fur"], "note": "In the Iceclad Ocean and the Eastern Wastes.", "optional": "one"},
+   {"do": "Forage two Bark Bindings in [the Wakening Land]", "at": [["", "wakening"]], "get": ["Bark Bindings"], "note": "You need someone who can forage.", "optional": "one"},
+   {"do": "Give the fur and two Bark Bindings to Ergrez Shortpaw", "at": [["Ergrez Shortpaw", "iceclad", [1064, 2409]]], "say": ["I have Low Quality Dire Wolf Fur."], "give": ["Low Quality Dire Wolf Fur", "Bark Bindings"], "get": ["Direwolf Fur Hood"], "note": "One fur and two bindings.", "optional": "one"}
+  ] },
+  { "title": "Direwolf Fur Cloak", "steps": [
+   {"do": "Kill a dire wolf for a Medium Quality Dire Wolf Fur", "at": [["a dire wolf", "iceclad"], ["a dire wolf", "eastwastes"]], "get": ["Medium Quality Dire Wolf Fur"], "note": "In the Iceclad Ocean and the Eastern Wastes.", "optional": "one"},
+   {"do": "Pick up two Skinning Rocks in the [Eastern Wastes]", "at": [["", "eastwastes", [-1757, -2515]]], "get": ["Skinning Rock"], "note": "They lie on the ground in about twenty places of the zone.", "optional": "one"},
+   {"do": "Give the fur and two Skinning Rocks to Ergrez Shortpaw", "at": [["Ergrez Shortpaw", "iceclad", [1064, 2409]]], "say": ["I have Medium Quality Dire Wolf Fur."], "give": ["Medium Quality Dire Wolf Fur", "Skinning Rock"], "get": ["Direwolf Fur Cloak"], "note": "One fur and two rocks.", "optional": "one"}
+  ] }
+ ]
+}

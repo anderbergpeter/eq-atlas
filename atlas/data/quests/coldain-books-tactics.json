@@ -1,0 +1,23 @@
+{
+ "id": "coldain-books-tactics",
+ "name": "Coldain Books of Tactics",
+ "also": ["Gkrean Prophet of Tallon", "Brell's Divine Strategy", "War Tactics of the Frostreavers"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Gkrean Prophet of Tallon", "kael"],
+ "rewards": ["Book of Tactics", "Bracelet of Sacrifice", "Circlet of Tallon", "Gauntlets of Iron Tactics"],
+ "source": "https://wiki.project1999.com/Coldain_Books_of_Tactics",
+ "checked": "2026-12-30",
+ "about": "The priest of Tallon Zek wants the war books of the dwarves.",
+ "parts": [
+  { "title": "War books of the dwarves", "steps": [
+   {"do": "Talk to Gkrean Prophet of Tallon", "at": [["Gkrean Prophet of Tallon", "kael", [1190, 1003]]], "say": ["Hail, Gkrean Prophet of Tallon", "Will you teach me?", "I will serve the temple of tactics"], "note": "In the temple by the arena."},
+   {"do": "Kill a coldain warrior or [a coldain hunter|1] for a book", "at": [["a coldain warrior", "eastwastes", [-2630, -405]], ["a coldain hunter", "eastwastes", [-446, -3217]]], "get": ["Brell's Divine Strategy", "War Tactics of the Frostreavers"], "note": "The books drop now and then from many of the Coldain. It lowers you with the Coldain."},
+   {"do": "Give Brell's Divine Strategy to Gkrean Prophet of Tallon", "at": [["Gkrean Prophet of Tallon", "kael", [1190, 1003]]], "give": ["Brell's Divine Strategy"], "get": ["Bracelet of Sacrifice", "Gauntlets of Iron Tactics", "Circlet of Tallon", "Book of Tactics"], "note": "One of the four.", "optional": "one"},
+   {"do": "Give War Tactics of the Frostreavers to Gkrean Prophet of Tallon", "at": [["Gkrean Prophet of Tallon", "kael", [1190, 1003]]], "give": ["War Tactics of the Frostreavers"], "get": ["Book of Tactics"], "optional": "one"}
+  ] }
+ ],
+ "unsure": "There may be more books than these two, and it is not known what decides the reward."
+}

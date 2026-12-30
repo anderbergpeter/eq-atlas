@@ -1,0 +1,21 @@
+{
+ "id": "velium-retrieval",
+ "name": "Velium Retrieval",
+ "also": ["Sentry Kale", "Ungdin", "Shipment of Velium Ore", "Bracer of Hammerfal"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "40+",
+ "era": "Velious",
+ "start": ["Sentry Kale", "skyshrine"],
+ "rewards": ["Bracer of Hammerfal"],
+ "source": "https://wiki.project1999.com/Velium_Retrieval",
+ "checked": "2026-12-30",
+ "about": "The dragons buy ore from the dwarves, and someone must carry it.",
+ "parts": [
+  { "title": "A delivery", "steps": [
+   {"do": "Talk to Sentry Kale", "at": [["Sentry Kale", "skyshrine", [190, -459]]], "say": ["Hail, Sentry Kale", "What sentinel?", "What problem?", "I will deliver the supplies"], "get": ["Velium Delivery Note"]},
+   {"do": "Give the note and 50 platinum to Ungdin", "at": [["Ungdin", "thurgadina", [150, -22]]], "give": ["Velium Delivery Note"], "get": ["Shipment of Velium Ore"], "note": "In the mines of Thurgadin."},
+   {"do": "Give the Shipment of Velium Ore to Sentry Kale", "at": [["Sentry Kale", "skyshrine", [190, -459]]], "give": ["Shipment of Velium Ore"], "get": ["Bracer of Hammerfal"], "note": "You do not get the bracer every time."}
+  ] }
+ ]
+}

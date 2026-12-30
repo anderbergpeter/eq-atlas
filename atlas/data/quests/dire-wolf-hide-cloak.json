@@ -1,0 +1,21 @@
+{
+ "id": "dire-wolf-hide-cloak",
+ "name": "Dire Wolf-Hide Cloak",
+ "also": ["Captain Bvellos", "Shardwing Courier", "Sealed Letter"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Captain Bvellos", "kael"],
+ "rewards": ["Dire Wolf-Hide Cloak"],
+ "source": "https://wiki.project1999.com/Dire_Wolf-Hide_Cloak_Quest",
+ "checked": "2026-12-30",
+ "about": "More proof against the noble who trades with the dragons.",
+ "parts": [
+  { "title": "More proof", "steps": [
+   {"do": "Talk to Captain Bvellos", "at": [["Captain Bvellos", "kael", [-274, 1428]]], "say": ["More proof"], "note": "It carries on from the Mask of War, but can be done alone."},
+   {"do": "Kill the Shardwing Courier for the Sealed Letter", "at": [["Shardwing Courier", "westwastes", [410, -4565]]], "get": ["Sealed Letter"]},
+   {"do": "Give the Sealed Letter to Captain Bvellos", "at": [["Captain Bvellos", "kael", [-274, 1428]]], "give": ["Sealed Letter"], "get": ["Dire Wolf-Hide Cloak"], "note": "You must be kindly or better."}
+  ] }
+ ]
+}

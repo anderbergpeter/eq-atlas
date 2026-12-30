@@ -1,0 +1,58 @@
+{
+ "id": "spirit-of-garzicor",
+ "name": "The Spirit of Garzicor",
+ "also": ["Oglard", "Eldriaks Fe`Dhar", "Loremaster Sarl", "Historian Baenek", "Ghost of Burdael", "Garzicor's Corpse", "Garzicor's Wraith", "Koajin", "Taralani Rahnta", "Carpenter Grundo", "Armor of Zek", "Ethereal Bladed Naginata"],
+ "kind": "quest",
+ "classes": ["Cleric", "Druid", "Enchanter", "Magician", "Monk", "Necromancer", "Paladin", "Ranger", "Shadow Knight", "Shaman", "Warrior", "Wizard"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Oglard", "skyshrine"],
+ "rewards": ["Ethereal Bladed Naginata", "Sanctum Guardian's Earring", "Pitted Iron Ring"],
+ "source": "https://wiki.project1999.com/The_Spirit_of_Garzicor",
+ "checked": "2026-12-30",
+ "about": "A dragon lies in two halves in the necropolis and cannot rest until its killers are paid back. A weapon has to be forged for its ghost to live in.",
+ "parts": [
+  { "title": "The bones", "steps": [
+   {"do": "Talk to Loremaster Sarl and give him 50 platinum", "at": [["Loremaster Sarl", "thurgadina", [-187, 44]]], "say": ["Hail, Loremaster Sarl"], "get": ["Worn Coldain Tome"], "note": "In Thurgadin. Meet him in the library after the talk."},
+   {"do": "Give the Worn Coldain Tome to Historian Baenek", "at": [["Historian Baenek", "crystal", [-322, 229]]], "give": ["Worn Coldain Tome"], "note": "In the Crystal Caverns. It calls a ghost that stays five minutes."},
+   {"do": "Kill the Ghost of Burdael for the Onyxbrand", "at": [["Ghost of Burdael", "crystal", [-190, -250]]], "get": ["Onyxbrand"]},
+   {"do": "Give the Onyxbrand to Oglard", "at": [["Oglard", "skyshrine", [272, 975]]], "say": ["Hail, Oglard"], "give": ["Onyxbrand"], "get": ["Dragon Crafted Urn"], "note": "In Skyshrine. You must be warmly with the dragons of Skyshrine."},
+   {"do": "Say the words by the [bones of Garzicor]", "at": [["", "necropolis", [1523, 1109]]], "say": ["Remember, Garzicor"], "get": ["Dragonwing Skin", "Dragonbone Dust"], "note": "In the Dragon Necropolis. Wait about a minute and a half, then pick up the two things from the ground. Combine them in the urn at once: they are gone if you leave the game."},
+   {"do": "Give the full urn to Oglard", "at": [["Oglard", "skyshrine", [272, 975]]], "give": ["Dragon Crafted Urn"], "get": ["Dragon Crafted Urn"], "note": "You get another urn back."},
+   {"do": "Give the new urn to Eldriaks Fe`Dhar", "at": [["Eldriaks Fe`Dhar", "skyshrine", [760, 920]]], "say": ["Hail, Eldriaks Fe`Dhar"], "give": ["Dragon Crafted Urn"], "get": ["The Blade", "Sanctified bone dust"], "note": "In Skyshrine. The Blade is a book that tells how to forge it."}
+  ] },
+  { "title": "The blade", "steps": [
+   {"do": "Kill A Cliff Golem for the Starmetal Ore", "at": [["A Cliff Golem", "overthere", [2723, 1960]]], "get": ["Starmetal Ore"], "note": "In the Overthere."},
+   {"do": "Pick up the Gray Colored Ice in the [Frontier Mountains]", "at": [["", "frontiermtns", [-260, -300]]], "get": ["Gray Colored Ice"]},
+   {"do": "Forge the ore into two portions of starmetal in [a forge]", "at": [["", "thurgadina", [-248, 134]]], "give": ["Starmetal Ore"], "get": ["Portion of Starmetal"], "note": "Smithing 173. Everything in this part can fail and be lost, so ask the best smith you know. About 206 in smithing and 128 in pottery are needed."},
+   {"do": "Forge each portion with the bone dust in [a forge]", "at": [["", "thurgadina"]], "give": ["Portion of Starmetal", "Sanctified bone dust"], "get": ["Dusted Starmetal Block"], "note": "Smithing 171. One portion takes the dust, the other takes what is left of it."},
+   {"do": "Fold one block five times and the other ten times in [a forge]", "at": [["", "thurgadina"]], "give": ["Dusted Starmetal Block"], "get": ["Shaped blade core", "Blade skin-10th fold"], "note": "Smithing 171."},
+   {"do": "Forge the core and the skin together in [a forge]", "at": [["", "thurgadina"]], "give": ["Shaped blade core", "Blade skin-10th fold"], "get": ["Complete raw blade"], "note": "Smithing 206."},
+   {"do": "Forge the raw blade with a Forging Hammer in [a forge]", "at": [["", "thurgadina"]], "give": ["Complete raw blade", "Forging Hammer"], "get": ["Complete shaped blade"], "note": "Smithing 188."},
+   {"do": "Cover the blade with Clay/water mixture at [a pottery wheel]", "at": [["", "thurgadina"]], "give": ["Complete shaped blade", "Clay/water mixture"], "get": ["Clay coated blade"], "note": "Pottery 128."},
+   {"do": "Forge the coated blade with the Gray Colored Ice in [a forge]", "at": [["", "thurgadina"]], "give": ["Clay coated blade", "Gray Colored Ice"], "get": ["Finished Naginata Blade"], "note": "Smithing about 200."}
+  ] },
+  { "title": "The staff and the guard", "steps": [
+   {"do": "Kill Carpenter Grundo for the Bronzewood Staff", "at": [["Carpenter Grundo", "burningwood", [1215, 1003]]], "get": ["Bronzewood Staff"], "note": "In the big hut of the giant fort. He does not always come."},
+   {"do": "Pick up the Mandala sketch in the [Howling Stones]", "at": [["", "charasis", [140, -410]]], "get": ["Mandala sketch"], "note": "On a table in the east wing. You need the key to the zone."},
+   {"do": "Kill the Armor of Zek for the Chunk of Chronium Ore", "at": [["Armor of Zek", "kael", [2709, 1280]]], "get": ["Chunk of Chronium Ore"], "note": "In the temple of Kael, a fight for a raid."},
+   {"do": "Forge the ore with a Forging Hammer and a Water Flask in [a forge]", "at": [["", "thurgadina"]], "give": ["Chunk of Chronium Ore", "Forging Hammer", "Water Flask"], "get": ["Chronium Plate"]},
+   {"do": "Give 1,000 platinum to Taralani Rahnta", "at": [["Taralani Rahnta", "paineel", [934, 805]]], "say": ["Hail, Taralani Rahnta"], "get": ["Kejekan Tool Kit"], "note": "In Paineel. Amiable, or sneak. The kit can be traded, so a friend can buy it for you."},
+   {"do": "Give the sketch, the kit and the plate to Koajin", "at": [["Koajin", "warrens", [286, -1124]]], "say": ["Hail, Koajin", "I need your help"], "give": ["Mandala sketch", "Kejekan Tool Kit", "Chronium Plate"], "get": ["Finished Tsuba"], "note": "A prisoner in the Warrens."},
+   {"do": "Give the blade, the staff and the tsuba to Eldriaks Fe`Dhar", "at": [["Eldriaks Fe`Dhar", "skyshrine", [760, 920]]], "give": ["Finished Naginata Blade", "Bronzewood Staff", "Finished Tsuba"], "get": ["Assembled Naginata", "Vial of Kromzek blood"]}
+  ] },
+  { "title": "The spirit", "steps": [
+   {"do": "Say the words by the [bones of Garzicor]", "at": [["", "necropolis", [1523, 1109]]], "say": ["you are one but two. your vengeance shall find a home."], "note": "Exactly these words. From here on you need a raid."},
+   {"do": "Give the Vial of Kromzek blood to the Ghostly Presence", "at": [["Ghostly Presence", "necropolis", [1523, 1109]]], "give": ["Vial of Kromzek blood"], "note": "It stays about a minute. If you miss it, wait an hour."},
+   {"do": "Kill Garzicor's Corpse and then its wraith", "at": [["Garzicor's Corpse", "necropolis", [1523, 1109]]], "note": "The wraith takes several groups."},
+   {"do": "Give a Flawless Diamond to each of the two [spirits]", "at": [["", "necropolis", [1523, 1109]]], "give": ["Flawless Diamond"], "get": ["Blackened Diamond", "Gold Tinted Diamond"], "note": "One stands by the skull, the other further down toward the Paebala."},
+   {"do": "Forge the naginata and the two diamonds together in [a forge]", "at": [["", "thurgadina"]], "give": ["Assembled Naginata", "Blackened Diamond", "Gold Tinted Diamond"], "get": ["Ethereal Bladed Naginata"], "note": "Smithing 160. It can fail, and then everything is lost."},
+   {"do": "Give the Ethereal Bladed Naginata to Eldriaks Fe`Dhar", "at": [["Eldriaks Fe`Dhar", "skyshrine", [760, 920]]], "give": ["Ethereal Bladed Naginata"], "get": ["Ethereal Bladed Naginata"], "note": "He gives you a finished one back."}
+  ] },
+  { "title": "Trade it for another", "steps": [
+   {"do": "Give the naginata to Eldriaks Fe`Dhar for the earring", "at": [["Eldriaks Fe`Dhar", "skyshrine", [760, 920]]], "give": ["Ethereal Bladed Naginata"], "get": ["Sanctum Guardian's Earring"], "optional": true},
+   {"do": "Give the earring to Eldriaks Fe`Dhar for the ring", "at": [["Eldriaks Fe`Dhar", "skyshrine", [760, 920]]], "give": ["Sanctum Guardian's Earring"], "get": ["Pitted Iron Ring"], "note": "He does not take the ring back for the naginata.", "optional": true}
+  ] }
+ ],
+ "unsure": "There is no reward that a bard or a rogue can use. The wiki names the skill for the last smithing of the blade as 199 or 200."
+}

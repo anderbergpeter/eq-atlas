@@ -1,0 +1,21 @@
+{
+ "id": "lodizal-shell-shield",
+ "name": "Lodizal Shell Shield",
+ "also": ["Bungre Crawcrusher", "Lodizal", "Section of Lodizal's Shell"],
+ "kind": "quest",
+ "classes": ["Bard", "Cleric", "Druid", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Shaman", "Warrior"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Bungre Crawcrusher", "cobaltscar"],
+ "rewards": ["Lodizal Shell Shield"],
+ "source": "https://wiki.project1999.com/Lodizal_Shell_Shield_Quest",
+ "checked": "2026-12-30",
+ "about": "The teacher of the young warriors knows of a giant turtle that eats gnolls. Its shell makes a good shield.",
+ "parts": [
+  { "title": "The shell", "steps": [
+   {"do": "Talk to Bungre Crawcrusher", "at": [["Bungre Crawcrusher", "cobaltscar", [-817, -397]]], "say": ["Hail, Bungre Crawcrusher", "What predators?", "What about Lodizal?"], "note": "In the hut closest to Skyshrine. You must be apprehensive or better."},
+   {"do": "Kill Lodizal for a Section of Lodizal's Shell", "at": [["Lodizal", "iceclad", [377, 2392]]], "get": ["Section of Lodizal's Shell"], "note": "A giant turtle that walks the island, a fight for a few groups."},
+   {"do": "Give the shell and 1,000 platinum to Bungre Crawcrusher", "at": [["Bungre Crawcrusher", "cobaltscar", [-817, -397]]], "give": ["Section of Lodizal's Shell"], "get": ["Lodizal Shell Shield"], "note": "The wiki counts it as 10,000 gold pieces."}
+  ] }
+ ]
+}
