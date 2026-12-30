@@ -73,7 +73,7 @@ wiki we take facts only, each with a link.
 - `gear`: loose parts to show, for example `["sword"]`. The `greatdragon` body has a choice of heads: `ringed` (the usual),
   `wide` (Lord Yelinak), `crown` (the red ones), `antler` (Lord Vyemm) and `hook` (Zlandicar). `dragon-green` has a `crest` of
   hair, `dragon-metal` a `beard` for the black ones. `sarnak` and `efreeti` have horns, clothes and weapons to choose from,
-  `dwarf` an `axe`, a `shield` and a vest that is `plain` instead of red, `zombie` a `mace`, `ogre` the `skull` breastplate of the bouncers, `troll` a suit of `plate` or a `top`, `hillgiant` a `cap`
+  `dwarf` an `axe`, a `pick`, a `shield`, a vest that is `plain` instead of red, `breast` and `plate` of steel over it, bare `arms`, and `bare` for no horned cap, alone or with a `hood`, a `coif` or a `helm`, `zombie` a `mace`, `ogre` the `skull` breastplate of the bouncers, `troll` a suit of `plate` or a `top`, `hillgiant` a `cap`
 - `frost`: from 0 to 1, pale scales with coloured edges, as the ice dragons have
 - `ghost`: `true` for a see-through one, or from 0 to 1 how much, `tone` for the colour of its glow
 
@@ -257,6 +257,8 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `tentacle`, `wisp` | the tentacle terrors of Unrest; will-o'-the-wisps |
 | `barracuda` | the corrupted barracuda of the Lake of Ill Omen |
 | `piranha` | the piranhas and the minnows: in the game they are the same fish, in two sizes |
+| `fish` | the royal fish of Lake Rathetear |
+| `bat` | the bats of the Greater Faydark: small, with furred bodies and wide wings |
 | `undine` | the undine spirits of the Plane of Sky |
 | `harpy` | the sprited harpies of the Plane of Sky; they hang in the air |
 | `scorpikis` | Impaler Tzilug and Modani Qu`Loni of the Overthere |
@@ -273,7 +275,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `lizardman` | the Tae Ew of Cazic-Thule; `gear` sword |
 | `ogre` | the ogres of Najena and Trunt of Nurga; `gear` spear, plate |
 | `ooze`, `devourer` | the living fluids and the toothed worms of the Howling Stones, and the devourers of the Swamp of No Hope |
-| `gnome-tinker` | a gnome in working clothes; the plain `gnome` with `gear` buns is a lady |
+| `gnome-tinker` | a gnome in working clothes; the plain `gnome` with `gear` buns is a lady, with `bald` a man with a moustache, and he can have a tall `cap` or a `helm` of steel |
 | `kerran`, `basilisk`, `rat` | Shazda Kaekwon; Petrifin of the Rathe Mountains; Flotsam and Jetsam of Dagnor's Cauldron |
 | `armadillo`, `wasp` | Dunedigger of the Northern Desert of Ro; Crookstinger of the Lesser Faydark |
 | `person-vampire`, `person-vampiress` | the vampires of Castle Mistmoore; `gear` coat or shirt, elf, fangs, sword |

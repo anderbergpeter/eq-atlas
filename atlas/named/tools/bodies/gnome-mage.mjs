@@ -4,7 +4,7 @@ import { add, lerp, smooth, limb, ball } from '../sculpt.mjs';
 import { X, both } from './giantkit.mjs';
 import { robe, sleeve, belt, folds, flesh, wear, front } from './wearkit.mjs';
 export default () => {
-  const B = gnome(), J = B.J, by = (n) => B.pieces.find((p) => p.name === n), S = by('leather'); B.name = 'gnome-mage'; B.pieces = B.pieces.filter((p) => !/^(studs|cap)$/.test(p.name)); for (const n of ['bald', 'stache']) by(n).part = 'body';
+  const B = gnome(), J = B.J, by = (n) => B.pieces.find((p) => p.name === n), S = by('leather'); B.name = 'gnome-mage'; B.pieces = B.pieces.filter((p) => !/^(studs|cap|helm)$/.test(p.name)); for (const n of ['bald', 'stache']) by(n).part = 'body';
   B.slots.leather = { c: '#5a1216', kind: 'cloth', grain: 1.3 }; B.slots.cloth = { c: '#3a0a0e', kind: 'cloth', grain: 1.3 }; delete B.slots.steel; delete B.slots.cap; delete B.slots.glove; B.si = new Map(Object.keys(B.slots).map((s, i) => [s, i]));
   // the bare hands; the quilted suit shrinks away under the robe
   const G = by('gloves'); G.slot = 'skin'; G.p = G.p.filter((e) => typeof e.bone !== 'string' || !/^(farm|shin|foot)/.test(e.bone)); G.paint = flesh(.74, .42, .16);
