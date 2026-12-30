@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.123",
+  "at": "2026-12-30T09:39Z",
+  "new": [
+   "The help box fits every window: two columns, it can be scrolled, and it closes with its cross or with Esc"
+  ]
+ },
+ {
   "v": "0.1.122",
   "at": "2026-12-30T09:31Z",
   "new": [
