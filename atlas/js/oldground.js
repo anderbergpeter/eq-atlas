@@ -55,7 +55,6 @@ export class OldGround {
   /** all that lies at a spot, loaded now: for the test of where people stand (named/tools/stand.mjs) */
   async need(x, z) { await this.found; if (!this.I) return false; const l = Object.keys(this.I.zones).filter((k) => { const b = this.I.zones[k]; return b && this._how(k) && x > b.min[0] && x < b.max[0] && z > b.min[2] && z < b.max[2]; }); await Promise.all(l.map((k) => this.live.has(k) ? 0 : this._load(k, this._how(k)))); return l.every((k) => this.live.get(k)?.ready); }
   _drop(z) { const e = this.live.get(z); this.live.delete(z); if (!e?.ready) return; this.group.remove(e.group); this.sg.remove(e.sg); for (const m of e.group.children) m.geometry.dispose(); e.mats.forEach((m) => m.dispose()); e.tex.dispose(); free(e.floor.P); this._changed(); }
-  /** from raw to fine or back: only the pictures are changed */
   update(p, world, sight, fast) { this.group.visible = this.sg.visible = world && !this.app.terrain.below; if (!this.I || !world) return; this._sea(p); const lim = Math.min(FAR, sight ? sight + 300 : 1e9);
     for (const z in this.I.zones) { const b = this.I.zones[z]; if (!b) continue; const d = Math.hypot(Math.max(b.min[0] - p.x, 0, p.x - b.max[0]), Math.max(b.min[1] - p.y, 0, p.y - b.max[1]), Math.max(b.min[2] - p.z, 0, p.z - b.max[2])), how = this._how(z), e = this.live.get(z);
       if (how && d < lim) { if (!e) { if (!fast && this.busy < (LEAN ? 1 : 2)) this._load(z, how); } } else if (e?.ready && (!how || d > lim * 1.25)) this._drop(z); } }
