@@ -78,6 +78,8 @@ function pack(code, V, idx, parts, slots, bones, clips, more) {
   let h = JSON.stringify(H); h += ' '.repeat((4 - Buffer.byteLength(h) % 4) % 4); const top = Buffer.alloc(8); top.write('EQF1', 0, 'latin1'); top.writeUInt32LE(Buffer.byteLength(h), 4); fs.writeFileSync(path.join(OUT, code + '.bin'), Buffer.concat([top, Buffer.from(h), ...chunks]));
 }
 let bytes = 0; const sizes = {}; for (const [n, p] of pics) { const im = p.im; if (!p.clear) for (let i = 3; i < im.data.length; i += 4) im.data[i] = 255; const f = path.join(OUT, 'raw', n + '.png'); write(f, im.w, im.h, im.data, 4); bytes += fs.statSync(f).size; sizes[im.w + 'x' + im.h] = (sizes[im.w + 'x' + im.h] || 0) + 1; }
+// what an earlier run left here and nobody uses any more
+for (const d of ['raw', 'fine']) { const D = path.join(OUT, d); if (fs.existsSync(D)) for (const f of fs.readdirSync(D)) if (!pics.has(f.replace(/\.\w+$/, ''))) fs.rmSync(path.join(D, f)); } for (const f of fs.readdirSync(OUT)) if (f.endsWith('.bin') && !I.bodies[f.slice(0, -4)]) fs.rmSync(path.join(OUT, f));
 // the finer pictures are made by another tool, which says in "fine" what kind of files they are (webp). They count as long as there is one for every picture
 const IDX = path.join(OUT, 'index.json'), was = fs.existsSync(IDX) ? JSON.parse(fs.readFileSync(IDX)).fine : null; if (was && [...pics.keys()].every((n) => fs.existsSync(path.join(OUT, 'fine', n + '.' + was)))) I.fine = was;
 fs.writeFileSync(IDX, JSON.stringify(I)); console.log(Object.keys(who).length, 'people', pics.size, 'pictures', JSON.stringify(sizes), (bytes / 1e6).toFixed(2), 'MB');
