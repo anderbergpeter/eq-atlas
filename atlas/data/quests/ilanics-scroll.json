@@ -1,0 +1,22 @@
+{
+ "id": "ilanics-scroll",
+ "name": "Ilanic's Scroll",
+ "also": ["Josper Kenshed", "Ilanics Skeleton", "Kobold Caster", "Half of a Spell"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Josper Kenshed", "erudnint"],
+ "rewards": ["Spell: Column of Frost", "7 silver"],
+ "source": "https://wiki.project1999.com/Ilanic's_Scroll",
+ "checked": "2026-12-30",
+ "about": "Ilanic went out in the forest to try a spell for a master who had only given him half of it. What is left of him still looks for the paper.",
+ "parts": [
+  { "title": "Half a spell", "steps": [
+   {"do": "Talk to Josper Kenshed", "at": [["Josper Kenshed", "erudnint", [910, 740]]], "say": ["Hail, Josper Kenshed", "I am a servant of wizardry.", "What special matter?"], "optional": true, "note": "In the tower of the Crimson Hands."},
+   {"do": "Talk to Ilanics Skeleton", "at": [["Ilanics Skeleton", "tox", [-1770, -930]]], "say": ["Where is the scroll?"], "optional": true, "note": "Walks from the wizard spires up to the camp of the kobolds. A kobold took the paper."},
+   {"do": "Kill the kobold caster", "at": [["a kobold caster", "tox", [-1006, -457]]], "get": ["Half of a Spell"], "note": "Level 5. Not always there, but always has it."},
+   {"do": "Give the half to Josper Kenshed", "at": [["Josper Kenshed", "erudnint", [910, 740]]], "give": ["Half of a Spell"], "get": ["Spell: Column of Frost", "7 silver"], "note": "You also get experience and a better name with the wizards of Erudin."}
+  ] }
+ ]
+}

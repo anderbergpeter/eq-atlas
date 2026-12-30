@@ -1,0 +1,22 @@
+{
+ "id": "kobold-molars-erudin",
+ "name": "Kobold Molars (Good)",
+ "also": ["Tiam Khonsir", "Kobold Molar", "Ringmail"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "6+",
+ "era": "Velious",
+ "start": ["Tiam Khonsir", "erudnext"],
+ "rewards": ["A piece of ringmail armor", "5 gold"],
+ "source": "https://wiki.project1999.com/Kobold_Molars_(Good)",
+ "checked": "2026-12-30",
+ "about": "The knights of the sea have declared war on the kobolds under Odus, and they keep count in teeth.",
+ "parts": [
+  { "title": "The teeth", "steps": [
+   {"do": "Talk to Tiam Khonsir", "at": [["Tiam Khonsir", "erudnext", [-1127, -419]]], "say": ["Hail, Tiam Khonsir", "Yes.", "I have come to serve our lord."], "note": "Behind the Temple of Deepwater Knights."},
+   {"do": "Kill [kobolds] in the Warrens for their teeth", "at": [["a kobold", "warrens"]], "get": ["Kobold Molar"], "note": "Level 7 and up. Any kobold there can have one."},
+   {"do": "Give the teeth to Tiam Khonsir", "at": [["Tiam Khonsir", "erudnext", [-1127, -419]]], "give": ["Kobold Molar"], "get": ["A piece of ringmail armor", "5 gold"], "note": "One to four at a time. You get coins, and about one time in four a piece of armor or a small weapon. You also get experience and a better name with the Deepwater Knights. Then you can go on with Kobold Shaman Artifacts."}
+  ] }
+ ],
+ "unsure": "The wiki is not certain which classes can do it."
+}

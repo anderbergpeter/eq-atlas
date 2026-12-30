@@ -1,0 +1,22 @@
+{
+ "id": "catfish-tail",
+ "name": "Catfish Tail",
+ "also": ["Vynon Estaliun", "Fishy Cat Tail", "catfisher"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "2+",
+ "era": "Classic",
+ "start": ["Vynon Estaliun", "erudnext"],
+ "rewards": ["Brass Ring", "Torch"],
+ "source": "https://wiki.project1999.com/Catfish_Tail",
+ "checked": "2026-12-30",
+ "about": "A young knight of the Peacekeepers has to face fear. The first fear is a small cat with a fishing rod, on the wrong side of a bridge.",
+ "parts": [
+  { "title": "The tail", "steps": [
+   {"do": "Talk to Vynon Estaliun", "at": [["Vynon Estaliun", "erudnext", [-750, -120]]], "say": ["Hail, Vynon Estaliun", "I desire to face fear."], "note": "Outside the Temple of Divine Light."},
+   {"do": "Kill a catfisher for the tail", "at": [["a catfisher", "kerraridge", [670, -505]]], "get": ["Fishy Cat Tail"], "note": "Level 2, by the water near the bridge. About one in three has the tail. The cats of Kerra Isle will like you less.", "unsure": "The wiki has a second place, -340, 1860, but that lies outside the island in this map."},
+   {"do": "Give the tail to Vynon Estaliun", "at": [["Vynon Estaliun", "erudnext", [-750, -120]]], "give": ["Fishy Cat Tail"], "get": ["Brass Ring", "Torch"], "note": "You get one of them and 5 copper. You also get experience and a better name with the Peace Keepers."}
+  ] }
+ ],
+ "unsure": "The wiki does not say which classes can do it. Vynon speaks to paladins."
+}

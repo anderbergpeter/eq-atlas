@@ -1,0 +1,22 @@
+{
+ "id": "bread-shipment-erudin",
+ "name": "The Bread Shipment (Erudin)",
+ "also": ["Beth Breadmaker", "Bag of Bread Loaves", "Jarlen Meadowgreen"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Beth Breadmaker", "erudnext"],
+ "rewards": ["1 platinum 7 gold"],
+ "source": "https://wiki.project1999.com/The_Bread_Shipment_(Erudin)",
+ "checked": "2026-12-30",
+ "about": "The baker by the docks is short of bread. The one who baked it on the plains is gone, so it must be taken from the goblins of Runnyeye.",
+ "parts": [
+  { "title": "The bread", "steps": [
+   {"do": "Talk to Beth Breadmaker", "at": [["Beth Breadmaker", "erudnext", [136, 109]]], "say": ["Hail, Beth Breadmaker", "I'm willing to help.", "I can travel a little."], "optional": true, "note": "In the shed by the docks."},
+   {"do": "Kill [goblins and sporali] in Runnyeye", "at": [["a Pickclaw Ambushbaiter", "runnyeye"], ["a Sporali Miner", "runnyeye"]], "get": ["Bag of Bread Loaves"], "note": "Most kinds of Pickclaw goblins and sporali can have one, but not often. You can carry only one."},
+   {"do": "Give the bread to Beth Breadmaker", "at": [["Beth Breadmaker", "erudnext", [136, 109]]], "give": ["Bag of Bread Loaves"], "get": ["1 platinum 7 gold"], "note": "You also get experience and a better name with the merchants and the guards of Erudin."}
+  ] }
+ ],
+ "unsure": "Beth sends you to Jarlen Meadowgreen in South Karana. Jarlen was there only for a time, and the wiki says that the centaur is gone from the Blue and Green servers."
+}

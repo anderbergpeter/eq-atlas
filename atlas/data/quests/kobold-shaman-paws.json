@@ -1,0 +1,22 @@
+{
+ "id": "kobold-shaman-paws",
+ "name": "Kobold Shaman Paws",
+ "also": ["Leraena Shelyrak", "Odd Kobold Paw"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Velious",
+ "start": ["Leraena Shelyrak", "erudnext"],
+ "rewards": ["Spell: Cure Disease", "Spell: Holy Armor"],
+ "source": "https://wiki.project1999.com/Kobold_Shaman_Paws",
+ "checked": "2026-12-30",
+ "about": "Some of the kobolds in the forest have learned to heal. The temple in Erudin thinks that gift should be for the learned only.",
+ "parts": [
+  { "title": "The paws", "steps": [
+   {"do": "Talk to Leraena Shelyrak", "at": [["Leraena Shelyrak", "erudnext", [-640, -94]]], "say": ["Hail, Leraena Shelyrak", "What kobold shaman?", "I will slay the kobold shaman."], "note": "Just inside the Temple of Divine Light. Leraena must like you at least a little (amiable). Write shaman with an a: with an e Leraena talks about the symbol instead."},
+   {"do": "Kill kobold shamans for three paws", "at": [["a kobold shaman", "tox", [-1006, -457]]], "get": ["Odd Kobold Paw"], "note": "Level 3 to 5. Rare: about one in fourteen has the paw. The kobold caster can have it too."},
+   {"do": "Give the three paws to Leraena Shelyrak", "at": [["Leraena Shelyrak", "erudnext", [-640, -94]]], "give": ["Odd Kobold Paw"], "get": ["Spell: Cure Disease", "Spell: Holy Armor"], "note": "You get a scroll and 17 silver. You also get experience and a better name with the Peace Keepers. Clerics can go on with Quellious Symbol Quests."}
+  ] }
+ ],
+ "unsure": "There may be more scrolls than the two that players have written down."
+}

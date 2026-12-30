@@ -1,0 +1,21 @@
+{
+ "id": "poacher-leader",
+ "name": "Poacher Leader",
+ "also": ["Jras Solsier", "Talym Shoontar", "Barbarian Head"],
+ "kind": "quest",
+ "classes": ["Cleric", "Paladin"],
+ "level": "15+",
+ "era": "Classic",
+ "start": ["Jras Solsier", "erudnext"],
+ "rewards": ["A low spell"],
+ "source": "https://wiki.project1999.com/Poacher_Leader",
+ "checked": "2026-12-30",
+ "about": "All the poachers on Odus worked for one man, and he has never set foot there himself. He is wanted in more than one place.",
+ "parts": [
+  { "title": "The leader", "steps": [
+   {"do": "Kill Talym Shoontar", "at": [["Talym Shoontar", "qeytoqrg"], ["Talym Shoontar", "qrg", [144, -415]]], "get": ["Barbarian Head"], "note": "Level 15. Walks the road through Qeynos Hills now and then, in place of other travelers, and can stand in Surefall Glade. In the hills the guards help Talym. Has the head about one time in three.", "unsure": "Players have seen Talym in Fish's Tavern in Qeynos and on the docks in Freeport too."},
+   {"do": "Give the head to Jras Solsier", "at": [["Jras Solsier", "erudnext", [-610, -135]]], "give": ["Barbarian Head"], "get": ["A low spell"], "note": "Comes after Poacher's Head Quest. You also get experience and a better name with the Peace Keepers."}
+  ] }
+ ],
+ "unsure": "The wiki does not list which spells you can get."
+}

@@ -1,0 +1,26 @@
+{
+ "id": "the-bridge",
+ "name": "The Bridge",
+ "also": ["Weligon Steelherder", "Hansl Bigroon", "Purchin Oddsbot", "Jogl Doobraugh", "Trantor Everhot", "Deep Six Cutlass", "Deepwater harpoon"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "30+",
+ "era": "Classic",
+ "start": ["Weligon Steelherder", "erudnext"],
+ "rewards": ["Deep Six Cutlass"],
+ "source": "https://wiki.project1999.com/The_Bridge",
+ "checked": "2026-12-30",
+ "about": "Three engineers in three cities are drawing a bridge between Antonica and Odus. Erudin wants the sea to stay as wide as it is, whatever the price.",
+ "parts": [
+  { "title": "The list", "steps": [
+   {"do": "Talk to Weligon Steelherder", "at": [["Weligon Steelherder", "erudnext", [-1040, -395]]], "say": ["Hail, Weligon Steelherder", "What Deepwater tasks?", "What Deepwater harpoon?", "I am ready to prove allegiance to Erudin."], "note": "In the Temple of Deepwater Knights."},
+   {"do": "Talk to Hansl Bigroon", "at": [["Hansl Bigroon", "qeynos", [355, -465]]], "say": ["Hail, Hansl Bigroon", "I am a traveler of sorts.", "I have been to Erudin.", "What titanic bridge?"], "get": ["A Sealed List"], "note": "In South Qeynos. After the talk Hansl walks to 275, -350 and drops the list on the ground. Pick it up."}
+  ] },
+  { "title": "Three engineers", "steps": [
+   {"do": "Kill Purchin Oddsbot", "at": [["Purchin Oddsbot", "highkeep", [135, -320]]], "get": ["Human Decapitated Head"], "note": "By the jail in High Keep."},
+   {"do": "Kill Jogl Doobraugh", "at": [["Jogl Doobraugh", "steamfont", [110, -850]]], "get": ["Gnome Decapitated Head"], "note": "In the Steamfont Mountains. The machine beside does not help. Most of Ak'Anon will like you less."},
+   {"do": "Kill Trantor Everhot", "at": [["Trantor Everhot", "kaladimb", [400, -150]]], "get": ["Dwarf Decapitated Head"], "note": "In Everhot Forge in North Kaladim. Most of Kaladim will like you less."},
+   {"do": "Give the list and the three heads to Weligon Steelherder", "at": [["Weligon Steelherder", "erudnext", [-1040, -395]]], "give": ["A Sealed List", "Human Decapitated Head", "Gnome Decapitated Head", "Dwarf Decapitated Head"], "get": ["Deep Six Cutlass"], "note": "Weligon seems to need to like you at least a little (amiable). The harpoon is no longer given to anyone. You also get experience and a better name with the Deepwater Knights."}
+  ] }
+ ]
+}

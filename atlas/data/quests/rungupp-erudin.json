@@ -1,0 +1,22 @@
+{
+ "id": "rungupp-erudin",
+ "name": "Rungupp (Quest)",
+ "also": ["Vasile Jahnir", "Rungupp", "Troll Head", "Fire Flux"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "4+",
+ "era": "Classic",
+ "start": ["Vasile Jahnir", "erudnint"],
+ "rewards": ["Spell: Fire Flux"],
+ "source": "https://wiki.project1999.com/Rungupp_(Quest)",
+ "checked": "2026-12-30",
+ "about": "A troll has moved into the forest outside the most learned city in the world. The magicians call it a slight problem.",
+ "parts": [
+  { "title": "The troll", "steps": [
+   {"do": "Talk to Vasile Jahnir", "at": [["Vasile Jahnir", "erudnint", [720, 900]]], "say": ["What slight problem?"], "note": "In the tower of the Gate Callers. Vasile must like you at least a little (amiable). Comes after The Power of the Gatecallers."},
+   {"do": "Kill Rungupp", "at": [["Rungupp", "tox", [-2394, 1174]], ["Rungupp", "tox", [-1865, 390]]], "get": ["Troll Head"], "note": "Level 5. Has the head about one time in three."},
+   {"do": "Give the head to Vasile Jahnir", "at": [["Vasile Jahnir", "erudnint", [720, 900]]], "give": ["Troll Head"], "get": ["Spell: Fire Flux"], "note": "You get a scroll. You also get experience and a better name with the magicians of Erudin."}
+  ] }
+ ],
+ "unsure": "Vasile speaks of Burn as another possible scroll. The wiki has two places for Rungupp."
+}

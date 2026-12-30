@@ -1,0 +1,21 @@
+{
+ "id": "power-of-the-gatecallers",
+ "name": "The Power of the Gatecallers",
+ "also": ["Vasile Jahnir", "Gloves of the Gatecaller"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Vasile Jahnir", "erudnint"],
+ "rewards": ["Gloves of the Gatecaller"],
+ "source": "https://wiki.project1999.com/The_Power_of_the_Gatecallers",
+ "checked": "2026-12-30",
+ "about": "The first test for a young magician in Erudin: show that you can make a dagger and a meal out of nothing.",
+ "parts": [
+  { "title": "The test", "steps": [
+   {"do": "Talk to Vasile Jahnir", "at": [["Vasile Jahnir", "erudnint", [720, 900]]], "say": ["Hail, Vasile Jahnir", "The power of the Gatecallers is summoning."], "note": "On the blue side in the tower of the Gate Callers. Vasile must like you at least a little (amiable)."},
+   {"do": "Summon two daggers and two loaves in [the palace]", "at": [["", "erudnint"]], "get": ["Summoned: Dagger", "Summoned: Black Bread"], "note": "With the spells Summon Dagger and Summon Food. A friend can make them for you."},
+   {"do": "Give the two daggers and the two loaves to Vasile Jahnir", "at": [["Vasile Jahnir", "erudnint", [720, 900]]], "give": ["Summoned: Dagger", "Summoned: Black Bread"], "get": ["Gloves of the Gatecaller"], "note": "You also get experience and a better name with the magicians of Erudin. Next comes Rungupp."}
+  ] }
+ ]
+}
