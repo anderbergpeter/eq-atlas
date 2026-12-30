@@ -1,5 +1,6 @@
 // A gnome necromancer, as Khrix Fritchoff in Unrest: a great sharp-nosed head on a small body, a tall ribbed cap of steel, grey hair, and black
 // studded leather from the collar to the boots. Sculpted large like the others; the size in named.json makes him small.
+import { stout } from './stoutkit.mjs';
 import { manFace } from './folkkit.mjs';
 import { EASY } from './stancekit.mjs';
 import { add, sub, mul, norm, lerp, clamp, smooth, ball, egg, limb, tube, ring, frame, noise } from '../sculpt.mjs';
@@ -15,7 +16,7 @@ export const gnomeHead = (B, bare) => { const T = B.T, part = bare ? 'body' : 'b
   const Bh = B.piece('bald', { cell: .020, slot: 'skin', tris: [2200, 420], soft: .04, part }); Bh.add(T.egg([0, .146, -.092], [.300, .340, .392]), 'head').keep((x, y, z) => Math.max(T([0, .11, 0])[1] - y, z - T([0, .15, -.01])[2])); Bh.paint = (p) => { const v = .8 + .35 * fb(p, 4); return [v, v * .97, v * .95]; };
   const Mu = B.piece('stache', { cell: .0165, slot: 'hair', tris: [900, 180], soft: .03, k: .02, part }); for (const q of [-1, 1]) Mu.add(T.tube([[q * .006, -.182, .345], [q * .085, -.198, .325], [q * .150, -.275, .262], [q * .165, -.365, .225]], [.026, .038, .032, .005], { n: 12 }), 'head'); Mu.paint = (p) => { const v = .7 + .8 * noise(p[0] * 12, p[1] * 4, p[2] * 9); return [v, v, v]; };
 };
-export default () => {
+export const thinGnome = () => {
   const B = giant('gnome', { pose: EASY, m: .72, w: .88, drop: 1.10, headS: 2.25, head: [0, 5.42, .12], tilt: .06, J: { hip: [.32, 2.28, 0], knee: [.44, 1.30, .10], ankle: [.50, .34, -.06], sh: [.80, 3.98, -.02], el: [1.14, 3.12, -.06], wr: [1.26, 2.42, .26] }, slots: {
     skin: { c: '#a8806c', kind: 'flesh', grain: 2 }, eye: { c: '#dcdcd6', kind: 'wet' }, hair: { c: '#767c84', kind: 'hair' }, leather: { c: '#17171a', kind: 'leather', grain: 1.6 }, glove: { c: '#0f0f11', kind: 'leather', grain: 2 }, steel: { c: '#8f9499', kind: 'metal', rough: .5 }, cap: { c: '#8b8f94', kind: 'horn', rough: .42 } } }), T = B.T, J = B.J; B.reach = 8.6;
   const S = B.piece('leather', { cell: .028, slot: 'leather', tris: [8200, 1700], soft: .05, k: .03 }); B.trunk(S, .05); B.arms(S, .045, true); B.legs(S, .05, true);
@@ -34,3 +35,4 @@ export default () => {
   const C = B.piece('cap', { cell: .021, slot: 'cap', tris: [4600, 850], k: .015, soft: .03, part: 'cap' }), prof = (t) => .365 * Math.pow(Math.max(0, 1 - t), .80) * (1 + .22 * Math.sin(t * 3.1)); C.add((x, y, z) => { const o = T([0, .175, -.08]), k = T.s, a = Math.atan2(x - o[0], z - o[2]), t = (y - o[1]) / (.98 * k), lean = .16 * t * t * k, r = prof(clamp(t)) * k * (1 + .055 * Math.abs(Math.cos(a * 5)) - .03 - .045 * Math.exp(-((Math.sin(a * 5) + 0) ** 2) * 0 - (Math.cos(a * 5) / .16) ** 2)); return Math.max((Math.hypot(x - o[0], (z - o[2] + lean) / 1.18) - r) * .62, o[1] - y, y - o[1] - 1.0 * k); }, 'head').add(T.tube(Array.from({ length: 29 }, (_, i) => { const a = i / 28 * 6.2832; return [Math.sin(a) * .372, .19, -.08 + Math.cos(a) * .438]; }), .030, { flat: [[0, 1, 0], 1.6] }), 'head').add(T.ball([0, 1.13, -.215], .034), 'head'); C.paint = (p) => { const a = Math.atan2(p[0], p[2]), v = .42 + .75 * Math.abs(Math.cos(a * 5)) ** .6 + .2 * fb(p, 5); return [v, v, v]; };
   return B;
 };
+export default () => stout(thinGnome(), { wide: 1.26, deep: 1.30, neck: 4.50, face: 1.04, foot: 1.2 });

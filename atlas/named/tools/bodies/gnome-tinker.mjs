@@ -1,5 +1,6 @@
 // A gnome in working clothes, as Retlon Brenclog in Crushbone: the great head of the gnomes, bald with grey hair at the sides, a dark red shirt with short
 // sleeves, a breast piece of tan leather with pockets, orange brown breeches and boots, and leather round the wrists.
+import { stout } from './stoutkit.mjs';
 import { add, sub, lerp, clamp, smooth, egg, limb, tube, noise } from '../sculpt.mjs';
 import { giant, X, both } from './giantkit.mjs';
 import { over } from './folkkit.mjs';
@@ -17,5 +18,5 @@ export default () => {
   const G = B.piece('boots', { cell: .024, slot: 'boot', tris: [2600, 520], soft: .04 }); boots(G, B, { top: .30, r: [.255, .175], L: .98, toe: [.15, .105, .20] }); G.paint = wear(4, .6, .8);
   const W = B.piece('bands', { cell: .020, slot: 'band', tris: [1200, 240], soft: .04 }); both((q, z) => cuff(W, X(q, J.el), X(q, J.wr), .58, .94, .185, .160, 'farm' + z, .01)); W.paint = wear(5, .6, .8);
   gnomeHead(B, true);
-  return B;
+  return stout(B, { wide: 1.26, deep: 1.30, neck: 4.50, face: 1.04, foot: 1.2 });
 };

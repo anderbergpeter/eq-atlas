@@ -221,7 +221,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `coldain` | the dwarves of the Icewell Keep; `gear` plate, helm, shield, or coat |
 | `kodiak`, `yakman`, `shardwurm` | Icetooth and Grizznot, bears though the wiki calls them walrus men; Yaka Razorhoof; Shardtooth |
 | `orc-rygorr` | the orcs of Ry`Gorr in the Eastern Wastes |
-| `wolf`, `panther`, `mammoth`, `brontotherium`, `turtle` | Icehackle; Midnight; Tantor; Strong Horn; Lodizal |
+| `wolf`, `panther`, `tiger`, `leopard`, `mammoth`, `brontotherium`, `turtle` | Icehackle; Midnight; the tigers; the Prowler of the Jungle; Tantor; Strong Horn; Lodizal |
 | `avatar` in stone | The Statue of Rallos Zek |
 | `cazic`, `innoruuk`, `tunare` | the gods in their planes |
 | `velketor`, `venril`, `dain`, `maestro`, `kedge` | Velketor the Sorcerer, Venril Sathir, Dain Frostreaver IV, the Maestro of Rancor, Phinigel Autropos |
@@ -264,7 +264,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `harpy` | the sprited harpies of the Plane of Sky; they hang in the air |
 | `scorpikis` | Impaler Tzilug and Modani Qu`Loni of the Overthere |
 | `skeleton-sarnak` | Xenevorash |
-| `erudite` | the erudites and their ghosts in the Hole, Jelquar the Soulslayer; `gear` hood, skirt, sword, hair |
+| `erudite` | the erudites and their ghosts in the Hole, Jelquar the Soulslayer; `gear` hood, skirt, sword, hair, or in place of the jacket coat (open at the neck, with a sash), scale (a long coat of scales), guard (tabard, mail and closed helmet of Erudin) |
 | `panda`, `sabertooth`, `snake` | Giang Yin, Snowbeast and Slyder the Ancient of the Stonebrunt Mountains |
 | `sarnak`, `dartain` | the royal house of Chardok; Dartain the Lost |
 | `dwarf`, `gnome`, `ghoul`, `zombie`, `hand`, `beetle` | the named of the Estate of Unrest; `ghoul` with `gear` sword is the Lord of Ire |
@@ -274,13 +274,13 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `orc` | the orcs of Clan Crushbone |
 | `gnoll` | the gnolls of Blackburrow and Splitpaw; `gear` scarf, plates |
 | `lizardman` | the Tae Ew of Cazic-Thule; `gear` sword |
-| `ogre` | every ogre man, built on the neckless body of `troll` (`troll(name, { plain: true })`); `gear` tunic (a shift with a red skull), hide (rolls of hide), mesh (dark rings, straps on arms and feet), plate (steel with a great skull), skull (the bouncers), none is the bib and breeches of the shops; horns, spear, sword |
+| `ogre` | every ogre man, built on the body of `troll` (`troll(name, { plain: true })`) with a trunk, a head and fists of its own; `gear` tunic (a shift with a red skull), hide (rolls of hide), mesh (dark rings, straps on arms and feet), plate (steel with a great skull), skull (the bouncers), none is the shirt and short breeches of the shops; horns, spear, sword |
 | `ooze`, `devourer` | the living fluids and the toothed worms of the Howling Stones, and the devourers of the Swamp of No Hope |
 | `gnome-tinker` | a gnome in working clothes; the plain `gnome` with `gear` buns is a lady, with `bald` a man with a moustache, and he can have a tall `cap` or a `helm` of steel |
-| `kerran`, `basilisk`, `rat` | Shazda Kaekwon; Petrifin of the Rathe Mountains; Flotsam and Jetsam of Dagnor's Cauldron |
+| `kerran`, `kerraness`, `basilisk`, `rat` | the kerrans, Shazda Kaekwon, `gear` vest or mail in place of the loincloth; Petrifin of the Rathe Mountains; Flotsam and Jetsam of Dagnor's Cauldron |
 | `armadillo`, `wasp` | Dunedigger of the Northern Desert of Ro; Crookstinger of the Lesser Faydark |
 | `person-vampire`, `person-vampiress` | the vampires of Castle Mistmoore; `gear` coat or shirt, elf, fangs, sword |
-| `person-knight`, `person-mage`, `person-lady` | people and elves in plate, in a buttoned robe, and in a gown, a red dress or mail; `gear` elf (pointed ears), sword, tabard, `helm` (with two horns), gown, sleeves, hood, red, mail, dagger |
+| `person-knight`, `person-mage`, `person-lady` | people and elves in plate, in a buttoned robe, and in a gown, a red dress or mail; `gear` elf (pointed ears), sword, tabard, `helm` (with two horns), gown, `trim` (gilt edges on it), sleeves, hood, red, mail, dagger |
 | `townsman` | the men who keep a shop, a man of 8.0 at `size` 1.24; `gear` tunic or shirt, apron (crest), vest, jerkin, scroll, cord, sash, cuffs, knee or long (breeches), shoes, boots, gaiters, straps, hair short, bowl or mane, `elf` ears, `bare` breast, beard, tache, goatee, patch, axe, bow, shield; on a shirt with long breeches: `studs` (rows of studs, a red laced strip and stripes, the leather of the dark elves), `yoke` (pale strips and a red piece, their chain), `star` (of a crusader) |
 | `townswoman` | the women who keep a shop, 8.0 at `size` 1.29; `gear` blouse, bodice, skirt, apron, sash, buckle, drape, jacket, ends (of the sash), corset, collar, breeches, hair long or bob (fringe), diadem, choker, flute, `elf` ears, `gilt` (bands of gold on corset and breeches), `hose` |
 | `shortman`, `shortwoman` | the same clothes on dwarves and coldain, 5.5 at `size` .93; the men have a `longbeard` too |
@@ -289,7 +289,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `goblin` | the goblins of Solusek's Eye; `gear` sword |
 | `goblin-kunark` | the goblins of Droga and Nurga; `gear` shell (plates of ridged horn) or paint (a painted mask and cuffs) |
 | `firegiant` | King Tranix and his court in Nagafen's Lair; `gear` skirt, sword |
-| `kobold`, `spider-banded` | the kobolds and the spiders of Nagafen's Lair |
+| `kobold`, `spider-banded` | the kobolds and the spiders of Nagafen's Lair; `gear` bat, the ears and nose of the Cave Bat Lord |
 | `spider-crystal` | the spiders of Velketor's Labyrinth, clear ice with clouds in it. Built of flat sheets, not of soft volumes |
 | `myconid`, `cube`, `beetle-pox` | the myconid spore king, the crypt caretaker and the scarabs of Old Sebilis |
 | `clockwork` | CWG Model EXG |
