@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.134",
+  "at": "2026-12-30T12:07Z",
+  "new": [
+   "A name in a quest opens the card of that person beside the quest, and it follows from step to step. On a phone it lies over the quest until it is shut"
+  ]
+ },
+ {
   "v": "0.1.133",
   "at": "2026-12-30T12:04Z",
   "new": [
