@@ -1,0 +1,22 @@
+{
+ "id": "gnomish-toy",
+ "name": "Gnomish Toy",
+ "also": ["kerran tseq", "Nilit Druzlit", "Nilit's contraption", "Gnome Tinkered Toy", "Kerran Toy"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "21+",
+ "era": "Classic",
+ "start": ["kerran tseq", "kerraridge"],
+ "rewards": ["Kerran Toy"],
+ "source": "https://wiki.project1999.com/Gnomish_Toy",
+ "checked": "2026-12-30",
+ "about": "A kitten on Kerra Isle wants a toy made by gnomes, and tells you what happened to the last gnome who came without one.",
+ "parts": [
+  { "title": "The toy", "steps": [
+   {"do": "Talk to the kerran tseq", "at": [["kerran tseq", "kerraridge", [240, -163]]], "say": ["Hail, kerran tseq", "What toy?"]},
+   {"do": "Talk to Nilit Druzlit", "at": [["Nilit Druzlit", "steamfont", [1890, -309]]], "say": ["Hail, Nilit Druzlit", "What creation?"], "optional": true, "note": "Has built a machine to carry toys. It has run away."},
+   {"do": "Kill Nilit's contraption", "at": [["Nilit's contraption", "steamfont", [1675, -1600]]], "get": ["Gnome Tinkered Toy"], "note": "Level 20 to 21, by the large gear. Not always there."},
+   {"do": "Give the toy to the kerran tseq", "at": [["kerran tseq", "kerraridge", [240, -163]]], "give": ["Gnome Tinkered Toy"], "get": ["Kerran Toy"], "note": "You also get experience and a better name with the cats of Kerra Isle."}
+  ] }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "mirandas-dice",
+ "name": "Miranda's Dice",
+ "also": ["Miranda", "Prince Bragnar", "Tiny Pouch of Bone Dice", "Ball of Burlap Yarn"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "18+",
+ "era": "Velious",
+ "start": ["Miranda", "stonebrunt"],
+ "rewards": ["Ball of Burlap Yarn"],
+ "source": "https://wiki.project1999.com/Miranda's_Dice",
+ "checked": "2026-12-30",
+ "about": "A little cat girl under a tree in Kejek wants to play, but the dice are gone. A kobold prince plays with them now.",
+ "parts": [
+  { "title": "The dice", "steps": [
+   {"do": "Talk to Miranda", "at": [["Miranda", "stonebrunt", [1201, -516]]], "say": ["Hail, Miranda", "What dice?"], "note": "In Kejek, the village of the cats in the Stonebrunt Mountains. Works even at dubious."},
+   {"do": "Kill Prince Bragnar", "at": [["Prince Bragnar", "warrens", [337, -159]]], "get": ["Tiny Pouch of Bone Dice"], "note": "Level 18, comes back after 57 minutes. Can hit you once for 181."},
+   {"do": "Give the dice to Miranda", "at": [["Miranda", "stonebrunt", [1201, -516]]], "give": ["Tiny Pouch of Bone Dice"], "get": ["Ball of Burlap Yarn"], "note": "The yarn slows down an enemy, four times. You also get experience and a better name with Kejek and with the Peace Keepers."}
+  ] }
+ ]
+}

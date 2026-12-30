@@ -1,0 +1,33 @@
+{
+ "id": "azraxs-legacy",
+ "name": "Azraxs' Legacy",
+ "also": ["Ernax the Scholar", "Jalen Goldsinger", "Gorth Bearsoul", "Dark Assassin", "Alania Peaceheart", "Tormented Soul", "Mantle of Souls", "Azrax"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "50",
+ "era": "Classic",
+ "start": ["Ernax the Scholar", "paineel"],
+ "rewards": ["Mantle of Souls"],
+ "source": "https://wiki.project1999.com/Azraxs'_Legacy",
+ "checked": "2026-12-30",
+ "about": "An old book in Paineel tells how a soul can be caught and sewn into leather. Many fools have tried it, says the scholar who hands it out.",
+ "parts": [
+  { "title": "The book", "steps": [
+   {"do": "Talk to Ernax the Scholar", "at": [["Ernax the Scholar", "paineel", [1136, 899]]], "say": ["Hail, Ernax the Scholar", "I wish to speak to you on a matter of the soul"], "get": ["A Tattered Book"], "note": "On the first floor of the Athenaeum Necromantia."},
+   {"do": "Give the book back to Ernax the Scholar", "at": [["Ernax the Scholar", "paineel", [1136, 899]]], "say": ["What is a crystal of capturing?"], "give": ["A Tattered Book"], "get": ["Soul Trap"], "note": "Read it first. The trap is a bag with four places."}
+  ] },
+  { "title": "The mantle and the heart", "steps": [
+   {"do": "Kill the Dark Assassin", "at": [["Dark Assassin", "everfrost"], ["Dark Assassin", "feerrott"]], "get": ["Bloody Mantle"], "note": "Level 50. Seen behind the southernmost tower in Everfrost, and on the path west of the bridge in the Feerrott."},
+   {"do": "Kill Alania Peaceheart", "at": [["Alania Peaceheart", "gfaydark", [1042, 1175]]], "get": ["Heart of the Pure Druid"], "note": "Level 45. Always has the heart."}
+  ] },
+  { "title": "The crystal", "steps": [
+   {"do": "Talk to Jalen Goldsinger", "at": [["Jalen Goldsinger", "tox", [1526, -840]]], "say": ["Hail, Jalen Goldsinger", "How do I create a crystal of capturing?", "Where can I find a potion of sorrow?"], "note": "In Toxxulia Forest. Jalen and Gorth both talk to you if you are no worse than dubious to them. If you are, an enchanter can charm them."},
+   {"do": "Give 500 gold to Gorth Bearsoul", "at": [["Gorth Bearsoul", "halas", [128, 390]]], "say": ["Hail, Gorth Bearsoul", "Can you make me a Potion of Sorrow?", "How much money do you require?"], "give": ["500 gold"], "get": ["Potion of Sorrow"], "note": "In the Golden Torc in Halas."},
+   {"do": "Give the potion and 1000 gold to Jalen Goldsinger", "at": [["Jalen Goldsinger", "tox", [1526, -840]]], "give": ["Potion of Sorrow", "1000 gold"], "get": ["Empty Crystal Sphere"]}
+  ] },
+  { "title": "The soul", "steps": [
+   {"do": "Put the three things in the trap in [Paineel]", "at": [["", "paineel"]], "give": ["Bloody Mantle", "Heart of the Pure Druid", "Empty Crystal Sphere"], "get": ["Completed Soul Trap"], "note": "Press Combine."},
+   {"do": "Give the full trap to the Tormented Soul", "at": [["Tormented Soul", "paineel", [734, 824]]], "give": ["Completed Soul Trap"], "get": ["Mantle of Souls"], "note": "On the balcony on the second floor of the Abattoir. You also get experience and a better name with the heretics. The guilds of Erudin will like you less."}
+  ] }
+ ]
+}

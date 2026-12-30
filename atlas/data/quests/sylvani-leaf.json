@@ -1,0 +1,21 @@
+{
+ "id": "sylvani-leaf",
+ "name": "Sylvani Leaf Quest",
+ "also": ["Urkath Greyface", "Ivie Bramblefoot", "Sylvani Leaf"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Urkath Greyface", "kerraridge"],
+ "rewards": ["Worn Leather Shoulderpads"],
+ "source": "https://wiki.project1999.com/Sylvani_Leaf_Quest",
+ "checked": "2026-12-30",
+ "about": "An old cat longs for a leaf that only grows in a small forest on the other side of the world.",
+ "parts": [
+  { "title": "The leaf", "steps": [
+   {"do": "Talk to Urkath Greyface", "at": [["Urkath Greyface", "kerraridge", [309, 127]]], "say": ["Hail, Urkath Greyface", "What favor?", "What Sylvani Leaf?"]},
+   {"do": "Kill Ivie Bramblefoot", "at": [["Ivie Bramblefoot", "lfaydark", [787, 2025]]], "get": ["Sylvani Leaf"], "note": "Level 20, a brownie druid. Goes along the southern edge of the forest to the campfire of the orcs and back.", "unsure": "The quest page says that Ivie always has the leaf, the page about Ivie says one time in three."},
+   {"do": "Give the leaf to Urkath Greyface", "at": [["Urkath Greyface", "kerraridge", [309, 127]]], "give": ["Sylvani Leaf"], "get": ["Worn Leather Shoulderpads"], "note": "If Urkath hates you the leaf is gone. You also get experience and a better name with the cats of Kerra Isle."}
+  ] }
+ ]
+}

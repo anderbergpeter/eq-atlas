@@ -1,0 +1,20 @@
+{
+ "id": "catman-alliance",
+ "name": "Catman Alliance",
+ "also": ["Aderius Rhenar", "Leraena Shelyrak", "Rolled Up Strip of Cloth", "Kejekan"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Aderius Rhenar", "warrens"],
+ "rewards": ["Experience, faction and 9 copper"],
+ "source": "https://wiki.project1999.com/Catman_Alliance",
+ "checked": "2026-12-30",
+ "about": "A priest from Erudin shares a cell under the ground with cats from the mountains, and has learned something that the council must hear.",
+ "parts": [
+  { "title": "The message", "steps": [
+   {"do": "Talk to Aderius Rhenar", "at": [["Aderius Rhenar", "warrens", [271, -1110]]], "say": ["Hail, Aderius Rhenar", "I am planning to return to Erudin"], "get": ["Rolled Up Strip of Cloth"], "note": "In the prison of the kobolds. Gives you the message even if you are hated."},
+   {"do": "Give the cloth to Leraena Shelyrak", "at": [["Leraena Shelyrak", "erudnext", [-649, -91]]], "give": ["Rolled Up Strip of Cloth"], "get": ["Experience, faction and 9 copper"], "note": "In the Temple of Divine Light. The Peace Keepers and the council of Erudin will like you better, the heretics less."}
+  ] }
+ ]
+}

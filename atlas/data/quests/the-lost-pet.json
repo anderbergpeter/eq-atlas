@@ -1,0 +1,21 @@
+{
+ "id": "the-lost-pet",
+ "name": "The Lost Pet",
+ "also": ["Noclin Saah", "Noclin's Femur", "Rotting Femur"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Noclin Saah", "paineel"],
+ "rewards": ["Noclin's Femur"],
+ "source": "https://wiki.project1999.com/The_Lost_Pet",
+ "checked": "2026-12-30",
+ "about": "A necromancer has lost a skeleton. It walks around in the yard and hits the new pupils.",
+ "parts": [
+  { "title": "The skeleton", "steps": [
+   {"do": "Talk to Noclin Saah", "at": [["Noclin Saah", "paineel", [981, -102]]], "say": ["Hail, Noclin Saah", "What matters of importance?", "What reward?"], "note": "Just to the left as you come in to the yard for beginners."},
+   {"do": "Kill Noclin`s Pet", "at": [["Noclin`s Pet", "paineel", [869, -121]]], "get": ["Rotting Femur"], "note": "Level 4. Comes at the door at the top of the stairs, to the right just before the yard."},
+   {"do": "Give the bone to Noclin Saah", "at": [["Noclin Saah", "paineel", [981, -102]]], "give": ["Rotting Femur"], "get": ["Noclin's Femur"], "note": "Noclin must like you better than dubious, or the bone is gone. You also get experience and a better name with the heretics. The guilds of Erudin will like you less."}
+  ] }
+ ]
+}

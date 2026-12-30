@@ -1,0 +1,24 @@
+{
+ "id": "titan-samples-paineel",
+ "name": "Titan Samples (evil)",
+ "also": ["Sejako Mujan", "Snowbeast", "Prowler of the Jungle", "Old Ghostback", "Slyder the Ancient", "Staff of the Moribund Spirits"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "40+",
+ "era": "Velious",
+ "start": ["Sejako Mujan", "paineel"],
+ "rewards": ["Staff of the Moribund Spirits"],
+ "source": "https://wiki.project1999.com/Titan_Samples_(evil)",
+ "checked": "2026-12-30",
+ "about": "A heretic who does not want to wake his wife studies the giant beasts of the Stonebrunt Mountains. He is content with three teeth and a rattle.",
+ "parts": [
+  { "title": "Teeth and a rattle", "steps": [
+   {"do": "Talk to Sejako Mujan", "at": [["Sejako Mujan", "paineel", [958, 924]]], "say": ["Hail, Sejako Mujan", "Let us speak elsewhere.", "What is your current research?", "What samples?"], "note": "On the second floor of the inn, across from the Abattoir. After the second line follow Sejako down to the musicians and go on there."},
+   {"do": "Kill Old Ghostback for the gorilla fang", "at": [["Old Ghostback", "stonebrunt", [1734, -2702]]], "get": ["Gigantic Gorilla Fang"], "note": "Level 42. Comes in place of the gorillas in the north."},
+   {"do": "Kill Prowler of the Jungle for the leopard fang", "at": [["Prowler of the Jungle", "stonebrunt", [2000, 2000]]], "get": ["Giant Leopard Fang"], "note": "Level 37. Comes in place of a leopardess along the west wall."},
+   {"do": "Kill Snowbeast for the sabertooth fang", "at": [["Snowbeast", "stonebrunt", [3250, 1015]], ["Snowbeast", "stonebrunt", [1696, -2524]]], "get": ["Giant Sabertooth Fang"], "note": "Level 40. Comes when the right tiger is killed."},
+   {"do": "Kill Slyder the Ancient for the rattle", "at": [["Slyder the Ancient", "stonebrunt", [3517, 1165]]], "get": ["Ancient Snake Rattle"], "note": "Level 40, with a strong poison."},
+   {"do": "Give all four to Sejako Mujan", "at": [["Sejako Mujan", "paineel", [958, 924]]], "give": ["Gigantic Gorilla Fang", "Giant Leopard Fang", "Giant Sabertooth Fang", "Ancient Snake Rattle"], "get": ["Staff of the Moribund Spirits"], "note": "You also get experience. Nobody will like you better or less."}
+  ] }
+ ]
+}

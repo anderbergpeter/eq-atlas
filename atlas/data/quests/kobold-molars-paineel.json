@@ -1,0 +1,21 @@
+{
+ "id": "kobold-molars-paineel",
+ "name": "Kobold Molars (Evil)",
+ "also": ["Royal Guard Lilkus", "Kobold Molar", "Ringmail"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "6+",
+ "era": "Velious",
+ "start": ["Royal Guard Lilkus", "paineel"],
+ "rewards": ["Ringmail Cape", "Ringmail Coif", "Ringmail Sleeves", "1 gold"],
+ "source": "https://wiki.project1999.com/Kobold_Molars_(Evil)",
+ "checked": "2026-12-30",
+ "about": "The heretics also pay for kobold teeth, and better than their enemies in Erudin: two times out of three you get a piece of armor.",
+ "parts": [
+  { "title": "The teeth", "steps": [
+   {"do": "Talk to Royal Guard Lilkus", "at": [["Royal Guard Lilkus", "paineel", [1308, 686]]], "say": ["Hail, Royal Guard Lilkus", "I have business with the Overlord", "What job?"], "note": "In the palace of Paineel. Lilkus must not dislike you (indifferent or better)."},
+   {"do": "Kill [kobolds] in the Warrens for their teeth", "at": [["a kobold", "warrens"]], "get": ["Kobold Molar"], "note": "Level 7 and up. Any kobold there can have one."},
+   {"do": "Give a tooth to Royal Guard Lilkus", "at": [["Royal Guard Lilkus", "paineel", [1308, 686]]], "give": ["Kobold Molar"], "get": ["Ringmail Cape", "Ringmail Coif", "Ringmail Sleeves", "1 gold"], "note": "You get some coins for each tooth, and often one of the pieces of armor. You also get experience and a better name with the heretics. The guilds of Erudin will like you less. Cold Iron comes next."}
+  ] }
+ ]
+}

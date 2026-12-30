@@ -1,0 +1,24 @@
+{
+ "id": "mirandas-chocolate",
+ "name": "Miranda's Chocolate",
+ "also": ["Miranda", "Chocolate Marr Cherries", "Pouch of Kejek Catnip", "Winter Chocolate"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Miranda", "stonebrunt"],
+ "rewards": ["Pouch of Kejek Catnip"],
+ "source": "https://wiki.project1999.com/Miranda's_Chocolate",
+ "checked": "2026-12-30",
+ "about": "Miranda once got cherries in chocolate from a traveler and has not forgotten them. A good baker can make her more.",
+ "parts": [
+  { "title": "The cherries", "steps": [
+   {"do": "Talk to Miranda", "at": [["Miranda", "stonebrunt", [1201, -516]]], "say": ["Hail, Miranda", "What candy?"], "note": "In Kejek, the village of the cats in the Stonebrunt Mountains."},
+   {"do": "Forage three Marr Cherries in [Ocean of Tears]", "at": [["", "oot"]], "get": ["Marr Cherries"]},
+   {"do": "Kill brownie scouts for the chocolate, such as a brownie scout", "at": [["a brownie scout", "gfaydark", [-185, 1784]], ["a brownie scout", "gfaydark", [1271, 2198]]], "get": ["Brownie Parts"], "note": "Level 3."},
+   {"do": "Bake Winter Chocolate in [an oven]", "at": [["", "gfaydark"]], "give": ["Brownie Parts"], "get": ["Winter Chocolate"], "note": "One Brownie Parts and two Frosting, which bakers sell. Skill 95 makes it safe."},
+   {"do": "Bake the cherries in [an oven] too", "at": [["", "gfaydark"]], "give": ["Marr Cherries", "Winter Chocolate"], "get": ["Chocolate Marr Cherries"], "note": "Three cherries and one Winter Chocolate. Skill 126 makes it safe."},
+   {"do": "Give the cherries to Miranda", "at": [["Miranda", "stonebrunt", [1201, -516]]], "give": ["Chocolate Marr Cherries"], "get": ["Pouch of Kejek Catnip"], "note": "One at a time: if you give four she eats them all and gives you one pouch. You also get experience and a better name with Kejek and with the Peace Keepers."}
+  ] }
+ ]
+}

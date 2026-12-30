@@ -1,0 +1,27 @@
+{
+ "id": "yuios-illness",
+ "name": "Yuio's Illness",
+ "also": ["Jali Kaliio", "Yuio", "Khonza Ayssla", "Wakizashi of the Frozen Skies"],
+ "kind": "quest",
+ "classes": ["Bard", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Warrior"],
+ "level": "25+",
+ "era": "Velious",
+ "start": ["Jali Kaliio", "stonebrunt"],
+ "rewards": ["Wakizashi of the Frozen Skies"],
+ "source": "https://wiki.project1999.com/Yuio's_Illness",
+ "checked": "2026-12-30",
+ "about": "Yuio lies sick in Kejek and Jali cannot leave her side. The old shaman knows a cure, but everything in it must be fresh.",
+ "parts": [
+  { "title": "The cure", "steps": [
+   {"do": "Talk to Jali Kaliio", "at": [["Jali Kaliio", "stonebrunt", [1206, -607]]], "say": ["Hail, Jali Kaliio", "I have peaceful intentions.", "I would like to help.", "Who is Khonza Ayssla?"], "note": "In Kejek, the village of the cats in the Stonebrunt Mountains."},
+   {"do": "Talk to Khonza Ayssla", "at": [["Khonza Ayssla", "stonebrunt", [1209, -409]]], "say": ["Jali sent me.", "I will fetch them for you."], "get": ["Gathering Satchel"], "note": "The shaman of the village."},
+   {"do": "Kill panda cubs for two claws", "at": [["a panda cub", "stonebrunt"]], "get": ["Panda Claws"], "note": "Level 27 to 30. Other pandas have them too."},
+   {"do": "Kill kejek tigers for two skins", "at": [["a kejek tiger", "stonebrunt", [-929, -1907]]], "get": ["Tiger Skin"], "note": "Level 26 to 28, the orange ones."},
+   {"do": "Kill cistern asps for two poison sacs", "at": [["a cistern asp", "oasis"], ["a cistern asp", "nro"], ["a cistern asp", "sro"]], "get": ["Asp Poison Sac"]},
+   {"do": "Forage a palm fruit and a bamboo shoot in [the Stonebrunt Mountains]", "at": [["", "stonebrunt"]], "get": ["Kejekan Palm Fruit", "Bamboo Shoot"], "note": "Pandas can have the shoot."},
+   {"do": "Put it all in the satchel in [Kejek]", "at": [["", "stonebrunt", [1209, -409]]], "give": ["Panda Claws", "Tiger Skin", "Asp Poison Sac", "Kejekan Palm Fruit", "Bamboo Shoot"], "get": ["Full Gathering Satchel"], "note": "Two claws, two skins, two sacs, one fruit and one shoot. Press Combine."},
+   {"do": "Give the full satchel to Khonza Ayssla", "at": [["Khonza Ayssla", "stonebrunt", [1209, -409]]], "give": ["Full Gathering Satchel"], "get": ["Vial of Healing Liquid"], "note": "Kejek and the Peace Keepers will like you better."},
+   {"do": "Give the vial to Jali Kaliio", "at": [["Jali Kaliio", "stonebrunt", [1206, -607]]], "give": ["Vial of Healing Liquid"], "get": ["Wakizashi of the Frozen Skies"]}
+  ] }
+ ]
+}

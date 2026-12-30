@@ -1,0 +1,23 @@
+{
+ "id": "shiny-rings",
+ "name": "Shiny Rings",
+ "also": ["Melixis", "fungus mutant", "Ring of Opolla", "Guk Bracket Mildew", "Faerix Spores", "Degenerated Guk Weed"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Melixis", "kerraridge"],
+ "rewards": ["Copper Ring (Ring of Opolla)", "Silver Ring (Ring of Opolla)", "Gold Ring (Ring of Opolla)"],
+ "source": "https://wiki.project1999.com/Shiny_Rings",
+ "checked": "2026-12-30",
+ "about": "A trader on Kerra Isle has found three rings, one dull, one less dull and one that shines. All three are needed for the Paw of Opolla.",
+ "parts": [
+  { "title": "Three rings", "steps": [
+   {"do": "Talk to Melixis", "at": [["Melixis", "kerraridge", [519, 179]]], "say": ["Hail, Melixis", "What shiny tings?", "What dull ring?", "What kinda shiny ring?", "What really shiny ring?"], "note": "In the hut nearest to the temple."},
+   {"do": "Kill fungus mutants for the three plants", "at": [["a fungus mutant", "guktop", [611, 244]]], "get": ["Guk Bracket Mildew", "Faerix Spores", "Degenerated Guk Weed"], "note": "Level 23, comes back after sixteen and a half minutes. Has one of the three about each time. Others in the room come to help it."},
+   {"do": "Give the mildew to Melixis", "at": [["Melixis", "kerraridge", [519, 179]]], "give": ["Guk Bracket Mildew"], "get": ["Copper Ring (Ring of Opolla)"]},
+   {"do": "Give the spores to Melixis", "at": [["Melixis", "kerraridge", [519, 179]]], "give": ["Faerix Spores"], "get": ["Silver Ring (Ring of Opolla)"]},
+   {"do": "Give the weed to Melixis", "at": [["Melixis", "kerraridge", [519, 179]]], "give": ["Degenerated Guk Weed"], "get": ["Gold Ring (Ring of Opolla)"], "note": "You get experience each time."}
+  ] }
+ ]
+}
