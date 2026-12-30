@@ -1,0 +1,65 @@
+{
+ "id": "going-postal",
+ "name": "Going Postal",
+ "also": ["Bard Mail", "League of Antonican Bards", "mail", "Bardic Letter", "Jakum Webdancer", "Idia", "Felisity Starbright", "Ton Twostring", "Tralyn Marsinger", "Eve Marsinger", "Lislia Goldtune", "Dark Deathsinger"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Ton Twostring", "freportn"],
+ "rewards": ["Between 1 and 15 gold"],
+ "source": "https://wiki.project1999.com/Going_Postal",
+ "checked": "2026-12-30",
+ "about": "The bards of the League carry the mail of the whole world, or rather let you do it. Take one letter, or one for every town on your way.",
+ "parts": [
+  { "title": "From Freeport", "steps": [
+   {"do": "Fetch a letter to Kelethin from Ton Twostring", "at": [["Ton Twostring", "freportn", [-77, 579]]], "say": ["Hail, Ton Twostring", "What mail?", "I am interested.", "I will deliver mail to Kelethin."], "get": ["A Bardic Letter (Kelethin)"], "optional": "one", "note": "In the hall of Marsheart's Chords."},
+   {"do": "Give the letter from Ton Twostring to Idia", "at": [["Idia", "gfaydark", [-219, 262]]], "give": ["A Bardic Letter (Kelethin)"], "get": ["Between 1 and 15 gold"], "optional": "one"},
+   {"do": "Fetch a letter to Highkeep from Ton Twostring", "at": [["Ton Twostring", "freportn", [-77, 579]]], "say": ["Hail, Ton Twostring", "What mail?", "I am interested.", "I will deliver mail to Highkeep."], "get": ["Bardic letter to Highkeep"], "optional": "one"},
+   {"do": "Give the letter from Ton Twostring to Lislia Goldtune", "at": [["Lislia Goldtune", "highkeep", [9, -46]]], "give": ["Bardic letter to Highkeep"], "get": ["Between 1 and 15 gold"], "optional": "one"},
+   {"do": "Fetch a letter to Qeynos from Ton Twostring", "at": [["Ton Twostring", "freportn", [-77, 579]]], "say": ["Hail, Ton Twostring", "What mail?", "I am interested.", "I will deliver mail to Qeynos."], "get": ["Bardic letter to Qeynos"], "optional": "one"},
+   {"do": "Give the letter from Ton Twostring to Eve Marsinger", "at": [["Eve Marsinger", "qeynos", [527, -124]]], "give": ["Bardic letter to Qeynos"], "get": ["Between 1 and 15 gold"], "optional": "one"}
+  ] },
+  { "title": "From Qeynos and the west", "steps": [
+   {"do": "Fetch a letter to Highkeep from Eve Marsinger", "at": [["Eve Marsinger", "qeynos", [527, -124]]], "say": ["Hail, Eve Marsinger", "What mail?", "I am interested.", "I will deliver mail to Highkeep."], "get": ["Bardic letter to Highkeep"], "optional": "one", "note": "Outside the guild of the bards."},
+   {"do": "Give the letter from Eve Marsinger to Lislia Goldtune", "at": [["Lislia Goldtune", "highkeep", [9, -46]]], "give": ["Bardic letter to Highkeep"], "get": ["Between 1 and 15 gold"], "optional": "one"},
+   {"do": "Fetch a letter to Freeport from Eve Marsinger", "at": [["Eve Marsinger", "qeynos", [527, -124]]], "say": ["Hail, Eve Marsinger", "What mail?", "I am interested.", "I will deliver mail to Freeport."], "get": ["Bardic letter to Freeport"], "optional": "one"},
+   {"do": "Give the letter from Eve Marsinger to Felisity Starbright", "at": [["Felisity Starbright", "freportn", [-108, 550]]], "give": ["Bardic letter to Freeport"], "get": ["Between 1 and 15 gold"], "optional": "one"},
+   {"do": "Fetch a letter to Qeynos from Sivina Lutewhisper", "at": [["Sivina Lutewhisper", "qrg", [119, -64]]], "say": ["Hail, Sivina Lutewhisper", "What mail?", "I am interested.", "I will deliver mail to Qeynos."], "get": ["Bardic letter to Qeynos"], "optional": "one", "note": "In the guild of the rangers in Surefall Glade."},
+   {"do": "Give the letter from Sivina Lutewhisper to Tralyn Marsinger", "at": [["Tralyn Marsinger", "qeynos", [520, -123]]], "give": ["Bardic letter to Qeynos"], "get": ["Between 1 and 15 gold"], "optional": "one"},
+   {"do": "Fetch a letter to Qeynos from Mistrana Two Notes", "at": [["Mistrana Two Notes", "qey2hh1", [-3668, -2001]]], "say": ["Hail, Mistrana Two Notes", "What mail?", "I am interested.", "I will deliver mail to Qeynos."], "get": ["Bardic letter to Qeynos"], "optional": "one"},
+   {"do": "Give the letter from Mistrana Two Notes to Tralyn Marsinger", "at": [["Tralyn Marsinger", "qeynos", [520, -123]]], "give": ["Bardic letter to Qeynos"], "get": ["Between 1 and 15 gold"], "optional": "one"},
+   {"do": "Fetch a letter to Qeynos from Marton Stringsinger", "at": [["Marton Stringsinger", "halas", [211, 166]]], "say": ["Hail, Marton Stringsinger", "What mail?", "I am interested.", "I will deliver mail to Qeynos."], "get": ["Bardic letter to Qeynos"], "optional": "one", "note": "In the bank of Halas."},
+   {"do": "Give the letter from Marton Stringsinger to Tralyn Marsinger", "at": [["Tralyn Marsinger", "qeynos", [520, -123]]], "give": ["Bardic letter to Qeynos"], "get": ["Between 1 and 15 gold"], "optional": "one"},
+   {"do": "Fetch a letter to Qeynos from Ticar Lorestring", "at": [["Ticar Lorestring", "erudnext", [-628, -228]]], "say": ["Hail, Ticar Lorestring", "What mail?", "I am interested.", "I will deliver mail to Qeynos."], "get": ["Bardic letter to Qeynos"], "optional": "one", "note": "By the way up to the palace in Erudin."},
+   {"do": "Give the letter from Ticar Lorestring to Tralyn Marsinger", "at": [["Tralyn Marsinger", "qeynos", [520, -123]]], "give": ["Bardic letter to Qeynos"], "get": ["Between 1 and 15 gold"], "optional": "one"}
+  ] },
+  { "title": "From the middle of Antonica", "steps": [
+   {"do": "Fetch a letter to Freeport from Lislia Goldtune", "at": [["Lislia Goldtune", "highkeep", [9, -46]]], "say": ["Hail, Lislia Goldtune", "What mail?", "I am interested.", "I will deliver mail to Freeport."], "get": ["Bardic letter to Freeport"], "optional": "one", "note": "At the front of High Keep."},
+   {"do": "Give the letter from Lislia Goldtune to Felisity Starbright", "at": [["Felisity Starbright", "freportn", [-108, 550]]], "give": ["Bardic letter to Freeport"], "get": ["Between 1 and 15 gold"], "optional": "one"},
+   {"do": "Fetch a letter to Qeynos from Lislia Goldtune", "at": [["Lislia Goldtune", "highkeep", [9, -46]]], "say": ["Hail, Lislia Goldtune", "What mail?", "I am interested.", "I will deliver mail to Qeynos."], "get": ["Bardic letter to Qeynos"], "optional": "one"},
+   {"do": "Give the letter from Lislia Goldtune to Eve Marsinger", "at": [["Eve Marsinger", "qeynos", [527, -124]]], "give": ["Bardic letter to Qeynos"], "get": ["Between 1 and 15 gold"], "optional": "one"},
+   {"do": "Fetch a letter to Freeport from Silna Songsmith", "at": [["Silna Songsmith", "rivervale", [149, -149]]], "say": ["Hail, Silna Songsmith", "What mail?", "I am interested.", "I will deliver mail to Freeport."], "get": ["Bardic letter to Freeport"], "optional": "one", "note": "Near the Weary Foot Rest."},
+   {"do": "Give the letter from Silna Songsmith to Felisity Starbright", "at": [["Felisity Starbright", "freportn", [-108, 550]]], "give": ["Bardic letter to Freeport"], "get": ["Between 1 and 15 gold"], "optional": "one"},
+   {"do": "Fetch a letter to Freeport from Travis Two Tone", "at": [["Travis Two Tone", "nektulos", [-2231, -306]]], "say": ["Hail, Travis Two Tone", "What mail?", "I am interested.", "I will deliver mail to Freeport."], "get": ["Bardic letter to Freeport"], "optional": "one", "note": "By the border of the Commonlands."},
+   {"do": "Give the letter from Travis Two Tone to Felisity Starbright", "at": [["Felisity Starbright", "freportn", [-108, 550]]], "give": ["Bardic letter to Freeport"], "get": ["Between 1 and 15 gold"], "optional": "one"}
+  ] },
+  { "title": "From the south", "steps": [
+   {"do": "Fetch a letter to Freeport from Dark Deathsinger", "at": [["Dark Deathsinger", "innothule", [-2597, 175]]], "say": ["Hail, Dark Deathsinger", "What mail?", "I am interested.", "I will deliver mail to Freeport."], "get": ["Bardic letter to Freeport"], "optional": "one", "note": "In the middle of the south wall of the swamp."},
+   {"do": "Give the letter from Dark Deathsinger to Felisity Starbright", "at": [["Felisity Starbright", "freportn", [-108, 550]]], "give": ["Bardic letter to Freeport"], "get": ["Between 1 and 15 gold"], "optional": "one"},
+   {"do": "Fetch a letter to Qeynos from Dark Deathsinger", "at": [["Dark Deathsinger", "innothule", [-2597, 175]]], "say": ["Hail, Dark Deathsinger", "What mail?", "I am interested.", "I will deliver mail to Qeynos."], "get": ["Bardic letter to Qeynos"], "optional": "one"},
+   {"do": "Give the letter from Dark Deathsinger to Eve Marsinger", "at": [["Eve Marsinger", "qeynos", [527, -124]]], "give": ["Bardic letter to Qeynos"], "get": ["Between 1 and 15 gold"], "optional": "one"},
+   {"do": "Fetch a letter to Freeport from Drizda Tunesinger", "at": [["Drizda Tunesinger", "feerrott", [-1128, -2922]]], "say": ["Hail, Drizda Tunesinger", "What mail?", "I am interested.", "I will deliver mail to Freeport."], "get": ["Bardic letter to Freeport"], "optional": "one", "note": "By the border of Innothule."},
+   {"do": "Give the letter from Drizda Tunesinger to Felisity Starbright", "at": [["Felisity Starbright", "freportn", [-108, 550]]], "give": ["Bardic letter to Freeport"], "get": ["Between 1 and 15 gold"], "optional": "one"}
+  ] },
+  { "title": "From Faydwer", "steps": [
+   {"do": "Fetch a letter to Freeport from Idia", "at": [["Idia", "gfaydark", [-219, 262]]], "say": ["Hail, Idia", "What mail?", "I am interested.", "I will deliver mail to Freeport."], "get": ["Bardic letter to Freeport"], "optional": "one", "note": "Outside the hall of the bards in Kelethin."},
+   {"do": "Give the letter from Idia to Felisity Starbright", "at": [["Felisity Starbright", "freportn", [-108, 550]]], "give": ["Bardic letter to Freeport"], "get": ["Between 1 and 15 gold"], "optional": "one"},
+   {"do": "Fetch a letter to Kelethin from Lyra Lyrestringer", "at": [["Lyra Lyrestringer", "akanon", [1254, -770]]], "say": ["Hail, Lyra Lyrestringer", "What mail?", "I am interested.", "I will deliver mail to Kelethin."], "get": ["A Bardic Letter (Kelethin)"], "optional": "one", "note": "Outside the house with the bank."},
+   {"do": "Give the letter from Lyra Lyrestringer to Jakum Webdancer", "at": [["Jakum Webdancer", "gfaydark", [-230, 265]]], "give": ["A Bardic Letter (Kelethin)"], "get": ["Between 1 and 15 gold"], "optional": "one"},
+   {"do": "Fetch a letter to Kelethin from Siltria Marwind", "at": [["Siltria Marwind", "butcher", [1422, 2711]]], "say": ["Hail, Siltria Marwind", "What mail?", "I am interested.", "I will deliver mail to Kelethin."], "get": ["A Bardic Letter (Kelethin)"], "optional": "one", "note": "At the docks of Butcherblock."},
+   {"do": "Give the letter from Siltria Marwind to Jakum Webdancer", "at": [["Jakum Webdancer", "gfaydark", [-230, 265]]], "give": ["A Bardic Letter (Kelethin)"], "get": ["Between 1 and 15 gold"], "optional": "one"}
+  ] }
+ ],
+ "unsure": "The wiki shows the talk for one of the routes only, so the words with another town are taken to be the same. The two short ones, from Kaladim and Felwithe to Kelethin, have cards of their own. Hand in one letter at a time."
+}

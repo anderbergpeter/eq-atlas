@@ -1,0 +1,24 @@
+{
+ "id": "illusion-iksar",
+ "name": "Illusion: Iksar Quest",
+ "also": ["Luminare Pasinia", "Visions of Sebilite", "Powder of Nok", "Ton Warrior Totem"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "25+",
+ "era": "Kunark",
+ "start": ["Luminare Pasinia", "firiona"],
+ "rewards": ["Visions of Sebilite"],
+ "source": "https://wiki.project1999.com/Illusion:_Iksar_Quest",
+ "checked": "2026-12-30",
+ "about": "An elf with a high opinion of herself trades a scroll that turns you into a lizard for four things from the wilds.",
+ "parts": [
+  { "title": "Four things", "steps": [
+   {"do": "Talk to Luminare Pasinia", "at": [["Luminare Pasinia", "firiona", [-3957, 2630]]], "say": ["Hail, Luminare Pasinia", "I will assist the great Luminare.", "I will collect components for you."], "note": "In the hut behind the captain's, in the outpost of Firiona Vie."},
+   {"do": "Kill a greater icebone for the Heart of Ice", "at": [["greater icebone", "lakeofillomen"]], "get": ["Heart of Ice"], "note": "Most of them are by the tower of the skeletons in the south of the Lake of Ill Omen. The icebone skeletons can have it too, the lesser ones not."},
+   {"do": "Kill a sabertooth tiger for the Sabertooth Tiger Mane", "at": [["a sabertooth tiger", "lakeofillomen", [-833, -2252]]], "get": ["Sabertooth Tiger Mane"], "note": "Only the tigers, not the other cats with the same teeth. They live in the Overthere too."},
+   {"do": "Kill a froglok ton warrior for the Ton Warrior Totem", "at": [["froglok ton warrior", "swampofnohope", [-1196, -2070]]], "get": ["Ton Warrior Totem"], "note": "You see it in the hand of those who have it. The krup guards can have it too, and there are ton warriors in Firiona Vie."},
+   {"do": "Kill a froglok nok shaman for the Powder of Nok", "at": [["froglok nok shaman", "firiona", [3077, 2668]]], "get": ["Powder of Nok"], "note": "In the north of Firiona Vie. He tries to flee by magic when he is badly hurt."},
+   {"do": "Give the four things to Luminare Pasinia", "at": [["Luminare Pasinia", "firiona", [-3957, 2630]]], "give": ["Powder of Nok", "Heart of Ice", "Ton Warrior Totem", "Sabertooth Tiger Mane"], "get": ["Visions of Sebilite"], "note": "The scroll can be given away, so another of your characters may do this for your enchanter."}
+  ] }
+ ]
+}

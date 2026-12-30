@@ -1,0 +1,21 @@
+{
+ "id": "necromancer-spells-overthere",
+ "name": "Necromancer Spells",
+ "also": ["Vaean the Night", "Minion of Shadows", "Sacrifice", "Scent of Terris", "Shadowbond", "Necromancer Spells Overthere"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "51+",
+ "era": "Kunark",
+ "start": ["Vaean the Night", "overthere"],
+ "rewards": ["Spell: Minion of Shadows", "Spell: Sacrifice", "Spell: Scent of Terris", "Spell: Shadowbond"],
+ "source": "https://wiki.project1999.com/Necromancer_Spells",
+ "checked": "2026-12-30",
+ "about": "Vaean wins either way: you come back with a scroll, or you come back as a skeleton.",
+ "parts": [
+  { "title": "One for another", "steps": [
+   {"do": "Talk to Vaean the Night", "at": [["Vaean the Night", "overthere", [2765, 2330]]], "say": ["Hail, Vaean the Night", "What mortal bidding?"], "note": "In the circle of the casters in the outpost of the Overthere."},
+   {"do": "Find one of four scrolls in [the ruins of Kunark]", "at": [["", "sebilis"], ["", "charasis"], ["", "karnor"]], "get": ["Spell: Convergence", "Spell: Defoliation", "Spell: Splurt", "Spell: Thrall of Bones"], "note": "Only one is needed. Strong monsters have them, and players sell them."},
+   {"do": "Give the scroll to Vaean the Night", "at": [["Vaean the Night", "overthere", [2765, 2330]]], "give": ["Spell: Convergence", "Spell: Defoliation", "Spell: Splurt", "Spell: Thrall of Bones"], "get": ["Spell: Minion of Shadows", "Spell: Sacrifice", "Spell: Scent of Terris", "Spell: Shadowbond"], "note": "You get one of the four, not one you choose."}
+  ] }
+ ]
+}
