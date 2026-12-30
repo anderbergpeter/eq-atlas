@@ -1,0 +1,24 @@
+{
+ "id": "circlet-of-mist",
+ "name": "Circlet of Mist",
+ "also": ["Joyce", "Globe of Mist", "Ring of Evoluoy"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "30+",
+ "era": "Classic",
+ "start": ["Joyce", "soltemple"],
+ "rewards": ["Circlet of Mist"],
+ "source": "https://wiki.project1999.com/Circlet_of_Mist_Quest",
+ "checked": "2026-12-30",
+ "about": "A hoop for the head that makes a magician think better.",
+ "parts": [
+  { "title": "The parts", "steps": [
+   {"do": "Talk to Joyce", "at": [["Joyce", "soltemple", [433, 77]]], "say": ["Hail, Joyce", "What Circlet of Mist?", "I am interested in the circlet."], "note": "On the balcony in the temple, up the stairs behind a side door in the row of small rooms."},
+   {"do": "Kill a festering hag for the globe", "at": [["a festering hag", "unrest"]], "get": ["Globe of Mist"]},
+   {"do": "Kill an aqua goblin tidal lord for the ring", "at": [["an aqua goblin tidal lord", "cauldron"]], "get": ["Water Ring"]},
+   {"do": "Kill an alligator for the other ring", "at": [["an alligator", "cazicthule", [20, -12]]], "get": ["Ring of Evoluoy"]},
+   {"do": "Get a sapphire from [a jeweler]", "at": [["A clockwork jeweler", "akanon", [1347, -951]]], "get": ["Sapphire"], "note": "Jewelers in most large cities sell it. About 105 platinum."},
+   {"do": "Give the four things to Joyce", "at": [["Joyce", "soltemple", [433, 77]]], "give": ["Globe of Mist", "Water Ring", "Ring of Evoluoy", "Sapphire"], "get": ["Circlet of Mist"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ]
+}

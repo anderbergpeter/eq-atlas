@@ -1,0 +1,21 @@
+{
+ "id": "white-dragonscale",
+ "name": "White Dragonscale Cloak Quest",
+ "also": ["Karam Dragonforge", "White Dragonscale Cloak", "White Dragon Scales", "Lady Vox"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "45+",
+ "era": "Classic",
+ "start": ["Karam Dragonforge", "rathemtn"],
+ "rewards": ["White Dragonscale Cloak"],
+ "source": "https://wiki.project1999.com/White_Dragonscale_Cloak_Quest",
+ "checked": "2026-12-30",
+ "about": "The same smith makes a cloak of the scales of a white dragon, and this time he needs a ring for the wedding and a gift that goes with her beard.",
+ "parts": [
+  { "title": "White scales", "steps": [
+   {"do": "Talk to Karam Dragonforge", "at": [["Karam Dragonforge", "rathemtn", [4109, 918]]], "say": ["Hail, Karam Dragonforge", "What white dragonscale cloak?", "What wedding ring?", "What present?"], "note": "They must be at least indifferent to you."},
+   {"do": "Kill Lady Vox for the scales", "at": [["Lady Vox", "permafrost", [857, -262]]], "get": ["White Dragon Scales"], "note": "A raid. The scales can be handed in by somebody else. Gorenaire in the Dreadlands has them too."},
+   {"do": "Give the scales, ring and necklace to Karam Dragonforge", "at": [["Karam Dragonforge", "rathemtn", [4109, 918]]], "give": ["White Dragon Scales", "Platinum Diamond Wedding Ring", "Black Sapphire Platinum Necklace"], "get": ["White Dragonscale Cloak"], "note": "Both are made by jewelcrafters."}
+  ] }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rogue-armor-thurgadin",
+ "name": "Rogue Armor of Thurgadin",
+ "also": ["Foreman Felspar", "Thurgadin Armor", "Rogue Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Foreman Felspar", "thurgadina"],
+ "rewards": ["Brigand's Circlet", "Brigand's Chestguard", "Brigand's Vambraces", "Brigand's Bracer", "Brigand's Gauntlets", "Brigand's Greaves", "Brigand's Boots"],
+ "source": "https://wiki.project1999.com/Rogue_Thurgadin_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The Coldain of Thurgadin make a set of armor for each class. Bring old armor from the giants of Kael Drakkel and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Foreman Felspar", "at": [["Foreman Felspar", "thurgadina", [46, -140]]], "say": ["Hail, Foreman Felspar", "What new set of armor?"], "note": "You must be kindly or better with the Coldain."},
+   {"do": "Collect the old armor from the giants of [Kael Drakkel]", "at": [["", "kael"], ["Adjutant Cryyrn", "kael", [1795, 1148]], ["Armor of Zek", "kael", [2709, 1280]]], "get": ["Corroded Chain Coif", "Corroded Chain Tunic", "Corroded Chain Sleeves", "Corroded Chain Bracer", "Corroded Chain Gauntlets", "Corroded Chain Leggings", "Corroded Chain Boots"], "note": "The old armor drops from the stronger giants of Kael: the adjutants, the guardians, protectors and armors of Zek."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Coral", "Flawless Diamond", "Flawed Emerald", "Crushed Flame Emerald", "Crushed Topaz", "Flawed Sea Sapphire", "Crushed Black Marble"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Corroded Chain Coif and three Crushed Coral to Foreman Felspar", "at": [["Foreman Felspar", "thurgadina", [46, -140]]], "give": ["Corroded Chain Coif", "Crushed Coral"], "get": ["Brigand's Circlet"], "note": "One old piece and three gems of the same kind.", "say": ["What coif?"]},
+   {"do": "The chest piece: give the Corroded Chain Tunic and three Flawless Diamond to Foreman Felspar", "at": [["Foreman Felspar", "thurgadina", [46, -140]]], "give": ["Corroded Chain Tunic", "Flawless Diamond"], "get": ["Brigand's Chestguard"], "note": "One old piece and three gems of the same kind.", "say": ["What tunic?"]},
+   {"do": "The arms: give the Corroded Chain Sleeves and three Flawed Emerald to Foreman Felspar", "at": [["Foreman Felspar", "thurgadina", [46, -140]]], "give": ["Corroded Chain Sleeves", "Flawed Emerald"], "get": ["Brigand's Vambraces"], "note": "One old piece and three gems of the same kind.", "say": ["What sleeves?"]},
+   {"do": "The wrist: give the Corroded Chain Bracer and three Crushed Flame Emerald to Foreman Felspar", "at": [["Foreman Felspar", "thurgadina", [46, -140]]], "give": ["Corroded Chain Bracer", "Crushed Flame Emerald"], "get": ["Brigand's Bracer"], "note": "One old piece and three gems of the same kind.", "say": ["What bracers?"]},
+   {"do": "The gloves: give the Corroded Chain Gauntlets and three Crushed Topaz to Foreman Felspar", "at": [["Foreman Felspar", "thurgadina", [46, -140]]], "give": ["Corroded Chain Gauntlets", "Crushed Topaz"], "get": ["Brigand's Gauntlets"], "note": "One old piece and three gems of the same kind.", "say": ["What gauntlets?"]},
+   {"do": "The legs: give the Corroded Chain Leggings and three Flawed Sea Sapphire to Foreman Felspar", "at": [["Foreman Felspar", "thurgadina", [46, -140]]], "give": ["Corroded Chain Leggings", "Flawed Sea Sapphire"], "get": ["Brigand's Greaves"], "note": "One old piece and three gems of the same kind.", "say": ["What leggings?"]},
+   {"do": "The boots: give the Corroded Chain Boots and three Crushed Black Marble to Foreman Felspar", "at": [["Foreman Felspar", "thurgadina", [46, -140]]], "give": ["Corroded Chain Boots", "Crushed Black Marble"], "get": ["Brigand's Boots"], "note": "One old piece and three gems of the same kind.", "say": ["What boots?"]}
+  ] }
+ ]
+}

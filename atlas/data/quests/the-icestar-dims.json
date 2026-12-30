@@ -1,0 +1,24 @@
+{
+ "id": "the-icestar-dims",
+ "name": "The Icestar Dims",
+ "also": ["Watcher Aenwen", "Permafrost Resonance Crystal", "Chapter I, The Shatter Sky"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Watcher Aenwen", "everfrost"],
+ "rewards": ["Chapter I, The Shatter Sky", "Holiday Gift"],
+ "source": "https://wiki.project1999.com/The_Icestar_Dims",
+ "checked": "2026-12-30",
+ "about": "Something in the sky has cracked, and it can be felt in three cold places. Stand there and say that you remember.",
+ "parts": [
+  { "title": "Three crystals", "steps": [
+   {"do": "Talk to Watcher Aenwen", "at": [["Watcher Aenwen", "everfrost", [3100, 750]]], "say": ["Hail, Watcher Aenwen", "What cracked places"]},
+   {"do": "Say the words where [the goblin king] stands", "at": [["", "permafrost", [680, -281]]], "say": ["Aurilias, I remember"], "get": ["Permafrost Resonance Crystal"]},
+   {"do": "Say the words behind [the statue] in Thurgadin", "at": [["", "thurgadina", [-200, 0]]], "say": ["Aurilias, I remember"], "get": ["Thurgadin Resonance Crystal"], "note": "The statue straight across from the way in to Icewell Keep."},
+   {"do": "Say the words at the crossroads in [the yeti caves]", "at": [["", "dreadlands", [2400, 4845]]], "say": ["Aurilias, I remember"], "get": ["Dreadlands Resonance Crystal"]},
+   {"do": "Give the three crystals to Watcher Aenwen", "at": [["Watcher Aenwen", "everfrost", [3100, 750]]], "give": ["Permafrost Resonance Crystal", "Thurgadin Resonance Crystal", "Dreadlands Resonance Crystal"], "get": ["Chapter I, The Shatter Sky", "Holiday Gift"]}
+  ] }
+ ],
+ "unsure": "An event of the winter 2025. The wiki does not say if it comes back."
+}

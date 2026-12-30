@@ -1,0 +1,21 @@
+{
+ "id": "mining-picks",
+ "name": "Mining Picks",
+ "also": ["Relik", "Shardwurm Claw", "Coldain Velium-Pick"],
+ "kind": "quest",
+ "classes": ["Warrior", "Paladin", "Ranger", "Shadow Knight", "Bard", "Rogue"],
+ "level": "35+",
+ "era": "Velious",
+ "start": ["Relik", "greatdivide"],
+ "rewards": ["Coldain Velium-Pick"],
+ "source": "https://wiki.project1999.com/Mining_Picks",
+ "checked": "2026-12-30",
+ "about": "The dwarf mines have run out of heads for their picks. The claws of the wurms are hard enough.",
+ "parts": [
+  { "title": "Hard claws", "steps": [
+   {"do": "Talk to Relik", "at": [["Relik", "greatdivide", [-4899, -3510]]], "say": ["Hail, Relik", "I am here to help."], "note": "In the mines of the Coldain in the southeast."},
+   {"do": "Kill a crystaline shardwurm or [a young one|1] for four Shardwurm Claws", "at": [["a crystaline shardwurm", "greatdivide", [-4265, -1264]], ["a young shardwurm", "greatdivide", [-6798, 1111]]], "get": ["Shardwurm Claw"], "note": "All shardwurms can have it."},
+   {"do": "Give four Shardwurm Claws to Relik", "at": [["Relik", "greatdivide", [-4899, -3510]]], "give": ["Shardwurm Claw"], "get": ["Coldain Velium-Pick"]}
+  ] }
+ ]
+}

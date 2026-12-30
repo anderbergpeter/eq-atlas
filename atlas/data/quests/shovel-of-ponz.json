@@ -1,0 +1,25 @@
+{
+ "id": "shovel-of-ponz",
+ "name": "Shovel of Ponz",
+ "also": ["Vira", "Shovel of Ponz", "Shovel of Earth"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "33+",
+ "era": "Classic",
+ "start": ["Vira", "soltemple"],
+ "rewards": ["Shovel of Ponz"],
+ "source": "https://wiki.project1999.com/Shovel_Of_Ponz_Quest",
+ "checked": "2026-12-30",
+ "about": "The second of the four tools of Vira, made by a master of earth.",
+ "parts": [
+  { "title": "The tool", "steps": [
+   {"do": "Talk to Vira", "at": [["Vira", "soltemple", [411, 91]]], "say": ["Hail, Vira", "What is elemental summoning?", "What of the shovel of Ponz?", "I am interested in the shovel."], "note": "On the balcony to the left. Works from about level 6 to 10."},
+   {"do": "Get a ruby from [a jeweler]", "at": [["A clockwork jeweler", "akanon", [1347, -951]]], "get": ["Ruby"], "note": "Jewelers in most large cities sell it."},
+   {"do": "Kill a grinning gargoyle for the eye", "at": [["a grinning gargoyle", "mistmoore", [-191, 379]]], "get": ["Gargoyle Eye"], "note": "Other gargoyles there and in Lower Guk have it too."},
+   {"do": "Kill a magician or an alligator for the shovel", "at": [["a magician", "najena", [-11, 100]], ["an alligator", "cazicthule", [20, -12]]], "get": ["A Shovel"]},
+   {"do": "Kill a hill giant for the toes", "at": [["a hill giant", "rathemtn", [27, 904]], ["a hill giant", "commons", [659, 984]], ["a hill giant", "eastkarana", [-2017, -2170]]], "get": ["Hill Giant Toes"]},
+   {"do": "Give the four things to Vira", "at": [["Vira", "soltemple", [411, 91]]], "give": ["Ruby", "Gargoyle Eye", "A Shovel", "Hill Giant Toes"], "get": ["Shovel of Ponz"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ],
+ "unsure": "The wiki says that the four items of Vira are only for magicians to wear, but others can use some of them from the bag."
+}

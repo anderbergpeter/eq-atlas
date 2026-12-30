@@ -1,0 +1,21 @@
+{
+ "id": "ortallius-rings",
+ "name": "Ortallius' Cutthroat Rings",
+ "also": ["Ortallius", "Cutthroat Insignia Ring"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "7+",
+ "era": "Classic",
+ "start": ["Ortallius", "sro"],
+ "rewards": ["4 silver and 8 copper"],
+ "source": "https://wiki.project1999.com/Ortallius'_Cutthroat_Rings",
+ "checked": "2026-12-30",
+ "about": "An orc in the desert serves Solusek Ro and wants the dervishes gone. He counts them by their rings.",
+ "parts": [
+  { "title": "Three rings", "steps": [
+   {"do": "Talk to Ortallius", "at": [["Ortallius", "sro", [1146, 1377]]], "say": ["Hail, Ortallius", "What dervish cutthroats?", "I wish to join the crusade."]},
+   {"do": "Kill dervish cutthroats for three rings", "at": [["a dervish cutthroat", "sro"], ["a dervish cutthroat", "nro"]], "get": ["Cutthroat Insignia Ring"]},
+   {"do": "Give the three rings to Ortallius", "at": [["Ortallius", "sro", [1146, 1377]]], "give": ["Cutthroat Insignia Ring"], "get": ["4 silver and 8 copper"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ]
+}

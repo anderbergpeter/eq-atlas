@@ -1,0 +1,22 @@
+{
+ "id": "bread-shipment-freeport",
+ "name": "The Bread Shipment (East Freeport)",
+ "also": ["Innkeep Nasumi", "Bag of Bread Loaves", "Jarlen Meadowgreen"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Innkeep Nasumi", "freporte"],
+ "rewards": ["3 platinum and 2 gold"],
+ "source": "https://wiki.project1999.com/The_Bread_Shipment_(East_Freeport)",
+ "checked": "2026-12-30",
+ "about": "The food is running out in the inns of the world. The innkeeper pays well for a bag of bread, but the baker who sold it is gone, so now the goblins of Runnyeye must part with it.",
+ "parts": [
+  { "title": "The bread", "steps": [
+   {"do": "Talk to Innkeep Nasumi", "at": [["Innkeep Nasumi", "freporte", [-77, -720]]], "say": ["Hail, Innkeep Nasumi", "What problem?", "willing to help", "i can travel"], "note": "Behind the counter of the Freeport Inn.", "optional": true},
+   {"do": "Kill [goblins and sporali] in Runnyeye", "at": [["a Pickclaw Ambushbaiter", "runnyeye"], ["a Sporali Miner", "runnyeye"]], "get": ["Bag of Bread Loaves"], "note": "Not often. You can carry only one."},
+   {"do": "Give the bread to Innkeep Nasumi", "at": [["Innkeep Nasumi", "freporte", [-77, -720]]], "give": ["Bag of Bread Loaves"], "get": ["3 platinum and 2 gold"], "note": "The merchants of Qeynos and Freeport will like you better."}
+  ] }
+ ],
+ "unsure": "You are sent to Jarlen Meadowgreen in South Karana, but that baker was there only for a time, and the wiki says that he is gone from the Blue and Green servers."
+}

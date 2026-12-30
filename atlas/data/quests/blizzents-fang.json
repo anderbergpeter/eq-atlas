@@ -1,0 +1,22 @@
+{
+ "id": "blizzents-fang",
+ "name": "Blizzent's Fang",
+ "also": ["Reivaj the Battlerager", "Blizzent", "Vehement Sword of Reivaj"],
+ "kind": "quest",
+ "classes": ["Warrior", "Paladin", "Shadow Knight"],
+ "level": "46+",
+ "era": "Velious",
+ "start": ["Reivaj the Battlerager", "kael"],
+ "rewards": ["Vehement Sword of Reivaj"],
+ "source": "https://wiki.project1999.com/Blizzent's_Fang_Quest",
+ "checked": "2026-12-30",
+ "about": "A battlerager of Iceshard Manor wants to know if the old wurm Blizzent still lives.",
+ "parts": [
+  { "title": "The fang of the wurm", "steps": [
+   {"do": "Talk to Reivaj the Battlerager", "at": [["Reivaj the Battlerager", "kael", [-792, 1555]]], "say": ["Hail, Reivaj the Battlerager", "I am here with a purpose.", "What is a battlerager?", "I worship Rallos Zek", "What is the great warlord's plan?", "Who is Blizzent?"], "note": "In Iceshard Manor. You must be amiable."},
+   {"do": "Kill Blizzent for the fang", "at": [["Blizzent", "greatdivide", [-7016, -2278]]], "get": ["Blizzent's Fang"], "note": "A wurm that roams the south of the Great Divide."},
+   {"do": "Give Blizzent's Fang to Reivaj the Battlerager", "at": [["Reivaj the Battlerager", "kael", [-792, 1555]]], "give": ["Blizzent's Fang"], "get": ["Vehement Sword of Reivaj"], "note": "He says nothing when he takes it."}
+  ] }
+ ],
+ "unsure": "The talk was reported broken in 2014. The trade works. All classes can do the quest, but only three can use the sword."
+}

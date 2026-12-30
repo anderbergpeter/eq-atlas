@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-rogues-of-the-white-rose",
+ "name": "Guild Summons - Rogues of the White Rose",
+ "also": ["Dun McDowell", "Halas Rogue", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Dun McDowell", "halas"],
+ "rewards": ["Torn White Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Rogues_of_the_White_Rose",
+ "checked": "2026-12-30",
+ "about": "The letter a new rogue in Halas carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Dun McDowell", "at": [["Dun McDowell", "halas", [277, 165]]], "say": ["Hail, Dun McDowell"], "give": ["A tattered note"], "get": ["Torn White Tunic*"], "note": "Barbarians. Behind the shop by the docks. The Rogues of the White Rose will like you better."}
+  ] }
+ ]
+}

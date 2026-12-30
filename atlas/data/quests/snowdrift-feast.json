@@ -1,0 +1,23 @@
+{
+ "id": "snowdrift-feast",
+ "name": "Icestar's Eve Snowdrift Feast",
+ "also": ["Quartermaster Nellian", "Aurillias' Winter Broth", "Snow Bunny Stew"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Velious",
+ "start": ["Quartermaster Nellian", "northkarana"],
+ "rewards": ["Aurillias' Winter Broth", "Holiday Gift"],
+ "source": "https://wiki.project1999.com/Icestar's_Eve_Snowdrift_Feast",
+ "checked": "2026-12-30",
+ "about": "The wolves have been at the wagon, and the feast is short of nearly everything. Three things would save the first round.",
+ "parts": [
+  { "title": "The first round", "steps": [
+   {"do": "Talk to Quartermaster Nellian", "at": [["Quartermaster Nellian", "northkarana", [-1000, -25]]], "say": ["Hail, Quartermaster Nellian", "What help?"]},
+   {"do": "Kill [mammoths] for meat", "at": [["a wooly mammoth", "everfrost"], ["a tundra mammoth", "eastwastes"]], "get": ["Mammoth Meat"]},
+   {"do": "Kill a tundra yeti for berries", "at": [["a tundra yeti", "dreadlands", [2452, 4639]]], "get": ["Chilled Berries"]},
+   {"do": "Bake a stew and give the three to Quartermaster Nellian", "at": [["Quartermaster Nellian", "northkarana", [-1000, -25]]], "give": ["Mammoth Meat", "Chilled Berries", "Snow Bunny Stew"], "get": ["Aurillias' Winter Broth", "Holiday Gift"], "note": "The stew is made by baking, trivial at 68."}
+  ] }
+ ],
+ "unsure": "An event of the winter 2025. The wiki does not say if it comes back."
+}

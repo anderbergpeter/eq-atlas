@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-wolves-of-the-north",
+ "name": "Guild Summons - Wolves of the North",
+ "also": ["Kylan O'Danos", "Halas Warrior", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Kylan O'Danos", "halas"],
+ "rewards": ["Patched Fur Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Wolves_of_the_North",
+ "checked": "2026-12-30",
+ "about": "The letter a new warrior in Halas carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Kylan O'Danos", "at": [["Kylan O'Danos", "halas", [561, -493]]], "say": ["Hail, Kylan O'Danos"], "give": ["A tattered note"], "get": ["Patched Fur Tunic*"], "note": "Barbarians. At the Pit of Doom. The Rogues of the White Rose, the merchants of the city and the Steel Warriors will like you better."}
+  ] }
+ ]
+}

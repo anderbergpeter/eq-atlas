@@ -1,0 +1,42 @@
+{
+ "id": "monk-sashes",
+ "name": "Monk Sash Quests",
+ "also": ["White Training Sash", "Yellow Sash of Order", "Orange Sash of Order", "Red Sash of Order", "Velan Torresk", "Reyia Beslin"],
+ "kind": "quest",
+ "classes": ["Monk"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Velan Torresk", "freportw"],
+ "rewards": ["White Training Sash", "Yellow Sash of Order", "Orange Sash of Order", "Red Sash of Order"],
+ "source": "https://wiki.project1999.com/Monk_Sash_Quests",
+ "checked": "2026-12-30",
+ "about": "The Ashen Order of Freeport hands out its colours in the theater. White for a pawn and a snake, and red for two old pieces of a wand that once led an army.",
+ "parts": [
+  { "title": "White", "steps": [
+   {"do": "Talk to Velan Torresk", "at": [["Velan Torresk", "freportw", [-280, -835]]], "say": ["Hail, Velan Torresk", "What sash?", "What white training sash?"], "note": "On the second floor of the theater. The Ashen Order must like you high amiably. A new monk of Freeport gets there with the first note. An iksar must kill some two thousand orcs."},
+   {"do": "Kill Deathfist pawns for two scalps", "at": [["Deathfist Pawn", "freportw", [154, 301]]], "get": ["Deathfist Pawn Scalp"], "note": "Outside the west gate. The orc pawns of the Commonlands have another scalp, which does not work."},
+   {"do": "Kill a snake for a fang", "at": [["a snake", "freportw"]], "get": ["Snake Fang"]},
+   {"do": "Kill a decaying skeleton for bone chips", "at": [["a decaying skeleton", "freportw"]], "get": ["Bone Chips"]},
+   {"do": "Give the scalps, fang and bone to Velan Torresk", "at": [["Velan Torresk", "freportw", [-280, -835]]], "give": ["Deathfist Pawn Scalp", "Snake Fang", "Bone Chips"], "get": ["White Training Sash"], "note": "Can be done again. The Ashen Order and the Silent Fist Clan will like you better."}
+  ] },
+  { "title": "Yellow", "steps": [
+   {"do": "Kill an orc centurion for a slashed belt", "at": [["orc centurion", "ecommons"], ["orc centurion", "commons"]], "get": ["Deathfist Slashed Belt"], "note": "Pawns do not have it."},
+   {"do": "Kill darkweed snakes for a rattle", "at": [["a darkweed snake", "ecommons"], ["a giant rattlesnake", "nro"]], "get": ["Giant Snake Rattle"], "note": "Strong poison."},
+   {"do": "Kill dune tarantulas for a chitin", "at": [["a dune tarantula", "nro"]], "get": ["Desert Tarantula Chitin"], "note": "Not the cracked one."},
+   {"do": "Give the three and the white sash to Velan Torresk", "at": [["Velan Torresk", "freportw", [-280, -835]]], "say": ["What yellow Sash of Order?"], "give": ["Deathfist Slashed Belt", "Giant Snake Rattle", "Desert Tarantula Chitin", "White Training Sash"], "get": ["Yellow Sash of Order"], "note": "The Ashen Order and the Silent Fist Clan will like you better."}
+  ] },
+  { "title": "Orange", "steps": [
+   {"do": "Talk to Reyia Beslin", "at": [["Reyia Beslin", "freportw", [-187, -835]]], "say": ["Hail, Reyia Beslin", "What orange sash?"], "note": "From here on everything goes to Reyia, not to Velan."},
+   {"do": "Kill orc legionnaires for a bracer", "at": [["orc legionnaire", "crushbone"], ["orc legionnaire", "commons"]], "get": ["Legionnaire's Bracer"], "note": "Much more common in Crushbone."},
+   {"do": "Kill willowisps for a greater lightstone", "at": [["a willowisp", "commons"], ["a willowisp", "eastkarana"], ["a willowisp", "befallen"]], "get": ["Greater Lightstone"]},
+   {"do": "Kill a dervish cutthroat for a ring", "at": [["a dervish cutthroat", "nro"], ["a dervish cutthroat", "sro"], ["a dervish cutthroat", "commons"]], "get": ["Cutthroat Insignia Ring"]},
+   {"do": "Give the three and the yellow sash to Reyia Beslin", "at": [["Reyia Beslin", "freportw", [-187, -835]]], "give": ["Legionnaire's Bracer", "Greater Lightstone", "Cutthroat Insignia Ring", "Yellow Sash of Order"], "get": ["Orange Sash of Order"], "note": "The Ashen Order and the Silent Fist Clan will like you better."}
+  ] },
+  { "title": "Red", "steps": [
+   {"do": "Ask Reyia Beslin about the wand", "at": [["Reyia Beslin", "freportw", [-187, -835]]], "say": ["I think I am ready to earn the red sash.", "What task?", "Who is Marnek Jaull?", "What is Marnek's wand?", "What is the Sapphire of Souls?", "Tell me the legend."]},
+   {"do": "Kill Priest Amiaz for the wand", "at": [["Priest Amiaz", "befallen", [-494, 95]]], "get": ["Blackened Wand"], "note": "On the bottom level, in the same room as the thaumaturgist, whom the monks of Qeynos want for the purple headband."},
+   {"do": "Kill Ekeros for the sapphire", "at": [["Ekeros", "najena", [-162, -50]]], "get": ["Blackened Sapphire"], "note": "Level 20, behind a locked door on the bottom floor. You need the keys of Najena, or a throwing item to draw him out."},
+   {"do": "Give the two and the orange sash to Reyia Beslin", "at": [["Reyia Beslin", "freportw", [-187, -835]]], "give": ["Blackened Wand", "Blackened Sapphire", "Orange Sash of Order"], "get": ["Red Sash of Order"], "note": "The Ashen Order and the Silent Fist Clan will like you better."}
+  ] }
+ ]
+}

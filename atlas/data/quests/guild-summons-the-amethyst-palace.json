@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-the-amethyst-palace",
+ "name": "Guild Summons - The Amethyst Palace",
+ "also": ["Tarker Blazetoss", "Felwithe Wizard", "Starting letter", "Enrollment Letter"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Tarker Blazetoss", "felwitheb"],
+ "rewards": ["Faded Blue Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_The_Amethyst_Palace",
+ "checked": "2026-12-30",
+ "about": "The letter a new wizard in Felwithe carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Tarker Blazetoss", "at": [["Tarker Blazetoss", "felwitheb", [507, -409]]], "say": ["Hail, Tarker Blazetoss"], "give": ["Enrollment Letter"], "get": ["Faded Blue Robe*"], "note": "High elves. In the hall of the wizards. The Keepers of the Art and the king will like you better."}
+  ] }
+ ]
+}

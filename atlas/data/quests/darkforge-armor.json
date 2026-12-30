@@ -1,0 +1,53 @@
+{
+ "id": "darkforge-armor",
+ "name": "Darkforge Armor Quests",
+ "also": ["an undead knight", "Decayed Armor"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "33+",
+ "era": "Classic",
+ "start": ["an undead knight", "soltemple"],
+ "rewards": ["Darkforge Helm", "Darkforge Breastplate", "Darkforge Vambraces", "Darkforge Bracer", "Darkforge Gauntlets", "Darkforge Greaves", "Darkforge Boots"],
+ "source": "https://wiki.project1999.com/Darkforge_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "Two dead knights in one room of the Temple of Solusek Ro forge new armor from the rotten armor of the lizards in Cazic-Thule.",
+ "parts": [
+  { "title": "The two knights", "steps": [
+   {"do": "Talk to an undead knight", "at": [["an undead knight", "soltemple", [406, 81]]], "say": ["I seek the darkforge armor"], "note": "The left one makes helm, breastplate, vambraces and bracers. The right one makes gauntlets, greaves and boots. Things given to the wrong one can be lost."}
+  ] },
+  { "title": "Helm", "steps": [
+   {"do": "Kill [the militia of Freeport] for two militia helms", "at": [["Guard Fikus", "freporte"], ["", "freportw"]], "get": ["Damaged Militia Helm"]},
+   {"do": "Kill a lizard crusader or a lizard ritualist for helm and visor", "at": [["a lizard crusader", "cazicthule", [281, 386]], ["a lizard ritualist", "cazicthule", [-65, -492]]], "get": ["Decayed Helm", "Decayed Visor"]},
+   {"do": "Give both and two militia helms to an undead knight", "at": [["an undead knight", "soltemple", [406, 81]]], "give": ["Decayed Helm", "Decayed Visor", "Damaged Militia Helm"], "get": ["Darkforge Helm"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Breastplate", "steps": [
+   {"do": "Kill a lizard crusader or a lizard ritualist for chainmail and breastplate", "at": [["a lizard crusader", "cazicthule", [281, 386]], ["a lizard ritualist", "cazicthule", [-65, -492]]], "get": ["Decayed Chainmail", "Decayed Breastplate"]},
+   {"do": "Give both and two enchanted platinum bars to an undead knight", "at": [["an undead knight", "soltemple", [406, 81]]], "give": ["Decayed Chainmail", "Decayed Breastplate", "Enchanted Platinum Bar"], "get": ["Darkforge Breastplate"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Vambraces", "steps": [
+   {"do": "Kill [a guard of Qeynos] for the shield", "at": [["Guard Shilster", "northkarana"], ["Guard Philip", "eastkarana"]], "get": ["Qeynos Kite Shield"]},
+   {"do": "Kill a lizard crusader or a lizard ritualist for both vambraces", "at": [["a lizard crusader", "cazicthule", [281, 386]], ["a lizard ritualist", "cazicthule", [-65, -492]]], "get": ["Decayed Left Vambrace", "Decayed Right Vambrace"]},
+   {"do": "Give both and a Qeynos kite shield to an undead knight", "at": [["an undead knight", "soltemple", [406, 81]]], "give": ["Decayed Left Vambrace", "Decayed Right Vambrace", "Qeynos Kite Shield"], "get": ["Darkforge Vambraces"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Bracer", "steps": [
+   {"do": "Kill Minotaur Lord for the broken horn", "at": [["Minotaur Lord", "steamfont", [1555, -2410]]], "get": ["Broken Minotaur Lord's Horn"], "note": "In a dead end of the caves."},
+   {"do": "Kill a lizard crusader or a lizard ritualist for both bracers", "at": [["a lizard crusader", "cazicthule", [281, 386]], ["a lizard ritualist", "cazicthule", [-65, -492]]], "get": ["Decayed Left Bracer", "Decayed Right Bracer"]},
+   {"do": "Give both and the horn to an undead knight", "at": [["an undead knight", "soltemple", [406, 81]]], "give": ["Decayed Left Bracer", "Decayed Right Bracer", "Broken Minotaur Lord's Horn"], "get": ["Darkforge Bracer"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Gauntlets", "steps": [
+   {"do": "Kill a lizard crusader or a lizard ritualist for both gauntlets", "at": [["a lizard crusader", "cazicthule", [281, 386]], ["a lizard ritualist", "cazicthule", [-65, -492]]], "get": ["Decayed Left Gauntlet", "Decayed Right Gauntlet"]},
+   {"do": "Give both and an enchanted platinum bar to an undead knight", "at": [["an undead knight", "soltemple", [406, 81]]], "give": ["Decayed Left Gauntlet", "Decayed Right Gauntlet", "Enchanted Platinum Bar"], "get": ["Darkforge Gauntlets"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Greaves", "steps": [
+   {"do": "Kill [clockworks] for two melatites", "at": [["CWG Model EXG", "soldunga", [-280, -1055]]], "get": ["Melatite"], "note": "The models named MA, MB and MC. The gnomes there sometimes sell it."},
+   {"do": "Kill a lizard crusader or a lizard ritualist for both legplates", "at": [["a lizard crusader", "cazicthule", [281, 386]], ["a lizard ritualist", "cazicthule", [-65, -492]]], "get": ["Decayed Left Legplate", "Decayed Right Legplate"]},
+   {"do": "Give both and two melatites to an undead knight", "at": [["an undead knight", "soltemple", [406, 81]]], "give": ["Decayed Left Legplate", "Decayed Right Legplate", "Melatite"], "get": ["Darkforge Greaves"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Boots", "steps": [
+   {"do": "Kill [faeries] for two fairy dusts", "at": [["a faerie guard", "lfaydark", [1150, 3611]]], "get": ["Fairy Dust"]},
+   {"do": "Kill a lizard crusader or a lizard ritualist for both boots", "at": [["a lizard crusader", "cazicthule", [281, 386]], ["a lizard ritualist", "cazicthule", [-65, -492]]], "get": ["Decayed Left Boot", "Decayed Right Boot"]},
+   {"do": "Give both and two fairy dusts to an undead knight", "at": [["an undead knight", "soltemple", [406, 81]]], "give": ["Decayed Left Boot", "Decayed Right Boot", "Fairy Dust"], "get": ["Darkforge Boots"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ],
+ "unsure": "Things that you need two of must not lie in a stack. The set is not for iksar, who have the Dreadscale armor."
+}

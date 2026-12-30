@@ -1,0 +1,66 @@
+{
+ "id": "magician-sky-tests",
+ "name": "Magician Plane of Sky Tests",
+ "also": ["Magi Frinon", "Frederic Calermin", "Roanis Elindar", "Sky quests", "Test of Displacement"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "46+",
+ "era": "Classic",
+ "start": ["Magi Frinon", "airplane"],
+ "rewards": ["Bracelet of Clarification", "Mask of Empowerment", "Staff of The Magister", "Gold White Pendant", "Drake-Hide Amice", "Duennan Shielding Ring", "Staff of Elemental Mastery: Air"],
+ "source": "https://wiki.project1999.com/Magician_Plane_of_Sky_Tests",
+ "checked": "2026-12-30",
+ "about": "Seven tests for magicians in the sky. The last one gives the staff that calls the element of air.",
+ "parts": [
+  { "title": "The tester", "steps": [
+   {"do": "Talk to Magi Frinon", "at": [["Magi Frinon", "airplane"]], "say": ["Hail, Magi Frinon", "I have come to test my abilities as a magician"], "note": "In the room of the quests, below the first island. The key to it is given out by the Key Master."},
+   {"do": "Choose Frederic and hand the book back to Magi Frinon", "at": [["Magi Frinon", "airplane"]], "say": ["I choose Frederic", "Hail, Frederic Calermin", "I wish to test my powers"], "note": "You get a book. Give it back, and Frederic Calermin comes. Then name the test: clarification, empowerment, gesticulation, shielding."},
+   {"do": "Choose Roanis and hand the book back to Magi Frinon", "at": [["Magi Frinon", "airplane"]], "say": ["I choose Roanis", "Hail, Roanis Elindar"], "note": "You get a book. Give it back, and Roanis Elindar comes. Then name the test: summoning, interpretation, displacement."}
+  ] },
+  { "title": "Clarification", "steps": [
+   {"do": "Kill a thunder spirit for the Crimson Tessera", "at": [["a thunder spirit", "airplane"]], "get": ["Crimson Tessera"], "note": "Island 1."},
+   {"do": "Kill Protector of Sky for the Ethereal Sapphire", "at": [["Protector of Sky", "airplane"]], "get": ["Ethereal Sapphire"], "note": "Island 2, the lord of the island."},
+   {"do": "Kill Gorgalosk for the Feathered Cape", "at": [["Gorgalosk", "airplane"]], "get": ["Feathered Cape"], "note": "Island 3, the lord of the island."},
+   {"do": "Give the three things to Frederic Calermin", "at": [["Frederic Calermin", "airplane"]], "give": ["Crimson Tessera", "Ethereal Sapphire", "Feathered Cape"], "get": ["Bracelet of Clarification"]}
+  ] },
+  { "title": "Empowerment", "steps": [
+   {"do": "Kill an azarack for the Iron Disc", "at": [["an azarack", "airplane", [-391, -738]]], "get": ["Iron Disc"], "note": "Island 2."},
+   {"do": "Kill a gorgalask or [a sprited harpie|1] for the Gem of Empowerment", "at": [["a gorgalask", "airplane", [410, 470]], ["a sprited harpie", "airplane", [950, -101]]], "get": ["Gem of Empowerment"], "note": "Island 3."},
+   {"do": "Kill Keeper of Souls for the Ceramic Mask", "at": [["Keeper of Souls", "airplane"]], "get": ["Ceramic Mask"], "note": "Island 4, the lord of the island."},
+   {"do": "Give the three things to Frederic Calermin", "at": [["Frederic Calermin", "airplane"]], "give": ["Iron Disc", "Gem of Empowerment", "Ceramic Mask"], "get": ["Mask of Empowerment"]}
+  ] },
+  { "title": "Gesticulation", "steps": [
+   {"do": "Kill Bazzzazzt or [Bzzazzt|1] for the Sweet Nectar", "at": [["Bazzzazzt", "airplane"], ["Bzzazzt", "airplane"]], "get": ["Sweet Nectar"], "note": "Island 6."},
+   {"do": "Kill Noble Dojorn or [Overseer of Air|1] for the Efreeti Magi Staff", "at": [["Noble Dojorn", "airplane"], ["Overseer of Air", "airplane"]], "get": ["Efreeti Magi Staff"], "note": "From Noble Dojorn on side island 1.5, Overseer of Air on island 4, The Hand of Veeshan on island 8."},
+   {"do": "Kill a fatestealer drake or [a heartsbane drake|1] for the Sphinx Crown", "at": [["a fatestealer drake", "airplane", [-1187, -1085]], ["a heartsbane drake", "airplane", [-814, -1035]]], "get": ["Sphinx Crown"], "note": "Island 7. Also from a windrider drake."},
+   {"do": "Kill Eye of Veeshan for the Hazy Opal", "at": [["Eye of Veeshan", "airplane", [-267, -1370]]], "get": ["Hazy Opal"], "note": "Island 8, the lord of the island."},
+   {"do": "Give the four things to Frederic Calermin", "at": [["Frederic Calermin", "airplane"]], "give": ["Sweet Nectar", "Efreeti Magi Staff", "Sphinx Crown", "Hazy Opal"], "get": ["Staff of The Magister"]}
+  ] },
+  { "title": "Shielding", "steps": [
+   {"do": "Kill a crystalline cloud or [a gust of wind|1] for the Hyaline Globe", "at": [["a crystalline cloud", "airplane"], ["a gust of wind", "airplane"]], "get": ["Hyaline Globe"], "note": "Island 3. Also from a shimmering meteor."},
+   {"do": "Kill a soul carrier or [an essence carrier|1] for the Ivory Pendant", "at": [["a soul carrier", "airplane"], ["an essence carrier", "airplane"]], "get": ["Ivory Pendant"], "note": "Island 4. Also from an essence tamer."},
+   {"do": "Kill The Spiroc Lord for the Golden Coffer", "at": [["The Spiroc Lord", "airplane"]], "get": ["Golden Coffer"], "note": "Island 5, the lord of the island."},
+   {"do": "Give the three things to Frederic Calermin", "at": [["Frederic Calermin", "airplane"]], "give": ["Hyaline Globe", "Ivory Pendant", "Golden Coffer"], "get": ["Gold White Pendant"]}
+  ] },
+  { "title": "Summoning", "steps": [
+   {"do": "Kill an essence harvester for the Harpy Statuette", "at": [["an essence harvester", "airplane"]], "get": ["Harpy Statuette"], "note": "Island 4."},
+   {"do": "Kill The Spiroc Guardian for the Finely Woven Cloth Amice", "at": [["The Spiroc Guardian", "airplane"]], "get": ["Finely Woven Cloth Amice"], "note": "Island 5."},
+   {"do": "Kill Bazzt Zzzt for the Large Diamond", "at": [["Bazzt Zzzt", "airplane"]], "get": ["Large Diamond"], "note": "Island 6, the lord of the island."},
+   {"do": "Give the three things to Roanis Elindar", "at": [["Roanis Elindar", "airplane"]], "give": ["Harpy Statuette", "Finely Woven Cloth Amice", "Large Diamond"], "get": ["Drake-Hide Amice"]}
+  ] },
+  { "title": "Interpretation", "steps": [
+   {"do": "Kill a spiroc arbiter or [a spiroc caller|1] for the Carmine Spiroc Feather", "at": [["a spiroc arbiter", "airplane"], ["a spiroc caller", "airplane"]], "get": ["Carmine Spiroc Feather"], "note": "Island 5. Also from a spiroc expulser, a spiroc revolter, a spiroc vanquisher, a spiroc walker, The Spiroc Guardian."},
+   {"do": "Kill Bazzzazzt or [Bizazzzt|1] for the Blood Sky Amethyst", "at": [["Bazzzazzt", "airplane"], ["Bizazzzt", "airplane"]], "get": ["Blood Sky Amethyst"], "note": "Island 6. Also from Bzzazzt, Bzzzt."},
+   {"do": "Kill Sister of the Spire for the Golden Efreeti Ring", "at": [["Sister of the Spire", "airplane"]], "get": ["Golden Efreeti Ring"], "note": "Island 7, the lord of the island."},
+   {"do": "Give the three things to Roanis Elindar", "at": [["Roanis Elindar", "airplane"]], "give": ["Carmine Spiroc Feather", "Blood Sky Amethyst", "Golden Efreeti Ring"], "get": ["Duennan Shielding Ring"], "say": ["I choose interpretation."]}
+  ] },
+  { "title": "Displacement", "steps": [
+   {"do": "Kill Bazzzazzt or [Bzzazzt|1] for the Sweet Nectar", "at": [["Bazzzazzt", "airplane"], ["Bzzazzt", "airplane"]], "get": ["Sweet Nectar"], "note": "Island 6."},
+   {"do": "Kill Sister of the Spire for the Djinni Stave", "at": [["Sister of the Spire", "airplane"]], "get": ["Djinni Stave"], "note": "Island 7, the lord of the island."},
+   {"do": "Kill Eye of Veeshan for the Large Opal", "at": [["Eye of Veeshan", "airplane", [-267, -1370]]], "get": ["Large Opal"], "note": "Island 8, the lord of the island."},
+   {"do": "Kill a fatestealer drake or [a heartsbane drake|1] for the Crown of Elemental Mastery", "at": [["a fatestealer drake", "airplane", [-1187, -1085]], ["a heartsbane drake", "airplane", [-814, -1035]]], "get": ["Crown of Elemental Mastery"], "note": "Island 7. Also from a windrider drake, a greater sphinx, an undine spirit."},
+   {"do": "Give the four things to Roanis Elindar", "at": [["Roanis Elindar", "airplane"]], "give": ["Sweet Nectar", "Djinni Stave", "Large Opal", "Crown of Elemental Mastery"], "get": ["Staff of Elemental Mastery: Air"]}
+  ] }
+ ],
+ "unsure": "Which monsters can have which thing is not fully known: the wiki marks some of the names as not confirmed."
+}

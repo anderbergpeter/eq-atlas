@@ -1,0 +1,22 @@
+{
+ "id": "family-chest-straps",
+ "name": "The Family Chest Straps",
+ "also": ["Bjoskhua Blackfist", "Phinigel Autropos", "Kedge Backbone", "Flayed Coldain-Skin Leggings"],
+ "kind": "quest",
+ "classes": ["Cleric", "Druid", "Enchanter", "Magician", "Necromancer", "Shaman", "Wizard"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Bjoskhua Blackfist", "kael"],
+ "rewards": ["Flayed Coldain-Skin Leggings"],
+ "source": "https://wiki.project1999.com/The_Family_Chest_Straps",
+ "checked": "2026-12-30",
+ "about": "A learned giant who speaks without his mouth wants the spine of the last of the Kedge.",
+ "parts": [
+  { "title": "The last of the Kedge", "steps": [
+   {"do": "Talk to Bjoskhua Blackfist", "at": [["Bjoskhua Blackfist", "kael", [-1066, 1000]]], "say": ["Hail, Bjoskhua Blackfist", "I wish to study", "Who is Clrakk?", "What chest straps?", "What contests of the fist?"], "note": "In Iceshard Manor."},
+   {"do": "Kill Phinigel Autropos for the Kedge Backbone", "at": [["Phinigel Autropos", "kedge", [37, 111]]], "get": ["Kedge Backbone"], "note": "At the bottom of the sunken keep. The epic of the bard wants the same backbone."},
+   {"do": "Give the Kedge Backbone to Bjoskhua Blackfist", "at": [["Bjoskhua Blackfist", "kael", [-1066, 1000]]], "give": ["Kedge Backbone"], "get": ["Flayed Coldain-Skin Leggings"]}
+  ] }
+ ],
+ "unsure": "The least standing for this is not known."
+}

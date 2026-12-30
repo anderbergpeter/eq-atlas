@@ -1,0 +1,26 @@
+{
+ "id": "mechanical-net-delivery",
+ "name": "Mechanical Net Delivery",
+ "also": ["Wenglawks Kkeak", "an outcast siren", "Wenglawks Manly Purse", "Giant Siren Scale Cloak"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Wenglawks Kkeak", "kael"],
+ "rewards": ["Wenglawks Manly Purse"],
+ "source": "https://wiki.project1999.com/Mechanical_Net_Delivery",
+ "checked": "2026-12-30",
+ "about": "The third errand for Wenglawks: a net for a siren who hunts her own kind, and a cloak of scales for him.",
+ "parts": [
+  { "title": "The net", "steps": [
+   {"do": "Talk to Wenglawks Kkeak", "at": [["Wenglawks Kkeak", "kael", [328, 1887]]], "say": ["What third client?", "I want to go.", "You can trust me."], "get": ["Voucher for Mechanical Net"], "note": "The net can be skipped. For the purse alone, start with the scales.", "optional": true},
+   {"do": "Give the Voucher for Mechanical Net to Kellek Felhammer", "at": [["Kellek Felhammer", "kael", [267, 1867]]], "give": ["Voucher for Mechanical Net"], "get": ["Mechanical Net"], "optional": true},
+   {"do": "Give the Mechanical Net to an outcast siren", "at": [["an outcast siren", "cobaltscar", [-1429, -894]]], "give": ["Mechanical Net"], "get": ["Idol of Solusek Ro (Quest Version)"], "note": "In the water by the southern cliff. The idol has no known use.", "optional": true}
+  ] },
+  { "title": "The cloak", "steps": [
+   {"do": "Kill a siren enticer or [a siren seductress|1] for three Excellent Siren Scales", "at": [["a siren enticer", "cobaltscar", [-836, 1301]], ["a siren seductress", "cobaltscar", [-842, 1257]], ["", "sirens"]], "get": ["Excellent Siren Scales"], "note": "Also from the sirens of the Siren's Grotto, but more seldom."},
+   {"do": "Give three Excellent Siren Scales to an outcast siren", "at": [["an outcast siren", "cobaltscar", [-1429, -894]]], "give": ["Excellent Siren Scales"], "get": ["Giant Siren Scale Cloak"]},
+   {"do": "Give the Giant Siren Scale Cloak to Wenglawks Kkeak", "at": [["Wenglawks Kkeak", "kael", [328, 1887]]], "give": ["Giant Siren Scale Cloak"], "get": ["Wenglawks Manly Purse"], "note": "Look twice that he is the one you have marked. Noble Helssen stands beside him and keeps the cloak."}
+  ] }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-hall-of-sorcery-wizard",
+ "name": "Guild Summons - Hall of Sorcery Wizard",
+ "also": ["Gahlith Wrannstad", "Qeynos Wizard", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Gahlith Wrannstad", "qeynos"],
+ "rewards": ["Blue Training Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Hall_of_Sorcery_Wizard",
+ "checked": "2026-12-30",
+ "about": "The letter a new wizard in Qeynos carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Gahlith Wrannstad", "at": [["Gahlith Wrannstad", "qeynos", [314, -670]]], "say": ["Hail, Gahlith Wrannstad"], "give": ["A tattered note"], "get": ["Blue Training Robe*"], "note": "In the Hall of Sorcery, north east of the arena. The Order of Three and the guards will like you better."}
+  ] }
+ ]
+}

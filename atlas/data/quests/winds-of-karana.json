@@ -1,0 +1,35 @@
+{
+ "id": "winds-of-karana",
+ "name": "Winds of Karana",
+ "also": ["Vhalen Nostrolo", "Cordelia Minster", "a hermit", "Winds of Karana sheet 1", "Winds of Karana sheet 2", "Jaxan's Jig o' Vigor"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Vhalen Nostrolo", "southkarana"],
+ "rewards": ["Song: Jaxan's Jig o' Vigor"],
+ "source": "https://wiki.project1999.com/Winds_of_Karana",
+ "checked": "2026-12-30",
+ "about": "A bard with a broken heart has lost two sheets of music to a hermit. You can fight for them, or do the hermit two dark favors.",
+ "parts": [
+  { "title": "The bard", "steps": [
+   {"do": "Talk to Vhalen Nostrolo", "at": [["Vhalen Nostrolo", "southkarana", [-50, -118]]], "say": ["Hail, Vhalen", "I would like to hear a tune.", "It is a sad tune.", "What new composition?"]}
+  ] },
+  { "title": "With the sword", "steps": [
+   {"do": "Kill a hermit for a sheet and the flute", "at": [["a hermit", "southkarana", [-5485, -2615]]], "get": ["Winds of Karana sheet 1", "Cracked Flute"], "say": ["I'm here to kill you."], "note": "The door does not open. Stand behind the hut and say this, and the hermit comes out. You may need more than one try."},
+   {"do": "Give the flute to Cordelia Minster", "at": [["Cordelia Minster", "northkarana", [-3801, 1160]]], "say": ["Hail, Cordelia", "How can I help?"], "give": ["Cracked Flute"], "get": ["Winds of Karana sheet 2"], "note": "The guards of Qeynos and the bards will like you better."}
+  ] },
+  { "title": "Or with favors", "steps": [
+   {"do": "Talk to a hermit", "at": [["a hermit", "southkarana", [-5485, -2615]]], "say": ["Do you have the Winds of Karana?", "I will help the Unkempt Druids", "I will help"], "optional": true},
+   {"do": "Kill Linaya Sowlin for the heart", "at": [["Linaya Sowlin", "qey2hh1", [-3740, -7644]]], "get": ["Human Heart"], "optional": true, "note": "A farmer. The guards of Qeynos and the druids of Surefall Glade will like you less."},
+   {"do": "Give the heart to a hermit", "at": [["a hermit", "southkarana", [-5485, -2615]]], "give": ["Human Heart"], "get": ["Winds of Karana sheet 2"], "optional": true},
+   {"do": "Talk to a hermit about the flute", "at": [["a hermit", "southkarana", [-5485, -2615]]], "say": ["Do you have the flute?", "What sort of favor?"], "optional": true},
+   {"do": "Kill Talym Shoontar for the head", "at": [["Talym Shoontar", "qrg", [144, -415]]], "get": ["Barbarian Head"], "optional": true, "note": "Walks from Western Karana through the hills to North Qeynos."},
+   {"do": "Give the head to a hermit", "at": [["a hermit", "southkarana", [-5485, -2615]]], "give": ["Barbarian Head"], "get": ["Cracked Flute"], "optional": true, "note": "Then Cordelia Minster has the other sheet."}
+  ] },
+  { "title": "The song", "steps": [
+   {"do": "Give both sheets to Vhalen Nostrolo", "at": [["Vhalen Nostrolo", "southkarana", [-50, -118]]], "give": ["Winds of Karana sheet 1", "Winds of Karana sheet 2"], "get": ["Song: Jaxan's Jig o' Vigor"], "note": "The guards of Qeynos and the bards will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki is not quite sure which of the two sheets comes from Cordelia and which from the hermit. You need one of each."
+}

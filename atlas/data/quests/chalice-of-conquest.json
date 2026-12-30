@@ -1,0 +1,38 @@
+{
+ "id": "chalice-of-conquest",
+ "name": "Chalice of Conquest Quest",
+ "also": ["Dru Razbind", "Nicholas", "Dok", "Ghilanbiddle Nylwadil", "Captain Klunga", "Datur Nightseer", "Holy Partisan of Underfoot", "Candle of Bravery"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Dru Razbind", "butcher"],
+ "rewards": ["Holy Partisan of Underfoot"],
+ "source": "https://wiki.project1999.com/Chalice_of_Conquest_Quest",
+ "checked": "2026-12-30",
+ "about": "A paladin of Kaladim lost a holy cup to a horde of orcs, and has fished for his supper ever since. The candle that belongs to it broke in three, and the only one who knows where the cup is buried is dead.",
+ "parts": [
+  { "title": "The disgraced paladin", "steps": [
+   {"do": "Talk to Dru Razbind", "at": [["Dru Razbind", "butcher", [1606, 2979]]], "say": ["Hail, Dru Razbind", "What fishing spot?", "Why can you no longer venture into Kaladim?", "What important task?", "What strange occurrence?", "I am a noble Paladin of Underfoot."], "get": ["Chalice Case"], "note": "The Paladins of Underfoot must like you amiably."},
+   {"do": "Ask Nicholas for the candlestick", "at": [["Nicholas", "rathemtn", [3070, -763]]], "say": ["Hail, Nicholas", "Tell me of the Chalice of Conquest"], "get": ["Stem of Candlestick"], "note": "In the camp of the paladins."},
+   {"do": "Ask Nicholas about the orcs", "at": [["Nicholas", "rathemtn", [3070, -763]]], "say": ["What orc onslaught?", "What blue orc?", "What orc remnants?"], "get": ["Klunga's Bracelet"]}
+  ] },
+  { "title": "The candle", "steps": [
+   {"do": "Kill unkempt druids for the foot", "at": [["an unkempt druid", "rathemtn", [5298, 1765]]], "get": ["Foot of Candlestick"], "note": "Only those without a name of their own. Can be very rare."},
+   {"do": "Get the soil from Priestess Ghalea", "at": [["Priestess Ghalea", "kaladimb", [788, 134]]], "say": ["Tell me about the Candle of Bravery.", "What soil of Underfoot?"], "get": ["Soil of Underfoot"], "note": "For four fairy dusts. See Soil of Underfoot."},
+   {"do": "Kill bixies for a honeycomb", "at": [["a bixie", "misty"], ["a bixie", "kithicor"], ["a bixie", "ecommons"]], "get": ["Honeycomb"]},
+   {"do": "Give the four to Dok", "at": [["Dok", "halas", [212, 275]]], "say": ["Hail, Dok", "No thanks, but I would like a Candle of Bravery."], "give": ["Stem of Candlestick", "Foot of Candlestick", "Honeycomb", "Soil of Underfoot"], "get": ["Candle of Bravery"], "note": "In Dok's Cigars. The people of Halas will like you better."}
+  ] },
+  { "title": "The chalice", "steps": [
+   {"do": "Pick up the shovel by [Lake Rathetear]", "at": [["", "lakerathe", [3486, -663]]], "get": ["Abandoned Orc Shovel"], "note": "On the ground in the second tent of the orc camps."},
+   {"do": "Kill the Exiled Legionnaire for the note", "at": [["Exiled Legionnaire", "cauldron", [-769, -2143]]], "get": ["Blood Stained Note"], "note": "Level 20 to 22, in the hut of the orc camp. An orc scout is there otherwise."},
+   {"do": "Give the note, bracelet and 100 gold to Ghilanbiddle Nylwadil", "at": [["Ghilanbiddle Nylwadil", "cauldron", [412, 98]]], "say": ["What do you know of the Chalice of Conquest", "What lost soul?", "Raise Klunga"], "give": ["Blood Stained Note", "Klunga's Bracelet"], "note": "With the four adventurers by the way to Butcherblock."},
+   {"do": "Give the shovel to Captain Klunga", "at": [["Captain Klunga", "cauldron", [-770, -2140]]], "give": ["Abandoned Orc Shovel"], "note": "By the fire of the orc camp. He walks west across the lake, so swim with him. On the other side he drops a bag and attacks. Level 22."},
+   {"do": "Pick up the bag of [Klunga]", "at": [["Captain Klunga", "cauldron", [-770, -2140]]], "get": ["Chalice of Conquest"], "note": "On the grass where he stopped."}
+  ] },
+  { "title": "Forgiven", "steps": [
+   {"do": "Put cup and candle in the case and give it to Datur Nightseer", "at": [["Datur Nightseer", "kaladimb", [1337, 133]]], "give": ["Chalice Case"], "get": ["Cape of Underfoot"], "note": "Combine first. The Clerics of Underfoot will like you better."},
+   {"do": "Give the cape to Dru Razbind", "at": [["Dru Razbind", "butcher", [1606, 2979]]], "give": ["Cape of Underfoot"], "get": ["Holy Partisan of Underfoot"], "note": "The Clerics of Underfoot will like you better."}
+  ] }
+ ]
+}

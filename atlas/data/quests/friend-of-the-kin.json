@@ -1,0 +1,23 @@
+{
+ "id": "friend-of-the-kin",
+ "name": "Friend of the Kin",
+ "also": ["Sentry Kale", "Sentry Rotiart", "Wenglawks", "a krom zek spy", "Dragon Tooth Choker"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "45+",
+ "era": "Velious",
+ "start": ["Sentry Kale", "skyshrine"],
+ "rewards": ["Dragon Tooth Choker"],
+ "source": "https://wiki.project1999.com/Friend_of_the_Kin",
+ "checked": "2026-12-30",
+ "about": "One of the guards of Skyshrine is not what he looks like. A crook in Kael sells the thing that shows it.",
+ "parts": [
+  { "title": "The false guard", "steps": [
+   {"do": "Talk to Sentry Kale", "at": [["Sentry Kale", "skyshrine", [190, -459]]], "say": ["Hail, Sentry Kale", "I wish to become a friend of the kin"], "get": ["Note to Wenglawks from Sentry Kale"], "note": "You must be amiable with the dragons of Skyshrine."},
+   {"do": "Give the note and 100 platinum to Wenglawks", "at": [["Wenglawks", "kael", [328, 1887]]], "give": ["Note to Wenglawks from Sentry Kale"], "get": ["Dispelling Device"], "note": "In Kael Drakkel."},
+   {"do": "Give the Dispelling Device to Sentry Rotiart", "at": [["Sentry Rotiart", "skyshrine", [627, -601]]], "give": ["Dispelling Device"], "note": "He turns into a spy of the giants."},
+   {"do": "Kill a krom zek spy for the Spy Report", "at": [["a krom zek spy", "skyshrine", [627, -601]]], "get": ["Spy Report"]},
+   {"do": "Give the Spy Report to Sentry Kale", "at": [["Sentry Kale", "skyshrine", [190, -459]]], "give": ["Spy Report"], "get": ["Dragon Tooth Choker"]}
+  ] }
+ ]
+}

@@ -3,7 +3,7 @@
 import { grotto, inCave } from './grotto.mjs';
 import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib'; import v8 from 'node:v8'; import { isMainThread, parentPort, workerData } from 'node:worker_threads';
 import { TMP, CELL, EQ, loadZone, pool, isPool } from './zones.mjs'; import { shaped } from './wings.mjs'; import { PAST } from './core.mjs'; import { K, classify, classifyObj, plant, isProp } from './classify.mjs'; import { openS3D, parseWLD } from './s3d.mjs'; import { decode, png } from './image.mjs'; import { lift, raise, SURF, prepZone } from './compose.mjs'; import { seat } from './seat.mjs';
-const ROOT = path.resolve(import.meta.dirname, '../..'), OUT = path.join(ROOT, 'world', 's'); const L = JSON.parse(fs.readFileSync(path.join(TMP, 'layout.json')));
+const ROOT = path.resolve(import.meta.dirname, '../..'), OUT = process.env.NORRATH_S || path.join(ROOT, 'world', 's') /* elsewhere for the original look: orig/s */; const L = JSON.parse(fs.readFileSync(path.join(TMP, 'layout.json')));
 
 // the outside of a border wall is never seen in the game and ends in the air: carry it down into the hillside
 const ROCKY = /rock|clif|mount/;

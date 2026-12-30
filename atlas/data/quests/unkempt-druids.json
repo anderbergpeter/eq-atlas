@@ -1,0 +1,22 @@
+{
+ "id": "unkempt-druids",
+ "name": "Unkempt Druids",
+ "also": ["a hermit", "Jale Phlintoes", "Linaya Sowlin"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "Any",
+ "era": "Classic",
+ "start": ["a hermit", "southkarana"],
+ "rewards": [],
+ "source": "https://wiki.project1999.com/Unkempt_Druids_(Quest)",
+ "checked": "2026-12-30",
+ "about": "The hermit speaks for druids who fight for the forests with any means. How to join them, nobody has found out.",
+ "parts": [
+  { "title": "The hermit", "steps": [
+   {"do": "Talk to a hermit", "at": [["a hermit", "southkarana", [-5485, -2615]]], "say": ["Hail, a hermit", "What sheet", "I will help the unkempt druids"], "note": "Stand near the chimney and target the hermit by name: the house does not block the sight."},
+   {"do": "Kill Linaya Sowlin for the heart", "at": [["Linaya Sowlin", "qey2hh1", [-3740, -7644]]], "get": ["Human Heart"]},
+   {"do": "Give the heart to a hermit", "at": [["a hermit", "southkarana", [-5485, -2615]]], "give": ["Human Heart"], "note": "The hermit then asks if you plan to join. The rest of what the hermit asks for is in Winds of Karana."}
+  ] }
+ ],
+ "unsure": "Unsolved. Jale Phlintoes, the leader, is said to appear when you find the right words, but cannot be called on Project 1999 as far as anyone knows."
+}

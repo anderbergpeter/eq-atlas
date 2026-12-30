@@ -1,0 +1,21 @@
+{
+ "id": "darkwood-staff",
+ "name": "Darkwood Staff",
+ "also": ["Romar Sunto", "Staff of Ro", "Lambent Stone"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "30+",
+ "era": "Classic",
+ "start": ["Romar Sunto", "soltemple"],
+ "rewards": ["Darkwood Staff"],
+ "source": "https://wiki.project1999.com/Darkwood_Staff_Quest",
+ "checked": "2026-12-30",
+ "about": "A stone for a staff: the quickest trade in the temple, and the first step to a better staff.",
+ "parts": [
+  { "title": "The staff", "steps": [
+   {"do": "Talk to Romar Sunto", "at": [["Romar Sunto", "soltemple", [393, 90]]], "say": ["Hail, Romar Sunto", "What darkwood staves?"], "note": "In the library on the second floor. Go down from the third."},
+   {"do": "Kill [hill giants] or [griffons|1] for a lambent stone", "at": [["a hill giant", "rathemtn", [27, 904]], ["a griffon", "northkarana", [1069, 414]]], "get": ["Lambent Stone"]},
+   {"do": "Give the stone to Romar Sunto", "at": [["Romar Sunto", "soltemple", [393, 90]]], "give": ["Lambent Stone"], "get": ["Darkwood Staff"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ]
+}

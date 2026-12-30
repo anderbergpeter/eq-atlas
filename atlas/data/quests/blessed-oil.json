@@ -1,0 +1,27 @@
+{
+ "id": "blessed-oil",
+ "name": "Blessed Oil",
+ "also": ["Brother Estle", "Brother Hayle", "Nomsoe Jusagta", "Priestess Jahnda", "Tyokan Mekase", "T.O.L. 2020", "PrayerBeads"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "Any",
+ "era": "Classic",
+ "start": ["Brother Estle", "qey2hh1"],
+ "rewards": ["Spell: Inspire Fear or Spell: Ward Summoned"],
+ "source": "https://wiki.project1999.com/Blessed_Oil_Quest",
+ "checked": "2026-12-30",
+ "about": "A priest on the road waits for holy oil. The errand leads to a lost brother in the jail of the gnolls, and to a strongbox in the temple.",
+ "parts": [
+  { "title": "The oil", "steps": [
+   {"do": "Talk to Brother Estle", "at": [["Brother Estle", "qey2hh1", [3, -1538]]], "say": ["Hail, Brother Estle", "What mass?", "What blessed oil?"], "note": "On the road, where you come in from the hills of Qeynos. Walks about."},
+   {"do": "Talk to Nomsoe Jusagta", "at": [["Nomsoe Jusagta", "qeynos2", [-233, -261]]], "say": ["Hail, Nomsoe Jusagta", "I am a new disciple of life.", "I will deliver a flask."], "get": ["Blessed Oil Flask"], "note": "Outside by the wall of the temple. You must be amiable."},
+   {"do": "Give the flask to Brother Estle", "at": [["Brother Estle", "qey2hh1", [3, -1538]]], "give": ["Blessed Oil Flask"], "get": ["PrayerBeads"], "note": "The Priests of Life, the Knights of Thunder and the guards of Qeynos will like you better."}
+  ] },
+  { "title": "The lost brother", "steps": [
+   {"do": "Give the beads to Priestess Jahnda", "at": [["Priestess Jahnda", "qeynos2", [-59, -678]]], "give": ["PrayerBeads"], "note": "In the Temple of Life. You get a summons for Hayle."},
+   {"do": "Give the summons to Brother Hayle", "at": [["Brother Hayle", "paw", [382, 329]]], "get": ["T.O.L. 2020"], "note": "In the jail. The Priests of Life, the Knights of Thunder and the guards of Qeynos will like you better."},
+   {"do": "Give the key to Tyokan Mekase", "at": [["Tyokan Mekase", "qeynos2", [-160, -145]]], "say": ["Hail, Tyokan Mekase", "What scroll strongboxes?"], "give": ["T.O.L. 2020"], "get": ["Spell: Inspire Fear or Spell: Ward Summoned"], "note": "In the shop of the temple, only by day. Whysia Flock stands there at night."}
+  ] }
+ ],
+ "unsure": "The spell comes by chance. The wiki has two pages about it, and one of them names Greater Healing too."
+}

@@ -1,0 +1,33 @@
+{
+ "id": "the-etched-stone",
+ "name": "The Etched Stone",
+ "also": ["Kazzel D`Leryt", "Xenyari Lisariel", "Darfumpel Zirubbel", "Pulsating Hyacinth Telesm", "Life Leech", "monstrous zombie"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "49+",
+ "era": "Classic",
+ "start": ["Kazzel D`Leryt", "rathemtn"],
+ "rewards": ["Pulsating Hyacinth Telesm", "Spell: Life Leech"],
+ "source": "https://wiki.project1999.com/The_Etched_Stone",
+ "checked": "2026-12-30",
+ "about": "A necromancer in the mountains knows a spell that drinks life. It costs 3000 platinum, three rare things and the life of a druid who only likes prickly pears.",
+ "parts": [
+  { "title": "The hyacinth", "steps": [
+   {"do": "Give 2000 platinum to Kazzel D`Leryt", "at": [["Kazzel D`Leryt", "rathemtn", [-634, -1561]]], "say": ["Hail, Kazzel D`Leryt"], "get": ["Uncut Hyacinth"], "note": "Walks in the hills of the south. Level 49 is enough."},
+   {"do": "Give the stone and 1000 platinum to Darfumpel Zirubbel", "at": [["Darfumpel Zirubbel", "rathemtn", [4093, 896]]], "give": ["Uncut Hyacinth"], "get": ["Faceted Hyacinth"], "note": "In the inn. There are guards near."}
+  ] },
+  { "title": "Three things", "steps": [
+   {"do": "Kill a froglok noble for the necklace", "at": [["a froglok noble", "gukbottom", [375, -150]]], "get": ["White Gold Necklace"], "note": "Level 39, not often."},
+   {"do": "Kill a stone spider for the orb", "at": [["a stone spider", "soldungb", [-968, -311]]], "get": ["Crystalline Orb"]},
+   {"do": "Kill an icy terror for the pear", "at": [["an icy terror", "permafrost", [993, -70]]], "get": ["Prickly Pear"], "note": "Level 48 to 50. Put it deep down in your bags, or you may eat it on the way."},
+   {"do": "Give the pear to Xenyari Lisariel", "at": [["Xenyari Lisariel", "rathemtn", [5298, 1765]]], "give": ["Prickly Pear"], "get": ["Bloodied Piece of Parchment"], "note": "Runs round the ring of the druids. The blood must be given freely."}
+  ] },
+  { "title": "The telesm", "steps": [
+   {"do": "Give the four to Kazzel D`Leryt", "at": [["Kazzel D`Leryt", "rathemtn", [-634, -1561]]], "give": ["White Gold Necklace", "Crystalline Orb", "Bloodied Piece of Parchment", "Faceted Hyacinth"], "get": ["Faceted Hyacinth Telesm"]},
+   {"do": "Give the telesm to Xenyari Lisariel", "at": [["Xenyari Lisariel", "rathemtn", [5298, 1765]]], "give": ["Faceted Hyacinth Telesm"], "get": ["Pulsating Hyacinth Telesm"], "note": "It kills her. You can stop here and keep the telesm, or go on for the spell."},
+   {"do": "Give the telesm to Kazzel D`Leryt", "at": [["Kazzel D`Leryt", "rathemtn", [-634, -1561]]], "give": ["Pulsating Hyacinth Telesm"], "note": "A monstrous zombie of level 53 comes and attacks."},
+   {"do": "Kill [the zombie] for the heart", "at": [["Kazzel D`Leryt", "rathemtn", [-634, -1561]]], "get": ["Monstrous Zombie Heart"]},
+   {"do": "Give the heart to Kazzel D`Leryt", "at": [["Kazzel D`Leryt", "rathemtn", [-634, -1561]]], "give": ["Monstrous Zombie Heart"], "get": ["Spell: Life Leech"]}
+  ] }
+ ]
+}

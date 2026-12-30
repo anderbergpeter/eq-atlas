@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-shrine-of-bertoxxulous-necromancer",
+ "name": "Guild Summons - Shrine of Bertoxxulous Necromancer",
+ "also": ["Lyris Moonbane", "Qeynos Necromancer", "Starting letter", "Blood Stained Note (Guild Summons)"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Lyris Moonbane", "qcat"],
+ "rewards": ["Dark Stained Purple Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Shrine_of_Bertoxxulous_Necromancer",
+ "checked": "2026-12-30",
+ "about": "The letter a new necromancer in Qeynos carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Lyris Moonbane", "at": [["Lyris Moonbane", "qcat", [301, -445]]], "say": ["Hail, Lyris Moonbane"], "give": ["Blood Stained Note (Guild Summons)"], "get": ["Dark Stained Purple Robe*"], "note": "Followers of Bertoxxulous. In the catacombs under the city. The Bloodsabers and the corrupt guards will like you better."}
+  ] }
+ ]
+}

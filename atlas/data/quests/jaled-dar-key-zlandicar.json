@@ -1,0 +1,21 @@
+{
+ "id": "jaled-dar-key-zlandicar",
+ "name": "Key to Jaled Dar's Lair (Zlandicar)",
+ "also": ["Zlandicar", "Neb", "Jaled Dar's Tomb Key"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Zlandicar", "necropolis"],
+ "rewards": ["Jaled Dar's Tomb Key"],
+ "source": "https://wiki.project1999.com/Key_to_Jaled_Dar's_Lair_(Zlandicar)",
+ "checked": "2026-12-30",
+ "about": "The oldest and worst of the dragons lives in the necropolis and has a key to a tomb. He wants the leader of the rat rebels dead.",
+ "parts": [
+  { "title": "A head for a key", "steps": [
+   {"do": "Talk to Zlandicar", "at": [["Zlandicar", "necropolis", [-269, -291]]], "say": ["Hail, Zlandicar", "I seek Jaled Dar", "You hold the key?", "I am willing to do this task"], "note": "At the bottom of the necropolis. You must be apprehensive or better, or sneak. Kill the Paebala rats to rise with him."},
+   {"do": "Kill Neb for Neb's head", "at": [["Neb", "necropolis", [504, 751]]], "get": ["Neb's head"], "note": "Deep in the tunnels of the Paebala. He hits very fast."},
+   {"do": "Give Neb's head to Zlandicar", "at": [["Zlandicar", "necropolis", [-269, -291]]], "give": ["Neb's head"], "get": ["Jaled Dar's Tomb Key"], "note": "It works while you sneak."}
+  ] }
+ ]
+}

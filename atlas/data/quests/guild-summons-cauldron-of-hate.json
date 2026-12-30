@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-cauldron-of-hate",
+ "name": "Guild Summons - Cauldron of Hate",
+ "also": ["Seloxia Punox", "Neriak Warrior", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Seloxia Punox", "neriakb"],
+ "rewards": ["Old Training Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Cauldron_of_Hate",
+ "checked": "2026-12-30",
+ "about": "The letter a new warrior in Neriak carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Seloxia Punox", "at": [["Seloxia Punox", "neriakb", [24, -1127]]], "say": ["Hail, Seloxia Punox"], "give": ["A tattered note"], "get": ["Old Training Tunic*"], "note": "Dark elves. In the Cauldron of Hate. The Indigo Brotherhood will like you better."}
+  ] }
+ ]
+}

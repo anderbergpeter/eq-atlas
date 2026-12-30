@@ -1,0 +1,26 @@
+{
+ "id": "hollow-skull",
+ "name": "Hollow Skull Quest",
+ "also": ["Yiz Pon", "Hyrill Pon", "Skull of Wun Toque", "Lynuga", "Kurrpok Splitpaw", "Jeweled Skull"],
+ "kind": "quest",
+ "classes": ["Enchanter", "Magician", "Necromancer", "Wizard"],
+ "level": "30+",
+ "era": "Kunark",
+ "start": ["Yiz Pon", "qey2hh1"],
+ "rewards": ["Jeweled Skull"],
+ "source": "https://wiki.project1999.com/Hollow_Skull_Quest",
+ "checked": "2026-12-30",
+ "about": "Yiz stole a skull from the gnolls and has regretted it since. Its two eyes of ruby lie far apart.",
+ "parts": [
+  { "title": "The skull", "steps": [
+   {"do": "Talk to Yiz Pon", "at": [["Yiz Pon", "qey2hh1", [-568, -14726]]], "say": ["Hail, Yiz Pon", "What skull?", "What beasts?"], "get": ["Torn Parchment"], "note": "He walks through Western Karana, up to the border of Northern Karana, and rests for a while at a small crossroads."},
+   {"do": "Kill a Splitpaw assassin for the hollow skull", "at": [["a Splitpaw assassin", "qey2hh1", [1067, -15394]]], "get": ["Hollow Skull (Skull of Wun Toque)"], "note": "Comes as soon as Yiz has given you the letter, and goes for him. Level 15."},
+   {"do": "Give the Torn Parchment to Hyrill Pon", "at": [["Hyrill Pon", "freportw", [-173, -541]]], "give": ["Torn Parchment"], "note": "His brother, at the Hogcaller's Inn. You only get experience and a story, and the skull works without it.", "optional": true}
+  ] },
+  { "title": "Two eyes of ruby", "steps": [
+   {"do": "Kill Lynuga for the Large Ruby", "at": [["Lynuga", "innothule", [-181, -340]]], "get": ["Large Ruby (Eye of Toque)"], "note": "A troll shaman of level 32 who walks through the swamp."},
+   {"do": "Kill Kurrpok Splitpaw for the Ruby Pendant", "at": [["Kurrpok Splitpaw", "paw", [1184, 113]]], "get": ["Ruby Pendant"], "note": "A gnoll shaman of level 17. Has it about one time in four."},
+   {"do": "Combine both in the skull, for example by [Kurrpok Splitpaw]", "at": [["Kurrpok Splitpaw", "paw", [1184, 113]]], "give": ["Hollow Skull (Skull of Wun Toque)", "Large Ruby (Eye of Toque)", "Ruby Pendant"], "get": ["Jeweled Skull"], "note": "Put the two rubies in the skull and press combine. It works anywhere."}
+  ] }
+ ]
+}

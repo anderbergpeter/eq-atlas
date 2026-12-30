@@ -1,0 +1,30 @@
+{
+ "id": "bard-armor-skyshrine",
+ "name": "Bard Armor of Skyshrine",
+ "also": ["Umykith Fe`Dhar", "Skyshrine Armor", "Bard Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Bard"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Umykith Fe`Dhar", "skyshrine"],
+ "rewards": ["Helm of Twilight", "Breastplate of Twilight", "Vambraces of Twilight", "Bracer of Twilight", "Gauntlets of Twilight", "Greaves of Twilight", "Boots of Twilight"],
+ "source": "https://wiki.project1999.com/Bard_Skyshrine_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The dragons of Skyshrine make a set of armor for each class. Bring old armor from the Temple of Veeshan and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Umykith Fe`Dhar", "at": [["Umykith Fe`Dhar", "skyshrine", [1651, 1366]]], "say": ["Hail, Umykith Fe`Dhar", "I seek a new outfit"], "note": "Near the top of the tower, past the second globe. You must be an ally of the Claws of Veeshan."},
+   {"do": "Collect the old armor in the east wing of the [Temple of Veeshan]", "at": [["", "templeveeshan"], ["an elder shard wyvern", "templeveeshan", [-880, -1520]], ["an ancient tigerclaw racnar", "templeveeshan", [-1240, -1451]]], "get": ["Unadorned Plate Helmet", "Unadorned Breastplate", "Unadorned Plate Vambraces", "Unadorned Plate Bracer", "Unadorned Plate Gauntlets", "Unadorned Plate Greaves", "Unadorned Plate Boots"], "note": "The old armor drops from the wurms, wyverns and racnars of the east wing. A place for a raid."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Coral", "Flawless Diamond", "Flawed Emerald", "Crushed Flame Emerald", "Crushed Topaz", "Flawed Sea Sapphire", "Crushed Black Marble"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Unadorned Plate Helmet and three Crushed Coral to Umykith Fe`Dhar", "at": [["Umykith Fe`Dhar", "skyshrine", [1651, 1366]]], "give": ["Unadorned Plate Helmet", "Crushed Coral"], "get": ["Helm of Twilight"], "note": "One old piece and three gems of the same kind.", "say": ["What helm?"]},
+   {"do": "The chest piece: give the Unadorned Breastplate and three Flawless Diamond to Umykith Fe`Dhar", "at": [["Umykith Fe`Dhar", "skyshrine", [1651, 1366]]], "give": ["Unadorned Breastplate", "Flawless Diamond"], "get": ["Breastplate of Twilight"], "note": "One old piece and three gems of the same kind.", "say": ["What breastplate?"]},
+   {"do": "The arms: give the Unadorned Plate Vambraces and three Flawed Emerald to Umykith Fe`Dhar", "at": [["Umykith Fe`Dhar", "skyshrine", [1651, 1366]]], "give": ["Unadorned Plate Vambraces", "Flawed Emerald"], "get": ["Vambraces of Twilight"], "note": "One old piece and three gems of the same kind.", "say": ["What armplates?"]},
+   {"do": "The wrist: give the Unadorned Plate Bracer and three Crushed Flame Emerald to Umykith Fe`Dhar", "at": [["Umykith Fe`Dhar", "skyshrine", [1651, 1366]]], "give": ["Unadorned Plate Bracer", "Crushed Flame Emerald"], "get": ["Bracer of Twilight"], "note": "One old piece and three gems of the same kind.", "say": ["What bracers?"]},
+   {"do": "The gloves: give the Unadorned Plate Gauntlets and three Crushed Topaz to Umykith Fe`Dhar", "at": [["Umykith Fe`Dhar", "skyshrine", [1651, 1366]]], "give": ["Unadorned Plate Gauntlets", "Crushed Topaz"], "get": ["Gauntlets of Twilight"], "note": "One old piece and three gems of the same kind.", "say": ["What gauntlets?"]},
+   {"do": "The legs: give the Unadorned Plate Greaves and three Flawed Sea Sapphire to Umykith Fe`Dhar", "at": [["Umykith Fe`Dhar", "skyshrine", [1651, 1366]]], "give": ["Unadorned Plate Greaves", "Flawed Sea Sapphire"], "get": ["Greaves of Twilight"], "note": "One old piece and three gems of the same kind.", "say": ["What greaves?"]},
+   {"do": "The boots: give the Unadorned Plate Boots and three Crushed Black Marble to Umykith Fe`Dhar", "at": [["Umykith Fe`Dhar", "skyshrine", [1651, 1366]]], "give": ["Unadorned Plate Boots", "Crushed Black Marble"], "get": ["Boots of Twilight"], "note": "One old piece and three gems of the same kind.", "say": ["What boots?"]}
+  ] }
+ ]
+}

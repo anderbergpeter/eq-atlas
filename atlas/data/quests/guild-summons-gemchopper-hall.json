@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-gemchopper-hall",
+ "name": "Guild Summons - Gemchopper Hall",
+ "also": ["Baxok Curhunter", "Ak'Anon Warrior", "Starting letter", "Recruitment Summons"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Baxok Curhunter", "akanon"],
+ "rewards": ["Torn and Ripped Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Gemchopper_Hall",
+ "checked": "2026-12-30",
+ "about": "The letter a new warrior in Ak'Anon carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Baxok Curhunter", "at": [["Baxok Curhunter", "akanon", [848, -429]]], "say": ["Hail, Baxok Curhunter"], "give": ["Recruitment Summons"], "get": ["Torn and Ripped Tunic*"], "note": "Gnomes who do not follow Bertoxxulous. In Gemchopper Hall. The Gem Choppers and the merchants of the city will like you better."}
+  ] }
+ ]
+}

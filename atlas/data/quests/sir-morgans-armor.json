@@ -1,0 +1,20 @@
+{
+ "id": "sir-morgans-armor",
+ "name": "Sir Morgan's Armor",
+ "also": ["Sir Morgan", "Squire Wimbley", "Patchwork Cloak"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Sir Morgan", "eastkarana"],
+ "rewards": ["Patchwork or tattered armor", "Some small thing by chance"],
+ "source": "https://wiki.project1999.com/Sir_Morgan's_Armor",
+ "checked": "2026-12-30",
+ "about": "A knight walks with his squire between Qeynos and High Keep and helps those who travel. For a gift of five gold he opens his bags.",
+ "parts": [
+  { "title": "A donation", "steps": [
+   {"do": "Talk to Sir Morgan", "at": [["Sir Morgan", "eastkarana", [-14, 202]]], "say": ["Hail, Sir Morgan", "I wish an escort."], "note": "By the road marker, or on his way along the road to Highpass."},
+   {"do": "Give 5 gold to Sir Morgan", "at": [["Sir Morgan", "eastkarana", [-14, 202]]], "get": ["Patchwork or tattered armor", "Some small thing by chance"], "note": "It can also be a cloak of lion hide, an earring, a small knife or a low spell. No experience and no faction on Project 1999."}
+  ] }
+ ]
+}

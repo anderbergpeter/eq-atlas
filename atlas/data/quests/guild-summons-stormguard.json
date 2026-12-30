@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-stormguard",
+ "name": "Guild Summons - Stormguard",
+ "also": ["Furtog Ogrebane", "Kaladim Warrior", "Starting letter", "Recruitment Letter"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Furtog Ogrebane", "kaladima"],
+ "rewards": ["Dirt Stained Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Stormguard",
+ "checked": "2026-12-30",
+ "about": "The letter a new warrior in Kaladim carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Furtog Ogrebane", "at": [["Furtog Ogrebane", "kaladima", [73, 300]]], "say": ["Hail, Furtog Ogrebane"], "give": ["Recruitment Letter"], "get": ["Dirt Stained Tunic*"], "note": "Dwarves. High up over the arena of the warriors. The Storm Guard and the king will like you better."}
+  ] }
+ ]
+}

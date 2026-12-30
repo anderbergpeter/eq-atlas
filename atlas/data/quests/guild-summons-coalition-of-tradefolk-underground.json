@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-coalition-of-tradefolk-underground",
+ "name": "Guild Summons - Coalition of Tradefolk Underground",
+ "also": ["Elisi Nasin", "Freeport Rogue", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Elisi Nasin", "freporte"],
+ "rewards": ["Brown Faded Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Coalition_of_Tradefolk_Underground",
+ "checked": "2026-12-30",
+ "about": "The letter a new rogue in Freeport carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Elisi Nasin", "at": [["Elisi Nasin", "freporte", [-336, -862]]], "say": ["Hail, Elisi Nasin"], "give": ["A tattered note"], "get": ["Brown Faded Tunic*"], "note": "Under the docks. The Coalition of Tradefolk and the militia will like you better."}
+  ] }
+ ]
+}

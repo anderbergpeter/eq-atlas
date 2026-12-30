@@ -1,0 +1,22 @@
+{
+ "id": "bread-shipment-james",
+ "name": "The Bread Shipment (N Karana)",
+ "also": ["Innkeep James", "Bag of Bread Loaves", "Jarlen Meadowgreen"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Innkeep James", "northkarana"],
+ "rewards": ["A little coin"],
+ "source": "https://wiki.project1999.com/Bread_Shipment_Quests",
+ "checked": "2026-12-30",
+ "about": "The food is running out in the inns of the world. The innkeeper pays well for a bag of bread, but the baker who sold it is gone, so now the goblins of Runnyeye must part with it.",
+ "parts": [
+  { "title": "The bread", "steps": [
+   {"do": "Talk to Innkeep James", "at": [["Innkeep James", "northkarana", [156, 1379]]], "say": ["Hail, Innkeep James"], "note": "In the inn on the plains.", "optional": true},
+   {"do": "Kill [goblins and sporali] in Runnyeye", "at": [["a Pickclaw Ambushbaiter", "runnyeye"], ["a Sporali Miner", "runnyeye"]], "get": ["Bag of Bread Loaves"], "note": "Not often. You can carry only one."},
+   {"do": "Give the bread to Innkeep James", "at": [["Innkeep James", "northkarana", [156, 1379]]], "give": ["Bag of Bread Loaves"], "get": ["A little coin"], "note": "The merchants and guards of Qeynos will like you better."}
+  ] }
+ ],
+ "unsure": "You are sent to Jarlen Meadowgreen in South Karana, but that baker was there only for a time, and the wiki says that he is gone from the Blue and Green servers. There is no page of its own for this innkeeper, only the name on the list, so what to say and how much it pays is not known."
+}

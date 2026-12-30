@@ -1,0 +1,22 @@
+{
+ "id": "goblins-stole-frostmas",
+ "name": "How the Goblins Stole Frostmas",
+ "also": ["Merry Snowgleam", "Frostmas Bauble", "Holiday Gift"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Velious",
+ "start": ["Merry Snowgleam", "ecommons"],
+ "rewards": ["Gnome Shaped Cookie", "Holiday Gift"],
+ "source": "https://wiki.project1999.com/How_the_Goblins_Stole_Frostmas",
+ "checked": "2026-12-30",
+ "about": "The camp by the tunnel is not as pretty as it was yesterday. High laughs and small boots were heard in the night.",
+ "parts": [
+  { "title": "The baubles", "steps": [
+   {"do": "Talk to Merry Snowgleam", "at": [["Merry Snowgleam", "ecommons", [-1705, -145]]], "say": ["Hail, Merry Snowgleam", "Who stole it?", "I will help recover it."]},
+   {"do": "Kill [goblins] in Runnyeye for three baubles", "at": [["a Pickclaw Ambushbaiter", "runnyeye"]], "get": ["Frostmas Bauble"]},
+   {"do": "Give the three baubles to Merry Snowgleam", "at": [["Merry Snowgleam", "ecommons", [-1705, -145]]], "give": ["Frostmas Bauble"], "get": ["Gnome Shaped Cookie", "Holiday Gift"]}
+  ] }
+ ],
+ "unsure": "An event of the winter 2025. The wiki does not say if it comes back."
+}

@@ -1,0 +1,20 @@
+{
+ "id": "tormaxs-head-dwarves",
+ "name": "Tormax's Head for the Dwarves",
+ "also": ["Dain Frostreaver IV", "King Tormax"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "60",
+ "era": "Velious",
+ "start": ["Dain Frostreaver IV", "thurgadinb"],
+ "rewards": ["Tri-Plated Golden Hackle Hammer"],
+ "source": "https://wiki.project1999.com/Tormax's_Head_-_Dwarves",
+ "checked": "2026-12-30",
+ "about": "The king of the dwarves has wanted one head above all others for his whole life.",
+ "parts": [
+  { "title": "The king", "steps": [
+   {"do": "Kill King Tormax for his head", "at": [["King Tormax", "kael", [-1521, 1700]]], "get": ["King Tormax's Head"], "note": "In Kael Drakkel, a fight for a big raid."},
+   {"do": "Give King Tormax's Head to Dain Frostreaver IV", "at": [["Dain Frostreaver IV", "thurgadinb", [690, 4]]], "give": ["King Tormax's Head"], "get": ["Tri-Plated Golden Hackle Hammer"], "note": "In Icewell Keep. You must be kindly with the Coldain."}
+  ] }
+ ]
+}

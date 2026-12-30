@@ -1,0 +1,22 @@
+{
+ "id": "the-icestar-remembers",
+ "name": "The Icestar Remembers",
+ "also": ["Isolde Winterveil", "Guard Lammel", "Frosted Memory Shard"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Isolde Winterveil", "eastwastes"],
+ "rewards": ["Chapter V, Ashes in the Margins", "Holiday Gift"],
+ "source": "https://wiki.project1999.com/The_Icestar_Remembers",
+ "checked": "2026-12-30",
+ "about": "A guard walked an old road through the snow for years, and nobody thanked him. Find one who still knows his name.",
+ "parts": [
+  { "title": "The forgotten guard", "steps": [
+   {"do": "Talk to Isolde Winterveil", "at": [["Isolde Winterveil", "eastwastes", [-4500, -4400]]], "say": ["Hail, Isolde Winterveil", "I will take this shard.", "Find who?"], "get": ["Frosted Memory Shard"]},
+   {"do": "Give the shard to Guard Lammel", "at": [["Guard Lammel", "qeytoqrg"]], "say": ["Hail, Guard Lammel", "Who mattered?"], "give": ["Frosted Memory Shard"], "get": ["Frosted Broach"], "note": "Walks the path between Surefall Glade and Qeynos."},
+   {"do": "Give the broach to Isolde Winterveil", "at": [["Isolde Winterveil", "eastwastes", [-4500, -4400]]], "give": ["Frosted Broach"], "get": ["Chapter V, Ashes in the Margins", "Holiday Gift"], "note": "The gift comes only the first time."}
+  ] }
+ ],
+ "unsure": "An event of the winter 2025. The wiki does not say if it comes back."
+}

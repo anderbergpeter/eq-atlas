@@ -1,0 +1,30 @@
+{
+ "id": "monk-armor-kael",
+ "name": "Monk Armor of Kael Drakkel",
+ "also": ["Dagron Stonecutter", "Kael Drakkel Armor", "Monk Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Monk"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Dagron Stonecutter", "kael"],
+ "rewards": ["Golden Star Headband", "Golden Star Chest Wraps", "Golden Star Arm Wraps", "Golden Star Wrist Wraps", "Fist of the Golden Star", "Golden Star Pants", "Golden Star Slippers"],
+ "source": "https://wiki.project1999.com/Monk_Kael_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The storm giants of Kael Drakkel make a set of armor for each class. Bring old armor from the Temple of Veeshan and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Dagron Stonecutter", "at": [["Dagron Stonecutter", "kael", [-1712, 1820]]], "say": ["Hail, Dagron Stonecutter", "I am a monk"], "note": "In the rooms behind the throne. You must be an ally of King Tormax and the storm giants."},
+   {"do": "Collect the old armor in the west wing of the [Temple of Veeshan]", "at": [["", "templeveeshan"], ["an onyx sky drake", "templeveeshan", [-1079, -297]], ["a lava dancer", "templeveeshan", [-1130, 1221]]], "get": ["Ancient Leather Cap", "Ancient Leather Tunic", "Ancient Leather Sleeves", "Ancient Leather Bracelet", "Ancient Leather Gloves", "Ancient Leather Leggings", "Ancient Leather Boots"], "note": "The old armor drops from the drakes and guardians of the west wing. A place for a raid."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Coral", "Flawless Diamond", "Flawed Emerald", "Crushed Flame Emerald", "Crushed Topaz", "Flawed Sea Sapphire", "Crushed Black Marble"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Ancient Leather Cap and three Crushed Coral to Dagron Stonecutter", "at": [["Dagron Stonecutter", "kael", [-1712, 1820]]], "give": ["Ancient Leather Cap", "Crushed Coral"], "get": ["Golden Star Headband"], "note": "One old piece and three gems of the same kind.", "say": ["What cap"]},
+   {"do": "The chest piece: give the Ancient Leather Tunic and three Flawless Diamond to Dagron Stonecutter", "at": [["Dagron Stonecutter", "kael", [-1712, 1820]]], "give": ["Ancient Leather Tunic", "Flawless Diamond"], "get": ["Golden Star Chest Wraps"], "note": "One old piece and three gems of the same kind.", "say": ["What tunic"]},
+   {"do": "The arms: give the Ancient Leather Sleeves and three Flawed Emerald to Dagron Stonecutter", "at": [["Dagron Stonecutter", "kael", [-1712, 1820]]], "give": ["Ancient Leather Sleeves", "Flawed Emerald"], "get": ["Golden Star Arm Wraps"], "note": "One old piece and three gems of the same kind.", "say": ["What sleeves"]},
+   {"do": "The wrist: give the Ancient Leather Bracelet and three Crushed Flame Emerald to Dagron Stonecutter", "at": [["Dagron Stonecutter", "kael", [-1712, 1820]]], "give": ["Ancient Leather Bracelet", "Crushed Flame Emerald"], "get": ["Golden Star Wrist Wraps"], "note": "One old piece and three gems of the same kind.", "say": ["What bracers"]},
+   {"do": "The gloves: give the Ancient Leather Gloves and three Crushed Topaz to Dagron Stonecutter", "at": [["Dagron Stonecutter", "kael", [-1712, 1820]]], "give": ["Ancient Leather Gloves", "Crushed Topaz"], "get": ["Fist of the Golden Star"], "note": "One old piece and three gems of the same kind.", "say": ["What gloves"]},
+   {"do": "The legs: give the Ancient Leather Leggings and three Flawed Sea Sapphire to Dagron Stonecutter", "at": [["Dagron Stonecutter", "kael", [-1712, 1820]]], "give": ["Ancient Leather Leggings", "Flawed Sea Sapphire"], "get": ["Golden Star Pants"], "note": "One old piece and three gems of the same kind.", "say": ["What leggings"]},
+   {"do": "The boots: give the Ancient Leather Boots and three Crushed Black Marble to Dagron Stonecutter", "at": [["Dagron Stonecutter", "kael", [-1712, 1820]]], "give": ["Ancient Leather Boots", "Crushed Black Marble"], "get": ["Golden Star Slippers"], "note": "One old piece and three gems of the same kind.", "say": ["What boots"]}
+  ] }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "wolfskin-gloves",
+ "name": "Wolfskin Gloves Quest",
+ "also": ["Ged Twigborn", "Wolfskin Gloves"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Ged Twigborn", "kithicor"],
+ "rewards": ["Wolfskin Gloves"],
+ "source": "https://wiki.project1999.com/Wolfskin_Gloves_Quest",
+ "checked": "2026-12-30",
+ "about": "The next step up from the rat, in the forest where the tanner walks.",
+ "parts": [
+  { "title": "Gloves", "steps": [
+   {"do": "Talk to Ged Twigborn", "at": [["Ged Twigborn", "kithicor", [102, 2353]]], "say": ["Hail, Ged Twigborn", "What garments?", "What wolfskin gloves?"], "note": "Walks between five places in the forest, often along the wall to the Commonlands."},
+   {"do": "Kill a black wolf or [shadow wolf|1] for a fine skin", "at": [["a black wolf", "qey2hh1"], ["a shadow wolf", "qey2hh1"], ["a shadow wolf", "ecommons"]], "get": ["High Quality Wolf Skin"]},
+   {"do": "Give the skin and 13 gold to Ged Twigborn", "at": [["Ged Twigborn", "kithicor", [102, 2353]]], "give": ["High Quality Wolf Skin"], "get": ["Wolfskin Gloves"], "note": "The people of Kithicor and the rangers of Surefall Glade will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki does not write out what Ged says about these gloves."
+}

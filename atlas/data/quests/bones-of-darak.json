@@ -1,0 +1,39 @@
+{
+ "id": "bones-of-darak",
+ "name": "The Bones of Darak Lightforge",
+ "also": ["Diggs Duggun", "Valeron Dushire", "Ping Fuzzlecutter", "Simon Aldicott", "A Tortured Revenant", "Divine Might"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "49+",
+ "era": "Kunark",
+ "start": ["Diggs Duggun", "beholder"],
+ "rewards": ["Spell: Divine Might"],
+ "source": "https://wiki.project1999.com/The_Bones_of_Darak_Lightforge",
+ "checked": "2026-12-30",
+ "about": "A dwarf in a maze has dug up a leg bone wrapped in the tunic of a knight. The rest of the hero lies in five dungeons and by two cities, and the paladins of Freeport want to bury all of it.",
+ "parts": [
+  { "title": "The leg", "steps": [
+   {"do": "Bring a pick and two dwarven ales to Diggs Duggun", "at": [["Diggs Duggun", "beholder", [1262, -545]]], "say": ["Hail, Diggs Duggun", "What boon?"], "give": ["Pick", "Dwarven Ale"], "get": ["A Dusty Old Leg Bone"], "note": "The ales must not be in a stack. Both are sold in Kaladim, by the bank."},
+   {"do": "Give the leg to Valeron Dushire", "at": [["Valeron Dushire", "freportn", [229, -183]]], "say": ["Hail, Valeron Dushire", "Who is Diggs Duggun?", "What hero?", "I accept."], "give": ["A Dusty Old Leg Bone"], "get": ["A Dusty Old Leg Bone"], "note": "The guildmaster of the paladins. You get the bone back."}
+  ] },
+  { "title": "The rest of the hero", "steps": [
+   {"do": "Pick up the skull in [Meldrath's room]", "at": [["", "steamfont", [1690, -2209]]], "get": ["Dusty Old Skull"], "note": "All the bones are small bags on the ground, and come back every 20 minutes."},
+   {"do": "Pick up the ribs in [Mistmoore]", "at": [["", "mistmoore"]], "get": ["Dusty Ribcage"], "note": "In the room with the fountain."},
+   {"do": "Pick up the backbone in [Unrest]", "at": [["", "unrest"]], "get": ["A Dusty Old Backbone"], "note": "In the pit of the ghost room, by Garanel Rucksif."},
+   {"do": "Pick up the sword in [the mines of Kaladim]", "at": [["", "kaladimb", [761, 291]]], "get": ["A Dusty Broken Sword"], "note": "In the water."},
+   {"do": "Pick up the finger bones in [Kedge Keep]", "at": [["", "kedge", [-150, 127]]], "get": ["Dusty Old Finger Bones"], "note": "In the room of Phinigel Autropos, in a hollow half way down the south wall, left of a large rock."},
+   {"do": "Pick up the jawbone in [Everfrost]", "at": [["", "everfrost", [4535, -5235]]], "get": ["A Dusty Old Jawbone"], "note": "In the ice cave under water, below the third emblem on the wall."},
+   {"do": "Pick up the shield by [Erudin]", "at": [["", "erudnext", [-605, -725]]], "get": ["A Dusty Broken Shield"], "note": "By the south cliff along the water."}
+  ] },
+  { "title": "The coffin", "steps": [
+   {"do": "Ask Ping Fuzzlecutter for the gem bag", "at": [["Ping Fuzzlecutter", "freportw", [-269, 535]]], "say": ["What components?"], "get": ["Empty Gem Bag"], "note": "Outside West Freeport. Valeron sends you there if you say: I have all the bones."},
+   {"do": "Give a fire emerald to Drake Mountainstorm", "at": [["Drake Mountainstorm", "firiona", [-3634, 2404]]], "give": ["Fire Emerald"], "get": ["A Special Fire Emerald"]},
+   {"do": "Fill the bag and give it to Ping Fuzzlecutter", "at": [["Ping Fuzzlecutter", "freportw", [-269, 535]]], "give": ["Full Gem Bag"], "get": ["Gem Encrusted Casket"], "note": "Diamond, star ruby, pearl, sapphire, fire opal, the special fire emerald and two enchanted platinum bars that are not stacked. Combine."}
+  ] },
+  { "title": "The burial", "steps": [
+   {"do": "Put all eight in the casket and give it to Simon Aldicott", "at": [["Simon Aldicott", "commons", [268, 2906]]], "say": ["Hail, Simon Aldicott", "What funeral service?"], "give": ["A Gem Encrusted Casket"], "note": "Combine first. A tortured revenant rises and attacks at once."},
+   {"do": "Kill [the revenant] for the ash", "at": [["Simon Aldicott", "commons", [268, 2906]]], "get": ["Revenant Ash"], "note": "It cannot be slowed down, and takes a lot of killing."},
+   {"do": "Give the ash to Simon Aldicott", "at": [["Simon Aldicott", "commons", [268, 2906]]], "give": ["Revenant Ash"], "get": ["Spell: Divine Might"], "note": "The Knights of Truth and the priests of Marr will like you better, and the militia of Freeport less."}
+  ] }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-songweavers",
+ "name": "Guild Summons - Songweavers",
+ "also": ["Sylia Windlehands", "Kelethin Bard", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Bard"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Sylia Windlehands", "gfaydark"],
+ "rewards": ["Faded Brown Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Songweavers",
+ "checked": "2026-12-30",
+ "about": "The letter a new bard in Kelethin carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Sylia Windlehands", "at": [["Sylia Windlehands", "gfaydark", [-253, 242]]], "say": ["Hail, Sylia Windlehands"], "give": ["A tattered note"], "get": ["Faded Brown Tunic*"], "note": "Up in the trees, in the hall of the bards. The Songweavers will like you better."}
+  ] }
+ ]
+}

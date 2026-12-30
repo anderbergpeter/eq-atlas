@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-shrine-of-bertoxxulous-enchanter",
+ "name": "Guild Summons - Shrine of Bertoxxulous Enchanter",
+ "also": ["Reania Jukle", "Qeynos Enchanter", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Reania Jukle", "qcat"],
+ "rewards": ["Dirty Purple Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Shrine_of_Bertoxxulous_Enchanter",
+ "checked": "2026-12-30",
+ "about": "The letter a new enchanter in Qeynos carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Reania Jukle", "at": [["Reania Jukle", "qcat", [393, -389]]], "say": ["Hail, Reania Jukle"], "give": ["A tattered note"], "get": ["Dirty Purple Robe*"], "note": "Followers of Bertoxxulous. In the catacombs under the city. The Bloodsabers and the corrupt guards will like you better."}
+  ] }
+ ]
+}

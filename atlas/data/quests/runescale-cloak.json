@@ -1,0 +1,24 @@
+{
+ "id": "runescale-cloak",
+ "name": "Runescale Cloak",
+ "also": ["Vilissia", "Rune of Scale", "Lizardscale Cloak"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "28+",
+ "era": "Classic",
+ "start": ["Vilissia", "soltemple"],
+ "rewards": ["Runescale Cloak"],
+ "source": "https://wiki.project1999.com/Runescale_Cloak_Quest",
+ "checked": "2026-12-30",
+ "about": "Vilissia sews a cloak for wizards from the cloak of a lizard and three runes from three crocodiles.",
+ "parts": [
+  { "title": "The cloak", "steps": [
+   {"do": "Talk to Vilissia", "at": [["Vilissia", "soltemple", [434, -80]]], "say": ["Hail, Vilissia", "What runescale cloak?", "I am interested in the cloak."]},
+   {"do": "Kill Tae Ew Templar for the cloak", "at": [["Tae Ew Templar", "cazicthule", [302, 404]]], "get": ["Lizardscale Cloak"], "note": "In the throne room."},
+   {"do": "Kill a saltwater croc for the first rune", "at": [["a saltwater croc", "guktop", [1661, 470]]], "get": ["Rune of Scale"]},
+   {"do": "Kill a deepwater caiman or crocodile for the second rune", "at": [["a deepwater caiman", "oasis"]], "get": ["Rune of Scale"]},
+   {"do": "Kill a firescale crocodile for the third rune", "at": [["a firescale crocodile", "lavastorm", [1290, -636]]], "get": ["Rune of Scale"], "note": "In the far north east corner."},
+   {"do": "Give the cloak and three runes to Vilissia", "at": [["Vilissia", "soltemple", [434, -80]]], "give": ["Lizardscale Cloak", "Rune of Scale"], "get": ["Runescale Cloak"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ]
+}

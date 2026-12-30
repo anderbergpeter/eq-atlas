@@ -1,0 +1,24 @@
+{
+ "id": "keloreks-scales",
+ "name": "Kelorek's Scales",
+ "also": ["Qarrgy Scallopgobbler", "Kelorek`Dar", "Sea Dragonscale Bracer"],
+ "kind": "quest",
+ "classes": ["Bard", "Cleric", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Shaman", "Warrior"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Qarrgy Scallopgobbler", "cobaltscar"],
+ "rewards": ["Sea Dragonscale Bracer"],
+ "source": "https://wiki.project1999.com/Kelorek's_Scales",
+ "checked": "2026-12-30",
+ "about": "The craftsman of the otters can still work the scales of a dragon, if someone brings him one.",
+ "parts": [
+  { "title": "The sea dragon", "steps": [
+   {"do": "Talk to Qarrgy Scallopgobbler", "at": [["Qarrgy Scallopgobbler", "cobaltscar", [-805, -399]]], "say": ["Hail, Qarrgy Scallopgobbler", "What other materials?", "Sea Dragon Scales"], "note": "In the westernmost camp of the otters."},
+   {"do": "Kill Kelorek`Dar for the Sea Dragon Scales", "at": [["Kelorek`Dar", "cobaltscar"]], "get": ["Sea Dragon Scales"], "note": "A dragon in the bay, a fight for a raid."},
+   {"do": "Kill the siren priestesses of the [Siren's Grotto] for an Ornately Runed Shell Necklace", "at": [["", "sirens"], ["a siren enticer", "cobaltscar", [-836, 1301]]], "get": ["Ornately Runed Shell Necklace"], "note": "Rare. The enticers have it too."},
+   {"do": "Get a Fine Plate Bracer from a smith and go to [Qarrgy Scallopgobbler]", "at": [["Qarrgy Scallopgobbler", "cobaltscar", [-805, -399]]], "get": ["Fine Plate Bracer"], "note": "Smithing, trivial at 168."},
+   {"do": "Give all three to Qarrgy Scallopgobbler", "at": [["Qarrgy Scallopgobbler", "cobaltscar", [-805, -399]]], "give": ["Sea Dragon Scales", "Ornately Runed Shell Necklace", "Fine Plate Bracer"], "get": ["Sea Dragonscale Bracer"]}
+  ] }
+ ],
+ "unsure": "The wiki names a neriad weaver as the one with the necklace on one page, and priestesses and enticers on another."
+}

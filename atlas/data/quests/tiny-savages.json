@@ -1,0 +1,23 @@
+{
+ "id": "tiny-savages",
+ "name": "Tiny Savages",
+ "also": ["Yetarr", "Royal Scribe Kaavin", "Grand Huntsman Darral"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Yetarr", "kael"],
+ "rewards": ["Coldain Skin Gloves", "Coldain Skin Boots"],
+ "source": "https://wiki.project1999.com/Tiny_Savages",
+ "checked": "2026-12-30",
+ "about": "A lord at the court of Kael wants the wise men around the Dain dead.",
+ "parts": [
+  { "title": "Two heads from the keep", "steps": [
+   {"do": "Talk to Yetarr", "at": [["Yetarr", "kael", [-1419, 1820]]], "say": ["Hail, Yetarr", "What about the dragons?", "What about the Coldain?", "What kromrif?", "I will assassinate."], "note": "In the throne room."},
+   {"do": "Kill Royal Scribe Kaavin for his head", "at": [["Royal Scribe Kaavin", "thurgadinb", [681, -88]]], "get": ["Head of the Royal Scribe"], "optional": "one"},
+   {"do": "Give the Head of the Royal Scribe to Yetarr", "at": [["Yetarr", "kael", [-1419, 1820]]], "give": ["Head of the Royal Scribe"], "get": ["Coldain Skin Gloves"], "optional": "one"},
+   {"do": "Kill Grand Huntsman Darral for his head", "at": [["Grand Huntsman Darral", "thurgadinb", [660, 111]]], "get": ["Head of the Huntsman"], "optional": "one"},
+   {"do": "Give the Head of the Huntsman to Yetarr", "at": [["Yetarr", "kael", [-1419, 1820]]], "give": ["Head of the Huntsman"], "get": ["Coldain Skin Boots"], "optional": "one"}
+  ] }
+ ]
+}

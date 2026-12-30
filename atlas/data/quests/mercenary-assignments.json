@@ -1,0 +1,20 @@
+{
+ "id": "mercenary-assignments",
+ "name": "Mercenary Assignments",
+ "also": ["Sentry Kcor", "Staff Sergeant Drioc", "Mercenary Assingment"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "45+",
+ "era": "Velious",
+ "start": ["Sentry Kcor", "skyshrine"],
+ "rewards": ["Standing with the dragons", "Coin"],
+ "source": "https://wiki.project1999.com/Mercenary_Assignments_Quest",
+ "checked": "2026-12-30",
+ "about": "The giants hire others to do their work. The dragons want to know whom.",
+ "parts": [
+  { "title": "A list of names", "steps": [
+   {"do": "Kill Staff Sergeant Drioc for the Mercenary Assignment", "at": [["Staff Sergeant Drioc", "kael", [-320, 1364]]], "get": ["Mercenary Assingment"], "note": "In Kael Drakkel. The name of the paper is misspelled in the game."},
+   {"do": "Give the Mercenary Assignment to Sentry Kcor", "at": [["Sentry Kcor", "skyshrine", [49, -637]]], "give": ["Mercenary Assingment"], "get": ["Standing with the dragons", "Coin"]}
+  ] }
+ ]
+}

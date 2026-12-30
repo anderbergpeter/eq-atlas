@@ -1,0 +1,31 @@
+{
+ "id": "warrior-armor-kael",
+ "name": "Warrior Armor of Kael Drakkel",
+ "also": ["Kragek Thunderforge", "Kael Drakkel Armor", "Warrior Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Kragek Thunderforge", "kael"],
+ "rewards": ["Warlord's Crown", "Warlord's Breastplate", "Warlord's Vambraces", "Warlord's Bracer", "Warlord's Gauntlets", "Warlord's Greaves", "Warlord's Boots"],
+ "source": "https://wiki.project1999.com/Warrior_Kael_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The storm giants of Kael Drakkel make a set of armor for each class. Bring old armor from the Temple of Veeshan and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Kragek Thunderforge", "at": [["Kragek Thunderforge", "kael", [-1767, 1580]]], "say": ["Hail, Kragek Thunderforge"], "note": "In the rooms behind the throne. You must be an ally of King Tormax and the storm giants."},
+   {"do": "Collect the old armor in the west wing of the [Temple of Veeshan]", "at": [["", "templeveeshan"], ["an onyx sky drake", "templeveeshan", [-1079, -297]], ["a lava dancer", "templeveeshan", [-1130, 1221]]], "get": ["Ancient Tarnished Plate Helmet", "Ancient Tarnished Breastplate", "Ancient Tarnished Vambraces", "Ancient Tarnished Plate Bracelet", "Ancient Tarnished Plate Gauntlets", "Ancient Tarnished Greaves", "Ancient Tarnished Plate Boots"], "note": "The old armor drops from the drakes and guardians of the west wing. A place for a raid."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Coral", "Flawless Diamond", "Flawed Emerald", "Crushed Flame Emerald", "Crushed Topaz", "Flawed Sea Sapphire", "Crushed Black Marble"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Ancient Tarnished Plate Helmet and three Crushed Coral to Kragek Thunderforge", "at": [["Kragek Thunderforge", "kael", [-1767, 1580]]], "give": ["Ancient Tarnished Plate Helmet", "Crushed Coral"], "get": ["Warlord's Crown"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The chest piece: give the Ancient Tarnished Breastplate and three Flawless Diamond to Kragek Thunderforge", "at": [["Kragek Thunderforge", "kael", [-1767, 1580]]], "give": ["Ancient Tarnished Breastplate", "Flawless Diamond"], "get": ["Warlord's Breastplate"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The arms: give the Ancient Tarnished Vambraces and three Flawed Emerald to Kragek Thunderforge", "at": [["Kragek Thunderforge", "kael", [-1767, 1580]]], "give": ["Ancient Tarnished Vambraces", "Flawed Emerald"], "get": ["Warlord's Vambraces"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The wrist: give the Ancient Tarnished Plate Bracelet and three Crushed Flame Emerald to Kragek Thunderforge", "at": [["Kragek Thunderforge", "kael", [-1767, 1580]]], "give": ["Ancient Tarnished Plate Bracelet", "Crushed Flame Emerald"], "get": ["Warlord's Bracer"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The gloves: give the Ancient Tarnished Plate Gauntlets and three Crushed Topaz to Kragek Thunderforge", "at": [["Kragek Thunderforge", "kael", [-1767, 1580]]], "give": ["Ancient Tarnished Plate Gauntlets", "Crushed Topaz"], "get": ["Warlord's Gauntlets"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The legs: give the Ancient Tarnished Greaves and three Flawed Sea Sapphire to Kragek Thunderforge", "at": [["Kragek Thunderforge", "kael", [-1767, 1580]]], "give": ["Ancient Tarnished Greaves", "Flawed Sea Sapphire"], "get": ["Warlord's Greaves"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The boots: give the Ancient Tarnished Plate Boots and three Crushed Black Marble to Kragek Thunderforge", "at": [["Kragek Thunderforge", "kael", [-1767, 1580]]], "give": ["Ancient Tarnished Plate Boots", "Crushed Black Marble"], "get": ["Warlord's Boots"], "note": "One old piece and three gems of the same kind."}
+  ] }
+ ],
+ "unsure": "The wiki does not have the talk with Kragek Thunderforge, so only the hail is given here."
+}

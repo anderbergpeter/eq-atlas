@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-dismal-rage-wizard",
+ "name": "Guild Summons - Dismal Rage Wizard",
+ "also": ["Nexvok Thirod", "Freeport Wizard", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Nexvok Thirod", "freporte"],
+ "rewards": ["Dark Stained Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Dismal_Rage_Wizard",
+ "checked": "2026-12-30",
+ "about": "The letter a new wizard in Freeport carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Nexvok Thirod", "at": [["Nexvok Thirod", "freporte", [-51, -248]]], "say": ["Hail, Nexvok Thirod"], "give": ["A tattered note"], "get": ["Dark Stained Robe*"], "note": "Followers of Innoruuk. In the sewers. The Dismal Rage will like you better."}
+  ] }
+ ]
+}

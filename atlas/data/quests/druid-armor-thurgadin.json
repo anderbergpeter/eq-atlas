@@ -1,0 +1,30 @@
+{
+ "id": "druid-armor-thurgadin",
+ "name": "Druid Armor of Thurgadin",
+ "also": ["Cobi Frostbeard", "Thurgadin Armor", "Druid Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Druid"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Cobi Frostbeard", "thurgadina"],
+ "rewards": ["Rowyl's Circlet of Nature", "Rowyl's Chestguard of Nature", "Rowyl's Vambraces of Nature", "Rowyl's Bracer of Nature", "Rowyl's Gauntlets of Nature", "Rowyl's Greaves of Nature", "Rowyl's Boots of Nature"],
+ "source": "https://wiki.project1999.com/Druid_Thurgadin_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The Coldain of Thurgadin make a set of armor for each class. Bring old armor from the giants of Kael Drakkel and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Cobi Frostbeard", "at": [["Cobi Frostbeard", "thurgadina", [-114, 219]]], "say": ["Hail, Cobi Frostbeard", "I call myself a druid"], "note": "You must be kindly or better with the Coldain."},
+   {"do": "Collect the old armor from the giants of [Kael Drakkel]", "at": [["", "kael"], ["Adjutant Cryyrn", "kael", [1795, 1148]], ["Armor of Zek", "kael", [2709, 1280]]], "get": ["Eroded Leather Cap", "Eroded Leather Tunic", "Eroded Leather Sleeves", "Eroded Leather Bracelet", "Eroded Leather Gloves", "Eroded Leather Leggings", "Eroded Leather Boots"], "note": "The old armor drops from the stronger giants of Kael: the adjutants, the guardians, protectors and armors of Zek."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Onyx Sapphire", "Black Marble", "Jaundice Gem", "Crushed Opal", "Crushed Lava Ruby", "Chipped Onyx Sapphire", "Crushed Flame Emerald"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Eroded Leather Cap and three Crushed Onyx Sapphire to Cobi Frostbeard", "at": [["Cobi Frostbeard", "thurgadina", [-114, 219]]], "give": ["Eroded Leather Cap", "Crushed Onyx Sapphire"], "get": ["Rowyl's Circlet of Nature"], "note": "One old piece and three gems of the same kind.", "say": ["What cap?"]},
+   {"do": "The chest piece: give the Eroded Leather Tunic and three Black Marble to Cobi Frostbeard", "at": [["Cobi Frostbeard", "thurgadina", [-114, 219]]], "give": ["Eroded Leather Tunic", "Black Marble"], "get": ["Rowyl's Chestguard of Nature"], "note": "One old piece and three gems of the same kind.", "say": ["What tunic?"]},
+   {"do": "The arms: give the Eroded Leather Sleeves and three Jaundice Gem to Cobi Frostbeard", "at": [["Cobi Frostbeard", "thurgadina", [-114, 219]]], "give": ["Eroded Leather Sleeves", "Jaundice Gem"], "get": ["Rowyl's Vambraces of Nature"], "note": "One old piece and three gems of the same kind.", "say": ["What sleeves?"]},
+   {"do": "The wrist: give the Eroded Leather Bracelet and three Crushed Opal to Cobi Frostbeard", "at": [["Cobi Frostbeard", "thurgadina", [-114, 219]]], "give": ["Eroded Leather Bracelet", "Crushed Opal"], "get": ["Rowyl's Bracer of Nature"], "note": "One old piece and three gems of the same kind.", "say": ["What bracers?"]},
+   {"do": "The gloves: give the Eroded Leather Gloves and three Crushed Lava Ruby to Cobi Frostbeard", "at": [["Cobi Frostbeard", "thurgadina", [-114, 219]]], "give": ["Eroded Leather Gloves", "Crushed Lava Ruby"], "get": ["Rowyl's Gauntlets of Nature"], "note": "One old piece and three gems of the same kind.", "say": ["What gloves?"]},
+   {"do": "The legs: give the Eroded Leather Leggings and three Chipped Onyx Sapphire to Cobi Frostbeard", "at": [["Cobi Frostbeard", "thurgadina", [-114, 219]]], "give": ["Eroded Leather Leggings", "Chipped Onyx Sapphire"], "get": ["Rowyl's Greaves of Nature"], "note": "One old piece and three gems of the same kind.", "say": ["What leggings?"]},
+   {"do": "The boots: give the Eroded Leather Boots and three Crushed Flame Emerald to Cobi Frostbeard", "at": [["Cobi Frostbeard", "thurgadina", [-114, 219]]], "give": ["Eroded Leather Boots", "Crushed Flame Emerald"], "get": ["Rowyl's Boots of Nature"], "note": "One old piece and three gems of the same kind.", "say": ["What boots?"]}
+  ] }
+ ]
+}

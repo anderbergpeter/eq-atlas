@@ -1,0 +1,22 @@
+{
+ "id": "tibrinns-staff",
+ "name": "Tibrinn's Quest",
+ "also": ["Tibrinn Ember", "Sap Sheen Staff", "Slime Crystal Staff", "Grazhak the Berzerker", "King Xorbb"],
+ "kind": "quest",
+ "classes": ["Druid"],
+ "level": "30+",
+ "era": "Classic",
+ "start": ["Tibrinn Ember", "rathemtn"],
+ "rewards": ["Sap Sheen Staff"],
+ "source": "https://wiki.project1999.com/Tibrinn's_Quest",
+ "checked": "2026-12-30",
+ "about": "Beside Solvedi stands another druid, who wants the belt of an orc and the staff of a king of beholders. It is a high price for a staff that roots.",
+ "parts": [
+  { "title": "Two rare things", "steps": [
+   {"do": "Kill Grazhak the Berzerker for the girth", "at": [["Grazhak the Berzerker", "rathemtn", [2849, -492]]], "get": ["Mithril Plated Girth"], "note": "Level 31, every two hours. The girth is the rarer of what he has."},
+   {"do": "Kill King Xorbb for the staff", "at": [["King Xorbb", "beholder", [672, -207]], ["King Xorbb", "beholder", [867, -920]]], "get": ["Slime Crystal Staff"], "note": "Level 35. Very rare."},
+   {"do": "Give the girth and staff to Tibrinn Ember", "at": [["Tibrinn Ember", "rathemtn", [5251, 1637]]], "say": ["Hail, Tibrinn Ember"], "give": ["Mithril Plated Girth", "Slime Crystal Staff"], "get": ["Sap Sheen Staff"]}
+  ] }
+ ],
+ "unsure": "The wiki has nothing of what Tibrinn says."
+}

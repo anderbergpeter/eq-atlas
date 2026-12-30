@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-dismal-rage-cleric",
+ "name": "Guild Summons - Dismal Rage Cleric",
+ "also": ["Venox Tarkog", "Freeport Cleric", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Venox Tarkog", "freporte"],
+ "rewards": ["Faded Crimson Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Dismal_Rage_Cleric",
+ "checked": "2026-12-30",
+ "about": "The letter a new cleric in Freeport carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Venox Tarkog", "at": [["Venox Tarkog", "freporte", [-18, -198]]], "say": ["Hail, Venox Tarkog"], "give": ["A tattered note"], "get": ["Faded Crimson Tunic*"], "note": "Followers of Innoruuk. In the sewers. The Dismal Rage will like you better."}
+  ] }
+ ]
+}

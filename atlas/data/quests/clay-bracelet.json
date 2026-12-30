@@ -1,0 +1,24 @@
+{
+ "id": "clay-bracelet",
+ "name": "Clay Bracelet",
+ "also": ["Joyce", "Rune of Clay", "Bindlegrob", "Sindlegrob", "Findlegrob"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Joyce", "soltemple"],
+ "rewards": ["Clay Bracelet"],
+ "source": "https://wiki.project1999.com/Clay_Bracelet_Quest",
+ "checked": "2026-12-30",
+ "about": "A rune of clay is broken in four. Three gnomes and a goblin hold the pieces.",
+ "parts": [
+  { "title": "The parts", "steps": [
+   {"do": "Talk to Joyce", "at": [["Joyce", "soltemple", [433, 77]]], "say": ["Hail, Joyce", "What clay bracelet?", "I am interested in the bracelet"], "note": "On the balcony in the temple, up the stairs behind a side door in the row of small rooms."},
+   {"do": "Kill Findlegrob for the top of the rune", "at": [["Findlegrob", "rathemtn", [2007, 740]]], "get": ["Rune of Clay"], "note": "Three gnomes in Rathe have one piece each."},
+   {"do": "Kill Bindlegrob for the right piece", "at": [["Bindlegrob", "rathemtn", [-456, -2304]]], "get": ["Rune of Clay"], "note": "Shares a tower with the next gnome, and they help each other."},
+   {"do": "Kill Sindlegrob for the left piece", "at": [["Sindlegrob", "rathemtn", [-477, -2284]]], "get": ["Rune of Clay"]},
+   {"do": "Kill a goblin headmaster for the bottom", "at": [["a goblin headmaster", "oot", [-1206, -8574]]], "get": ["Rune of Clay"], "note": "On the ninth island, by the Oracle of K`Arnon."},
+   {"do": "Give the four things to Joyce", "at": [["Joyce", "soltemple", [433, 77]]], "give": ["Rune of Clay"], "get": ["Clay Bracelet"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ]
+}

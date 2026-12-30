@@ -1,0 +1,30 @@
+{
+ "id": "the-orc-impaler",
+ "name": "The Orc Impaler",
+ "also": ["Morin Shadowbane", "Bryn Fynndel", "Glidara Myllar", "Shadowman Leader", "ghoul boss"],
+ "kind": "quest",
+ "classes": ["Ranger"],
+ "level": "35+",
+ "era": "Classic",
+ "start": ["Morin Shadowbane", "kithicor"],
+ "rewards": ["Orc Impaler"],
+ "source": "https://wiki.project1999.com/The_Orc_Impaler",
+ "checked": "2026-12-30",
+ "about": "The trail of the ghoul messenger leads to Lesser Faydark, where shadowed men have started to walk among the trees with a book of codes.",
+ "parts": [
+  { "title": "The code book", "steps": [
+   {"do": "Do Morin's Sword for [Morin Shadowbane]", "at": [["Morin Shadowbane", "kithicor", [1522, 2315]]], "optional": true},
+   {"do": "Talk to Bryn Fynndel", "at": [["Bryn Fynndel", "lfaydark", [-320, 1280]]], "say": ["Morin sent me", "How are the shadowed men involved?"], "note": "By the camp of the rangers. A hail does nothing."},
+   {"do": "Kill the Shadowman Leader for the book", "at": [["Shadowman Leader", "lfaydark", [1800, -400]]], "get": ["Shadowed Code Book"], "note": "Level 31 to 35, by the north wall. About 25 minutes between them, and sometimes a normal shadowed man comes instead."},
+   {"do": "Give the code book to Bryn Fynndel", "at": [["Bryn Fynndel", "lfaydark", [-320, 1280]]], "give": ["Shadowed Code Book"], "get": ["Note to Glidara"], "note": "Glidara now comes by the marker of the undead."}
+  ] },
+  { "title": "The ghoul boss", "steps": [
+   {"do": "Give the note to Glidara Myllar", "at": [["Glidara Myllar", "lfaydark", [63, 2557]]], "give": ["Note to Glidara"], "get": ["Glidara's Ring"]},
+   {"do": "Kill [the ghoul boss] for the log book", "at": [["ghoul boss", "lfaydark", [43, 2261]]], "get": ["Ghoul Boss' Log Book"], "note": "A rare one in the place of a skeleton by the marker, and looks like one. You can have the book before you start."},
+   {"do": "Give the ring and the log book to Glidara Myllar", "at": [["Glidara Myllar", "lfaydark", [63, 2557]]], "give": ["Glidara's Ring", "Ghoul Boss' Log Book"], "get": ["Sealed Ghoul Boss' Log Book"]},
+   {"do": "Give the sealed book to Morin Shadowbane", "at": [["Morin Shadowbane", "kithicor", [1522, 2315]]], "give": ["Sealed Ghoul Boss' Log Book"], "get": ["Orders for Bryn"]},
+   {"do": "Give the orders to Bryn Fynndel", "at": [["Bryn Fynndel", "lfaydark", [-320, 1280]]], "give": ["Orders for Bryn"], "get": ["Orc Impaler"]}
+  ] }
+ ],
+ "unsure": "The wiki does not give the real name of the note from Bryn."
+}

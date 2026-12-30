@@ -1,0 +1,21 @@
+{
+ "id": "the-lost-tome",
+ "name": "The Lost Tome",
+ "also": ["a mosscovered treant", "Jaelk", "Lararith", "Oglard", "Jualicn", "Chord of Vines"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["a mosscovered treant", "growthplane"],
+ "rewards": ["Chord of Vines"],
+ "source": "https://wiki.project1999.com/The_Lost_Tome",
+ "checked": "2026-12-30",
+ "about": "A treant has looked for a book of summoning for longer than it can remember. The dragons of Skyshrine have it, in four parts.",
+ "parts": [
+  { "title": "Four tomes", "steps": [
+   {"do": "Talk to a mosscovered treant", "at": [["a mosscovered treant", "growthplane", [1720, -1751]]], "say": ["Hail, a mosscovered treant", "What searching?", "What knowledge?", "What went wrong?", "What answer?", "I will look.", "What journey?"], "note": "In the Plane of Growth."},
+   {"do": "Kill Jaelk or [Lararith|1] for the tomes", "at": [["Jaelk", "skyshrine", [848, -693]], ["Lararith", "skyshrine", [245, -801]]], "get": ["Tome of Elemental Cognizance", "Tome of Elemental Contemplation", "Tome of Elemental Thought", "Tome of Elemental Understanding"], "note": "In Skyshrine. Both can have any of the four, one or so at a time. Oglard, Ralgyn and Jualicn can have some of them."},
+   {"do": "Give the four tomes to a mosscovered treant", "at": [["a mosscovered treant", "growthplane", [1720, -1751]]], "give": ["Tome of Elemental Cognizance", "Tome of Elemental Contemplation", "Tome of Elemental Thought", "Tome of Elemental Understanding"], "get": ["Chord of Vines"]}
+  ] }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "the-gift-box",
+ "name": "The Gift Box",
+ "also": ["Peachy D`Vicci", "Bob the Painter", "Posie the Librarian", "Funny Money", "Words of Wealth", "Twisted Druid Doll", "Sly Summoner Doll", "A Maleficent Necromancer Doll", "Mad Monkey Doll", "A Mischievous Dazzler Doll", "A Wily Warlock Doll", "Shamanistic Shenannigan Doll", "A Crazy Cleric Doll"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Peachy D`Vicci", "mischiefplane"],
+ "rewards": ["Black Gift Box", "Blue Gift Box", "Green Gift Box", "Grey Gift Box", "Purple Gift Box", "Red Gift Box", "Silver Gift Box", "White Gift Box", "Frostmaidens Idol", "Twisted Druid Doll", "Sly Summoner Doll", "A Maleficent Necromancer Doll", "Mad Monkey Doll", "A Mischievous Dazzler Doll", "A Wily Warlock Doll", "Shamanistic Shenannigan Doll", "A Crazy Cleric Doll"],
+ "source": "https://wiki.project1999.com/The_Gift_Box",
+ "checked": "2026-12-30",
+ "about": "Peachy sells presents, but only for funny money. The money is made of wealthy words and something silly.",
+ "parts": [
+  { "title": "The pot of gold", "steps": [
+   {"do": "Kill the gorillas of the [Plane of Mischief] for A Library Card", "at": [["", "mischiefplane"]], "get": ["A Library Card"]},
+   {"do": "Give A Library Card to Posie the Librarian", "at": [["Posie the Librarian", "mischiefplane", [197, -1015]]], "give": ["A Library Card"], "get": ["Book of Mischief"]},
+   {"do": "Kill the creatures of the [Plane of Mischief] for the four page parts", "at": [["", "mischiefplane"]], "get": ["Words of Wealth: Top Left", "Words of Wealth: Top Right", "Words of Wealth: Bottom Left", "Words of Wealth: Bottom Right"], "note": "They drop here and there."},
+   {"do": "Combine the four parts in the book and go to [Bob the Painter]", "at": [["Bob the Painter", "mischiefplane", [15, -450]]], "give": ["Words of Wealth: Top Left", "Words of Wealth: Top Right", "Words of Wealth: Bottom Left", "Words of Wealth: Bottom Right"], "get": ["Words of Wealth"], "note": "This cannot fail. The book is not used up."},
+   {"do": "Give Words of Wealth to Bob the Painter", "at": [["Bob the Painter", "mischiefplane", [15, -450]]], "give": ["Words of Wealth"], "get": ["Empty Pot of Gold"]}
+  ] },
+  { "title": "Funny money", "steps": [
+   {"do": "Make a thing of two thrones with the deck of [Ferjeneror]", "at": [["Ferjeneror", "mischiefplane"]], "note": "Anything from the Deck of Spontaneous Generation that takes two thrones will do. So do the Vambraces of Distraction and the Mask of Melodies. You need two such things in all."},
+   {"do": "Combine the thing and new Words of Wealth in the pot by [Peachy D`Vicci]", "at": [["Peachy D`Vicci", "mischiefplane", [-341, -363]]], "give": ["Words of Wealth"], "get": ["Funny Money"], "note": "Do it twice, since a box costs two."},
+   {"do": "Give two Funny Money to Peachy D`Vicci", "at": [["Peachy D`Vicci", "mischiefplane", [-341, -363]]], "give": ["Funny Money"], "get": ["Black Gift Box", "Blue Gift Box", "Green Gift Box", "Grey Gift Box", "Purple Gift Box", "Red Gift Box", "Silver Gift Box", "White Gift Box", "Frostmaidens Idol"], "note": "Not in a stack, and give both yourself. You get one box of a color by chance, or now and then the idol."}
+  ] },
+  { "title": "What is in the box", "steps": [
+   {"do": "Open the Black Gift Box by [Peachy D`Vicci]", "at": [["Peachy D`Vicci", "mischiefplane", [-341, -363]]], "give": ["Black Gift Box"], "get": ["Twisted Druid Doll"], "optional": "one", "note": "Five dolls in each box."},
+   {"do": "Open the Blue Gift Box by [Peachy D`Vicci]", "at": [["Peachy D`Vicci", "mischiefplane", [-341, -363]]], "give": ["Blue Gift Box"], "get": ["Sly Summoner Doll"], "optional": "one", "note": "Five dolls in each box."},
+   {"do": "Open the Green Gift Box by [Peachy D`Vicci]", "at": [["Peachy D`Vicci", "mischiefplane", [-341, -363]]], "give": ["Green Gift Box"], "get": ["A Maleficent Necromancer Doll"], "optional": "one", "note": "Five dolls in each box."},
+   {"do": "Open the Grey Gift Box by [Peachy D`Vicci]", "at": [["Peachy D`Vicci", "mischiefplane", [-341, -363]]], "give": ["Grey Gift Box"], "get": ["Mad Monkey Doll"], "optional": "one", "note": "Five dolls in each box."},
+   {"do": "Open the Purple Gift Box by [Peachy D`Vicci]", "at": [["Peachy D`Vicci", "mischiefplane", [-341, -363]]], "give": ["Purple Gift Box"], "get": ["A Mischievous Dazzler Doll"], "optional": "one", "note": "Five dolls in each box."},
+   {"do": "Open the Red Gift Box by [Peachy D`Vicci]", "at": [["Peachy D`Vicci", "mischiefplane", [-341, -363]]], "give": ["Red Gift Box"], "get": ["A Wily Warlock Doll"], "optional": "one", "note": "Five dolls in each box."},
+   {"do": "Open the Silver Gift Box by [Peachy D`Vicci]", "at": [["Peachy D`Vicci", "mischiefplane", [-341, -363]]], "give": ["Silver Gift Box"], "get": ["Shamanistic Shenannigan Doll"], "optional": "one", "note": "Five dolls in each box."},
+   {"do": "Open the White Gift Box by [Peachy D`Vicci]", "at": [["Peachy D`Vicci", "mischiefplane", [-341, -363]]], "give": ["White Gift Box"], "get": ["A Crazy Cleric Doll"], "optional": "one", "note": "Five dolls in each box."}
+  ] }
+ ]
+}

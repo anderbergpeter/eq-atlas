@@ -1,0 +1,23 @@
+{
+ "id": "grims-tiger-revenge",
+ "name": "Grim's Tiger Revenge",
+ "also": ["Grim Oakfist", "Collar of Neshika", "Eenot", "Reggit", "Kobb"],
+ "kind": "quest",
+ "classes": ["Monk"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Grim Oakfist", "kithicor"],
+ "rewards": ["Collar of Neshika"],
+ "source": "https://wiki.project1999.com/Grim's_Tiger_Revenge",
+ "checked": "2026-12-30",
+ "about": "A season ago three tigers took the family of a monk from Freeport. The rangers of the forest watch him, so somebody else must go.",
+ "parts": [
+  { "title": "Three tigers", "steps": [
+   {"do": "Talk to Grim Oakfist", "at": [["Grim Oakfist", "kithicor", [1148, -680]]], "say": ["Hail, Grim Oakfist", "What mission in the woods?", "I am a fellow monk"], "note": "In the first inn on the left when you come from the Commonlands. Two others stand there at times instead. The tigers come once you have talked, and he waits only until morning."},
+   {"do": "Kill Eenot for the pelt", "at": [["Eenot", "kithicor", [-586, 877]]], "get": ["Unusual Tiger Pelt"], "note": "Level 18. All three walk about, so bring a tracker. The rangers and druids will like you less for each kill."},
+   {"do": "Kill Reggit for the pelt", "at": [["Reggit", "kithicor", [-812, 1008]]], "get": ["Peculiar Tiger Pelt"], "note": "Level 23."},
+   {"do": "Kill Kobb for the pelt", "at": [["Kobb", "kithicor", [1016, -618]]], "get": ["Strange Tiger Pelt"], "note": "Level 18."},
+   {"do": "Give the three pelts to Grim Oakfist", "at": [["Grim Oakfist", "kithicor", [1148, -680]]], "give": ["Unusual Tiger Pelt", "Peculiar Tiger Pelt", "Strange Tiger Pelt"], "get": ["Collar of Neshika"], "note": "The Ashen Order and the Silent Fist Clan will like you better."}
+  ] }
+ ]
+}

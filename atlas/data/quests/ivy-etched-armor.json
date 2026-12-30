@@ -1,0 +1,56 @@
+{
+ "id": "ivy-etched-armor",
+ "name": "Ivy Etched Armor Quests",
+ "also": ["Gandari", "Leaf Falldim", "Ivy Etched Tunic", "Ivy Etched Helm", "Ivy Etched Bracer", "Ivy Etched Sleeves", "Ivy Etched Boots", "Ivy Etched Gauntlets", "Ivy Etched Leggings", "Bar of Ronium", "Rune of Ivy"],
+ "kind": "quest",
+ "classes": ["Ranger"],
+ "level": "35+",
+ "era": "Classic",
+ "start": ["Gandari", "kithicor"],
+ "rewards": ["Ivy Etched Tunic", "Ivy Etched Helm", "Ivy Etched Bracer", "Ivy Etched Sleeves", "Ivy Etched Boots", "Ivy Etched Gauntlets", "Ivy Etched Leggings"],
+ "source": "https://wiki.project1999.com/Ivy_Etched_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "Two rangers in Kithicor etch leaves of ivy into steel. Seven pieces, a rune broken into four, six arrows and a bar of a metal that hardly anybody has seen. Each piece can be made on its own.",
+ "parts": [
+  { "title": "Tunic", "steps": [
+   {"do": "Kill Meldrath The Malignant for the skull", "at": [["Meldrath the Malignant", "steamfont", [1690, -2209]]], "get": ["Skull of Meldrath"], "note": "Level 35, in the caves of the minotaurs. 22 minutes."},
+   {"do": "Kill Thistle Underbrush for the right rune", "at": [["Thistle Underbrush", "lfaydark", [719, -912]], ["Thistle Underbrush", "lfaydark", [-309, 1007]]], "get": ["Right Rune of Ivy"], "note": "Level 25. Many places on the east side."},
+   {"do": "Give them and two rubies to Gandari", "at": [["Gandari", "kithicor", [1471, 2421]]], "say": ["Hail, Gandari"], "give": ["Skull of Meldrath", "Right Rune of Ivy", "Ruby"], "get": ["Ivy Etched Tunic"], "note": "Be at least indifferent, or all is lost. That holds for every piece here."}
+  ] },
+  { "title": "Helm", "steps": [
+   {"do": "Kill Tarskuk for the charm", "at": [["Tarskuk", "rathemtn", [2777, 1211]]], "get": ["Cyclops Charm"], "note": "Level 33. Runs fast."},
+   {"do": "Kill a deathly usher for the top rune", "at": [["a deathly usher", "mistmoore"]], "get": ["Top Rune of Ivy"]},
+   {"do": "Give them and a sapphire to Gandari", "at": [["Gandari", "kithicor", [1471, 2421]]], "give": ["Cyclops Charm", "Top Rune of Ivy", "Sapphire"], "get": ["Ivy Etched Helm"]}
+  ] },
+  { "title": "Bracer", "steps": [
+   {"do": "Kill Redwind for the bottom rune", "at": [["Redwind", "everfrost", [990, -5275]]], "get": ["Bottom Rune of Ivy"], "note": "Level 27, in the ruined temple with four icy orcs. Harm touches."},
+   {"do": "Kill an aqua goblin tidal lord for the ring", "at": [["an aqua goblin tidal lord", "cauldron"]], "get": ["Water Ring"]},
+   {"do": "Give them and a fire emerald to Gandari", "at": [["Gandari", "kithicor", [1471, 2421]]], "give": ["Bottom Rune of Ivy", "Water Ring", "Fire Emerald"], "get": ["Ivy Etched Bracer"]}
+  ] },
+  { "title": "Sleeves", "steps": [
+   {"do": "Kill an inferno goblin wizard for the heart", "at": [["an inferno goblin wizard", "soldunga"]], "get": ["Heart of Fire"]},
+   {"do": "Kill GrimFeather for the left rune", "at": [["GrimFeather", "northkarana", [500, -1996]]], "get": ["Left Rune of Ivy"], "note": "Level 37, fast."},
+   {"do": "Give them and two star rubies to Gandari", "at": [["Gandari", "kithicor", [1471, 2421]]], "give": ["Heart of Fire", "Left Rune of Ivy", "Star Ruby"], "get": ["Ivy Etched Sleeves"]}
+  ] },
+  { "title": "Gauntlets", "steps": [
+   {"do": "Kill Maldyn the Unkempt for a half of the bow", "at": [["Maldyn the Unkempt", "rathemtn", [15, 2085]]], "get": ["Broken Bow Part A"]},
+   {"do": "Kill Slaythe the Slayer for the other half", "at": [["Slaythe the Slayer", "gukbottom", [755, -224]]], "get": ["Broken Bow Part B"], "note": "Level 32, in the dead end north east of the jail. Not the one who is just called Slaythe."},
+   {"do": "Give the two halves to Leaf Falldim", "at": [["Leaf Falldim", "kithicor", [1394, 2288]]], "say": ["Hail, Leaf Falldim"], "give": ["Broken Bow Part A", "Broken Bow Part B"], "get": ["Ivy Etched Gauntlets"]}
+  ] },
+  { "title": "Leggings", "steps": [
+   {"do": "Kill brownie outcasts for the six arrows", "at": [["a brownie outcast", "lfaydark", [1213, 2830]], ["a brownie outcast", "lfaydark", [1385, 2715]]], "get": ["Arrow of Acknowledgment", "Arrow of Bravery", "Arrow of Defiance", "Arrow of Fortitude", "Arrow of Gallantry", "Arrow of Recognition"], "note": "Level 32. Each always has one of the six."},
+   {"do": "Kill Wiltin Windwalker for the quiver", "at": [["Wiltin Windwalker", "oot", [831, -5445]]], "get": ["Quiver of Kithicor"], "note": "Level 32, on the island of the pirates. Put the six arrows in it and combine."},
+   {"do": "Buy a Star of Odus from Anite Gemcutter", "at": [["Anite Gemcutter", "erudnint", [784, 598]]], "get": ["Star of Odus"], "note": "In the cellar of the palace, about 100 platinum."},
+   {"do": "Give the full quiver and the star to Leaf Falldim", "at": [["Leaf Falldim", "kithicor", [1394, 2288]]], "give": ["Quiver of Kithicor", "Star of Odus"], "get": ["Ivy Etched Leggings"]}
+  ] },
+  { "title": "Boots", "steps": [
+   {"do": "Get the Sol Cauldron from Lord Searfire", "at": [["Lord Searfire", "soltemple", [482, 88]]], "get": ["Sol Cauldron"], "note": "Amiably is needed. Rathmana's Traveling Offer and the shadowed men are the ways there."},
+   {"do": "Kill [clockworks] for melatite", "at": [["CWG Model CA", "soldunga"], ["CWG Model MA", "soldunga"]], "get": ["Melatite"], "note": "Often for sale at merchants near by."},
+   {"do": "Kill a leering gargoyle for two pieces of granite", "at": [["a leering gargoyle", "mistmoore"], ["a jeering gargoyle", "mistmoore"], ["a flouting gargoyle", "mistmoore"]], "get": ["Mistmoore Granite"], "note": "One for the bar and one for the last step. More common on those inside."},
+   {"do": "Kill a sand giant for sand", "at": [["a sand giant", "nro"], ["a sand giant", "oasis"], ["a sand giant", "sro"]], "get": ["Sands of Ro"]},
+   {"do": "Get the soil from Priestess Ghalea", "at": [["Priestess Ghalea", "kaladimb", [788, 134]]], "get": ["Soil of Underfoot"], "note": "For four fairy dusts, at kindly. See Soil of Underfoot."},
+   {"do": "Combine all with two platinum bars and give the ronium to Leaf Falldim", "at": [["Leaf Falldim", "kithicor", [1394, 2288]]], "give": ["Bar of Ronium", "Mistmoore Granite"], "get": ["Ivy Etched Boots"], "note": "The bars must be enchanted by an enchanter from level 34. In the cauldron go melatite, two bars, granite, sand and soil, and no skill is needed. With the bar and the other granite you give 2000 gold, in gold."}
+  ] }
+ ],
+ "unsure": "The wiki does not write out what you say to the two."
+}

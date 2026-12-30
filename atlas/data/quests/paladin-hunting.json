@@ -1,0 +1,22 @@
+{
+ "id": "paladin-hunting",
+ "name": "Paladin Hunting",
+ "also": ["Garuc Anehm", "Order of Thunder", "Prayer Beads", "Wrist Pouch"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Garuc Anehm", "qcat"],
+ "rewards": ["Rusty Short Sword", "Wrist Pouch"],
+ "source": "https://wiki.project1999.com/Paladin_Hunting",
+ "checked": "2026-12-30",
+ "about": "The shrine of disease under Qeynos wants the paladins gone from the plains. They walk in small groups through a cut in the hills.",
+ "parts": [
+  { "title": "On the plains", "steps": [
+   {"do": "Talk to Garuc Anehm", "at": [["Garuc Anehm", "qcat", [357, -655]]], "say": ["Hail, Garuc Anehm", "I am new to the shrine", "I am a young shadowknight", "I loathe paladins"]},
+   {"do": "Kill paladins and priests in [the hills]", "at": [["", "qey2hh1", [-47, -68]]], "get": ["Order of Thunder", "Prayer Beads"], "note": "Gomo Limerin, Ronly Jogmill, Kobot Dellin, Lander Billkin, Parcil Vinder, Grebin Sneztop, Habastash Gikin, Kyle Rinlin, Quegin Hadder or Tolony Marle. They heal themselves once and are hard for their level."},
+   {"do": "Give the order to Garuc Anehm", "at": [["Garuc Anehm", "qcat", [357, -655]]], "give": ["Order of Thunder"], "get": ["Rusty Short Sword"], "optional": "one", "note": "Not the one from Drosco. The Bloodsabers and the corrupt guards of Qeynos will like you better, and the guards of Qeynos less."},
+   {"do": "Give the beads to Garuc Anehm", "at": [["Garuc Anehm", "qcat", [357, -655]]], "give": ["Prayer Beads"], "get": ["Wrist Pouch"], "optional": "one", "note": "Not the busted ones of Brother Trintle, who was a spy for the shrine. That turns it all the other way. The Bloodsabers and the corrupt guards of Qeynos will like you better, and the guards of Qeynos less."}
+  ] }
+ ]
+}

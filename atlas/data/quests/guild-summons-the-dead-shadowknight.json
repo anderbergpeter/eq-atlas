@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-the-dead-shadowknight",
+ "name": "Guild Summons - The Dead Shadowknight",
+ "also": ["Nezzka Tolax", "Neriak Shadow Knight", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Nezzka Tolax", "neriakc"],
+ "rewards": ["Black Training Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_The_Dead_Shadowknight",
+ "checked": "2026-12-30",
+ "about": "The letter a new shadow knight in Neriak carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Nezzka Tolax", "at": [["Nezzka Tolax", "neriakc", [1280, -1235]]], "say": ["Hail, Nezzka Tolax"], "give": ["A tattered note"], "get": ["Black Training Tunic*"], "note": "Dark elves. In the Lodge of the Dead. The king will like you less. The Dead and Queen Cristanos will like you better."}
+  ] }
+ ]
+}

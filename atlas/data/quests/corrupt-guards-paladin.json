@@ -1,0 +1,21 @@
+{
+ "id": "corrupt-guards-paladin",
+ "name": "Corrupt Guards (Paladin Version)",
+ "also": ["Theron Rolius", "Damaged Militia Helm"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "15+",
+ "era": "Classic",
+ "start": ["Theron Rolius", "freportn"],
+ "rewards": ["1 to 3 platinum"],
+ "source": "https://wiki.project1999.com/Corrupt_Guards_(Paladin_Version)",
+ "checked": "2026-12-30",
+ "about": "The paladins of Freeport have put a price on every helm of the militia. They have already given away the last of the shields.",
+ "parts": [
+  { "title": "The helms", "steps": [
+   {"do": "Talk to Theron Rolius", "at": [["Theron Rolius", "freportn", [239, -142]]], "say": ["Hail, Theron Rolius", "I will join the crusade."], "note": "In the Hall of Truth. Works from dubious."},
+   {"do": "Kill militia guards for a damaged helm", "at": [["a militia guard", "freportw"], ["Guard Drazden", "freportw"]], "get": ["Damaged Militia Helm"], "note": "Every kill makes the militia hate you more."},
+   {"do": "Give the helm to Theron Rolius", "at": [["Theron Rolius", "freportn", [239, -142]]], "give": ["Damaged Militia Helm"], "get": ["1 to 3 platinum"], "note": "One at a time. The Knights of Truth and the priests of Marr will like you better, and the militia of Freeport less."}
+  ] }
+ ]
+}

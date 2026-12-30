@@ -1,5 +1,97 @@
 [
  {
+  "v": "0.1.138",
+  "at": "2026-12-30T13:10Z",
+  "new": [
+   "154 more quests, of Velious and the planes: 858 in all, every quest of the wiki that can be followed step by step",
+   "A step goes to the right one of two people with the same name, such as the mad and the sane Kaiaren",
+   "The zone at the top left is that of the person or the spot you visit, not the neighbour's",
+   "21 more things have an item window"
+  ]
+ },
+ {
+  "v": "0.1.137",
+  "at": "2026-12-30T12:43Z",
+  "new": [
+   "144 more quests: the Temple of Solusek Ro, the tests of the Plane of Sky and the starting letters of the guilds, 704 in all",
+   "The step you are on stands at the top of the quest card, with nothing of the step before"
+  ]
+ },
+ {
+  "v": "0.1.136",
+  "at": "2026-12-30T12:37Z",
+  "new": [
+   "On a phone, people in small rooms are seen on a visit and not the wall in front of them",
+   "Whoever stands in the way on a visit steps aside until you leave",
+   "Search finds Highpass Hold as \"high pass\" and Ak'Anon as \"ak anon\"",
+   "About no longer tells when a phone closed the page"
+  ]
+ },
+ {
+  "v": "0.1.135",
+  "at": "2026-12-30T12:27Z",
+  "new": [
+   "154 new figures: people and beasts of the quests round Qeynos, the Karanas, Freeport, Neriak, Mistmoore and Kedge",
+   "The town watch in its own dress: gold for Qeynos, bronze and green for Highpass, steel and red for Freeport",
+   "18 people who stood close behind a wall or a hedge can be seen on a visit, Lil Honeybugger among them"
+  ]
+ },
+ {
+  "v": "0.1.134",
+  "at": "2026-12-30T12:07Z",
+  "new": [
+   "A name in a quest opens the card of that person beside the quest, and it follows from step to step. On a phone it lies over the quest until it is shut"
+  ]
+ },
+ {
+  "v": "0.1.133",
+  "at": "2026-12-30T12:04Z",
+  "new": [
+   "88 new quests from Freeport to the Rathe Mountains, 560 in all: Tarton's Wheel, the dragonscale cloaks, Totemic and Ivy Etched armor, the winter quests of the Icestar and more",
+   "No grass through the floors of the houses in 19 more zones, the Rathe Mountains and Firiona Vie among them"
+  ]
+ },
+ {
+  "v": "0.1.132",
+  "at": "2026-12-30T11:49Z",
+  "new": [
+   "An arrow back out of a quest: to the list where one left it, or to the person, zone or quest one came from",
+   "The list of quests without exclamation marks"
+  ]
+ },
+ {
+  "v": "0.1.131",
+  "at": "2026-12-30T11:46Z",
+  "new": [
+   "509 people of the towns have their hands back; they were missing since 0.1.129",
+   "Allizewsaur in the Ocean of Tears is 70 feet high instead of 61, with white plates down the belly",
+   "29 more people in the clothes of their own people, and kerrans, aviaks and people in mail closer to the game"
+  ]
+ },
+ {
+  "v": "0.1.130",
+  "at": "2026-12-30T11:23Z",
+  "new": [
+   "The list of quests says how many there are",
+   "A quest with several rewards shows the item window of each of them under the mouse, side by side"
+  ]
+ },
+ {
+  "v": "0.1.129",
+  "at": "2026-12-30T11:18Z",
+  "new": [
+   "578 people of the towns wear the clothes of their own people, after pictures from the game: Neriak, Felwithe, Kelethin, Kaladim, Thurgadin, Halas, Rivervale and Erudin"
+  ]
+ },
+ {
+  "v": "0.1.128",
+  "at": "2026-12-30T11:11Z",
+  "new": [
+   "The south-eastern corner of the Frontier Mountains, which lay buried under a plateau, is a valley again as in the game",
+   "In the Lake of Ill Omen the sarnak's tunnels and their great hall can be walked, both ways"
+  ]
+ },
+ {
   "v": "0.1.127",
   "at": "2026-12-30T10:47Z",
   "new": [

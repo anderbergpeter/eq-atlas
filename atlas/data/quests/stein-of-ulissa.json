@@ -1,0 +1,25 @@
+{
+ "id": "stein-of-ulissa",
+ "name": "Stein of Ulissa",
+ "also": ["Vira", "Stein of Ulissa", "Stein of Water"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "33+",
+ "era": "Classic",
+ "start": ["Vira", "soltemple"],
+ "rewards": ["Stein of Ulissa"],
+ "source": "https://wiki.project1999.com/Stein_Of_Ulissa_Quest",
+ "checked": "2026-12-30",
+ "about": "The third of the four tools of Vira, found by a mistress of water.",
+ "parts": [
+  { "title": "The tool", "steps": [
+   {"do": "Talk to Vira", "at": [["Vira", "soltemple", [411, 91]]], "say": ["Hail, Vira", "What is elemental summoning?", "What of the stein of Ulissa?", "I am interested in the stein."], "note": "On the balcony to the left. Works from about level 6 to 10."},
+   {"do": "Get a sapphire from [a jeweler]", "at": [["A clockwork jeweler", "akanon", [1347, -951]]], "get": ["Sapphire"], "note": "Jewelers in most large cities sell it."},
+   {"do": "Kill [a mermaid] for the scale", "at": [["", "kedge"], ["", "erudsxing"], ["", "oot"]], "get": ["Mermaid Scale"], "note": "In Kedge Keep, or the alluring siren in the Ocean of Tears."},
+   {"do": "Kill a magician or an alligator for the stein", "at": [["a magician", "najena", [-11, 100]], ["an alligator", "cazicthule", [20, -12]]], "get": ["Stein (of Water)"]},
+   {"do": "Kill an ice giant for the toes", "at": [["an ice giant", "permafrost", [806, 210]], ["an ice giant", "everfrost", [1752, -6465]]], "get": ["Ice Giant Toes"], "note": "Not the toes of a frost giant from Velious."},
+   {"do": "Give the four things to Vira", "at": [["Vira", "soltemple", [411, 91]]], "give": ["Sapphire", "Mermaid Scale", "Stein (of Water)", "Ice Giant Toes"], "get": ["Stein of Ulissa"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ],
+ "unsure": "The wiki says that the four items of Vira are only for magicians to wear, but others can use some of them from the bag."
+}

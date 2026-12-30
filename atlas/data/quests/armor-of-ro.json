@@ -1,0 +1,67 @@
+{
+ "id": "armor-of-ro",
+ "name": "Armor of Ro Quests",
+ "also": ["Lord Searfire", "A Bar of Ronium", "Sol Cauldron", "Nicholas", "David", "Abigail", "Sentry Joanna", "Elisabeth", "Thomas", "Marianna"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "30+",
+ "era": "Classic",
+ "start": ["Lord Searfire", "soltemple"],
+ "rewards": ["Helm of Ro", "Breastplate of Ro", "Vambraces of Ro", "Bracer of Ro", "Gauntlets of Ro", "Greaves of Ro", "Boots of Ro"],
+ "source": "https://wiki.project1999.com/Armor_of_Ro_Quests",
+ "checked": "2026-12-30",
+ "about": "Seven paladins in a camp in the Rathe Mountains keep one mold each. The smith of the Temple of Solusek Ro knows the metal. Mold and metal together make the armor.",
+ "parts": [
+  { "title": "Ronium, one bar for each piece", "steps": [
+   {"do": "Talk to Lord Searfire", "at": [["Lord Searfire", "soltemple", [482, 88]]], "say": ["Hail, Lord Searfire", "Do you have ronium?", "I wish a bar of the alloy"], "get": ["Sol Cauldron"], "note": "You must be amiable with the temple, and have an empty space in your pack."},
+   {"do": "Kill [clockworks] for a melatite", "at": [["CWG Model EXG", "soldunga", [-280, -1055]]], "get": ["Melatite"], "note": "The models named MB and MC. Players sell it for 10 to 20 platinum."},
+   {"do": "Kill [gargoyles] for the granite", "at": [["a grinning gargoyle", "mistmoore", [-191, 379]]], "get": ["Mistmoore Granite"], "note": "All gargoyles in the castle can have it, those inside more often than the two in the tower by the entrance."},
+   {"do": "Kill a sand giant for the sand", "at": [["a sand giant", "oasis"], ["a sand giant", "nro"], ["a sand giant", "sro"]], "get": ["Sand of Ro"]},
+   {"do": "Give four fairy dusts to Priestess Ghalea", "at": [["Priestess Ghalea", "kaladimb", [788, 134]]], "give": ["Fairy Dust"], "get": ["Soil of Underfoot"], "note": "You must be amiable with the Clerics of Underfoot. You can only carry one."},
+   {"do": "Combine all with two enchanted platinum bars in [the cauldron]", "at": [["", "soltemple"]], "give": ["Melatite", "Mistmoore Granite", "Sand of Ro", "Soil of Underfoot", "Enchanted Platinum Bar"], "get": ["A Bar of Ronium"], "note": "Nothing in a stack. No skill is needed, and the cauldron is used up."}
+  ] },
+  { "title": "Helm", "steps": [
+   {"do": "Talk to Thomas", "at": [["Thomas", "rathemtn", [1937, -1203]]], "say": ["Hail, Thomas", "I seek the Helm of Ro"], "note": "You must be at least amiable with the Knights of Thunder."},
+   {"do": "Kill an undead cyclops for the skull", "at": [["an undead cyclops", "southkarana", [-3350, 1700]]], "get": ["Cyclops Skull"], "note": "Two of them. It walks around the lair of the Splitpaw, and comes one time in twenty."},
+   {"do": "Give two cyclops skulls to Thomas", "at": [["Thomas", "rathemtn", [1937, -1203]]], "give": ["Cyclops Skull"], "get": ["Mold of Ro Helm"]},
+   {"do": "Combine the mold and a bar of ronium in [a forge]", "at": [["", "soltemple"]], "give": ["Mold of Ro Helm", "A Bar of Ronium"], "get": ["Helm of Ro"], "note": "Any forge that is not a forge of one people."}
+  ] },
+  { "title": "Breastplate", "steps": [
+   {"do": "Talk to Abigail", "at": [["Abigail", "rathemtn", [1937, -1203]]], "say": ["Hail, Abigail", "I seek the Breastplate of Ro"], "note": "You must be at least amiable with the Clerics of Tunare."},
+   {"do": "Kill an ancille cook for the cauldron", "at": [["an ancille cook", "mistmoore", [-246, -103]]], "get": ["A Dark Cauldron"], "note": "Two of them, one from each cook."},
+   {"do": "Give two dark cauldrons to Abigail", "at": [["Abigail", "rathemtn", [1937, -1203]]], "give": ["A Dark Cauldron"], "get": ["Mold of Ro Breastplate"]},
+   {"do": "Combine the mold and a bar of ronium in [a forge]", "at": [["", "soltemple"]], "give": ["Mold of Ro Breastplate", "A Bar of Ronium"], "get": ["Breastplate of Ro"], "note": "Any forge that is not a forge of one people."}
+  ] },
+  { "title": "Vambraces", "steps": [
+   {"do": "Talk to Marianna", "at": [["Marianna", "rathemtn", [2888, -839]]], "say": ["Hail, Marianna", "I seek the Vambraces of Ro"], "note": "You must be at least amiable with the Priests of Life."},
+   {"do": "Kill a plague shark for the meat", "at": [["a plague shark", "erudsxing", [-2400, 800]]], "get": ["Rotten Shark Meat"], "note": "Two of them. South of the island, comes back after two hours, and the meat is rare."},
+   {"do": "Give two rotten shark meats to Marianna", "at": [["Marianna", "rathemtn", [2888, -839]]], "give": ["Rotten Shark Meat"], "get": ["Mold of Ro Vambrace"]},
+   {"do": "Combine the mold and a bar of ronium in [a forge]", "at": [["", "soltemple"]], "give": ["Mold of Ro Vambrace", "A Bar of Ronium"], "get": ["Vambraces of Ro"], "note": "Any forge that is not a forge of one people."}
+  ] },
+  { "title": "Bracer", "steps": [
+   {"do": "Talk to David", "at": [["David", "rathemtn", [2968, -822]]], "say": ["Hail, David", "I seek the Bracers of Ro"], "note": "You must be at least amiable with the Deepwater Knights."},
+   {"do": "Kill a goblin net master for the net", "at": [["a goblin net master", "lakerathe", [2742, 114]]], "get": ["Deepwater Goblin Net"], "note": "Two of them, in the tunnels under water."},
+   {"do": "Give two goblin nets to David", "at": [["David", "rathemtn", [2968, -822]]], "give": ["Deepwater Goblin Net"], "get": ["Mold of Ro Bracer"]},
+   {"do": "Combine the mold and a bar of ronium in [a forge]", "at": [["", "soltemple"]], "give": ["Mold of Ro Bracer", "A Bar of Ronium"], "get": ["Bracer of Ro"], "note": "Any forge that is not a forge of one people."}
+  ] },
+  { "title": "Gauntlets", "steps": [
+   {"do": "Talk to Sentry Joanna", "at": [["Sentry Joanna", "rathemtn", [2970, -762]]], "say": ["Hail, Sentry Joanna", "I seek the Gauntlets of Ro"], "note": "You must be at least amiable with the Priests of Marr."},
+   {"do": "Kill a werewolf for the locket", "at": [["a werewolf", "southkarana", [1221, 7]], ["Sentry Alechin", "southkarana", [-7311, 705]]], "get": ["A Locket"], "note": "Sentry Alechin becomes the werewolf at night. Killed by day, the Priests of Marr and the Knights of Truth will like you less."},
+   {"do": "Give the locket to Sentry Joanna", "at": [["Sentry Joanna", "rathemtn", [2970, -762]]], "give": ["A Locket"], "get": ["Mold of Ro Gauntlets"]},
+   {"do": "Combine the mold and a bar of ronium in [a forge]", "at": [["", "soltemple"]], "give": ["Mold of Ro Gauntlets", "A Bar of Ronium"], "get": ["Gauntlets of Ro"], "note": "Any forge that is not a forge of one people."}
+  ] },
+  { "title": "Greaves", "steps": [
+   {"do": "Talk to Elisabeth", "at": [["Elisabeth", "rathemtn", [2911, -877]]], "say": ["Hail, Elisabeth", "I seek the Greaves of Ro"], "note": "You must be at least amiable with the Knights of Truth."},
+   {"do": "Kill Nightfall Giant for the head", "at": [["Nightfall Giant", "commons", [-1035, -1535]]], "get": ["Nightfall Giant's Head"], "note": "Comes at 11 in the evening and at 7 in the morning, game time. Has more than one place."},
+   {"do": "Give the head to Elisabeth", "at": [["Elisabeth", "rathemtn", [2911, -877]]], "give": ["Nightfall Giant's Head"], "get": ["Mold of Ro Greaves"]},
+   {"do": "Combine the mold and a bar of ronium in [a forge]", "at": [["", "soltemple"]], "give": ["Mold of Ro Greaves", "A Bar of Ronium"], "get": ["Greaves of Ro"], "note": "Any forge that is not a forge of one people."}
+  ] },
+  { "title": "Boots", "steps": [
+   {"do": "Talk to Nicholas", "at": [["Nicholas", "rathemtn", [2930, -800]]], "say": ["Hail, Nicholas", "I seek the Boots of Ro"], "note": "You must be at least amiable with the Clerics of Underfoot."},
+   {"do": "Kill Sandgiant Husam for the plans", "at": [["Sandgiant Husam", "sro", [651, 449]]], "get": ["Kilij Plans"], "note": "Comes one time in ten instead of a dry bones skeleton."},
+   {"do": "Give the plans to Nicholas", "at": [["Nicholas", "rathemtn", [2930, -800]]], "give": ["Kilij Plans"], "get": ["Mold of Ro Boots"]},
+   {"do": "Combine the mold and a bar of ronium in [a forge]", "at": [["", "soltemple"]], "give": ["Mold of Ro Boots", "A Bar of Ronium"], "get": ["Boots of Ro"], "note": "Any forge that is not a forge of one people."}
+  ] }
+ ],
+ "unsure": "The wiki gives Abigail and Thomas a place some way from the camp where the other paladins stand. The mold of Nicholas has no place of its own on the wiki, so the camp is shown."
+}

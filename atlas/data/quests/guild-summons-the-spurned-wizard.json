@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-the-spurned-wizard",
+ "name": "Guild Summons - The Spurned Wizard",
+ "also": ["Gath N`Mare", "Neriak Wizard", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Gath N`Mare", "neriakb"],
+ "rewards": ["Stained Red Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_The_Spurned_Wizard",
+ "checked": "2026-12-30",
+ "about": "The letter a new wizard in Neriak carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Gath N`Mare", "at": [["Gath N`Mare", "neriakb", [142, -963]]], "say": ["Hail, Gath N`Mare"], "give": ["A tattered note"], "get": ["Stained Red Robe*"], "note": "Dark elves. In the Tower of the Spurned. The Spurned will like you better."}
+  ] }
+ ]
+}

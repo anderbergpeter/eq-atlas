@@ -1,0 +1,20 @@
+{
+ "id": "werewolf-hunters",
+ "name": "Werewolf Hunters",
+ "also": ["Fixxin Followig", "Silver Bar", "Fixxin Followigs Silvery Blades", "Fangbreakers"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Fixxin Followig", "northkarana"],
+ "rewards": ["Fixxin Followigs Silvery Blades"],
+ "source": "https://wiki.project1999.com/Werewolf_Hunters",
+ "checked": "2026-12-30",
+ "about": "Fixxin says that the Fangbreakers are the best hunters of werewolves there are. The book on how to forge silver blades is yours for a bar of silver.",
+ "parts": [
+  { "title": "Silver", "steps": [
+   {"do": "Talk to Fixxin Followig", "at": [["Fixxin Followig", "northkarana", [1427, 2890]]], "say": ["Hail, Fixxin Followig", "What are Fangbreakers?", "What werewolves?", "What enchanted blade?"], "note": "Comes and goes."},
+   {"do": "Give a silver bar to Fixxin Followig", "at": [["Fixxin Followig", "northkarana", [1427, 2890]]], "give": ["Silver Bar"], "get": ["Fixxin Followigs Silvery Blades"], "note": "One at a time. The jewel merchants sell the bars. The book is nice, but most come for the guards, the priests of Life and the Knights of Thunder in Qeynos, who will like you better."}
+  ] }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-shrine-of-bertoxxulous-magician",
+ "name": "Guild Summons - Shrine of Bertoxxulous Magician",
+ "also": ["Perkon Malok", "Qeynos Magician", "Starting letter", "Blood Stained Note (Guild Summons)"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Perkon Malok", "qcat"],
+ "rewards": ["Dirty Purple Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Shrine_of_Bertoxxulous_Magician",
+ "checked": "2026-12-30",
+ "about": "The letter a new magician in Qeynos carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Perkon Malok", "at": [["Perkon Malok", "qcat", [392, -355]]], "say": ["Hail, Perkon Malok"], "give": ["Blood Stained Note (Guild Summons)"], "get": ["Dirty Purple Robe*"], "note": "Followers of Bertoxxulous. In the catacombs under the city. The Bloodsabers and the corrupt guards will like you better."}
+  ] }
+ ]
+}

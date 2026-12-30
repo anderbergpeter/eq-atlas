@@ -1,0 +1,21 @@
+{
+ "id": "terrorantula",
+ "name": "Terrorantula Quest",
+ "also": ["Blixkin Entopop", "Terrorantula"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "37+",
+ "era": "Classic",
+ "start": ["Blixkin Entopop", "misty"],
+ "rewards": [],
+ "source": "https://wiki.project1999.com/Terrorantula_Quest",
+ "checked": "2026-12-30",
+ "about": "Old lists of quests say that the bug collector in Misty Thicket wants the largest spider of the southern desert. On Project 1999 Blixkin has never said a word about it.",
+ "parts": [
+  { "title": "Not solved", "steps": [
+   {"do": "Kill Terrorantula", "at": [["Terrorantula", "sro"]], "note": "Level 37 to 40. It comes when enough of the desert tarantulas are killed."},
+   {"do": "Try Blixkin Entopop with a leg", "at": [["Blixkin Entopop", "misty", [-297, -1123]]], "note": "Those who tried lost the legs."}
+  ] }
+ ],
+ "unsure": "Probably only a copy from another site. The wiki keeps the page, but nobody has seen it work."
+}

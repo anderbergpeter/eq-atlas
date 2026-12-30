@@ -1,0 +1,20 @@
+{
+ "id": "tome-of-ages",
+ "name": "Tome of Ages",
+ "also": ["Oracle of K`Arnon", "Book of Scale", "Miragul's Phylactery", "The Fiery Avenger"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "45+",
+ "era": "Classic",
+ "start": ["Oracle of K`Arnon", "oot"],
+ "rewards": ["Miragul's Phylactery"],
+ "source": "https://wiki.project1999.com/Tome_of_Ages",
+ "checked": "2026-12-30",
+ "about": "The oracle on the mountain collects knowledge, and most of all the seven books of a work by the dark elves. Two of them count here. One gives what the paladins need for The Fiery Avenger.",
+ "parts": [
+  { "title": "The Book of Scale", "steps": [
+   {"do": "Talk to the Oracle of K`Arnon", "at": [["Oracle of K`Arnon", "oot", [-529, -8843]]], "say": ["Hail, Oracle of K`Arnon", "What do you seek?", "What is the Tome of Ages?", "What about the Book of Scale?"], "note": "On top of the mountain."},
+   {"do": "Find the Book of Scale and give it to the Oracle of K`Arnon", "at": [["Oracle of K`Arnon", "oot", [-529, -8843]]], "give": ["Book of Scale"], "get": ["Miragul's Phylactery"], "note": "Where the book is belongs to The Fiery Avenger, on the way to the paladin epic. The other book is in Book of Turmoil."}
+  ] }
+ ]
+}

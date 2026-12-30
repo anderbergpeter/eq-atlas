@@ -33,7 +33,7 @@
   ] },
   { "title": "Second piece: the test of enlightenment", "steps": [
    { "do": "Show the seal to Clockwork VIIX", "note": "It is Mizzle Gepple in disguise. Ask for a sack.", "at": [["Clockwork VIIX", "akanon", [2027, -517]]], "say": ["I need a sack."], "give": ["Jeb's Seal"], "get": ["Jeb's Seal", "Enchanters Sack"] },
-   { "do": "Kill Cazel", "note": "A sand giant, with one or two groups.", "at": [["Cazel", "oasis", [1553, 782]], ["Cazel", "oasis", [-236, -667]], ["Cazel", "oasis", [2317, -390]]], "get": ["Spoon"] },
+   { "do": "Kill Cazel", "note": "A sand giant, with one or two groups.", "at": [["Cazel", "oasis", [-236, -667]], ["Cazel", "oasis", [1553, 782]], ["Cazel", "oasis", [2317, -390]]], "get": ["Spoon"] },
    { "do": "Pick up the key", "note": "On top of a small ledge. It comes once every 24 hours.", "at": [["", "overthere", [-190, -380]]], "get": ["The One Key"] },
    { "do": "Pick up the scroll", "note": "On the lowest floor, between the bed and the wall in the westernmost room. It comes once every 24 hours.", "at": [["", "dalnir", [-20, 50]]], "get": ["Lost Scroll"] },
    { "do": "Buy the key from the Key Master", "note": "On the first island. It leads to the quest room.", "at": [["Key Master", "airplane", [1384, 601]]], "get": ["Veeshan's Key"] },

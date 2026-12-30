@@ -1,0 +1,22 @@
+{
+ "id": "paladin-message",
+ "name": "Paladin Message",
+ "also": ["Theron Rolius", "Mojax Hikspin", "Duggin Scumber", "Eestyana Naestra", "Marr's Sustenance"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Theron Rolius", "freportn"],
+ "rewards": ["Marr's Sustenance", "Spell: Courage", "Wrist Pouch", "Buckler", "Potion of Disease Warding"],
+ "source": "https://wiki.project1999.com/Paladin_Message",
+ "checked": "2026-12-30",
+ "about": "A messenger from Qeynos sits by a lake and is thirsty. He has the letter in his bed in the inn, and he is not the only one who knows it.",
+ "parts": [
+  { "title": "The messenger", "steps": [
+   {"do": "Talk to Theron Rolius", "at": [["Theron Rolius", "freportn", [239, -142]]], "say": ["Hail, Theron Rolius", "I will join the crusade.", "How can I assist in other areas?", "I will retrieve the message for you."], "note": "In the Hall of Truth."},
+   {"do": "Bring a bottle of milk to Mojax Hikspin", "at": [["Mojax Hikspin", "commons", [-307, 2770]]], "say": ["Hail, Mojax Hikspin", "What is your job?", "I am from the Hall of Truth."], "give": ["Bottle of Milk"], "note": "By the lake near the inn. The Knights of Truth must like you amiably, or you hear that you have not earned his trust."},
+   {"do": "Follow Mojax and kill Duggin Scumber", "at": [["Duggin Scumber", "commons", [-307, 2770]]], "get": ["Note To Hall Of Truth"], "note": "After a minute Mojax walks to the toll booth. Duggin runs up and steals the note. He is fast, so root or snare him. Level 3."},
+   {"do": "Give the note to Eestyana Naestra", "at": [["Eestyana Naestra", "freportn", [186, -126]]], "give": ["Note To Hall Of Truth"], "get": ["Marr's Sustenance", "Spell: Courage", "Wrist Pouch", "Buckler", "Potion of Disease Warding"], "note": "In the Hall of Truth. One thing by chance and a silver. The Knights of Truth and the priests of Marr will like you better, and the militia of Freeport less."}
+  ] }
+ ]
+}

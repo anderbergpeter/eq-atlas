@@ -1,0 +1,22 @@
+{
+ "id": "the-bloody-shank",
+ "name": "The Bloody Shank",
+ "also": ["Captain Boshinko", "Bronin Higginsbot", "Scouts Blade", "Halfling Head"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "18+",
+ "era": "Classic",
+ "start": ["Captain Boshinko", "highkeep"],
+ "rewards": ["Scouts Blade", "About 20 copper"],
+ "source": "https://wiki.project1999.com/The_Bloody_Shank",
+ "checked": "2026-12-30",
+ "about": "A halfling got out of the dungeon of High Keep and left a blade in the back of a guard. The captain has waited for a bounty hunter, and takes you for one.",
+ "parts": [
+  { "title": "The runaway", "steps": [
+   {"do": "Talk to Captain Boshinko", "at": [["Captain Boshinko", "highkeep", [-64, -63]]], "say": ["Hail, Captain Boshinko", "I am the bounty hunter you requested", "What reputation?", "I would like to hear about the job", "I would like to know more"], "get": ["Bloody Shank"], "note": "On a balcony. They must like you well enough."},
+   {"do": "Give the shank to Bronin Higginsbot", "at": [["Bronin Higginsbot", "rivervale"], ["Bronin Higginsbot", "misty", [-756, -471]]], "give": ["Bloody Shank"], "note": "With the thieves in Rivervale, or at the top of the southernmost tower in Misty Thicket. He attacks at once, and may have a bodyguard."},
+   {"do": "Kill Bronin Higginsbot for the head", "at": [["Bronin Higginsbot", "rivervale"], ["Bronin Higginsbot", "misty", [-756, -471]]], "get": ["Halfling Head"], "note": "Level 10. The guards help him if they are near. The Deep Pockets will like you less."},
+   {"do": "Give the head to Captain Boshinko", "at": [["Captain Boshinko", "highkeep", [-64, -63]]], "give": ["Halfling Head"], "get": ["Scouts Blade", "About 20 copper"], "note": "The blade comes only sometimes. The guards of Highpass, the corrupt guards of Qeynos and the militia of Freeport will like you better."}
+  ] }
+ ]
+}

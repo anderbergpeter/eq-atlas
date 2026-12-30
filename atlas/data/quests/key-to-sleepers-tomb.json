@@ -1,0 +1,31 @@
+{
+ "id": "key-to-sleepers-tomb",
+ "name": "Key to the Sleeper's Tomb",
+ "also": ["Jaled Dar`s shade", "Sleeper's Key", "Kerafyrm", "Sontalak", "Klandicar", "Lendiniara the Keeper", "Lord Yelinak", "Zlandicar"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Jaled Dar`s Shade", "necropolis"],
+ "rewards": ["Sleeper's Key"],
+ "source": "https://wiki.project1999.com/Key_to_Sleeper's_Tomb",
+ "checked": "2026-12-30",
+ "about": "The ghost of a dragon wants the Sleeper woken. Each of the last five who locked him in carries a piece of the lock.",
+ "parts": [
+  { "title": "The ghost in the tomb", "steps": [
+   {"do": "Talk to Jaled Dar`s shade", "at": [["Jaled Dar`s Shade", "necropolis", [1587, -119]]], "say": ["Hail, Jaled Dar`s shade", "How can I aid you?", "Who is The Sleeper?", "What task?", "What talismans?"], "note": "Behind a locked door in the necropolis. A rogue with 210 in lockpicking opens it, or use the key from Zlandicar or Neb. A trap lies before the first step, and small people must levitate to get up."}
+  ] },
+  { "title": "One talisman", "steps": [
+   {"do": "Kill Sontalak for Sontalak's Talisman", "at": [["Sontalak", "westwastes", [786, 701]]], "get": ["Sontalak's Talisman"], "note": "He guards the way into the Temple of Veeshan. A fight for a raid.", "optional": "one"},
+   {"do": "Kill Lendiniara the Keeper for Lendiniara's Talisman", "at": [["Lendiniara the Keeper", "templeveeshan", [-1070, 1135]]], "get": ["Lendiniara's Talisman"], "note": "In the Temple of Veeshan. A fight for a raid.", "optional": "one"},
+   {"do": "Kill Klandicar for Klandicar's Talisman", "at": [["Klandicar", "westwastes", [-2775, -233]]], "get": ["Klandicar's Talisman"], "note": "In the Western Wastes. A fight for a raid.", "optional": "one"},
+   {"do": "Kill Lord Yelinak for Yelinak's Talisman", "at": [["Lord Yelinak", "skyshrine", [2645, 1977]]], "get": ["Yelinak's Talisman"], "note": "At the top of Skyshrine. A fight for a raid.", "optional": "one"},
+   {"do": "Kill Zlandicar for Zlandicar's Talisman", "at": [["Zlandicar", "necropolis", [-269, -291]]], "get": ["Zlandicar's Talisman"], "note": "At the bottom of the necropolis. A fight for a raid.", "optional": "one"}
+  ] },
+  { "title": "The key", "steps": [
+   {"do": "Give one talisman to Jaled Dar`s shade", "at": [["Jaled Dar`s Shade", "necropolis", [1587, -119]]], "give": ["Sontalak's Talisman", "Lendiniara's Talisman", "Klandicar's Talisman", "Yelinak's Talisman", "Zlandicar's Talisman"], "get": ["Sleeper's Key"], "note": "Only one of the five is needed."},
+   {"do": "Use the key at the great dragon statue in the [Eastern Wastes]", "at": [["", "eastwastes"]]}
+  ] }
+ ],
+ "unsure": "The wiki does not give the exact place of the statue."
+}

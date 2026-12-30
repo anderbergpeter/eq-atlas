@@ -1,0 +1,20 @@
+{
+ "id": "gnoll-scalps",
+ "name": "Gnoll Scalp Collecting",
+ "also": ["Captain Orben", "Gnoll Scalp"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "11+",
+ "era": "Classic",
+ "start": ["Captain Orben", "highpass"],
+ "rewards": ["4 silver to 1 platinum"],
+ "source": "https://wiki.project1999.com/Gnoll_Scalp_Collecting",
+ "checked": "2026-12-30",
+ "about": "The gnolls come over the pass from East Karana all the time. The captain above the gate counts scalps, and it is a safe way to a better name with those who are not so honest.",
+ "parts": [
+  { "title": "By the scalp", "steps": [
+   {"do": "Kill [gnolls] in the pass for scalps", "at": [["a gnoll", "highpass"], ["a gnoll brawler", "highpass"]], "get": ["Gnoll Scalp"]},
+   {"do": "Give the scalps to Captain Orben", "at": [["Captain Orben", "highpass", [554, 119]]], "give": ["Gnoll Scalp"], "get": ["4 silver to 1 platinum"], "note": "By the arch near East Karana. Up to four at a time, from dubious. The guards of Highpass, the corrupt guards of Qeynos and the militia of Freeport will like you better."}
+  ] }
+ ]
+}

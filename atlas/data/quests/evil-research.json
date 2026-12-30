@@ -1,0 +1,22 @@
+{
+ "id": "evil-research",
+ "name": "Evil Research",
+ "also": ["Smith Tv`ysa", "Concordance of Research", "Runes and Research"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Smith Tv`ysa", "sro"],
+ "rewards": ["Runes and Research Volume I", "Runes and Research Volume II", "Concordance of Research"],
+ "source": "https://wiki.project1999.com/Evil_Research",
+ "checked": "2026-12-30",
+ "about": "In a camp in the southern desert somebody from Neriak changes lightstones for books on how spells are made. A good way to a better name among the dark elves.",
+ "parts": [
+  { "title": "Light for books", "steps": [
+   {"do": "Kill willowisps for lightstones", "at": [["a willowisp", "commons"], ["a willowisp", "eastkarana"], ["a willowisp", "befallen"]], "get": ["Lightstone", "Greater Lightstone"]},
+   {"do": "Give a lightstone to Smith Tv`ysa", "at": [["Smith Tv`ysa", "sro", [93, 487]]], "give": ["Lightstone"], "get": ["Runes and Research Volume I", "Runes and Research Volume II"], "optional": "one", "note": "One volume by chance. They must be at least indifferent to you, or the stone is lost. The guards of Neriak will like you better."},
+   {"do": "Give a greater lightstone to Smith Tv`ysa", "at": [["Smith Tv`ysa", "sro", [93, 487]]], "give": ["Greater Lightstone"], "get": ["Concordance of Research"], "optional": "one", "note": "The guards of Neriak will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki says in one place that iksar necromancers cannot do it, and in another that it works for them at indifferent."
+}

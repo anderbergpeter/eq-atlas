@@ -1,0 +1,33 @@
+{
+ "id": "sentry-xyrin",
+ "name": "Sentry Xyrin Quest",
+ "also": ["Sentry Xyrin", "Serna Tasknon", "Styria Fearnon", "Potion of Marr", "Deepwater Harpoon"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Sentry Xyrin", "oot"],
+ "rewards": ["Deepwater Harpoon"],
+ "source": "https://wiki.project1999.com/Sentry_Xyrin_Quest",
+ "checked": "2026-12-30",
+ "about": "The sentries of the temple in Freeport share a drink that keeps them awake. One of them is not at her post, but stranded on an island of the dead, and wants to fight all of it.",
+ "parts": [
+  { "title": "A round for the sentries", "steps": [
+   {"do": "Get the potion from Serna Tasknon", "at": [["Serna Tasknon", "freportn"]], "say": ["Hail, Serna Tasknon", "I will join the fight against the Freeport Militia", "I will assist the Temple of Marr"], "get": ["Potion of Marr"], "note": "At the top of the Temple of Marr. The temple must like you well enough."},
+   {"do": "Give the potion to Sentry Andlin", "at": [["Sentry Andlin", "freportn", [-91, 337]]], "give": ["Potion of Marr"], "get": ["Potion of Marr"], "note": "Walks round the outer wall."},
+   {"do": "Give the potion to Sentry Boris", "at": [["Sentry Boris", "freportn", [147, 335]]], "give": ["Potion of Marr"], "get": ["Potion of Marr"], "note": "Downstairs, stands still."},
+   {"do": "Give the potion to Sentry Gallius", "at": [["Sentry Gallius", "freportn", [38, 340]]], "give": ["Potion of Marr"], "get": ["Potion of Marr"], "note": "Outside, by the front door."},
+   {"do": "Give the potion to Sentry Janeal", "at": [["Sentry Janeal", "freportn", [147, 364]]], "give": ["Potion of Marr"], "get": ["Potion of Marr"], "note": "Downstairs, stands still."},
+   {"do": "Give the potion to Sentry Meighan", "at": [["Sentry Meighan", "freportn", [37, 359]]], "give": ["Potion of Marr"], "get": ["Potion of Marr"], "note": "Outside, by the front door."},
+   {"do": "Give the potion to Sentry Theo", "at": [["Sentry Theo", "freportn", [76, 371]]], "give": ["Potion of Marr"], "get": ["Potion of Marr"], "note": "Walks on the upper floors."},
+   {"do": "Give the potion to Sentry Warren", "at": [["Sentry Warren", "freportn", [86, 414]]], "give": ["Potion of Marr"], "get": ["Potion of Marr"], "note": "Walks on the lower floors."},
+   {"do": "Give the potion to Serna Tasknon", "at": [["Serna Tasknon", "freportn"]], "give": ["Potion of Marr"], "get": ["Potion of Marr"], "note": "The bottle is empty after Warren and must be filled."}
+  ] },
+  { "title": "The island of the dead", "steps": [
+   {"do": "Ask Styria Fearnon for the last one", "at": [["Styria Fearnon", "oot", [578, -9357]]], "say": ["Where is Sentry Xyrin?"], "note": "Only now does she come to the island of the dead."},
+   {"do": "Give the potion to Sentry Xyrin", "at": [["Sentry Xyrin", "oot", [156, -4773]]], "give": ["Potion of Marr"], "note": "On the east shore, on a small ridge. She may already be fighting."},
+   {"do": "Keep Sentry Xyrin alive for six minutes", "at": [["Sentry Xyrin", "oot", [156, -4773]]], "get": ["Deepwater Harpoon"], "note": "She walks up to the spectres and fights all in her way. Some lead her out over the water, others root her far from the gargoyles. The harpoon lies on the ground where she stood, so see to it that the ground is flat, or it may not be possible to pick up."}
+  ] }
+ ],
+ "unsure": "The wiki gives two places for the sentry on the island, some 2500 steps apart."
+}

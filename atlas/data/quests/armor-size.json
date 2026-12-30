@@ -1,0 +1,27 @@
+{
+ "id": "armor-size",
+ "name": "Armor Size",
+ "also": ["Timtok Tonsmith", "Ranvigoz Tonsmith", "Small Crafted Armor", "Crafted Armor"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "30+",
+ "era": "Classic",
+ "start": ["Timtok Tonsmith", "commons"],
+ "rewards": ["Small Crafted Gauntlets", "Small Crafted Vambraces", "Small Crafted Helm", "Small Crafted Plate Boots", "Small Crafted Bracers", "Small Crafted Pauldron", "Small Crafted Breastplate", "Small Crafted Greaves"],
+ "source": "https://wiki.project1999.com/Armor_Size",
+ "checked": "2026-12-30",
+ "about": "The fine Crafted Armor is made for tall warriors. Two dwarves at the inn by Befallen take it in, one half of the set each, and it even gets lighter.",
+ "parts": [
+  { "title": "The right smith", "steps": [
+   {"do": "Give the gauntlets to Timtok Tonsmith", "at": [["Timtok Tonsmith", "commons", [-166, 493]]], "give": ["Crafted Gauntlets"], "get": ["Small Crafted Gauntlets"], "optional": true},
+   {"do": "Give the vambraces to Timtok Tonsmith", "at": [["Timtok Tonsmith", "commons", [-166, 493]]], "give": ["Crafted Vambraces"], "get": ["Small Crafted Vambraces"], "optional": true},
+   {"do": "Give the helm to Timtok Tonsmith", "at": [["Timtok Tonsmith", "commons", [-166, 493]]], "give": ["Crafted Helm"], "get": ["Small Crafted Helm"], "optional": true},
+   {"do": "Give the plate boots to Timtok Tonsmith", "at": [["Timtok Tonsmith", "commons", [-166, 493]]], "give": ["Crafted Plate Boots"], "get": ["Small Crafted Plate Boots"], "optional": true},
+   {"do": "Give the bracers to Ranvigoz Tonsmith", "at": [["Ranvigoz Tonsmith", "commons", [-174, 498]]], "give": ["Crafted Bracers"], "get": ["Small Crafted Bracers"], "optional": true},
+   {"do": "Give the pauldron to Ranvigoz Tonsmith", "at": [["Ranvigoz Tonsmith", "commons", [-174, 498]]], "give": ["Crafted Pauldron"], "get": ["Small Crafted Pauldron"], "optional": true},
+   {"do": "Give the breastplate to Ranvigoz Tonsmith", "at": [["Ranvigoz Tonsmith", "commons", [-174, 498]]], "give": ["Crafted Breastplate"], "get": ["Small Crafted Breastplate"], "optional": true},
+   {"do": "Give the greaves to Ranvigoz Tonsmith", "at": [["Ranvigoz Tonsmith", "commons", [-174, 498]]], "give": ["Crafted Greaves"], "get": ["Small Crafted Greaves"], "optional": true}
+  ] }
+ ],
+ "unsure": "The wiki does not say if the two smiths want anything for it, nor what to say. They are not always there."
+}

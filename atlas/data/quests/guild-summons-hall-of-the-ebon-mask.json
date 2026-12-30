@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-hall-of-the-ebon-mask",
+ "name": "Guild Summons - Hall of the Ebon Mask",
+ "also": ["Eolorn J`Axx", "Neriak Rogue", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Eolorn J`Axx", "neriakc"],
+ "rewards": ["Old Black Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Hall_of_the_Ebon_Mask",
+ "checked": "2026-12-30",
+ "about": "The letter a new rogue in Neriak carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Eolorn J`Axx", "at": [["Eolorn J`Axx", "neriakc", [628, -1318]]], "say": ["Hail, Eolorn J`Axx"], "give": ["A tattered note"], "get": ["Old Black Tunic*"], "note": "Dark elves. The guards of Qeynos and Rivervale will like you less. The Ebon Mask will like you better."}
+  ] }
+ ]
+}

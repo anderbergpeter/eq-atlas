@@ -1,0 +1,60 @@
+{
+ "id": "druid-sky-tests",
+ "name": "Druid Plane of Sky Tests",
+ "also": ["Strandar Pinemist", "Will Treewalker", "Fenalla Moonshadow", "Sky quests", "Test of Nature"],
+ "kind": "quest",
+ "classes": ["Druid"],
+ "level": "46+",
+ "era": "Classic",
+ "start": ["Strandar Pinemist", "airplane"],
+ "rewards": ["Drake-Hide Mask", "Nature Walker's Mantle", "Shillelagh", "Honeycomb Belt", "Spiroc Banisher Focus", "Espri"],
+ "source": "https://wiki.project1999.com/Druid_Plane_of_Sky_Tests",
+ "checked": "2026-12-30",
+ "about": "The children of the trees have six tests in the sky: wolf, bear, tree, bee, eagle and nature.",
+ "parts": [
+  { "title": "The tester", "steps": [
+   {"do": "Talk to Strandar Pinemist", "at": [["Strandar Pinemist", "airplane"]], "say": ["Hail, Strandar Pinemist", "I am a child of the trees"], "note": "In the room of the quests, below the first island. The key to it is given out by the Key Master."},
+   {"do": "Choose Will and hand the book back to Strandar Pinemist", "at": [["Strandar Pinemist", "airplane"]], "say": ["I choose Will", "Hail, Will Treewalker", "I am ready to be tested"], "note": "You get a book. Give it back, and Will Treewalker comes. Then name the test: wolf, bear, tree."},
+   {"do": "Choose Fenalla and hand the book back to Strandar Pinemist", "at": [["Strandar Pinemist", "airplane"]], "say": ["I choose Fenalla", "Hail, Fenalla Moonshadow"], "note": "You get a book. Give it back, and Fenalla Moonshadow comes. Then name the test: the bee, eagle, nature."}
+  ] },
+  { "title": "Wolf", "steps": [
+   {"do": "Kill a thunder spirit for the Azure Tessera", "at": [["a thunder spirit", "airplane"]], "get": ["Azure Tessera"], "note": "Island 1."},
+   {"do": "Kill Protector of Sky for the Black Face Paint", "at": [["Protector of Sky", "airplane"]], "get": ["Black Face Paint"], "note": "Island 2, the lord of the island."},
+   {"do": "Kill Gorgalosk for the Worn Leather Mask", "at": [["Gorgalosk", "airplane"]], "get": ["Worn Leather Mask"], "note": "Island 3, the lord of the island."},
+   {"do": "Give the three things to Will Treewalker", "at": [["Will Treewalker", "airplane"]], "give": ["Azure Tessera", "Black Face Paint", "Worn Leather Mask"], "get": ["Drake-Hide Mask"]}
+  ] },
+  { "title": "Bear", "steps": [
+   {"do": "Kill an azarack for the Copper Disc", "at": [["an azarack", "airplane", [-391, -738]]], "get": ["Copper Disc"], "note": "Island 2."},
+   {"do": "Kill a gorgalask or [a watchful guard|1] for the Nature Walker's Sky Emerald", "at": [["a gorgalask", "airplane", [410, 470]], ["a watchful guard", "airplane", [880, 309]]], "get": ["Nature Walker's Sky Emerald"], "note": "Island 3. Also from a sprited harpie, an avenging gazer, a gust of wind."},
+   {"do": "Kill Keeper of Souls for the Mantle of Woven Grass", "at": [["Keeper of Souls", "airplane"]], "get": ["Mantle of Woven Grass"], "note": "Island 4, the lord of the island."},
+   {"do": "Give the three things to Will Treewalker", "at": [["Will Treewalker", "airplane"]], "give": ["Copper Disc", "Nature Walker's Sky Emerald", "Mantle of Woven Grass"], "get": ["Nature Walker's Mantle"]}
+  ] },
+  { "title": "Tree", "steps": [
+   {"do": "Kill a crystalline cloud or [a shimmering meteor|1] for the Diaphanous Globe", "at": [["a crystalline cloud", "airplane"], ["a shimmering meteor", "airplane"]], "get": ["Diaphanous Globe"], "note": "Island 3. Also from a gust of wind."},
+   {"do": "Kill a soul carrier or [an essence carrier|1] for the Hardened Clay", "at": [["a soul carrier", "airplane"], ["an essence carrier", "airplane"]], "get": ["Hardened Clay"], "note": "Island 4. Also from a soul tamer, an essence tamer."},
+   {"do": "Kill The Spiroc Lord for the Spiroc Battle Staff", "at": [["The Spiroc Lord", "airplane"]], "get": ["Spiroc Battle Staff"], "note": "Island 5, the lord of the island."},
+   {"do": "Give the three things to Will Treewalker", "at": [["Will Treewalker", "airplane"]], "give": ["Diaphanous Globe", "Hardened Clay", "Spiroc Battle Staff"], "get": ["Shillelagh"]}
+  ] },
+  { "title": "The Bee", "steps": [
+   {"do": "Kill a soul harvester or [an essence harvester|1] for the Efreeti Statuette", "at": [["a soul harvester", "airplane"], ["an essence harvester", "airplane"]], "get": ["Efreeti Statuette"], "note": "Island 4. Also from an essence tamer."},
+   {"do": "Kill a spiroc expulser or [a spiroc revolter|1] for the Wilder's Girdle", "at": [["a spiroc expulser", "airplane"], ["a spiroc revolter", "airplane"]], "get": ["Wilder's Girdle"], "note": "Island 5. Also from a spiroc walker, The Spiroc Guardian."},
+   {"do": "Kill Bazzt Zzzt for the Divine Honeycomb", "at": [["Bazzt Zzzt", "airplane"]], "get": ["Divine Honeycomb"], "note": "Island 6, the lord of the island."},
+   {"do": "Give the three things to Fenalla Moonshadow", "at": [["Fenalla Moonshadow", "airplane"]], "give": ["Efreeti Statuette", "Wilder's Girdle", "Divine Honeycomb"], "get": ["Honeycomb Belt"]}
+  ] },
+  { "title": "Eagle", "steps": [
+   {"do": "Kill a spiroc arbiter or [a spiroc banisher|1] for the White-tipped Spiroc Feather", "at": [["a spiroc arbiter", "airplane"], ["a spiroc banisher", "airplane"]], "get": ["White-tipped Spiroc Feather"], "note": "Island 5. Also from a spiroc caller, The Spiroc Guardian, a spiroc expulser."},
+   {"do": "Kill The Spiroc Lord for the Spiroc Elder's Totem", "at": [["The Spiroc Lord", "airplane"]], "get": ["Spiroc Elder's Totem"], "note": "Island 5, the lord of the island."},
+   {"do": "Kill Bazzt Zzzt or [Bazzzazzt|1] for the Acidic Venom", "at": [["Bazzt Zzzt", "airplane"], ["Bazzzazzt", "airplane"]], "get": ["Acidic Venom"], "note": "Island 6. Also from Bizazzzt, Bzzzt."},
+   {"do": "Kill Sister of the Spire for the Ethereal Ruby", "at": [["Sister of the Spire", "airplane"]], "get": ["Ethereal Ruby"], "note": "Island 7, the lord of the island."},
+   {"do": "Give the four things to Fenalla Moonshadow", "at": [["Fenalla Moonshadow", "airplane"]], "give": ["White-tipped Spiroc Feather", "Spiroc Elder's Totem", "Acidic Venom", "Ethereal Ruby"], "get": ["Spiroc Banisher Focus"]}
+  ] },
+  { "title": "Nature", "steps": [
+   {"do": "Kill Bzzazzt or [Bazzzazzt|1] for the Lush Nectar", "at": [["Bzzazzt", "airplane"], ["Bazzzazzt", "airplane"]], "get": ["Lush Nectar"], "note": "Island 6."},
+   {"do": "Kill a fatestealer drake or [a heartsbane drake|1] for the Fire Sky Ruby", "at": [["a fatestealer drake", "airplane", [-1187, -1085]], ["a heartsbane drake", "airplane", [-814, -1035]]], "get": ["Fire Sky Ruby"], "note": "Island 7. Also from a windrider drake, a greater sphinx, an undine spirit."},
+   {"do": "Kill Eye of Veeshan for the Storm Sky Opal", "at": [["Eye of Veeshan", "airplane", [-267, -1370]]], "get": ["Storm Sky Opal"], "note": "Island 8, the lord of the island."},
+   {"do": "Kill Noble Dojorn or [Overseer of Air|1] for the Efreeti Scimitar", "at": [["Noble Dojorn", "airplane"], ["Overseer of Air", "airplane"]], "get": ["Efreeti Scimitar"], "note": "From Noble Dojorn on side island 1.5, Overseer of Air on island 4, The Hand of Veeshan on island 8."},
+   {"do": "Give the four things to Fenalla Moonshadow", "at": [["Fenalla Moonshadow", "airplane"]], "give": ["Lush Nectar", "Fire Sky Ruby", "Storm Sky Opal", "Efreeti Scimitar"], "get": ["Espri"]}
+  ] }
+ ],
+ "unsure": "Which monsters can have which thing is not fully known: the wiki marks some of the names as not confirmed."
+}

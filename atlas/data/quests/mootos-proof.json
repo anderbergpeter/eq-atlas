@@ -1,0 +1,20 @@
+{
+ "id": "mootos-proof",
+ "name": "Mooto's Proof",
+ "also": ["Mooto"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "7+",
+ "era": "Classic",
+ "start": ["Mooto", "misty"],
+ "rewards": [],
+ "source": "https://wiki.project1999.com/Mooto's_Proof",
+ "checked": "2026-12-30",
+ "about": "Mooto walks through the thicket, and at the camp he says that he will pay for proof that the orcs are dead. Nobody knows what proof he means.",
+ "parts": [
+  { "title": "Not solved", "steps": [
+   {"do": "Follow Mooto to the camp", "at": [["Mooto", "misty", [-885, 1115]]], "note": "Level 10, and rare. He has been given a Deathfist slashed belt and a pawn scalp, and nothing came of it."}
+  ] }
+ ],
+ "unsure": "Not solved, and maybe it does not work."
+}

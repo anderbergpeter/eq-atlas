@@ -1,0 +1,30 @@
+{
+ "id": "bard-armor-thurgadin",
+ "name": "Bard Armor of Thurgadin",
+ "also": ["Leifur", "Thurgadin Armor", "Bard Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Bard"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Leifur", "thurgadina"],
+ "rewards": ["Resonant Helm", "Resonant Breastplate", "Resonant Vambraces", "Resonant Bracer", "Resonant Gauntlets", "Resonant Greaves", "Resonant Boots"],
+ "source": "https://wiki.project1999.com/Bard_Thurgadin_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The Coldain of Thurgadin make a set of armor for each class. Bring old armor from the giants of Kael Drakkel and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Leifur", "at": [["Leifur", "thurgadina", [-322, 5]]], "say": ["Hail, Leifur", "What components?"], "note": "You must be kindly or better with the Coldain."},
+   {"do": "Collect the old armor from the giants of [Kael Drakkel]", "at": [["", "kael"], ["Adjutant Cryyrn", "kael", [1795, 1148]], ["Armor of Zek", "kael", [2709, 1280]]], "get": ["Corroded Plate Helmet", "Corroded Breastplate", "Corroded Plate Vambraces", "Corroded Plate Bracer", "Corroded Plate Gauntlets", "Corroded Plate Greaves", "Corroded Plate Boots"], "note": "The old armor drops from the stronger giants of Kael: the adjutants, the guardians, protectors and armors of Zek."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Coral", "Flawless Diamond", "Flawed Emerald", "Crushed Flame Emerald", "Crushed Topaz", "Flawed Sea Sapphire", "Crushed Black Marble"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Corroded Plate Helmet and three Crushed Coral to Leifur", "at": [["Leifur", "thurgadina", [-322, 5]]], "give": ["Corroded Plate Helmet", "Crushed Coral"], "get": ["Resonant Helm"], "note": "One old piece and three gems of the same kind.", "say": ["How do you make a helm?"]},
+   {"do": "The chest piece: give the Corroded Breastplate and three Flawless Diamond to Leifur", "at": [["Leifur", "thurgadina", [-322, 5]]], "give": ["Corroded Breastplate", "Flawless Diamond"], "get": ["Resonant Breastplate"], "note": "One old piece and three gems of the same kind.", "say": ["How do you make a breastplate?"]},
+   {"do": "The arms: give the Corroded Plate Vambraces and three Flawed Emerald to Leifur", "at": [["Leifur", "thurgadina", [-322, 5]]], "give": ["Corroded Plate Vambraces", "Flawed Emerald"], "get": ["Resonant Vambraces"], "note": "One old piece and three gems of the same kind.", "say": ["How do you make armplates?"]},
+   {"do": "The wrist: give the Corroded Plate Bracer and three Crushed Flame Emerald to Leifur", "at": [["Leifur", "thurgadina", [-322, 5]]], "give": ["Corroded Plate Bracer", "Crushed Flame Emerald"], "get": ["Resonant Bracer"], "note": "One old piece and three gems of the same kind.", "say": ["How do you make bracers?"]},
+   {"do": "The gloves: give the Corroded Plate Gauntlets and three Crushed Topaz to Leifur", "at": [["Leifur", "thurgadina", [-322, 5]]], "give": ["Corroded Plate Gauntlets", "Crushed Topaz"], "get": ["Resonant Gauntlets"], "note": "One old piece and three gems of the same kind.", "say": ["How do you make gauntlets?"]},
+   {"do": "The legs: give the Corroded Plate Greaves and three Flawed Sea Sapphire to Leifur", "at": [["Leifur", "thurgadina", [-322, 5]]], "give": ["Corroded Plate Greaves", "Flawed Sea Sapphire"], "get": ["Resonant Greaves"], "note": "One old piece and three gems of the same kind.", "say": ["How do you make greaves?"]},
+   {"do": "The boots: give the Corroded Plate Boots and three Crushed Black Marble to Leifur", "at": [["Leifur", "thurgadina", [-322, 5]]], "give": ["Corroded Plate Boots", "Crushed Black Marble"], "get": ["Resonant Boots"], "note": "One old piece and three gems of the same kind.", "say": ["How do you make boots?"]}
+  ] }
+ ]
+}

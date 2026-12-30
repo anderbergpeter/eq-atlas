@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-shrine-of-bertoxxulous-wizard",
+ "name": "Guild Summons - Shrine of Bertoxxulous Wizard",
+ "also": ["Trenon Callust", "Qeynos Wizard", "Starting letter", "Blood Stained Note (Guild Summons)"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Trenon Callust", "qcat"],
+ "rewards": ["Dirty Purple Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Shrine_of_Bertoxxulous_Wizard",
+ "checked": "2026-12-30",
+ "about": "The letter a new wizard in Qeynos carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Trenon Callust", "at": [["Trenon Callust", "qcat", [319, -354]]], "say": ["Hail, Trenon Callust"], "give": ["Blood Stained Note (Guild Summons)"], "get": ["Dirty Purple Robe*"], "note": "Followers of Bertoxxulous. In the catacombs under the city. The Bloodsabers and the corrupt guards will like you better."}
+  ] }
+ ]
+}

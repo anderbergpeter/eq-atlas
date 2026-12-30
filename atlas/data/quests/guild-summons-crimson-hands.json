@@ -1,0 +1,20 @@
+{
+ "id": "guild-summons-crimson-hands",
+ "name": "Guild Summons - Crimson Hands",
+ "also": ["Ghanlin Skyphire", "Erudin Wizard", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Ghanlin Skyphire", "erudnint"],
+ "rewards": ["Old Used Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Crimson_Hands",
+ "checked": "2026-12-30",
+ "about": "The letter a new wizard in Erudin carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Ghanlin Skyphire", "at": [["Ghanlin Skyphire", "erudnint", [887, 712]]], "say": ["Hail, Ghanlin Skyphire"], "give": ["A tattered note"], "get": ["Old Used Robe*"], "note": "In the tower of the Crimson Hands, up from the blue stone above the fountain. The High Council of Erudin will like you better."}
+  ] }
+ ],
+ "unsure": "The list of all summons on the wiki has Crimson Hands and Gate Callers the other way round, but the letter itself names Ghanlin Skyphire."
+}

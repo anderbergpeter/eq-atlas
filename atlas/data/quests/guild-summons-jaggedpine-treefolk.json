@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-jaggedpine-treefolk",
+ "name": "Guild Summons - Jaggedpine Treefolk",
+ "also": ["Te`Anara", "Surefall Glade Druid", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Druid"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Te`Anara", "qrg"],
+ "rewards": ["Dried Grass Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Jaggedpine_Treefolk",
+ "checked": "2026-12-30",
+ "about": "The letter a new druid in Surefall Glade carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Te`Anara", "at": [["Te`Anara", "qrg", [-209, -441]]], "say": ["Hail, Te`Anara"], "give": ["A tattered note"], "get": ["Dried Grass Tunic*"], "note": "In the tree of the druids. The Jaggedpine Treefolk, the Protectors of the Pine and the guards will like you better."}
+  ] }
+ ]
+}

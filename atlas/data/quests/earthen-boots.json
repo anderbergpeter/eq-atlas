@@ -1,0 +1,24 @@
+{
+ "id": "earthen-boots",
+ "name": "Earthen Boots",
+ "also": ["Joyce", "Stone Marker", "Soiled Boots"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "28+",
+ "era": "Classic",
+ "start": ["Joyce", "soltemple"],
+ "rewards": ["Earthen Boots"],
+ "source": "https://wiki.project1999.com/Earthen_Boots_Quest",
+ "checked": "2026-12-30",
+ "about": "Brown boots that let a magician pass unseen by animals. Your own pet will leave you when you use them.",
+ "parts": [
+  { "title": "The parts", "steps": [
+   {"do": "Talk to Joyce", "at": [["Joyce", "soltemple", [433, 77]]], "say": ["Hail, Joyce", "What are earthen boots?", "I am interested in the boots."], "note": "On the balcony in the temple, up the stairs behind a side door in the row of small rooms."},
+   {"do": "Kill a glyphed guard for the marker", "at": [["a glyphed guard", "mistmoore", [93, 339]]], "get": ["Stone Marker"], "note": "In the graveyard."},
+   {"do": "Kill a stone skeleton for the heart", "at": [["a stone skeleton", "lakerathe", [-45, -1231]]], "get": ["Heart of Stone"], "note": "In the tower. Two of them, each with an elemental of earth."},
+   {"do": "Kill a froglok tonta knight for the boots", "at": [["a froglok tonta knight", "guktop", [612, -48]]], "get": ["Soiled Boots"]},
+   {"do": "Get a cat's eye agate from [a jeweler]", "at": [["A clockwork jeweler", "akanon", [1347, -951]]], "get": ["Cat's Eye Agate"], "note": "Jewelers in most large cities sell it."},
+   {"do": "Give the four things to Joyce", "at": [["Joyce", "soltemple", [433, 77]]], "give": ["Stone Marker", "Heart of Stone", "Soiled Boots", "Cat's Eye Agate"], "get": ["Earthen Boots"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ]
+}

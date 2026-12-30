@@ -1,0 +1,59 @@
+{
+ "id": "rogue-sky-tests",
+ "name": "Rogue Plane of Sky Tests",
+ "also": ["Thalik Silenthand", "Kendrick", "Rayne", "Sky quests", "Test of Deception"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "46+",
+ "era": "Classic",
+ "start": ["Thalik Silenthand", "airplane"],
+ "rewards": ["Wispy Choker of Vigor", "Griffon Wing Spauldors", "Renard's Belt of Quickness", "Crystal Mask", "Scintillating Bracer of Protection", "Thornstinger"],
+ "source": "https://wiki.project1999.com/Rogue_Plane_of_Sky_Tests",
+ "checked": "2026-12-30",
+ "about": "Kendrick and Rayne test the rogue in thievery, silence, trickery, cunning, stealth and deception.",
+ "parts": [
+  { "title": "The tester", "steps": [
+   {"do": "Talk to Thalik Silenthand", "at": [["Thalik Silenthand", "airplane"]], "say": ["Hail, Thalik Silenthand", "I am a great rogue"], "note": "In the room of the quests, below the first island. The key to it is given out by the Key Master."},
+   {"do": "Choose Kendrick and hand the book back to Thalik Silenthand", "at": [["Thalik Silenthand", "airplane"]], "say": ["I choose Kendrick", "Hail, Kendrick", "What abilities?"], "note": "You get a book. Give it back, and Kendrick comes. Then name the test: thievery, silence, trickery."},
+   {"do": "Choose Rayne and hand the book back to Thalik Silenthand", "at": [["Thalik Silenthand", "airplane"]], "say": ["I wish to be tested by Rayne", "Hail, Rayne"], "note": "You get a book. Give it back, and Rayne comes. Then name the test: cunning, stealth, deception."}
+  ] },
+  { "title": "Thievery", "steps": [
+   {"do": "Kill a thunder spirit - island 1 or [a thunder spirit|1] for the Ivory Tessera", "at": [["a thunder spirit - island 1", "airplane"], ["a thunder spirit", "airplane"]], "get": ["Ivory Tessera"], "note": "Island 1."},
+   {"do": "Kill Protector of Sky for the Gem of Invigoration", "at": [["Protector of Sky", "airplane"]], "get": ["Gem of Invigoration"], "note": "Island 2, the lord of the island."},
+   {"do": "Kill Gorgalosk for the Inlaid Choker", "at": [["Gorgalosk", "airplane"]], "get": ["Inlaid Choker"], "note": "Island 3, the lord of the island."},
+   {"do": "Give the three things to Kendrick", "at": [["Kendrick", "airplane"]], "give": ["Ivory Tessera", "Gem of Invigoration", "Inlaid Choker"], "get": ["Wispy Choker of Vigor"]}
+  ] },
+  { "title": "Silence", "steps": [
+   {"do": "Kill a gorgalask or [a crystalline cloud|1] for the Pearlescent Globe", "at": [["a gorgalask", "airplane", [410, 470]], ["a crystalline cloud", "airplane"]], "get": ["Pearlescent Globe"], "note": "Island 3. Also from a shimmering meteor, a gust of wind."},
+   {"do": "Kill a soul carrier or [an essence carrier|1] for the Black Griffon Feather", "at": [["a soul carrier", "airplane"], ["an essence carrier", "airplane"]], "get": ["Black Griffon Feather"], "note": "Island 4. Also from a soul tamer, an essence tamer, a soul harvester."},
+   {"do": "Kill The Spiroc Lord for the Spiroc Sky Totem", "at": [["The Spiroc Lord", "airplane"]], "get": ["Spiroc Sky Totem"], "note": "Island 5, the lord of the island."},
+   {"do": "Give the three things to Kendrick", "at": [["Kendrick", "airplane"]], "give": ["Pearlescent Globe", "Black Griffon Feather", "Spiroc Sky Totem"], "get": ["Griffon Wing Spauldors"]}
+  ] },
+  { "title": "Trickery", "steps": [
+   {"do": "Kill a spiroc arbiter or [a spiroc banisher - island 5|1] for the Mottled Spiroc Feather", "at": [["a spiroc arbiter", "airplane"], ["a spiroc banisher - island 5", "airplane"]], "get": ["Mottled Spiroc Feather"], "note": "Island 5. Also from a spiroc caller, a spiroc expulser, a spiroc revolter, a spiroc vanquisher, a spiroc walker."},
+   {"do": "Kill Bazzzazzt or [Bizazzzt|1] for the Cracked Leather Belt", "at": [["Bazzzazzt", "airplane"], ["Bizazzzt", "airplane"]], "get": ["Cracked Leather Belt"], "note": "Island 6. Also from Bzzzt."},
+   {"do": "Kill Sister of the Spire for the Sphinxian Circlet", "at": [["Sister of the Spire", "airplane"]], "get": ["Sphinxian Circlet"], "note": "Island 7, the lord of the island."},
+   {"do": "Give the three things to Kendrick", "at": [["Kendrick", "airplane"]], "give": ["Mottled Spiroc Feather", "Cracked Leather Belt", "Sphinxian Circlet"], "get": ["Renard's Belt of Quickness"]}
+  ] },
+  { "title": "Cunning", "steps": [
+   {"do": "Kill an azarack for the Bronze Disc", "at": [["an azarack", "airplane", [-391, -738]]], "get": ["Bronze Disc"], "note": "Island 2."},
+   {"do": "Kill a gorgalask or [a watchful guard|1] for the Red Face Paint", "at": [["a gorgalask", "airplane", [410, 470]], ["a watchful guard", "airplane", [880, 309]]], "get": ["Red Face Paint"], "note": "Island 3. Also from a sprited harpie, an avenging gazer, an avenging gazer - island 3."},
+   {"do": "Kill Keeper of Souls for the Jester's Mask", "at": [["Keeper of Souls", "airplane"]], "get": ["Jester's Mask"], "note": "Island 4, the lord of the island."},
+   {"do": "Give the three things to Rayne", "at": [["Rayne", "airplane"]], "give": ["Bronze Disc", "Red Face Paint", "Jester's Mask"], "get": ["Crystal Mask"]}
+  ] },
+  { "title": "Stealth", "steps": [
+   {"do": "Kill a soul harvester or [an essence harvester|1] for the Pegasus Statuette", "at": [["a soul harvester", "airplane"], ["an essence harvester", "airplane"]], "get": ["Pegasus Statuette"], "note": "Island 4. Also from a soul carrier."},
+   {"do": "Kill The Spiroc Guardian for the Prismatic Sphere", "at": [["The Spiroc Guardian", "airplane"]], "get": ["Prismatic Sphere"], "note": "Island 5."},
+   {"do": "Kill Bazzt Zzzt for the Fine Wool Cloak", "at": [["Bazzt Zzzt", "airplane"]], "get": ["Fine Wool Cloak"], "note": "Island 6, the lord of the island."},
+   {"do": "Give the three things to Rayne", "at": [["Rayne", "airplane"]], "give": ["Pegasus Statuette", "Prismatic Sphere", "Fine Wool Cloak"], "get": ["Scintillating Bracer of Protection"]}
+  ] },
+  { "title": "Deception", "steps": [
+   {"do": "Kill bazzzazzt - island 6 or [Bazzzazzt|1] for the Honeyed Nectar", "at": [["bazzzazzt - island 6", "airplane"], ["Bazzzazzt", "airplane"]], "get": ["Honeyed Nectar"], "note": "Island 6."},
+   {"do": "Kill Bazzt Zzzt for the Bixie Stinger", "at": [["Bazzt Zzzt", "airplane"]], "get": ["Bixie Stinger (Bixie God's Stinger)"], "note": "Island 6, the lord of the island."},
+   {"do": "Kill a fatestealer drake or [a heartsbane drake|1] for the Lightning Rod", "at": [["a fatestealer drake", "airplane", [-1187, -1085]], ["a heartsbane drake", "airplane", [-814, -1035]]], "get": ["Lightning Rod"], "note": "Island 7. Also from a windrider drake, a greater sphinx, an undine spirit."},
+   {"do": "Kill Eye of Veeshan for the Bloodsky Sapphire", "at": [["Eye of Veeshan", "airplane", [-267, -1370]]], "get": ["Bloodsky Sapphire"], "note": "Island 8, the lord of the island."},
+   {"do": "Give the four things to Rayne", "at": [["Rayne", "airplane"]], "give": ["Honeyed Nectar", "Bixie Stinger (Bixie God's Stinger)", "Lightning Rod", "Bloodsky Sapphire"], "get": ["Thornstinger"]}
+  ] }
+ ],
+ "unsure": "Which monsters can have which thing is not fully known: the wiki marks some of the names as not confirmed."
+}

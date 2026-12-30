@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-dark-reflection-magician",
+ "name": "Guild Summons - Dark Reflection Magician",
+ "also": ["Vaenor Husga", "Ak'Anon Magician", "Starting letter", "Old Folded Letter"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Vaenor Husga", "akanon"],
+ "rewards": ["Dark Gold Felt Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Dark_Reflection_Magician",
+ "checked": "2026-12-30",
+ "about": "The letter a new magician in Ak'Anon carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Vaenor Husga", "at": [["Vaenor Husga", "akanon", [2020, -590]]], "say": ["Hail, Vaenor Husga"], "give": ["Old Folded Letter"], "get": ["Dark Gold Felt Robe*"], "note": "Gnomes who follow Bertoxxulous. In the Mines of Malfunction. The Dark Reflection will like you better."}
+  ] }
+ ]
+}

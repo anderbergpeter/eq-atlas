@@ -1,0 +1,22 @@
+{
+ "id": "red-dragonscale",
+ "name": "Red Dragonscale Armor Quest",
+ "also": ["Karam Dragonforge", "Red Dragonscale Armor", "Red Dragon Scales", "Lord Nagafen", "Talendor"],
+ "kind": "quest",
+ "classes": ["Warrior", "Paladin", "Ranger", "Shadow Knight", "Bard", "Rogue"],
+ "level": "45+",
+ "era": "Classic",
+ "start": ["Karam Dragonforge", "rathemtn"],
+ "rewards": ["Red Dragonscale Armor"],
+ "source": "https://wiki.project1999.com/Red_Dragonscale_Armor_Quest",
+ "checked": "2026-12-30",
+ "about": "A smith at the inn in the mountains can make armor of the scales of a red dragon. He wants to go home and propose, so the price is a fast way there and a good deal of money.",
+ "parts": [
+  { "title": "Red scales", "steps": [
+   {"do": "Talk to Karam Dragonforge", "at": [["Karam Dragonforge", "rathemtn", [4109, 918]]], "say": ["Hail, Karam Dragonforge", "A master smith of what?", "What red dragonscale armor?"], "note": "They must be at least indifferent to you."},
+   {"do": "Kill Lord Nagafen or [Talendor|1] for the scales", "at": [["Lord Nagafen", "soldungb", [-1395, -871]], ["Talendor", "skyfire", [3287, 1824]]], "get": ["Red Dragon Scales"], "note": "A raid. The scales can be handed in by somebody else."},
+   {"do": "Buy the smoke from [a clockwork alchemist]", "at": [["a clockwork alchemist", "akanon"]], "get": ["Vial of Swirling Smoke"]},
+   {"do": "Give the scales, smoke and 1000 platinum to Karam Dragonforge", "at": [["Karam Dragonforge", "rathemtn", [4109, 918]]], "give": ["Red Dragon Scales", "Vial of Swirling Smoke"], "get": ["Red Dragonscale Armor"]}
+  ] }
+ ]
+}

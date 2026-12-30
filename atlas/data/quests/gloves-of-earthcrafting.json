@@ -1,0 +1,24 @@
+{
+ "id": "gloves-of-earthcrafting",
+ "name": "Gloves of Earthcrafting",
+ "also": ["Tunarean Earthmelder", "Priest Grenk", "Priest Bjek", "Priest Delar", "Derakor the Vindicator"],
+ "kind": "quest",
+ "classes": ["Druid"],
+ "level": "46+",
+ "era": "Velious",
+ "start": ["Tunarean Earthmelder", "growthplane"],
+ "rewards": ["Gloves of Earthcrafting"],
+ "source": "https://wiki.project1999.com/Gloves_of_Earthcrafting_Quest",
+ "checked": "2026-12-30",
+ "about": "Three priests of war walk the Wakening Land, and their champion waits in Kael.",
+ "parts": [
+  { "title": "Four heads", "steps": [
+   {"do": "Talk to Tunarean Earthmelder", "at": [["Tunarean Earthmelder", "growthplane", [-447, -2484]]], "say": ["Hail, Tunarean Earthmelder", "What giants?", "I am a preserver"], "note": "In the Plane of Growth. You must follow Tunare."},
+   {"do": "Kill Priest Grenk for Grenk's Head", "at": [["Priest Grenk", "wakening", [191, -2860]]], "get": ["Grenk's Head"], "note": "The three priests walk about in the Wakening Land, with a day between."},
+   {"do": "Kill Priest Bjek for Bjek's Head", "at": [["Priest Bjek", "wakening", [-1219, -2523]]], "get": ["Bjek's Head"]},
+   {"do": "Kill Priest Delar for Delar's Head", "at": [["Priest Delar", "wakening", [-2567, -2721]]], "get": ["Delar's Head"]},
+   {"do": "Kill Derakor the Vindicator for Derakor's Head", "at": [["Derakor the Vindicator", "kael", [1937, 1379]]], "get": ["Derakor's Head"], "note": "Behind the wall of ice in Kael Drakkel, a fight for a raid."},
+   {"do": "Give the four heads to Tunarean Earthmelder", "at": [["Tunarean Earthmelder", "growthplane", [-447, -2484]]], "give": ["Grenk's Head", "Bjek's Head", "Delar's Head", "Derakor's Head"], "get": ["Gloves of Earthcrafting"]}
+  ] }
+ ]
+}

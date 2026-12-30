@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-abbey-of-deep-musing-cleric",
+ "name": "Guild Summons - Abbey of Deep Musing Cleric",
+ "also": ["Iony Gredlong", "Ak'Anon Cleric", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Iony Gredlong", "akanon"],
+ "rewards": ["Worn Felt Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Abbey_of_Deep_Musing_Cleric",
+ "checked": "2026-12-30",
+ "about": "The letter a new cleric in Ak'Anon carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Iony Gredlong", "at": [["Iony Gredlong", "akanon", [1191, -577]]], "say": ["Hail, Iony Gredlong"], "give": ["A tattered note"], "get": ["Worn Felt Tunic*"], "note": "Gnomes who do not follow Bertoxxulous. In the Abbey of Deep Musing. The Deep Muses and the Gem Choppers will like you better."}
+  ] }
+ ]
+}
