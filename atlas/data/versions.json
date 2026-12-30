@@ -1,5 +1,15 @@
 [
  {
+  "v": "0.1.136",
+  "at": "2026-12-30T12:37Z",
+  "new": [
+   "On a phone, people in small rooms are seen on a visit and not the wall in front of them",
+   "Whoever stands in the way on a visit steps aside until you leave",
+   "Search finds Highpass Hold as \"high pass\" and Ak'Anon as \"ak anon\"",
+   "About no longer tells when a phone closed the page"
+  ]
+ },
+ {
   "v": "0.1.135",
   "at": "2026-12-30T12:27Z",
   "new": [
