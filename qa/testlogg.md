@@ -199,6 +199,9 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.159 | 12-30, late | Original look on the land between zones: Kithicor to Misty Thicket, Rathe to Feerrott, south of Rathe Mountains, Lavastorm to Nektulos; the sky at five points on three crossings | computer (headless), local copy with the original graphics | Only the game's trees and skies seen; the sky changes with the zone and fades |
 | 0.1.159 | 12-30, late | Original trees in 13 zones: trunks within 8 units of a way in or out; trees between the zones standing over or under the ground (those counted high were looked at in Trakanon's Teeth, Butcherblock and Lesser Faydark) | computer (headless), local copy | No trunk at a way. The high ones looked at stand at cliff edges, none seen hanging. Trees inside the zones not measured |
 | 0.1.159 | 12-30, late | Frames per second on foot at one spot each in Swamp of No Hope and Trakanon's Teeth, four directions, 1600 by 900 | computer (headless, RTX 5070 Ti laptop), local copy | Swamp 60 in both looks. Trakanon 60 in our look; original 60, dipping to about 50 in one direction (first run 47 to 53 in three) |
+| 0.1.162 | 12-30, night | East Cabilis shafts climbed with the W key really held down, landing by landing; the ladder at 291, 0, -1015 from every side; two ladders in Unrest and one in Lower Guk that stopped | computer (headless), published site | Both shafts climbed to the top floor, one steps off and stands. No floor east of the ladder at 291. Guk leads into water, the Unrest webs end under a whole floor: no faults |
+| 0.1.163-0.1.164 | 12-30, night | Figures in our own look from several sides: Master Whoopal, Wallin Slyfoot, Bristlebane, Nella Stonebraids, Kafia Ratsbone, Seril Kettletop, a dwarven slave, Fugla, Lopuka, the frogloks of Innothule in the water; Lady Vox beside the game's model (local copy) | computer (headless) | QA-114, 116, 120 and 135 fixed. No ogre woman through a roof or door seen. QA-019 still open for Lady Vox. New: QA-150 |
+| 0.1.164 | 12-30, night | The fourteen gnome women of PR 112 in our own look, close, from the front and from behind on both sides; thirteen also beside the game's own figure (local copy; Gabbie Mardoddle not) | computer (headless) | All have the new body, clothes in the game's colours, no skin through the robes seen. New: QA-151, QA-152 |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -227,7 +230,7 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-016 | Kael: places one cannot get out of | 0.1.14 | fixed | 0.1.83 or earlier | building session |
 | QA-017 | Highpass Hold in the wrong place, meadow instead of gorges | 0.1.15 | fixed | 0.1.18 | building session |
 | QA-018 | Zone joins misplaced | 0.1.15 | cannot be fixed (at their exact places Misty Thicket would lie over Highpass and Rathe Mountains over South Karana, and no zone may lie over another) | | building session |
-| QA-019 | Boss models with wrong colour or pattern | 0.1.15 | open (most changed in 0.1.17; Lady Vox not; not compared with references again) | | Modelbuilder |
+| QA-019 | Boss models with wrong colour or pattern 2026-12-30: Lady Vox beside the model of the game in the same spot: ours is dark slate blue with brownish pink wings and stands taller, the game's is white and pale blue. | 0.1.15 | open | | Modelbuilder |
 | QA-020 | At zone lines the game's corridor is gone or filled | 0.1.15 | open (partly better in 0.1.18) | | building session |
 | QA-021 | Wakening Land: the way into Skyshrine does not zone | 0.1.15 | fixed | 0.1.18 | building session |
 | QA-022 | Four pockets one walks into. On 0.1.85 one is moved from the Solusek's Eye pocket (loc about -457, -544) back inside. Nurga and Qeynos are gone. The Crystal Caverns niche still holds someone put there, but was not reached on foot | 0.1.16 | fixed | 0.1.85 | building session |
@@ -323,13 +326,13 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-111 | On troll women with the leather top (Raztara, Wista) the two shoulder straps end loose and stick out from the back | 0.1.117 | fixed | 0.1.140 |
 | QA-112 | On a phone the lower part of Help is hidden: the More panel stays on top of its lower third, and an open zone card covers it from the middle of the screen down | 0.1.123 | fixed | 0.1.127 |
 | QA-113 | A visit to Angrog, Brokk Boxtripper, Cikoona or Grop (shops in Oggok) shows only grey stone, though they stand well in their rooms; Murga is half hidden behind a wall. Retested: the four shops of Oggok are fixed (0.1.128), Murga is still half hidden (0.1.134). Murga too is seen well at 0.1.136 | 0.1.123 | fixed | 0.1.136 |
-| QA-114 | A visit to a froglok or a froglok tad in the water of Innothule shows only the surface | 0.1.123 | open, minor | |
+| QA-114 | A visit to a froglok or a froglok tad in the water of Innothule shows only the surface | 0.1.123 | fixed | 0.1.162 |
 | QA-115 | A visit is partly hidden: Innkeep Tizzy (Oasis of Marr) behind a bunk bed, Tissin Greybloom (South Kaladim) behind a wall, Danus Kelmun (Paineel) and Phaeril Nightshire (Toxxulia) behind another person close to the eye | 0.1.134 | fixed | 0.1.136 |
-| QA-116 | Halfling men in the plain shirt (Bristlebane, Master Whoopal): a slit on the chest and a gap at the waist behind show skin, and an ear tip comes through the hair. At 0.1.152 only the ear tip is left, on both sides. | 0.1.134 | open, minor | |
+| QA-116 | Halfling men in the plain shirt (Bristlebane, Master Whoopal): a slit on the chest and a gap at the waist behind show skin, and an ear tip comes through the hair. At 0.1.152 only the ear tip is left, on both sides. | 0.1.134 | fixed | 0.1.161 |
 | QA-117 | Halfling women (Peachy D`Vicci): a small hole with skin on the shoulder of the blouse | 0.1.134 | fixed | 0.1.140 |
 | QA-118 | A dwarven slave: the open vest shows plain black where the chest should be | 0.1.134 | fixed | 0.1.140 |
 | QA-119 | Ayen Rundlor: a round knob sticks out behind the ankle above the shoe | 0.1.134 | fixed | 0.1.140 |
-| QA-120 | Dwarf and halfling women still have thin arms and small heads beside the men and beside the figures of the game. At 0.1.152 the halfling women are in proportion; the dwarf woman is still slimmer than the dwarf man. | 0.1.134 | open, minor | |
+| QA-120 | Dwarf and halfling women still have thin arms and small heads beside the men and beside the figures of the game. At 0.1.152 the halfling women are in proportion; the dwarf woman is still slimmer than the dwarf man. | 0.1.134 | fixed | 0.1.161 |
 | QA-121 | Search: "high pass" does not find Highpass Hold, and "ak anon" does not find Ak'Anon | 0.1.134 | fixed | 0.1.136 |
 | QA-122 | East Freeport: waves of the sea wash in over the floor of the house where Raltur Caliskon stands (-17, -249); they come and go, and cover the feet | 0.1.136 | open | |
 | QA-123 | Everfrost (849, -606): a gnoll pup and a wooly spiderling stand in the very same spot, one inside the other | 0.1.136 | fixed | 0.1.148 |
@@ -344,7 +347,7 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-132 | A visit to Normon Stonetooth (Thurgadin) shows a wall in front of him. Found by the building session; the QA session has not yet looked | 0.1.146 | fixed | 0.1.148 |
 | QA-133 | On a phone a tap on the first row of the search also presses the zone name that lies under it: the card of the zone one was in opens over the person or thing chosen (tried: Lady Vox and Lord Nagafen, from North Qeynos and Permafrost) | 0.1.149 | fixed | 0.1.152 |
 | QA-134 | The living figure in the search is hard to see for dark ones (Corrupter of Life, Abec Ianor) against the black window | 0.1.149 | open, minor | |
-| QA-135 | A dwarven slave: a patch of skin shows through the trousers on the left buttock | 0.1.152 | open, minor | |
+| QA-135 | A dwarven slave: a patch of skin shows through the trousers on the left buttock | 0.1.152 | fixed | 0.1.161 |
 | QA-136 | Halas: in McDonald's cider shop and Elona McMahon's house one sees the back of the outer walls from inside (the shop sign reads mirrored, snow and branches on the walls): the inner walls are missing | 0.1.151 | open | |
 | QA-137 | Lavastorm, around the goblin runner (-2121, -198): the ground one walks on lies about 2.6 under the ground that is drawn, at least 40 units to every side. On foot one is sunk in the floor and looks from about 3.6 above it instead of 6.2 | 0.1.152 | fixed | 0.1.154 |
 | QA-138 | Original look (local build): nine body types stand a quarter turn sideways, among them the female dwarf, female gnome, female Coldain, two halfling bodies, the half-elf man, the clockwork gnomes and two golems. 221 placed people; seen on e.g. Aarina Ratsbone, Rueppy Kutpurse, Assistant Buford. Our look faces the right way | 0.1.154 | fixed | 0.1.157 |
@@ -359,6 +362,9 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-147 | East Cabilis: the ladders in the two shafts with ladders on alternating sides (atlas x 87 to 123 and 255 to 291, z -1015) cannot be climbed. Holding forward from the room side the climb stops under the landing above, at about 4 to 7 below the top. It went through only when the test put the walker behind the ladder, on the wall side | 0.1.157 | fixed | 0.1.161 |
 | QA-148 | Cabilis West, the way to the Lake of Ill Omen: invisible walls on open ground beside overhanging rock. Holding forward eastward stops with nothing ahead, at atlas x 65080 to 65140, z -24795 to -24745 (one gets past only north of z -24740), and again around x 65340 to 65400, z -24775 to -24745, from both directions. The walking code takes the next step for one in under a street | 0.1.159 | fixed | 0.1.160 |
 | QA-149 | Cabilis West, same way: a hole in the ground at atlas x 65150 to 65175, z -24795 to -24769. Walking westward one drops to a floor about 17 under the ground and sees under the world; on z -24769 one gets up again only by turning and hopping | 0.1.159 | fixed | 0.1.160 |
+| QA-150 | Master Whoopal: a patch of skin shows through the back of the shirt just under the collar, seen from behind on both sides | 0.1.164 | open, minor | |
+| QA-151 | Gnome women (all fourteen of PR 112): from behind, an ear tip sticks out through the hair at the back of the head on both sides | 0.1.164 | open, minor | |
+| QA-152 | Gnome women in robes: a black oval hole shows in the skirt at one hip, seen from the front (Brackin Nartoise, Vira). The game's figures have none | 0.1.164 | open, minor | |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
