@@ -244,6 +244,7 @@ export function loadZone(z, raw) {
   if (CRAG[z]) crag(z, meshes, pushpull, inst);
   // the towers of the City of Mist float in the game, each on its own clod of earth: that earth belongs to the tower, not to the land
   if (z === 'citymist') for (const m of meshes) for (let t = 0; t < m.pmat.length; t++) { const mt = m.mats[m.pmat[t]]; if (mt?.cls?.k !== K.GROUND || Math.min(...[0, 1, 2].map((q) => m.pos[m.idx[t * 3 + q] * 3 + 2])) < 200) continue; let k = m.mats.findIndex((q) => q?.clod === mt.tex); if (k < 0) k = m.mats.push({ ...mt, cls: { k: K.STRUCT }, clod: mt.tex }) - 1; m.pmat[t] = k; }
+  /* the flag that hangs right before one at the foot of the first stairs of Skyshrine: taken down at the user's wish */ if (z === 'skyshrine') { const i = inst.findIndex((p) => p.name === 'skyflag200' && Math.hypot(-p.y - 662, -p.x + 129) < 4 && Math.abs(p.z + 10) < 4); if (i >= 0) inst.splice(i, 1); }
   if (TURN.has(z)) { for (const p of new Set(meshes.map((m) => m.pos))) for (let i = 0; i < p.length; i += 3) { p[i] = -p[i]; p[i + 1] = -p[i + 1]; } for (const i of inst) { i.x = -i.x; i.y = -i.y; i.rot[2] += 180; } }
   if (NUDGE[z]) { for (const p of new Set(meshes.map((m) => m.pos))) for (let i = 0; i < p.length; i += 3) { p[i] -= NUDGE[z][1]; p[i + 1] -= NUDGE[z][0]; } for (const i of inst) { i.x -= NUDGE[z][1]; i.y -= NUDGE[z][0]; } }
   if ((z === 'burningwood' || z === 'frontiermtns') && !quick.whole) wind(z, meshes);

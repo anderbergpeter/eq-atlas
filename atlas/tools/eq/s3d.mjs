@@ -154,7 +154,7 @@ export function parseWLD(b) {
       if (!(fl & 0x2) && !(fl & 0x20) && !nm) continue;
       const x = f32(o), y = f32(o + 4), z = f32(o + 8), rz = f32(o + 12), ry = f32(o + 16), rx = f32(o + 20);
       const s1 = f32(o + 28), s2 = f32(o + 32);
-      out.push({ name: nm, x, y, z, rot: [rx, ry, rz].map((v) => v / 512 * 360), scale: s2 || s1 || 1 });
+      out.push({ name: nm, x, y, z, rot: [rx, -ry /* things lean the other way round than they turn: ladders stood out from their walls, doors lay beside their openings */, rz].map((v) => v / 512 * 360), scale: s2 || s1 || 1 });
     }
     return out;
   };
