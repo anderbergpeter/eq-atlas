@@ -1,0 +1,26 @@
+{
+ "id": "ralgyns-promise",
+ "name": "Ralgyn's Promise",
+ "also": ["Ralgyn", "Rolandal", "Staff Sergeant Drioc", "Kardakor", "Glanitar's Imbued Talisman", "Circlet of the Falinkan"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Ralgyn", "skyshrine"],
+ "rewards": ["Circlet of the Falinkan"],
+ "source": "https://wiki.project1999.com/Ralgyn's_Promise",
+ "checked": "2026-12-30",
+ "about": "A dragon promised to look after a young one, and broke his promise.",
+ "parts": [
+  { "title": "Three things", "steps": [
+   {"do": "Talk to Ralgyn", "at": [["Ralgyn", "skyshrine", [1892, 2330]]], "say": ["Hail, Ralgyn", "What are your worries?", "What was your promise?", "How was your promise broken?", "What was his training?", "What is the patrol?", "Who is Kardakor?"], "note": "At the top of Skyshrine. You must be warmly with the dragons of Skyshrine."},
+   {"do": "Kill Staff Sergeant Drioc for his head", "at": [["Staff Sergeant Drioc", "kael", [-320, 1364]]], "get": ["Head of Staff Sergeant Drioc"], "note": "In Kael Drakkel."},
+   {"do": "Kill Gkrean Prophet of Tallon for his teachings", "at": [["Gkrean Prophet of Tallon", "kael", [1179, 998]]], "get": ["Teachings of Gkrean"], "note": "A healer with two other healers beside him, in the arena of Kael Drakkel."},
+   {"do": "Kill Vilefang for a chipped fang", "at": [["Vilefang", "necropolis", [-315, -1257]]], "get": ["A chipped fang"], "note": "In the water on the way to Zlandicar in the Dragon Necropolis. About a day between."}
+  ] },
+  { "title": "The talisman", "steps": [
+   {"do": "Give all three to Rolandal", "at": [["Rolandal", "wakening", [2972, 423]]], "say": ["What rare treasures?"], "give": ["Head of Staff Sergeant Drioc", "Teachings of Gkrean", "A chipped fang"], "get": ["Glanitar's Imbued Talisman"], "note": "In the Wakening Land."},
+   {"do": "Give Glanitar's Imbued Talisman to Ralgyn", "at": [["Ralgyn", "skyshrine", [1892, 2330]]], "give": ["Glanitar's Imbued Talisman"], "get": ["Circlet of the Falinkan"]}
+  ] }
+ ]
+}

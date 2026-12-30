@@ -1,0 +1,20 @@
+{
+ "id": "helms-of-giant-warriors",
+ "name": "Helms of Giant Warriors",
+ "also": ["Sentry Kcor", "Giant Warrior Helmet"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "40+",
+ "era": "Velious",
+ "start": ["Sentry Kcor", "skyshrine"],
+ "rewards": ["Standing with the dragons"],
+ "source": "https://wiki.project1999.com/Helms_of_Giant_Warriors",
+ "checked": "2026-12-30",
+ "about": "The guards of Skyshrine take the helmets of dead giants as proof of a friend.",
+ "parts": [
+  { "title": "Helmets", "steps": [
+   {"do": "Kill the frost giants of [Kael Drakkel] for a Giant Warrior Helmet", "at": [["", "kael"]], "get": ["Giant Warrior Helmet"], "note": "The giants of the Great Divide and the Eastern Wastes have them too."},
+   {"do": "Give the Giant Warrior Helmet to Sentry Kcor", "at": [["Sentry Kcor", "skyshrine", [49, -637]]], "give": ["Giant Warrior Helmet"], "get": ["Standing with the dragons"], "note": "Dubious is enough. Give one at a time, or four at once."}
+  ] }
+ ]
+}

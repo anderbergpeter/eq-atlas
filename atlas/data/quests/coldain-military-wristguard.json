@@ -1,0 +1,29 @@
+{
+ "id": "coldain-military-wristguard",
+ "name": "Coldain Military Wristguard",
+ "also": ["a frost giant wolf tamer", "Erdarf Restil", "Shardwurm Broodmother", "Korf Brokenhammer"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["a frost giant wolf tamer", "kael"],
+ "rewards": ["Coldain Military Wristguard"],
+ "source": "https://wiki.project1999.com/Coldain_Military_Wristguard_Quest",
+ "checked": "2026-12-30",
+ "about": "A frost giant sends acid to a dwarf as a gift. The end of it is a mad wurm at the door of the mines.",
+ "parts": [
+  { "title": "A gift for Erdarf", "steps": [
+   {"do": "Talk to a frost giant wolf tamer", "at": [["a frost giant wolf tamer", "kael", [-1113, 1722]]], "say": ["I am looking for more work"], "note": "Under the bridge to the throne room. You must be at least dubious with both the giants and the Coldain."},
+   {"do": "Kill a geonid or [a Ry`Gorr herbalist|1] for the Bottle of Karsin Acid", "at": [["a geonid", "crystal"], ["a Ry`Gorr herbalist", "crystal", [567, 796]], ["", "crystal"]], "get": ["Bottle of Karsin Acid"], "note": "Any orc or geonid of the caverns can have it, about one in fifteen."},
+   {"do": "Give the Bottle of Karsin Acid to Erdarf Restil", "at": [["Erdarf Restil", "thurgadina", [-369, 457]]], "give": ["Bottle of Karsin Acid"], "get": ["Gem of Persuasion"], "note": "In The Holy Harbinger."},
+   {"do": "Give the Gem of Persuasion to a frost giant wolf tamer", "at": [["a frost giant wolf tamer", "kael", [-1113, 1722]]], "give": ["Gem of Persuasion"], "get": ["Giant's Gem of Persuasion"]},
+   {"do": "Give the Giant's Gem of Persuasion back to a frost giant wolf tamer", "at": [["a frost giant wolf tamer", "kael", [-1113, 1722]]], "give": ["Giant's Gem of Persuasion"], "get": ["Giants Harness of Control"], "note": "He also asks for a wolf harness. It is not needed."}
+  ] },
+  { "title": "The wurm at the mines", "steps": [
+   {"do": "See that Korf Brokenhammer is in his place", "at": [["Korf Brokenhammer", "greatdivide", [-5079, -3504]]], "note": "In the mines of the Coldain in the southeast. If he is gone the harness is wasted."},
+   {"do": "Give the Giants Harness of Control to the Shardwurm Broodmother", "at": [["Shardwurm Broodmother", "greatdivide", [-3302, -1165]]], "give": ["Giants Harness of Control"], "note": "In the caves of the wurms. She runs to the mines, so be ready to run after her."},
+   {"do": "Kill Korf Brokenhammer for the Coldain Military Wristguard", "at": [["Korf Brokenhammer", "greatdivide", [-5079, -3504]]], "get": ["Coldain Military Wristguard"], "note": "He comes out as the wurm gets there and runs south at once. Hold him fast. If he gets away it is over."}
+  ] }
+ ],
+ "unsure": "The wiki has no page for the giant gem and the harness."
+}

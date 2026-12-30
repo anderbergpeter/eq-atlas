@@ -1,0 +1,30 @@
+{
+ "id": "monk-armor-skyshrine",
+ "name": "Monk Armor of Skyshrine",
+ "also": ["Komawin Fe`Dhar", "Skyshrine Armor", "Monk Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Monk"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Komawin Fe`Dhar", "skyshrine"],
+ "rewards": ["White Lotus Headband", "White Lotus Chest Wraps", "White Lotus Arm Wraps", "White Lotus Wrist Wraps", "Fist of the White Lotus", "White Lotus Pants", "White Lotus Slippers"],
+ "source": "https://wiki.project1999.com/Monk_Skyshrine_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The dragons of Skyshrine make a set of armor for each class. Bring old armor from the Temple of Veeshan and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Komawin Fe`Dhar", "at": [["Komawin Fe`Dhar", "skyshrine", [1650, 1051]]], "say": ["Hail, Komawin Fe`Dhar", "I am a monk"], "note": "Near the top of the tower, past the second globe. You must be an ally of the Claws of Veeshan."},
+   {"do": "Collect the old armor in the east wing of the [Temple of Veeshan]", "at": [["", "templeveeshan"], ["an elder shard wyvern", "templeveeshan", [-880, -1520]], ["an ancient tigerclaw racnar", "templeveeshan", [-1240, -1451]]], "get": ["Unadorned Leather Cap", "Unadorned Leather Tunic", "Unadorned Leather Sleeves", "Unadorned Leather Bracelet", "Unadorned Leather Gloves", "Unadorned Leather Leggings", "Unadorned Leather Boots"], "note": "The old armor drops from the wurms, wyverns and racnars of the east wing. A place for a raid."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Coral", "Flawless Diamond", "Flawed Emerald", "Crushed Flame Emerald", "Crushed Topaz", "Flawed Sea Sapphire", "Crushed Black Marble"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Unadorned Leather Cap and three Crushed Coral to Komawin Fe`Dhar", "at": [["Komawin Fe`Dhar", "skyshrine", [1650, 1051]]], "give": ["Unadorned Leather Cap", "Crushed Coral"], "get": ["White Lotus Headband"], "note": "One old piece and three gems of the same kind.", "say": ["What cap?"]},
+   {"do": "The chest piece: give the Unadorned Leather Tunic and three Flawless Diamond to Komawin Fe`Dhar", "at": [["Komawin Fe`Dhar", "skyshrine", [1650, 1051]]], "give": ["Unadorned Leather Tunic", "Flawless Diamond"], "get": ["White Lotus Chest Wraps"], "note": "One old piece and three gems of the same kind.", "say": ["What tunic?"]},
+   {"do": "The arms: give the Unadorned Leather Sleeves and three Flawed Emerald to Komawin Fe`Dhar", "at": [["Komawin Fe`Dhar", "skyshrine", [1650, 1051]]], "give": ["Unadorned Leather Sleeves", "Flawed Emerald"], "get": ["White Lotus Arm Wraps"], "note": "One old piece and three gems of the same kind.", "say": ["What sleeves?"]},
+   {"do": "The wrist: give the Unadorned Leather Bracelet and three Crushed Flame Emerald to Komawin Fe`Dhar", "at": [["Komawin Fe`Dhar", "skyshrine", [1650, 1051]]], "give": ["Unadorned Leather Bracelet", "Crushed Flame Emerald"], "get": ["White Lotus Wrist Wraps"], "note": "One old piece and three gems of the same kind.", "say": ["What bracers?"]},
+   {"do": "The gloves: give the Unadorned Leather Gloves and three Crushed Topaz to Komawin Fe`Dhar", "at": [["Komawin Fe`Dhar", "skyshrine", [1650, 1051]]], "give": ["Unadorned Leather Gloves", "Crushed Topaz"], "get": ["Fist of the White Lotus"], "note": "One old piece and three gems of the same kind.", "say": ["What gloves?"]},
+   {"do": "The legs: give the Unadorned Leather Leggings and three Flawed Sea Sapphire to Komawin Fe`Dhar", "at": [["Komawin Fe`Dhar", "skyshrine", [1650, 1051]]], "give": ["Unadorned Leather Leggings", "Flawed Sea Sapphire"], "get": ["White Lotus Pants"], "note": "One old piece and three gems of the same kind.", "say": ["What leggings?"]},
+   {"do": "The boots: give the Unadorned Leather Boots and three Crushed Black Marble to Komawin Fe`Dhar", "at": [["Komawin Fe`Dhar", "skyshrine", [1650, 1051]]], "give": ["Unadorned Leather Boots", "Crushed Black Marble"], "get": ["White Lotus Slippers"], "note": "One old piece and three gems of the same kind.", "say": ["What boots?"]}
+  ] }
+ ]
+}

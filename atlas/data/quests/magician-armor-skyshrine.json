@@ -1,0 +1,30 @@
+{
+ "id": "magician-armor-skyshrine",
+ "name": "Magician Armor of Skyshrine",
+ "also": ["Ocoenydd Fe`Dhar", "Skyshrine Armor", "Magician Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Ocoenydd Fe`Dhar", "skyshrine"],
+ "rewards": ["Prestidigitator's Headband", "Prestidigitator's Robe", "Prestidigitator's Sleeves", "Prestidigitator's Wristband", "Prestidigitator's Gloves", "Prestidigitator's Trousers", "Prestidigitator's Boots"],
+ "source": "https://wiki.project1999.com/Magician_Skyshrine_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The dragons of Skyshrine make a set of armor for each class. Bring old armor from the Temple of Veeshan and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Ocoenydd Fe`Dhar", "at": [["Ocoenydd Fe`Dhar", "skyshrine", [1396, 1370]]], "say": ["Hail, Ocoenydd Fe`Dhar", "I am a magician"], "note": "Near the top of the tower, past the second globe. You must be an ally of the Claws of Veeshan."},
+   {"do": "Collect the old armor in the east wing of the [Temple of Veeshan]", "at": [["", "templeveeshan"], ["an elder shard wyvern", "templeveeshan", [-880, -1520]], ["an ancient tigerclaw racnar", "templeveeshan", [-1240, -1451]]], "get": ["Tattered Silk Turban", "Tattered Silk Robe", "Tattered Silk Sleeves", "Tattered Silk Wristband", "Tattered Silk Gloves", "Tattered Silk Pantaloons", "Tattered Silk Boots"], "note": "The old armor drops from the wurms, wyverns and racnars of the east wing. A place for a raid."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Flame Opal", "Pristine Emerald", "Flawed Topaz", "Crushed Onyx Sapphire", "Crushed Topaz", "Nephrite", "Crushed Jaundice Gem"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Tattered Silk Turban and three Crushed Flame Opal to Ocoenydd Fe`Dhar", "at": [["Ocoenydd Fe`Dhar", "skyshrine", [1396, 1370]]], "give": ["Tattered Silk Turban", "Crushed Flame Opal"], "get": ["Prestidigitator's Headband"], "note": "One old piece and three gems of the same kind.", "say": ["What cap?"]},
+   {"do": "The chest piece: give the Tattered Silk Robe and three Pristine Emerald to Ocoenydd Fe`Dhar", "at": [["Ocoenydd Fe`Dhar", "skyshrine", [1396, 1370]]], "give": ["Tattered Silk Robe", "Pristine Emerald"], "get": ["Prestidigitator's Robe"], "note": "One old piece and three gems of the same kind.", "say": ["What robe?"]},
+   {"do": "The arms: give the Tattered Silk Sleeves and three Flawed Topaz to Ocoenydd Fe`Dhar", "at": [["Ocoenydd Fe`Dhar", "skyshrine", [1396, 1370]]], "give": ["Tattered Silk Sleeves", "Flawed Topaz"], "get": ["Prestidigitator's Sleeves"], "note": "One old piece and three gems of the same kind.", "say": ["What sleeves?"]},
+   {"do": "The wrist: give the Tattered Silk Wristband and three Crushed Onyx Sapphire to Ocoenydd Fe`Dhar", "at": [["Ocoenydd Fe`Dhar", "skyshrine", [1396, 1370]]], "give": ["Tattered Silk Wristband", "Crushed Onyx Sapphire"], "get": ["Prestidigitator's Wristband"], "note": "One old piece and three gems of the same kind.", "say": ["What wristbands?"]},
+   {"do": "The gloves: give the Tattered Silk Gloves and three Crushed Topaz to Ocoenydd Fe`Dhar", "at": [["Ocoenydd Fe`Dhar", "skyshrine", [1396, 1370]]], "give": ["Tattered Silk Gloves", "Crushed Topaz"], "get": ["Prestidigitator's Gloves"], "note": "One old piece and three gems of the same kind.", "say": ["What gloves?"]},
+   {"do": "The legs: give the Tattered Silk Pantaloons and three Nephrite to Ocoenydd Fe`Dhar", "at": [["Ocoenydd Fe`Dhar", "skyshrine", [1396, 1370]]], "give": ["Tattered Silk Pantaloons", "Nephrite"], "get": ["Prestidigitator's Trousers"], "note": "One old piece and three gems of the same kind.", "say": ["What leggings?"]},
+   {"do": "The boots: give the Tattered Silk Boots and three Crushed Jaundice Gem to Ocoenydd Fe`Dhar", "at": [["Ocoenydd Fe`Dhar", "skyshrine", [1396, 1370]]], "give": ["Tattered Silk Boots", "Crushed Jaundice Gem"], "get": ["Prestidigitator's Boots"], "note": "One old piece and three gems of the same kind.", "say": ["What boots?"]}
+  ] }
+ ]
+}

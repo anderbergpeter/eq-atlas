@@ -1,0 +1,31 @@
+{
+ "id": "ancient-artifacts",
+ "name": "Crystal Caverns' Ancient Artifacts",
+ "also": ["Erdarf Restil", "Vores the Hunter", "Queen Dracnia", "shardwurm broodmother", "Fergul Frostsky", "Gralk Dwarfkiller", "Gem of Persuasion", "Harness of Control"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "40+",
+ "era": "Velious",
+ "start": ["Erdarf Restil", "thurgadina"],
+ "rewards": ["Kromrif Military Leggings"],
+ "source": "https://wiki.project1999.com/Crystal_Caverns'_Ancient_Artifacts",
+ "checked": "2026-12-30",
+ "about": "An old priest never got to the bottom of the caverns, and an old hunter never tamed a wurm. You can do both.",
+ "parts": [
+  { "title": "The gem", "steps": [
+   {"do": "Talk to Erdarf Restil", "at": [["Erdarf Restil", "thurgadina", [-369, 457]]], "say": ["Hail, Erdarf Restil", "What user of priestly magic?", "What old one?", "What haven't you done?"], "note": "Drinks in Thurgadin. He talks to you from high amiable or kindly, but takes the things at apprehensive."},
+   {"do": "Kill A Ry`Gorr miner for a Bottle of Karsin Acid", "at": [["A Ry`Gorr miner", "crystal"]], "get": ["Bottle of Karsin Acid"], "note": "All orcs and geonids of the caverns can have it.", "optional": "one"},
+   {"do": "Kill Queen Dracnia for the Sceptre of the Coldain Ancients", "at": [["Queen Dracnia", "crystal", [-592, -951]]], "get": ["Sceptre of the Coldain Ancients"], "note": "At the bottom of the Crystal Caverns.", "optional": "one"},
+   {"do": "Give the acid or the sceptre to Erdarf Restil", "at": [["Erdarf Restil", "thurgadina", [-369, 457]]], "give": ["Bottle of Karsin Acid", "Sceptre of the Coldain Ancients"], "get": ["Gem of Persuasion"], "note": "Only one of the two is needed."}
+  ] },
+  { "title": "The harness", "steps": [
+   {"do": "Kill a Drakkel Blood Wolf for the Blood Wolf Harness", "at": [["Drakkel Blood Wolf", "greatdivide", [-1312, -3352]]], "get": ["Blood Wolf Harness"], "note": "The Crested Blood Wolf Harness is something else."},
+   {"do": "Give the gem and the harness to Vores the Hunter", "at": [["Vores the Hunter", "greatdivide", [-6908, 513]]], "say": ["Hail, Vores the Hunter", "What wurms?", "What control?", "What theories?"], "give": ["Gem of Persuasion", "Blood Wolf Harness"], "get": ["Harness of Control"]}
+  ] },
+  { "title": "The tame wurm", "steps": [
+   {"do": "Give the Harness of Control to the shardwurm broodmother", "at": [["shardwurm broodmother", "greatdivide", [-3302, -1165]]], "give": ["Harness of Control"], "note": "First see that Fergul Frostsky and Gralk Dwarfkiller stand in the giant fort and are not fighting, or the harness is wasted. Ask others in the zone to leave them alone."},
+   {"do": "Follow the wurm to the fort where Gralk Dwarfkiller fights it", "at": [["Gralk Dwarfkiller", "greatdivide", [-2924, -2633]]], "note": "It runs fast. Do not fight yet."},
+   {"do": "Kill Fergul Frostsky when he runs for the leggings", "at": [["Fergul Frostsky", "greatdivide", [-2922, -2590]]], "get": ["Kromrif Military Leggings"], "note": "Only the one who runs away has them."}
+  ] }
+ ]
+}

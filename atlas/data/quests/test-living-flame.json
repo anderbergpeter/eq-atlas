@@ -1,0 +1,25 @@
+{
+ "id": "test-living-flame",
+ "name": "Test of the Living Flame",
+ "also": ["Earring of the Living Flame", "Halls of Testing", "HoT quest"],
+ "kind": "quest",
+ "classes": ["Bard", "Monk", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Warrior"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Telkorenar", "templeveeshan"],
+ "rewards": ["Earring of the Living Flame"],
+ "source": "https://wiki.project1999.com/Test_of_the_Living_Flame",
+ "checked": "2026-12-30",
+ "about": "One of the four tests of Telkorenar for those who fight. It gives an earring that sees through all.",
+ "parts": [
+  { "title": "In the Halls of Testing", "steps": [
+   {"do": "Talk to Telkorenar", "at": [["Telkorenar", "templeveeshan", [-1350, -195]]], "say": ["Hail, Telkorenar", "How can I prove my strength?", "What test of the flame?"], "note": "In the Temple of Veeshan. The dragon must not hate you, so work for the dragons first."},
+   {"do": "Kill Dozekar the Cursed for the Black Tear", "at": [["Dozekar the Cursed", "templeveeshan", [-1080, -1281]]], "get": ["Black Tear"], "note": "In the Halls of Testing. A fight for a raid. He has ten kinds of tears and only some at a time, so it may take more than one visit."},
+   {"do": "Kill Krigara or [Ymmeln|1] for the Black Symbol", "at": [["Krigara", "templeveeshan", [-1038, -1679]], ["Ymmeln", "templeveeshan", [-1039, -1903]]], "get": ["Black Symbol"]},
+   {"do": "Kill Casalen or [Tavekalem|1] for the Poison Symbol", "at": [["Casalen", "templeveeshan", [-1322, -1439]], ["Tavekalem", "templeveeshan", [-1039, -1420]]], "get": ["Poison Symbol"]},
+   {"do": "Kill Lepethida for the Serrated Symbol", "at": [["Lepethida", "templeveeshan", [-1120, -1419]]], "get": ["Serrated Symbol"]},
+   {"do": "Give all four to Telkorenar", "at": [["Telkorenar", "templeveeshan", [-1350, -195]]], "give": ["Black Tear", "Black Symbol", "Poison Symbol", "Serrated Symbol"], "get": ["Earring of the Living Flame"]}
+  ] }
+ ],
+ "unsure": "The wiki does not say how well the dragon must like you."
+}

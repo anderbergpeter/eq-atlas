@@ -1,0 +1,24 @@
+{
+ "id": "the-pirate-ship",
+ "name": "The Pirate Ship",
+ "also": ["Breezeboot Swordrattler", "Tranala", "Breezeboot's Frigid Gnasher", "Seaworthy Planking"],
+ "kind": "quest",
+ "classes": ["Paladin", "Ranger", "Rogue", "Shadow Knight", "Warrior"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Breezeboot Swordrattler", "westwastes"],
+ "rewards": ["Breezeboot's Frigid Gnasher"],
+ "source": "https://wiki.project1999.com/The_Pirate_Ship",
+ "checked": "2026-12-30",
+ "about": "A crew that wanted to draw the coast of Velious has lost its ship. The captain needs sail, rope and lumber.",
+ "parts": [
+  { "title": "A new ship", "steps": [
+   {"do": "Talk to Breezeboot Swordrattler", "at": [["Breezeboot Swordrattler", "westwastes", [4460, 1750]]], "say": ["Hail, Breezeboot Swordrattler", "What long story?", "I will help you"]},
+   {"do": "Kill Tranala for the Huge Drake Wing", "at": [["Tranala", "westwastes", [-3158, -3522]]], "get": ["Huge Drake Wing"], "note": "A sail. The drake Travala may have it too."},
+   {"do": "Kill a haunted seachest for 100' of Waterproofed Rope", "at": [["a haunted seachest", "cobaltscar", [-903, 1500]]], "get": ["100' of Waterproofed Rope"], "note": "In the water of Cobalt Scar, near the sunken ships."},
+   {"do": "Find the Seaworthy Planking among the wrecks of [Cobalt Scar]", "at": [["", "cobaltscar"]], "get": ["Seaworthy Planking"], "note": "It no longer appears. You need a player who still has one from before, and trade it in together."},
+   {"do": "Give all three to Breezeboot Swordrattler", "at": [["Breezeboot Swordrattler", "westwastes", [4460, 1750]]], "give": ["Huge Drake Wing", "100' of Waterproofed Rope", "Seaworthy Planking"], "get": ["Breezeboot's Frigid Gnasher"]}
+  ] }
+ ],
+ "unsure": "It cannot be finished alone on Project 1999: the planking was taken out of the game."
+}

@@ -1,0 +1,31 @@
+{
+ "id": "grammar-manual",
+ "name": "The Grammar Manual",
+ "also": ["Ami", "Snowfang fisher", "Nilham the Chef", "an agitated snowfang", "Ice Forged Shackles", "Chapter P"],
+ "kind": "quest",
+ "classes": ["Warrior", "Cleric", "Paladin", "Ranger", "Shadow Knight", "Bard", "Rogue"],
+ "level": "35+",
+ "era": "Velious",
+ "start": ["Ami", "iceclad"],
+ "rewards": ["Ice Forged Shackles"],
+ "source": "https://wiki.project1999.com/The_Grammar_Manual",
+ "checked": "2026-12-30",
+ "about": "A pirate should talk like a pirate. The book that teaches it has lost its chapter P.",
+ "parts": [
+  { "title": "The lost chapter", "steps": [
+   {"do": "Talk to Ami", "at": [["Ami", "iceclad", [4504, 1332]]], "say": ["Hail, Ami", "Ye scurvy dog!", "What's a bosun?", "What grammar manual?", "What chapter are you missing?"], "note": "In the camp of the gnomes."},
+   {"do": "Talk to a lost pirate", "at": [["a lost pirate", "iceclad", [6356, 1015]]], "say": ["Hail, a lost pirate", "I am not lost.", "What map?", "Ami wants Chapter P."], "note": "On the northeast side of the island, on the lower ledge. Not needed.", "optional": true},
+   {"do": "Talk to a Snowfang fisher", "at": [["Snowfang fisher", "iceclad", [857, 2022]]], "say": ["Hail, Snowfang fisher", "What curse?", "What magic thing?", "What offering?"], "note": "On an ice floe south of the Tower of Frozen Shadow."}
+  ] },
+  { "title": "The offering", "steps": [
+   {"do": "Kill a holgresh conjurer for the Strong Wooden Branch", "at": [["a holgresh conjurer", "wakening", [-1092, -2635]]], "get": ["Strong Wooden Branch"], "note": "Rare. The holgresh elementalists have it too."},
+   {"do": "Kill a tigeraptor for the Strong Raptor Gut", "at": [["a tigeraptor", "wakening", [1756, 4318]]], "get": ["Strong Raptor Gut"], "note": "Rare. The tigesaurs have it too."},
+   {"do": "Give the branch and the gut to a Snowfang fisher", "at": [["Snowfang fisher", "iceclad", [857, 2022]]], "give": ["Strong Wooden Branch", "Strong Raptor Gut"], "note": "Both at once. An enraged walrus comes up and attacks you. The gnolls help you."},
+   {"do": "Talk to an agitated snowfang when the walrus is dead", "at": [["an agitated snowfang", "iceclad", [857, 2022]]], "say": ["Hail, an agitated snowfang", "I want the magic thing."], "get": ["Chapter P"], "note": "It stays only about forty seconds. Turn off your attack first: if you hit it, it fights instead."}
+  ] },
+  { "title": "The book", "steps": [
+   {"do": "Give Chapter P to Ami", "at": [["Ami", "iceclad", [4504, 1332]]], "give": ["Chapter P"], "get": ["Pirate Grammar Manual"]},
+   {"do": "Give the Pirate Grammar Manual to Nilham the Chef", "at": [["Nilham the Chef", "iceclad", [4550, 1369]]], "give": ["Pirate Grammar Manual"], "get": ["Ice Forged Shackles"], "note": "In an igloo close by. You can do it at any level, but the shackles work from level 35."}
+  ] }
+ ]
+}

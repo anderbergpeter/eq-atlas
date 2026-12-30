@@ -1,0 +1,27 @@
+{
+ "id": "fusibility-research",
+ "name": "Fusibility Research",
+ "also": ["Makil Rargon", "Guardian Kozzalym", "Master Yael", "Phinigel Autropos", "Strength of the Elements"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "48+",
+ "era": "Velious",
+ "start": ["Makil Rargon", "westwastes"],
+ "rewards": ["Strength of the Elements"],
+ "source": "https://wiki.project1999.com/Fusibility_Research",
+ "checked": "2026-12-30",
+ "about": "An assistant of the great wizard studies at what heat stones melt. He needs four strange ores.",
+ "parts": [
+  { "title": "The study", "steps": [
+   {"do": "Talk to Makil Rargon", "at": [["Makil Rargon", "westwastes", [-1125, -2914]]], "say": ["Hail, Makil Rargon", "Who is Al'kabor?", "Research?", "Fusible ores?", "Experiments?", "Fusibility test?"], "get": ["Fusibility Study: Part 1", "Fusibility Study: Part 2", "Fusibility Study: Part 3", "Empty Fusible Ore Crate"], "note": "He walks the whole zone and seldom stands still. A ranger or a druid can track him."}
+  ] },
+  { "title": "Four ores", "steps": [
+   {"do": "Kill Phinigel Autropos for the Fusible Coral Ore", "at": [["Phinigel Autropos", "kedge", [37, 111]]], "get": ["Fusible Coral Ore"]},
+   {"do": "Kill Master Yael for the Fusible Earthen Ore", "at": [["Master Yael", "hole", [800, 200]]], "get": ["Fusible Earthen Ore"], "note": "At the very bottom of the Hole, a fight for a raid."},
+   {"do": "Pick up the Fusible Igneous Ore by the [great volcano]", "at": [["", "skyfire", [900, -1500]]], "get": ["Fusible Igneous Ore"], "note": "It lies on the ground."},
+   {"do": "Kill Guardian Kozzalym for the Fusible Velium Ore", "at": [["Guardian Kozzalym", "westwastes"]], "get": ["Fusible Velium Ore"], "note": "A large air elemental that comes anywhere along its way."},
+   {"do": "Combine the four ores in the crate and go to [Makil Rargon]", "at": [["Makil Rargon", "westwastes", [-1125, -2914]]], "give": ["Fusible Coral Ore", "Fusible Earthen Ore", "Fusible Igneous Ore", "Fusible Velium Ore"], "get": ["Full Crate of Fusible Ore"]},
+   {"do": "Give the Full Crate of Fusible Ore to Makil Rargon", "at": [["Makil Rargon", "westwastes", [-1125, -2914]]], "give": ["Full Crate of Fusible Ore"], "get": ["Strength of the Elements"], "note": "And 28 platinum."}
+  ] }
+ ]
+}

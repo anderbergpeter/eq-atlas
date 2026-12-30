@@ -1,0 +1,59 @@
+{
+ "id": "deck-of-spontaneous-generation",
+ "name": "Deck of Spontaneous Generation",
+ "also": ["Ferjeneror", "Dinner", "Plane of Mischief cards", "Throne", "Cod Card"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "46+",
+ "era": "Velious",
+ "start": ["Ferjeneror", "mischiefplane"],
+ "rewards": ["Deck of Spontaneous Generation", "Boots of Distraction", "Breastplate of Distraction", "Crown of Distraction", "Gloves of Distraction", "Greaves of Distraction", "Robe of Distraction", "Vambraces of Distraction", "Wristguard of Distraction", "Bracelet of the Twisted Mind", "Green Wristguard", "Mushroom Bracelet", "Onyx Wristbands", "Shimmering Wristguard", "Silver Wristguards", "Buckler of Doom", "Cloak of Confusion", "Mask of Melodies", "Belt of Inconsistency", "Globe of Darkness", "Idiot Savant's Cap", "Very Rusty Dagger", "Black Flower of Functionality", "Green Flower of Functionality", "White Flower of Functionality", "Blue Flower of Functionality", "Red Flower of Functionality"],
+ "source": "https://wiki.project1999.com/Deck_of_Spontaneous_Generation_Quest",
+ "checked": "2026-12-30",
+ "about": "The monsters of the Plane of Mischief carry playing cards. A sphinx in the maze has a deck that turns four of them into something to wear.",
+ "parts": [
+  { "title": "The deck", "steps": [
+   {"do": "Kill Dinner for A King Cod Card", "at": [["Dinner", "mischiefplane", [243, 76]]], "get": ["A King Cod Card"], "note": "A small ogre on the table of the dining room. Two wizards sit in the chandelier above and hit very hard, so calm them or be quick.", "optional": "one"},
+   {"do": "Fish four Cod Cards in the [moat of the castle]", "at": [["", "mischiefplane"]], "get": ["Black Cod Card", "Blue Cod Card", "Red Cod Card", "White Cod Card"], "note": "One of each color, instead of the king.", "optional": "one"},
+   {"do": "Give the king or the four cards to Ferjeneror", "at": [["Ferjeneror", "mischiefplane"]], "give": ["A King Cod Card", "Black Cod Card", "Blue Cod Card", "Red Cod Card", "White Cod Card"], "get": ["Deck of Spontaneous Generation"], "note": "A sphinx in the middle of the maze of hedges."}
+  ] },
+  { "title": "The cards", "steps": [
+   {"do": "Kill the creatures of the [Plane of Mischief] for the cards", "at": [["", "mischiefplane"]], "get": ["A Black Throne", "A Blue Throne", "A Red Throne", "A White Throne", "A Black Crown", "A Blue Crown", "A Red Crown", "A White Crown", "A Black Knight", "A Blue Knight", "A Red Knight", "A White Knight", "A Black Squire", "A Blue Squire", "A Red Squire", "A White Squire"], "note": "Squires come from the forest, knights from most things from level 45, crowns from the hedge maze and the chess rooms. Thrones come from the puppets, Lithiniath, Stomples and the other last ones. What can have a high card can have all lower ones."}
+  ] },
+  { "title": "Armor of distraction", "steps": [
+   {"do": "Combine Boots of Distraction in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A White Throne", "A Blue Throne", "A White Crown", "A White Knight"], "get": ["Boots of Distraction"], "optional": "one"},
+   {"do": "Combine Breastplate of Distraction in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Red Throne", "A Black Throne", "A Black Crown", "A Black Knight"], "get": ["Breastplate of Distraction"], "optional": "one"},
+   {"do": "Combine Crown of Distraction in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Red Throne", "A Blue Throne", "A Red Crown", "A Blue Crown"], "get": ["Crown of Distraction"], "optional": "one"},
+   {"do": "Combine Gloves of Distraction in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A White Throne", "A Red Throne", "A White Crown", "A White Knight"], "get": ["Gloves of Distraction"], "optional": "one"},
+   {"do": "Combine Greaves of Distraction in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Blue Throne", "A Black Throne", "A Black Crown", "A Black Knight"], "get": ["Greaves of Distraction"], "optional": "one"},
+   {"do": "Combine Robe of Distraction in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Black Throne", "A Red Throne", "A Black Crown", "A Red Crown"], "get": ["Robe of Distraction"], "optional": "one"},
+   {"do": "Combine Vambraces of Distraction in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A White Throne", "A Black Crown", "A Black Knight", "A Black Squire"], "get": ["Vambraces of Distraction"], "optional": "one"},
+   {"do": "Combine Wristguard of Distraction in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A White Throne", "A Black Throne", "A White Crown", "A White Knight"], "get": ["Wristguard of Distraction"], "optional": "one"}
+  ] },
+  { "title": "For the wrist", "steps": [
+   {"do": "Combine Bracelet of the Twisted Mind in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A White Throne", "A Blue Throne", "A Blue Crown", "A Blue Knight"], "get": ["Bracelet of the Twisted Mind"], "optional": "one"},
+   {"do": "Combine Green Wristguard in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A White Throne", "A Red Throne", "A Red Crown", "A Red Knight"], "get": ["Green Wristguard"], "optional": "one"},
+   {"do": "Combine Mushroom Bracelet in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Black Throne", "A Blue Throne", "A Blue Crown", "A Blue Knight"], "get": ["Mushroom Bracelet"], "optional": "one"},
+   {"do": "Combine Onyx Wristbands in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Blue Throne", "A Red Throne", "A Red Crown", "A Red Knight"], "get": ["Onyx Wristbands"], "optional": "one"},
+   {"do": "Combine Shimmering Wristguard in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Red Throne", "A Blue Throne", "A Blue Crown", "A Blue Knight"], "get": ["Shimmering Wristguard"], "optional": "one"},
+   {"do": "Combine Silver Wristguards in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Black Throne", "A Red Throne", "A Red Crown", "A Red Knight"], "get": ["Silver Wristguards"], "optional": "one"}
+  ] },
+  { "title": "Other things", "steps": [
+   {"do": "Combine Buckler of Doom in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Black Throne", "A Black Crown", "A Black Knight", "A Black Squire"], "get": ["Buckler of Doom"], "optional": "one"},
+   {"do": "Combine Cloak of Confusion in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Blue Throne", "A Blue Crown", "A Blue Knight", "A Blue Squire"], "get": ["Cloak of Confusion"], "optional": "one"},
+   {"do": "Combine Mask of Melodies in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Red Throne", "A Red Crown", "A Red Knight", "A Red Squire"], "get": ["Mask of Melodies"], "optional": "one"},
+   {"do": "Combine Belt of Inconsistency in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A White Throne", "A Blue Throne", "A White Crown", "A Blue Crown"], "get": ["Belt of Inconsistency"], "optional": "one"},
+   {"do": "Combine Globe of Darkness in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Black Throne", "A Blue Throne", "A Black Crown", "A Blue Crown"], "get": ["Globe of Darkness"], "optional": "one"},
+   {"do": "Combine Idiot Savant's Cap in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Red Throne", "A White Throne", "A Red Crown", "A White Crown"], "get": ["Idiot Savant's Cap"], "optional": "one"},
+   {"do": "Combine Very Rusty Dagger in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Black Throne", "A White Throne", "A Black Crown", "A White Crown"], "get": ["Very Rusty Dagger"], "optional": "one"}
+  ] },
+  { "title": "Flowers", "steps": [
+   {"do": "Combine Black Flower of Functionality in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Black Squire", "A White Squire", "A Red Squire", "A Blue Squire"], "get": ["Black Flower of Functionality"], "optional": "one", "note": "Helps against disease."},
+   {"do": "Combine Green Flower of Functionality in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Black Knight", "A White Knight", "A Red Knight", "A Blue Knight"], "get": ["Green Flower of Functionality"], "optional": "one", "note": "Helps against poison."},
+   {"do": "Combine White Flower of Functionality in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Black Crown", "A White Crown", "A Red Crown", "A Blue Crown"], "get": ["White Flower of Functionality"], "optional": "one", "note": "Helps against cold."},
+   {"do": "Combine Blue Flower of Functionality in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A Black Throne", "A White Throne", "A Red Throne", "A Blue Throne"], "get": ["Blue Flower of Functionality"], "optional": "one", "note": "Helps against magic."},
+   {"do": "Combine Red Flower of Functionality in the deck in the [Plane of Mischief]", "at": [["", "mischiefplane"]], "give": ["A White Throne", "A White Crown", "A White Knight", "A White Squire"], "get": ["Red Flower of Functionality"], "optional": "one", "note": "Helps against fire."}
+  ] }
+ ],
+ "unsure": "The wiki does not give the exact place of the sphinx or of the moat."
+}

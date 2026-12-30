@@ -1,0 +1,46 @@
+{
+ "id": "tunarean-regiment",
+ "name": "Reinforcements for The Tunarean Regiment",
+ "also": ["Staff Sergeant Drioc", "Lieutenant Krofer", "Noble Helssen", "Corudoth", "Arcanum of Rosh", "Lucid Spirit of Abrams", "Petcas Coldbeard"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "45+",
+ "era": "Velious",
+ "start": ["Staff Sergeant Drioc", "kael"],
+ "rewards": ["Collar of the Storm", "Girdle of Reflection", "Helssen's Prismatic Trinket", "Enchanted Velium Mask", "Velium Studded Cloak"],
+ "source": "https://wiki.project1999.com/Reinforcements_for_The_Tunarean_Regiment",
+ "checked": "2026-12-30",
+ "about": "The giants of Kael want to take the Wakening Land. Work for the lieutenant in the field, then for the noble who pays for it all.",
+ "parts": [
+  { "title": "First work for the lieutenant", "steps": [
+   {"do": "Ask Staff Sergeant Drioc for work", "at": [["Staff Sergeant Drioc", "kael", [-320, 1364]]], "say": ["Hail, Staff Sergeant Drioc", "I am looking for work."], "get": ["Mercenary Assingment"], "note": "In the bank of Kael. You must be indifferent or better. This whole part can be skipped: start with the attack on the village.", "optional": true},
+   {"do": "Give the Mercenary Assingment to Lieutenant Krofer", "at": [["Lieutenant Krofer", "wakening", [-687, -4298]]], "say": ["Hail, Lieutenant Krofer"], "give": ["Mercenary Assingment"], "note": "At the camp outside the gate of Kael.", "optional": true},
+   {"do": "Kill a haze panther, [a tigeraptor|1] and [a tar goo|2] for meat and strands", "at": [["a haze panther", "wakening", [-2214, -2725]], ["a tigeraptor", "wakening", [1756, 4318]], ["a tar goo", "wakening", [-3146, -981]]], "get": ["Panther Meat", "Raptor Meat", "Tar goo strands"], "note": "Two Panther Meat, one Raptor Meat and one Tar goo strands.", "optional": true},
+   {"do": "Give the meat and the strands to Lieutenant Krofer", "at": [["Lieutenant Krofer", "wakening", [-687, -4298]]], "give": ["Panther Meat", "Raptor Meat", "Tar goo strands"], "note": "He pays about 10 platinum.", "optional": true},
+   {"do": "Kill A sifaye messenger for the report", "at": [["A sifaye messenger", "wakening"]], "say": ["I'm ready for my next assignment."], "get": ["Sifaye messenger's report"], "note": "Say the line to Krofer first. The messenger flies about in the north and northwest of the forest.", "optional": true},
+   {"do": "Give the Sifaye messenger's report to Lieutenant Krofer", "at": [["Lieutenant Krofer", "wakening", [-687, -4298]]], "give": ["Sifaye messenger's report"], "get": ["Velium Studded Cloak"], "optional": true}
+  ] },
+  { "title": "The attack on the village", "steps": [
+   {"do": "Tell Lieutenant Krofer that you are prepared", "at": [["Lieutenant Krofer", "wakening", [-687, -4298]]], "say": ["I am prepared"], "get": ["Krofer's Requisition"], "note": "The quest can start here."},
+   {"do": "Give Krofer's Requisition to Staff Sergeant Drioc", "at": [["Staff Sergeant Drioc", "kael", [-320, 1364]]], "give": ["Krofer's Requisition"], "get": ["Signed Requisition"]},
+   {"do": "Give the Signed Requisition to Lieutenant Krofer", "at": [["Lieutenant Krofer", "wakening", [-687, -4298]]], "give": ["Signed Requisition"], "get": ["Mission Report"], "note": "Four giants come out of the tunnel to Kael and march to him. Keep out of their way."},
+   {"do": "Follow the squad to the [sifaye village] and give the order", "at": [["", "wakening", [1762, -285]]], "say": ["Troop Attack"], "note": "Only for the story. Guardians and phase pumas come out and kill the squad, and they may turn on you.", "optional": true},
+   {"do": "Give the Mission Report to Lieutenant Krofer", "at": [["Lieutenant Krofer", "wakening", [-687, -4298]]], "give": ["Mission Report"], "get": ["Report of Failure"], "note": "He leaves after this."},
+   {"do": "Give the Report of Failure to Staff Sergeant Drioc", "at": [["Staff Sergeant Drioc", "kael", [-320, 1364]]], "give": ["Report of Failure"], "get": ["Report of Failure"], "note": "He gives it back."},
+   {"do": "Give the Report of Failure to Noble Helssen", "at": [["Noble Helssen", "kael", [303, 1915]]], "say": ["What plane of existence?", "How can I help you?"], "give": ["Report of Failure"], "get": ["Inscribed Velium Tablet", "Enchanted Velium Mask"], "note": "In the house of the nobles, opposite the bank."}
+  ] },
+  { "title": "The key and the book", "steps": [
+   {"do": "Give the Inscribed Velium Tablet to Corudoth", "at": [["Corudoth", "iceclad", [-5718, 5931]]], "say": ["Hail, Corudoth", "You owe Helssen, help me with his plans.", "What great foes?", "Who is Abrams?", "What key?", "Who is Petcas?"], "give": ["Inscribed Velium Tablet"], "get": ["Lock of Dwarven Hair"], "note": "An old sea turtle under a sheet of ice."},
+   {"do": "Kill Petcas Coldbeard for the Ancient Rusted Key", "at": [["Petcas Coldbeard", "thurgadina", [-57, 94]]], "get": ["Ancient Rusted Key"], "note": "In the tavern The Icy Mug. It lowers you with the Coldain, and the others there may help him."},
+   {"do": "Kill the Incoherent Spirit in the [Tower of Frozen Shadow|1]", "at": [["Incoherent Spirit", "frozenshadow", [925, -346]], ["", "frozenshadow"]], "note": "On the sixth floor, so you need the key to it. The one to kill has a capital I. It comes back after 54 minutes."},
+   {"do": "Give the Lock of Dwarven Hair to the Lucid Spirit of Abrams", "at": [["Lucid Spirit of Abrams", "frozenshadow", [925, -346]]], "give": ["Lock of Dwarven Hair"], "get": ["Arcanum of Rosh"], "note": "He stands up where the other fell and stays about seven minutes."},
+   {"do": "Give the book and the key to Noble Helssen", "at": [["Noble Helssen", "kael", [303, 1915]]], "give": ["Arcanum of Rosh", "Ancient Rusted Key"], "get": ["Voucher"], "note": "Two people can give him one thing each."}
+  ] },
+  { "title": "Choose the reward", "steps": [
+   {"do": "Give the Voucher to Kellek Felhammer for the Collar of the Storm", "at": [["Kellek Felhammer", "kael", [267, 1867]]], "give": ["Voucher"], "get": ["Collar of the Storm", "Noble's Seal"], "note": "The Noble's Seal has no known use.", "optional": "one"},
+   {"do": "Give the Voucher to Wenglawks Kkeak for the Girdle of Reflection", "at": [["Wenglawks Kkeak", "kael", [328, 1887]]], "give": ["Voucher"], "get": ["Girdle of Reflection"], "optional": "one"},
+   {"do": "Give the Voucher to Noble Helssen for Helssen's Prismatic Trinket", "at": [["Noble Helssen", "kael", [303, 1915]]], "give": ["Voucher"], "get": ["Helssen's Prismatic Trinket"], "optional": "one"}
+  ] }
+ ],
+ "unsure": "The walkthroughs differ on when to give the Mission Report back. Most give it back at once, but one report says that this can stop the quest."
+}

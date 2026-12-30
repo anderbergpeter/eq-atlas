@@ -1,0 +1,21 @@
+{
+ "id": "emils-report",
+ "name": "Emil's Report",
+ "also": ["Sentry Emil", "Eysa Florawhisper", "Eysa's Token"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "30+",
+ "era": "Velious",
+ "start": ["Sentry Emil", "skyshrine"],
+ "rewards": ["Standing with the dragons", "Coin"],
+ "source": "https://wiki.project1999.com/Emil's_Report",
+ "checked": "2026-12-30",
+ "about": "A guard of Skyshrine has news for the court of the forest and cannot leave his post.",
+ "parts": [
+  { "title": "A messenger", "steps": [
+   {"do": "Talk to Sentry Emil", "at": [["Sentry Emil", "skyshrine", [194, -781]]], "say": ["Hail, Sentry Emil", "I am interested in proving my worth"], "get": ["Note to Tunare's Court"]},
+   {"do": "Give the note to Eysa Florawhisper", "at": [["Eysa Florawhisper", "wakening", [-962, -1697]]], "give": ["Note to Tunare's Court"], "get": ["Eysa's Token"], "note": "In the Wakening Land."},
+   {"do": "Give Eysa's Token to Sentry Emil", "at": [["Sentry Emil", "skyshrine", [194, -781]]], "give": ["Eysa's Token"], "get": ["Standing with the dragons", "Coin"]}
+  ] }
+ ]
+}

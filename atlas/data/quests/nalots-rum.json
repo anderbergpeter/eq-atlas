@@ -1,0 +1,38 @@
+{
+ "id": "nalots-rum",
+ "name": "Captain Nalot's Triple Strength Rum",
+ "also": ["Captain Nalot", "Nilham the Chef", "Nelet Durzit", "Sojan the Sleepless", "Rough Silver Chain", "Locked Rum Box"],
+ "kind": "quest",
+ "classes": ["Cleric", "Druid", "Shaman", "Necromancer", "Wizard", "Magician", "Enchanter"],
+ "level": "40+",
+ "era": "Velious",
+ "start": ["Nilham the Chef", "iceclad"],
+ "rewards": ["Rough Silver Chain"],
+ "source": "https://wiki.project1999.com/Captain_Nalot's_Triple_Strength_Rum",
+ "checked": "2026-12-30",
+ "about": "The shipwrecked gnomes have lost a case of rum and the key to it. One of them has a cold that only the rum can cure.",
+ "parts": [
+  { "title": "The story", "steps": [
+   {"do": "Talk to Nilham the Chef", "at": [["Nilham the Chef", "iceclad", [4550, 1369]]], "say": ["Hail, Nilham the Chef", "What cat?"], "note": "In an igloo by the docks of the gnomes. Not needed.", "optional": true}
+  ] },
+  { "title": "The box", "steps": [
+   {"do": "Kill a coldwater barracuda for two Barracuda Livers", "at": [["a coldwater barracuda", "cobaltscar"]], "get": ["Barracuda Liver"], "note": "In the deep water. Very rare, about one in sixty."},
+   {"do": "Give two Barracuda Livers to Qarrgy Scallopgobbler", "at": [["Qarrgy Scallopgobbler", "cobaltscar", [-805, -399]]], "give": ["Barracuda Liver"], "get": ["Bladder of Acidic Ooze"], "note": "In the westernmost camp of the otters."},
+   {"do": "Forage Fresh Tree Sap in [the Wakening Land]", "at": [["", "wakening"]], "get": ["Fresh Tree Sap"], "note": "It cannot be traded, so you must forage it yourself."},
+   {"do": "Give the sap and the bladder to Pythic Urson", "at": [["Pythic Urson", "thurgadina", [81, -396]]], "give": ["Fresh Tree Sap", "Bladder of Acidic Ooze"], "get": ["Dissolving Liquid"], "note": "In the bar near the mines. You must be amiable with the Coldain."},
+   {"do": "Give the Dissolving Liquid to the gnomish deserter", "at": [["gnomish deserter", "greatdivide", [-3918, -563]]], "give": ["Dissolving Liquid"], "get": ["Locked Rum Box"], "note": "At the very top of the mountain with the tunnels of the wurms."}
+  ] },
+  { "title": "The key", "steps": [
+   {"do": "Kill a wooly rhino for four Fresh Chunks of Wooly Rhino", "at": [["a wooly rhino", "eastwastes", [600, -254]]], "get": ["Fresh Chunk of Wooly Rhino"], "note": "Rare, about one in fourteen."},
+   {"do": "Give the four chunks to the Mist Panther", "at": [["Mist Panther", "wakening", [65, -926]]], "give": ["Fresh Chunk of Wooly Rhino"], "get": ["Golden Broken Key"], "note": "By the water near the tower to the Plane of Growth."},
+   {"do": "Kill a dire wolf for a High Quality Dire Wolf Fur", "at": [["a dire wolf", "iceclad"], ["a dire wolf", "eastwastes"]], "get": ["High Quality Dire Wolf Fur"]},
+   {"do": "Give the fur to Errgriz", "at": [["Errgriz", "iceclad", [1064, 2409]]], "give": ["High Quality Dire Wolf Fur"], "get": ["Wolf Fur Earcovers"], "note": "In the camp of the gnolls."},
+   {"do": "Give the Wolf Fur Earcovers to Sojan the Sleepless", "at": [["Sojan the Sleepless", "iceclad", [4539, 1269]]], "give": ["Wolf Fur Earcovers"], "get": ["Fine Gold Chain"], "note": "In the camp of the gnomes."},
+   {"do": "Give the chain and the broken key to Sojan the Sleepless", "at": [["Sojan the Sleepless", "iceclad", [4539, 1269]]], "give": ["Fine Gold Chain", "Golden Broken Key"], "get": ["Rum Box Key"]}
+  ] },
+  { "title": "The cure", "steps": [
+   {"do": "Give the key and the box to Captain Nalot", "at": [["Captain Nalot", "iceclad", [4638, 1324]]], "give": ["Rum Box Key", "Locked Rum Box"], "get": ["Capt. Nalot's Triple Strength Rum"]},
+   {"do": "Give the rum to Nelet Durzit", "at": [["Nelet Durzit", "iceclad", [4539, 1269]]], "give": ["Capt. Nalot's Triple Strength Rum"], "get": ["Rough Silver Chain"], "note": "At the docks."}
+  ] }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "enchanter-armor-thurgadin",
+ "name": "Enchanter Armor of Thurgadin",
+ "also": ["Lorekeeper Brita", "Thurgadin Armor", "Enchanter Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Lorekeeper Brita", "thurgadina"],
+ "rewards": ["Beguiler's Crown", "Beguiler's Robe", "Beguiler's Sleeves", "Beguiler's Wristguard", "Beguiler's Gloves", "Beguiler's Trousers", "Beguiler's Slippers"],
+ "source": "https://wiki.project1999.com/Enchanter_Thurgadin_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The Coldain of Thurgadin make a set of armor for each class. Bring old armor from the giants of Kael Drakkel and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Lorekeeper Brita", "at": [["Lorekeeper Brita", "thurgadina", [-181, 812]]], "say": ["Hail, Lorekeeper Brita"], "note": "You must be kindly or better with the Coldain."},
+   {"do": "Collect the old armor from the giants of [Kael Drakkel]", "at": [["", "kael"], ["Adjutant Cryyrn", "kael", [1795, 1148]], ["Armor of Zek", "kael", [2709, 1280]]], "get": ["Torn Enchanted Silk Turban", "Torn Enchanted Silk Robe", "Torn Enchanted Silk Sleeves", "Torn Enchanted Silk Wristband", "Torn Enchanted Silk Gloves", "Torn Enchanted Silk Pantaloons", "Torn Enchanted Silk Boots"], "note": "The old armor drops from the stronger giants of Kael: the adjutants, the guardians, protectors and armors of Zek."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Flame Opal", "Pristine Emerald", "Flawed Topaz", "Crushed Onyx Sapphire", "Crushed Topaz", "Nephrite", "Crushed Jaundice Gem"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Torn Enchanted Silk Turban and three Crushed Flame Opal to Lorekeeper Brita", "at": [["Lorekeeper Brita", "thurgadina", [-181, 812]]], "give": ["Torn Enchanted Silk Turban", "Crushed Flame Opal"], "get": ["Beguiler's Crown"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The chest piece: give the Torn Enchanted Silk Robe and three Pristine Emerald to Lorekeeper Brita", "at": [["Lorekeeper Brita", "thurgadina", [-181, 812]]], "give": ["Torn Enchanted Silk Robe", "Pristine Emerald"], "get": ["Beguiler's Robe"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The arms: give the Torn Enchanted Silk Sleeves and three Flawed Topaz to Lorekeeper Brita", "at": [["Lorekeeper Brita", "thurgadina", [-181, 812]]], "give": ["Torn Enchanted Silk Sleeves", "Flawed Topaz"], "get": ["Beguiler's Sleeves"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The wrist: give the Torn Enchanted Silk Wristband and three Crushed Onyx Sapphire to Lorekeeper Brita", "at": [["Lorekeeper Brita", "thurgadina", [-181, 812]]], "give": ["Torn Enchanted Silk Wristband", "Crushed Onyx Sapphire"], "get": ["Beguiler's Wristguard"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The gloves: give the Torn Enchanted Silk Gloves and three Crushed Topaz to Lorekeeper Brita", "at": [["Lorekeeper Brita", "thurgadina", [-181, 812]]], "give": ["Torn Enchanted Silk Gloves", "Crushed Topaz"], "get": ["Beguiler's Gloves"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The legs: give the Torn Enchanted Silk Pantaloons and three Nephrite to Lorekeeper Brita", "at": [["Lorekeeper Brita", "thurgadina", [-181, 812]]], "give": ["Torn Enchanted Silk Pantaloons", "Nephrite"], "get": ["Beguiler's Trousers"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The boots: give the Torn Enchanted Silk Boots and three Crushed Jaundice Gem to Lorekeeper Brita", "at": [["Lorekeeper Brita", "thurgadina", [-181, 812]]], "give": ["Torn Enchanted Silk Boots", "Crushed Jaundice Gem"], "get": ["Beguiler's Slippers"], "note": "One old piece and three gems of the same kind."}
+  ] }
+ ],
+ "unsure": "The wiki does not have the talk with Lorekeeper Brita, so only the hail is given here."
+}

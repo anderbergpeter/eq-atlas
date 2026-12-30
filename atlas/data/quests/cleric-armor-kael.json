@@ -1,0 +1,30 @@
+{
+ "id": "cleric-armor-kael",
+ "name": "Cleric Armor of Kael Drakkel",
+ "also": ["Vylleam Vyaeltor", "Kael Drakkel Armor", "Cleric Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Vylleam Vyaeltor", "kael"],
+ "rewards": ["Templar's Crown", "Templar's Chestplate", "Templar's Vambraces", "Templar's Bracer", "Templar's Gauntlets", "Templar's Leggings", "Templar's Boots"],
+ "source": "https://wiki.project1999.com/Cleric_Kael_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The storm giants of Kael Drakkel make a set of armor for each class. Bring old armor from the Temple of Veeshan and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Vylleam Vyaeltor", "at": [["Vylleam Vyaeltor", "kael", [-1767, 1660]]], "say": ["Hail, Vylleam Vyaeltor", "I am a cleric", "I wish your aid"], "note": "In the rooms behind the throne. You must be an ally of King Tormax and the storm giants."},
+   {"do": "Collect the old armor in the west wing of the [Temple of Veeshan]", "at": [["", "templeveeshan"], ["an onyx sky drake", "templeveeshan", [-1079, -297]], ["a lava dancer", "templeveeshan", [-1130, 1221]]], "get": ["Ancient Tarnished Plate Helmet", "Ancient Tarnished Breastplate", "Ancient Tarnished Vambraces", "Ancient Tarnished Plate Bracelet", "Ancient Tarnished Plate Gauntlets", "Ancient Tarnished Greaves", "Ancient Tarnished Plate Boots"], "note": "The old armor drops from the drakes and guardians of the west wing. A place for a raid."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Onyx Sapphire", "Black Marble", "Jaundice Gem", "Crushed Opal", "Crushed Lava Ruby", "Chipped Onyx Sapphire", "Crushed Flame Emerald"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Ancient Tarnished Plate Helmet and three Crushed Onyx Sapphire to Vylleam Vyaeltor", "at": [["Vylleam Vyaeltor", "kael", [-1767, 1660]]], "give": ["Ancient Tarnished Plate Helmet", "Crushed Onyx Sapphire"], "get": ["Templar's Crown"], "note": "One old piece and three gems of the same kind.", "say": ["What helm?"]},
+   {"do": "The chest piece: give the Ancient Tarnished Breastplate and three Black Marble to Vylleam Vyaeltor", "at": [["Vylleam Vyaeltor", "kael", [-1767, 1660]]], "give": ["Ancient Tarnished Breastplate", "Black Marble"], "get": ["Templar's Chestplate"], "note": "One old piece and three gems of the same kind.", "say": ["What about the breastplate?"]},
+   {"do": "The arms: give the Ancient Tarnished Vambraces and three Jaundice Gem to Vylleam Vyaeltor", "at": [["Vylleam Vyaeltor", "kael", [-1767, 1660]]], "give": ["Ancient Tarnished Vambraces", "Jaundice Gem"], "get": ["Templar's Vambraces"], "note": "One old piece and three gems of the same kind.", "say": ["What armplates?"]},
+   {"do": "The wrist: give the Ancient Tarnished Plate Bracelet and three Crushed Opal to Vylleam Vyaeltor", "at": [["Vylleam Vyaeltor", "kael", [-1767, 1660]]], "give": ["Ancient Tarnished Plate Bracelet", "Crushed Opal"], "get": ["Templar's Bracer"], "note": "One old piece and three gems of the same kind.", "say": ["What bracers?"]},
+   {"do": "The gloves: give the Ancient Tarnished Plate Gauntlets and three Crushed Lava Ruby to Vylleam Vyaeltor", "at": [["Vylleam Vyaeltor", "kael", [-1767, 1660]]], "give": ["Ancient Tarnished Plate Gauntlets", "Crushed Lava Ruby"], "get": ["Templar's Gauntlets"], "note": "One old piece and three gems of the same kind.", "say": ["What gauntlets?"]},
+   {"do": "The legs: give the Ancient Tarnished Greaves and three Chipped Onyx Sapphire to Vylleam Vyaeltor", "at": [["Vylleam Vyaeltor", "kael", [-1767, 1660]]], "give": ["Ancient Tarnished Greaves", "Chipped Onyx Sapphire"], "get": ["Templar's Leggings"], "note": "One old piece and three gems of the same kind.", "say": ["What greaves?"]},
+   {"do": "The boots: give the Ancient Tarnished Plate Boots and three Crushed Flame Emerald to Vylleam Vyaeltor", "at": [["Vylleam Vyaeltor", "kael", [-1767, 1660]]], "give": ["Ancient Tarnished Plate Boots", "Crushed Flame Emerald"], "get": ["Templar's Boots"], "note": "One old piece and three gems of the same kind.", "say": ["What boots?"]}
+  ] }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "yelinaks-head",
+ "name": "Yelinak's Head",
+ "also": ["Lord Yelinak", "King Tormax", "Gauntlets of Dragon Slaying"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["King Tormax", "kael"],
+ "rewards": ["Gauntlets of Dragon Slaying"],
+ "source": "https://wiki.project1999.com/Yelinak's_Head_Quest",
+ "checked": "2026-12-30",
+ "about": "King Tormax wants the other powers of the ice dead: the old dragon and the king of the dwarves.",
+ "parts": [
+  { "title": "The king wants a head", "steps": [
+   {"do": "Talk to King Tormax", "at": [["King Tormax", "kael", [-1521, 1700]]], "say": ["Hail, King Tormax", "What tasks?", "What powers?"], "note": "In the throne room of Kael. He answers from amiable, and takes the head from indifferent."},
+   {"do": "Kill Lord Yelinak", "at": [["Lord Yelinak", "skyshrine", [2645, 1977]]], "get": ["Yelinak's Head"], "note": "A fight for a raid at the top of the shrine. It ruins you with the dragons."},
+   {"do": "Give the head to King Tormax", "at": [["King Tormax", "kael", [-1521, 1700]]], "give": ["Yelinak's Head"], "get": ["Gauntlets of Dragon Slaying"]}
+  ] }
+ ]
+}

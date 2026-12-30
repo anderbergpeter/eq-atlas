@@ -1,0 +1,31 @@
+{
+ "id": "wizard-armor-thurgadin",
+ "name": "Wizard Armor of Thurgadin",
+ "also": ["Mauren Frostbeard", "Thurgadin Armor", "Wizard Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Mauren Frostbeard", "thurgadina"],
+ "rewards": ["Sage's Crown", "Sage's Robe", "Sage's Sleeves", "Sage's Bracelet", "Sage's Gloves", "Sage's Pantaloons", "Sage's Boots"],
+ "source": "https://wiki.project1999.com/Wizard_Thurgadin_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The Coldain of Thurgadin make a set of armor for each class. Bring old armor from the giants of Kael Drakkel and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Mauren Frostbeard", "at": [["Mauren Frostbeard", "thurgadina", [-146, 218]]], "say": ["Hail, Mauren Frostbeard", "I am a wizard"], "note": "You must be kindly or better with the Coldain."},
+   {"do": "Collect the old armor from the giants of [Kael Drakkel]", "at": [["", "kael"], ["Adjutant Cryyrn", "kael", [1795, 1148]], ["Armor of Zek", "kael", [2709, 1280]]], "get": ["Torn Enchanted Silk Turban", "Torn Enchanted Silk Robe", "Torn Enchanted Silk Sleeves", "Torn Enchanted Silk Wristband", "Torn Enchanted Silk Gloves", "Torn Enchanted Silk Pantaloons", "Torn Enchanted Silk Boots"], "note": "The old armor drops from the stronger giants of Kael: the adjutants, the guardians, protectors and armors of Zek."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Flame Opal", "Pristine Emerald", "Flawed Topaz", "Crushed Onyx Sapphire", "Crushed Topaz", "Nephrite", "Crushed Jaundice Gem"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Torn Enchanted Silk Turban and three Crushed Flame Opal to Mauren Frostbeard", "at": [["Mauren Frostbeard", "thurgadina", [-146, 218]]], "give": ["Torn Enchanted Silk Turban", "Crushed Flame Opal"], "get": ["Sage's Crown"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The chest piece: give the Torn Enchanted Silk Robe and three Pristine Emerald to Mauren Frostbeard", "at": [["Mauren Frostbeard", "thurgadina", [-146, 218]]], "give": ["Torn Enchanted Silk Robe", "Pristine Emerald"], "get": ["Sage's Robe"], "note": "One old piece and three gems of the same kind.", "say": ["What robe"]},
+   {"do": "The arms: give the Torn Enchanted Silk Sleeves and three Flawed Topaz to Mauren Frostbeard", "at": [["Mauren Frostbeard", "thurgadina", [-146, 218]]], "give": ["Torn Enchanted Silk Sleeves", "Flawed Topaz"], "get": ["Sage's Sleeves"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The wrist: give the Torn Enchanted Silk Wristband and three Crushed Onyx Sapphire to Mauren Frostbeard", "at": [["Mauren Frostbeard", "thurgadina", [-146, 218]]], "give": ["Torn Enchanted Silk Wristband", "Crushed Onyx Sapphire"], "get": ["Sage's Bracelet"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The gloves: give the Torn Enchanted Silk Gloves and three Crushed Topaz to Mauren Frostbeard", "at": [["Mauren Frostbeard", "thurgadina", [-146, 218]]], "give": ["Torn Enchanted Silk Gloves", "Crushed Topaz"], "get": ["Sage's Gloves"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The legs: give the Torn Enchanted Silk Pantaloons and three Nephrite to Mauren Frostbeard", "at": [["Mauren Frostbeard", "thurgadina", [-146, 218]]], "give": ["Torn Enchanted Silk Pantaloons", "Nephrite"], "get": ["Sage's Pantaloons"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The boots: give the Torn Enchanted Silk Boots and three Crushed Jaundice Gem to Mauren Frostbeard", "at": [["Mauren Frostbeard", "thurgadina", [-146, 218]]], "give": ["Torn Enchanted Silk Boots", "Crushed Jaundice Gem"], "get": ["Sage's Boots"], "note": "One old piece and three gems of the same kind.", "say": ["What boots"]}
+  ] }
+ ],
+ "unsure": "The wiki does not have the question for every piece. The trade is the same without it."
+}

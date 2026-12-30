@@ -1,0 +1,30 @@
+{
+ "id": "shadow-knight-armor-skyshrine",
+ "name": "Shadow Knight Armor of Skyshrine",
+ "also": ["Onerind Fe`Dhar", "Skyshrine Armor", "Shadow Knight Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Onerind Fe`Dhar", "skyshrine"],
+ "rewards": ["Blood Lord's Crown", "Blood Lord's Breastplate", "Blood Lord's Vambraces", "Blood Lord's Bracer", "Blood Lord's Gauntlets", "Blood Lord's Greaves", "Blood Lord's Boots"],
+ "source": "https://wiki.project1999.com/Shadowknight_Skyshrine_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The dragons of Skyshrine make a set of armor for each class. Bring old armor from the Temple of Veeshan and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Onerind Fe`Dhar", "at": [["Onerind Fe`Dhar", "skyshrine", [1502, 1020]]], "say": ["Hail, Onerind Fe`Dhar", "What armor?"], "note": "Near the top of the tower, past the second globe. You must be an ally of the Claws of Veeshan."},
+   {"do": "Collect the old armor in the east wing of the [Temple of Veeshan]", "at": [["", "templeveeshan"], ["an elder shard wyvern", "templeveeshan", [-880, -1520]], ["an ancient tigerclaw racnar", "templeveeshan", [-1240, -1451]]], "get": ["Unadorned Plate Helmet", "Unadorned Breastplate", "Unadorned Plate Vambraces", "Unadorned Plate Bracer", "Unadorned Plate Gauntlets", "Unadorned Plate Greaves", "Unadorned Plate Boots"], "note": "The old armor drops from the wurms, wyverns and racnars of the east wing. A place for a raid."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Coral", "Flawless Diamond", "Flawed Emerald", "Crushed Flame Emerald", "Crushed Topaz", "Flawed Sea Sapphire", "Crushed Black Marble"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Unadorned Plate Helmet and three Crushed Coral to Onerind Fe`Dhar", "at": [["Onerind Fe`Dhar", "skyshrine", [1502, 1020]]], "give": ["Unadorned Plate Helmet", "Crushed Coral"], "get": ["Blood Lord's Crown"], "note": "One old piece and three gems of the same kind.", "say": ["What helm?"]},
+   {"do": "The chest piece: give the Unadorned Breastplate and three Flawless Diamond to Onerind Fe`Dhar", "at": [["Onerind Fe`Dhar", "skyshrine", [1502, 1020]]], "give": ["Unadorned Breastplate", "Flawless Diamond"], "get": ["Blood Lord's Breastplate"], "note": "One old piece and three gems of the same kind.", "say": ["What breastplate?"]},
+   {"do": "The arms: give the Unadorned Plate Vambraces and three Flawed Emerald to Onerind Fe`Dhar", "at": [["Onerind Fe`Dhar", "skyshrine", [1502, 1020]]], "give": ["Unadorned Plate Vambraces", "Flawed Emerald"], "get": ["Blood Lord's Vambraces"], "note": "One old piece and three gems of the same kind.", "say": ["What armplates?"]},
+   {"do": "The wrist: give the Unadorned Plate Bracer and three Crushed Flame Emerald to Onerind Fe`Dhar", "at": [["Onerind Fe`Dhar", "skyshrine", [1502, 1020]]], "give": ["Unadorned Plate Bracer", "Crushed Flame Emerald"], "get": ["Blood Lord's Bracer"], "note": "One old piece and three gems of the same kind.", "say": ["What bracers?"]},
+   {"do": "The gloves: give the Unadorned Plate Gauntlets and three Crushed Topaz to Onerind Fe`Dhar", "at": [["Onerind Fe`Dhar", "skyshrine", [1502, 1020]]], "give": ["Unadorned Plate Gauntlets", "Crushed Topaz"], "get": ["Blood Lord's Gauntlets"], "note": "One old piece and three gems of the same kind.", "say": ["What gauntlets?"]},
+   {"do": "The legs: give the Unadorned Plate Greaves and three Flawed Sea Sapphire to Onerind Fe`Dhar", "at": [["Onerind Fe`Dhar", "skyshrine", [1502, 1020]]], "give": ["Unadorned Plate Greaves", "Flawed Sea Sapphire"], "get": ["Blood Lord's Greaves"], "note": "One old piece and three gems of the same kind.", "say": ["What leggings?"]},
+   {"do": "The boots: give the Unadorned Plate Boots and three Crushed Black Marble to Onerind Fe`Dhar", "at": [["Onerind Fe`Dhar", "skyshrine", [1502, 1020]]], "give": ["Unadorned Plate Boots", "Crushed Black Marble"], "get": ["Blood Lord's Boots"], "note": "One old piece and three gems of the same kind.", "say": ["What boots?"]}
+  ] }
+ ]
+}

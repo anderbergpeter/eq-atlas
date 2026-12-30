@@ -1,0 +1,24 @@
+{
+ "id": "wisdom-long-battle",
+ "name": "Wisdom: The Long Battle",
+ "also": ["Boots of Silent Striding", "Halls of Testing", "HoT quest"],
+ "kind": "quest",
+ "classes": ["Cleric", "Druid", "Shaman"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Gozzrem", "templeveeshan"],
+ "rewards": ["Boots of Silent Striding"],
+ "source": "https://wiki.project1999.com/Wisdom_-_The_Long_Battle",
+ "checked": "2026-12-30",
+ "about": "Gozzrem has two battles for those who seek wisdom. The long one gives boots.",
+ "parts": [
+  { "title": "In the Halls of Testing", "steps": [
+   {"do": "Talk to Gozzrem", "at": [["Gozzrem", "templeveeshan", [-691, -210]]], "say": ["Hail, Gozzrem", "I seek wisdom", "I seek the long battle"], "note": "In the Temple of Veeshan. The dragon must not hate you, so work for the dragons first."},
+   {"do": "Kill Dozekar the Cursed for the Runed Tear and the Flame Kissed Tear", "at": [["Dozekar the Cursed", "templeveeshan", [-1080, -1281]]], "get": ["Runed Tear", "Flame Kissed Tear"], "note": "In the Halls of Testing. A fight for a raid. He has ten kinds of tears and only some at a time, so it may take more than one visit."},
+   {"do": "Kill Krigara or [Ymmeln|1] for the Black Symbol", "at": [["Krigara", "templeveeshan", [-1038, -1679]], ["Ymmeln", "templeveeshan", [-1039, -1903]]], "get": ["Black Symbol"]},
+   {"do": "Kill Casalen, [Tavekalem|1] or another of the eight for the Glowing Drake Orb", "at": [["Casalen", "templeveeshan", [-1322, -1439]], ["Tavekalem", "templeveeshan", [-1039, -1420]]], "get": ["Glowing Drake Orb"], "note": "All eight named dragons of the Halls of Testing can have it."},
+   {"do": "Give all four to Gozzrem", "at": [["Gozzrem", "templeveeshan", [-691, -210]]], "give": ["Runed Tear", "Flame Kissed Tear", "Black Symbol", "Glowing Drake Orb"], "get": ["Boots of Silent Striding"]}
+  ] }
+ ],
+ "unsure": "The wiki does not say how well the dragon must like you."
+}

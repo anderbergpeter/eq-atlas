@@ -1,0 +1,24 @@
+{
+ "id": "the-ancient-tomes",
+ "name": "The Ancient Tomes",
+ "also": ["a gleaming sphere of light", "Harla Dar", "Esorpa of the Ring", "Jen Sapara", "Wreath of Nature"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["a gleaming sphere of light", "growthplane"],
+ "rewards": ["Wreath of Nature"],
+ "source": "https://wiki.project1999.com/The_Ancient_Tomes",
+ "checked": "2026-12-30",
+ "about": "Something takes over the minds of the small lights of the plane. Two torn books tell how to defend against it.",
+ "parts": [
+  { "title": "Two torn books", "steps": [
+   {"do": "Talk to a gleaming sphere of light", "at": [["a gleaming sphere of light", "growthplane", [308, -3566]]], "say": ["Hail, a gleaming sphere of light", "What evil?", "What outcast phantasmists?", "What mindbending abilities?", "What ancient tomes?", "What code?", "What ancient language?"], "note": "In the Plane of Growth."},
+   {"do": "Kill Draazak for the first half of the first book", "at": [["Draazak", "westwastes", [868, 64]]], "get": ["First Half of Vin`Pekir's Tome"], "note": "Many of the other dragons of the Western Wastes can have it too."},
+   {"do": "Kill Jen Sapara for its second half", "at": [["Jen Sapara", "westwastes", [4020, -155]]], "get": ["Second Half of Vin`Pekir's Tome"], "note": "All dragons with the name Sapara can have it."},
+   {"do": "Kill Harla Dar for the first half of the second book", "at": [["Harla Dar", "westwastes", [2199, -3077]]], "get": ["First Half of Al`Tarlkal's Tome"], "note": "She walks near the way to the Siren's Grotto."},
+   {"do": "Kill Esorpa of the Ring for its second half", "at": [["Esorpa of the Ring", "westwastes", [570, -145]]], "get": ["Second Half of Al`Tarlkal's Tome"], "note": "In the scar outside the Temple of Veeshan."},
+   {"do": "Give the four halves to a gleaming sphere of light", "at": [["a gleaming sphere of light", "growthplane", [308, -3566]]], "give": ["First Half of Vin`Pekir's Tome", "Second Half of Vin`Pekir's Tome", "First Half of Al`Tarlkal's Tome", "Second Half of Al`Tarlkal's Tome"], "get": ["Wreath of Nature"]}
+  ] }
+ ]
+}

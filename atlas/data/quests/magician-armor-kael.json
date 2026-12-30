@@ -1,0 +1,31 @@
+{
+ "id": "magician-armor-kael",
+ "name": "Magician Armor of Kael Drakkel",
+ "also": ["Mjeldor Felstorm", "Kael Drakkel Armor", "Magician Velious Armor", "Velious quest armor"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Mjeldor Felstorm", "kael"],
+ "rewards": ["Summoner's Circlet", "Summoner's Robe", "Summoner's Sleeves", "Summoner's Warband", "Summoner's Gloves", "Summoner's Pantaloons", "Summoner's Boots"],
+ "source": "https://wiki.project1999.com/Magician_Kael_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The storm giants of Kael Drakkel make a set of armor for each class. Bring old armor from the Temple of Veeshan and three gems for each piece.",
+ "parts": [
+  { "title": "The smith and the parts", "steps": [
+   {"do": "Talk to Mjeldor Felstorm", "at": [["Mjeldor Felstorm", "kael", [-1767, 1780]]], "say": ["Hail, Mjeldor Felstorm"], "note": "In the rooms behind the throne. You must be an ally of King Tormax and the storm giants."},
+   {"do": "Collect the old armor in the west wing of the [Temple of Veeshan]", "at": [["", "templeveeshan"], ["an onyx sky drake", "templeveeshan", [-1079, -297]], ["a lava dancer", "templeveeshan", [-1130, 1221]]], "get": ["Ancient Silk Turban", "Ancient Silk Robe", "Ancient Silk Sleeves", "Ancient Silk Wristband", "Ancient Silk Gloves", "Ancient Silk Pantaloons", "Ancient Silk Boots"], "note": "The old armor drops from the drakes and guardians of the west wing. A place for a raid."},
+   {"do": "Collect three of each gem in [Cobalt Scar], the [Siren's Grotto|1] or the [Dragon Necropolis|2]", "at": [["", "cobaltscar"], ["", "sirens"], ["", "necropolis"]], "get": ["Crushed Flame Opal", "Pristine Emerald", "Flawed Topaz", "Crushed Onyx Sapphire", "Crushed Topaz", "Nephrite", "Crushed Jaundice Gem"], "note": "The gems are found on the monsters of Cobalt Scar, the Siren's Grotto, the Dragon Necropolis and Icewell Keep, and other players sell them."}
+  ] },
+  { "title": "The seven pieces", "steps": [
+   {"do": "The helm: give the Ancient Silk Turban and three Crushed Flame Opal to Mjeldor Felstorm", "at": [["Mjeldor Felstorm", "kael", [-1767, 1780]]], "give": ["Ancient Silk Turban", "Crushed Flame Opal"], "get": ["Summoner's Circlet"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The chest piece: give the Ancient Silk Robe and three Pristine Emerald to Mjeldor Felstorm", "at": [["Mjeldor Felstorm", "kael", [-1767, 1780]]], "give": ["Ancient Silk Robe", "Pristine Emerald"], "get": ["Summoner's Robe"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The arms: give the Ancient Silk Sleeves and three Flawed Topaz to Mjeldor Felstorm", "at": [["Mjeldor Felstorm", "kael", [-1767, 1780]]], "give": ["Ancient Silk Sleeves", "Flawed Topaz"], "get": ["Summoner's Sleeves"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The wrist: give the Ancient Silk Wristband and three Crushed Onyx Sapphire to Mjeldor Felstorm", "at": [["Mjeldor Felstorm", "kael", [-1767, 1780]]], "give": ["Ancient Silk Wristband", "Crushed Onyx Sapphire"], "get": ["Summoner's Warband"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The gloves: give the Ancient Silk Gloves and three Crushed Topaz to Mjeldor Felstorm", "at": [["Mjeldor Felstorm", "kael", [-1767, 1780]]], "give": ["Ancient Silk Gloves", "Crushed Topaz"], "get": ["Summoner's Gloves"], "note": "One old piece and three gems of the same kind."},
+   {"do": "The legs: give the Ancient Silk Pantaloons and three Nephrite to Mjeldor Felstorm", "at": [["Mjeldor Felstorm", "kael", [-1767, 1780]]], "give": ["Ancient Silk Pantaloons", "Nephrite"], "get": ["Summoner's Pantaloons"], "note": "One old piece and three gems of the same kind.", "say": ["What leggings?"]},
+   {"do": "The boots: give the Ancient Silk Boots and three Crushed Jaundice Gem to Mjeldor Felstorm", "at": [["Mjeldor Felstorm", "kael", [-1767, 1780]]], "give": ["Ancient Silk Boots", "Crushed Jaundice Gem"], "get": ["Summoner's Boots"], "note": "One old piece and three gems of the same kind."}
+  ] }
+ ],
+ "unsure": "The wiki does not have the question for every piece. The trade is the same without it."
+}

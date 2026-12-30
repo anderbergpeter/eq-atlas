@@ -1,0 +1,23 @@
+{
+ "id": "emerald-dragonscale",
+ "name": "Emerald Dragonscale",
+ "also": ["Qarrgy Scallopgobbler", "Wuoshi", "Emerald Dragonscale Tunic"],
+ "kind": "quest",
+ "classes": ["Bard", "Cleric", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Shaman", "Warrior"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Qarrgy Scallopgobbler", "cobaltscar"],
+ "rewards": ["Emerald Dragonscale Tunic"],
+ "source": "https://wiki.project1999.com/Emerald_Dragonscale_Quest",
+ "checked": "2026-12-30",
+ "about": "The craftsman of the otters makes a tunic out of the scales of the dragon at the portal.",
+ "parts": [
+  { "title": "The green dragon", "steps": [
+   {"do": "Talk to Qarrgy Scallopgobbler", "at": [["Qarrgy Scallopgobbler", "cobaltscar", [-805, -399]]], "say": ["Hail, Qarrgy Scallopgobbler", "What other materials?", "Emerald Dragon Scales."], "note": "In the westernmost camp of the otters."},
+   {"do": "Kill Wuoshi for the Emerald Dragon Scales", "at": [["Wuoshi", "wakening", [-2924, -3049]]], "get": ["Emerald Dragon Scales"], "note": "By the dragon portal, a fight for a raid. Green Dragon Scales are something else."},
+   {"do": "Kill an ulthork hunter or [an Ulthork Man O War|1] for the Ulthork Tusks", "at": [["an ulthork hunter", "eastwastes"], ["An Ulthork Man O War", "eastwastes", [-7217, 4628]]], "get": ["Ulthork Tusks"]},
+   {"do": "Get a Fine Plate Breastplate from a smith and go to [Qarrgy Scallopgobbler]", "at": [["Qarrgy Scallopgobbler", "cobaltscar", [-805, -399]]], "get": ["Fine Plate Breastplate"], "note": "It must not be stained."},
+   {"do": "Give all three to Qarrgy Scallopgobbler", "at": [["Qarrgy Scallopgobbler", "cobaltscar", [-805, -399]]], "give": ["Emerald Dragon Scales", "Ulthork Tusks", "Fine Plate Breastplate"], "get": ["Emerald Dragonscale Tunic"]}
+  ] }
+ ]
+}

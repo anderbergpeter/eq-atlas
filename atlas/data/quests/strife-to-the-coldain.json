@@ -1,0 +1,22 @@
+{
+ "id": "strife-to-the-coldain",
+ "name": "Strife to the Coldain",
+ "also": ["Clrakk Blackfist", "Deaen Greyforge", "Dark Spear of Venom", "Mask of Malediction"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Clrakk Blackfist", "kael"],
+ "rewards": ["Dark Spear of Venom", "Mask of Malediction"],
+ "source": "https://wiki.project1999.com/Strife_to_the_Coldain",
+ "checked": "2026-12-30",
+ "about": "A dark knight of Kael wants a dwarf captain cut to pieces.",
+ "parts": [
+  { "title": "Pieces of a captain", "steps": [
+   {"do": "Talk to Clrakk Blackfist", "at": [["Clrakk Blackfist", "kael", [-841, 1459]]], "say": ["Hail, Clrakk Blackfist", "I want to bring strife"], "note": "In Iceshard Manor. Amiable is not enough: he eats what you give."},
+   {"do": "Kill Deaen Greyforge for a hand or the legs", "at": [["Deaen Greyforge", "eastwastes", [-2710, -381]]], "get": ["Hand of Deaen Greyforge", "Legs of Deaen Greyforge"], "note": "In the hut of Garadain in the camp of the Coldain. He has one of the two."},
+   {"do": "Give the Hand of Deaen Greyforge to Clrakk Blackfist", "at": [["Clrakk Blackfist", "kael", [-841, 1459]]], "give": ["Hand of Deaen Greyforge"], "get": ["Mask of Malediction"], "optional": "one"},
+   {"do": "Give the Legs of Deaen Greyforge to Clrakk Blackfist", "at": [["Clrakk Blackfist", "kael", [-841, 1459]]], "give": ["Legs of Deaen Greyforge"], "get": ["Dark Spear of Venom"], "optional": "one"}
+  ] }
+ ]
+}

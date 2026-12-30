@@ -1,0 +1,25 @@
+{
+ "id": "supply-run-great-divide",
+ "name": "The Supply Run to the Great Divide",
+ "also": ["Svekk Fangbinder", "Bekerak Coldbones", "Klezendian Crystal", "Kromrif Battle Totem"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Velious",
+ "start": ["Svekk Fangbinder", "kael"],
+ "rewards": ["Kromrif Battle Totem"],
+ "source": "https://wiki.project1999.com/The_Supply_Run_-_Great_Divide",
+ "checked": "2026-12-30",
+ "about": "The fort in the Great Divide waits for its supplies, and has a wish of its own.",
+ "parts": [
+  { "title": "Two sacks for the fort", "steps": [
+   {"do": "Talk to Svekk Fangbinder and give him 50 platinum", "at": [["Svekk Fangbinder", "kael", [159, 1952]]], "say": ["Hail, Svekk Fangbinder", "What supplies?", "What giants?", "What great divide?"], "give": ["50 platinum"], "get": ["Giant Sack of Supplies"], "note": "In the house of the nobles, opposite the bank."},
+   {"do": "Give the Giant Sack of Supplies to Bekerak Coldbones", "at": [["Bekerak Coldbones", "greatdivide", [-3011, -2776]]], "give": ["Giant Sack of Supplies"], "note": "In the fort of the frost giants. He gives you a note for Svekk."},
+   {"do": "Give the note to Svekk Fangbinder", "at": [["Svekk Fangbinder", "kael", [159, 1952]]], "get": ["Voucher"], "note": "He gives you a voucher and asks for a Klezendian Crystal."},
+   {"do": "Kill a geonid or [a Ry`Gorr herbalist|1] for the Klezendian Crystal", "at": [["a geonid", "crystal"], ["a Ry`Gorr herbalist", "crystal", [567, 796]], ["", "crystal"]], "get": ["Klezendian Crystal"], "note": "Any orc or geonid of the caverns can have it."},
+   {"do": "Give the voucher and the crystal to Svekk Fangbinder", "at": [["Svekk Fangbinder", "kael", [159, 1952]]], "give": ["Voucher", "Klezendian Crystal"], "get": ["Large Supply Sack"]},
+   {"do": "Give the Large Supply Sack to Bekerak Coldbones", "at": [["Bekerak Coldbones", "greatdivide", [-3011, -2776]]], "give": ["Large Supply Sack"], "get": ["Kromrif Battle Totem"]}
+  ] }
+ ],
+ "unsure": "The wiki has only a short account of this one, without the names of the note and the voucher."
+}

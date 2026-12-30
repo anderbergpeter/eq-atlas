@@ -1,0 +1,24 @@
+{
+ "id": "test-fire-storm",
+ "name": "Test of the Fire Storm",
+ "also": ["Cloak of the Fire Storm", "Halls of Testing", "HoT quest"],
+ "kind": "quest",
+ "classes": ["Bard", "Monk", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Warrior"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Telkorenar", "templeveeshan"],
+ "rewards": ["Cloak of the Fire Storm"],
+ "source": "https://wiki.project1999.com/Test_of_the_Fire_Storm",
+ "checked": "2026-12-30",
+ "about": "One of the four tests of Telkorenar for those who fight. It gives a quick red cloak.",
+ "parts": [
+  { "title": "In the Halls of Testing", "steps": [
+   {"do": "Talk to Telkorenar", "at": [["Telkorenar", "templeveeshan", [-1350, -195]]], "say": ["Hail, Telkorenar", "How can I prove my strength?", "What test of the fire storm?"], "note": "In the Temple of Veeshan. The dragon must not hate you, so work for the dragons first."},
+   {"do": "Kill Dozekar the Cursed for the Poison Tear and the Serrated Tear", "at": [["Dozekar the Cursed", "templeveeshan", [-1080, -1281]]], "get": ["Poison Tear", "Serrated Tear"], "note": "In the Halls of Testing. A fight for a raid. He has ten kinds of tears and only some at a time, so it may take more than one visit."},
+   {"do": "Kill Lepethida for the Ruby Symbol", "at": [["Lepethida", "templeveeshan", [-1120, -1419]]], "get": ["Ruby Symbol"]},
+   {"do": "Kill Krigara or [Ymmeln|1] for the Flame Kissed Symbol", "at": [["Krigara", "templeveeshan", [-1038, -1679]], ["Ymmeln", "templeveeshan", [-1039, -1903]]], "get": ["Flame Kissed Symbol"]},
+   {"do": "Give all four to Telkorenar", "at": [["Telkorenar", "templeveeshan", [-1350, -195]]], "give": ["Poison Tear", "Serrated Tear", "Ruby Symbol", "Flame Kissed Symbol"], "get": ["Cloak of the Fire Storm"]}
+  ] }
+ ],
+ "unsure": "The wiki does not say how well the dragon must like you."
+}

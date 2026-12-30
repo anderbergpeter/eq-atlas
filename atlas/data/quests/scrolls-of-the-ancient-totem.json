@@ -1,0 +1,24 @@
+{
+ "id": "scrolls-of-the-ancient-totem",
+ "name": "Scrolls of the Ancient Totem",
+ "also": ["Ancient Totem", "Vaniki", "Seeker Bulava", "Warmaster Utvara", "Dominator Yisaki", "Visage of Life"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Ancient Totem", "growthplane"],
+ "rewards": ["Visage of Life"],
+ "source": "https://wiki.project1999.com/Scrolls_of_the_Ancient_Totem",
+ "checked": "2026-12-30",
+ "about": "A totem wants a book put together again. Its pages lie with the rats of the necropolis.",
+ "parts": [
+  { "title": "Four scrolls", "steps": [
+   {"do": "Talk to Ancient Totem", "at": [["Ancient Totem", "growthplane", [-1535, -202]]], "say": ["Hail, Ancient Totem", "What magics?", "What scrolls?"], "note": "In the Plane of Growth."},
+   {"do": "Kill Vaniki for the Scroll of Power", "at": [["Vaniki", "necropolis", [576, -701]]], "get": ["Scroll of Power"], "note": "The four are rats of level 60 in the Dragon Necropolis."},
+   {"do": "Kill Seeker Bulava for the Scroll of Enlightenment", "at": [["Seeker Bulava", "necropolis", [957, -168]]], "get": ["Scroll of Enlightenment"]},
+   {"do": "Kill Warmaster Utvara for the Scroll of Insight", "at": [["Warmaster Utvara", "necropolis", [588, -708]]], "get": ["Scroll of Insight"]},
+   {"do": "Kill Dominator Yisaki for the Scroll of Knowledge", "at": [["Dominator Yisaki", "necropolis", [251, -370]]], "get": ["Scroll of Knowledge"]},
+   {"do": "Give the four scrolls to Ancient Totem", "at": [["Ancient Totem", "growthplane", [-1535, -202]]], "give": ["Scroll of Power", "Scroll of Enlightenment", "Scroll of Insight", "Scroll of Knowledge"], "get": ["Visage of Life"]}
+  ] }
+ ]
+}
