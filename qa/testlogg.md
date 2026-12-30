@@ -172,6 +172,7 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.152 | 12-30, evening | A press on an item in the search: eight items straight to a source, the button all N with its list, back, the last source; the first row on a phone | computer and simulated phone | Works, and QA-133 is fixed. A thing that is both dropped and sold (Water Flask) leads to one that drops it, not to a shop |
 | 0.1.152 | 12-30, evening | The new item pictures: the sheet before and after, all 216 new pictures beside the names of their items, ten item windows from the search and four from the loot of named; the race of a dusty werebat | computer (headless) | All 487 older pictures are unchanged and the ten windows show the right thing; a dusty werebat says Kobold. A matter of taste, not numbered: the pictures of Rhino Hoof, Drop of Grease, Twice-Woven Cloak (reads as trousers) and Ice Burrower Skin are hard to recognise |
 | 0.1.152 | 12-30, evening | The search list rolled with a finger, the first list and the lists behind all N; a press on a row afterwards | simulated phone | The list rolls, nothing is chosen while rolling, and a press afterwards leads right |
+| 0.1.152 | 12-30, evening | The floor under the goblin runner (QA-110), measured with test blocks seen from above; six other figures in Lavastorm the same way | computer (headless) | The runner stands on the drawn floor, so QA-110 was wrong. There the walking ground lies about 2.6 under the floor (new QA-137); at the other six spots the two agree |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -292,7 +293,7 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-107 | Celanie Xtoria (East Freeport, -204, -311) is shown up among the houses under the open sky, 53 above the floor of the shop (-112) where the neighbours stand | 0.1.114 | open, minor | |
 | QA-108 | Help on a computer is taller than the window: it grows up out of the picture and cannot be scrolled. At 1920 x 950 the box is 1270 high and its top 386 are lost; in a zoomed window most of it is lost. Phone sizes scroll as they should | 0.1.114 | fixed (computer) | 0.1.123 |
 | QA-109 | A visit to Lil Honeybugger (Misty Thicket, -852, -2271) puts the camera inside a tree crown: only leaves are seen, not the figure. Still so at 0.1.134 | 0.1.117 | fixed | 0.1.135 |
-| QA-110 | The goblin runner in Lavastorm (-2121, -198) stands in the air, about 2.6 above the ground | 0.1.117 | open, minor | |
+| QA-110 | The goblin runner in Lavastorm (-2121, -198) stands in the air, about 2.6 above the ground | 0.1.117 | not a fault (see QA-137) | |
 | QA-111 | On troll women with the leather top (Raztara, Wista) the two shoulder straps end loose and stick out from the back | 0.1.117 | fixed | 0.1.140 |
 | QA-112 | On a phone the lower part of Help is hidden: the More panel stays on top of its lower third, and an open zone card covers it from the middle of the screen down | 0.1.123 | fixed | 0.1.127 |
 | QA-113 | A visit to Angrog, Brokk Boxtripper, Cikoona or Grop (shops in Oggok) shows only grey stone, though they stand well in their rooms; Murga is half hidden behind a wall. Retested: the four shops of Oggok are fixed (0.1.128), Murga is still half hidden (0.1.134). Murga too is seen well at 0.1.136 | 0.1.123 | fixed | 0.1.136 |
@@ -319,6 +320,7 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-134 | The living figure in the search is hard to see for dark ones (Corrupter of Life, Abec Ianor) against the black window | 0.1.149 | open, minor | |
 | QA-135 | A dwarven slave: a patch of skin shows through the trousers on the left buttock | 0.1.152 | open, minor | |
 | QA-136 | Halas: in McDonald's cider shop and Elona McMahon's house one sees the back of the outer walls from inside (the shop sign reads mirrored, snow and branches on the walls): the inner walls are missing | 0.1.151 | open | |
+| QA-137 | Lavastorm, around the goblin runner (-2121, -198): the ground one walks on lies about 2.6 under the ground that is drawn, at least 40 units to every side. On foot one is sunk in the floor and looks from about 3.6 above it instead of 6.2 | 0.1.152 | repaired in 0.1.154, to be tested | |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
