@@ -183,6 +183,7 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.154 | 12-30, night | All 43 resized small creatures: each visited, what is under it measured, and drawn beside a man | computer (headless) | The 42 that are in the world stand on the ground or are where they were (two fish dry, QA-140 and QA-141); none sinks or floats. Sizes look right beside a man |
 | 0.1.154 | 12-30, night | Greater Faydark with the original trees and haze (local build before publishing): trunks against Kelethin's floors and the 93 figures, walking straight at 59 trunks, over the edge to Lesser Faydark and back, the button eight times quickly | computer (headless) | No trunk through a platform floor or a figure, none walked through, the haze eases over the edge, the button goes there and back. Yellow sunlit patches lie on the grass in the original look only |
 | 0.1.155 | 12-30, night | Greater Faydark on the public site: how it opens, the button there and back | computer (headless) | Opens in the original look with its trees and haze; the button goes there and back. The rest of 0.1.155 is not tested yet |
+| 0.1.155 | 12-30, night | Skyshrine, from the hall with the pool down to the bank (asked by the owner): floors and walls laid beside the game's, then walked both ways holding forward only, with its three ladders and the false wall | computer (headless) | Floors and walls are where the game has them; the way is through the false wall west of the eight-sided room, as in the game, and it is walked both ways. It looks unlike the game (QA-144, QA-145; the rock of the way down is light and smeared where the game's is dark, so turns are hard to see) |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -337,6 +338,8 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-141 | East Cabilis: a pygmy barracuda (loc 476, -596) lies on dry rock; no water is found within about 240 | 0.1.154 | open | |
 | QA-142 | Kithicor Forest: the visit to Queen Klaknak looks through the lower branches of a tree, which hide the body | 0.1.154 | open | |
 | QA-143 | Our own figures' clothes differ from the wiki pictures: Genni (bright red robe there, ours very dark), Tergon Brenclog (yellow, ours brown), Najena (black with red and magenta, ours plain black), Visar Glolith (dark red robe, ours sleeveless black). The original look has them right | 0.1.154 | open | |
+| QA-144 | Skyshrine: the two carved dragon panels on the east and west walls of the eight-sided room below the pool hall are a patch of yellow-green rubble. The west one is the false wall one walks through to get down to the bank | 0.1.155 | open | |
+| QA-145 | Skyshrine: the banners are plain white; in the game they are blue with a black dragon | 0.1.155 | open | |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
