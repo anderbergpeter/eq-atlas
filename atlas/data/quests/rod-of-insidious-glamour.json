@@ -1,0 +1,24 @@
+{
+ "id": "rod-of-insidious-glamour",
+ "name": "Rod of Insidious Glamour",
+ "also": ["Sultin", "Golden Rod", "A Shining Stone", "Glamour Stone"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Sultin", "soltemple"],
+ "rewards": ["Rod of Insidious Glamour"],
+ "source": "https://wiki.project1999.com/Rod_of_Insidious_Glamour_Quest",
+ "checked": "2026-12-30",
+ "about": "A rod of guile that makes whoever holds it more charming.",
+ "parts": [
+  { "title": "The rod", "steps": [
+   {"do": "Talk to Sultin", "at": [["Sultin", "soltemple", [385, 77]]], "say": ["Hail, Sultin", "Tell me about the Rod. It sounds awesome", "I am interested in the rod"], "note": "Sultin only tells the rest when you are amiable. The spell Benevolence is enough."},
+   {"do": "Kill a froglok priest for the rod", "at": [["a froglok priest", "guktop", [1104, 331]]], "get": ["Golden Rod"], "note": "In the same room as a froglok summoner."},
+   {"do": "Kill a shadowed man for the stone", "at": [["a shadowed man", "commons", [-839, 3746]], ["a shadowed man", "lavastorm", [-920, 735]], ["a shadowed man", "lfaydark", [1784, -505]], ["a shadowed man", "nektulos", [-1565, 788]]], "get": ["A Shining Stone"], "note": "This one does not fade away."},
+   {"do": "Give the stone and 50 gold to Cynthia", "at": [["Cynthia", "rathemtn", [3960, 1427]]], "give": ["A Shining Stone"], "get": ["Glamour Stone"], "note": "In the camp of the gypsies, near Lake Rathetear."},
+   {"do": "Give the stone and 50 gold to Tarn Visilin", "at": [["Tarn Visilin", "highkeep", [65, -222]]], "give": ["Glamour Stone"], "get": ["Glowing Glamour Stone"], "note": "On the first floor, in a room on the left."},
+   {"do": "Give the rod and the glowing stone to Sultin", "at": [["Sultin", "soltemple", [385, 77]]], "give": ["Golden Rod", "Glowing Glamour Stone"], "get": ["Rod of Insidious Glamour"], "note": "Be at least amiable with the Temple of Solusek Ro, or the items can be lost. The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ]
+}

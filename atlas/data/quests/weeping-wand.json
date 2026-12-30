@@ -1,0 +1,24 @@
+{
+ "id": "weeping-wand",
+ "name": "Weeping Wand",
+ "also": ["Gardern", "Bloodblack Wand", "Twice-Woven Silk"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Gardern", "soltemple"],
+ "rewards": ["Weeping Wand"],
+ "source": "https://wiki.project1999.com/Weeping_Wand_Quest",
+ "checked": "2026-12-30",
+ "about": "A wand to think with, and to parry with when the thinking fails.",
+ "parts": [
+  { "title": "The wand", "steps": [
+   {"do": "Talk to Gardern", "at": [["Gardern", "soltemple", [433, -61]]], "say": ["Hail, Gardern", "Lore to what wand?", "I am interested in the wand"]},
+   {"do": "Kill a silvered guard for the wand", "at": [["a silvered guard", "cazicthule", [945, 587]]], "get": ["Silver Wand"], "note": "By the temple. One time in five."},
+   {"do": "Kill a giant skeleton for the black wand", "at": [["a giant skeleton", "rathemtn", [3650, 1515]]], "get": ["Bloodblack Wand"]},
+   {"do": "Kill a faerie guard for the silk", "at": [["a faerie guard", "lfaydark", [1150, 3611]]], "get": ["Twice-Woven Silk"]},
+   {"do": "Give the flower from [the tomb|1] to Ssynthi", "at": [["Ssynthi", "mistmoore", [-55, 385]], ["", "mistmoore", [-25, 375]]], "get": ["Scepter"], "note": "See Solusek's Flower. The tomb is close by."},
+   {"do": "Give the four things to Gardern", "at": [["Gardern", "soltemple", [433, -61]]], "give": ["Silver Wand", "Bloodblack Wand", "Twice-Woven Silk", "Scepter"], "get": ["Weeping Wand"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ]
+}

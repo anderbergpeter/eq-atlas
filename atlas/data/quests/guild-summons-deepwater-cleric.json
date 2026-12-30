@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-deepwater-cleric",
+ "name": "Guild Summons - Deepwater Cleric",
+ "also": ["Gans Paust", "Erudin Cleric", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Gans Paust", "erudnext"],
+ "rewards": ["Old Blue Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Deepwater_Cleric",
+ "checked": "2026-12-30",
+ "about": "The letter a new cleric in Erudin carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Gans Paust", "at": [["Gans Paust", "erudnext", [-1045, -384]]], "say": ["Hail, Gans Paust"], "give": ["A tattered note"], "get": ["Old Blue Tunic*"], "note": "Followers of Prexus. Keep the tunic: Fisherman Convert asks for it. The Deepwater Knights and the High Council will like you better."}
+  ] }
+ ]
+}

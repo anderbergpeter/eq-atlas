@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-temple-of-thunder-cleric",
+ "name": "Guild Summons - Temple of Thunder Cleric",
+ "also": ["Renic Losaren", "Qeynos Cleric", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Renic Losaren", "qeynos"],
+ "rewards": ["Old Gray Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Temple_of_Thunder_Cleric",
+ "checked": "2026-12-30",
+ "about": "The letter a new cleric in Qeynos carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Renic Losaren", "at": [["Renic Losaren", "qeynos", [-149, -440]]], "say": ["Hail, Renic Losaren"], "give": ["A tattered note"], "get": ["Old Gray Tunic*"], "note": "Followers of Karana. The Knights of Thunder, the Priests of Life and the guards will like you better."}
+  ] }
+ ]
+}

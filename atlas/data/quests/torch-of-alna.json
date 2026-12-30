@@ -1,0 +1,25 @@
+{
+ "id": "torch-of-alna",
+ "name": "Torch of Alna",
+ "also": ["Vira", "Torch of Alna", "Torch of Fire"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "33+",
+ "era": "Classic",
+ "start": ["Vira", "soltemple"],
+ "rewards": ["Torch of Alna"],
+ "source": "https://wiki.project1999.com/Torch_Of_Alna_Quest",
+ "checked": "2026-12-30",
+ "about": "The fourth of the four tools of Vira, held by a mistress of fire.",
+ "parts": [
+  { "title": "The tool", "steps": [
+   {"do": "Talk to Vira", "at": [["Vira", "soltemple", [411, 91]]], "say": ["Hail, Vira", "What is elemental summoning?", "What of the torch of Alna?", "I am interested in the torch."], "note": "On the balcony to the left. Works from about level 6 to 10."},
+   {"do": "Get a fire emerald from [a jeweler]", "at": [["A clockwork jeweler", "akanon", [1347, -951]]], "get": ["Fire Emerald"], "note": "Jewelers in most large cities sell it."},
+   {"do": "Kill a fire drake for the scale", "at": [["a fire drake", "lavastorm"]], "get": ["Fire Drake Scale"]},
+   {"do": "Kill a magician or an alligator for the torch", "at": [["a magician", "najena", [-11, 100]], ["an alligator", "cazicthule", [20, -12]]], "get": ["A Torch"], "note": "Not the common torch, though it looks the same."},
+   {"do": "Kill [a fire giant] for the toes", "at": [["", "soldungb"]], "get": ["Fire Giant Toes"]},
+   {"do": "Give the four things to Vira", "at": [["Vira", "soltemple", [411, 91]]], "give": ["Fire Emerald", "Fire Drake Scale", "A Torch", "Fire Giant Toes"], "get": ["Torch of Alna"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ],
+ "unsure": "The wiki says that the four items of Vira are only for magicians to wear, but others can use some of them from the bag."
+}

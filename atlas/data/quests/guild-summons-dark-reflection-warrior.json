@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-dark-reflection-warrior",
+ "name": "Guild Summons - Dark Reflection Warrior",
+ "also": ["Naygog Mitope", "Ak'Anon Warrior", "Starting letter", "Stained Note"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Naygog Mitope", "akanon"],
+ "rewards": ["Tin Patched Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Dark_Reflection_Warrior",
+ "checked": "2026-12-30",
+ "about": "The letter a new warrior in Ak'Anon carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Naygog Mitope", "at": [["Naygog Mitope", "akanon", [2107, -503]]], "say": ["Hail, Naygog Mitope"], "give": ["Stained Note"], "get": ["Tin Patched Tunic*"], "note": "Gnomes who follow Bertoxxulous. In the Mines of Malfunction. The Dark Reflection will like you better."}
+  ] }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "lambent-armor",
+ "name": "Lambent Armor Quests",
+ "also": ["Cryssia Stardreamer", "Walthin Fireweaver", "Bard Lambent Gems", "Lambent Stone", "Lambent Ruby", "Lambent Sapphire", "Lambent Star Ruby", "Lambent Fire Opal"],
+ "kind": "quest",
+ "classes": ["Bard"],
+ "level": "30+",
+ "era": "Classic",
+ "start": ["Cryssia Stardreamer", "soltemple"],
+ "rewards": ["Lambent Breastplate", "Lambent Helm", "Lambent Vambraces", "Lambent Bracers", "Lambent Greaves", "Lambent Boots", "Lambent Gauntlets"],
+ "source": "https://wiki.project1999.com/Lambent_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "The armor every bard wears at some time. For each piece you need a lambent stone made into a gem by the wizards of the temple, and two trophies from dungeons.",
+ "parts": [
+  { "title": "The gems", "steps": [
+   {"do": "Kill [hill giants] or [griffons|1] for lambent stones", "at": [["a hill giant", "rathemtn", [27, 904]], ["a griffon", "northkarana", [1069, 414]], ["a hill giant", "commons", [659, 984]]], "get": ["Lambent Stone"], "note": "One for each piece. Other players sell them for 20 to 35 platinum."},
+   {"do": "Give a stone and two rubies to Vilissia", "at": [["Vilissia", "soltemple", [434, -80]]], "give": ["Lambent Stone", "Ruby"], "get": ["Lambent Ruby"], "note": "For the breastplate. Jewelers sell the rubies."},
+   {"do": "Give a stone and two star rubies to Genni", "at": [["Genni", "soltemple", [434, -65]]], "give": ["Lambent Stone", "Star Ruby"], "get": ["Lambent Star Ruby"], "note": "For the helm and the gauntlets."},
+   {"do": "Give a stone and two sapphires to Gardern", "at": [["Gardern", "soltemple", [433, -61]]], "give": ["Lambent Stone", "Sapphire"], "get": ["Lambent Sapphire"], "note": "For the vambraces and the boots."},
+   {"do": "Give a stone and two fire opals to Ostorm", "at": [["Ostorm", "soltemple", [437, -79]]], "give": ["Lambent Stone", "Fire Opal"], "get": ["Lambent Fire Opal"], "note": "For the bracers and the greaves. Genni sells a fire opal for 550 gold: it must be gold."}
+  ] },
+  { "title": "Breastplate", "steps": [
+   {"do": "Kill a gypsy musician for the lute", "at": [["a gypsy musician", "mistmoore", [-152, -13]]], "get": ["Gypsy Lute"]},
+   {"do": "Kill a basalt gargoyle for the carapace", "at": [["a basalt gargoyle", "gukbottom"]], "get": ["Basalt Carapace"], "note": "Across from the bedroom. One of them sees the invisible."},
+   {"do": "Give lute, carapace and lambent ruby to Cryssia Stardreamer", "at": [["Cryssia Stardreamer", "soltemple", [417, -44]]], "give": ["Gypsy Lute", "Basalt Carapace", "Lambent Ruby"], "get": ["Lambent Breastplate"], "note": "You must be at least indifferent, or the items are lost. The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Helm", "steps": [
+   {"do": "Kill a lizard zealot for the rune", "at": [["a lizard zealot", "cazicthule", [1100, -100]]], "get": ["Mudwater Rune"], "note": "At the temple of the Archon. A lizard fanatic can have it too."},
+   {"do": "Kill a deepwater goblin for the helm", "at": [["a deepwater goblin", "lakerathe"], ["a deepwater goblin", "oasis"]], "get": ["Opoline Helm"], "note": "In the tunnel under the lake, or in the sunken tower in the Oasis of Marr."},
+   {"do": "Give rune, helm and star ruby to Cryssia Stardreamer", "at": [["Cryssia Stardreamer", "soltemple", [417, -44]]], "give": ["Mudwater Rune", "Opoline Helm", "Lambent Star Ruby"], "get": ["Lambent Helm"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Vambraces", "steps": [
+   {"do": "Kill Solusek Champion for the vambraces", "at": [["Solusek Champion", "soldunga", [-774, -302]]], "get": ["Fiery Vambraces"], "note": "In the room of the goblin king or the smaller one east of it."},
+   {"do": "Kill Choon for the top of the rune", "at": [["Choon", "qey2hh1", [-1213, -8778]]], "get": ["Rune of the One Eye"]},
+   {"do": "Give vambraces, rune and sapphire to Cryssia Stardreamer", "at": [["Cryssia Stardreamer", "soltemple", [417, -44]]], "give": ["Fiery Vambraces", "Rune of the One Eye", "Lambent Sapphire"], "get": ["Lambent Vambraces"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Bracers", "steps": [
+   {"do": "Kill a greater dark bone for the bracelet", "at": [["a greater dark bone", "unrest", [663, 99]]], "get": ["Dark Boned Bracelet"]},
+   {"do": "Kill a griffenne for the charm", "at": [["a griffenne", "northkarana"]], "get": ["Griffenne Charm"], "note": "Level 23 to 27. Very rare."},
+   {"do": "Give bracelet, charm and fire opal to Cryssia Stardreamer", "at": [["Cryssia Stardreamer", "soltemple", [417, -44]]], "give": ["Dark Boned Bracelet", "Griffenne Charm", "Lambent Fire Opal"], "get": ["Lambent Bracers"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Greaves", "steps": [
+   {"do": "Kill an elite goblin guard for the greaves", "at": [["an elite goblin guard", "permafrost", [664, -307]]], "get": ["Icy Greaves"]},
+   {"do": "Kill a froglok shin warrior for the shin greaves", "at": [["a froglok shin warrior", "gukbottom", [-5, 288]]], "get": ["Shin Greaves"], "note": "A shin ghoul knight can have them too. Very rare."},
+   {"do": "Give both greaves and fire opal to Walthin Fireweaver", "at": [["Walthin Fireweaver", "soltemple", [430, -54]]], "give": ["Icy Greaves", "Shin Greaves", "Lambent Fire Opal"], "get": ["Lambent Greaves"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Boots", "steps": [
+   {"do": "Kill Solusek Mage for the boots", "at": [["Solusek Mage", "soldunga", [-985, -610]]], "get": ["Firewalker Boots"]},
+   {"do": "Kill Froon for the middle of the rune", "at": [["Froon", "qey2hh1", [-1267, -8718]]], "get": ["Rune of the One Eye"]},
+   {"do": "Give boots, rune and sapphire to Walthin Fireweaver", "at": [["Walthin Fireweaver", "soltemple", [430, -54]]], "give": ["Firewalker Boots", "Rune of the One Eye", "Lambent Sapphire"], "get": ["Lambent Boots"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] },
+  { "title": "Gauntlets", "steps": [
+   {"do": "Kill a shin ghoul knight for the gauntlets", "at": [["a shin ghoul knight", "gukbottom"]], "get": ["Shin Gauntlets"], "note": "A froglok shin warrior or shin knight can have them too."},
+   {"do": "Kill a deathly usher for the gloves", "at": [["a deathly usher", "mistmoore"]], "get": ["Black Silk Gloves"], "note": "Very rare. A glyphed aegis or a will sapper can have them too."},
+   {"do": "Give gauntlets, gloves and star ruby to Walthin Fireweaver", "at": [["Walthin Fireweaver", "soltemple", [430, -54]]], "give": ["Shin Gauntlets", "Black Silk Gloves", "Lambent Star Ruby"], "get": ["Lambent Gauntlets"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ],
+ "unsure": "The wiki does not write out what you say to the two bards. Whether the shin gauntlets fall in Upper Guk too is told in two ways."
+}

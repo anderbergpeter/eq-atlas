@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-the-spurned-magician",
+ "name": "Guild Summons - The Spurned Magician",
+ "also": ["Jayna D`Bious", "Neriak Magician", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Jayna D`Bious", "neriakb"],
+ "rewards": ["Stained Red Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_The_Spurned_Magician",
+ "checked": "2026-12-30",
+ "about": "The letter a new magician in Neriak carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Jayna D`Bious", "at": [["Jayna D`Bious", "neriakb", [149, -969]]], "say": ["Hail, Jayna D`Bious"], "give": ["A tattered note"], "get": ["Stained Red Robe*"], "note": "Dark elves. In the Tower of the Spurned. The Spurned will like you better."}
+  ] }
+ ]
+}

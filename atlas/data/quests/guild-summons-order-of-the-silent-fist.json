@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-order-of-the-silent-fist",
+ "name": "Guild Summons - Order of the Silent Fist",
+ "also": ["Lu`Sun", "Qeynos Monk", "Starting letter", "Note with Fist Insignia"],
+ "kind": "quest",
+ "classes": ["Monk"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Lu`Sun", "qeynos2"],
+ "rewards": ["Torn Cloth Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Order_of_the_Silent_Fist",
+ "checked": "2026-12-30",
+ "about": "The letter a new monk in Qeynos carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Lu`Sun", "at": [["Lu`Sun", "qeynos2", [342, 301]]], "say": ["Hail, Lu`Sun"], "give": ["Note with Fist Insignia"], "get": ["Torn Cloth Tunic*"], "note": "In the hall of the monks. The Silent Fist Clan and the Ashen Order will like you better."}
+  ] }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-temple-of-life-paladin",
+ "name": "Guild Summons - Temple of Life Paladin",
+ "also": ["Camlend Serbold", "Qeynos Paladin", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Camlend Serbold", "qeynos2"],
+ "rewards": ["Faded Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Temple_of_Life_Paladin",
+ "checked": "2026-12-30",
+ "about": "The letter a new paladin in Qeynos carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Camlend Serbold", "at": [["Camlend Serbold", "qeynos2", [-206, -677]]], "say": ["Hail, Camlend Serbold"], "give": ["A tattered note"], "get": ["Faded Tunic*"], "note": "Followers of Rodcet Nife. The Priests of Life, the Knights of Thunder and the guards will like you better."}
+  ] }
+ ]
+}

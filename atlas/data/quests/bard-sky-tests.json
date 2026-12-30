@@ -1,0 +1,60 @@
+{
+ "id": "bard-sky-tests",
+ "name": "Bard Plane of Sky Tests",
+ "also": ["Cilin Spellsinger", "Denise Songweaver", "Clarisa Spiritsong", "Sky quests", "Test of Harmony"],
+ "kind": "quest",
+ "classes": ["Bard"],
+ "level": "46+",
+ "era": "Classic",
+ "start": ["Cilin Spellsinger", "airplane"],
+ "rewards": ["Ervaj's Flute of Flight", "Mantle of the Songweaver", "Mask of Song", "Denon's Horn of Disaster", "Amulet of the Fae", "Harmonic Spear"],
+ "source": "https://wiki.project1999.com/Bard_Plane_of_Sky_Tests",
+ "checked": "2026-12-30",
+ "about": "Two singers in the sky test a bard in pitch, voice, tone, brass, wind and harmony.",
+ "parts": [
+  { "title": "The tester", "steps": [
+   {"do": "Talk to Cilin Spellsinger", "at": [["Cilin Spellsinger", "airplane"]], "say": ["Hail, Cilin Spellsinger", "I am ready to be tested in song"], "note": "In the room of the quests, below the first island. The key to it is given out by the Key Master."},
+   {"do": "Choose Denise and hand the book back to Cilin Spellsinger", "at": [["Cilin Spellsinger", "airplane"]], "say": ["I choose Denise", "Hail, Denise Songweaver"], "note": "You get a book. Give it back, and Denise Songweaver comes. Then name the test: pitch, voice, tone."},
+   {"do": "Choose Clarisa and hand the book back to Cilin Spellsinger", "at": [["Cilin Spellsinger", "airplane"]], "say": ["I choose Clarisa", "Hail, Clarisa Spiritsong"], "note": "You get a book. Give it back, and Clarisa Spiritsong comes. Then name the test: brass, wind, harmony."}
+  ] },
+  { "title": "Pitch", "steps": [
+   {"do": "Kill a crystalline cloud or [a shimmering meteor|1] for the Phosphoric Globe", "at": [["a crystalline cloud", "airplane"], ["a shimmering meteor", "airplane"]], "get": ["Phosphoric Globe"], "note": "Island 3. Also from a gust of wind."},
+   {"do": "Kill a soul carrier or [an essence carrier|1] for the Shimmering Diamond", "at": [["a soul carrier", "airplane"], ["an essence carrier", "airplane"]], "get": ["Shimmering Diamond"], "note": "Island 4. Also from a soul tamer, an essence tamer, a soul harvester."},
+   {"do": "Kill The Spiroc Lord for the Crude Wooden Flute", "at": [["The Spiroc Lord", "airplane"]], "get": ["Crude Wooden Flute"], "note": "Island 5, the lord of the island."},
+   {"do": "Give the three things to Denise Songweaver", "at": [["Denise Songweaver", "airplane"]], "give": ["Phosphoric Globe", "Shimmering Diamond", "Crude Wooden Flute"], "get": ["Ervaj's Flute of Flight"], "say": ["I wish to take the test of pitch"]}
+  ] },
+  { "title": "Voice", "steps": [
+   {"do": "Kill an azarack for the Platinum Disc", "at": [["an azarack", "airplane", [-391, -738]]], "get": ["Platinum Disc"], "note": "Island 2."},
+   {"do": "Kill a gorgalask or [a watchful guard|1] for the Music Box", "at": [["a gorgalask", "airplane", [410, 470]], ["a watchful guard", "airplane", [880, 309]]], "get": ["Music Box"], "note": "Island 3. Also from a sprited harpie, an avenging gazer, Gorgalosk."},
+   {"do": "Kill Keeper of Souls for the Light Woolen Mantle", "at": [["Keeper of Souls", "airplane"]], "get": ["Light Woolen Mantle"], "note": "Island 4, the lord of the island."},
+   {"do": "Give the three things to Denise Songweaver", "at": [["Denise Songweaver", "airplane"]], "give": ["Platinum Disc", "Music Box", "Light Woolen Mantle"], "get": ["Mantle of the Songweaver"], "say": ["I wish to take the test of voice"]}
+  ] },
+  { "title": "Tone", "steps": [
+   {"do": "Kill a thunder spirit for the Ochre Tessera", "at": [["a thunder spirit", "airplane"]], "get": ["Ochre Tessera"], "note": "Island 1."},
+   {"do": "Kill Protector of Sky for the Songbird Statuette", "at": [["Protector of Sky", "airplane"]], "get": ["Songbird Statuette"], "note": "Island 2, the lord of the island."},
+   {"do": "Kill Gorgalosk for the Light Woolen Mask", "at": [["Gorgalosk", "airplane"]], "get": ["Light Woolen Mask"], "note": "Island 3, the lord of the island."},
+   {"do": "Give the three things to Denise Songweaver", "at": [["Denise Songweaver", "airplane"]], "give": ["Ochre Tessera", "Songbird Statuette", "Light Woolen Mask"], "get": ["Mask of Song"], "say": ["I wish to take the test of tone"]}
+  ] },
+  { "title": "Brass", "steps": [
+   {"do": "Kill a spiroc arbiter or [a spiroc banisher|1] for the Saffron Spiroc Feather", "at": [["a spiroc arbiter", "airplane"], ["a spiroc banisher", "airplane"]], "get": ["Saffron Spiroc Feather"], "note": "Island 5. Also from a spiroc caller, The Spiroc Guardian."},
+   {"do": "Kill Bazzzazzt or [Bizazzzt|1] for the Adamantium Bands", "at": [["Bazzzazzt", "airplane"], ["Bizazzzt", "airplane"]], "get": ["Adamantium Bands"], "note": "Island 6. Also from Bzzzt."},
+   {"do": "Kill Sister of the Spire for the Glowing Diamond", "at": [["Sister of the Spire", "airplane"]], "get": ["Glowing Diamond"], "note": "Island 7, the lord of the island."},
+   {"do": "Kill Noble Dojorn or [Overseer of Air|1] for the Efreeti War Horn", "at": [["Noble Dojorn", "airplane"], ["Overseer of Air", "airplane"]], "get": ["Efreeti War Horn"], "note": "From Noble Dojorn on side island 1.5, Overseer of Air on island 4, The Hand of Veeshan on island 8."},
+   {"do": "Give the four things to Clarisa Spiritsong", "at": [["Clarisa Spiritsong", "airplane"]], "give": ["Saffron Spiroc Feather", "Adamantium Bands", "Glowing Diamond", "Efreeti War Horn"], "get": ["Denon's Horn of Disaster"], "say": ["I choose the test of brass"]}
+  ] },
+  { "title": "Wind", "steps": [
+   {"do": "Kill a soul harvester or [an essence harvester|1] for the Imp Statuette", "at": [["a soul harvester", "airplane"], ["an essence harvester", "airplane"]], "get": ["Imp Statuette"], "note": "Island 4."},
+   {"do": "Kill a spiroc arbiter or [a spiroc banisher|1] for the Dull Stone", "at": [["a spiroc arbiter", "airplane"], ["a spiroc banisher", "airplane"]], "get": ["Dull Stone"], "note": "Island 5. Also from a spiroc caller, The Spiroc Guardian."},
+   {"do": "Kill Bizazzzt for the Amulet of Woven Hair", "at": [["Bizazzzt", "airplane"]], "get": ["Amulet of Woven Hair"], "note": "Island 6."},
+   {"do": "Give the three things to Clarisa Spiritsong", "at": [["Clarisa Spiritsong", "airplane"]], "give": ["Imp Statuette", "Dull Stone", "Amulet of Woven Hair"], "get": ["Amulet of the Fae"], "say": ["I choose the test of wind"]}
+  ] },
+  { "title": "Harmony", "steps": [
+   {"do": "Kill Bzzazzt or [Bazzzazzt|1] for the Manna Nectar", "at": [["Bzzazzt", "airplane"], ["Bazzzazzt", "airplane"]], "get": ["Manna Nectar"], "note": "Island 6."},
+   {"do": "Kill a fatestealer drake or [a heartsbane drake|1] for the Nebulous Emerald", "at": [["a fatestealer drake", "airplane", [-1187, -1085]], ["a heartsbane drake", "airplane", [-814, -1035]]], "get": ["Nebulous Emerald"], "note": "Island 7. Also from a windrider drake, a greater sphinx, an undine spirit."},
+   {"do": "Kill Eye of Veeshan for the Nebulous Diamond", "at": [["Eye of Veeshan", "airplane", [-267, -1370]]], "get": ["Nebulous Diamond"], "note": "Island 8, the lord of the island."},
+   {"do": "Kill Noble Dojorn or [Overseer of Air|1] for the Efreeti War Spear", "at": [["Noble Dojorn", "airplane"], ["Overseer of Air", "airplane"]], "get": ["Efreeti War Spear"], "note": "From Noble Dojorn on side island 1.5, Overseer of Air on island 4, The Hand of Veeshan on island 8."},
+   {"do": "Give the four things to Clarisa Spiritsong", "at": [["Clarisa Spiritsong", "airplane"]], "give": ["Manna Nectar", "Nebulous Emerald", "Nebulous Diamond", "Efreeti War Spear"], "get": ["Harmonic Spear"], "say": ["I choose the test of harmony"]}
+  ] }
+ ],
+ "unsure": "Which monsters can have which thing is not fully known: the wiki marks some of the names as not confirmed."
+}

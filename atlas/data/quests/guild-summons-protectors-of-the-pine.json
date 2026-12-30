@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-protectors-of-the-pine",
+ "name": "Guild Summons - Protectors of the Pine",
+ "also": ["Hager Sureshot", "Surefall Glade Ranger", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Ranger"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Hager Sureshot", "qrg"],
+ "rewards": ["Mud Stained Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Protectors_of_the_Pine",
+ "checked": "2026-12-30",
+ "about": "The letter a new ranger in Surefall Glade carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Hager Sureshot", "at": [["Hager Sureshot", "qrg", [108, 84]]], "say": ["Hail, Hager Sureshot"], "give": ["A tattered note"], "get": ["Mud Stained Tunic*"], "note": "At the shooting range. The Protectors of the Pine, the Jaggedpine Treefolk and the guards will like you better."}
+  ] }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-dismal-rage-necromancer",
+ "name": "Guild Summons - Dismal Rage Necromancer",
+ "also": ["Opal Darkbriar", "Freeport Necromancer", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Opal Darkbriar", "freporte"],
+ "rewards": ["Dark Stained Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Dismal_Rage_Necromancer",
+ "checked": "2026-12-30",
+ "about": "The letter a new necromancer in Freeport carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Opal Darkbriar", "at": [["Opal Darkbriar", "freporte", [-60, -185]]], "say": ["Hail, Opal Darkbriar"], "give": ["A tattered note"], "get": ["Dark Stained Robe*"], "note": "In the sewers. The Dismal Rage, the Dead and the Bloodsabers will like you better."}
+  ] }
+ ]
+}

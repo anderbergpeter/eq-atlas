@@ -1,5 +1,32 @@
 [
  {
+  "v": "0.1.137",
+  "at": "2026-12-30T12:43Z",
+  "new": [
+   "144 more quests: the Temple of Solusek Ro, the tests of the Plane of Sky and the starting letters of the guilds, 704 in all",
+   "The step you are on stands at the top of the quest card, with nothing of the step before"
+  ]
+ },
+ {
+  "v": "0.1.136",
+  "at": "2026-12-30T12:37Z",
+  "new": [
+   "On a phone, people in small rooms are seen on a visit and not the wall in front of them",
+   "Whoever stands in the way on a visit steps aside until you leave",
+   "Search finds Highpass Hold as \"high pass\" and Ak'Anon as \"ak anon\"",
+   "About no longer tells when a phone closed the page"
+  ]
+ },
+ {
+  "v": "0.1.135",
+  "at": "2026-12-30T12:27Z",
+  "new": [
+   "154 new figures: people and beasts of the quests round Qeynos, the Karanas, Freeport, Neriak, Mistmoore and Kedge",
+   "The town watch in its own dress: gold for Qeynos, bronze and green for Highpass, steel and red for Freeport",
+   "18 people who stood close behind a wall or a hedge can be seen on a visit, Lil Honeybugger among them"
+  ]
+ },
+ {
   "v": "0.1.134",
   "at": "2026-12-30T12:07Z",
   "new": [

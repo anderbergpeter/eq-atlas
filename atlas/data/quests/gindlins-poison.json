@@ -1,0 +1,22 @@
+{
+ "id": "gindlins-poison",
+ "name": "Gindlin's Poison",
+ "also": ["Gindlin Toxfodder", "Death juice", "Spider Venom"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "8+",
+ "era": "Classic",
+ "start": ["Gindlin Toxfodder", "qey2hh1"],
+ "rewards": ["Spider Venom"],
+ "source": "https://wiki.project1999.com/Gindlin's_Poison",
+ "checked": "2026-12-30",
+ "about": "In a small hut lives somebody who mixes poison out of spiders, strong drink and gold.",
+ "parts": [
+  { "title": "Death juice", "steps": [
+   {"do": "Talk to Gindlin Toxfodder", "at": [["Gindlin Toxfodder", "qey2hh1", [-2986, -13398]]], "say": ["Hail, Gindlin Toxfodder", "What is death juice?"]},
+   {"do": "Kill [giant spiders] for two venom sacs", "at": [["a giant spider", "qey2hh1"]], "get": ["Spider Venom Sac"]},
+   {"do": "Buy a Crows Special Brew from Crow", "at": [["Crow", "qeynos2", [88, 343]]], "get": ["Crows Special Brew"], "note": "There is not always one left."},
+   {"do": "Give sacs, brew and 20 gold to Gindlin Toxfodder", "at": [["Gindlin Toxfodder", "qey2hh1", [-2986, -13398]]], "give": ["Spider Venom Sac", "Crows Special Brew"], "get": ["Spider Venom"], "note": "It must be gold."}
+  ] }
+ ]
+}

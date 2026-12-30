@@ -1,0 +1,47 @@
+{
+ "id": "rogue-redemption",
+ "name": "Rogue Redemption",
+ "also": ["Lon the Redeemed", "Burning Rapier", "Ortallius", "Gem of Stamina", "Gem of Righteousness", "Bryan McGee", "Case of Spirits"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "30+",
+ "era": "Classic",
+ "start": ["Lon the Redeemed", "soltemple"],
+ "rewards": ["Burning Rapier"],
+ "source": "https://wiki.project1999.com/Rogue_Redemption",
+ "checked": "2026-12-30",
+ "about": "A rogue who left the dark sends you after two gems. One is won with ten drinks from every corner of the world, the other with two small keys.",
+ "parts": [
+  { "title": "The start", "steps": [
+   {"do": "Talk to Lon the Redeemed", "at": [["Lon the Redeemed", "soltemple", [553, -17]]], "say": ["Hail, Lon the Redeemed", "I am a rogue in need of redemption."], "get": ["Sealed Note"], "note": "At the back of the temple."},
+   {"do": "Give the note to Conium Darkblade", "at": [["Conium Darkblade", "cauldron", [-235, -829]]], "say": ["Hail, Conium Darkblade", "Who is the one who once owned it?"], "give": ["Sealed Note"], "get": ["Never Stop Chopping"], "note": "On the island in the middle. Level 30 is the advice, but with help a rogue of level 1 can do it all."},
+   {"do": "Give the axe to Bryan McGee", "at": [["Bryan McGee", "highpass", [-231, 91]]], "say": ["Hail, Bryan McGee", "Never stop chopping.", "What is an Oblong Bottle?"], "give": ["Never Stop Chopping"], "get": ["Bottle Crate"], "note": "Upstairs in The Lumberyard. The militia of Freeport and the corrupt guards of Qeynos will like you better."}
+  ] },
+  { "title": "Ten drinks", "steps": [
+   {"do": "Buy Tunare's Finest from Wela Muselender", "at": [["Wela Muselender", "felwithea", [100, -343]]], "get": ["Tunare's Finest"]},
+   {"do": "Buy Underfoot Triple Bock from Tumpy Irontoe", "at": [["Tumpy Irontoe", "kaladima", [178, 317]]], "get": ["Underfoot Triple Bock"]},
+   {"do": "Buy Lendel's Grand Lager from Mac Deeppockets", "at": [["Mac Deeppockets", "rivervale", [-60, -190]]], "get": ["Lendel's Grand Lager"]},
+   {"do": "Buy Gator Gulp Ale from Bubar", "at": [["Bubar", "ecommons", [-1519, -116]]], "get": ["Gator Gulp Ale"]},
+   {"do": "Buy Frozen Toe Rum from Scon McDaniel", "at": [["Scon McDaniel", "halas", [340, -348]]], "get": ["Frozen Toe Rum"]},
+   {"do": "Buy Vasty Deep Ale from Cleonae Kalen or [Geoard Bluehawk|1]", "at": [["Cleonae Kalen", "oot", [501, -9250]], ["Geoard Bluehawk", "erudnext", [-1175, -331]]], "get": ["Vasty Deep Ale"]},
+   {"do": "Pick up the bottle at [the bottom of the sea]", "at": [["", "oot", [-1611, 2924]]], "get": ["The Oblong Bottle"], "note": "A little south of the spires of rock. Bring something to breathe with."},
+   {"do": "Kill CWG Model CX for the stout", "at": [["CWG Model CX", "soldunga", [-308, -1135]]], "get": ["Clockwork Oil Stout"], "note": "You can also pick its pocket."},
+   {"do": "Kill a hemo enologist for the blood", "at": [["a hemo enologist", "mistmoore", [-67, 171]]], "get": ["Blood Spirit"]},
+   {"do": "Kill a gnoll brewer for the cask", "at": [["a gnoll brewer", "blackburrow", [50, 385]]], "get": ["Blackburrow Cask"], "note": "Comes one time in eight."},
+   {"do": "Brew the swig in [the cask]", "at": [["", "blackburrow"]], "give": ["Gnoll Pup Scalp", "Blackburrow Gnoll Skin", "Ol'Tujim's Fierce Brew"], "get": ["Blackburrow Swig"], "note": "Two scalps, four skins and two brews. The skins come from the elite gnolls and stronger. The brew is cask, barley, malt, yeast and hops in a brew barrel, trivial at 135."},
+   {"do": "Combine all ten and give the case to Bryan McGee", "at": [["Bryan McGee", "highpass", [-231, 91]]], "give": ["Case of Spirits"], "get": ["Gem of Stamina"]}
+  ] },
+  { "title": "Two keys and a case", "steps": [
+   {"do": "Pick up the gem case in [the cellar of the shop]", "at": [["", "freporte", [-90, -465]]], "get": ["Gem Case"], "note": "The locked door wants a skill of 130 in picking locks."},
+   {"do": "Buy a sparkling sapphire from Noresa Sparkle", "at": [["Noresa Sparkle", "commons", [-701, 267]]], "say": ["Hail, Noresa Sparkle", "Who is Kizdean?"], "get": ["A Sparkling Sapphire"], "note": "About 510 to 550 platinum, in the hut near Befallen."},
+   {"do": "Give the sapphire to Toxdil", "at": [["Toxdil", "freportw", [631, 200]]], "say": ["Hail, Toxdil", "I seek the gem of righteousness."], "give": ["A Sparkling Sapphire"], "get": ["Tiny Key"], "note": "In the secret tunnel. Only there from 8 in the evening to 5 in the morning."},
+   {"do": "Kill Lynada the Exiled for the purse", "at": [["Lynada the Exiled", "soldunga", [-1002, -658]]], "get": ["A 'Sparkle' Purse"], "note": "Kizdean Gix, not far from Noresa Sparkle, has a note that tells of this one."},
+   {"do": "Give the purse to Noresa Sparkle", "at": [["Noresa Sparkle", "commons", [-701, 267]]], "give": ["A 'Sparkle' Purse"], "get": ["Tiny Key"], "note": "Do not kill Noresa."},
+   {"do": "Give both keys and the case to Bubar", "at": [["Bubar", "ecommons", [-1519, -116]]], "say": ["Hail, Bubar", "What gem case?"], "give": ["Tiny Key", "Gem Case"], "get": ["A Sparkling Sapphire"], "note": "It looks like the one you bought, but this is the Gem of Righteousness."}
+  ] },
+  { "title": "The rapier", "steps": [
+   {"do": "Give both gems to Ortallius", "at": [["Ortallius", "sro", [1266, -325]]], "say": ["Hail, Ortallius"], "give": ["Gem of Stamina", "A Sparkling Sapphire"], "get": ["Burning Rapier"], "note": "In the far north west of the desert. The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ],
+ "unsure": "The wiki calls the sapphire from Bubar the Gem of Righteousness, but it has the same name as the one you buy. It also sends you to Falyn Farreach in Highpass, who only talks."
+}

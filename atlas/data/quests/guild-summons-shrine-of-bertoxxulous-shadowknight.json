@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-shrine-of-bertoxxulous-shadowknight",
+ "name": "Guild Summons - Shrine of Bertoxxulous Shadowknight",
+ "also": ["Sragg Bloodheart", "Qeynos Shadow Knight", "Starting letter", "Stained Cloth Note"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Sragg Bloodheart", "qcat"],
+ "rewards": ["Ruined Training Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Shrine_of_Bertoxxulous_Shadowknight",
+ "checked": "2026-12-30",
+ "about": "The letter a new shadow knight in Qeynos carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Sragg Bloodheart", "at": [["Sragg Bloodheart", "qcat", [415, -310]]], "say": ["Hail, Sragg Bloodheart"], "give": ["Stained Cloth Note"], "get": ["Ruined Training Tunic*"], "note": "Followers of Bertoxxulous. In the catacombs under the city. The Bloodsabers and the corrupt guards will like you better."}
+  ] }
+ ]
+}

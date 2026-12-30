@@ -1,0 +1,59 @@
+{
+ "id": "enchanter-sky-tests",
+ "name": "Enchanter Plane of Sky Tests",
+ "also": ["Enchanter Jolas", "Lelulean", "Enderbite", "Sky quests", "Test of Incapacitation"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "46+",
+ "era": "Classic",
+ "start": ["Enchanter Jolas", "airplane"],
+ "rewards": ["Sphinx Hair Cord", "Wind Walker's Mantle", "Ivory Mask", "Necklace of Whispering Winds", "Earring of Displacement", "Rod of the Protecting Winds"],
+ "source": "https://wiki.project1999.com/Enchanter_Plane_of_Sky_Tests",
+ "checked": "2026-12-30",
+ "about": "Six tests of the mind in the sky, from illusion to a staff that keeps its owner safe.",
+ "parts": [
+  { "title": "The tester", "steps": [
+   {"do": "Talk to Enchanter Jolas", "at": [["Enchanter Jolas", "airplane"]], "say": ["Hail, Enchanter Jolas", "I have come here to test my powers of enchantment"], "note": "In the room of the quests, below the first island. The key to it is given out by the Key Master."},
+   {"do": "Choose Lelulean and hand the book back to Enchanter Jolas", "at": [["Enchanter Jolas", "airplane"]], "say": ["I choose Lelulean", "Hail, Lelulean", "I wish to test my powers"], "note": "You get a book. Give it back, and Lelulean comes. Then name the test: illusion, metamorphism, deception."},
+   {"do": "Choose Enderbite and hand the book back to Enchanter Jolas", "at": [["Enchanter Jolas", "airplane"]], "say": ["I choose Enderbite", "Hail, Enderbite", "I wish to test my powers"], "note": "You get a book. Give it back, and Enderbite comes. Then name the test: memorization, disillusion, incapacitation."}
+  ] },
+  { "title": "Illusion", "steps": [
+   {"do": "Kill a thunder spirit for the Crimson Tessera", "at": [["a thunder spirit", "airplane"]], "get": ["Crimson Tessera"], "note": "Island 1."},
+   {"do": "Kill an azarack or [Protector of Sky|1] for the Darkstone Emerald", "at": [["an azarack", "airplane", [-391, -738]], ["Protector of Sky", "airplane"]], "get": ["Darkstone Emerald"], "note": "Island 2."},
+   {"do": "Kill Gorgalosk for the Finely Woven Cloth Cord", "at": [["Gorgalosk", "airplane"]], "get": ["Finely Woven Cloth Cord"], "note": "Island 3, the lord of the island."},
+   {"do": "Give the three things to Lelulean", "at": [["Lelulean", "airplane"]], "give": ["Crimson Tessera", "Darkstone Emerald", "Finely Woven Cloth Cord"], "get": ["Sphinx Hair Cord"]}
+  ] },
+  { "title": "Metamorphism", "steps": [
+   {"do": "Kill an azarack for the Silver Disc", "at": [["an azarack", "airplane", [-391, -738]]], "get": ["Silver Disc"], "note": "Island 2."},
+   {"do": "Kill a gorgalask or [a watchful guard|1] for the Bluish Stone", "at": [["a gorgalask", "airplane", [410, 470]], ["a watchful guard", "airplane", [880, 309]]], "get": ["Bluish Stone"], "note": "Island 3. Also from a sprited harpie, an avenging gazer."},
+   {"do": "Kill Keeper of Souls for the Light Cloth Mantle", "at": [["Keeper of Souls", "airplane"]], "get": ["Light Cloth Mantle"], "note": "Island 4, the lord of the island."},
+   {"do": "Give the three things to Lelulean", "at": [["Lelulean", "airplane"]], "give": ["Silver Disc", "Bluish Stone", "Light Cloth Mantle"], "get": ["Wind Walker's Mantle"]}
+  ] },
+  { "title": "Deception", "steps": [
+   {"do": "Kill a crystalline cloud or [a shimmering meteor|1] for the Rugous Globe", "at": [["a crystalline cloud", "airplane"], ["a shimmering meteor", "airplane"]], "get": ["Rugous Globe"], "note": "Island 3. Also from a gust of wind."},
+   {"do": "Kill a soul carrier or [an essence carrier|1] for the Sky Pearl", "at": [["a soul carrier", "airplane"], ["an essence carrier", "airplane"]], "get": ["Sky Pearl"], "note": "Island 4. Also from a soul tamer, an essence tamer, a soul harvester."},
+   {"do": "Kill The Spiroc Lord for the Silken Mask", "at": [["The Spiroc Lord", "airplane"]], "get": ["Silken Mask"], "note": "Island 5, the lord of the island."},
+   {"do": "Give the three things to Lelulean", "at": [["Lelulean", "airplane"]], "give": ["Rugous Globe", "Sky Pearl", "Silken Mask"], "get": ["Ivory Mask"]}
+  ] },
+  { "title": "Memorization", "steps": [
+   {"do": "Kill a spiroc arbiter or [a spiroc banisher|1] for the Carmine Spiroc Feather", "at": [["a spiroc arbiter", "airplane"], ["a spiroc banisher", "airplane"]], "get": ["Carmine Spiroc Feather"], "note": "Island 5. Also from a spiroc caller, a spiroc expulser, a spiroc revolter, a spiroc vanquisher, a spiroc walker."},
+   {"do": "Kill Bazzzazzt or [Bzzzt|1] for the Ganoric Poison", "at": [["Bazzzazzt", "airplane"], ["Bzzzt", "airplane"]], "get": ["Ganoric Poison"], "note": "Island 6. Also from Bazzt Zzzt, Bizazzzt."},
+   {"do": "Kill Sister of the Spire for the Glowing Necklace", "at": [["Sister of the Spire", "airplane"]], "get": ["Glowing Necklace"], "note": "Island 7, the lord of the island."},
+   {"do": "Give the three things to Enderbite", "at": [["Enderbite", "airplane"]], "give": ["Carmine Spiroc Feather", "Ganoric Poison", "Glowing Necklace"], "get": ["Necklace of Whispering Winds"]}
+  ] },
+  { "title": "Disillusion", "steps": [
+   {"do": "Kill a soul harvester or [an essence harvester|1] for the Harpy Statuette", "at": [["a soul harvester", "airplane"], ["an essence harvester", "airplane"]], "get": ["Harpy Statuette"], "note": "Island 4."},
+   {"do": "Kill The Spiroc Guardian or [a spiroc walker|1] for the Black Nebulous Sapphire", "at": [["The Spiroc Guardian", "airplane"], ["a spiroc walker", "airplane"]], "get": ["Black Nebulous Sapphire"], "note": "Island 5."},
+   {"do": "Kill Bazzt Zzzt for the Adamantium Earring", "at": [["Bazzt Zzzt", "airplane"]], "get": ["Adamantium Earring"], "note": "Island 6, the lord of the island."},
+   {"do": "Give the three things to Enderbite", "at": [["Enderbite", "airplane"]], "give": ["Harpy Statuette", "Black Nebulous Sapphire", "Adamantium Earring"], "get": ["Earring of Displacement"]}
+  ] },
+  { "title": "Incapacitation", "steps": [
+   {"do": "Kill Bzzazzt or [Bazzzazzt|1] for the Sweet Nectar", "at": [["Bzzazzt", "airplane"], ["Bazzzazzt", "airplane"]], "get": ["Sweet Nectar"], "note": "Island 6."},
+   {"do": "Kill a fatestealer drake or [a heartsbane drake|1] for the Black Sky Diamond", "at": [["a fatestealer drake", "airplane", [-1187, -1085]], ["a heartsbane drake", "airplane", [-814, -1035]]], "get": ["Black Sky Diamond"], "note": "Island 7. Also from a windrider drake, a greater sphinx, an undine spirit."},
+   {"do": "Kill Eye of Veeshan for the Large Sky Sapphire", "at": [["Eye of Veeshan", "airplane", [-267, -1370]]], "get": ["Large Sky Sapphire (Enchanter)"], "note": "Island 8, the lord of the island."},
+   {"do": "Kill Noble Dojorn or [Overseer of Air|1] for the Efreeti Wind Staff", "at": [["Noble Dojorn", "airplane"], ["Overseer of Air", "airplane"]], "get": ["Efreeti Wind Staff"], "note": "From Noble Dojorn on side island 1.5, Overseer of Air on island 4, The Hand of Veeshan on island 8."},
+   {"do": "Give the four things to Enderbite", "at": [["Enderbite", "airplane"]], "give": ["Sweet Nectar", "Black Sky Diamond", "Large Sky Sapphire (Enchanter)", "Efreeti Wind Staff"], "get": ["Rod of the Protecting Winds"]}
+  ] }
+ ],
+ "unsure": "Which monsters can have which thing is not fully known: the wiki marks some of the names as not confirmed."
+}

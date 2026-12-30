@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-hall-of-steel",
+ "name": "Guild Summons - Hall of Steel",
+ "also": ["Ebon Strongbear", "Qeynos Warrior", "Starting letter", "Recruitment Flyer"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Ebon Strongbear", "qeynos"],
+ "rewards": ["Dirty Training Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Hall_of_Steel",
+ "checked": "2026-12-30",
+ "about": "The letter a new warrior in Qeynos carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Ebon Strongbear", "at": [["Ebon Strongbear", "qeynos", [72, -511]]], "say": ["Hail, Ebon Strongbear"], "give": ["Recruitment Flyer"], "get": ["Dirty Training Tunic*"], "note": "In the Hall of Steel. The Steel Warriors and the guards will like you better."}
+  ] }
+ ]
+}

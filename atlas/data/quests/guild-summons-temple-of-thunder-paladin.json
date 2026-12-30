@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-temple-of-thunder-paladin",
+ "name": "Guild Summons - Temple of Thunder Paladin",
+ "also": ["Runethar Hamest", "Qeynos Paladin", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Runethar Hamest", "qeynos"],
+ "rewards": ["Old Gray Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Temple_of_Thunder_Paladin",
+ "checked": "2026-12-30",
+ "about": "The letter a new paladin in Qeynos carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Runethar Hamest", "at": [["Runethar Hamest", "qeynos", [-150, -520]]], "say": ["Hail, Runethar Hamest"], "give": ["A tattered note"], "get": ["Old Gray Tunic*"], "note": "Followers of Karana. The Knights of Thunder, the Priests of Life and the guards will like you better."}
+  ] }
+ ]
+}

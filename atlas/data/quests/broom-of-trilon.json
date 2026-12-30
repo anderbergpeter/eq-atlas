@@ -1,0 +1,25 @@
+{
+ "id": "broom-of-trilon",
+ "name": "Broom of Trilon",
+ "also": ["Vira", "Broom of Trilon", "Broom of Air"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "33+",
+ "era": "Classic",
+ "start": ["Vira", "soltemple"],
+ "rewards": ["Broom of Trilon"],
+ "source": "https://wiki.project1999.com/Broom_Of_Trilon_Quest",
+ "checked": "2026-12-30",
+ "about": "Vira guards the secrets of four tools that give a magician mana back for an elemental. This is the one of air.",
+ "parts": [
+  { "title": "The tool", "steps": [
+   {"do": "Talk to Vira", "at": [["Vira", "soltemple", [411, 91]]], "say": ["Hail, Vira", "What is elemental summoning?", "What of the Broom of Trilon?", "I am interested in the broom."], "note": "On the balcony to the left. Works from about level 6 to 10."},
+   {"do": "Get a star ruby from [a jeweler]", "at": [["A clockwork jeweler", "akanon", [1347, -951]]], "get": ["Star Ruby"], "note": "Jewelers in most large cities sell it."},
+   {"do": "Kill a griffin for the feathers", "at": [["a griffin", "commons", [259, -42]], ["a griffin", "ecommons", [-243, 1677]]], "get": ["Griffon Feathers"]},
+   {"do": "Kill a magician or an alligator for the broom", "at": [["a magician", "najena", [-11, 100]], ["an alligator", "cazicthule", [20, -12]]], "get": ["A Broom"]},
+   {"do": "Kill a cyclops for the toes", "at": [["a cyclops", "oot", [1008, -8021]], ["a cyclops", "rathemtn", [3451, 1446]], ["a cyclops", "southkarana", [-6500, 1700]]], "get": ["Cyclops Toes"]},
+   {"do": "Give the four things to Vira", "at": [["Vira", "soltemple", [411, 91]]], "give": ["Star Ruby", "Griffon Feathers", "A Broom", "Cyclops Toes"], "get": ["Broom of Trilon"], "note": "The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ],
+ "unsure": "The wiki says that the four items of Vira are only for magicians to wear, but others can use some of them from the bag."
+}

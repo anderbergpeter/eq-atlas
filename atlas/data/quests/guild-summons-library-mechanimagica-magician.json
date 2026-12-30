@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-library-mechanimagica-magician",
+ "name": "Guild Summons - Library Mechanimagica Magician",
+ "also": ["Wuggan Azusphere", "Ak'Anon Magician", "Starting letter", "Registration Letter"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Wuggan Azusphere", "akanon"],
+ "rewards": ["Dirty Gold Felt Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Libary_Mechanimagica_Magician",
+ "checked": "2026-12-30",
+ "about": "The letter a new magician in Ak'Anon carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Wuggan Azusphere", "at": [["Wuggan Azusphere", "akanon", [1108, -1025]]], "say": ["Hail, Wuggan Azusphere"], "give": ["Registration Letter"], "get": ["Dirty Gold Felt Robe*"], "note": "Gnomes who do not follow Bertoxxulous. In the Library Mechanimagica. The Eldritch Collective and the Gem Choppers will like you better."}
+  ] }
+ ]
+}

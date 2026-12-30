@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-dark-ones",
+ "name": "Guild Summons - Dark Ones",
+ "also": ["Kaglari", "Grobb Shaman", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Kaglari", "grobb"],
+ "rewards": ["Muck Stained Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Dark_Ones",
+ "checked": "2026-12-30",
+ "about": "The letter a new shaman in Grobb carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Kaglari", "at": [["Kaglari", "grobb", [20, -490]]], "say": ["Hail, Kaglari"], "give": ["A tattered note"], "get": ["Muck Stained Tunic*"], "note": "Trolls. The Dark Ones and Night Keep will like you better."}
+  ] }
+ ]
+}

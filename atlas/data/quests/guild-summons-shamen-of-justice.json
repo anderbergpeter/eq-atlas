@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-shamen-of-justice",
+ "name": "Guild Summons - Shamen of Justice",
+ "also": ["Margyn McCann", "Halas Shaman", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Margyn McCann", "halas"],
+ "rewards": ["Faded Blue Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Shamen_of_Justice",
+ "checked": "2026-12-30",
+ "about": "The letter a new shaman in Halas carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Margyn McCann", "at": [["Margyn McCann", "halas", [334, 485]]], "say": ["Hail, Margyn McCann"], "give": ["A tattered note"], "get": ["Faded Blue Tunic*"], "note": "Barbarians. In the Church of the Tribunal. The Shamen of Justice and the merchants of the city will like you better."}
+  ] }
+ ]
+}

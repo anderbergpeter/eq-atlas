@@ -1,0 +1,46 @@
+{
+ "id": "plane-of-sky-keys",
+ "name": "Plane of Sky Keys",
+ "also": ["Sirran the Lunatic", "Key Master", "Key of Swords", "Key of the Misplaced", "Key of Misfortune", "Key of Beasts", "Avian Key", "Key of the Swarm", "Key of Scale", "Veeshan's Key"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "46+",
+ "era": "Classic",
+ "start": ["Key Master", "airplane"],
+ "rewards": ["Key of the Misplaced", "Key of Misfortune", "Key of Beasts", "Avian Key", "Key of the Swarm", "Key of Scale", "Veeshan's Key"],
+ "source": "https://wiki.project1999.com/Plane_of_Sky_Keys",
+ "checked": "2026-12-30",
+ "about": "In the Plane of Sky you travel from island to island with keys. A small lunatic gives them out, each for a small thing, when the lord of the island is dead.",
+ "parts": [
+  { "title": "Thunder spirits", "steps": [
+   {"do": "Talk to the Key Master", "at": [["Key Master", "airplane", [1385, 601]]], "note": "Sells the key to the room of the quests, below the first island."},
+   {"do": "Kill a thunder spirit princess", "at": [["a thunder spirit princess", "airplane", [1372, 609]]], "get": ["Lost rabbit's foot"], "note": "Sirran the Lunatic comes where the lord of the first island falls. Kill the lord last: Sirran helps any monster that still lives. The small thing for the key falls from the others on the island."},
+   {"do": "Give the lost rabbit's foot to [Sirran the Lunatic]", "at": [["Sirran the Lunatic", "airplane"]], "give": ["Lost rabbit's foot"], "get": ["Key of the Misplaced"], "note": "The key to the island of the azaracks. Stays for 20 minutes. Hail does no harm, but do not talk more. For a miniature sword you get the Key of Swords instead, to the side island of Noble Dojorn, with no way back."}
+  ] },
+  { "title": "Azaracks", "steps": [
+   {"do": "Kill Protector of Sky", "at": [["Protector of Sky", "airplane"]], "get": ["Broken Mirror"], "note": "Sirran the Lunatic comes where the lord of the second island falls. The small thing for the key falls on this island."},
+   {"do": "Give the broken mirror to [Sirran the Lunatic]", "at": [["Sirran the Lunatic", "airplane"]], "give": ["Broken Mirror"], "get": ["Key of Misfortune"], "note": "The key to the island of Gorgalosk. Stays for 20 minutes. Hail does no harm, but do not talk more."}
+  ] },
+  { "title": "Gorgalosk", "steps": [
+   {"do": "Kill Gorgalosk", "at": [["Gorgalosk", "airplane"]], "get": ["Animal Figurine"], "note": "Sirran the Lunatic comes where the lord of the third island falls. The small thing for the key falls on this island."},
+   {"do": "Give the animal figurine to [Sirran the Lunatic]", "at": [["Sirran the Lunatic", "airplane"]], "give": ["Animal Figurine"], "get": ["Key of Beasts"], "note": "The key to the island of the harvesters. Stays for 20 minutes. Hail does no harm, but do not talk more."}
+  ] },
+  { "title": "Soul harvesters", "steps": [
+   {"do": "Kill Keeper of Souls", "at": [["Keeper of Souls", "airplane"]], "get": ["Bird Whistle"], "note": "Sirran the Lunatic comes where the lord of the fourth island falls. The small thing for the key falls on this island."},
+   {"do": "Give the bird whistle to [Sirran the Lunatic]", "at": [["Sirran the Lunatic", "airplane"]], "give": ["Bird Whistle"], "get": ["Avian Key"], "note": "The key to the island of the spirocs. Stays for 20 minutes. Hail does no harm, but do not talk more."}
+  ] },
+  { "title": "Spirocs", "steps": [
+   {"do": "Kill The Spiroc Lord", "at": [["The Spiroc Lord", "airplane"]], "get": ["Noise Maker"], "note": "Sirran the Lunatic comes where the lord of the fifth island falls. The small thing for the key falls on this island."},
+   {"do": "Give the noise maker to [Sirran the Lunatic]", "at": [["Sirran the Lunatic", "airplane"]], "give": ["Noise Maker"], "get": ["Key of the Swarm"], "note": "The key to the island of the bees. Stays for 20 minutes. Hail does no harm, but do not talk more."}
+  ] },
+  { "title": "Bees", "steps": [
+   {"do": "Kill Bazzt Zzzt", "at": [["Bazzt Zzzt", "airplane"]], "get": ["Dull Dragon Scale"], "note": "Sirran the Lunatic comes where the lord of the sixth island falls. The small thing for the key falls on this island."},
+   {"do": "Give the dull dragon scale to [Sirran the Lunatic]", "at": [["Sirran the Lunatic", "airplane"]], "give": ["Dull Dragon Scale"], "get": ["Key of Scale"], "note": "The key to the island of the drakes. Stays for 20 minutes. Hail does no harm, but do not talk more. Say this as well, or the Sister of the Spire does not come on the next island.", "say": ["Am I one with the wall"]}
+  ] },
+  { "title": "Drakes", "steps": [
+   {"do": "Kill Sister of the Spire", "at": [["Sister of the Spire", "airplane"]], "get": ["Replica of the Wyrm Queen"], "note": "Sirran the Lunatic comes where the lord of the seventh island falls. The small thing for the key falls on this island."},
+   {"do": "Give the replica to [Sirran the Lunatic]", "at": [["Sirran the Lunatic", "airplane"]], "give": ["Replica of the Wyrm Queen"], "get": ["Veeshan's Key"], "note": "The key to the last island. Stays for 20 minutes. Hail does no harm, but do not talk more."}
+  ] }
+ ],
+ "unsure": "The wiki writes the words for the seventh island both forward and backward: Am I one with the wall, and ?llaw eht htiw eno I ma."
+}

@@ -1,0 +1,49 @@
+{
+ "id": "crafted-armor",
+ "name": "Crafted Armor Quests",
+ "also": ["Shakrn Meadowgreen", "Ulan Meadowgreen", "Crafted Armor"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Shakrn Meadowgreen", "southkarana"],
+ "rewards": ["Crafted Helm", "Crafted Breastplate", "Crafted Pauldron", "Crafted Vambraces", "Crafted Bracers", "Crafted Gauntlets", "Crafted Greaves", "Crafted Plate Boots"],
+ "source": "https://wiki.project1999.com/Crafted_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "Two centaurs in the Southern Plains of Karana make the armor that a warrior wears in the middle of life. Each piece wants gems and one trophy.",
+ "parts": [
+  { "title": "Helm", "steps": [
+   {"do": "Kill [a fire goblin shaman] for the totem", "at": [["fire goblin shaman", "soldunga", [47, -666]]], "get": ["Goblin Fire Totem"], "note": "An inferno goblin shaman can have it too."},
+   {"do": "Give a ruby and the totem to Shakrn Meadowgreen", "at": [["Shakrn Meadowgreen", "southkarana", [160, -2217]]], "give": ["Ruby", "Goblin Fire Totem"], "get": ["Crafted Helm"], "note": "Jewelers sell the gems. Do not stack them."}
+  ] },
+  { "title": "Vambraces", "steps": [
+   {"do": "Kill a griffon for the eye", "at": [["a griffon", "northkarana", [1069, 414]]], "get": ["Griffon Eye"], "note": "Level 35. GrimFeather, level 37, has it more often."},
+   {"do": "Give two fire emeralds and the eye to Shakrn Meadowgreen", "at": [["Shakrn Meadowgreen", "southkarana", [160, -2217]]], "give": ["Fire Emerald", "Griffon Eye"], "get": ["Crafted Vambraces"], "note": "Jewelers sell the gems. Do not stack them."}
+  ] },
+  { "title": "Gauntlets", "steps": [
+   {"do": "Kill an aviak avocet for the charm", "at": [["an aviak avocet", "southkarana", [-6533, 1177]]], "get": ["Aviak Charm"], "note": "In the village of the aviaks. Level 28 to 30."},
+   {"do": "Give two star rubies and the charm to Shakrn Meadowgreen", "at": [["Shakrn Meadowgreen", "southkarana", [160, -2217]]], "give": ["Star Ruby", "Aviak Charm"], "get": ["Crafted Gauntlets"], "note": "Jewelers sell the gems. Do not stack them."}
+  ] },
+  { "title": "Boots", "steps": [
+   {"do": "Kill a goblin patriarch for the totem", "at": [["a goblin patriarch", "permafrost", [661, -264]]], "get": ["Goblin Frost Totem"], "note": "In the room of the king."},
+   {"do": "Give two sapphires and the totem to Shakrn Meadowgreen", "at": [["Shakrn Meadowgreen", "southkarana", [160, -2217]]], "give": ["Sapphire", "Goblin Frost Totem"], "get": ["Crafted Plate Boots"], "note": "Jewelers sell the gems. Do not stack them."}
+  ] },
+  { "title": "Breastplate", "steps": [
+   {"do": "Kill a werewolf or a gypsy musician for the talon", "at": [["a werewolf", "qey2hh1", [-3843, -3875]], ["a gypsy musician", "mistmoore", [-152, -13]]], "get": ["Werewolf Talon"]},
+   {"do": "Give three rubies and the talon to Ulan Meadowgreen", "at": [["Ulan Meadowgreen", "southkarana", [126, -2177]]], "give": ["Ruby", "Werewolf Talon"], "get": ["Crafted Breastplate"], "note": "Jewelers sell the gems. Do not stack them."}
+  ] },
+  { "title": "Pauldron", "steps": [
+   {"do": "Kill an evil eye for three pieces of a rune", "at": [["an evil eye", "runnyeye", [79, -95]]], "get": ["Top of a Fractured Rune", "Middle of a Fractured Rune", "Bottom of a Fractured Rune"], "note": "On the second level. After the change of the zone it is a prisoner there."},
+   {"do": "Give a fire emerald and the three pieces to Ulan Meadowgreen", "at": [["Ulan Meadowgreen", "southkarana", [126, -2177]]], "give": ["Fire Emerald", "Top of a Fractured Rune", "Middle of a Fractured Rune", "Bottom of a Fractured Rune"], "get": ["Crafted Pauldron"], "note": "Jewelers sell the gems. Do not stack them."}
+  ] },
+  { "title": "Bracers", "steps": [
+   {"do": "Kill an evil eye for the nerves", "at": [["an evil eye", "gukbottom", [622, -450]]], "get": ["Bunch of Optic Nerves"], "note": "In Lower Guk, or in the Gorge of King Xorbb."},
+   {"do": "Give a sapphire and the nerves to Ulan Meadowgreen", "at": [["Ulan Meadowgreen", "southkarana", [126, -2177]]], "give": ["Sapphire", "Bunch of Optic Nerves"], "get": ["Crafted Bracers"], "note": "Jewelers sell the gems. Do not stack them."}
+  ] },
+  { "title": "Greaves", "steps": [
+   {"do": "Kill Trazdon for the circlet", "at": [["Trazdon", "najena", [357, 217]]], "get": ["Dark Circlet"], "note": "On a ramp above a pool of blood."},
+   {"do": "Give two star rubies and the circlet to Ulan Meadowgreen", "at": [["Ulan Meadowgreen", "southkarana", [126, -2177]]], "give": ["Star Ruby", "Dark Circlet"], "get": ["Crafted Greaves"], "note": "Jewelers sell the gems. Do not stack them."}
+  ] }
+ ],
+ "unsure": "The wiki does not write out what you say to the two."
+}
