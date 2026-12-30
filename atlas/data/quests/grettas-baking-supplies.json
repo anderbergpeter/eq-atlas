@@ -1,0 +1,22 @@
+{
+ "id": "grettas-baking-supplies",
+ "name": "Gretta's Baking Supplies Quest",
+ "also": ["Gretta Mottle", "Buggle Palkin"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Gretta Mottle", "kaladima"],
+ "rewards": ["7 gold"],
+ "source": "https://wiki.project1999.com/Gretta's_Baking_Supplies_Quest",
+ "checked": "2026-12-30",
+ "about": "The baker of Kaladim has a clumsy helper, who drops the baking things on the road to the docks. The quest has been taken out of the game.",
+ "parts": [
+  { "title": "On the road", "steps": [
+   {"do": "Talk to Gretta Mottle", "at": [["Gretta Mottle", "kaladima", [196, 298]]], "say": ["Hail, Gretta Mottle"], "note": "In Irontoe's Eats, from 6 in the morning to 8 in the evening."},
+   {"do": "Follow Buggle Palkin and pick up the supplies", "at": [["Buggle Palkin", "butcher"]], "say": ["Hail, Buggle Palkin"], "get": ["Gretta's Baking Supplies"], "note": "Walked in the daytime between Kaladim and the docks and dropped them on the road."},
+   {"do": "Give the supplies to Gretta Mottle", "at": [["Gretta Mottle", "kaladima", [196, 298]]], "give": ["Gretta's Baking Supplies"], "get": ["7 gold"], "note": "The merchants of Kaladim will like you better."}
+  ] }
+ ],
+ "unsure": "No longer in the game, says the wiki."
+}

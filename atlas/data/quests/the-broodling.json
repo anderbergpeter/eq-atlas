@@ -1,0 +1,22 @@
+{
+ "id": "the-broodling",
+ "name": "The Broodling",
+ "also": ["Dorn B`Dynn", "a dark elf spy", "Charasis Tome"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Dorn B`Dynn", "nro"],
+ "rewards": ["Charasis Tome"],
+ "source": "https://wiki.project1999.com/The_Broodling",
+ "checked": "2026-12-30",
+ "about": "The dark elf by the desert camp is not always a dark elf. Something runs from the body, and out of that something else.",
+ "parts": [
+  { "title": "Under the skin", "steps": [
+   {"do": "Kill Dorn B`Dynn", "at": [["Dorn B`Dynn", "nro", [1311, -391]]], "note": "Level 14 to 16. The dervishes near by help him."},
+   {"do": "Catch and kill [the dark elf spy]", "at": [["a dark elf spy", "nro"]], "note": "Comes only now and then, and runs fast for the way out of the zone."},
+   {"do": "Kill [the broodling] that crawls out", "at": [["", "nro", [1311, -391]]], "get": ["Charasis Tome"], "note": "Even faster. The book tells about the Howling Stones and the key to them."}
+  ] }
+ ],
+ "unsure": "The wiki does not know the exact name of the creature. The tome can also be had from a drachnid spy in Firiona Vie."
+}

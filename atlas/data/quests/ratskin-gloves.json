@@ -1,0 +1,21 @@
+{
+ "id": "ratskin-gloves",
+ "name": "Ratskin Gloves Quest",
+ "also": ["Ged Twigborn", "Ratskin Gloves"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Ged Twigborn", "kithicor"],
+ "rewards": ["Ratskin Gloves"],
+ "source": "https://wiki.project1999.com/Ratskin_Gloves_Quest",
+ "checked": "2026-12-30",
+ "about": "A tanner in Kithicor makes gloves of four kinds. This is the cheapest, and nobody will want to shake your hand.",
+ "parts": [
+  { "title": "Gloves", "steps": [
+   {"do": "Talk to Ged Twigborn", "at": [["Ged Twigborn", "kithicor", [102, 2353]]], "say": ["Hail, Ged Twigborn", "What garments?", "What ratskin gloves?"], "note": "Walks between five places in the forest, often along the wall to the Commonlands."},
+   {"do": "Kill a giant rat for its pelt", "at": [["a giant rat", "qeytoqrg"], ["a giant rat", "misty"], ["a giant rat", "innothule"]], "get": ["Giant Rat Pelt"]},
+   {"do": "Give the skin and 6 gold to Ged Twigborn", "at": [["Ged Twigborn", "kithicor", [102, 2353]]], "give": ["Giant Rat Pelt"], "get": ["Ratskin Gloves"], "note": "The people of Kithicor and the rangers of Surefall Glade will like you better."}
+  ] }
+ ]
+}

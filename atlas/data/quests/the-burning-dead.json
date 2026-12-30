@@ -1,0 +1,22 @@
+{
+ "id": "the-burning-dead",
+ "name": "The Burning Dead",
+ "also": ["Opal Darkbriar", "Wand of the Burning Dead", "Marnek"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Opal Darkbriar", "freportw"],
+ "rewards": ["Wand of the Burning Dead"],
+ "source": "https://wiki.project1999.com/The_Burning_Dead",
+ "checked": "2026-12-30",
+ "about": "There was once an army called the Burning Dead, and a wand that ruled it. The wand lies in pieces in two dungeons, and Opal Darkbriar is said to know how to put them together. Nobody here has seen it done.",
+ "parts": [
+  { "title": "As far as anybody knows", "steps": [
+   {"do": "Kill Priest Amiaz for the wand", "at": [["Priest Amiaz", "befallen", [-494, 95]]], "get": ["Blackened Wand"], "note": "On the bottom level."},
+   {"do": "Kill Ekeros for the sapphire", "at": [["Ekeros", "najena", [-162, -50]]], "get": ["Blackened Sapphire"], "note": "Level 20, behind a locked door on the bottom floor. You need the keys of Najena."},
+   {"do": "Talk to Opal Darkbriar", "at": [["Opal Darkbriar", "freportw", [153, -711]]], "say": ["Hail, Opal Darkbriar"], "get": ["Wand of the Burning Dead"], "note": "Nobody has got the wand from her on Project 1999. A third thing may be missing. She has also been seen in the tunnels under East Freeport."}
+  ] }
+ ],
+ "unsure": "Not solved. Giving Opal both pieces, even at kindly, gives nothing. The same two pieces are worth something to the monks, see Monk Sashes."
+}

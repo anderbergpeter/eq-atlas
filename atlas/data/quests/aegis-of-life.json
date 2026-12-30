@@ -1,0 +1,23 @@
+{
+ "id": "aegis-of-life",
+ "name": "Aegis of Life Quest",
+ "also": ["Capt Linarius", "Camlend Serbold", "Lord Grimrot", "Pestilence Scythe", "Decaying Heart"],
+ "kind": "quest",
+ "classes": ["Cleric", "Paladin"],
+ "level": "35+",
+ "era": "Classic",
+ "start": ["Capt Linarius", "northkarana"],
+ "rewards": ["Aegis of Life"],
+ "source": "https://wiki.project1999.com/Aegis_of_Life_Quest",
+ "checked": "2026-12-30",
+ "about": "The captain on the bridge has heard of a shadow knight who raises the dead on the plains to the south. The temple in Qeynos wants the scythe and the heart, and gives a shield that heals.",
+ "parts": [
+  { "title": "The dead on the plains", "steps": [
+   {"do": "Talk to Capt Linarius", "at": [["Capt Linarius", "northkarana", [-4139, 1218]]], "say": ["Hail, Capt Linarius", "What local dangers?", "Who is Lord Grimrot?"], "optional": true, "note": "On the bridge to South Karana."},
+   {"do": "Talk to Camlend Serbold", "at": [["Camlend Serbold", "qeynos2", [-206, -677]]], "say": ["Hail, Camlend Serbold", "Who is Lord Grimrot?", "I came here to defend life."], "note": "In the temple. You need warmly for the last step. If the answer is that only the most loyal are trusted, you are not there yet. Two gold at a time to Lashun Novashine outside Qeynos helps, about 2000 gold in all for many."},
+   {"do": "Kill Lord Grimrot for the scythe", "at": [["Lord Grimrot", "southkarana", [1377, 1172]]], "get": ["Pestilence Scythe"], "note": "Level 35, in the camp of the dead. He comes in the place of the only putrid skeleton that stands up, every 3 hours and 12 minutes. He leaves two scythes. It is the one with an effect that is wanted."},
+   {"do": "Kill [the undead Grimrot] for the heart", "at": [["Lord Grimrot", "southkarana", [1377, 1172]]], "get": ["Decaying Heart"], "note": "The same place and time. Which one comes has nothing to do with day or night."},
+   {"do": "Give the scythe and heart to Camlend Serbold", "at": [["Camlend Serbold", "qeynos2", [-206, -677]]], "give": ["Pestilence Scythe", "Decaying Heart"], "get": ["Aegis of Life"], "note": "The guards and priests of Qeynos will like you better."}
+  ] }
+ ]
+}

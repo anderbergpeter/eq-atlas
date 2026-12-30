@@ -1,0 +1,20 @@
+{
+ "id": "rathmanas-offer",
+ "name": "Rathmana's Traveling Offer",
+ "also": ["Rathmana Allin", "Rotted Illegible Scroll", "Temple of Solusek Ro faction"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Rathmana Allin", "sro"],
+ "rewards": ["Rotted Illegible Scroll", "Spell: Quickness", "Spell: Lightning Bolt", "Spell: Lifedraw", "Spell: Banshee Aura", "Spell: Charm", "Spell: Engulfing Darkness", "Spell: Whirl Till You Hurl", "Spell: Bind Affinity", "Spell: Column of Fire", "Spell: Force Shock"],
+ "source": "https://wiki.project1999.com/Rathmana's_Traveling_Offer",
+ "checked": "2026-12-30",
+ "about": "Thirty gold for one hand in the scroll bag. The scroll is mostly rubbish, but the Temple of Solusek Ro likes you a little better each time, and that is why people come.",
+ "parts": [
+  { "title": "A hand in the bag", "steps": [
+   {"do": "Talk to Rathmana Allin", "at": [["Rathmana Allin", "sro", [1210, 1402]]], "say": ["Hail, Rathmana Allin", "I am here on business", "I am traveling", "What offer?"]},
+   {"do": "Give 30 gold to Rathmana Allin", "at": [["Rathmana Allin", "sro", [1210, 1402]]], "get": ["Rotted Illegible Scroll", "Spell: Quickness", "Spell: Lightning Bolt", "Spell: Lifedraw", "Spell: Banshee Aura", "Spell: Charm", "Spell: Engulfing Darkness", "Spell: Whirl Till You Hurl", "Spell: Bind Affinity", "Spell: Column of Fire", "Spell: Force Shock"], "note": "Exactly gold, as many times as you like. The Temple of Solusek Ro will like you better, and the shadowed men less."}
+  ] }
+ ]
+}

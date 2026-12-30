@@ -1,0 +1,20 @@
+{
+ "id": "hopeless-love",
+ "name": "Hopeless Love, Part 1",
+ "also": ["Plagus Ladeson", "Milea Clothspinner", "Hopeless Love", "Grizzly Hide Cloak"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Plagus Ladeson", "freportw"],
+ "rewards": ["Grizzly Hide Cloak", "2 gold"],
+ "source": "https://wiki.project1999.com/Hopeless_Love,_Part_1",
+ "checked": "2026-12-30",
+ "about": "Plagus lost the love of his life when she left Qeynos to see the world. She is standing under a cliff in East Karana, and she has another name for him.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Talk to Plagus Ladeson", "at": [["Plagus Ladeson", "freportw", [-234, 77]]], "say": ["Hail, Plagus Ladeson", "Milea", "Milea is in East Karana"], "get": ["A Sealed Note"], "note": "In the yard behind the house of the Steel Warriors."},
+   {"do": "Give the note to Milea Clothspinner", "at": [["Milea Clothspinner", "eastkarana", [-1800, -6073]]], "give": ["A Sealed Note"], "get": ["Grizzly Hide Cloak", "2 gold"], "note": "On the low road under High Keep. The cloak or some other small thing. The Steel Warriors and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

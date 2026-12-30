@@ -1,0 +1,22 @@
+{
+ "id": "the-unnamed-gift",
+ "name": "The Unnamed Gift",
+ "also": ["Archivist Tyriele", "Kirvil Snowstring", "Lost Gift Box"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Archivist Tyriele", "iceclad"],
+ "rewards": ["Chapter II, Of Bards and Bitter Winters", "Holiday Gift"],
+ "source": "https://wiki.project1999.com/The_Unnamed_Gift",
+ "checked": "2026-12-30",
+ "about": "A gift lay buried in the snow, still wrapped, with no name on it, only a line about somebody who fought with song.",
+ "parts": [
+  { "title": "Who it belongs to", "steps": [
+   {"do": "Talk to Archivist Tyriele", "at": [["Archivist Tyriele", "iceclad", [4645, 1930]]], "say": ["Hail, Archivist Tyriele", "What tag?", "I will find who this belonged to"], "get": ["Lost Gift Box"]},
+   {"do": "Give the box to Kirvil Snowstring", "at": [["Kirvil Snowstring", "thurgadina", [110, -425]]], "give": ["Lost Gift Box"], "get": ["Discarded Packaging"], "note": "In the bar in the north east of Thurgadin."},
+   {"do": "Give the packaging to Archivist Tyriele", "at": [["Archivist Tyriele", "iceclad", [4645, 1930]]], "give": ["Discarded Packaging"], "get": ["Chapter II, Of Bards and Bitter Winters", "Holiday Gift"]}
+  ] }
+ ],
+ "unsure": "An event of the winter 2025. The wiki does not say if it comes back."
+}

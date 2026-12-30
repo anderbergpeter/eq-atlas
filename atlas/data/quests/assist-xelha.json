@@ -1,0 +1,25 @@
+{
+ "id": "assist-xelha",
+ "name": "Assist the Great Xelha",
+ "also": ["Xelha Nevagon", "Xelha's Sparkler", "Cavorting Bones", "Reclaim Energy"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Xelha Nevagon", "freporte"],
+ "rewards": ["Xelha's Sparkler", "Spell: Cavorting Bones", "Spell: Reclaim Energy", "1 gold"],
+ "source": "https://wiki.project1999.com/Assist_the_Great_Xelha",
+ "checked": "2026-12-30",
+ "about": "Xelha is great, at least in her own words, and needs somebody to do the picking. Bones, eyes and silk are all easy to find outside the gate.",
+ "parts": [
+  { "title": "Three small orders", "steps": [
+   {"do": "Talk to Xelha Nevagon", "at": [["Xelha Nevagon", "freporte", [-168, -235]]], "say": ["Hail, Xelha Nevagon", "I will assist the great Xelha."], "note": "In the tunnels under Freeport. The way in is behind the crates in the cellar of the Seafarer's Roost. She does not talk to those she likes too little, but takes the bones anyway."},
+   {"do": "Kill [skeletons] for four bone chips", "at": [["a decaying skeleton", "freportw"], ["a decaying skeleton", "ecommons"]], "get": ["Bone Chips"]},
+   {"do": "Give the bones to Xelha Nevagon", "at": [["Xelha Nevagon", "freporte", [-168, -235]]], "give": ["Bone Chips"], "get": ["1 gold"], "note": "Four, not in a stack. Good experience for the first four levels. The Dismal Rage will like you better, and the Knights of Truth less."},
+   {"do": "Kill fire beetles for four eyes", "at": [["a fire beetle", "ecommons"], ["a fire beetle", "commons"]], "get": ["Fire Beetle Eye"]},
+   {"do": "Give the eyes to Xelha Nevagon", "at": [["Xelha Nevagon", "freporte", [-168, -235]]], "give": ["Fire Beetle Eye"], "get": ["Spell: Cavorting Bones", "Spell: Reclaim Energy"], "note": "One of the two by chance. She must like you amiably. The Dismal Rage will like you better, and the Knights of Truth less."},
+   {"do": "Kill spiderlings for four silks", "at": [["a spiderling", "commons"]], "get": ["Spiderling Silk"]},
+   {"do": "Give the silk to Xelha Nevagon", "at": [["Xelha Nevagon", "freporte", [-168, -235]]], "give": ["Spiderling Silk"], "get": ["Xelha's Sparkler"], "note": "The Dismal Rage will like you better, and the Knights of Truth less."}
+  ] }
+ ]
+}

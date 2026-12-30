@@ -1,0 +1,22 @@
+{
+ "id": "bread-shipment-halas",
+ "name": "The Bread Shipment (Halas)",
+ "also": ["Hetie McDonald", "Bag of Bread Loaves", "Jarlen Meadowgreen"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Hetie McDonald", "halas"],
+ "rewards": ["1 to 3 platinum"],
+ "source": "https://wiki.project1999.com/The_Bread_Shipment_(Halas)",
+ "checked": "2026-12-30",
+ "about": "The food is running out in the inns of the world. The innkeeper pays well for a bag of bread, but the baker who sold it is gone, so now the goblins of Runnyeye must part with it.",
+ "parts": [
+  { "title": "The bread", "steps": [
+   {"do": "Talk to Hetie McDonald", "at": [["Hetie McDonald", "halas", [240, -154]]], "say": ["Hail, Hetie McDonald", "willing to help", "can travel"], "note": "In McDonald's Fine Cider.", "optional": true},
+   {"do": "Kill [goblins and sporali] in Runnyeye", "at": [["a Pickclaw Ambushbaiter", "runnyeye"], ["a Sporali Miner", "runnyeye"]], "get": ["Bag of Bread Loaves"], "note": "Not often. You can carry only one."},
+   {"do": "Give the bread to Hetie McDonald", "at": [["Hetie McDonald", "halas", [240, -154]]], "give": ["Bag of Bread Loaves"], "get": ["1 to 3 platinum"], "note": "The people of Halas will like you better."}
+  ] }
+ ],
+ "unsure": "You are sent to Jarlen Meadowgreen in South Karana, but that baker was there only for a time, and the wiki says that he is gone from the Blue and Green servers."
+}

@@ -1,0 +1,21 @@
+{
+ "id": "behead-the-militia",
+ "name": "Behead the Freeport Militia",
+ "also": ["Jemoz Lerkarson", "Captain Hazran", "Human Head"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "50+",
+ "era": "Classic",
+ "start": ["Jemoz Lerkarson", "freportn"],
+ "rewards": ["Spell: Abundant Food", "Spell: Atone", "Spell: Word of Health"],
+ "source": "https://wiki.project1999.com/Behead_the_Freeport_Militia",
+ "checked": "2026-12-30",
+ "about": "The temple in North Freeport knows by now that Sir Lucan does not run the militia himself. One captain does, and he is not easy to kill.",
+ "parts": [
+  { "title": "The captain", "steps": [
+   {"do": "Give Jemoz Lerkarson a damaged militia helm", "at": [["Jemoz Lerkarson", "freportn", [60, 350]]], "say": ["What true organizer?"], "give": ["Damaged Militia Helm"], "optional": true, "note": "In the cellar of the temple. See Corrupt Guards for where the helm comes from."},
+   {"do": "Kill Captain Hazran for the head", "at": [["Captain Hazran", "freportw", [-133, -34]]], "get": ["Human Head"], "note": "Level 61, in the militia house in the middle of the city. The militia will hate you for it."},
+   {"do": "Give the head to Jemoz Lerkarson", "at": [["Jemoz Lerkarson", "freportn", [60, 350]]], "give": ["Human Head"], "get": ["Spell: Abundant Food", "Spell: Atone", "Spell: Word of Health"], "note": "One spell by chance. The Knights of Truth and the priests of Marr will like you better, and the militia of Freeport less."}
+  ] }
+ ]
+}

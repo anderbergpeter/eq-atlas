@@ -1,0 +1,66 @@
+{
+ "id": "totemic-armor",
+ "name": "Totemic Armor Quests",
+ "also": ["Vrynn", "Kyralynn", "Grud", "Trug", "Punga", "Dufrenite", "Totemic Breastplate", "Totemic Cloak", "Totemic Helm", "Totemic Bracers", "Totemic Boots", "Totemic Greaves", "Totemic Vambraces", "Totemic Gauntlets"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Kyralynn", "lakerathe"],
+ "rewards": ["Totemic Breastplate", "Totemic Cloak", "Totemic Helm", "Totemic Bracers", "Totemic Boots", "Totemic Greaves", "Totemic Vambraces", "Totemic Gauntlets"],
+ "source": "https://wiki.project1999.com/Totemic_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "Two barbarians in the village by Lake Rathetear make the armor that every shaman knows. Each of the eight pieces wants a piece of banded armor, a dufrenite and two trophies. Give each of them only their own pieces, or all is lost.",
+ "parts": [
+  { "title": "Dufrenite", "steps": [
+   {"do": "Kill [clockworks] for dufrenite, or buy it", "at": [["CWG Model CA", "soldunga"], ["a clockwork gnome", "soldunga"]], "get": ["Dufrenite"], "note": "One for each piece. Rare, and for sale with the shaman merchants, in Grobb for about 150 platinum. Other players ask about 60."}
+  ] },
+  { "title": "Breastplate", "steps": [
+   {"do": "Kill Grizzleknot for the bark", "at": [["Grizzleknot", "southkarana", [-535, -315]]], "get": ["Grizzleknot Bark"], "note": "Level 28. Rare, and walks from the north east down past the hermit."},
+   {"do": "Kill a lancer swordfish for the fin", "at": [["a lancer swordfish", "kedge"]], "get": ["Lancer Swordfish Fin"], "note": "Level 28 to 32, just inside Kedge Keep. The hardest part of the set, so bring somebody who can calm. The larger swordfish can have it too."},
+   {"do": "Give a dufrenite to Grud", "at": [["Grud", "lakerathe", [3065, -1833]]], "give": ["Dufrenite"], "get": ["Crushed Dufrenite"], "note": "With the ogre shamans by the lake."},
+   {"do": "Give all with the banded mail to Kyralynn", "at": [["Kyralynn", "lakerathe", [249, 2215]]], "give": ["Crushed Dufrenite", "Banded Mail", "Grizzleknot Bark", "Lancer Swordfish Fin"], "get": ["Totemic Breastplate"], "note": "Banded armor of the middle size, the one without a word for its size in the name. The small and the large do not work."}
+  ] },
+  { "title": "Cloak", "steps": [
+   {"do": "Kill an isle goblin chieftan for the pipe", "at": [["an isle goblin chieftan", "oot"]], "get": ["Driftwood Pipe"], "note": "Level 26 and rare, in a hut with two guards. The wizard who stands there otherwise can have it, less often."},
+   {"do": "Kill a basalt drake for the scales", "at": [["a basalt drake", "rathemtn", [-1281, 743]]], "get": ["Basalt Drake Scales"], "note": "Level 26, always in the same place. Look out for Rharzar, level 55, who walks right through."},
+   {"do": "Give a dufrenite to Trug", "at": [["Trug", "lakerathe", [3053, -1785]]], "give": ["Dufrenite"], "get": ["Powdered Dufrenite"], "note": "With the ogre shamans by the lake."},
+   {"do": "Give all with the banded cloak to Kyralynn", "at": [["Kyralynn", "lakerathe", [249, 2215]]], "give": ["Powdered Dufrenite", "Banded Cloak", "Driftwood Pipe", "Basalt Drake Scales"], "get": ["Totemic Cloak"], "note": "Banded armor of the middle size, the one without a word for its size in the name. The small and the large do not work."}
+  ] },
+  { "title": "Helm", "steps": [
+   {"do": "Kill a glacier bear for the pelt", "at": [["a glacier bear", "everfrost", [4877, -3877]]], "get": ["Glacier Bear Pelt"], "note": "Level 27. Jump down one of the holes in the frozen river and swim to the end of the west arm."},
+   {"do": "Kill a lizard page for the chamois", "at": [["a lizard page", "cazicthule"]], "get": ["Ogreskin Chamois"], "note": "Level 23 to 25, in the throne room and sometimes in the maze."},
+   {"do": "Give a dufrenite to Punga", "at": [["Punga", "lakerathe", [3080, -1795]]], "give": ["Dufrenite"], "get": ["Ground Dufrenite"], "note": "With the ogre shamans by the lake."},
+   {"do": "Give all with the banded helm to Kyralynn", "at": [["Kyralynn", "lakerathe", [249, 2215]]], "give": ["Ground Dufrenite", "Banded Helm", "Glacier Bear Pelt", "Ogreskin Chamois"], "get": ["Totemic Helm"], "note": "Banded armor of the middle size, the one without a word for its size in the name. The small and the large do not work."}
+  ] },
+  { "title": "Bracers", "steps": [
+   {"do": "Kill a bull elephant for the tooth", "at": [["a bull elephant", "southkarana", [-6503, 1945]]], "get": ["Bull Elephant Tooth"], "note": "Level 20 to 24, often near the city of the aviaks."},
+   {"do": "Kill an aqua goblin tidal lord for the shell", "at": [["an aqua goblin tidal lord", "cauldron"]], "get": ["Cauldron Shell"], "note": "Level 23. Can take many tries."},
+   {"do": "Give all with the banded bracer to Kyralynn", "at": [["Kyralynn", "lakerathe", [249, 2215]]], "give": ["Dufrenite", "Banded Bracer", "Bull Elephant Tooth", "Cauldron Shell"], "get": ["Totemic Bracers"], "note": "Banded armor of the middle size, the one without a word for its size in the name. The small and the large do not work."}
+  ] },
+  { "title": "Boots", "steps": [
+   {"do": "Kill a tentacle terror for the spines", "at": [["a tentacle terror", "unrest", [496, 119]], ["a tentacle terror", "najena"]], "get": ["Terror Spines"], "note": "Level 23. The one in Najena is easier to reach."},
+   {"do": "Kill the orc chief for the tongue", "at": [["orc chief", "lfaydark"]], "get": ["Chief's Tongue"], "note": "Level 18, in the camp of orcs."},
+   {"do": "Give all with the banded boots to Vrynn", "at": [["Vrynn", "lakerathe", [188, 2145]]], "give": ["Dufrenite", "Banded Boots", "Terror Spines", "Chief's Tongue"], "get": ["Totemic Boots"], "note": "Banded armor of the middle size, the one without a word for its size in the name. The small and the large do not work."}
+  ] },
+  { "title": "Greaves", "steps": [
+   {"do": "Kill a goblin wizard for the snowball", "at": [["a goblin wizard", "permafrost", [357, 340]]], "get": ["Permafrost Snowball"], "note": "Level 23."},
+   {"do": "Kill a barbed bone skeleton for the barbs", "at": [["a barbed bone skeleton", "unrest"]], "get": ["Bone Barbs"], "note": "Level 24, on the second floor and in the cellar."},
+   {"do": "Give a dufrenite to Trug", "at": [["Trug", "lakerathe", [3053, -1785]]], "give": ["Dufrenite"], "get": ["Powdered Dufrenite"], "note": "With the ogre shamans by the lake."},
+   {"do": "Give all with the banded leggings to Vrynn", "at": [["Vrynn", "lakerathe", [188, 2145]]], "give": ["Powdered Dufrenite", "Banded Leggings", "Permafrost Snowball", "Bone Barbs"], "get": ["Totemic Greaves"], "note": "Banded armor of the middle size, the one without a word for its size in the name. The small and the large do not work."}
+  ] },
+  { "title": "Vambraces", "steps": [
+   {"do": "Kill a carrion ghoul for the carrion", "at": [["a carrion ghoul", "unrest"]], "get": ["Ghoul Carrion"], "note": "Level 20, on the second floor."},
+   {"do": "Kill a centaur charger for the hoof chips", "at": [["a centaur charger", "southkarana"]], "get": ["Charger Hoof Chips"], "note": "Level 29, at the stables of the centaurs. The Karana Residents will not like it."},
+   {"do": "Give a dufrenite to Punga", "at": [["Punga", "lakerathe", [3080, -1795]]], "give": ["Dufrenite"], "get": ["Ground Dufrenite"], "note": "With the ogre shamans by the lake."},
+   {"do": "Give all with the banded sleeves to Vrynn", "at": [["Vrynn", "lakerathe", [188, 2145]]], "give": ["Ground Dufrenite", "Banded Sleeves", "Ghoul Carrion", "Charger Hoof Chips"], "get": ["Totemic Vambraces"], "note": "Banded armor of the middle size, the one without a word for its size in the name. The small and the large do not work."}
+  ] },
+  { "title": "Gauntlets", "steps": [
+   {"do": "Kill a wooly mammoth for the rib", "at": [["a wooly mammoth", "everfrost"]], "get": ["Mammoth Rib Bone"], "note": "Level 22 to 26. Common outside Permafrost."},
+   {"do": "Kill a griffenne for the downfeather", "at": [["a griffenne", "northkarana"]], "get": ["Griffenne Downfeather"], "note": "Level 23 to 27. Hard to find without a tracker."},
+   {"do": "Give a dufrenite to Grud", "at": [["Grud", "lakerathe", [3065, -1833]]], "give": ["Dufrenite"], "get": ["Crushed Dufrenite"], "note": "With the ogre shamans by the lake."},
+   {"do": "Give all with the banded gauntlets to Vrynn", "at": [["Vrynn", "lakerathe", [188, 2145]]], "give": ["Crushed Dufrenite", "Banded Gauntlets", "Mammoth Rib Bone", "Griffenne Downfeather"], "get": ["Totemic Gauntlets"], "note": "Banded armor of the middle size, the one without a word for its size in the name. The small and the large do not work."}
+  ] }
+ ],
+ "unsure": "The wiki does not write out what you say to the two. It also lists Crushed Dufrenite both for the breastplate and the gauntlets."
+}

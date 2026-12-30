@@ -1,0 +1,22 @@
+{
+ "id": "research-aid",
+ "name": "Research Aid",
+ "also": ["Mrysila", "Concordance of Research", "Runes and Research Volume I", "Runes and Research Volume II", "Lightstone", "Greater Lightstone"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Mrysila", "northkarana"],
+ "rewards": ["Concordance of Research", "Runes and Research Volume I", "Runes and Research Volume II"],
+ "source": "https://wiki.project1999.com/Research_Aid",
+ "checked": "2026-12-30",
+ "about": "Mrysila keeps the books on how spells are researched, and trades them for light. Many come only for the experience.",
+ "parts": [
+  { "title": "Light for books", "steps": [
+   {"do": "Talk to Mrysila", "at": [["Mrysila", "northkarana", [-671, -170]]], "say": ["Hail, Mrysila", "What Concordance of Research?", "I am interested"], "note": "At the camp of the gypsies. Look out for griffawns."},
+   {"do": "Kill willowisps for lightstones", "at": [["a willowisp", "northkarana"], ["a willowisp", "eastkarana"], ["a willowisp", "commons"]], "get": ["Lightstone", "Greater Lightstone"]},
+   {"do": "Give a lightstone to Mrysila", "at": [["Mrysila", "northkarana", [-671, -170]]], "give": ["Lightstone"], "get": ["Runes and Research Volume I", "Runes and Research Volume II"], "optional": "one", "note": "One volume by chance. At dubious she keeps the stone and gives nothing."},
+   {"do": "Give a greater lightstone to Mrysila", "at": [["Mrysila", "northkarana", [-671, -170]]], "give": ["Greater Lightstone"], "get": ["Concordance of Research"], "optional": "one", "note": "Better experience, good up to about level 20."}
+  ] }
+ ]
+}

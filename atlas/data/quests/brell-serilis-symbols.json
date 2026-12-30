@@ -1,0 +1,31 @@
+{
+ "id": "brell-serilis-symbols",
+ "name": "Brell Serilis Symbol Quests",
+ "also": ["Bronlor Lightblade", "Taldrik Stumpystout", "Torklar Battlemaster", "Initiate Symbol of Brell Serilis", "Disciple Symbol of Brell Serilis"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "4+",
+ "era": "Velious",
+ "start": ["Bronlor Lightblade", "kaladima"],
+ "rewards": ["Initiate Symbol of Brell Serilis", "Disciple Symbol of Brell Serilis"],
+ "source": "https://wiki.project1999.com/Brell_Serilis_Symbol_Quests",
+ "checked": "2026-12-30",
+ "about": "A priest of the dwarves starts with four strings of goblin beads. Then comes a friend far away in the desert, who has three drinks on his list, and a recipe for a holy ale.",
+ "parts": [
+  { "title": "Initiate", "steps": [
+   {"do": "Talk to Bronlor Lightblade", "at": [["Bronlor Lightblade", "kaladima", [-88, 416]]], "say": ["Hail, Bronlor Lightblade", "I am a priest", "What green rascals?", "I will help slay the goblins"], "note": "In a room at the back of the warriors' hall."},
+   {"do": "Kill enraged goblins for four beads", "at": [["an enraged goblin", "butcher", [-300, 1100]]], "get": ["Enraged Goblin Beads"], "note": "Three stand in a hollow by the crossroads, every 15 minutes, and always have them."},
+   {"do": "Give the four beads to Bronlor Lightblade", "at": [["Bronlor Lightblade", "kaladima", [-88, 416]]], "give": ["Enraged Goblin Beads"], "get": ["Initiate Symbol of Brell Serilis"], "note": "The Clerics of Underfoot will like you better."}
+  ] },
+  { "title": "Disciple", "steps": [
+   {"do": "Ask Bronlor Lightblade for the next task", "at": [["Bronlor Lightblade", "kaladima", [-88, 416]]], "say": ["What about my next task?", "I will deliver the note.", "What drinks?"], "get": ["Note to Taldrik"]},
+   {"do": "Give the note and three drinks to Taldrik Stumpystout", "at": [["Taldrik Stumpystout", "oasis", [-1788, 1346]]], "say": ["Hail, Taldrik Stumpystout"], "give": ["Note to Taldrik", "Elven Wine", "Freeport Stout", "Dwarven Ale"], "optional": true, "note": "All three are sold in East Freeport. He is in the far south west."},
+   {"do": "Ask Taldrik Stumpystout for the cask", "at": [["Taldrik Stumpystout", "oasis", [-1788, 1346]]], "say": ["What recipe?", "I will seek out the components.", "What specific kind of cask?"], "get": ["Holy Cask"]},
+   {"do": "Kill an undead barkeep for the hops", "at": [["an undead barkeep", "unrest", [668, -39]]], "get": ["Preserved Hops"]},
+   {"do": "Kill Torklar Battlemaster for the canteen", "at": [["Torklar Battlemaster", "unrest", [612, -62]]], "get": ["Battleworn Canteen"]},
+   {"do": "Buy forest barley from Clomen Walker", "at": [["Clomen Walker", "kithicor", [1443, -839]]], "get": ["Forest Barley"]},
+   {"do": "Combine with summoned water and give the keg to Taldrik Stumpystout", "at": [["Taldrik Stumpystout", "oasis", [-1788, 1346]]], "give": ["Keg of Brells Blessed Stout", "Rat Sandwich", "Initiate Symbol of Brell Serilis"], "get": ["Disciple Symbol of Brell Serilis"], "note": "In the cask go hops, canteen, barley and a globe of water from the spell Summon Drink. The sandwich is made by baking, trivial at 26."}
+  ] }
+ ],
+ "unsure": "The second symbol belongs to the time of Velious, July 2001."
+}

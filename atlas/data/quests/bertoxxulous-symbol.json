@@ -1,0 +1,28 @@
+{
+ "id": "bertoxxulous-symbol",
+ "name": "Bertoxxulous Symbol Quests",
+ "also": ["Evah Xokez", "Ennixy Frennor", "Initiate Symbol of Bertoxxulous"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "8+",
+ "era": "Kunark",
+ "start": ["Evah Xokez", "akanon"],
+ "rewards": ["Initiate Symbol of Bertoxxulous"],
+ "source": "https://wiki.project1999.com/Bertoxxulous_Symbol_Quests",
+ "checked": "2026-12-30",
+ "about": "In the mines under Ak'Anon a few gnomes honour the god of disease. A new cleric starts with a vial and a rat, and learns what the next vial is made of.",
+ "parts": [
+  { "title": "Spread the plague", "steps": [
+   {"do": "Talk to Evah Xokez", "at": [["Evah Xokez", "akanon"]], "say": ["Hail, Evah Xokez", "I find these tunnels pleasing", "I am willing to learn"], "get": ["Vial of Infectious Disease"]},
+   {"do": "Give the vial to a female rat", "at": [["a female rat", "steamfont"]], "give": ["Vial of Infectious Disease"], "get": ["Empty Infectious Vial"], "note": "She comes back sick, and gets young."},
+   {"do": "Give the empty vial to Evah Xokez", "at": [["Evah Xokez", "akanon"]], "give": ["Empty Infectious Vial"], "say": ["What components?"], "get": ["Box for the components"], "note": "The Dark Reflection will like you better, and the rest of Ak'Anon less."}
+  ] },
+  { "title": "Poison", "steps": [
+   {"do": "Kill brittle skeletons for two bone marrows", "at": [["a brittle skeleton", "steamfont"]], "get": ["Diseased Bone Marrow"]},
+   {"do": "Buy gnomish spirits from [a barkeep]", "at": [["", "akanon"]], "get": ["Gnomish Spirits"]},
+   {"do": "Ask Ennixy Frennor for wormwood", "at": [["Ennixy Frennor", "steamfont", [1371, -835]]], "say": ["Hail, Ennixy Frennor", "What sprig of wormwood?"], "get": ["Sprig of Wormwood"], "note": "It is free. Go last, when you have the other things."},
+   {"do": "Combine all in the box and give it to Evah Xokez", "at": [["Evah Xokez", "akanon"]], "give": ["Container of Infectious Reagents"], "get": ["Initiate Symbol of Bertoxxulous"]}
+  ] }
+ ],
+ "unsure": "The wiki does not give the name of the box that Evah hands you."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "illegible-scrolls-lozani",
+ "name": "Illegible Scrolls",
+ "also": ["Lozani", "Illegible Scroll", "Illegible Cantrip", "orc oracle"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Lozani", "highkeep"],
+ "rewards": ["Spell: Bone Walk", "Spell: Cure Blindness", "Spell: Spirit Sight", "Spell: Tainted Breath"],
+ "source": "https://wiki.project1999.com/Illegible_Scrolls",
+ "checked": "2026-12-30",
+ "about": "The orcs write their spells so badly that nobody can read them. A gnome in High Keep can, for a price.",
+ "parts": [
+  { "title": "Orc writing", "steps": [
+   {"do": "Talk to Lozani", "at": [["Lozani", "highkeep", [10, -310]]], "say": ["Hail, Lozani", "What orc oracles?", "What oracle scrolls?", "What apprentice cantrips?"], "note": "In a room on the third floor. Sometimes at the Seafarer's Roost in East Freeport instead."},
+   {"do": "Kill orc oracles for a scroll", "at": [["orc oracle", "commons"], ["orc oracle", "crushbone"]], "get": ["Illegible Scroll"], "optional": "one"},
+   {"do": "Give the scroll and 4 gold to Lozani", "at": [["Lozani", "highkeep", [10, -310]]], "give": ["Illegible Scroll"], "get": ["Spell: Bone Walk", "Spell: Cure Blindness", "Spell: Spirit Sight", "Spell: Tainted Breath"], "optional": "one", "note": "One low spell by chance. The rotted illegible scrolls do not work."},
+   {"do": "Kill orc apprentices for two cantrips", "at": [["orc apprentice", "ecommons"], ["orc apprentice", "commons"]], "get": ["Illegible Cantrip"], "optional": "one"},
+   {"do": "Give the two cantrips to Lozani", "at": [["Lozani", "highkeep", [10, -310]]], "give": ["Illegible Cantrip"], "get": ["Spell: Bone Walk", "Spell: Cure Blindness", "Spell: Spirit Sight", "Spell: Tainted Breath"], "optional": "one", "note": "No gold. One low spell by chance."}
+  ] }
+ ],
+ "unsure": "The wiki gives these four spells as examples. There are more."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "tribunal-initiate",
+ "name": "Tribunal Initiate",
+ "also": ["Jinkus Felligan", "Cindl", "Greta Terrilon", "Dun", "Initiate Symbol of the Tribunal"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Jinkus Felligan", "halas"],
+ "rewards": ["Initiate Symbol of the Tribunal"],
+ "source": "https://wiki.project1999.com/Tribunal_Initiate",
+ "checked": "2026-12-30",
+ "about": "The church of justice in Halas puts up posters of wanted men. A new shaman is sent for the ink, the parchment, and then all the way to Qeynos.",
+ "parts": [
+  { "title": "The poster", "steps": [
+   {"do": "Talk to Jinkus Felligan", "at": [["Jinkus Felligan", "halas", [312, 444]]], "say": ["Hail, Jinkus Felligan", "I am new to the shamans of justice.", "I am ready to contribute to yer church.", "I will make a delivery."], "note": "In the temple."},
+   {"do": "Ask Cindl for parchment", "at": [["Cindl", "halas", [270, -171]]], "say": ["I need a mammoth hide parchment."], "get": ["Mammoth Hide Parchment"], "note": "In Mac's Kilts. You can start here if you like."},
+   {"do": "Ask Greta Terrilon for ink", "at": [["Greta Terrilon", "halas", [280, -327]]], "say": ["I need some ink."], "get": ["Datura Ink"], "note": "By the cart outside McDaniels Smokes and Spirits."},
+   {"do": "Give the ink and parchment to Jinkus Felligan", "at": [["Jinkus Felligan", "halas", [312, 444]]], "give": ["Mammoth Hide Parchment", "Datura Ink"], "get": ["Wanted Poster"], "note": "The people of Halas will like you better."},
+   {"do": "Give the poster to Dun", "at": [["Dun", "qeynos", [304, -445]]], "give": ["Wanted Poster"], "get": ["List of Qeynos' Most Wanted"], "note": "A barbarian guard outside the bank in South Qeynos."},
+   {"do": "Give the list to Jinkus Felligan", "at": [["Jinkus Felligan", "halas", [312, 444]]], "give": ["List of Qeynos' Most Wanted"], "get": ["Initiate Symbol of the Tribunal"], "note": "The people of Halas will like you better."}
+  ] }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "lionskin-gloves",
+ "name": "Lionskin Gloves Quest",
+ "also": ["Ged Twigborn", "Lionskin Gloves"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "14+",
+ "era": "Classic",
+ "start": ["Ged Twigborn", "kithicor"],
+ "rewards": ["Lionskin Gloves"],
+ "source": "https://wiki.project1999.com/Lionskin_Gloves_Quest",
+ "checked": "2026-12-30",
+ "about": "The finest gloves of the tanner, and the ones people ask for.",
+ "parts": [
+  { "title": "Gloves", "steps": [
+   {"do": "Talk to Ged Twigborn", "at": [["Ged Twigborn", "kithicor", [102, 2353]]], "say": ["Hail, Ged Twigborn", "What garments?", "What lionskin gloves?"], "note": "Walks between five places in the forest, often along the wall to the Commonlands."},
+   {"do": "Kill a highland lion for a fine skin", "at": [["a highland lion", "northkarana", [-2949, -32]], ["a highland lion", "northkarana", [987, -147]]], "get": ["High Quality Lion Skin"]},
+   {"do": "Give the skin and 96 gold to Ged Twigborn", "at": [["Ged Twigborn", "kithicor", [102, 2353]]], "give": ["High Quality Lion Skin"], "get": ["Lionskin Gloves"], "note": "Ged must like you well for these. The Shralok orcs in the forest are the way there. The people of Kithicor and the rangers of Surefall Glade will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki does not write out what Ged says about these gloves. It places the lions in East Karana on one page and in North Karana on two others."
+}

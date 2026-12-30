@@ -1,0 +1,21 @@
+{
+ "id": "cabilis-cures",
+ "name": "Cures",
+ "also": ["Mystic Dovan", "A Giant Blood Sac", "Brittle Iksar Skull", "Watcher Signal Torch"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Mystic Dovan", "swampofnohope"],
+ "rewards": ["A cure for disease, wounds or poison"],
+ "source": "https://wiki.project1999.com/Cures",
+ "checked": "2026-12-30",
+ "about": "At night a mystic takes the place of the captain on the balcony, and heals those who bring something for it.",
+ "parts": [
+  { "title": "Three cures", "steps": [
+   {"do": "Give a giant blood sac to Mystic Dovan", "at": [["Mystic Dovan", "swampofnohope", [2645, 3030]]], "say": ["Hail, Mystic Dovan", "Cure disease."], "give": ["A Giant Blood Sac"], "get": ["A cure for disease, wounds or poison"], "optional": "one", "note": "Only at night. The sacs are in the giant leeches of the swamp. The Legion of Cabilis and the Scaled Mystics will like you better."},
+   {"do": "Give two brittle iksar skulls to Mystic Dovan", "at": [["Mystic Dovan", "swampofnohope", [2645, 3030]]], "say": ["Heal me."], "give": ["Brittle Iksar Skull"], "optional": "one", "note": "From the skeletons outside the gates."},
+   {"do": "Give a watcher signal torch to Mystic Dovan", "at": [["Mystic Dovan", "swampofnohope", [2645, 3030]]], "say": ["Purge toxins."], "give": ["Watcher Signal Torch"], "optional": "one", "note": "From a goblin watcher in the Lake of Ill Omen."}
+  ] }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "old-dreams",
+ "name": "Old Dreams",
+ "also": ["Dreamspeaker Lyssiara", "Holiday Gift"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "10+",
+ "era": "Velious",
+ "start": ["Dreamspeaker Lyssiara", "eastwastes"],
+ "rewards": ["Chapter VI, The First Frost", "Holiday Gift"],
+ "source": "https://wiki.project1999.com/Old_Dreams",
+ "checked": "2026-12-30",
+ "about": "There is a dream older than the world, and it wants three things that almost came to nothing. One of them is a gift that nobody has opened.",
+ "parts": [
+  { "title": "Three echoes", "steps": [
+   {"do": "Talk to Dreamspeaker Lyssiara", "at": [["Dreamspeaker Lyssiara", "eastwastes", [-4140, -2490]]], "say": ["Hail, Dreamspeaker Lyssiara", "What offering?"]},
+   {"do": "Kill ice [goblins] in Everfrost for a necklace", "at": [["an ice goblin scout", "everfrost"]], "get": ["Goblin Ice Necklace"]},
+   {"do": "Kill fire [goblins] in Solusek's Eye for a skin", "at": [["a fire goblin", "soldunga"]], "get": ["Fire Goblin Skin"]},
+   {"do": "Keep a gift unopened from [Isolde Winterveil]", "at": [["Isolde Winterveil", "eastwastes", [-4500, -4400]]], "get": ["Holiday Gift"], "note": "Any of the other quests of the Icestar gives one."},
+   {"do": "Give the three to Dreamspeaker Lyssiara", "at": [["Dreamspeaker Lyssiara", "eastwastes", [-4140, -2490]]], "give": ["Goblin Ice Necklace", "Fire Goblin Skin", "Holiday Gift"], "get": ["Chapter VI, The First Frost", "Holiday Gift"]}
+  ] }
+ ],
+ "unsure": "An event of the winter 2025. The wiki does not say if it comes back."
+}
