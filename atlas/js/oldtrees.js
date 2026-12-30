@@ -3,7 +3,7 @@
 import * as THREE from 'three';
 import { LEAN, U, free, mat, depthMat } from './gfx.js'; import { stretch } from '../named/original.js';
 
-const FAR = LEAN ? 4500 : 9000, CELL = 900, BASE = './orig/t/';
+const FAR = LEAN ? 4500 : 9000, WOODS = LEAN ? 2000 : 4000 /* the same from the edge of its woods, which go on over the land between the zones */, CELL = 900, BASE = './orig/t/';
 const VS = /* glsl */`
 attribute vec3 aP; attribute vec2 aU; attribute vec4 aN; attribute vec4 iT; attribute vec4 iR; uniform float uAmt; varying vec3 vW,vN; varying vec2 vU; varying float vS;
 vec3 turn(vec4 q, vec3 v){ return v+2.*cross(q.xyz,cross(q.xyz,v)+q.w*v); }
@@ -37,9 +37,11 @@ export class OldTrees {
   /** the button or the slider has been moved: the trees that stand now stay until the others are there */
   async swap(z) { const old = this.live.get(z); if (!old?.ready || old.swapping) return; const how = this._how(z); if (how === old.how) return; if (!how) return this._drop(z); old.swapping = true; await this._load(z, how); const e = this.live.get(z); if (e?.ready) { e.group.visible = old.group.visible; e.sg.visible = old.sg.visible; this._free(old); return this.swap(z); } old.swapping = false; this.live.set(z, old); }
   update(c, amount, sight, fast) { if (!this.I) return void this.index(); this.u.uAmt.value = amount; const p = c.position, lim = Math.min(FAR, sight ? sight + 300 : 1e9), A = U.uAir.value, haze = this.haze = A.w > .97 ? U.uAirR.value * 2.7 : 1e9; /* behind that the air has closed */
-    for (const z in this.I.zones) { if (!this.I.zones[z]) continue; const b = this.look.I[z], e = this.live.get(z); if (!b) continue; const d = Math.hypot(Math.max(b.min[0] - p.x, 0, p.x - b.max[0]), Math.max(b.min[1] - p.y, 0, p.y - b.max[1]), Math.max(b.min[2] - p.z, 0, p.z - b.max[2])), how = this._how(z);
-      if (how && d < lim) { if (!e) { if (!fast && this.busy < (LEAN ? 1 : 2)) this._load(z, how); } else if (e.ready) { if (e.how !== how) this.swap(z); if (!e.shown) { e.shown = true; this.plants.hide(z, e.spots); } e.group.visible = e.sg.visible = true; for (const l of e.list) { l.d = Math.hypot(l.b.center.x - p.x, l.b.center.y - p.y, l.b.center.z - p.z) - l.b.radius; l.a.visible = amount > 0 && l.d < haze && l.d < l.far && (!sight || l.d < sight); } } }
-      else if (e?.ready && !e.swapping && (d > lim * 1.15 || !how)) this._drop(z); } }
+    for (const z in this.I.zones) { if (!this.I.zones[z]) continue; const b = this.look.I[z], e = this.live.get(z); if (!b) continue; const d = Math.hypot(Math.max(b.min[0] - p.x, 0, p.x - b.max[0]), Math.max(b.min[1] - p.y, 0, p.y - b.max[1]), Math.max(b.min[2] - p.z, 0, p.z - b.max[2])), w = this.wood(z, p), how = this._how(z);
+      if (how && (d < lim || w < WOODS)) { if (!e) { if (!fast && this.busy < (LEAN ? 1 : 2)) this._load(z, how); } else if (e.ready) { if (e.how !== how) this.swap(z); if (!e.shown) { e.shown = true; this.plants.hide(z, e.spots); } e.group.visible = e.sg.visible = true; for (const l of e.list) { l.d = Math.hypot(l.b.center.x - p.x, l.b.center.y - p.y, l.b.center.z - p.z) - l.b.radius; l.a.visible = amount > 0 && l.d < haze && l.d < l.far && (!sight || l.d < sight); } } }
+      else if (e?.ready && !e.swapping && (d > lim * 1.15 && w > WOODS * 1.15 || !how)) this._drop(z); } }
+  /** how far it is to the woods of a zone */
+  wood(z, p) { const b = this.I?.zones[z]?.box; return b ? Math.hypot(Math.max(b[0] - p.x, 0, p.x - b[2]), p.y > 3000 ? p.y - 3000 : 0, Math.max(b[1] - p.z, 0, p.z - b[3])) : 1e9; }
   /** in a plane or a dungeon the plants of the client come with its walls: ours stay away there */
   inside() { const a = this.app; return a.mode !== 'world' && !!a.structs.live.get(a.zoneIn)?.how; }
   /** into which of the shadow pictures they go: f the middle, r how far it reaches */
