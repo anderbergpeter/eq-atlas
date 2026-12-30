@@ -73,7 +73,7 @@ wiki we take facts only, each with a link.
 - `gear`: loose parts to show, for example `["sword"]`. The `greatdragon` body has a choice of heads: `ringed` (the usual),
   `wide` (Lord Yelinak), `crown` (the red ones), `antler` (Lord Vyemm) and `hook` (Zlandicar). `dragon-green` has a `crest` of
   hair, `dragon-metal` a `beard` for the black ones. `sarnak` and `efreeti` have horns, clothes and weapons to choose from,
-  `dwarf` an `axe`, a `pick`, a `shield`, a vest that is `plain` instead of red, `breast` and `plate` of steel over it, bare `arms`, and `bare` for no horned cap, alone or with a `hood`, a `coif` or a `helm`, `zombie` a `mace`, `ogre` the `skull` breastplate of the bouncers, `troll` a suit of `plate` or a `top`, `hillgiant` a `cap`
+  `dwarf` an `axe`, a `pick`, a `shield`, a vest that is `plain` instead of red, `breast` and `plate` of steel over it, bare `arms`, and `bare` for no horned cap, alone or with a `hood`, a `coif` or a `helm`, `zombie` a `mace`, `ogre` the `skull` breastplate of the bouncers, `troll` one of `apron`, `leather`, `chain`, `plate` and `breast` (a breastplate over chain), with a `cap` and `horns` on it, `trollwoman` an `apron` or `leather`, and a red `gem` on the brow, `hillgiant` a `cap`
 - `frost`: from 0 to 1, pale scales with coloured edges, as the ice dragons have
 - `ghost`: `true` for a see-through one, or from 0 to 1 how much, `tone` for the colour of its glow
 
@@ -249,7 +249,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `griffin`, `centaur`, `aviak`, `bear` | Callowwing, Kroldir Thunderhoof, Knari Morawk, Iceberg and Bristletoe |
 | `fairy` | Mina Glimmerwing (with the gear `gown`) and Whimsy Larktwitter |
 | `barbarian`, `person-ranger`, `gnome-mage` | Martar and Karg IceBear, Marik Clubthorn and Brother Qwinn; Holly Windstalker and Atwin Keladryn; Jennus Lyklobar; the barbarian's `gear` axes, vest, kilt, and for Hadden tartan, woad (the blue paint) and pole |
-| `troll`, `mummy` | Lynuga and Gharg Oberbord; Rahotep |
+| `troll`, `mummy` | Zahal the Vile and every troll man: no neck, the head thrust forward, the belly the widest; Rahotep |
 | `sarnak-warrior` | the captains, foremen and masters of Chardok, The Kly; `gear` blade |
 | `sarnak-golem` | Construct of Sathir and The Bridge Keeper |
 | `hand-iksar` | Hangnail of Karnor's Castle: a hand taller than a man, with a ring and a spiked dome over the wrist |
@@ -283,7 +283,7 @@ empty hand. `carry` raises the arm as long as the thing is held.
 | `townsman` | the men who keep a shop, a man of 8.0 at `size` 1.24; `gear` tunic or shirt, apron (crest), vest, jerkin, scroll, cord, sash, cuffs, knee or long (breeches), shoes, boots, gaiters, straps, hair short, bowl or mane, `elf` ears, `bare` breast, beard, tache, goatee, patch, axe, bow, shield |
 | `townswoman` | the women who keep a shop, 8.0 at `size` 1.29; `gear` blouse, bodice, skirt, apron, sash, buckle, drape, jacket, ends (of the sash), corset, collar, breeches, hair long or bob (fringe), diadem, choker, flute, `elf` ears |
 | `shortman`, `shortwoman` | the same clothes on dwarves and coldain, 5.5 at `size` .93; the men have a `longbeard` too |
-| `ogress`, `trollwoman` | the women of Oggok and Grobb, with a bust, a top and a skirt or overalls |
+| `ogress`, `trollwoman` | the women of Oggok and Grobb; `trollwoman` is built on `troll` (`troll(name, { lady: true })`) and is bald as he is |
 | `othmir` | the otters of Cobalt Scar in their white hooded coats |
 | `goblin` | the goblins of Solusek's Eye; `gear` sword |
 | `goblin-kunark` | the goblins of Droga and Nurga; `gear` shell (plates of ridged horn) or paint (a painted mask and cuffs) |
