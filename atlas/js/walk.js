@@ -4,7 +4,7 @@ import * as THREE from 'three';
 import { U } from './gfx.js';
 
 const cl = THREE.MathUtils.clamp, NONE = -1e9, SUNK = { highpass: [-583, -904, 280, 1040] }, PAVED = ['rivervale', 'grobb', 'oggok', 'crushbone', 'cazicthule', 'cabeast', 'cabwest'];
-const EYE = 5.5, VIEW = 7, TALL = 6.3, LOW = 4, R = 1.1; // feet: eyes when swimming, where one looks from on foot (a man is 8 tall and has his eyes at 7.4, a half elf 7.4 and 6.9), height, how low one can duck, half a body's width
+const EYE = 5.5, VIEW = 6.2, TALL = 6.3, LOW = 4, R = 1.1; // feet: eyes when swimming, where one looks from on foot (a wood elf is 6.7 tall and has the eyes there, a half elf at 6.1 to 6.9, a man of 8 at 7.4), height, how low one can duck, half a body's width
 const CLIMB = 5.6; // the steps of a stair are mostly four or five feet high here
 const STEP = 2.8, PACE = 56, RUN = 2.3, SWIM = 15, G = 62, JUMP = 28, FLOAT = 4.6, FOV = 62;
 // The walled ways between zones: only there steep land is a wall. Elsewhere some of the ways the game has go up slopes just as steep. x0, x1, z0, z1 in the zone
