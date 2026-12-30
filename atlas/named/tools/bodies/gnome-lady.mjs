@@ -34,7 +34,9 @@ export default () => {
   // ---------- the robe ----------
   const Ro = K.top('robe', 'robe', 'robe', { g: .044, y0: 3.58, sleeve: 1.72, puff: [.150, .165, .205], neck: collar, crease: .012, tris: [7000, 1300], paint: layers(cloth(.70, .46), (p) => p[2] > 0 && p[1] > 3.9 ? 1 - .22 * Math.abs(Math.sin(p[0] * 34)) * smooth(.36, .20, Math.abs(p[0])) : 1) });
   const Rc = K.piece('robe-cuffs', 'robe', 'robe', { cell: .017, tris: [2200, 420], k: .01, paint: wear(5, .62, .5) }); K.ring(Rc, 'arm', 1.64, .115, .030, { d: (x, y, z) => Math.min(Ro.d(x, y, z), S.d(x, y, z)) });
-  const Rs = K.skirt('robe-skirt', 'robe', 'robe', { y1: 3.86, y0: .30, w: [.43, .66], d: [.345, .56], pow: .45, folds: .026, n: 10, tris: [8200, 1600], paint: cloth(.70, .46) }); K.hips(Rs, 1.30, .055);
-  K.legs('robe-lining', 'robe', 'robe', { y0: .60, g: .024, crease: 0, tris: [2400, 460], paint: cloth(.70, .46) }); // of the same cloth, close to the legs: where a knee comes through the skirt it is seen, not the skin
+  const Rs = K.skirt('robe-skirt', 'robe', 'robe', { y1: 3.86, y0: .30, w: [.43, .66], d: [.385, .59], pow: .40, folds: .026, n: 10, tris: [8200, 1600], paint: cloth(.70, .46) }); over(Rs, S, .085, (x, y) => Math.max(1.34 - y, y - 3.72, Math.abs(x) - .56)); // over the thighs, not on the hands
+  K.legs('robe-lining', 'robe', 'robe', { y0: .60, g: .016, crease: 0, tris: [2400, 460], paint: cloth(.70, .46) }); // of the same cloth, close to the legs: where a knee comes through the skirt it is seen, not the skin
+  // the hair lies behind the ears; the ears of the head are pointed enough by themselves
+  { const T = B.T, by = (n) => B.pieces.find((p) => p.name === n); by('tips').p = []; for (const q of [-1, 1]) { by('tips').add(T.ball([q * .25, .06, -.05], .02), 'head'); by('hair-bob').cut(T.egg([q * .42, .10, -.03], [.10, .15, .085]), .03); } }
   return stout(plump(B, 1.12), { legs: [.50, 2.30, 1.14], wide: 1.46, deep: 1.34, head: 1.52, face: 1.56, foot: 1.75 });
 };
