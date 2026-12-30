@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.121",
+  "at": "2026-12-30T09:27Z",
+  "new": [
+   "Feedback is tried again by itself when the first try does not get through"
+  ]
+ },
+ {
   "v": "0.1.120",
   "at": "2026-12-30T09:23Z",
   "new": [

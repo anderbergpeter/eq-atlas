@@ -11,32 +11,36 @@ const KIND = new Set(['start', 'ready', 'zone', 'quest', 'shop', 'error', 'lost'
 const id = (v) => typeof v === 'string' && /^[a-z0-9-]{1,64}$/.test(v) ? v : '', num = (v, max) => Number.isFinite(+v) ? Math.max(0, Math.min(max, +v)) : 0;
 /** the text of a fault in our own program: no addresses, no numbers that could be somebody's */
 const fault = (v) => String(v || '').replace(/https?:\/\/\S*\/([\w.-]+\.js)\S*?(:\d+)?(:\d+)?(?=\s|$)/g, '$1$2').replace(/https?:\/\/\S+|\S+@\S+/g, '').replace(/[^\x20-\x7e]/g, ' ').slice(0, 160).trim();
-const keeper = (env) => env.KEEPER.get(env.KEEPER.idFromName('one'));
+/** a fault in this program, kept beside the figures: where and what, and nothing about who called. Cloudflare's own logs stay off, since they can hold addresses */
+function note(env, where, e, after = '') { try { env.VISITS.writeDataPoint({ indexes: ['server'], blobs: ['server', '', '', '', '', '', fault(String(e?.message || e).replace(/\b\d{1,3}(\.\d{1,3}){3}\b|\b[0-9a-f]{0,4}(:[0-9a-f]{0,4}){3,}\b/gi, '')) + after, where, ''], doubles: [1] }); } catch {} }
+/** asks the Keeper, and asks again when it cannot be reached: just after it was made, or while a new version goes out, it may be away for a moment. A new handle each time, since a fault can break the old one.
+ *  Everything asked here may be asked twice: the same text is only kept once a day */
+async function ask(env, where, f) { for (let i = 0; ; i++) try { const r = await f(env.KEEPER.get(env.KEEPER.idFromName('one'))); if (i) note(env, where, ask.last, ` (went well at try ${i + 1})`); return r; } catch (e) { ask.last = e; if (i > 3 || e?.overloaded) throw e; await new Promise((k) => setTimeout(k, 120 * 2 ** i * (1 + Math.random()))); } }
 let salt = null; // today's, held in memory between calls
-async function who(req, env) { const day = new Date().toISOString().slice(0, 10); if (salt?.day !== day) salt = { day, v: await keeper(env).salt(day) }; const b = new TextEncoder().encode(`${salt.v}|${req.headers.get('cf-connecting-ip') || ''}|${req.headers.get('user-agent') || ''}`), h = new Uint8Array(await crypto.subtle.digest('SHA-256', b)); return [...h.slice(0, 8)].map((c) => c.toString(16).padStart(2, '0')).join(''); }
+async function who(req, env) { const day = new Date().toISOString().slice(0, 10); if (salt?.day !== day) salt = { day, v: await ask(env, 'salt', (k) => k.salt(day)) }; const b = new TextEncoder().encode(`${salt.v}|${req.headers.get('cf-connecting-ip') || ''}|${req.headers.get('user-agent') || ''}`), h = new Uint8Array(await crypto.subtle.digest('SHA-256', b)); return [...h.slice(0, 8)].map((c) => c.toString(16).padStart(2, '0')).join(''); }
 /** only from our own page */
 const ours = (req) => { const o = req.headers.get('origin'); return !!o && o === new URL(req.url).origin; };
 async function body(req, most) { if (+(req.headers.get('content-length') || 0) > most) return null; const t = await req.text(); if (t.length > most) return null; try { const o = JSON.parse(t); return o && typeof o === 'object' ? o : null; } catch { return null; } }
 
 async function visit(req, env) { const q = await body(req, 8000); if (!q || !id(q.id) || q.id.length < 16 || !Array.isArray(q.e)) return no(400);
-  const own = await who(req, env), land = /^[A-Z]{2}$/.test(req.cf?.country || '') ? req.cf.country : '', kit = q.kit === 'phone' ? 'phone' : 'computer', light = /^[A-Za-z ]{1,12}$/.test(q.light) ? q.light : '', v = /^\d+\.\d+\.\d+$/.test(q.v) ? q.v : '', test = q.test ? 'test' : '';
+  const own = await who(req, env).catch((e) => { note(env, 'visit', e); return ''; }) /* the visit counts all the same, only not as a different visitor */, land = /^[A-Z]{2}$/.test(req.cf?.country || '') ? req.cf.country : '', kit = q.kit === 'phone' ? 'phone' : 'computer', light = /^[A-Za-z ]{1,12}$/.test(q.light) ? q.light : '', v = /^\d+\.\d+\.\d+$/.test(q.v) ? q.v : '', test = q.test ? 'test' : '';
   for (const e of q.e.slice(0, 40)) { if (!Array.isArray(e) || !KIND.has(e[0])) continue; const [k, name, how, n] = e;
     env.VISITS.writeDataPoint({ indexes: [q.id.slice(0, 36)], blobs: [k, own, land, kit, light, v, k === 'error' ? fault(name) : id(name), HOW.has(how) ? how : '', test], doubles: [num(n, 86400)] }); }
   return ok(); }
 
 async function feedback(req, env) { const q = await body(req, 6000); if (!q) return no(400); if (q.site || num(q.took, 1e6) < 2) return ok(); /* a field that people do not see is filled in, or it was written in under two seconds: a robot. It is told that all went well */
   const text = String(q.text || '').trim().slice(0, 1500); if (text.length < 3) return no(400); let view = ''; try { const u = new URL(q.view); if (u.origin === new URL(req.url).origin) view = u.href.slice(0, 300); } catch {}
-  const r = await keeper(env).say({ own: await who(req, env), text, place: String(q.place || '').slice(0, 120), view, light: String(q.light || '').slice(0, 20), foot: q.foot ? 1 : 0, v: /^\d+\.\d+\.\d+$/.test(q.v) ? q.v : '', test: q.test ? 1 : 0 }); return r ? ok() : no(429); }
+  const m = { own: await who(req, env), text, place: String(q.place || '').slice(0, 120), view, light: String(q.light || '').slice(0, 20), foot: q.foot ? 1 : 0, v: /^\d+\.\d+\.\d+$/.test(q.v) ? q.v : '', test: q.test ? 1 : 0 }; return await ask(env, 'feedback', (k) => k.say(m)) ? ok() : no(429); }
 
 /** the owner's page: one password, compared in even time */
 async function owner(req, env) { if (!env.NUMBERS_PASSWORD) return false; const m = /^Basic (.+)$/.exec(req.headers.get('authorization') || ''); if (!m) return false; let p = ''; try { p = atob(m[1]).replace(/^[^:]*:/, ''); } catch { return false; } const h = async (s) => new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s))), [a, b] = [await h(p), await h(env.NUMBERS_PASSWORD)]; let d = 0; for (let i = 0; i < 32; i++) d |= a[i] ^ b[i]; return d === 0; }
-async function numbers(req, env) { const k = keeper(env), me = await who(req, env); if (!await k.may(me)) return no(429, 'Too many tries. Wait an hour.'); if (!await owner(req, env)) { if (req.headers.has('authorization')) await k.miss(me); return new Response('Password needed', { status: 401, headers: { 'www-authenticate': 'Basic realm="EQ Atlas numbers"', 'cache-control': 'no-store' } }); } return page(new URL(req.url), env, k); }
+async function numbers(req, env) { const me = await who(req, env); if (!await ask(env, 'numbers', (k) => k.may(me))) return no(429, 'Too many tries. Wait an hour.'); if (!await owner(req, env)) { if (req.headers.has('authorization')) await ask(env, 'numbers', (k) => k.miss(me)); return new Response('Password needed', { status: 401, headers: { 'www-authenticate': 'Basic realm="EQ Atlas numbers"', 'cache-control': 'no-store' } }); } return page(new URL(req.url), env, await ask(env, 'numbers', (k) => k.said())); }
 
 export default { async fetch(req, env) { const p = new URL(req.url).pathname; try {
   if (p === '/api/visit' && req.method === 'POST') return ours(req) ? await visit(req, env) : no(403);
   if (p === '/api/feedback' && req.method === 'POST') return ours(req) ? await feedback(req, env) : no(403);
   if (p === '/api/numbers' && req.method === 'GET') return await numbers(req, env);
-  return p.startsWith('/api/') ? no(404) : env.ASSETS.fetch(req); } catch (e) { console.error(e?.message); return no(500); } } };
+  return p.startsWith('/api/') ? no(404) : env.ASSETS.fetch(req); } catch (e) { note(env, p.slice(5, 25), e); return no(503); } } };
 
 /** One small room with a drawer: today's salt, the feedback, and how often somebody has written in the last hour */
 export class Keeper extends DurableObject {
