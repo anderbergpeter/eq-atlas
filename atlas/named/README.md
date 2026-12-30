@@ -174,7 +174,7 @@ Places come from the P99 wiki. Seventeen in the Plane of Mischief have no usable
 
 A spawn of the game has a size, and the client draws its figure at **size / 5** of the figure's own measure. Most figures are 6 to 7 feet at that
 measure, so a man (size 6) is 8 feet high in the world of the game, a gnome (3) 4, an ogre (9) 11.5, a hill giant (24) 32, King Tormax (25) 33 and
-Allizewsaur (35) about 60. The rule was found by others ([zonewright](https://github.com/rbraunm/zonewright)) and holds here: spawns stand
+Allizewsaur (35) about 70: the client draws a lizard man half as large again while it stands. The rule was found by others ([zonewright](https://github.com/rbraunm/zonewright)) and holds here: spawns stand
 3.125 × size / 5 over their floor, and the rooms of the zones are just high enough for those who live in them.
 
 The dragons of the old kind, the wurms and the shade of Jaled Dar have one size whatever their spawn says: 80 feet long and 36 high for the
