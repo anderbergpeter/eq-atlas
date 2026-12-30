@@ -1,47 +1,32 @@
-// The way on foot from the zone line to somebody who lives deep in a dungeon: a yellow line in the air, and a flight along it.
+// The way on foot from the zone line to somebody who lives deep in a dungeon: a yellow line in the air. One is put on one's feet where it begins and walks it oneself.
 // The ways are found beforehand by tools/ways.mjs with the walker's own steps, so whatever the line shows can be walked.
 // data/ways/<zone>.json: { from: the zone one comes from, ways: { id: [x, y, z, how, …] } } in the measure of the zone, feet on the floor; how: 0 walk, 1 drop down to here, 2 jump, 3 swim, 4 through a wall that is none
 import * as THREE from 'three';
 import { mat, U } from './gfx.js';
-import { VIEW } from './walk.js';
-const HAVE = new Set(['sebilis']), UP = 3.4, cl = (x, a, b) => Math.max(a, Math.min(b, x));
+const HAVE = new Set(['sebilis', 'guktop', 'gukbottom']), UP = 3.4, cl = (x, a, b) => Math.max(a, Math.min(b, x));
 export class Ways {
-  constructor(app) { this.app = app; this.got = {}; this.on = null; this.ride = null; this.hold = false; }
+  constructor(app) { this.app = app; this.got = {}; this.on = null; }
   has(e) { return HAVE.has(e?.zone) && !e.shop && !e.astray; }
   async _load(s) { return this.got[s] ||= await fetch(`./data/ways/${s}.json?v=${window.V?.data || ''}`).then((r) => { if (!r.ok) throw new Error('ways ' + r.status); return r.json(); }); }
   async find(e) { return !!(await this._load(e.zone)).ways[e.id]; }
-  /** draw the line to e and fly along it. False when there is none */
-  async show(e) { const a = this.app; if (a.busy) return false; const J = await this._load(e.zone), w = J.ways[e.id]; if (!w) return false; a.walk.stop(); this.stop(); this._line(e, w); const id = this.id; a.mobs.goal = e; if (a.zoneIn !== e.zone) { const via = a.exits.find((x) => x.a === J.from && x.b === e.zone); await a.enter(e.zone, via); for (let i = 0; i < 200 && a.busy; i++) await new Promise((k) => setTimeout(k, 50)); } if (id !== this.id || a.zoneIn !== e.zone) return true; this._go(e); return true; }
+  /** draw the line to e and stand where it begins, looking along it. Nobody is moved along: one walks it oneself. False when there is none */
+  async show(e) { const a = this.app; if (a.busy) return false; const J = await this._load(e.zone), w = J.ways[e.id]; if (!w) return false; a.walk.stop(); this._line(e, w); a.mobs.goal = null; const l = this.on.path, p = l[0], q = l.find((r) => Math.hypot(r[0] - p[0], r[2] - p[2]) > 14) || l.at(-1), at = { x: p[0], y: p[1], z: p[2], yaw: Math.atan2(p[0] - q[0], p[2] - q[2]) }; if (a.zoneIn === e.zone) a.walk.start(at); else await a.enter(e.zone, a.exits.find((x) => x.a === J.from && x.b === e.zone), () => a.walk.start(at)); return true; }
   /** only where the way is: through the rock it would show from other places too */
   tick() { const o = this.on, a = this.app; if (o) o.g.visible = a.mode !== 'world' && (a.zoneIn === o.e.zone || !!a.only?.has(o.e.zone)); }
-  hide() { this.id = (this.id || 0) + 1; this.stop(); if (this.on) { const g = this.on.g; this.app.scene.remove(g); g.traverse((m) => { m.geometry?.dispose(); m.material?.dispose(); }); } this.on = null; const L = this.app.labels; if (L) L.items = L.items.filter((i) => !i.way); }
+  hide() { if (this.on) { const g = this.on.g; this.app.scene.remove(g); g.traverse((m) => { m.geometry?.dispose(); m.material?.dispose(); }); } this.on = null; const L = this.app.labels; if (L) L.items = L.items.filter((i) => !i.way); }
   // ---- the line
   _line(e, w) { this.hide(); const a = this.app, z = a.W.zones[e.zone], P = []; for (let i = 0; i < w.length; i += 4) P.push({ x: w[i] + z.off[0], y: w[i + 1] + z.y, z: w[i + 2] + z.off[1], k: w[i + 3] });
     const l = [], drops = []; let s = 0; const put = (x, y, zz, k) => { const q = l.at(-1); if (q) { const d = Math.hypot(x - q.x, y - q.y, zz - q.z); if (d < .05) return; s += d; } l.push({ x, y, z: zz, k, s }); };
     P.forEach((p, i) => { const q = P[i - 1]; if (q && p.k === 1) { /* out over the edge first, then straight down */ put(p.x, q.y, p.z, 0); if (q.y - p.y > 9) drops.push([p, q.y]); } put(p.x, p.y, p.z, p.k); });
-    // laid out evenly and with its corners rounded, so that neither the line nor the eye turns on the spot
+    // laid out evenly and with its corners rounded
     const n = Math.ceil(s / 2), E = []; for (let i = 0, j = 0; i <= n; i++) { const t = s * i / n; while (j < l.length - 2 && l[j + 1].s < t) j++; const p = l[j], q = l[j + 1], u = cl((t - p.s) / (q.s - p.s || 1), 0, 1); E.push([p.x + (q.x - p.x) * u, p.y + (q.y - p.y) * u, p.z + (q.z - p.z) * u, q.k]); }
     const soft = (r) => E.map((p, i) => { const m = Math.min(r, i, n - i), o = [0, 0, 0]; for (let j = i - m; j <= i + m; j++) for (let k = 0; k < 3; k++) o[k] += E[j][k]; return [...o.map((v) => v / (2 * m + 1)), p[3]]; });
     const T = soft(1), g = new THREE.Group(), R = .2, S = 6, pos = [], col = [], idx = [], d = new THREE.Vector3(), u = new THREE.Vector3(1, 0, 0), v = new THREE.Vector3();
     T.forEach((p, i) => { const q = T[Math.min(n, i + 1)], o = T[Math.max(0, i - 1)]; d.set(q[0] - o[0], q[1] - o[1], q[2] - o[2]).normalize(); u.addScaledVector(d, -u.dot(d)); if (u.lengthSq() < 1e-3) u.set(0, 1, 0).addScaledVector(d, -d.y); u.normalize(); v.crossVectors(d, u); for (let k = 0; k < S; k++) { const c = Math.cos(k / S * 6.2832) * R, f = Math.sin(k / S * 6.2832) * R; pos.push(p[0] + u.x * c + v.x * f, p[1] + UP + u.y * c + v.y * f, p[2] + u.z * c + v.z * f); col.push(i * 2, p[3] === 1 ? 1 : 0); if (i < n) { const A = i * S + k, B = i * S + (k + 1) % S; idx.push(A, A + S, B, B, A + S, B + S); } } });
     const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); geo.setAttribute('aL', new THREE.Float32BufferAttribute(col, 2)); geo.setIndex(idx);
     for (const back of [true, false]) { /* faintly through the rock too, or one loses it behind the next corner */ const m = new THREE.Mesh(geo, mat({ transparent: true, depthWrite: false, depthTest: !back, side: THREE.DoubleSide, uniforms: { uBack: { value: back ? 1 : 0 } }, vertexShader: 'attribute vec2 aL; varying vec2 vL; varying float vD; void main(){ vL=aL; vec4 p=modelViewMatrix*vec4(position,1.); vD=-p.z; gl_Position=projectionMatrix*p; }', fragmentShader: 'uniform float uBack; varying vec2 vL; varying float vD; void main(){ float t=fract((vL.x-uTime*26.)/34.); float p=smoothstep(.72,.97,t)*(1.-smoothstep(.97,1.,t)); vec3 c=mix(vec3(1.,.66,.06),vec3(1.,.26,.03),vL.y); c=c*(.9+p*2.2); gl_FragColor=vec4(c,uBack>.5?.13*smoothstep(400.,60.,vD):.92); }' })); m.frustumCulled = false; m.renderOrder = back ? 40 : 41; g.add(m); }
-    a.scene.add(g); this.on = { e, g, s, n, eye: soft(5), at: P[0], drops, last: P.at(-1) };
-    const L = a.labels, lab = (t, x, y, zz, hi) => L.items.push({ t, way: true, cls: 'way', in: e.zone, x, y, z: zz, lo: 0, hi, pr: 70 }); lab('Start', P[0].x, P[0].y + UP + 3, P[0].z, 260); for (const [p, y] of drops) lab('Drop down here', p.x, y + UP + 3, p.z, 190); for (const p of P) if (p.k === 4) lab('Through the wall here', p.x, p.y + UP + 3, p.z, 190); }
+    a.scene.add(g); this.on = { e, g, s, drops, path: T };
+    const L = a.labels, lab = (t, x, y, zz, hi) => L.items.push({ t, way: true, cls: 'way', in: e.zone, x, y, z: zz, lo: 0, hi, pr: 70 }); lab('Start', P[0].x, P[0].y + UP + 3, P[0].z, 260); for (const [p, y] of drops) lab('Drop down here', p.x, y + UP + 3, p.z, 190); for (const p of P) if (p.k === 4) lab('Straight through here', p.x, p.y + UP + 3, p.z, 190); }
   /** how long the way is and how often one drops, for the card */
   tell() { const o = this.on; return !o ? '' : `${Math.round(o.s / 10) * 10} steps from the zone line${o.drops.length ? `, ${o.drops.length} ${o.drops.length > 1 ? 'drops' : 'drop'}` : ''}`; }
-  // ---- the flight. It takes the place of the walker: the rooms are drawn as for one who stands in them
-  _go(e) { const a = this.app, rig = a.rig, o = this.on; if (!o) return; if (rig.free) rig.setFree(false); a.setFloor(-1); rig.hold = rig.at = rig.anim = null; const still = matchMedia('(prefers-reduced-motion: reduce)').matches; this.ride = { e, t: 0, i: 0, v: 0, yaw: null, pitch: 0 }; rig.foot = this; document.body.classList.add('riding'); U.uFoot.value = 1; a.cam.fov = 62; this._look(0, true); if (still) this.walk(); }
-  /** looking about on the way; the eye comes back to the line by itself */
-  turn(dx, dy) { const r = this.ride; if (r) { r.ox = cl((r.ox || 0) - dx, -2.6, 2.6); r.oy = cl((r.oy || 0) - dy, -.9, .9); r.free = 1.2; } }
-  /** a spot along the way, in steps of two */
-  _p(i) { const E = this.on.eye, n = E.length - 1; i = cl(i, 0, n); const k = Math.min(n - 1, Math.floor(i)), f = i - k, p = E[k], q = E[k + 1]; return [p[0] + (q[0] - p[0]) * f, p[1] + (q[1] - p[1]) * f, p[2] + (q[2] - p[2]) * f]; }
-  _look(dt, now) { const r = this.ride, a = this.app, c = a.cam, p = this._p(r.i), q = this._p(r.i + 13), dx = q[0] - p[0], dy = q[1] - p[1] - 1.5, dz = q[2] - p[2], h = Math.hypot(dx, dz); const yaw = h > 3 ? Math.atan2(-dx, -dz) : r.yaw ?? 0, pitch = cl(Math.atan2(dy, Math.max(h, 6)), -1.05, .7); if (now || r.yaw == null) { r.yaw = yaw; r.pitch = pitch; } else { let d = yaw - r.yaw; d = Math.atan2(Math.sin(d), Math.cos(d)); r.yaw += d * (1 - Math.exp(-dt * 3.6)); r.pitch += (pitch - r.pitch) * (1 - Math.exp(-dt * 3)); }
-    /* under a low roof the eye goes down, as on foot */ const W = a.walk; if (W.gather(p[0], p[2], 6)) { const up = Math.min(...[[0, 0], [2, 0], [-2, 0], [0, 2], [0, -2]].map(([u, w]) => W.over(p[0] + u, p[2] + w, p[1] + 3)[0])) - p[1] - 1, want = cl(up, 3, VIEW); r.up = now || r.up == null ? want : r.up + (want - r.up) * (1 - Math.exp(-dt * (want < r.up ? 14 : 3))); } c.position.set(p[0], p[1] + (r.up ?? VIEW), p[2]); c.quaternion.setFromEuler(new THREE.Euler(cl(r.pitch + (r.oy || 0), -1.4, 1.4), r.yaw + (r.ox || 0), 0, 'YXZ')); c.fov = 62; c.up.set(0, 1, 0); c.updateMatrixWorld(); const g = a.rig; g.T.set(...p); g.gT.copy(g.T); g.D = g.gD = 40; g.yaw = g.gYaw = r.yaw; g.floorY = p[1]; }
-  update(dt) { const r = this.ride, o = this.on; if (!r || !o) return this.stop(); const k = this.app.rig.keys; if (['KeyW', 'KeyA', 'KeyS', 'KeyD', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].some((c) => k.has(c))) return this.walk(); dt = Math.min(dt, .1); if ((r.free = (r.free || 0) - dt) < 0) { const f = Math.exp(-dt * 2); r.ox = (r.ox || 0) * f; r.oy = (r.oy || 0) * f; } const top = Math.max(62, o.s / 42), left = (o.n - r.i) * 2, w = Math.min(top, 14 + left * 1.1); r.v += (w - r.v) * (1 - Math.exp(-dt * 1.4)); r.i = Math.min(o.n, r.i + r.v * dt / 2); this._look(dt); if (left < 24) this.skip(); }
-  /** to whoever it leads to, at once */
-  skip() { const e = this.ride?.e; if (!e) return; this.stop(); this.app.mobs.go(e); }
-  /** off the flight and onto one's own feet, right here */
-  walk() { if (!this.ride) return; this.app.mobs.goal = null; this.app.ui.bW.click(); }
-  stop() { if (!this.ride) return; const a = this.app; this.ride = null; document.body.classList.remove('riding'); if (a.rig.foot === this) { a.rig.foot = null; U.uFoot.value = 0; a.cam.fov = 46; } }
 }
