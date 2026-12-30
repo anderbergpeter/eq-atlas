@@ -161,6 +161,12 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.146 | 12-30, afternoon | New figures from Kunark from several sides: six iksar of Cabilis in their dress, scorpion, rhinoceros, walking cactus, burynai miners, excavators and a slave | computer (headless) | No plain faults seen |
 | 0.1.147 | 12-30, afternoon | Repaired quest steps, flown to one by one: Monk Epic 27 and 28, Shaman Epic 22, 26 and 30, Rogue Redemption 22, Druid Epic 52, Ivy Etched Armor 13, The Emissary 3, Fire Goblin Runner 2 | computer (headless) | All go to the place in the step; where the figure stands elsewhere the card says so. Monk Headbands 10 not tried |
 | 0.1.147 | 12-30, afternoon | Coldain Rings (63 steps), Coldain Prayer Shawls (71) and Key to the Sleeper's Tomb (8): every step flown to, item windows looked for. Broken off before the other quests | computer (headless) | Every item tried has a window. Two steps of Coldain Rings (1 and 14) where the figure had not appeared in time are still to be looked at |
+| 0.1.148 | 12-30, evening | QA-123, 124, 126, 129 and 132 again | computer (headless); simulated phone | All five gone. QA-129 looked at on the four people named |
+| 0.1.148 | 12-30, evening | 30 of the 364 new people of the quests in Antonica, Odus, Faydwer, Kunark and the planes, twelve of them also on a phone | computer (headless); simulated phone | Right bodies and places, all facing the visitor. On a computer a railing stands before Captain Nedar's legs and Kobb is among thick branches; both are still seen |
+| 0.1.149 | 12-30, evening | 15 of the new people of Velious, on computer and phone | computer (headless); simulated phone | All seen well |
+| 0.1.149 | 12-30, evening | The search: no item twice over 24 words; ten items or more with several sources or one, on computer and phone, the way back and two sources of each | computer (headless); simulated phone | Every item is one row and the sources lead right. Creatures of quests can stand twice (a spiderling, a strathbone spider). QA-133 |
+| 0.1.149 | 12-30, evening | The living figure beside the search list for nine people, light and dark ones | computer (headless) 1280 x 720 | Shown beside the list, none cut off, gone when the pointer leaves. QA-134 |
+| 0.1.151 | 12-30, evening | The original look, not published: 23 places at shopkeepers in Freeport, Qeynos, Halas, Neriak, Cabilis, Kaladim and Kael (most of them indoors), looked round three ways, out on foot and back; nine kinds of people in Greater Faydark beside our figures | computer (headless), local server | No holes, missing textures or falls through floors seen, and nobody gets stuck. The figures stand where ours stand. To compare with the game: McDonald's sign in Halas reads mirrored from inside the house (right from outside); the inner walls of Elona McMahon's house show snow and branches; the original bat is several times larger than ours |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -294,16 +300,18 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-120 | Dwarf and halfling women still have thin arms and small heads beside the men and beside the figures of the game | 0.1.134 | open, minor | |
 | QA-121 | Search: "high pass" does not find Highpass Hold, and "ak anon" does not find Ak'Anon | 0.1.134 | fixed | 0.1.136 |
 | QA-122 | East Freeport: waves of the sea wash in over the floor of the house where Raltur Caliskon stands (-17, -249); they come and go, and cover the feet | 0.1.136 | open | |
-| QA-123 | Everfrost (849, -606): a gnoll pup and a wooly spiderling stand in the very same spot, one inside the other | 0.1.136 | mended in 0.1.148, to be confirmed |  |
-| QA-124 | Tolon Nurbyte (and likely others in the same plate): ragged black holes in the plates of the thighs, seen from the side | 0.1.136 | mended in 0.1.148, to be confirmed |  |
+| QA-123 | Everfrost (849, -606): a gnoll pup and a wooly spiderling stand in the very same spot, one inside the other | 0.1.136 | fixed | 0.1.148 |
+| QA-124 | Tolon Nurbyte (and likely others in the same plate): ragged black holes in the plates of the thighs, seen from the side | 0.1.136 | fixed | 0.1.148 |
 | QA-125 | Halfling women in long skirts (Hendi Mrubble, Charlotte Diggs): small loose pieces hang in the air beside the waist | 0.1.136 | open, minor | |
-| QA-126 | Elf women in the long skirt (Merchant Issynal): the slit at the front shows a plain black block instead of legs | 0.1.136 | mended in 0.1.148, to be confirmed |  |
+| QA-126 | Elf women in the long skirt (Merchant Issynal): the slit at the front shows a plain black block instead of legs | 0.1.136 | fixed | 0.1.148 |
 | QA-127 | On a phone a visit to Daenor Casthopur (South Qeynos) or Enpero Mesog (North Qeynos) stands so close that the head is outside the picture; on a computer both are seen whole | 0.1.137 | fixed | 0.1.140 |
 | QA-128 | On a phone a visit to Tykar Renlin (East Freeport) shows a wall and only the edge of the head and shoulder | 0.1.137 | fixed | 0.1.140 |
-| QA-129 | On a phone a visit to some people in small rooms shows their back, so no face is seen: Historian Baenek (Crystal Caverns), Fodin Frugrin (Steamfont), a clockwork tanner (Ak'Anon), a dark ass`t librarian (Mistmoore). By the camera angles in the data 24 of the 101 seen from a side are viewed from behind. Where there is no room in front, the figure could perhaps be turned to face the camera | 0.1.146 | mended in 0.1.148, to be confirmed |  |
+| QA-129 | On a phone a visit to some people in small rooms shows their back, so no face is seen: Historian Baenek (Crystal Caverns), Fodin Frugrin (Steamfont), a clockwork tanner (Ak'Anon), a dark ass`t librarian (Mistmoore). By the camera angles in the data 24 of the 101 seen from a side are viewed from behind. Where there is no room in front, the figure could perhaps be turned to face the camera | 0.1.146 | fixed | 0.1.148 |
 | QA-130 | On a phone a visit to a crystal spider (Skyshrine) is so close that only its clear legs are seen, which look like a heap of ice; on a computer the whole spider is seen | 0.1.146 | open, minor | |
 | QA-131 | In a small browser window (640 x 400) the window beside the search list covers most of the list, also the row that is pointed at | 0.1.145 | open, minor | |
-| QA-132 | A visit to Normon Stonetooth (Thurgadin) shows a wall in front of him. Found by the building session; the QA session has not yet looked | 0.1.146 | mended in 0.1.148, to be confirmed |  |
+| QA-132 | A visit to Normon Stonetooth (Thurgadin) shows a wall in front of him. Found by the building session; the QA session has not yet looked | 0.1.146 | fixed | 0.1.148 |
+| QA-133 | On a phone a tap on the first row of the search also presses the zone name that lies under it: the card of the zone one was in opens over the person or thing chosen (tried: Lady Vox and Lord Nagafen, from North Qeynos and Permafrost) | 0.1.149 | open | |
+| QA-134 | The living figure in the search is hard to see for dark ones (Corrupter of Life, Abec Ianor) against the black window | 0.1.149 | open, minor | |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
