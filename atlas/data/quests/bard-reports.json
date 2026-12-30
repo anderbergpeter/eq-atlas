@@ -1,0 +1,28 @@
+{
+ "id": "bard-reports",
+ "name": "Bard Reports",
+ "also": ["Jusean Evanesque", "Jusean's Report Request", "Watch reports"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Jusean Evanesque", "qeynos"],
+ "rewards": ["10 copper"],
+ "source": "https://wiki.project1999.com/Bard_Reports",
+ "checked": "2026-12-30",
+ "about": "The bards of Qeynos keep an eye on the docks and on the north gate, day and night. Run round and gather what they have seen.",
+ "parts": [
+  { "title": "The docks", "steps": [
+   {"do": "Talk to Jusean Evanesque about the docks", "at": [["Jusean Evanesque", "qeynos", [554, -123]]], "say": ["Hail, Jusean Evanesque", "What watch reports?", "Who are Anehan and Behroe?"], "get": ["Dock Watch Report Request"], "note": "In the hall of the bards."},
+   {"do": "Give the request to Behroe Dlexon", "at": [["Behroe Dlexon", "qeynos", [-192, -130]]], "give": ["Dock Watch Report Request"], "get": ["Dock Watch Report"], "optional": "one", "note": "At night."},
+   {"do": "Give the request to Anehan Treol", "at": [["Anehan Treol", "qeynos", [93, -118]]], "give": ["Dock Watch Report Request"], "get": ["Dock Watch Report"], "optional": "one", "note": "Walks between the docks and the inn in the daytime."},
+   {"do": "Give the report to Jusean Evanesque", "at": [["Jusean Evanesque", "qeynos", [554, -123]]], "give": ["Dock Watch Report"], "get": ["10 copper"], "note": "The bards and the guards of Qeynos will like you better."}
+  ] },
+  { "title": "The north gate", "steps": [
+   {"do": "Talk to Jusean Evanesque about the gate", "at": [["Jusean Evanesque", "qeynos", [554, -123]]], "say": ["What watch reports?", "Who are Leanon and Quinon?"], "get": ["North Gate Watch Report Request"]},
+   {"do": "Give the request to Leanon Ruksey or [Quinon Hulleaf|1]", "at": [["Leanon Ruksey", "qeynos2", [304, 127]], ["Quinon Hulleaf", "qeynos2", [304, 127]]], "give": ["North Gate Watch Report Request"], "get": ["North Gate Watch Report"], "note": "On top of the wall by the gate, up the stairs. Leanon has the day and Quinon the night."},
+   {"do": "Give the gate report to Jusean Evanesque", "at": [["Jusean Evanesque", "qeynos", [554, -123]]], "give": ["North Gate Watch Report"], "get": ["10 copper"], "note": "The bards and the guards of Qeynos will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki has no notes on what Quinon says or gives."
+}

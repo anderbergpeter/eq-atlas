@@ -1,0 +1,25 @@
+{
+ "id": "clothspinner-sisters-good",
+ "name": "The Clothspinner Sisters (good)",
+ "also": ["Astaed Wemor", "Nerissa Clothspinner", "Milea Clothspinner", "Guard Elias"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "8+",
+ "era": "Classic",
+ "start": ["Astaed Wemor", "qeynos2"],
+ "rewards": ["A better name with the Temple of Life"],
+ "source": "https://wiki.project1999.com/The_Clothspinner_Sisters_(good)",
+ "checked": "2026-12-30",
+ "about": "A young woman in Qeynos misses her sister, a warrior on the plains, and is afraid of something she has seen. Carry her letter, and stay for a while when it is read.",
+ "parts": [
+  { "title": "A letter to a sister", "steps": [
+   {"do": "Talk to Astaed Wemor", "at": [["Astaed Wemor", "qeynos2", [-175, -471]]], "optional": true, "note": "In the Temple of Life."},
+   {"do": "Talk to Nerissa Clothspinner", "at": [["Nerissa Clothspinner", "qeynos2", [-10, -7]]], "say": ["Hail, Nerissa Clothspinner", "sister", "I will deliver a note to her"], "get": ["A Tattered Note"], "note": "At the cart by the castle, or out by the gate."},
+   {"do": "Give the note to Milea Clothspinner", "at": [["Milea Clothspinner", "eastkarana", [-1800, -6073]]], "give": ["A Tattered Note"], "get": ["Monogrammed Cloth"], "note": "In a cave on the low road below Highpass. The Steel Warriors must like you at least a little."},
+   {"do": "Kill Guard Elias", "at": [["Guard Elias", "eastkarana"]], "optional": true, "note": "Level 20. Comes to murder Milea as soon as she has the letter."},
+   {"do": "Give the cloth to Nerissa Clothspinner", "at": [["Nerissa Clothspinner", "qeynos2", [-10, -7]]], "give": ["Monogrammed Cloth"], "get": ["Note to the Temple of Life"], "note": "The guards and merchants of Qeynos will like you better."},
+   {"do": "Give the last note to Astaed Wemor", "at": [["Astaed Wemor", "qeynos2", [-175, -471]]], "give": ["Note to the Temple of Life"], "get": ["A better name with the Temple of Life"]}
+  ] }
+ ],
+ "unsure": "The wiki lacks parts of the talk, the name of the last note and what else you may get."
+}

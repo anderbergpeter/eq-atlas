@@ -1,0 +1,35 @@
+{
+ "id": "steel-warrior-initiation",
+ "name": "Steel Warrior Initiation",
+ "also": ["Brin Stolunger", "Axe Broadsmith", "Grahan Rothkar", "Steel Warrior Bracer"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "6+",
+ "era": "Classic",
+ "start": ["Brin Stolunger", "qeynos"],
+ "rewards": ["Steel Warrior Bracer"],
+ "source": "https://wiki.project1999.com/Steel_Warrior_Initiation",
+ "checked": "2026-12-30",
+ "about": "Four tests make a young fighter of Qeynos into a Steel Warrior: some hunting, a duel with a skeleton, and a lion in a locked pen.",
+ "parts": [
+  { "title": "The sack", "steps": [
+   {"do": "Talk to Brin Stolunger", "at": [["Brin Stolunger", "qeynos", [81, -587]]], "say": ["Hail, Brin Stolunger", "I am a young steel warrior."], "get": ["Empty Arena Sack"], "note": "On the stands of the arena. Brin must like you at least a little."},
+   {"do": "Kill bats for five bat wings", "at": [["a giant bat", "qeytoqrg"], ["a bat", "qeytoqrg"]], "get": ["Bat Wing"]},
+   {"do": "Kill snakes for five snake scales", "at": [["a moss snake", "qeytoqrg"], ["a snake", "qeytoqrg"]], "get": ["Snake Scales"]},
+   {"do": "Combine the wings and scales in the sack in [Qeynos]", "at": [["", "qeynos", [81, -587]]], "give": ["Empty Arena Sack", "Bat Wing", "Snake Scales"], "get": ["Full Arena Sack"]},
+   {"do": "Give the full sack to Brin Stolunger", "at": [["Brin Stolunger", "qeynos", [81, -587]]], "give": ["Full Arena Sack"], "get": ["Note To Axe Broadsmith"], "note": "The Steel Warriors and the guards of Qeynos will like you better."}
+  ] },
+  { "title": "The test of the undead", "steps": [
+   {"do": "Give the note to Axe Broadsmith", "at": [["Axe Broadsmith", "qeytoqrg", [3773, 962]]], "say": ["Hail, Axe Broadsmith"], "give": ["Note To Axe Broadsmith"], "note": "By the lake in the north west of the hills."},
+   {"do": "Kill the strange skeleton", "at": [["a strange skeleton", "qeytoqrg", [3900, 860]]], "get": ["Axe's Skeleton Skull"], "note": "It comes on the other side of the pond."},
+   {"do": "Give the skull to Axe Broadsmith", "at": [["Axe Broadsmith", "qeytoqrg", [3773, 962]]], "give": ["Axe's Skeleton Skull"], "get": ["Letter of Recommendation From Axe"]},
+   {"do": "Give the letter to Brin Stolunger", "at": [["Brin Stolunger", "qeynos", [81, -587]]], "give": ["Letter of Recommendation From Axe"], "get": ["Note To Grahan Rothkar"]}
+  ] },
+  { "title": "The lion", "steps": [
+   {"do": "Give the note to Grahan Rothkar", "at": [["Grahan Rothkar", "qeynos", [-33, -470]]], "say": ["Hail, Grahan Rothkar"], "give": ["Note To Grahan Rothkar"], "get": ["Pen Key # 5"], "note": "Under the arena. The key fits a pen on the left along the wall."},
+   {"do": "Kill the young lion in the pen", "at": [["a young lion", "qeynos", [-60, -440]]], "get": ["Arena Lion Skin"]},
+   {"do": "Give the lion skin to Grahan Rothkar", "at": [["Grahan Rothkar", "qeynos", [-33, -470]]], "give": ["Arena Lion Skin"], "get": ["Steel Warrior Bracer"], "note": "The Steel Warriors and the guards of Qeynos will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki has no exact place for the skeleton or the pen, so those two places are close to, not on, the spot."
+}

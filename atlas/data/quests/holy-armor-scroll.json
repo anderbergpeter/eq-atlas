@@ -1,0 +1,23 @@
+{
+ "id": "holy-armor-scroll",
+ "name": "Holy Armor Scroll",
+ "also": ["Daedet Losaren", "Beetle Eye Chest", "Kerra Isle beetle"],
+ "kind": "quest",
+ "classes": ["Cleric", "Paladin"],
+ "level": "2+",
+ "era": "Classic",
+ "start": ["Daedet Losaren", "qeynos"],
+ "rewards": ["Spell: Holy Armor"],
+ "source": "https://wiki.project1999.com/Holy_Armor_Scroll",
+ "checked": "2026-12-30",
+ "about": "The priest wants beetle eyes for his daily offering, four of the common kind and four from the isle of the catfolk. He pays with the spell itself.",
+ "parts": [
+  { "title": "Eight eyes", "steps": [
+   {"do": "Talk to Daedet Losaren", "at": [["Daedet Losaren", "qeynos", [-176, -544]]], "say": ["Hail, Daedet Losaren", "I wish the blessing of Holy Armor.", "What components?", "I will gather the required items.", "What are Kerra Isle Beetles?"], "get": ["Beetle Eye Chest"], "note": "In the Temple of Thunder. The temple must be at least indifferent to you."},
+   {"do": "Kill fire beetles for four eyes", "at": [["a fire beetle", "ecommons"], ["a fire beetle", "commons"]], "get": ["Fire Beetle Eye"]},
+   {"do": "Kill Kerra Isle beetles for four eyes", "at": [["a Kerra Isle beetle", "erudsxing", [-1200, 1315]]], "get": ["Kerra Isle Beetle Eye"], "note": "Level 2, but the catfolk on the island help them."},
+   {"do": "Combine the eight eyes in the chest in [Qeynos]", "at": [["", "qeynos", [-176, -544]]], "give": ["Beetle Eye Chest", "Fire Beetle Eye", "Kerra Isle Beetle Eye"], "get": ["Full Beetle Eye Chest"], "note": "Put the fire beetle eyes in first, and then one Kerra Isle eye in each of the four slots left."},
+   {"do": "Give the full chest to Daedet Losaren", "at": [["Daedet Losaren", "qeynos", [-176, -544]]], "give": ["Full Beetle Eye Chest"], "get": ["Spell: Holy Armor"], "note": "The Knights of Thunder and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "fleshy-orbs",
+ "name": "Fleshy Orbs",
+ "also": ["Priestess Caulria", "Lorme Tredore", "Odd Tumor", "Rabid wolf"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Priestess Caulria", "qeynos2"],
+ "rewards": ["Fine steel weapon", "5 gold and 12 silver"],
+ "source": "https://wiki.project1999.com/Fleshy_Orbs",
+ "checked": "2026-12-30",
+ "about": "Mad wolves and bears walk the hills of Qeynos, and in some of them there is a lump of flesh that should not be there. Somebody in Freeport would like to cut it open.",
+ "parts": [
+  { "title": "An odd lump", "steps": [
+   {"do": "Kill rabid wolves or [bears|1] for a fleshy orb", "at": [["a rabid wolf", "qeytoqrg"], ["a rabid grizzly", "qeytoqrg"], ["a rabid wolf", "qey2hh1"]], "get": ["Fleshy Orb"], "note": "Rare. It makes you easier to infect while you carry it."},
+   {"do": "Give the orb to Priestess Caulria", "at": [["Priestess Caulria", "qeynos2", [-133, -604]]], "give": ["Fleshy Orb"], "get": ["Fleshy Orb"], "note": "In the Temple of Life. You also get some gold and the orb back. Do not try while they are only indifferent, for then it is lost. The Temple of Life and the guards of Qeynos will like you better."},
+   {"do": "Give the orb to Lorme Tredore", "at": [["Lorme Tredore", "freportw", [151, -759]]], "give": ["Fleshy Orb"], "get": ["Fine steel weapon", "5 gold and 12 silver"], "note": "On the top floor of the Academy of Arcane Science. One weapon by chance."}
+  ] }
+ ],
+ "unsure": "One player got nothing in Freeport at apprehensive, another did."
+}

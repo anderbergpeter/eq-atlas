@@ -1,0 +1,23 @@
+{
+ "id": "tayla-ironforge",
+ "name": "Tayla Ironforge",
+ "also": ["Brohan Ironforge", "Mare X'Lottl", "Half Elf Maiden", "Klok's Seal", "Combine Short Sword"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "25+",
+ "era": "Kunark",
+ "start": ["Brohan Ironforge", "qeynos2"],
+ "rewards": ["Combine Short Sword"],
+ "source": "https://wiki.project1999.com/Tayla_Ironforge",
+ "checked": "2026-12-30",
+ "about": "The daughter of a smith in Qeynos was last seen near the forest of the dark elves. Somebody lost her in a game of cards, to an iksar.",
+ "parts": [
+  { "title": "Where Tayla is", "steps": [
+   {"do": "Talk to Brohan Ironforge", "at": [["Brohan Ironforge", "qeynos2", [107, -4]]], "say": ["Hail, Brohan Ironforge"], "optional": true, "note": "In the street by the castle."},
+   {"do": "Buy a jasper in [Neriak Third Gate]", "at": [["", "neriakc"]], "get": ["Jasper"], "note": "Next door to the Maiden's Fancy."},
+   {"do": "Give the jasper to Mare X`Lottl", "at": [["Mare X`Lottl", "neriakc", [856, -1464]]], "say": ["Hail, Mare X`Lottl", "Who is Tayla?"], "give": ["Jasper"], "get": ["Klok's Seal"], "note": "In the cellar of the Maiden's Fancy."},
+   {"do": "Give the seal to the Half Elf Maiden", "at": [["Half Elf Maiden", "cabeast", [418, -239]]], "give": ["Klok's Seal"], "get": ["A sealed letter"], "note": "Upstairs at the Haggle Baron, behind a locked door. The key does not exist here, so you must draw the maiden out with a pet or a spell through the door, and let the anger pass. Read more on the wiki first."},
+   {"do": "Give the letter to Brohan Ironforge", "at": [["Brohan Ironforge", "qeynos2", [107, -4]]], "give": ["A sealed letter"], "get": ["Combine Short Sword"], "note": "The guards and merchants of Qeynos will like you better."}
+  ] }
+ ]
+}

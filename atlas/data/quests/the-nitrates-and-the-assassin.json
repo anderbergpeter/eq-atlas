@@ -1,0 +1,30 @@
+{
+ "id": "the-nitrates-and-the-assassin",
+ "name": "The Nitrates and the Assassin",
+ "also": ["Gerael Woodone", "Linaya Sowlin", "Draze Slashyn", "Gash Flockwalker", "Raffel Minnmorn", "Unkempt Druids"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Gerael Woodone", "qrg"],
+ "rewards": ["6 platinum, 5 gold, 3 silver and 5 copper", "2 gold"],
+ "source": "https://wiki.project1999.com/The_Nitrates_and_the_Assassin",
+ "checked": "2026-12-30",
+ "about": "A flask to a farm on the plains, and suddenly somebody shouts outside the door. It turns out that the ambassador of Surefall Glade has a price on his head.",
+ "parts": [
+  { "title": "The flask", "steps": [
+   {"do": "Talk to Gerael Woodone", "at": [["Gerael Woodone", "qrg", [-177, -396]]], "say": ["Hail, Gerael Woodone", "I will deliver a flask."], "get": ["Flask of Nitrates"], "note": "In the hall of the druids."},
+   {"do": "Give the flask to Linaya Sowlin", "at": [["Linaya Sowlin", "qey2hh1", [-3740, -7644]]], "say": ["What note?", "What Unkempt Druids?"], "give": ["Flask of Nitrates"], "note": "In a farm house by the south edge of the plains. Surefall Glade and the guards of Qeynos will like you better."},
+   {"do": "Kill Draze Slashyn for the note", "at": [["Draze Slashyn", "qey2hh1", [-3740, -7644]]], "get": ["A Tattered Cloth Note"], "note": "Comes outside the house as soon as the flask is handed over."},
+   {"do": "Give the note to Gerael Woodone", "at": [["Gerael Woodone", "qrg", [-177, -396]]], "say": ["Who is Jale Phlintoes?", "Who are the Unkempt Druids?"], "give": ["A Tattered Cloth Note"], "get": ["A Tattered Cloth Note"], "note": "You get another note back."},
+   {"do": "Give the note to Captain Tillin", "at": [["Captain Tillin", "qeynos", [37, -512]]], "give": ["A Tattered Cloth Note"], "get": ["6 platinum, 5 gold, 3 silver and 5 copper"], "note": "By the arena. The guards and merchants of Qeynos will like you better."}
+  ] },
+  { "title": "The assassin", "steps": [
+   {"do": "Warn Gash Flockwalker", "at": [["Gash Flockwalker", "qeynos", [368, -87]]], "say": ["An assassin has been sent to kill you.", "What black wood chip?"], "note": "In a room in the Lion's Mane Inn, down the hall with the wanted poster. He also walks about."},
+   {"do": "Talk to Raffel Minnmorn", "at": [["Raffel Minnmorn", "qeynos", [330, -60]]], "say": ["Hail, Raffel Minnmorn", "Who is Gash Flockwalker?", "What special delivery?"], "note": "Comes outside the door of the inn after the warning. At the last question he attacks."},
+   {"do": "Kill Raffel Minnmorn for the wood chip", "at": [["Raffel Minnmorn", "qeynos", [330, -60]]], "get": ["Black Wood Chip"], "note": "Level 10, throws druid spells."},
+   {"do": "Give the wood chip to Gerael Woodone", "at": [["Gerael Woodone", "qrg", [-177, -396]]], "give": ["Black Wood Chip"], "get": ["2 gold"], "note": "Surefall Glade and the guards of Qeynos will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki has no exact place for Raffel, only outside the door of the inn. On the Green server players have seen no experience from the hand-ins."
+}

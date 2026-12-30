@@ -1,0 +1,22 @@
+{
+ "id": "blackburrow-stout-delivery",
+ "name": "Blackburrow Stout Delivery",
+ "also": ["Commander Kane", "Barn Bloodstone", "Mutt Rootlit", "Bayle List I"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Commander Kane", "qcat"],
+ "rewards": ["Bayle List I"],
+ "source": "https://wiki.project1999.com/Blackburrow_Stout_Delivery",
+ "checked": "2026-12-30",
+ "about": "The commander of the guard is seen in strange places at night. He wants a case of stout carried to a friend in Highpass, who has a list to give back.",
+ "parts": [
+  { "title": "The first list", "steps": [
+   {"do": "Talk to Commander Kane", "at": [["Commander Kane", "qcat", [357, -308]]], "say": ["Hail, Commander Kane", "The disease is spreading."], "get": ["Case of Blackburrow Stout"], "optional": "one", "note": "In the shrine under the city. The Bloodsabers must like you warmly."},
+   {"do": "Give the stout to Barn Bloodstone", "at": [["Barn Bloodstone", "highpass", [422, -60]]], "give": ["Case of Blackburrow Stout"], "get": ["Bayle List I"], "optional": "one", "note": "Outside the Golden Rooster. Barn must be at least indifferent to you. Note for Janam and Note for Rebby in Freeport help."},
+   {"do": "Kill Mutt Rootlit for the list", "at": [["Mutt Rootlit", "highpass", [422, -60]]], "get": ["Bayle List I"], "optional": "one", "note": "Level 5, stands beside Barn. The militia, the merchants of Freeport and Highpass will hate you for it."}
+  ] }
+ ],
+ "unsure": "The wiki does not write out what Commander Kane says."
+}

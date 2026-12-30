@@ -1,0 +1,23 @@
+{
+ "id": "poachers-head-surefall",
+ "name": "Poacher's Head Quest (Surefall Glade)",
+ "also": ["Gillarian Naelev", "Gnoll Poacher Head", "Rough Elm Recurve Bow"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Gillarian Naelev", "qrg"],
+ "rewards": ["Rough Elm Recurve Bow", "4 gold"],
+ "source": "https://wiki.project1999.com/Poacher's_Head_Quest_(Surefall_Glade)",
+ "checked": "2026-12-30",
+ "about": "Men and gnolls hunt the bears in the caves under Surefall Glade, and the rangers hunt them. They pay by the head.",
+ "parts": [
+  { "title": "In the caves", "steps": [
+   {"do": "Talk to Gillarian Naelev", "at": [["Gillarian Naelev", "qrg", [179, -36]]], "say": ["Hail, Gillarian Naelev", "What about poaching?", "I want to join the hunt."]},
+   {"do": "Kill a gnoll poacher for its head", "at": [["a gnoll poacher", "qrg", [221, -179]], ["a gnoll poacher", "qrg", [144, -415]]], "get": ["Gnoll Head"], "optional": "one", "note": "Behind the waterfall, or just past the false wall. About 7 minutes between them. The head is called Gnoll Poacher Head."},
+   {"do": "Give the gnoll head to Gillarian Naelev", "at": [["Gillarian Naelev", "qrg", [179, -36]]], "give": ["Gnoll Head"], "get": ["Rough Elm Recurve Bow"], "optional": "one", "note": "The bow or 7 gold. Surefall Glade and the guards of Qeynos will like you better."},
+   {"do": "Kill a poacher for his head", "at": [["a poacher", "qrg", [143, -419]], ["a poacher", "qrg", [221, -179]], ["Poacher Dell", "tox"]], "get": ["Poacher's Head"], "optional": "one", "note": "The poachers of Toxxulia Forest work too."},
+   {"do": "Give the poacher's head to Gillarian Naelev", "at": [["Gillarian Naelev", "qrg", [179, -36]]], "give": ["Poacher's Head"], "get": ["4 gold"], "optional": "one", "note": "Surefall Glade and the guards of Qeynos will like you better. Ask about the master poacher to go on to Talym Shoontar's Head."}
+  ] }
+ ]
+}

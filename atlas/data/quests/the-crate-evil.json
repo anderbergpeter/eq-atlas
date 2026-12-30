@@ -1,0 +1,21 @@
+{
+ "id": "the-crate-evil",
+ "name": "The Crate (evil)",
+ "also": ["Guard Weleth", "Lieutenant Dagarok", "Crate of Defective Arrows"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Guard Weleth", "qeynos2"],
+ "rewards": ["2 silver and 6 copper"],
+ "source": "https://wiki.project1999.com/The_Crate_(evil)",
+ "checked": "2026-12-30",
+ "about": "The same crate of bad arrows, but this time the paper goes to the lieutenant. He has been waiting for a reason.",
+ "parts": [
+  { "title": "Bad arrows", "steps": [
+   {"do": "Talk to Guard Weleth", "at": [["Guard Weleth", "qeynos2", [217, 206]]], "say": ["Hail, Guard Weleth", "What crate?", "I will take the crate of arrows."], "get": ["Crate of Defective Arrows"], "note": "Walks by the north gate. The guards of Qeynos must like you warmly or better."},
+   {"do": "Give the crate to Nesiff Tallaherd", "at": [["Nesiff Tallaherd", "qeynos", [440, -243]]], "say": ["Hail, Nesiff Tallaherd", "Who is Guard Weleth?"], "give": ["Crate of Defective Arrows"], "get": ["A Slip of Parchment"], "note": "In Nesiff's Wooden Weapons. The guards and merchants of Qeynos will like you better."},
+   {"do": "Give the parchment to Lieutenant Dagarok", "at": [["Lieutenant Dagarok", "qeynos2", [164, 245]]], "give": ["A Slip of Parchment"], "get": ["2 silver and 6 copper"], "note": "Walks near Crow's pub. Very strong, and attacks those the corrupt guards hate. The Circle of Unseen Hands will like you better, and the guards and merchants of Qeynos less."}
+  ] }
+ ]
+}

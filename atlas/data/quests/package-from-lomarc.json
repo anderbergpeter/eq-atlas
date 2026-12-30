@@ -1,0 +1,22 @@
+{
+ "id": "package-from-lomarc",
+ "name": "Package from Lomarc",
+ "also": ["Renux Herkanor", "Lomarc", "Kerran Doll", "Hanns Krieghor"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "3+",
+ "era": "Classic",
+ "start": ["Renux Herkanor", "qeynos2"],
+ "rewards": ["Experience and a better name with the Circle of Unseen Hands"],
+ "source": "https://wiki.project1999.com/Package_from_Lomarc",
+ "checked": "2026-12-30",
+ "about": "A small smuggler has come home from Odus and wants more money than agreed. The thieves of Qeynos send you with the payment, and it is not money.",
+ "parts": [
+  { "title": "The payment", "steps": [
+   {"do": "Talk to Renux Herkanor", "at": [["Renux Herkanor", "qeynos2", [31, 149]]], "say": ["Hail, Renux Herkanor", "Who is Lomarc?", "I will meet Lomarc"], "get": ["Lomarc's Payment"], "note": "In the hall of the rogues, under Crow's pub."},
+   {"do": "Give the payment to Lomarc", "at": [["Lomarc", "qeynos", [20, -48]]], "give": ["Lomarc's Payment"], "note": "Level 3, by the docks at night. In the daytime Den Magason walks there. Lomarc attacks you when the envelope is opened."},
+   {"do": "Kill Lomarc for the doll", "at": [["Lomarc", "qeynos", [20, -48]]], "get": ["Kerran Doll"]},
+   {"do": "Give the doll to Renux Herkanor", "at": [["Renux Herkanor", "qeynos2", [31, 149]]], "give": ["Kerran Doll"], "get": ["Experience and a better name with the Circle of Unseen Hands"], "note": "The Circle of Unseen Hands will like you better, and the guards and merchants of Qeynos less."}
+  ] }
+ ]
+}

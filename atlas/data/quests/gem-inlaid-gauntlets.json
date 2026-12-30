@@ -1,0 +1,27 @@
+{
+ "id": "gem-inlaid-gauntlets",
+ "name": "Gem Inlaid Gauntlets Quest",
+ "also": ["Umvera Dekash", "Tanned Split Paw Skin", "Tesch Val Compilation", "Pawbook", "Durkis Battlemore"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "30+",
+ "era": "Classic",
+ "start": ["Umvera Dekash", "qeynos2"],
+ "rewards": ["Gem Inlaid Gauntlets"],
+ "source": "https://wiki.project1999.com/Gem_Inlaid_Gauntlets_Quest",
+ "checked": "2026-12-30",
+ "about": "A librarian in a pub collects what the gnolls of the plains have written. For four rolls of skin and two long walks you get gloves that any class can wear.",
+ "parts": [
+  { "title": "The four rolls", "steps": [
+   {"do": "Talk to Umvera Dekash", "at": [["Umvera Dekash", "qeynos2", [36, 364]]], "say": ["Hail, Umvera Dekash", "I am interested in something other than spell scrolls", "I have something to offer", "I have the time to gather information for you"], "note": "In Crow's pub, in the room with the spell sellers."},
+   {"do": "Kill [Tesch gnolls] for skins 1, 2, 3 and 4", "at": [["a Tesch Mas gnoll", "southkarana", [-3119, 542]], ["a Tesch Mas gnoll", "paw"], ["an Ishva Lteth gnoll", "paw"]], "get": ["Tanned Split Paw Skin"], "note": "Level 25 to 33. Open each roll and look for the number: you need one of each."},
+   {"do": "Give the four skins to Umvera Dekash", "at": [["Umvera Dekash", "qeynos2", [36, 364]]], "give": ["Tanned Split Paw Skin"], "get": ["Tesch Val Compilation"]}
+  ] },
+  { "title": "Two walks", "steps": [
+   {"do": "Give the compilation to Jheron Felkis", "at": [["Jheron Felkis", "freporte", [67, -471]]], "give": ["Tesch Val Compilation"], "get": ["Pawbook"], "note": "On the third floor of Velith and Bardok's."},
+   {"do": "Give the book to Umvera Dekash", "at": [["Umvera Dekash", "qeynos2", [36, 364]]], "give": ["Pawbook"], "get": ["Note to Durkis"]},
+   {"do": "Give the note to Durkis Battlemore", "at": [["Durkis Battlemore", "butcher", [2072, 400]]], "say": ["Hail, Durkis Battlemore"], "give": ["Note to Durkis"], "get": ["Gem Inlaid Gauntlets"], "note": "In a guard house on the road from the docks, just before Kaladim."}
+  ] }
+ ],
+ "unsure": "The wiki does not give the real name of the note."
+}

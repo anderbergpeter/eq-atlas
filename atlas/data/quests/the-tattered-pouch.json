@@ -1,0 +1,21 @@
+{
+ "id": "the-tattered-pouch",
+ "name": "The Tattered Pouch",
+ "also": ["Raz The Rat Misk", "Crow", "Crow's Special Brew"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Raz The Rat Misk", "qeynos"],
+ "rewards": ["Crow's Special Brew", "3 to 5 gold"],
+ "source": "https://wiki.project1999.com/The_Tattered_Pouch",
+ "checked": "2026-12-30",
+ "about": "A beggar under the docks asks for gold, and then for a little more. The pouch he sells you is waited for in a pub on the other side of the city.",
+ "parts": [
+  { "title": "The pouch", "steps": [
+   {"do": "Give 3 gold to Raz The Rat Misk", "at": [["Raz The Rat Misk", "qeynos", [-345, 38]]], "say": ["Hail, Raz The Rat Misk"], "note": "Down by the water at the docks. The Circle of Unseen Hands will like you better, and the guards and merchants of Qeynos less."},
+   {"do": "Give 5 gold to Raz The Rat Misk", "at": [["Raz The Rat Misk", "qeynos", [-345, 38]]], "say": ["What favor?"], "get": ["Tattered Leather Pouch"]},
+   {"do": "Give the pouch to Crow", "at": [["Crow", "qeynos2", [88, 343]]], "say": ["Hail, Crow"], "give": ["Tattered Leather Pouch"], "get": ["Crow's Special Brew", "3 to 5 gold"], "note": "This is not the brew that Gharin wants. The Circle of Unseen Hands will like you better, and the guards and merchants of Qeynos less."}
+  ] }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "gnoll-paws",
+ "name": "Gnoll Paws",
+ "also": ["Corun Finisc", "a skulking gnoll", "Gnoll Paw"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Classic",
+ "start": ["Corun Finisc", "qrg"],
+ "rewards": ["2 gold, 9 silver and 8 copper"],
+ "source": "https://wiki.project1999.com/Gnoll_Paws",
+ "checked": "2026-12-30",
+ "about": "A gnoll sneaks about in the bear caves of Surefall Glade. It was thought to be broken for years, until one druid found the right paw.",
+ "parts": [
+  { "title": "The paw", "steps": [
+   {"do": "Talk to Corun Finisc", "at": [["Corun Finisc", "qrg", [67, -192]]], "say": ["Hail, Corun Finisc", "Who are the inhabitants?", "Who is destroying them?", "What gnolls?", "Reward?"], "note": "Runs past the hall of the druids."},
+   {"do": "Kill the skulking gnoll in the caves", "at": [["a skulking gnoll", "qrg", [144, -415]]], "get": ["Gnoll Paw"], "note": "Only this paw counts, not those from Blackburrow or Butcherblock."},
+   {"do": "Give the paw to Corun Finisc", "at": [["Corun Finisc", "qrg", [67, -192]]], "give": ["Gnoll Paw"], "get": ["2 gold, 9 silver and 8 copper"], "note": "Surefall Glade and the guards of Qeynos will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki has no exact place for the skulking gnoll. The mark is where the poachers of the caves appear."
+}

@@ -1,0 +1,21 @@
+{
+ "id": "temple-blankets",
+ "name": "Temple Blankets Quest",
+ "also": ["Chesgard Sydwen", "Rongol", "Tukk"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Chesgard Sydwen", "qeynos"],
+ "rewards": ["Food and a better name on the plains"],
+ "source": "https://wiki.project1999.com/Temple_Blankets_Quest",
+ "checked": "2026-12-30",
+ "about": "It gets cold in the rain on the plains. The temple sends blankets to those who pray to Karana.",
+ "parts": [
+  { "title": "A blanket", "steps": [
+   {"do": "Talk to Chesgard Sydwen", "at": [["Chesgard Sydwen", "qeynos", [-282, -495]]], "say": ["Hail, Chesgard Sydwen", "I am a citizen of Qeynos.", "I am a member of Thunder.", "I will deliver provisions to needy members."], "get": ["Temple Blankets"], "note": "In the Temple of Thunder."},
+   {"do": "Give the blanket to Rongol or [Tukk|1]", "at": [["Rongol", "qey2hh1", [-3706, -9290]], ["Tukk", "qey2hh1", [-3686, -7676]]], "say": ["Are you a follower of Karana?", "Do you require a temple blanket?"], "give": ["Temple Blankets"], "get": ["Food and a better name on the plains"], "note": "At the farms along the south edge of the plains."}
+  ] }
+ ],
+ "unsure": "The wiki does not list everyone who takes a blanket, nor exactly what you get."
+}

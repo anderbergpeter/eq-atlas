@@ -1,0 +1,20 @@
+{
+ "id": "wenbies-muffins",
+ "name": "Wenbie's Muffins",
+ "also": ["Guard Wenbie", "Brass Ring", "Muffin"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Guard Wenbie", "qeynos"],
+ "rewards": ["Brass Ring", "3 to 5 copper"],
+ "source": "https://wiki.project1999.com/Wenbie's_Muffins",
+ "checked": "2026-12-30",
+ "about": "A guard who walks all day gets hungry, and the bakery is on his way.",
+ "parts": [
+  { "title": "Muffins", "steps": [
+   {"do": "Buy muffins from Voleen Tassen", "at": [["Voleen Tassen", "qeynos", [-192, -266]]], "get": ["Muffin"], "note": "Any baker has them."},
+   {"do": "Give a muffin to Guard Wenbie", "at": [["Guard Wenbie", "qeynos", [117, -158]]], "say": ["Hail, Guard Wenbie"], "give": ["Muffin"], "get": ["Brass Ring", "3 to 5 copper"], "note": "Only in the daytime. One to four at a time, not in a pile. About one in ten gives the ring. The guards and merchants of Qeynos will like you better."}
+  ] }
+ ]
+}

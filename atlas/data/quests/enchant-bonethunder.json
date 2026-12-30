@@ -1,0 +1,21 @@
+{
+ "id": "enchant-bonethunder",
+ "name": "Enchant Bonethunder",
+ "also": ["Kasine Paegra", "Recharge the Bonethunder Staff"],
+ "kind": "quest",
+ "classes": ["Cleric", "Paladin"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Kasine Paegra", "qeynos"],
+ "rewards": ["Bonethunder Staff"],
+ "source": "https://wiki.project1999.com/Enchant_Bonethunder",
+ "checked": "2026-12-30",
+ "about": "The temple offers to fill the Bonethunder Staff with power again. The staff never runs dry on this server, so you only lose the money.",
+ "parts": [
+  { "title": "Do not do this", "steps": [
+   {"do": "Talk to Kasine Paegra", "at": [["Kasine Paegra", "qeynos", [-246, -477]]], "say": ["Will you please enchant bonethunder?"], "note": "In the Temple of Thunder."},
+   {"do": "Give the staff and 500 gold to Kasine Paegra", "at": [["Kasine Paegra", "qeynos", [-246, -477]]], "give": ["Bonethunder Staff"], "get": ["Bonethunder Staff"], "note": "You get the very same staff back."}
+  ] }
+ ],
+ "unsure": "The wiki calls it pointless here: what you give and what you get are the same."
+}

@@ -1,0 +1,21 @@
+{
+ "id": "rohands-brandy",
+ "name": "Rohand's Brandy",
+ "also": ["Captain Rohand", "Mermaid's Lure"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Captain Rohand", "qeynos"],
+ "rewards": ["Experience and a better name in Qeynos"],
+ "source": "https://wiki.project1999.com/Rohand's_Brandy",
+ "checked": "2026-12-30",
+ "about": "The old captain has been everywhere and tells about it, best with a brandy in his hand.",
+ "parts": [
+  { "title": "Brandy", "steps": [
+   {"do": "Talk to Captain Rohand", "at": [["Captain Rohand", "qeynos", [15, -40]]], "say": ["Hail, Captain Rohand", "What story?", "Tell me about Odus.", "Tell me about Faydwer.", "Tell me about Kunark."], "optional": true, "note": "In the Mermaid's Lure."},
+   {"do": "Buy brandy from Tasya Huntlan", "at": [["Tasya Huntlan", "qeynos", [259, -69]]], "get": ["Brandy"], "note": "In the inn just north of there."},
+   {"do": "Give the brandy to Captain Rohand", "at": [["Captain Rohand", "qeynos", [15, -40]]], "give": ["Brandy"], "get": ["Experience and a better name in Qeynos"], "note": "The merchants, the guards and Lord Bayle like you better, and also the shops and banks of Freeport. The Circle of Unseen Hands likes you much less."}
+  ] }
+ ]
+}

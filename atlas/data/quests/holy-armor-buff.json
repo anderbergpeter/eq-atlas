@@ -1,0 +1,19 @@
+{
+ "id": "holy-armor-buff",
+ "name": "Holy Armor Buff Quest",
+ "also": ["Daedet Losaren", "Blessing of Karana"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Daedet Losaren", "qeynos"],
+ "rewards": ["Holy Armor is cast on you"],
+ "source": "https://wiki.project1999.com/Holy_Armor_Buff_Quest",
+ "checked": "2026-12-30",
+ "about": "Ten gold to the temple, and Karana looks after you for a while.",
+ "parts": [
+  { "title": "A blessing", "steps": [
+   {"do": "Give 10 gold to Daedet Losaren", "at": [["Daedet Losaren", "qeynos", [-176, -544]]], "say": ["Hail, Daedet Losaren", "I wish the blessing of Holy Armor."], "get": ["Holy Armor is cast on you"], "note": "In the Temple of Thunder."}
+  ] }
+ ]
+}

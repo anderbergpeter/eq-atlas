@@ -1,0 +1,22 @@
+{
+ "id": "fresh-baked-muffins-qeynos",
+ "name": "Fresh Baked Muffins (Qeynos)",
+ "also": ["Karn Tassen", "Voleen Tassen", "Full Muffin Crate"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Karn Tassen", "qeynos"],
+ "rewards": ["A few gold"],
+ "source": "https://wiki.project1999.com/Fresh_Baked_Muffins_(Qeynos)",
+ "checked": "2026-12-30",
+ "about": "There is a famine, and the shelves of the bakery are empty. If you can bake, ten muffins in a crate help a little.",
+ "parts": [
+  { "title": "Ten muffins", "steps": [
+   {"do": "Talk to Karn Tassen", "at": [["Karn Tassen", "qeynos", [-165, -255]]], "say": ["Hail, Karn Tassen", "I am a baker.", "What muffin supply?"], "get": ["Muffin Crate"], "note": "In Voleen's bakery."},
+   {"do": "Bake ten muffins and combine them in the crate in [Qeynos]", "at": [["", "qeynos", [-180, -260]]], "give": ["Muffin Crate"], "get": ["Full Muffin Crate"], "note": "One in each slot, not in a pile. Bought muffins are not taken."},
+   {"do": "Give the full crate to Karn Tassen", "at": [["Karn Tassen", "qeynos", [-165, -255]]], "give": ["Full Muffin Crate"], "get": ["A few gold"], "note": "The guards and merchants of Qeynos will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki points to the one in Kaladim as the one that works, so this one may be broken."
+}

@@ -1,0 +1,21 @@
+{
+ "id": "blackburrow-stout-shipment",
+ "name": "Blackburrow Stout Shipment",
+ "also": ["McNeal Jocub", "Gnasher Furgutt", "Case of Blackburrow Stout"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["McNeal Jocub", "qeynos"],
+ "rewards": ["3 silver and 12 copper"],
+ "source": "https://wiki.project1999.com/Blackburrow_Stout_Shipment",
+ "checked": "2026-12-30",
+ "about": "The pub by the docks is running low on stout, and the brewer is a gnoll who comes down from the hills at night. Fetch the case, and ask no questions.",
+ "parts": [
+  { "title": "A case of stout", "steps": [
+   {"do": "Talk to McNeal Jocub", "at": [["McNeal Jocub", "qeynos", [-244, -261]]], "say": ["Hail, McNeal Jocub", "Running low on what?", "I will pick up the shipment."], "get": ["A tattered note"], "note": "In the back room of Fish's Ale."},
+   {"do": "Give the note to Gnasher Furgutt", "at": [["Gnasher Furgutt", "qeytoqrg", [1091, 518]]], "say": ["Hail, Gnasher Furgutt"], "give": ["A tattered note"], "get": ["Case of Blackburrow Stout"], "note": "A gnoll who walks in the hills now and then, at night. The Circle of Unseen Hands will like you better, and the guards and merchants of Qeynos less."},
+   {"do": "Give the case to McNeal Jocub", "at": [["McNeal Jocub", "qeynos", [-244, -261]]], "give": ["Case of Blackburrow Stout"], "get": ["3 silver and 12 copper"], "note": "The guards of Qeynos and the people of the Karanas will like you better."}
+  ] }
+ ]
+}

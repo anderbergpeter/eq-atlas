@@ -1,0 +1,21 @@
+{
+ "id": "nesiffs-statue",
+ "name": "Nesiff's Statue",
+ "also": ["Vesteri Nomanoi", "Nesiff Tallaherd", "Claim Check", "Statue of Tunare"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Vesteri Nomanoi", "qrg"],
+ "rewards": ["1 silver"],
+ "source": "https://wiki.project1999.com/Nesiff's_Statue",
+ "checked": "2026-12-30",
+ "about": "A gift for the leader of the druids stands ready in a shop in Qeynos. Somebody only has to go and get it.",
+ "parts": [
+  { "title": "The gift", "steps": [
+   {"do": "Talk to Vesteri Nomanoi", "at": [["Vesteri Nomanoi", "qrg", [-122, -302]]], "say": ["Hail, Vesteri Nomanoi", "What favor?"], "get": ["Claim Check"], "note": "In the hall of the druids."},
+   {"do": "Give the claim check to Nesiff Tallaherd", "at": [["Nesiff Tallaherd", "qeynos", [440, -243]]], "say": ["Hail, Nesiff Tallaherd"], "give": ["Claim Check"], "get": ["Wooden Statue"], "note": "In Nesiff's Wooden Weapons. The guards and merchants of Qeynos will like you better."},
+   {"do": "Give the statue to Vesteri Nomanoi", "at": [["Vesteri Nomanoi", "qrg", [-122, -302]]], "give": ["Wooden Statue"], "get": ["1 silver"], "note": "Surefall Glade and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "bear-hide-armor",
+ "name": "Bear Hide Armor",
+ "also": ["Bear-hide Boots", "Bear-hide Belt", "Bear-hide Cape"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "8+",
+ "era": "Classic",
+ "start": ["Chanda Miller", "qeytoqrg"],
+ "rewards": ["Bear-hide Belt", "Bear-hide Boots", "Bear-hide Cape"],
+ "source": "https://wiki.project1999.com/Bear_Hide_Armor",
+ "checked": "2026-12-30",
+ "about": "A shy tanner sits by a fire outside Surefall Glade and sews belts, boots and capes of bear skin. The better the skin, the better the piece.",
+ "parts": [
+  { "title": "Skin and gold", "steps": [
+   {"do": "Talk to Chanda Miller", "at": [["Chanda Miller", "qeytoqrg", [4995, 104]]], "say": ["Hail, Chanda Miller", "Baobob sent me", "I want some clothes"], "note": "By the fire outside Surefall Glade. They walk about, so wait if the fire is empty."},
+   {"do": "Kill [bears] for skins", "at": [["a brown bear", "qey2hh1"], ["a black bear", "misty"], ["a brown bear", "eastkarana"]], "get": ["Low Quality Bear Skin", "Medium Quality Bear Skin", "High Quality Bear Skin"], "note": "Good skins are rare. They can also be bought from other players."},
+   {"do": "Give a low quality skin and 5 gold to Chanda Miller for the belt", "at": [["Chanda Miller", "qeytoqrg", [4995, 104]]], "give": ["Low Quality Bear Skin"], "get": ["Bear-hide Belt"], "optional": "one"},
+   {"do": "Give a medium quality skin and 15 gold to Chanda Miller for the boots", "at": [["Chanda Miller", "qeytoqrg", [4995, 104]]], "give": ["Medium Quality Bear Skin"], "get": ["Bear-hide Boots"], "optional": "one"},
+   {"do": "Give a high quality skin and 21 gold to Chanda Miller for the cape", "at": [["Chanda Miller", "qeytoqrg", [4995, 104]]], "give": ["High Quality Bear Skin"], "get": ["Bear-hide Cape"], "optional": "one", "note": "Every piece also gives you a better name with the people of the Karanas and the guards of Qeynos."}
+  ] }
+ ]
+}
