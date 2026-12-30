@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-miners-guild-628",
+ "name": "Guild Summons - Miners Guild 628",
+ "also": ["Mater", "Kaladim Rogue", "Starting letter", "Small, Folded Note"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Mater", "kaladimb"],
+ "rewards": ["Ruined Miner's Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Miners_Guild_628",
+ "checked": "2026-12-30",
+ "about": "The letter a new rogue in Kaladim carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Mater", "at": [["Mater", "kaladimb", [564, 202]]], "say": ["Hail, Mater"], "give": ["Small, Folded Note"], "get": ["Ruined Miner's Tunic*"], "note": "Dwarves. Outside the bank. The Miners Guild 628 will like you better."}
+  ] }
+ ]
+}

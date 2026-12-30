@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-fortress-craknek",
+ "name": "Guild Summons - Fortress Craknek",
+ "also": ["Guntrik", "Oggok Warrior", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Guntrik", "oggok"],
+ "rewards": ["Mud Stained Skin Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Fortress_Craknek",
+ "checked": "2026-12-30",
+ "about": "The letter a new warrior in Oggok carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Guntrik", "at": [["Guntrik", "oggok", [26, 74]]], "say": ["Hail, Guntrik"], "give": ["A tattered note"], "get": ["Mud Stained Skin Tunic*"], "note": "Ogres. The Craknek Warriors and Clurg will like you better."}
+  ] }
+ ]
+}

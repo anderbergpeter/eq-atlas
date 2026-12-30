@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-greenblood-rock",
+ "name": "Guild Summons - Greenblood Rock",
+ "also": ["Zulort", "Oggok Shaman", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Zulort", "oggok"],
+ "rewards": ["Dirty Patched Fur Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Greenblood_Rock",
+ "checked": "2026-12-30",
+ "about": "The letter a new shaman in Oggok carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Zulort", "at": [["Zulort", "oggok", [630, 983]]], "say": ["Hail, Zulort"], "give": ["A tattered note"], "get": ["Dirty Patched Fur Tunic*"], "note": "Ogres. The Shamen of War will like you better."}
+  ] }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-dark-reflection-enchanter",
+ "name": "Guild Summons - Dark Reflection Enchanter",
+ "also": ["Rilgor Plegnog", "Ak'Anon Enchanter", "Starting letter", "Old Folded Letter"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Rilgor Plegnog", "akanon"],
+ "rewards": ["Dark Gold Felt Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Dark_Reflection_Enchanter",
+ "checked": "2026-12-30",
+ "about": "The letter a new enchanter in Ak'Anon carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Rilgor Plegnog", "at": [["Rilgor Plegnog", "akanon", [2024, -579]]], "say": ["Hail, Rilgor Plegnog"], "give": ["Old Folded Letter"], "get": ["Dark Gold Felt Robe*"], "note": "Gnomes who follow Bertoxxulous. In the Mines of Malfunction. The Dark Reflection will like you better."}
+  ] }
+ ]
+}

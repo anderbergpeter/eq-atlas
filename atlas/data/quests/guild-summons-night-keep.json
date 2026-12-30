@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-night-keep",
+ "name": "Guild Summons - Night Keep",
+ "also": ["Hukulk", "Grobb Shadow Knight", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Hukulk", "grobb"],
+ "rewards": ["Black and Green Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Night_Keep",
+ "checked": "2026-12-30",
+ "about": "The letter a new shadow knight in Grobb carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Hukulk", "at": [["Hukulk", "grobb", [507, -956]]], "say": ["Hail, Hukulk"], "give": ["A tattered note"], "get": ["Black and Green Tunic*"], "note": "Trolls. Night Keep, the Greenblood Knights and Da Bashers will like you better."}
+  ] }
+ ]
+}

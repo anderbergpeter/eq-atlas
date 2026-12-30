@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-temple-of-divine-light-cleric",
+ "name": "Guild Summons - Temple of Divine Light Cleric",
+ "also": ["Leraena Shelyrak", "Erudin Cleric", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Leraena Shelyrak", "erudnext"],
+ "rewards": ["Faded Silver Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Temple_of_Divine_Light_Cleric",
+ "checked": "2026-12-30",
+ "about": "The letter a new cleric in Erudin carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Leraena Shelyrak", "at": [["Leraena Shelyrak", "erudnext", [-640, -94]]], "say": ["Hail, Leraena Shelyrak"], "give": ["A tattered note"], "get": ["Faded Silver Tunic*"], "note": "Followers of Quellious. In the Temple of Divine Light. The Peace Keepers and the High Council will like you better."}
+  ] }
+ ]
+}

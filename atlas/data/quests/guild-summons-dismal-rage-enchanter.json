@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-dismal-rage-enchanter",
+ "name": "Guild Summons - Dismal Rage Enchanter",
+ "also": ["Konious Eranon", "Freeport Enchanter", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Konious Eranon", "freporte"],
+ "rewards": ["Old Stained Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Dismal_Rage_Enchanter",
+ "checked": "2026-12-30",
+ "about": "The letter a new enchanter in Freeport carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Konious Eranon", "at": [["Konious Eranon", "freporte", [-26, -261]]], "say": ["Hail, Konious Eranon"], "give": ["A tattered note"], "get": ["Old Stained Robe*"], "note": "Followers of Innoruuk. In the sewers. The Dismal Rage will like you better."}
+  ] }
+ ]
+}

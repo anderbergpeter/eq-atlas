@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-faydarks-champions",
+ "name": "Guild Summons - Faydark's Champions",
+ "also": ["Maesyn Trueshot", "Kelethin Ranger", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Ranger"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Maesyn Trueshot", "gfaydark"],
+ "rewards": ["Dirty Green Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Faydark's_Champions",
+ "checked": "2026-12-30",
+ "about": "The letter a new ranger in Kelethin carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Maesyn Trueshot", "at": [["Maesyn Trueshot", "gfaydark", [-462, 525]]], "say": ["Hail, Maesyn Trueshot"], "give": ["A tattered note"], "get": ["Dirty Green Tunic*"], "note": "Up in the trees, in the hall of the rangers. Faydark's Champions and the king will like you better."}
+  ] }
+ ]
+}

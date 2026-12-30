@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-hall-of-sorcery-enchanter",
+ "name": "Guild Summons - Hall of Sorcery Enchanter",
+ "also": ["Mespha Tevalian", "Qeynos Enchanter", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Mespha Tevalian", "qeynos"],
+ "rewards": ["Blue Training Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Hall_of_Sorcery_Enchanter",
+ "checked": "2026-12-30",
+ "about": "The letter a new enchanter in Qeynos carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Mespha Tevalian", "at": [["Mespha Tevalian", "qeynos", [320, -664]]], "say": ["Hail, Mespha Tevalian"], "give": ["A tattered note"], "get": ["Blue Training Robe*"], "note": "In the Hall of Sorcery, north east of the arena. The Order of Three and the guards will like you better."}
+  ] }
+ ]
+}

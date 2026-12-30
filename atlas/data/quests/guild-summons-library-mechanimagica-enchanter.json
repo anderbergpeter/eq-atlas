@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-library-mechanimagica-enchanter",
+ "name": "Guild Summons - Library Mechanimagica Enchanter",
+ "also": ["Juline Urncaller", "Ak'Anon Enchanter", "Starting letter", "Registration Letter"],
+ "kind": "quest",
+ "classes": ["Enchanter"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Juline Urncaller", "akanon"],
+ "rewards": ["Dirty Gold Felt Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Libary_Mechanimagica_Enchanter",
+ "checked": "2026-12-30",
+ "about": "The letter a new enchanter in Ak'Anon carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Juline Urncaller", "at": [["Juline Urncaller", "akanon", [1096, -978]]], "say": ["Hail, Juline Urncaller"], "give": ["Registration Letter"], "get": ["Dirty Gold Felt Robe*"], "note": "Gnomes who do not follow Bertoxxulous. In the Library Mechanimagica. The Eldritch Collective and the Gem Choppers will like you better."}
+  ] }
+ ]
+}

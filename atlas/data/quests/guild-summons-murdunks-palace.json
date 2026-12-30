@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-murdunks-palace",
+ "name": "Guild Summons - Murdunk's Palace",
+ "also": ["Soonog", "Oggok Shadow Knight", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Soonog", "oggok"],
+ "rewards": ["Green Stained Skin Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Murdunk's_Palace",
+ "checked": "2026-12-30",
+ "about": "The letter a new shadow knight in Oggok carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Soonog", "at": [["Soonog", "oggok", [335, -42]]], "say": ["Hail, Soonog"], "give": ["A tattered note"], "get": ["Green Stained Skin Tunic*"], "note": "Ogres. Keep the tunic: the Greenblood tunic quest asks for it. The Greenblood Knights and Clurg will like you better."}
+  ] }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "guild-summons-the-wind-spirits-song",
+ "name": "Guild Summons - The Wind Spirit's Song",
+ "also": ["Belious Naliedin", "Qeynos Bard", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Bard"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Belious Naliedin", "qeynos"],
+ "rewards": ["Brown Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_The_Wind_Spirit's_Song",
+ "checked": "2026-12-30",
+ "about": "The letter a new bard in Qeynos carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Belious Naliedin", "at": [["Belious Naliedin", "qeynos", [509, -141]]], "say": ["Hail, Belious Naliedin"], "give": ["A tattered note"], "get": ["Brown Tunic*"], "note": "In the hall of the bards. The League of Antonican Bards, the guards and the Knights of Truth will like you better."}
+  ] }
+ ],
+ "unsure": "The place on the wiki is that of the bards in Kelethin, so the place from the wiki's list of all summons is shown."
+}

@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-temple-of-marr-cleric",
+ "name": "Guild Summons - Temple of Marr Cleric",
+ "also": ["Tholius Quey", "Freeport Cleric", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Tholius Quey", "freportn"],
+ "rewards": ["White and Blue Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Temple_of_Marr_Cleric",
+ "checked": "2026-12-30",
+ "about": "The letter a new cleric in Freeport carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Tholius Quey", "at": [["Tholius Quey", "freportn", [140, 351]]], "say": ["Hail, Tholius Quey"], "give": ["A tattered note"], "get": ["White and Blue Tunic*"], "note": "North of the west gate. The militia will like you less. The Priests of Marr and the Knights of Truth will like you better."}
+  ] }
+ ]
+}

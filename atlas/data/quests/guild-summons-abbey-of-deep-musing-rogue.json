@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-abbey-of-deep-musing-rogue",
+ "name": "Guild Summons - Abbey of Deep Musing Rogue",
+ "also": ["Welno Tanboots", "Ak'Anon Rogue", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Rogue"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Welno Tanboots", "akanon"],
+ "rewards": ["Scuffed Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Abbey_of_Deep_Musing_Rogue",
+ "checked": "2026-12-30",
+ "about": "The letter a new rogue in Ak'Anon carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Welno Tanboots", "at": [["Welno Tanboots", "akanon", [1240, -598]]], "say": ["Hail, Welno Tanboots"], "give": ["A tattered note"], "get": ["Scuffed Tunic*"], "note": "Gnomes who do not follow Bertoxxulous. In the Abbey of Deep Musing. The Deep Muses and the Gem Choppers will like you better."}
+  ] }
+ ]
+}

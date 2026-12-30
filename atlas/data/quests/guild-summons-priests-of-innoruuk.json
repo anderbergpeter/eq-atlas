@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-priests-of-innoruuk",
+ "name": "Guild Summons - Priests of Innoruuk",
+ "also": ["Perrir Zexus", "Neriak Cleric", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Perrir Zexus", "neriakc"],
+ "rewards": ["Crimson Training Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Priests_of_Innoruuk",
+ "checked": "2026-12-30",
+ "about": "The letter a new cleric in Neriak carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Perrir Zexus", "at": [["Perrir Zexus", "neriakc", [408, -789]]], "say": ["Hail, Perrir Zexus"], "give": ["A tattered note"], "get": ["Crimson Training Tunic*"], "note": "Dark elves. By the spires. The Priests of Innoruuk and the king will like you better."}
+  ] }
+ ]
+}

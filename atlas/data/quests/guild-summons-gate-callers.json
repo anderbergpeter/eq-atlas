@@ -1,0 +1,20 @@
+{
+ "id": "guild-summons-gate-callers",
+ "name": "Guild Summons - Gate Callers",
+ "also": ["Markus Jaevins", "Erudin Magician", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Markus Jaevins", "erudnint"],
+ "rewards": ["Old Torn Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Gate_Callers",
+ "checked": "2026-12-30",
+ "about": "The letter a new magician in Erudin carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Markus Jaevins", "at": [["Markus Jaevins", "erudnint", [740, 890]]], "say": ["Hail, Markus Jaevins"], "give": ["A tattered note"], "get": ["Old Torn Robe*"], "note": "In the tower of the Gate Callers, up from the blue stone above the fountain. The High Council of Erudin will like you better."}
+  ] }
+ ],
+ "unsure": "The list of all summons on the wiki has Crimson Hands and Gate Callers the other way round, but the letter itself names Markus Jaevins."
+}

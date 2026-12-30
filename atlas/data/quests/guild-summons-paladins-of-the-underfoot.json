@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-paladins-of-the-underfoot",
+ "name": "Guild Summons - Paladins of the Underfoot",
+ "also": ["Datur Nightseer", "Kaladim Paladin", "Starting letter", "Folded Parchment"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Datur Nightseer", "kaladimb"],
+ "rewards": ["Dusty Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Paladins_of_the_Underfoot",
+ "checked": "2026-12-30",
+ "about": "The letter a new paladin in Kaladim carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Datur Nightseer", "at": [["Datur Nightseer", "kaladimb", [1337, 133]]], "say": ["Hail, Datur Nightseer"], "give": ["Folded Parchment"], "get": ["Dusty Tunic*"], "note": "Dwarves. In the hall of the paladins. The Clerics of Underfoot and the king will like you better."}
+  ] }
+ ]
+}

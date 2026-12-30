@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-temple-of-life-cleric",
+ "name": "Guild Summons - Temple of Life Cleric",
+ "also": ["Priestess Jahnda", "Qeynos Cleric", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Priestess Jahnda", "qeynos2"],
+ "rewards": ["Faded Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Temple_of_Life_Cleric",
+ "checked": "2026-12-30",
+ "about": "The letter a new cleric in Qeynos carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Priestess Jahnda", "at": [["Priestess Jahnda", "qeynos2", [-59, -678]]], "say": ["Hail, Priestess Jahnda"], "give": ["A tattered note"], "get": ["Faded Tunic*"], "note": "Followers of Rodcet Nife. The Priests of Life, the Knights of Thunder and the guards will like you better."}
+  ] }
+ ]
+}

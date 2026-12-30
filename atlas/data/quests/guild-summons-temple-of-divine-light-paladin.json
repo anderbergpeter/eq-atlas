@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-temple-of-divine-light-paladin",
+ "name": "Guild Summons - Temple of Divine Light Paladin",
+ "also": ["Depnar Bulrious", "Erudin Paladin", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Depnar Bulrious", "erudnext"],
+ "rewards": ["Faded Silver Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Temple_of_Divine_Light_Paladin",
+ "checked": "2026-12-30",
+ "about": "The letter a new paladin in Erudin carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Depnar Bulrious", "at": [["Depnar Bulrious", "erudnext", [-643, -41]]], "say": ["Hail, Depnar Bulrious"], "give": ["A tattered note"], "get": ["Faded Silver Tunic*"], "note": "Followers of Quellious. In the Temple of Divine Light. The Peace Keepers and the High Council will like you better."}
+  ] }
+ ]
+}

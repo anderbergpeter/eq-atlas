@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-dark-reflection-necromancer",
+ "name": "Guild Summons - Dark Reflection Necromancer",
+ "also": ["Eonis Mournunder", "Ak'Anon Necromancer", "Starting letter", "Stained Letter"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Eonis Mournunder", "akanon"],
+ "rewards": ["Dark Gold Felt Robe*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Dark_Reflection_Necromancer",
+ "checked": "2026-12-30",
+ "about": "The letter a new necromancer in Ak'Anon carries from the first moment. Take it to the head of the guild, and you get your first robe.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Eonis Mournunder", "at": [["Eonis Mournunder", "akanon", [2100, -407]]], "say": ["Hail, Eonis Mournunder"], "give": ["Stained Letter"], "get": ["Dark Gold Felt Robe*"], "note": "Gnome necromancers. In the Mines of Malfunction. The Dark Reflection will like you better."}
+  ] }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-dismal-rage-warrior",
+ "name": "Guild Summons - Dismal Rage Warrior",
+ "also": ["Brutol Rhaksen", "Freeport Warrior", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Brutol Rhaksen", "freporte"],
+ "rewards": ["Faded Crimson Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Dismal_Rage_Warrior",
+ "checked": "2026-12-30",
+ "about": "The letter a new warrior in Freeport carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Brutol Rhaksen", "at": [["Brutol Rhaksen", "freporte", [-22, -231]]], "say": ["Hail, Brutol Rhaksen"], "give": ["A tattered note"], "get": ["Faded Crimson Tunic*"], "note": "Followers of Innoruuk. In the sewers. The Dismal Rage will like you better."}
+  ] }
+ ]
+}

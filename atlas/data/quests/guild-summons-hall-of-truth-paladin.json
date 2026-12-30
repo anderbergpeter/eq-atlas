@@ -1,0 +1,19 @@
+{
+ "id": "guild-summons-hall-of-truth-paladin",
+ "name": "Guild Summons - Hall of Truth Paladin",
+ "also": ["Valeron Dushire", "Freeport Paladin", "Starting letter", "A tattered note"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Valeron Dushire", "freportn"],
+ "rewards": ["Faded Purple Tunic*"],
+ "source": "https://wiki.project1999.com/Guild_Summons_-_Hall_of_Truth_Paladin",
+ "checked": "2026-12-30",
+ "about": "The letter a new paladin in Freeport carries from the first moment. Take it to the head of the guild, and you get your first tunic.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Give the letter to Valeron Dushire", "at": [["Valeron Dushire", "freportn", [229, -183]]], "say": ["Hail, Valeron Dushire"], "give": ["A tattered note"], "get": ["Faded Purple Tunic*"], "note": "Across the river, in the Hall of Truth. The militia will like you less. The Priests of Marr, the Knights of Truth and the Steel Warriors will like you better."}
+  ] }
+ ]
+}
