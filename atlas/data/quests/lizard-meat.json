@@ -1,0 +1,21 @@
+{
+ "id": "lizard-meat",
+ "name": "Lizard Meat Quest",
+ "also": ["Kogna", "Lizard Meat"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Kogna", "oggok"],
+ "rewards": ["Rusty Two Handed Battle Axe"],
+ "source": "https://wiki.project1999.com/Lizard_Meat_Quest",
+ "checked": "2026-12-30",
+ "about": "Kogna thinks no one is as tough as Kogna. A young ogre who wants to be told otherwise can start with four pieces of lizard.",
+ "parts": [
+  { "title": "The meat", "steps": [
+   {"do": "Talk to Kogna", "at": [["Kogna", "oggok", [-71, -26]]], "say": ["Hail, Kogna", "I am a real tuff craknek"], "optional": true, "note": "In the warriors' guild, Fortress Craknek."},
+   {"do": "Kill lizard man broodlings for four pieces of meat", "at": [["a lizard man broodling", "feerrott"], ["a lizardman mystic", "feerrott"]], "get": ["Lizard Meat"], "note": "Level 1. Most of them have meat."},
+   {"do": "Give the meat to Kogna", "at": [["Kogna", "oggok", [-71, -26]]], "give": ["Lizard Meat"], "get": ["Rusty Two Handed Battle Axe"], "note": "Kogna must like you at least a little (amiable). Hand in things of one kind one by one, not in a stack. You also get experience and a better name with the Craknek warriors of Oggok. The Greenblood knights will like you less."}
+  ] }
+ ]
+}

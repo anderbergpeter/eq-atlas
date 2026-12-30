@@ -1,0 +1,25 @@
+{
+ "id": "hukulks-love",
+ "name": "Hukulk's Love",
+ "also": ["Hukulk", "Lynuga", "Guard Lumpin", "Ratraz", "Happy Love Bracers", "Helm of Hukulk"],
+ "kind": "quest",
+ "classes": ["Warrior", "Cleric", "Paladin", "Shadow Knight"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Hukulk", "grobb"],
+ "rewards": ["Helm of Hukulk"],
+ "source": "https://wiki.project1999.com/Hukulk's_Love",
+ "checked": "2026-12-30",
+ "about": "Hukulk once made a pair of green bracers for a troll named Lynuga. Now both Lynuga and the bracers are gone, and somebody in the city of the dark elves is to blame.",
+ "parts": [
+  { "title": "A broken heart", "steps": [
+   {"do": "Talk to Hukulk", "at": [["Hukulk", "grobb", [507, -956]]], "say": ["Hail, Hukulk", "Me no make fun - me want Helm of Hukulk", "Yas Meez make deal with Hukulk"], "optional": true, "note": "In the shadow knights' guild, Night Keep. Hukulk has to like you well."},
+   {"do": "Talk to Lynuga", "at": [["Lynuga", "innothule", [-181, -340]]], "say": ["Hail, Lynuga", "What yooz do wit Happy Love Bracers ?"], "optional": true, "note": "Walks around in the swamp outside Guk. Level 32: do not start a fight."}
+  ] },
+  { "title": "Two trolls in Neriak", "steps": [
+   {"do": "Kill Guard Lumpin", "at": [["Guard Lumpin", "neriaka", [-557, -418]]], "get": ["Troll Head"], "note": "Level 18, in the foreign quarter. The trolls of Neriak will like you less."},
+   {"do": "Kill Ratraz", "at": [["Ratraz", "neriakc", [890, -1424]]], "get": ["Happy Love Bracers"], "note": "Level 19, guards the Maiden's Fury in the Third Gate. Ratraz has a head too, but it is the wrong one: put it away or destroy it. The merchants and guards of Neriak will like you less."},
+   {"do": "Give the head and the bracers to Hukulk", "at": [["Hukulk", "grobb", [507, -956]]], "give": ["Troll Head", "Happy Love Bracers"], "get": ["Helm of Hukulk"], "note": "It must be the head of Lumpin. If Hukulk does not like you well enough you lose the things and get nothing. You also get experience and a better name with the shadow knights of Grobb."}
+  ] }
+ ]
+}

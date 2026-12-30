@@ -1,0 +1,22 @@
+{
+ "id": "bread-shipment-oggok",
+ "name": "The Bread Shipment (Feerrott)",
+ "also": ["Innkeep Morpa", "Bag of Bread Loaves", "Jarlen Meadowgreen"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Innkeep Morpa", "feerrott"],
+ "rewards": ["1 to 3 platinum"],
+ "source": "https://wiki.project1999.com/The_Bread_Shipment_(Feerrott)",
+ "checked": "2026-12-30",
+ "about": "The innkeeper in the jungle outside Oggok is out of bread. The baker on the plains is gone, so it must be taken from the goblins of Runnyeye.",
+ "parts": [
+  { "title": "The bread", "steps": [
+   {"do": "Talk to Innkeep Morpa", "at": [["Innkeep Morpa", "feerrott", [1144, -145]]], "say": ["Hail, Innkeep Morpa", "What problem?", "I can get you loaves of bread"], "optional": true, "note": "In the stone hut."},
+   {"do": "Kill [goblins and sporali] in Runnyeye", "at": [["a Pickclaw Ambushbaiter", "runnyeye"], ["a Sporali Miner", "runnyeye"]], "get": ["Bag of Bread Loaves"], "note": "Most kinds of Pickclaw goblins and sporali can have one, but not often. You can carry only one."},
+   {"do": "Give the bread to Innkeep Morpa", "at": [["Innkeep Morpa", "feerrott", [1144, -145]]], "give": ["Bag of Bread Loaves"], "get": ["1 to 3 platinum"], "note": "You also get experience and a better name with Clurg, the merchants and the guards of Oggok."}
+  ] }
+ ],
+ "unsure": "Morpa sends you to Jarlen Meadowgreen in South Karana. Jarlen was there only for a time, and the wiki says that the centaur is gone from the Blue and Green servers."
+}
