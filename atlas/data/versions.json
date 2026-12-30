@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.156",
+  "at": "2026-12-30T18:37Z",
+  "new": [
+   "The original look always shows the textures of the game untouched. Graphics no longer changes them, so moving the slider does not stutter, and the houses of Greater Faydark come up faster",
+   "A name that is both a sign on the map and somebody who stands there comes up once in the search, not twice, and has one sign in the world"
+  ]
+ },
+ {
   "v": "0.1.155",
   "at": "2026-12-30T18:28Z",
   "new": [
