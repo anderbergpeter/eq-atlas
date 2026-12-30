@@ -1,9 +1,9 @@
 // A dark elf in full plate, as Ambassador D'Vinn: blue black skin, white hair swept back, a breastplate with a ridge, plates on arms and legs, and a red
-// tabard from the belt. gear: `elf`, `sword`, `tabard`, `helm` (with horns, as Dragoon Szorn).
+// tabard from the belt. gear: `elf`, `sword`, `scythe`, `tabard`, `helm` (with horns, as Dragoon Szorn).
 import { add, sub, mul, norm, lerp, clamp, smooth, ball, egg, limb, tube, ring, frame } from '../sculpt.mjs';
 import { man, sweep, over, X, both } from './folkkit.mjs';
 import { fb, wear, front, line, belt, boots, cuff, robe, folds } from './wearkit.mjs';
-import { ready, sword } from './gripkit.mjs';
+import { down, ready, sword } from './gripkit.mjs';
 export default () => {
   const B = man('person-knight', { hands: false, face: { ear: .85, point: .2, cheek: 1.2, brow: 1.2, slant: .6, jaw: .95, nose: 1.0, noseW: .85, open: .018 }, elf: 1.05, iris: [.62, .10, .08], make: { brows: .3, hollow: .5 }, lip: [.8, .7, .8], slots: {
     skin: { c: '#1e3450', kind: 'flesh', grain: 2.6 }, hair: { c: '#c8ccd2', kind: 'hair' }, plate: { c: '#6e6c48', kind: 'metal', rough: .40, grain: 1.6 }, greave: { c: '#6e6c48', kind: 'metal', rough: .40, grain: 1.6 }, edge: { c: '#9a946a', kind: 'metal', rough: .30 }, under: { c: '#1a1a1c', kind: 'mail', grain: 1.2 }, cloth: { c: '#7c1210', kind: 'cloth', grain: 1.6 }, leather: { c: '#2c1c12', kind: 'leather' }, steel: { c: '#a4a8ae', kind: 'metal', rough: .3 } },
@@ -21,12 +21,16 @@ export default () => {
   boots(B.gr, B, { top: .80, r: [.150, .150], L: .96, toe: [.135, .090, .22] }); B.gr.paint = P.paint = (p) => { const v = 1.30 + .70 * fb(p, 4), r = smooth(.60, .78, fb(p, 7, 3)); return [v * (1 - .22 * r), v * (1 - .30 * r), v * (1 - .36 * r)]; }; // brighter than the stuff's own colour: steel mirrors, it does not shine back
   for (const pts of [[[-.36, 5.33], [-.20, 5.16], [0, 5.11], [.20, 5.16], [.36, 5.33]], [[-.50, 4.16], [-.25, 4.10], [0, 4.04], [.25, 4.10], [.50, 4.16]], [[-.34, 4.86], [-.12, 4.62], [0, 4.40], [.12, 4.62], [.34, 4.86]]]) E.add(line(P, pts, .020, { k: 5 }), 'chest'); E.paint = wear(6, 1.2, .6);
   // gauntlets
-  const Ga = B.piece('gauntlets', { cell: .019, slot: 'plate', tris: [3600, 720], soft: .04, k: .02 }); B.hands(Ga, null, .64, 1.18, [.75, 1.0], 0, { hold: { sword: { h: .036, carry: ready() } } }); both((q, z) => { const e = X(q, J.el), w = X(q, J.wr); Ga.add(limb(lerp(e, w, .84), w, .128, .098), 'farm' + z, .03); }); Ga.paint = wear(8, 1.0, .9);
+  const Ga = B.piece('gauntlets', { cell: .019, slot: 'plate', tris: [3600, 720], soft: .04, k: .02 }); B.hands(Ga, null, .64, 1.18, [.75, 1.0], 0, { hold: { sword: { h: .036, carry: ready() }, scythe: { h: .042, want: [-.04, 1, .12], carry: ready(-.75) } } }); both((q, z) => { const e = X(q, J.el), w = X(q, J.wr); Ga.add(limb(lerp(e, w, .84), w, .128, .098), 'farm' + z, .03); }); Ga.paint = wear(8, 1.0, .9);
   const Le = B.piece('belt', { cell: .017, slot: 'leather', tris: [1400, 280], k: 0 }); belt(Le, 3.62, .525, .060, .030, .90); E.add(ring([0, 3.60, .515], [0, 0, 1], .075, .020), 'root');
   const Ta = B.piece('tabard', { cell: .022, slot: 'cloth', tris: [2200, 440], soft: .07, part: 'tabard' }); robe(Ta, { y1: 3.60, y0: 1.60, w: [.58, .66], d: [.60, .66], th: .020, folds: .03, n: 13 }); Ta.keep((x, y, z) => Math.abs(x) - .25 - .04 * smooth(3.4, 1.8, y)); Ta.paint = folds(17, .62, .6, .30);
   // a helmet with two horns that stand up from the brow
   { const T = B.T, H = B.piece('helm', { cell: .017, slot: 'plate', tris: [3400, 640], soft: .03, k: .01, part: 'helm' }), G = B.piece('helm-horns', { cell: .013, slot: 'edge', tris: [1600, 300], k: 0, part: 'helm' }), a = T.egg([0, .13, -.07], [.375, .405, .445]), b = T.egg([0, .13, -.07], [.345, .375, .415]); H.add((x, y, z) => Math.max(a(x, y, z), -b(x, y, z), T([0, -.20, 0])[1] - y), 'head').add(T.limb([0, .10, -.10], [0, -.30, -.16], .34, .32), 'head', .02).cut(T.limb([0, .10, -.10], [0, -.60, -.16], .315, .30), 0).cut(T.egg([0, -.16, .36], [.225, .285, .30]), .01).add(T.tube([[0, .42, .27], [0, .22, .365], [0, -.02, .385]], [.045, .036, .026], { n: 12 }), 'head', .01); H.paint = P.paint;
     G.add(T.tube([[-.24, .02, .27], [-.17, .15, .335], [0, .20, .372], [.17, .15, .335], [.24, .02, .27]], .022, { n: 18 }), 'head'); for (const q of [-1, 1]) G.add(T.tube([[q * .15, .40, .18], [q * .23, .56, .20], [q * .235, .72, .17], [q * .19, .86, .12]], [.070, .056, .036, .004], { n: 16 }), 'head'); G.paint = E.paint; }
   sword(B, B.grip.swordR, { L: 2.35, w: .068, guard: .22, tip: .30 });
+  // a scythe as tall as the man and a head more, its foot on the ground and the blade forward over the head
+  { const G = B.grip.scytheR, at = (t) => G.at(t), W = B.piece('haft', { cell: .018, slot: 'leather', tris: [1000, 200], k: 0, part: 'scythe' }), A = B.piece('scythe', { cell: .015, slot: 'steel', tris: [1500, 300], k: .004, part: 'scythe' }), top = at(3.75), u = G.a, f = norm(sub(G.d, mul(u, G.d[0] * u[0] + G.d[1] * u[1] + G.d[2] * u[2]))), n = [u[1] * f[2] - u[2] * f[1], u[2] * f[0] - u[0] * f[2], u[0] * f[1] - u[1] * f[0]], p = (a, b) => add(top, add(mul(f, a), mul(u, b)));
+    W.add(tube([at(-down(G, .05)), at(-1), at(0), at(1.4), at(2.6), top], [.040, .043, .042, .044, .043, .040], { n: 28 }), 'handR'); W.paint = wear(6, .9, .8);
+    A.add(tube([p(-.16, .02), p(.40, .12), p(.95, .02), p(1.45, -.26), p(1.84, -.70)], [.10, .150, .135, .095, .005], { n: 26, flat: [n, .13] }), 'handR').add(ring(at(3.62), u, .054, .026), 'handR').add(ring(at(3.44), u, .052, .018), 'handR'); A.paint = wear(3, .8, .4); }
   return B;
 };
