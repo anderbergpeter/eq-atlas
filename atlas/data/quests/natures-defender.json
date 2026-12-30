@@ -1,0 +1,24 @@
+{
+ "id": "natures-defender",
+ "name": "Natures Defender",
+ "also": ["Guardian of Takish", "Corrupter of Life", "Nature's Defender"],
+ "kind": "quest",
+ "classes": ["Paladin"],
+ "level": "46+",
+ "era": "Velious",
+ "start": ["Guardian of Takish", "growthplane"],
+ "rewards": ["Natures Defender"],
+ "source": "https://wiki.project1999.com/Natures_Defender_Quest",
+ "checked": "2026-12-30",
+ "about": "A servant of hate has cut the skins off the animals of the Wakening Land. The guardian of the plane sends a knight after him.",
+ "parts": [
+  { "title": "Four remains", "steps": [
+   {"do": "Talk to Guardian of Takish", "at": [["Guardian of Takish", "growthplane", [-3508, 1208]]], "say": ["Hail, Guardian of Takish", "I am a knight", "I will assist you"], "note": "In the Plane of Growth. Stand so close that you are inside the guardian, or there is no answer. You must be amiable."},
+   {"do": "Kill the Corrupter of Life for the Fleshless Skull", "at": [["Corrupter of Life", "hateplane", [-527, -306]]], "get": ["Fleshless Skull"], "note": "In the Plane of Hate."},
+   {"do": "Kill a corrupted faun for the Corrupted Fauns Skin", "at": [["a corrupted faun", "wakening"]], "get": ["Corrupted Fauns Skin"], "note": "Around the tower to the Plane of Growth in the Wakening Land."},
+   {"do": "Kill a corrupted panther for the Corrupted Panther Skin", "at": [["a corrupted panther", "wakening", [-1243, -337]]], "get": ["Corrupted Panther Skin"]},
+   {"do": "Kill a corrupted unicorn for the Corrupted Unicorns Skin", "at": [["a corrupted unicorn", "wakening", [446, 1863]]], "get": ["Corrupted Unicorns Skin"]},
+   {"do": "Give all four to Guardian of Takish", "at": [["Guardian of Takish", "growthplane", [-3508, 1208]]], "give": ["Fleshless Skull", "Corrupted Fauns Skin", "Corrupted Panther Skin", "Corrupted Unicorns Skin"], "get": ["Natures Defender"], "note": "Only a high elf or half elf who follows Tunare can use the sword."}
+  ] }
+ ]
+}
