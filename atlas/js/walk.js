@@ -17,7 +17,7 @@ const TRUNK = { fir: .017, snowfir: .017, oak: .03, jungle: .026, palm: .024, wi
 /** the triangles of one mesh or two, in squares seen from above */
 class Grid {
   constructor(geos, box) {
-    this.g = geos.filter(Boolean).map((g) => { const a = g.getAttribute('aP'), m = g.getAttribute('aM'), il = a.isInterleavedBufferAttribute; return { P: il ? a.data.array : a.array, s: il ? a.data.stride : a.itemSize, o: il ? a.offset : 0, M: m?.array, I: g.index.array, lake: !m, of: g }; });
+    this.g = geos.filter(Boolean).map((g) => { const a = g.getAttribute('aP'), m = g.getAttribute('aM'), il = a.isInterleavedBufferAttribute; return { P: il ? a.data.array : a.array, s: il ? a.data.stride : a.itemSize, o: il ? a.offset : 0, M: m?.array, I: (g.userData.whole || g.index).array /* a lake is whole for the swimmer, also where the water of the original look is drawn in its place (oldground.js) */, lake: !m, of: g }; });
     let n = 0; for (const g of this.g) { g.t0 = n; n += g.I.length / 3; } this.n = n; this.K = new Uint8Array(n); this.seen = new Uint32Array(n); this.tick = 0; this.ready = false;
     this.x = box.min.x - 1; this.z = box.min.z - 1; const w = box.max.x + 1 - this.x, h = box.max.z + 1 - this.z; this.c = Math.max(16, Math.max(w, h) / 500); this.w = Math.ceil(w / this.c); this.h = Math.ceil(h / this.c); this.work = this._build();
   }

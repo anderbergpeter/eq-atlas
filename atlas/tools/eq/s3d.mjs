@@ -66,15 +66,15 @@ export function parseWLD(b) {
     if (memo.has(f.i)) return memo.get(f.i);
     const method = u32(f.o + 4);
     const r = i32(f.o + 20);
-    let tex = null, frames = [];
+    let tex = null, frames = [], ms = 0;
     let t = r ? ref(r) : null;
     if (t?.type === 0x05) t = ref(i32(t.o));
     if (t?.type === 0x04) {
-      const fl = u32(t.o); const cnt = u32(t.o + 4); let o = t.o + 8; if (fl & 4) o += 4; if (fl & 8) o += 4;
+      const fl = u32(t.o); const cnt = u32(t.o + 4); let o = t.o + 8; if (fl & 4) o += 4; if (fl & 8) { ms = u32(o); o += 4; } /* how long each picture is shown */
       for (let k = 0; k < cnt; k++) { const bf = ref(i32(o + k * 4)); if (bf?.type === 0x03) frames.push(bitmap(bf)); }
       tex = frames[0] ?? null;
     }
-    const m = { name: f.name, method, tex, frames: frames.length, invisible: method === 0 || !tex };
+    const m = { name: f.name, method, tex, frames: frames.length, ...(frames.length > 1 ? { pics: frames, ms } : {}), invisible: method === 0 || !tex };
     memo.set(f.i, m); return m;
   };
   const matList = (f) => { const c = u32(f.o + 4), out = []; for (let k = 0; k < c; k++) out.push(material(ref(i32(f.o + 8 + k * 4)))); return out; };
