@@ -21,7 +21,7 @@ const SHUT = new Set(['kael', 'wakening', 'cauldron', 'unrest', 'eastwastes']);
 // stays dry. The three deserts of Ro too: their hollows reach ninety feet under the sea, but none of them opens to it. So do the cellars of Castle Mistmoore, dug down to the height of the sea, and the streets of Qeynos, whose two halves lie level
 // and zones where also small and half open valleys are as deep as in the game: the gully in the south of the Great Divide, the pits of lava in the Skyfire Mountains
 const PITS = new Set(['greatdivide', 'skyfire', 'nektulos']);
-const BASIN = { mistmoore: () => 1, qeynos: () => 1, qeynos2: () => 1, innothule: () => 1, feerrott: () => 1, grobb: () => 1, nro: () => 1, oasis: () => 1, sro: () => 1, paineel: () => 1 /* the pit that the lower city stands in */, crushbone: () => 1 };
+const BASIN = { mistmoore: () => 1, qeynos: () => 1, qeynos2: () => 1, innothule: () => 1, feerrott: () => 1, grobb: () => 1, nro: () => 1, oasis: () => 1, sro: () => 1, paineel: () => 1 /* the pit that the lower city stands in */, crushbone: () => 1, halas: (x, z) => ss(26, 6, Math.hypot(Math.max(0, -376 - x, x + 330), Math.max(0, -346 - z, z + 322))) /* the yard before the hall of the shamans */ };
 // where such hollows come close to the beach they are filled up to it: the page knows only to some 128 feet where there is sea and where there is none
 const COAST = new Set(['nro', 'oasis']);
 // zones with dry land lying below the water line: the green lowland between Freeport and the desert
