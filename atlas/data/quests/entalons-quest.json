@@ -1,0 +1,22 @@
+{
+ "id": "entalons-quest",
+ "name": "Entalon's Quest",
+ "also": ["Entalon", "Scribblings", "Atheling Plague", "Jarldyn"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "40+",
+ "era": "Kunark",
+ "start": ["Entalon", "burningwood"],
+ "rewards": ["A trip to Atheling Plague"],
+ "source": "https://wiki.project1999.com/Entalon's_Quest",
+ "checked": "2026-12-30",
+ "about": "A worm that would rather eat you can be charmed into talking. It wants the scribblings of Jarldyn, and lies about what you get.",
+ "parts": [
+  { "title": "The scribblings", "steps": [
+   {"do": "Talk to Entalon", "at": [["Entalon", "burningwood", [3475, -2852]]], "say": ["Hail, Entalon", "What is your master's quest?"], "note": "Level 41. Must be charmed first. Gylton may be there instead."},
+   {"do": "Kill the wood elf pilgrim for the scribblings", "at": [["a pilgrim", "firiona", [-1456, -2498]]], "get": ["Scribblings"], "note": "Level 27. There are several kinds of pilgrims, and the wood elf is rare."},
+   {"do": "Kill stoneleer cockatrices for the plume", "at": [["a stoneleer cockatrice", "overthere"], ["a stoneleer cockatrice", "dreadlands"], ["a stoneleer cockatrice", "trakanon"]], "get": ["Stoneleer Emerald Plume"], "note": "Level 29 to 33."},
+   {"do": "Give both things to Entalon", "at": [["Entalon", "burningwood", [3475, -2852]]], "give": ["Scribblings", "Stoneleer Emerald Plume"], "get": ["A trip to Atheling Plague"], "note": "You are thrown to the sarnak lord Atheling Plague, level 34, at once."}
+  ] }
+ ]
+}

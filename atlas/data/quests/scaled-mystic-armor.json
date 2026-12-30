@@ -1,0 +1,81 @@
+{
+ "id": "scaled-mystic-armor",
+ "name": "Scaled Mystic Armor Quests",
+ "also": ["Zazlan Furscale", "Shezlie Furscale", "Shaman armor"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "20+",
+ "era": "Kunark",
+ "start": ["Shezlie Furscale", "cabeast"],
+ "rewards": ["Scaled Mystic Breastplate", "Scaled Mystic Greaves", "Scaled Mystic Gauntlets", "Scaled Mystic Helm", "Scaled Mystic Cloak", "Scaled Mystic Boots", "Scaled Mystic Bracers", "Scaled Mystic Vambraces"],
+ "source": "https://wiki.project1999.com/Scaled_Mystic_Armor_Quests",
+ "checked": "2026-12-30",
+ "about": "A pair in Cabilis makes armor for Iksar shamans. Each piece needs a plain banded one, a gem and two things from the wilds. Take them in the order you like.",
+ "parts": [
+  { "title": "Breastplate", "steps": [
+   {"do": "Talk to Shezlie Furscale", "at": [["Shezlie Furscale", "cabeast", [834, -367]]], "say": ["Oxyn sent me.", "What breastplate?"]},
+   {"do": "Kill the Raider Watchman for the glasses", "at": [["Raider Watchman", "timorous", [5793, 2571]]], "get": ["Watchman's Spectacles"], "note": "Level 19 to 21, behind the huts on the island of the ogres."},
+   {"do": "Buy Nectar of Isolation from Portik Grolam", "at": [["Portik Grolam", "timorous", [-11592, -2275]]], "get": ["Nectar of Isolation"], "note": "In the large stone rings. The way in is under water."},
+   {"do": "Buy a Star Ruby in [Cabilis]", "at": [["", "cabeast"]], "get": ["Star Ruby"], "note": "From a merchant who sells gems."},
+   {"do": "Get [Banded Mail] from a smith", "at": [["", "cabeast"]], "get": ["Banded Mail"], "note": "A smith makes it out of metal sheets. Players sell them too."},
+   {"do": "Give all of it to Shezlie Furscale", "at": [["Shezlie Furscale", "cabeast", [834, -367]]], "say": ["Payment"], "give": ["Banded Mail", "Star Ruby", "Watchman's Spectacles", "Nectar of Isolation"], "get": ["Scaled Mystic Breastplate"], "note": "End with the word below, and give the four things only after that."}
+  ] },
+  { "title": "Greaves", "steps": [
+   {"do": "Talk to Shezlie Furscale", "at": [["Shezlie Furscale", "cabeast", [834, -367]]], "say": ["Oxyn sent me.", "What greaves?"]},
+   {"do": "Kill sarnak recruits for the letter", "at": [["a sarnak recruit", "lakeofillomen", [-2647, 4882]]], "get": ["Sarnak Recruitment Letter"], "note": "Level 21 to 25, at the sarnak fort."},
+   {"do": "Kill an iksar exile for the head", "at": [["an iksar exile", "warslikswood", [537, 2431]], ["an iksar exile", "swampofnohope"], ["an iksar exile", "lakeofillomen"]], "get": ["Exiled Iksar Head"], "note": "Level 22 to 26."},
+   {"do": "Buy a Fire Emerald in [Cabilis]", "at": [["", "cabeast"]], "get": ["Fire Emerald"], "note": "From a merchant who sells gems."},
+   {"do": "Get [Banded Leggings] from a smith", "at": [["", "cabeast"]], "get": ["Banded Leggings"], "note": "A smith makes it out of metal sheets. Players sell them too."},
+   {"do": "Give all of it to Shezlie Furscale", "at": [["Shezlie Furscale", "cabeast", [834, -367]]], "say": ["Payment"], "give": ["Banded Leggings", "Fire Emerald", "Sarnak Recruitment Letter", "Exiled Iksar Head"], "get": ["Scaled Mystic Greaves"], "note": "End with the word below, and give the four things only after that."}
+  ] },
+  { "title": "Gauntlets", "steps": [
+   {"do": "Talk to Shezlie Furscale", "at": [["Shezlie Furscale", "cabeast", [834, -367]]], "say": ["Oxyn sent me.", "What gauntlets?"]},
+   {"do": "Kill venomous lampreys for the parchment", "at": [["a venomous lamprey", "swampofnohope", [1153, -2108]]], "get": ["Venomous Parchment"], "note": "Level 22 to 26."},
+   {"do": "Kill goblin warlords for the pen", "at": [["a goblin warlord", "lakeofillomen"]], "get": ["Warlord Drawing Pen"], "note": "Level 23 to 25."},
+   {"do": "Buy a Ruby in [Cabilis]", "at": [["", "cabeast"]], "get": ["Ruby"], "note": "From a merchant who sells gems."},
+   {"do": "Get [Banded Gauntlets] from a smith", "at": [["", "cabeast"]], "get": ["Banded Gauntlets"], "note": "A smith makes it out of metal sheets. Players sell them too."},
+   {"do": "Give all of it to Shezlie Furscale", "at": [["Shezlie Furscale", "cabeast", [834, -367]]], "say": ["Payment"], "give": ["Banded Gauntlets", "Ruby", "Venomous Parchment", "Warlord Drawing Pen"], "get": ["Scaled Mystic Gauntlets"], "note": "End with the word below, and give the four things only after that."}
+  ] },
+  { "title": "Helm", "steps": [
+   {"do": "Talk to Shezlie Furscale", "at": [["Shezlie Furscale", "cabeast", [834, -367]]], "say": ["Oxyn sent me.", "What helm?"]},
+   {"do": "Kill Bargynn for the digger", "at": [["Bargynn", "kurn", [-115, 264]]], "get": ["Bargynn's Digger"], "note": "Level 20, in the tunnels. Has either the digger or a torch."},
+   {"do": "Kill Gharg Oberbord for the drawings", "at": [["Gharg Oberbord", "fieldofbone", [2036, -20]], ["a skeletal jester", "fieldofbone", [1901, -47]], ["a servant of Sythrax", "fieldofbone", [1872, 203]]], "get": ["Sythrax Building Plans"], "note": "Level 26 to 31. The jesters always have them."},
+   {"do": "Buy a Sapphire in [Cabilis]", "at": [["", "cabeast"]], "get": ["Sapphire"], "note": "From a merchant who sells gems."},
+   {"do": "Get [Banded Helm] from a smith", "at": [["", "cabeast"]], "get": ["Banded Helm"], "note": "A smith makes it out of metal sheets. Players sell them too."},
+   {"do": "Give all of it to Shezlie Furscale", "at": [["Shezlie Furscale", "cabeast", [834, -367]]], "say": ["Payment"], "give": ["Banded Helm", "Sapphire", "Bargynn's Digger", "Sythrax Building Plans"], "get": ["Scaled Mystic Helm"], "note": "End with the word below, and give the four things only after that."}
+  ] },
+  { "title": "Cloak", "steps": [
+   {"do": "Talk to Zazlan Furscale", "at": [["Zazlan Furscale", "cabeast", [826, -332]]], "say": ["Oxyn sent me.", "What cloak?"]},
+   {"do": "Kill [forest giants] for the hammer", "at": [["a forest giant evergreen", "warslikswood", [-506, 1316]], ["a forest giant sapling", "warslikswood", [-951, 1335]]], "get": ["Forest Giant Hammer"], "note": "Level 17 to 27."},
+   {"do": "Kill charbone skeletons for a burnt bone", "at": [["a charbone skeleton", "lakeofillomen"], ["a charbone skeleton", "swampofnohope", [-2496, 705]]], "get": ["Worn Charbone"], "note": "Level 24."},
+   {"do": "Buy a Star Ruby in [Cabilis]", "at": [["", "cabeast"]], "get": ["Star Ruby"], "note": "From a merchant who sells gems."},
+   {"do": "Get [Banded Cloak] from a smith", "at": [["", "cabeast"]], "get": ["Banded Cloak"], "note": "A smith makes it out of metal sheets. Players sell them too."},
+   {"do": "Give all of it to Zazlan Furscale", "at": [["Zazlan Furscale", "cabeast", [826, -332]]], "say": ["Payment"], "give": ["Banded Cloak", "Star Ruby", "Forest Giant Hammer", "Worn Charbone"], "get": ["Scaled Mystic Cloak"], "note": "End with the word below, and give the four things only after that."}
+  ] },
+  { "title": "Boots", "steps": [
+   {"do": "Talk to Zazlan Furscale", "at": [["Zazlan Furscale", "cabeast", [826, -332]]], "say": ["Oxyn sent me.", "What boots?"]},
+   {"do": "Kill goblin spirit callers for the beads", "at": [["a goblin spirit caller", "warslikswood"], ["a goblin spirit caller", "lakeofillomen"]], "get": ["Spirit Caller Beads"], "note": "Level 22 to 24."},
+   {"do": "Kill a Kunark rhino for a hoof", "at": [["a Kunark rhino", "overthere"]], "get": ["Rhino Hoof"], "note": "Level 16 to 35."},
+   {"do": "Buy a Fire Emerald in [Cabilis]", "at": [["", "cabeast"]], "get": ["Fire Emerald"], "note": "From a merchant who sells gems."},
+   {"do": "Get [Banded Boots] from a smith", "at": [["", "cabeast"]], "get": ["Banded Boots"], "note": "A smith makes it out of metal sheets. Players sell them too."},
+   {"do": "Give all of it to Zazlan Furscale", "at": [["Zazlan Furscale", "cabeast", [826, -332]]], "say": ["Payment"], "give": ["Banded Boots", "Fire Emerald", "Spirit Caller Beads", "Rhino Hoof"], "get": ["Scaled Mystic Boots"], "note": "End with the word below, and give the four things only after that."}
+  ] },
+  { "title": "Bracers", "steps": [
+   {"do": "Talk to Zazlan Furscale", "at": [["Zazlan Furscale", "cabeast", [826, -332]]], "say": ["Oxyn sent me.", "What bracers?"]},
+   {"do": "Kill [coerced dwarves] for an implant", "at": [["a coerced dwarf", "dalnir"], ["a coerced gnome", "dalnir", [8, -917]]], "get": ["Coercion Implant"], "note": "Level 26 to 29. All who have been made to work there may have one."},
+   {"do": "Kill smoldering goo for the glue", "at": [["a smoldering goo", "dalnir"], ["a gyrating goo", "dalnir"]], "get": ["Gooey Adhesive"], "note": "Level 25 to 29."},
+   {"do": "Buy a Ruby in [Cabilis]", "at": [["", "cabeast"]], "get": ["Ruby"], "note": "From a merchant who sells gems."},
+   {"do": "Get [Banded Bracer] from a smith", "at": [["", "cabeast"]], "get": ["Banded Bracer"], "note": "A smith makes it out of metal sheets. Players sell them too."},
+   {"do": "Give all of it to Zazlan Furscale", "at": [["Zazlan Furscale", "cabeast", [826, -332]]], "say": ["Payment"], "give": ["Banded Bracer", "Ruby", "Coercion Implant", "Gooey Adhesive"], "get": ["Scaled Mystic Bracers"], "note": "End with the word below, and give the four things only after that."}
+  ] },
+  { "title": "Vambraces", "steps": [
+   {"do": "Talk to Zazlan Furscale", "at": [["Zazlan Furscale", "cabeast", [826, -332]]], "say": ["Oxyn sent me.", "What vambraces?"]},
+   {"do": "Kill the frenzied gnawer for the tail", "at": [["a frenzied gnawer", "kaesora"]], "get": ["Frenzied Gnawer Tail"], "note": "Level 37, at the back of the library by the stairs."},
+   {"do": "Kill a froglok repairer for the planks", "at": [["a froglok repairer", "swampofnohope", [-1034, -1587]]], "get": ["Froglok Treated Planks"], "note": "Level 20, in the huts of the froglok town."},
+   {"do": "Buy a Sapphire in [Cabilis]", "at": [["", "cabeast"]], "get": ["Sapphire"], "note": "From a merchant who sells gems."},
+   {"do": "Get [Banded Sleeves] from a smith", "at": [["", "cabeast"]], "get": ["Banded Sleeves"], "note": "A smith makes it out of metal sheets. Players sell them too."},
+   {"do": "Give all of it to Zazlan Furscale", "at": [["Zazlan Furscale", "cabeast", [826, -332]]], "say": ["Payment"], "give": ["Banded Sleeves", "Sapphire", "Frenzied Gnawer Tail", "Froglok Treated Planks"], "get": ["Scaled Mystic Vambraces"], "note": "End with the word below, and give the four things only after that."}
+  ] }
+ ],
+ "unsure": "The wiki gives the first and the last words you say, not the ones between. We have written the usual question for each piece."
+}

@@ -1,0 +1,21 @@
+{
+ "id": "cleric-spells-evil",
+ "name": "Cleric Spells (Evil)",
+ "also": ["Brinaa Darkpact", "Heroic Bond", "Sunskin", "Unswerving Hammer of Faith", "Word of Vigor"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "51+",
+ "era": "Kunark",
+ "start": ["Brinaa Darkpact", "overthere"],
+ "rewards": ["Spell: Heroic Bond", "Spell: Sunskin", "Spell: Unswerving Hammer of Faith", "Spell: Word of Vigor"],
+ "source": "https://wiki.project1999.com/Cleric_Spells_(Evil)",
+ "checked": "2026-12-30",
+ "about": "The same trade as in Firiona Vie, for clerics who are not welcome there.",
+ "parts": [
+  { "title": "One for another", "steps": [
+   {"do": "Talk to Brinaa Darkpact", "at": [["Brinaa Darkpact", "overthere", [2795, 2333]]], "say": ["Hail, Brinaa Darkpact", "I wish to help in the search."], "note": "In the circle of the casters in the outpost."},
+   {"do": "Find one of four scrolls in [the ruins of Kunark]", "at": [["", "sebilis"], ["", "charasis"], ["", "karnor"]], "get": ["Spell: Death Pact", "Spell: Reckoning", "Spell: Upheaval", "Spell: Yaulp IV"], "note": "Only one is needed. Strong monsters in the later parts of Kunark have them, and players sell them."},
+   {"do": "Give the scroll to Brinaa Darkpact", "at": [["Brinaa Darkpact", "overthere", [2795, 2333]]], "give": ["Spell: Death Pact", "Spell: Reckoning", "Spell: Upheaval", "Spell: Yaulp IV"], "get": ["Spell: Heroic Bond", "Spell: Sunskin", "Spell: Unswerving Hammer of Faith", "Spell: Word of Vigor"], "note": "You get one of the four, not one you choose."}
+  ] }
+ ]
+}

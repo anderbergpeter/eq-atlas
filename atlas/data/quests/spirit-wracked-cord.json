@@ -1,0 +1,23 @@
+{
+ "id": "spirit-wracked-cord",
+ "name": "Spirit Wracked Cord",
+ "also": ["Queen Velazul Di`zok", "Undead Dragon Sinew", "Spirit Wracked Urn"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "55+",
+ "era": "Velious",
+ "start": ["Queen Velazul Di`zok", "chardok"],
+ "rewards": ["Spirit Wracked Cord"],
+ "source": "https://wiki.project1999.com/Spirit_Wracked_Cord_Quest",
+ "checked": "2026-12-30",
+ "about": "The last gift of the sarnak, from the queen herself. It takes two raids, and gives a hundred hit points and quick hands.",
+ "parts": [
+  { "title": "For the queen", "steps": [
+   {"do": "Talk to Queen Velazul Di`zok", "at": [["Queen Velazul Di`zok", "chardok", [-1081, 990]]], "say": ["Hail, Queen Velazul Di`zok", "What service?", "What additional components?"], "note": "You must be an ally and have the Regal Band of Bathezid."},
+   {"do": "Kill Drusella Sathir for the urn", "at": [["Drusella Sathir", "charasis", [279, -534]]], "get": ["Spirit Wracked Urn"], "note": "Level 55. Not every time."},
+   {"do": "Kill Trakanon or a [sebilite juggernaut|1] for the sinew", "at": [["Trakanon", "sebilis"], ["a sebilite juggernaut", "sebilis", [-1558, -135]]], "get": ["Undead Dragon Sinew"], "note": "Trakanon has it about one time in three, the golems much more seldom."},
+   {"do": "Give urn, sinew and band to Queen Velazul Di`zok", "at": [["Queen Velazul Di`zok", "chardok", [-1081, 990]]], "give": ["Spirit Wracked Urn", "Undead Dragon Sinew", "Regal Band of Bathezid"], "get": ["Spirit Wracked Cord", "Regal Band of Bathezid"], "note": "You get the band back."}
+  ] }
+ ],
+ "unsure": "Came with the new Chardok, late in the time of Velious."
+}

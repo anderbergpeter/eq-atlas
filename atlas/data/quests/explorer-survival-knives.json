@@ -1,0 +1,22 @@
+{
+ "id": "explorer-survival-knives",
+ "name": "Explorer Survival Knives",
+ "also": ["Trooper Vaurk", "Explorer Survival Knife"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "30+",
+ "era": "Kunark",
+ "start": ["Trooper Vaurk", "lakeofillomen"],
+ "rewards": ["Experience and a better name"],
+ "source": "https://wiki.project1999.com/Explorer_Survival_Knives",
+ "checked": "2026-12-30",
+ "about": "Explorers from Firiona Vie have moved into a tower by the lake, and a trooper wants them out.",
+ "parts": [
+  { "title": "The tower", "steps": [
+   {"do": "Talk to Trooper Vaurk", "at": [["Trooper Vaurk", "lakeofillomen", [4576, -3095]]], "say": ["Hail, Trooper Vaurk", "I am here to assist"], "note": "Halfway between the gate and the lake.", "unsure": "Vaurk came to the game after Velious, and players have not seen this trooper on Project 1999."},
+   {"do": "Kill explorers for four knives", "at": [["an explorer", "lakeofillomen", [1740, 284]], ["a lead explorer", "lakeofillomen", [2000, 0]]], "get": ["Explorer Survival Knife"], "note": "Level 20 to 26, in the yellow tower. Elves and dwarves will like you less."},
+   {"do": "Give the four knives to Trooper Vaurk", "at": [["Trooper Vaurk", "lakeofillomen", [4576, -3095]]], "give": ["Explorer Survival Knife"], "get": ["Experience and a better name"], "note": "You also get experience and a better name in Cabilis."}
+  ] }
+ ],
+ "unsure": "Probably not on Project 1999, since the trooper was added later."
+}

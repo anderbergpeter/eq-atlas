@@ -1,0 +1,76 @@
+{
+ "id": "warrior-pikes",
+ "name": "Warrior Pike Quests",
+ "also": ["Partisan's Pike", "Militia's Pike", "Footman's Pike", "Soldier's Pike", "Trooper's Pike", "Legionnaire's Mancatcher", "Drill Master Vygan", "Drill Master Kyg", "War Baron Eator", "Memory of Sebilis", "Footman Moglok"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "1-40",
+ "era": "Kunark",
+ "start": ["Drill Master Vygan", "cabeast"],
+ "rewards": ["Partisan's Pike", "Militia's Pike", "Footman's Pike", "Soldier's Pike", "Trooper's Pike", "Legionnaire's Mancatcher"],
+ "source": "https://wiki.project1999.com/Warrior_Pike_Quests",
+ "checked": "2026-12-30",
+ "about": "The rank of an Iksar warrior is the pike on the back. Six of them can be made here, and from the third one you are the smith yourself.",
+ "parts": [
+  { "title": "Partisan", "steps": [
+   {"do": "Give your guild summons to Drill Master Vygan", "at": [["Drill Master Vygan", "cabeast", [-455, 30]]], "give": ["Guild Summons"], "get": ["Partisan's Pike"], "note": "In Fortress Talishan, the house of the warriors."}
+  ] },
+  { "title": "Militia", "steps": [
+   {"do": "Talk to Drill Master Vygan", "at": [["Drill Master Vygan", "cabeast", [-455, 30]]], "say": ["Hail, Drill Master Vygan", "What militia pike?", "I desire to upgrade the partisan pike"]},
+   {"do": "Kill the Froglok Escort", "at": [["Froglok Escort", "swampofnohope", [2670, 2521]]], "get": ["Froglok Escort Fife", "Bixie Berry Pie"], "note": "Level 5, south of the city along the road."},
+   {"do": "Give the pie to Klok Unlar", "at": [["Klok Unlar", "cabeast", [531, 162]]], "say": ["Hail, Klok Unlar", "What bixie berry pie?"], "give": ["Bixie Berry Pie"], "note": "Be ready to run out: the traitor comes at once."},
+   {"do": "Kill Bugrin the Gatherer", "at": [["Bugrin the Gatherer", "cabeast", [530, 160]]], "get": ["Iksar Head"], "note": "Level 3, right outside the shop. Runs away fast."},
+   {"do": "Give head, fife and pike to Drill Master Vygan", "at": [["Drill Master Vygan", "cabeast", [-455, 30]]], "give": ["Iksar Head", "Froglok Escort Fife", "Partisan's Pike"], "get": ["Militia's Pike"], "note": "You also get experience and a better name in Cabilis. The next pikes need the Geozite Tool, a quest of its own here."}
+  ] },
+  { "title": "Footman", "steps": [
+   {"do": "Talk to Drill Master Kyg", "at": [["Drill Master Kyg", "cabeast", [-425, -317]]], "say": ["Hail, Drill Master Kyg", "What footman pike?", "I will slay many beasts", "What weapons of our foes?"], "get": ["Footmans Pack"]},
+   {"do": "Kill froglok bounders for two javelins", "at": [["a froglok bounder", "swampofnohope", [-1064, 2477]]], "get": ["Froglok Bounder Javelin"], "note": "Level 8. Those who have one hold it."},
+   {"do": "Kill goblin hunters for two javelins", "at": [["a goblin hunter", "lakeofillomen"], ["a goblin hunter", "warslikswood"]], "get": ["Goblin Hunter Javelin"], "note": "Level 8 to 10."},
+   {"do": "Put the four javelins in the pack in [Cabilis]", "at": [["", "cabeast"]], "give": ["Froglok Bounder Javelin", "Goblin Hunter Javelin"], "get": ["Full Footman's Pack"], "note": "Press Combine."},
+   {"do": "Give pack and pike to Drill Master Kyg", "at": [["Drill Master Kyg", "cabeast", [-425, -317]]], "give": ["Full Footman's Pack", "Militia's Pike"], "get": ["Footman Head Plans"], "note": "You also get experience and a better name in Cabilis."},
+   {"do": "Forage Petrified Redwood in [Warsliks Woods]", "at": [["", "warslikswood"], ["a thorny succulent", "overthere"]], "get": ["Petrified Redwood"]},
+   {"do": "Buy a raw pike head, a hammer and an iron rod from Weaponsmith Grugl", "at": [["Weaponsmith Grugl", "cabeast", [-432, -33]]], "get": ["A Raw Pike Head", "Forging Hammer", "Iron Rod"], "note": "Outside the fort, near the forge."},
+   {"do": "Forge the head in [Cabilis]", "at": [["", "cabeast"]], "give": ["A Raw Pike Head", "Footman Head Plans", "Petrified Redwood", "Geozite Tool"], "get": ["Footman's Pike Head"], "note": "If it fails, tool and drawing come back."},
+   {"do": "Forge the pike in [Cabilis]", "at": [["", "cabeast"]], "give": ["Footman's Pike Head", "Iron Rod", "Forging Hammer"], "get": ["Footman's Pike"], "note": "Easy: cannot fail for long after 21 in smithing."}
+  ] },
+  { "title": "Soldier", "steps": [
+   {"do": "Talk to War Baron Eator", "at": [["War Baron Eator", "cabeast", [-658, -125]]], "say": ["Hail, War Baron Eator", "What memory of Sebilis?"]},
+   {"do": "Talk to Klok Poklon", "at": [["Klok Poklon", "cabeast", [913, -85]]], "say": ["Hail, Klok Poklon", "What memory of Sebilis?", "What steelhead gang?"], "note": "In the Tink 'N Babble.", "optional": true},
+   {"do": "Kill thick boned skeletons for two gems and a skull", "at": [["a thick boned skeleton", "kurn", [81, -49]]], "get": ["An Emerald", "A Sapphire", "Thick Iksar Skull"], "note": "Level 15, in the cellar. Each one has a different thing."},
+   {"do": "Crack the skull in a forge in [Cabilis]", "at": [["", "cabeast"]], "give": ["Thick Iksar Skull", "Forging Hammer"], "get": ["A Ruby"]},
+   {"do": "Give the three gems and the pike to War Baron Eator", "at": [["War Baron Eator", "cabeast", [-658, -125]]], "give": ["An Emerald", "A Sapphire", "A Ruby", "Footman's Pike"], "get": ["Soldier Head Plans"], "note": "You also get experience and a better name in Cabilis."},
+   {"do": "Forage a Gold Nugget in [Frontier Mountains]", "at": [["", "frontiermtns"]], "get": ["Gold Nugget"], "note": "The right one is Frontier Fool's Gold."},
+   {"do": "Buy a raw pike head, a hammer and an iron rod from Weaponsmith Grugl", "at": [["Weaponsmith Grugl", "cabeast", [-432, -33]]], "get": ["A Raw Pike Head", "Forging Hammer", "Iron Rod"], "note": "Outside the fort, near the forge."},
+   {"do": "Forge the head in [Cabilis]", "at": [["", "cabeast"]], "give": ["A Raw Pike Head", "Soldier Head Plans", "Gold Nugget", "Geozite Tool"], "get": ["Soldier's Pike Head"], "note": "If it fails, tool and drawing come back."},
+   {"do": "Forge the pike in [Cabilis]", "at": [["", "cabeast"]], "give": ["Soldier's Pike Head", "Iron Rod", "Forging Hammer"], "get": ["Soldier's Pike"], "note": "It is safe before 63 in smithing."}
+  ] },
+  { "title": "Trooper", "steps": [
+   {"do": "Talk to Drill Master Kyg", "at": [["Drill Master Kyg", "cabeast", [-425, -317]]], "say": ["What about Footman Moglok?", "I will assist Warlord Hikyg"], "get": ["A Sealed Note"]},
+   {"do": "Give the note to Footman Moglok", "at": [["Footman Moglok", "swampofnohope", [2810, 2884]]], "say": ["Hail, Footman Moglok"], "give": ["A Sealed Note"], "get": ["Froglok Head"], "note": "Sits in a corner of one of the houses at the gate. This is the first head."},
+   {"do": "Kill froglok outlanders for two more heads", "at": [["a froglok outlander", "swampofnohope", [836, -2879]]], "get": ["Froglok Head"], "note": "Level 18, near the waterfall in the east. The western one always comes. In the other place there is mostly a froglok gaz knight; kill it until an outlander is there."},
+   {"do": "Give the three heads and the pike to Warlord Hikyg", "at": [["Warlord Hikyg", "swampofnohope", [2632, 2989]]], "give": ["Froglok Head", "Soldier's Pike"], "get": ["Trooper Head Plans"], "note": "You also get experience and a better name in Cabilis."},
+   {"do": "Forage a Radiant Meteorite in [the Burning Woods]", "at": [["", "burningwood"]], "get": ["Radiant Meteorite"], "note": "Players sell it too."},
+   {"do": "Buy a raw pike head, a hammer and an iron rod from Weaponsmith Grugl", "at": [["Weaponsmith Grugl", "cabeast", [-432, -33]]], "get": ["A Raw Pike Head", "Forging Hammer", "Iron Rod"], "note": "Outside the fort, near the forge."},
+   {"do": "Forge the head in [Cabilis]", "at": [["", "cabeast"]], "give": ["A Raw Pike Head", "Trooper Head Plans", "Radiant Meteorite", "Geozite Tool"], "get": ["Trooper's Pike Head"], "note": "If it fails, tool and drawing come back."},
+   {"do": "Forge the pike in [Cabilis]", "at": [["", "cabeast"]], "give": ["Trooper's Pike Head", "Iron Rod", "Forging Hammer"], "get": ["Trooper's Pike"], "note": "It is safe at about 74 in smithing."}
+  ] },
+  { "title": "Legionnaire", "steps": [
+   {"do": "Talk to War Baron Eator", "at": [["War Baron Eator", "cabeast", [-658, -125]]], "say": ["I am a brave trooper of the empire"]},
+   {"do": "Talk to Warlord Geot", "at": [["Warlord Geot", "lakeofillomen", [5980, -6582]]], "say": ["Hail, Warlord Geot", "I am a trooper reporting for duty"], "get": ["Lake Garrison Pack"]},
+   {"do": "Kill sarnak legionnaires for four heads", "at": [["a sarnak legionnaire", "lakeofillomen", [-2647, 4882]]], "get": ["Tattooed Sarnak Head"], "note": "Level 22 to 24, at the sarnak fort."},
+   {"do": "Put the heads in the pack and give it to Warlord Geot", "at": [["Warlord Geot", "lakeofillomen", [5980, -6582]]], "give": ["Tattooed Sarnak Head"], "get": ["Legionnaire Recommendation"], "note": "Press Combine first."},
+   {"do": "Talk to Warlord Vyzer", "at": [["Warlord Vyzer", "warslikswood", [-1863, -885]]], "say": ["Hail, Warlord Vyzer", "I am a trooper reporting for duty"], "get": ["Woods Garrison Pack"]},
+   {"do": "Kill goblin warlords for four strings of beads", "at": [["a goblin warlord", "warslikswood"], ["a goblin warlord", "lakeofillomen"]], "get": ["Goblin Warlord Warbeads"]},
+   {"do": "Put the beads in the pack and give it to Warlord Vyzer", "at": [["Warlord Vyzer", "warslikswood", [-1863, -885]]], "give": ["Goblin Warlord Warbeads"], "get": ["Legionnaire Recommendation"], "note": "Press Combine first."},
+   {"do": "Talk to Warlord Hikyg", "at": [["Warlord Hikyg", "swampofnohope", [2632, 2989]]], "say": ["I am a trooper reporting for duty"], "get": ["Swamp Garrison Pack"]},
+   {"do": "Kill froglok krup guards for four shields", "at": [["a froglok krup guard", "swampofnohope", [-483, -1881]]], "get": ["Krup Warrior Guard"], "note": "Level 22, only in the froglok town, and rare."},
+   {"do": "Put the shields in the pack and give it to Warlord Hikyg", "at": [["Warlord Hikyg", "swampofnohope", [2632, 2989]]], "give": ["Krup Warrior Guard"], "get": ["Legionnaire Recommendation"], "note": "Press Combine first."},
+   {"do": "Give the three letters and the pike to War Baron Eator", "at": [["War Baron Eator", "cabeast", [-658, -125]]], "give": ["Legionnaire Recommendation", "Trooper's Pike"], "get": ["Legionnaire Crown Plans"], "note": "You also get experience and a better name in Cabilis."},
+   {"do": "Buy a raw crown, a hammer and a steel rod from Weaponsmith Grugl", "at": [["Weaponsmith Grugl", "cabeast", [-432, -33]]], "get": ["Raw Mancatcher Crown", "Forging Hammer", "Steel Rod"]},
+   {"do": "Buy a Peridot in [Cabilis]", "at": [["", "cabeast"]], "get": ["Peridot"], "note": "From a merchant who sells gems."},
+   {"do": "Forge the crown in [Cabilis]", "at": [["", "cabeast"]], "give": ["Raw Mancatcher Crown", "Legionnaire Crown Plans", "Peridot", "Geozite Tool"], "get": ["Legionnaire's Mancatcher Crown"]},
+   {"do": "Forge the mancatcher in [Cabilis]", "at": [["", "cabeast"]], "give": ["Legionnaire's Mancatcher Crown", "Steel Rod", "Forging Hammer"], "get": ["Legionnaire's Mancatcher"], "note": "Hard: the wiki thinks it is safe first at about 170 in smithing. If it fails you get the crown back."}
+  ] }
+ ],
+ "unsure": "Three more pikes were finished years later and are not on Project 1999."
+}

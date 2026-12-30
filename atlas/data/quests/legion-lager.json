@@ -1,0 +1,21 @@
+{
+ "id": "legion-lager",
+ "name": "Legion Lager Quest",
+ "also": ["Trooper Neozite"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Trooper Neozite", "cabwest"],
+ "rewards": ["Experience and coin"],
+ "source": "https://wiki.project1999.com/Legion_Lager_Quest",
+ "checked": "2026-12-30",
+ "about": "A thirsty trooper at the western gate. The trooper may have been taken out of the game long ago.",
+ "parts": [
+  { "title": "The bottle", "steps": [
+   {"do": "Get a Legion Lager from [a brewer]", "at": [["", "cabwest"]], "get": ["Legion Lager"], "note": "Players brew it."},
+   {"do": "Give the lager to Trooper Neozite", "at": [["Trooper Neozite", "cabwest"]], "give": ["Legion Lager"], "get": ["Experience and coin"], "note": "Inside the gate to Warsliks Woods.", "unsure": "Nobody knows for sure where Neozite stands, or if Neozite is on Project 1999 at all."}
+  ] }
+ ],
+ "unsure": "The wiki says the trooper was possibly removed from the game."
+}

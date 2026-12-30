@@ -1,0 +1,22 @@
+{
+ "id": "erudite-prisoners",
+ "name": "Erudite Prisoners",
+ "also": ["erudite prisoner", "captured erudite", "Jailer Mkrarrg", "Bronze Shackle Key"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "10+",
+ "era": "Velious",
+ "start": ["an erudite prisoner", "warrens"],
+ "rewards": ["Experience"],
+ "source": "https://wiki.project1999.com/Erudite_Prisoners",
+ "checked": "2026-12-30",
+ "about": "Two erudites sit in chains in the Warrens. One is angry, the other tries to charm you, and both want the same key.",
+ "parts": [
+  { "title": "The key", "steps": [
+   {"do": "Talk to the erudite prisoner", "at": [["an erudite prisoner", "warrens", [303, -1009]]], "say": ["Hail, an erudite prisoner"]},
+   {"do": "Kill Jailer Mkrarrg", "at": [["Jailer Mkrarrg", "warrens", [219, -720]]], "get": ["Bronze Shackle Key"], "note": "Level 15. Can have several keys."},
+   {"do": "Give the key to the erudite prisoner", "at": [["an erudite prisoner", "warrens", [303, -1009]], ["a captured erudite", "warrens"]], "give": ["Bronze Shackle Key"], "get": ["Experience"], "note": "Either of the two will do."}
+  ] }
+ ],
+ "unsure": "The game says that the heretics and the guards of Erudin like you better, but the wiki thinks that nothing really changes."
+}

@@ -1,0 +1,22 @@
+{
+ "id": "bread-shipment-qeynos",
+ "name": "The Bread Shipment (Qeynos)",
+ "also": ["Karn Tassen", "Voleen Tassen", "Bag of Bread Loaves", "Jarlen Meadowgreen"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Velious",
+ "start": ["Karn Tassen", "qeynos"],
+ "rewards": ["1 platinum"],
+ "source": "https://wiki.project1999.com/The_Bread_Shipment_(Qeynos)",
+ "checked": "2026-12-30",
+ "about": "The bakery of Qeynos is short of bread as well. The one who baked it on the plains is gone, so take it back from the goblins of Runnyeye.",
+ "parts": [
+  { "title": "The bread", "steps": [
+   {"do": "Talk to Karn Tassen", "at": [["Karn Tassen", "qeynos", [-165, -255]]], "say": ["Hail, Karn Tassen", "I am a baker", "I will pick up a shipment of bread"], "optional": true, "note": "In Voleen's bakery."},
+   {"do": "Kill [goblins and sporali] in Runnyeye", "at": [["a Pickclaw Ambushbaiter", "runnyeye"], ["a Sporali Miner", "runnyeye"]], "get": ["Bag of Bread Loaves"], "note": "Most kinds of Pickclaw goblins and sporali can have one, but not often. You can carry only one."},
+   {"do": "Give the bread to Karn Tassen or [Voleen Tassen|1]", "at": [["Karn Tassen", "qeynos", [-165, -255]], ["Voleen Tassen", "qeynos", [-192, -266]]], "give": ["Bag of Bread Loaves"], "get": ["1 platinum"], "note": "The guards and merchants of Qeynos will like you better."}
+  ] }
+ ],
+ "unsure": "Karn sends you to the centaur Jarlen Meadowgreen in South Karana, who was there only for a time."
+}

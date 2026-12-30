@@ -1,0 +1,25 @@
+{
+ "id": "sparring-armor",
+ "name": "Sparring Armor",
+ "also": ["Master Bain", "Training Bag", "Leech Husk Pouch"],
+ "kind": "quest",
+ "classes": ["Monk"],
+ "level": "4+",
+ "era": "Kunark",
+ "start": ["Master Bain", "cabeast"],
+ "rewards": ["Sparring Arm Guards", "Sparring Clogs", "Sparring Collar", "Sparring Facemask", "Sparring Grappler Gloves", "Sparring Harness", "Sparring Headgear", "Sparring Rib Pad", "Sparring Shin Guards", "Sparring Shoulder Pads"],
+ "source": "https://wiki.project1999.com/Sparring_Armor",
+ "checked": "2026-12-30",
+ "about": "Young monks sew training bags for their masters and get armor for it, one piece at a time. The stones for the bags take the longest.",
+ "parts": [
+  { "title": "The bag", "steps": [
+   {"do": "Talk to Master Bain", "at": [["Master Bain", "cabeast", [285, -51]]], "say": ["Hail, Master Bain", "Grand Master Glox has sent me", "I am ready to train.", "What menial tasks?", "I will tailor training bags"], "get": ["Leech Husk Pouch"], "note": "In the Court of Pain, the house of the monks."},
+   {"do": "Kill swamp leeches for four skins", "at": [["a swamp leech", "swampofnohope"], ["a giant swamp leech", "swampofnohope", [3139, 2317]]], "get": ["Leech Husk"], "note": "Level 1 to 3, near the gate."},
+   {"do": "Put the four skins in the pouch in [the swamp]", "at": [["", "swampofnohope"]], "give": ["Leech Husk"], "get": ["Full Pouch of Leech Husks"], "note": "Press Combine."},
+   {"do": "Give the pouch to Klok Mugruk", "at": [["Klok Mugruk", "cabeast", [386, -215]]], "give": ["Full Pouch of Leech Husks"], "get": ["Training Bag Husk"]},
+   {"do": "Get three piles of granite pebbles from The Toilmaster", "at": [["The Toilmaster", "cabeast", [825, -28]]], "get": ["Pile of Granite Pebbles"], "note": "Granite Pebbles is a quest of its own here. Do it three times."},
+   {"do": "Sew the bag in [Cabilis]", "at": [["", "cabeast"]], "give": ["Training Bag Husk", "Pile of Granite Pebbles"], "get": ["Monk Training Bag"], "note": "With a loom or a sewing kit. Learn one point of tailoring first, it fails much less."},
+   {"do": "Give the bag to Master Bain", "at": [["Master Bain", "cabeast", [285, -51]]], "give": ["Monk Training Bag"], "get": ["Sparring Arm Guards", "Sparring Clogs", "Sparring Collar", "Sparring Facemask", "Sparring Grappler Gloves", "Sparring Harness", "Sparring Headgear", "Sparring Rib Pad", "Sparring Shin Guards", "Sparring Shoulder Pads"], "note": "You get one piece, not one you choose. You also get experience and a better name in Cabilis."}
+  ] }
+ ]
+}

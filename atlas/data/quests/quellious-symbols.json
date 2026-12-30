@@ -1,0 +1,37 @@
+{
+ "id": "quellious-symbols",
+ "name": "Quellious Symbol Quests",
+ "also": ["Leraena Shelyrak", "Initiate Symbol of Quellious", "Disciple Symbol of Quellious", "Regent Symbol of Quellious", "Glyssa Sonshaw", "Drigaz Grumblegrowl"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "10+",
+ "era": "Velious",
+ "start": ["Leraena Shelyrak", "erudnext"],
+ "rewards": ["Initiate Symbol of Quellious", "Disciple Symbol of Quellious", "Regent Symbol of Quellious"],
+ "source": "https://wiki.project1999.com/Quellious_Symbol_Quests",
+ "checked": "2026-12-30",
+ "about": "Three symbols for the priests of the Tranquil. To earn them you take the signs of another faith from the kobolds, and in the end you learn whose signs they are.",
+ "parts": [
+  { "title": "Initiate", "steps": [
+   {"do": "Talk to Leraena Shelyrak", "at": [["Leraena Shelyrak", "erudnext", [-640, -94]]], "say": ["What more powerful shamen?"], "get": ["Small Embroidered Sack"], "note": "In the Temple of Divine Light. Comes after Kobold Shaman Paws. Write shamen with an e."},
+   {"do": "Kill lesser shamans for eight bone necklaces", "at": [["a lesser shaman", "warrens"]], "get": ["Odd Bone Necklace"], "note": "About one in ten has it, and none if they are too easy for you."},
+   {"do": "Put the eight necklaces in the sack in [the Warrens]", "at": [["", "warrens"]], "give": ["Odd Bone Necklace"], "get": ["Embroidered Bag of Bone Necklaces"], "note": "Press Combine."},
+   {"do": "Give the full sack to Leraena Shelyrak", "at": [["Leraena Shelyrak", "erudnext", [-640, -94]]], "give": ["Embroidered Bag of Bone Necklaces"], "get": ["Initiate Symbol of Quellious"], "note": "You also get experience and a better name with the Peace Keepers."}
+  ] },
+  { "title": "Disciple, level 20", "steps": [
+   {"do": "Talk to Leraena Shelyrak again", "at": [["Leraena Shelyrak", "erudnext", [-640, -94]]], "say": ["What greater kobold shamen?"], "get": ["Small Embroidered Sack"]},
+   {"do": "Kill greater shamans for eight bronze necklaces", "at": [["a greater shaman", "warrens"], ["a greater shaman", "stonebrunt", [-642, -2732]]], "get": ["Odd Bronze Necklace"], "note": "Level 18. The shamans in the Stonebrunt Mountains have them too."},
+   {"do": "Put the eight necklaces in the sack in [the Warrens]", "at": [["", "warrens"]], "give": ["Odd Bronze Necklace"], "get": ["Embroidered Bag of Bronze Symbols"], "note": "Press Combine."},
+   {"do": "Give the full sack and your first symbol to Leraena Shelyrak", "at": [["Leraena Shelyrak", "erudnext", [-640, -94]]], "give": ["Embroidered Bag of Bronze Symbols", "Initiate Symbol of Quellious"], "get": ["Disciple Symbol of Quellious"], "note": "Not before level 20. You also get experience and a better name with the Peace Keepers."}
+  ] },
+  { "title": "Regent", "steps": [
+   {"do": "Talk to Leraena Shelyrak about the next step", "at": [["Leraena Shelyrak", "erudnext", [-640, -94]]], "say": ["I am ready to advance"]},
+   {"do": "Kill High Shaman Drogik for the cold iron necklace", "at": [["High Shaman Drogik", "warrens", [213, 310]], ["a savage kobold", "stonebrunt"]], "get": ["Odd Cold Iron Necklace"], "note": "Level 22 to 23. Comes back after 48 minutes. Savage kobolds in the Stonebrunt Mountains can have it too."},
+   {"do": "Give the necklace to Leraena Shelyrak", "at": [["Leraena Shelyrak", "erudnext", [-640, -94]]], "give": ["Odd Cold Iron Necklace"], "get": ["Sealed Parchment", "Odd Cold Iron Necklace"]},
+   {"do": "Give the letter and the necklace to Glyssa Sonshaw", "at": [["Glyssa Sonshaw", "freportw", [164, -651]]], "give": ["Sealed Parchment", "Odd Cold Iron Necklace"], "get": ["Sealed Parchment", "Odd Cold Iron Necklace"], "note": "In the Academy of Arcane Science in West Freeport. You get a new letter and the necklace back.", "unsure": "The wiki has two places in the academy. The other one is -335, -795."},
+   {"do": "Give the new letter and the necklace to Drigaz Grumblegrowl", "at": [["Drigaz Grumblegrowl", "akanon", [1240, -915]]], "give": ["Sealed Parchment", "Odd Cold Iron Necklace"], "get": ["Hieroglyph Translations"], "note": "A friendly kobold in a bar near the bank in Ak'Anon."},
+   {"do": "Kill the kobold missionary", "at": [["a kobold missionary", "steamfont", [1891, -1716]]], "get": ["Encrypted Document"], "note": "Level 26, behind the large broken cog near the minotaurs. Comes at 8 in the evening and has the document about one time in three."},
+   {"do": "Give both papers and your second symbol to Leraena Shelyrak", "at": [["Leraena Shelyrak", "erudnext", [-640, -94]]], "give": ["Hieroglyph Translations", "Encrypted Document", "Disciple Symbol of Quellious"], "get": ["Regent Symbol of Quellious"], "note": "You also get experience and a better name with the Peace Keepers."}
+  ] }
+ ]
+}

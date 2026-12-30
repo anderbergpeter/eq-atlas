@@ -1,0 +1,22 @@
+{
+ "id": "tomers-rescue",
+ "name": "Tomer's Rescue",
+ "also": ["Tomer Instogle", "Seta Bakindo", "Ruined Backpack"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Tomer Instogle", "qeynos2"],
+ "rewards": ["Experience and a better name with the Silent Fist Clan"],
+ "source": "https://wiki.project1999.com/Tomer's_Rescue",
+ "checked": "2026-12-30",
+ "about": "A young monk sits by the wall outside Qeynos, bitten and lost. He can walk, if somebody shows him the way and carries his bag.",
+ "parts": [
+  { "title": "The way home", "steps": [
+   {"do": "Talk to Tomer Instogle", "at": [["Tomer Instogle", "qeynos2", [839, 1062]]], "say": ["Hail, Tomer Instogle", "What dogs?", "Which clan house?", "Seta sent me to find you", "I will carry your backpack"], "get": ["Ruined Backpack"], "note": "Near the west wall, outside the gate. The Silent Fist must like you a little: indifferent is not enough."},
+   {"do": "Lead Tomer Instogle home", "at": [["Tomer Instogle", "qeynos2", [839, 1062]]], "say": ["I will lead you back to Master Seta"], "note": "Say it again if he only grumbles. Walk slowly."},
+   {"do": "Talk to Seta Bakindo", "at": [["Seta Bakindo", "qeynos2", [257, 313]]], "say": ["Hail, Seta Bakindo", "I found Tomer"], "note": "In the house of the Silent Fist."},
+   {"do": "Give the backpack to Tomer Instogle", "at": [["Tomer Instogle", "qeynos2", [839, 1062]]], "give": ["Ruined Backpack"], "get": ["Experience and a better name with the Silent Fist Clan"], "note": "Beside Seta, where you led him. The mark in the map is where you first found him. The Silent Fist Clan and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "hate-tail-guard",
+ "name": "Hate Tail Guard Shield",
+ "also": ["Gearin Gaxx"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Gearin Gaxx", "firiona"],
+ "rewards": ["Nothing known"],
+ "source": "https://wiki.project1999.com/Hate_Tail_Guard_Shield",
+ "checked": "2026-12-30",
+ "about": "The second shield of the gnome. Nobody has seen the scorpions it is made of.",
+ "parts": [
+  { "title": "The shield", "steps": [
+   {"do": "Talk to Gearin Gaxx", "at": [["Gearin Gaxx", "firiona", [-2844, 2753]]], "say": ["Hail, Gearin Gaxx", "What rare armor?", "What is the Hate Tail Guard?"], "get": ["Nothing known"], "note": "Wants 100 gold and two whole shells of giant hate tail scorpions."}
+  ] }
+ ],
+ "unsure": "The wiki thinks that this quest was never finished, and that the scorpions do not exist."
+}

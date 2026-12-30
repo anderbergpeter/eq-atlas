@@ -1,0 +1,21 @@
+{
+ "id": "kobold-killing",
+ "name": "Kobold Killing",
+ "also": ["Tabure Ahendle", "Kobold Hide", "Raw-hide armor"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "4+",
+ "era": "Classic",
+ "start": ["Tabure Ahendle", "qeynos"],
+ "rewards": ["Piece of raw-hide armor", "7 silver"],
+ "source": "https://wiki.project1999.com/Kobold_Killing",
+ "checked": "2026-12-30",
+ "about": "A warrior in the arena has never seen a kobold and would very much like one as a rug.",
+ "parts": [
+  { "title": "A rug", "steps": [
+   {"do": "Talk to Tabure Ahendle", "at": [["Tabure Ahendle", "qeynos", [65, -507]]], "say": ["Hail, Tabure Ahendle", "I am a member of the Steel Warriors", "I will assist you"], "note": "In the arena. Tabure must like you at least a little, but some have done it at apprehensive."},
+   {"do": "Kill kobolds for four hides", "at": [["a kobold", "tox"], ["a kobold watcher", "tox"]], "get": ["Kobold Hide"]},
+   {"do": "Give the four hides to Tabure Ahendle", "at": [["Tabure Ahendle", "qeynos", [65, -507]]], "give": ["Kobold Hide"], "get": ["Piece of raw-hide armor", "7 silver"], "note": "One piece of the set by chance, so a full set takes many rounds. Leads on to the Blurred Map. The Steel Warriors and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

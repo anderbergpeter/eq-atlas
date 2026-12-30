@@ -1,0 +1,30 @@
+{
+ "id": "rogue-errands",
+ "name": "Rogue Errands",
+ "also": ["Knargon Lanenda", "Jracol Brestiage", "Prak", "Guard Stald", "Cloak of the Unseen Hands", "Bent Playing Card"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "15+",
+ "era": "Classic",
+ "start": ["Knargon Lanenda", "qeynos2"],
+ "rewards": ["Black Leather Cloak"],
+ "source": "https://wiki.project1999.com/Rogue_Errands",
+ "checked": "2026-12-30",
+ "about": "The thieves of Qeynos and the lord of Highpass do business together, and somebody in Highpass talks too much. Carry the notes, and then the badge of the one who talked.",
+ "parts": [
+  { "title": "The courier", "steps": [
+   {"do": "Talk to Knargon Lanenda", "at": [["Knargon Lanenda", "qeynos2", [72, 185]]], "say": ["Hail, Knargon Lanenda", "What is the shipment?", "What courier?"], "get": ["Bent Playing Card"], "note": "In the hall of the rogues, who must like you well enough."},
+   {"do": "Give the card to Jracol Brestiage", "at": [["Jracol Brestiage", "qeynos2", [1117, -854]]], "say": ["Lovely night for a stroll.", "I am a friend."], "give": ["Bent Playing Card"], "get": ["Note to Knargon"], "note": "Outside the north gate, to the right along the wall, from 8 in the evening to 5 in the morning. Jracol must be at least dubious or indifferent, or the card is lost."},
+   {"do": "Give the note to Knargon Lanenda", "at": [["Knargon Lanenda", "qeynos2", [72, 185]]], "give": ["Note to Knargon"], "note": "The Circle of Unseen Hands will like you better, and the guards and merchants of Qeynos less."}
+  ] },
+  { "title": "The one who talks", "steps": [
+   {"do": "Talk to Hanns Krieghor", "at": [["Hanns Krieghor", "qeynos2", [31, 149]]], "say": ["Carson has a mole in the Highpass guards."]},
+   {"do": "Talk to Zannsin Resdinet", "at": [["Zannsin Resdinet", "qeynos2", [143, 163]]], "say": ["Hanns wants you to send some of your men to Prak in Highpass."], "get": ["Note to Prak"], "note": "In the room with the treasure."},
+   {"do": "Give the note to Prak", "at": [["Prak", "highpass", [396, -203]]], "give": ["Note to Prak"]},
+   {"do": "Kill Guard Stald for the badge", "at": [["Guard Stald", "highpass", [127, 464]]], "get": ["Stald's Badge"], "note": "Level 14 or 15. By the front gate, the Tiger's Roar or Top of the World."},
+   {"do": "Give the badge to Prak", "at": [["Prak", "highpass", [396, -203]]], "give": ["Stald's Badge"], "get": ["Note to Zannsin"]},
+   {"do": "Give the last note to Zannsin Resdinet", "at": [["Zannsin Resdinet", "qeynos2", [143, 163]]], "give": ["Note to Zannsin"], "get": ["Black Leather Cloak"]}
+  ] }
+ ],
+ "unsure": "The wiki does not name the notes, and does not say clearly who in Qeynos takes the last one."
+}

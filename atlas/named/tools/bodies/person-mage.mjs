@@ -1,4 +1,4 @@
-// A dark elf who works magic, as Trazdon in Najena: a long dark blue robe with red bands down the front and along the wide sleeves, a sash, and short hair. gear: `elf`.
+// A dark elf who works magic, as Trazdon in Najena: a long dark blue robe with red bands down the front and along the wide sleeves, a sash, and short hair. gear: `elf`, `hood` (of the cloth of the robe).
 import { add, sub, mul, norm, lerp, clamp, smooth, egg, limb, tube, ring } from '../sculpt.mjs';
 import { man, sweep, over, X, both } from './folkkit.mjs';
 import { fb, wear, front, belt, boots, robe, folds, sleeve, creases } from './wearkit.mjs';
@@ -15,5 +15,7 @@ export default () => {
   const G = B.piece('studs', { cell: .013, slot: 'gold', tris: [1600, 300], k: 0 }); for (let i = 0; i < 5; i++) { const y = 5.02 - i * .27; G.add(egg([0, y, front(T, 0, y) + .008], [.052, .052, .026]), y > 4.3 ? 'chest' : 'spine'); } G.add(tube([[-.22, 5.52, .02], [-.16, 5.44, .20], [0, 5.36, .30], [.16, 5.44, .20], [.22, 5.52, .02]], .026, { n: 12 }), 'chest'); G.paint = wear(6, .8, .5);
   const Sa = B.piece('sash', { cell: .019, slot: 'sash', tris: [2000, 400], k: 0 }); belt(Sa, 3.86, .465, .085, .030, .90); for (const q of [-1, 1]) Sa.add(limb([.16 + .05 * q, 3.80, .47], [.18 + .10 * q, 2.72 + .10 * q, .60], .055, .085, [[0, 0, 1], .28]), 'root'); Sa.paint = folds(23, .6, .6, .3);
   const Bo = B.piece('boots', { cell: .023, slot: 'leather', tris: [1200, 260], soft: .05, k: .04 }); boots(Bo, B, { top: .8, r: [.14, .125], L: .92, toe: [.125, .085, .21] }); Bo.paint = wear(5, .7, .6);
+  // the hood of the robe, drawn up over the head
+  { const H = B.T, Ho = B.piece('hood', { cell: .020, slot: 'robe', tris: [3400, 680], soft: .06, k: .06, part: 'hood' }); Ho.add(H.egg([0, .19, -.10], [.385, .465, .480]), 'head', 0).add(limb(H([0, -.12, -.18]), [0, 5.24, -.08], .33, .38), (x, y) => { const c = smooth(5.75, 5.3, y); return { head: 1 - c, chest: c }; }, .14).add(egg([0, 5.30, -.05], [.58, .26, .42]), 'chest', .12).cut(H.egg([0, .02, .32], [.250, .400, .46]), .03).cut(H.egg([0, .14, -.08], [.330, .405, .42]), .02).cut(egg([0, 5.06, -.04], [.62, .22, .42]), .02); Ho.keep((x, y) => 5.10 - y); Ho.paint = wear(4, .62, .55); }
   return B;
 };

@@ -1,0 +1,24 @@
+{
+ "id": "cannibalize-ii-evil",
+ "name": "Cannibalize II (Evil)",
+ "also": ["The Great Oowomp", "McMerin's Feast"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "39+",
+ "era": "Kunark",
+ "start": ["The Great Oowomp", "timorous"],
+ "rewards": ["McMerin's Feast"],
+ "source": "https://wiki.project1999.com/Cannibalize_II_(Evil)",
+ "checked": "2026-12-30",
+ "about": "The Great Oowomp has learned a spell from the McMerins, or taken it. The same quest as in Firiona Vie, for those who are not welcome there.",
+ "parts": [
+  { "title": "Four rare powders", "steps": [
+   {"do": "Talk to The Great Oowomp", "at": [["The Great Oowomp", "timorous", [5724, 3119]]], "say": ["Hail, The Great Oowomp", "Who are the McMerin clan?", "I will help gather components."]},
+   {"do": "Kill army behemoths for the clay", "at": [["an army behemoth", "citymist"]], "get": ["Strange Ochre Clay"], "note": "Level 42, mostly by the moat."},
+   {"do": "Pick up the diamonds in [the Timorous Deep]", "at": [["", "timorous", [-8850, -6040]]], "get": ["Crushed Diamonds"], "note": "On the ground on the island of the golras. Go there invisible. There is a harder way too, with a dufrenite and the gem cutter skeleton in the Dreadlands."},
+   {"do": "Kill froglok yun shamans for the powder", "at": [["a froglok yun shaman", "trakanon"]], "get": ["Yun Shaman Powder"], "note": "Level 41. The powder from Firiona Vie looks the same but is the wrong one."},
+   {"do": "Kill the skeletal warlord for the bones", "at": [["skeletal warlord", "karnor", [102, -611]]], "get": ["Greyish Bone Chips"], "note": "Level 44, in the castle. Many come here for a staff, and let you have the bones if you ask."},
+   {"do": "Give the four things to The Great Oowomp", "at": [["The Great Oowomp", "timorous", [5724, 3119]]], "give": ["Strange Ochre Clay", "Crushed Diamonds", "Yun Shaman Powder", "Greyish Bone Chips"], "get": ["McMerin's Feast"], "note": "The scroll turns into Cannibalize II."}
+  ] }
+ ]
+}

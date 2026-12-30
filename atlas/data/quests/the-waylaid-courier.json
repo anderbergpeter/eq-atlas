@@ -1,0 +1,22 @@
+{
+ "id": "the-waylaid-courier",
+ "name": "The Waylaid Courier",
+ "also": ["Shevra Kollintar", "Malik Zaren", "Blackened Iron", "Sealed Letter"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "16+",
+ "era": "Classic",
+ "start": ["Shevra Kollintar", "paineel"],
+ "rewards": ["A piece of blackened iron armor"],
+ "source": "https://wiki.project1999.com/The_Waylaid_Courier",
+ "checked": "2026-12-30",
+ "about": "A courier from the council of Erudin rests at an inn in Highpass Hold. The letter should be read in Paineel instead.",
+ "parts": [
+  { "title": "The courier", "steps": [
+   {"do": "Talk to Shevra Kollintar", "at": [["Shevra Kollintar", "paineel", [863, 470]]], "say": ["Hail, Shevra Kollintar", "I will make myself useful", "What is the High Council?"], "note": "In the Fell Blade, the guild of the shadow knights."},
+   {"do": "Kill Malik Zaren", "at": [["Malik Zaren", "highpass", [336, -265]]], "get": ["Sealed Letter"], "note": "Level 16, on the second floor of the Golden Rooster. Not always there. The council and the guards of Erudin will like you less."},
+   {"do": "Give the letter to Shevra Kollintar", "at": [["Shevra Kollintar", "paineel", [863, 470]]], "give": ["Sealed Letter"], "get": ["A piece of blackened iron armor"], "note": "You also get experience and a better name with the heretics. The guilds of Erudin will like you less."}
+  ] }
+ ],
+ "unsure": "The wiki does not list which pieces of armor you can get."
+}

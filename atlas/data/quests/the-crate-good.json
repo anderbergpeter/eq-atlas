@@ -1,0 +1,21 @@
+{
+ "id": "the-crate-good",
+ "name": "The Crate (good)",
+ "also": ["Guard Weleth", "Nesiff Tallaherd", "Crate of Defective Arrows"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Guard Weleth", "qeynos2"],
+ "rewards": ["4 copper"],
+ "source": "https://wiki.project1999.com/The_Crate_(good)",
+ "checked": "2026-12-30",
+ "about": "A guard has bought a crate of arrows without feathers, from a shop he was told not to buy from. Help him before his lieutenant finds out.",
+ "parts": [
+  { "title": "Bad arrows", "steps": [
+   {"do": "Talk to Guard Weleth", "at": [["Guard Weleth", "qeynos2", [217, 206]]], "say": ["Hail, Guard Weleth", "What crate?", "I will take the crate of arrows."], "get": ["Crate of Defective Arrows"], "note": "Walks by the north gate. The guards of Qeynos must like you warmly or better."},
+   {"do": "Give the crate to Nesiff Tallaherd", "at": [["Nesiff Tallaherd", "qeynos", [440, -243]]], "say": ["Hail, Nesiff Tallaherd", "Who is Guard Weleth?"], "give": ["Crate of Defective Arrows"], "get": ["A Slip of Parchment"], "note": "In Nesiff's Wooden Weapons. The guards and merchants of Qeynos will like you better."},
+   {"do": "Give the parchment to Guard Weleth", "at": [["Guard Weleth", "qeynos2", [217, 206]]], "give": ["A Slip of Parchment"], "get": ["4 copper"], "note": "Guard Weleth is grateful, and warns you of some of the other guards. The guards and merchants of Qeynos will like you better."}
+  ] }
+ ]
+}

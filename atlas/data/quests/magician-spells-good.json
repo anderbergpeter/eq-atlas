@@ -1,0 +1,21 @@
+{
+ "id": "magician-spells-good",
+ "name": "Magician Spells (Good)",
+ "also": ["Hiptal Frizzleboth", "Boon of Immolation", "Scintillation", "Vocarate: Air", "Vocarate: Fire"],
+ "kind": "quest",
+ "classes": ["Magician"],
+ "level": "51+",
+ "era": "Kunark",
+ "start": ["Hiptal Frizzleboth", "firiona"],
+ "rewards": ["Spell: Boon of Immolation", "Spell: Scintillation", "Spell: Vocarate: Air", "Spell: Vocarate: Fire"],
+ "source": "https://wiki.project1999.com/Magician_Spells_(Good)",
+ "checked": "2026-12-30",
+ "about": "A gnome buys scrolls for the library at home, but the messenger is gone.",
+ "parts": [
+  { "title": "One for another", "steps": [
+   {"do": "Talk to Hiptal Frizzleboth", "at": [["Hiptal Frizzleboth", "firiona", [-3409, 2926]]], "say": ["Hail, Hiptal Frizzleboth", "What interesting scrolls?", "I will help locate the scrolls."], "note": "In a house just west of the bank."},
+   {"do": "Find one of four scrolls in [the ruins of Kunark]", "at": [["", "sebilis"], ["", "charasis"], ["", "karnor"]], "get": ["Spell: Bristlebane's Bundle", "Spell: Gift of Xev", "Spell: Quiver of Marr", "Spell: Scars of Sigil"], "note": "Only one is needed. Strong monsters in the later parts of Kunark have them, and players sell them."},
+   {"do": "Give the scroll to Hiptal Frizzleboth", "at": [["Hiptal Frizzleboth", "firiona", [-3409, 2926]]], "give": ["Spell: Bristlebane's Bundle", "Spell: Gift of Xev", "Spell: Quiver of Marr", "Spell: Scars of Sigil"], "get": ["Spell: Boon of Immolation", "Spell: Scintillation", "Spell: Vocarate: Air", "Spell: Vocarate: Fire"], "note": "You get one of the four, not one you choose."}
+  ] }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "odus-pearls",
+ "name": "Odus Pearls",
+ "also": ["Weligon Steelherder", "Pearl of Odus"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Weligon Steelherder", "erudnext"],
+ "rewards": ["Patchwork Sleeves", "Small Bag", "Tattered Skullcap", "Worn Great Staff"],
+ "source": "https://wiki.project1999.com/Odus_Pearls",
+ "checked": "2026-12-30",
+ "about": "Every guard in Erudin carries a staff with a pearl in it. The pearls lie on the bottom of the harbor, among the sharks.",
+ "parts": [
+  { "title": "The pearls", "steps": [
+   {"do": "Talk to Weligon Steelherder", "at": [["Weligon Steelherder", "erudnext", [-1040, -395]]], "say": ["Hail, Weligon Steelherder", "What Deepwater tasks?", "What Peacekeeper battlestaff?", "I will collect the Pearls of Odus."], "get": ["Empty Bag"], "note": "In the Temple of Deepwater Knights, in a small room at the back."},
+   {"do": "Dive for four pearls in the harbor of [Erudin]", "at": [["Pearl of Odus", "erudnext", [-275, -460]], ["Pearl of Odus", "erudnext", [-215, -475]], ["Pearl of Odus", "erudnext", [5, -485]]], "get": ["Pearl of Odus"], "note": "They lie on the bottom and look like small bags. A sand shark, about level 8, guards each one."},
+   {"do": "Put the four pearls in the bag at [the docks]", "at": [["", "erudnext"]], "give": ["Pearl of Odus"], "get": ["Full Bag of Pearls"], "note": "Press Combine."},
+   {"do": "Give the full bag to Weligon Steelherder", "at": [["Weligon Steelherder", "erudnext", [-1040, -395]]], "give": ["Full Bag of Pearls"], "get": ["Patchwork Sleeves", "Small Bag", "Tattered Skullcap", "Worn Great Staff"], "note": "You get one of these or another small thing, and 14 silver. You also get experience and a better name with the Deepwater Knights."}
+  ] }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "the-loom",
+ "name": "The Loom",
+ "also": ["Dionin Needlespin"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Dionin Needlespin", "firiona"],
+ "rewards": ["A loom to sew on"],
+ "source": "https://wiki.project1999.com/The_Loom",
+ "checked": "2026-12-30",
+ "about": "The tailor of Firiona Vie says nobody else may use the loom. You can, all the same.",
+ "parts": [
+  { "title": "The loom", "steps": [
+   {"do": "Talk to Dionin Needlespin", "at": [["Dionin Needlespin", "firiona", [-3642, 1985]]], "say": ["Hail, Dionin Needlespin", "How do you mend very large items?"], "get": ["A loom to sew on"], "note": "The loom outside the house opens as a sewing kit with twelve places."}
+  ] }
+ ],
+ "unsure": "The wiki does not know if there is more to it."
+}

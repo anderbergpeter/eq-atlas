@@ -1,0 +1,21 @@
+{
+ "id": "marauder-armor",
+ "name": "Marauder Armor",
+ "also": ["Drill Master Dal", "Marauder Snout Ring", "Leech Husk", "Marrtail's Marauders"],
+ "kind": "quest",
+ "classes": ["Warrior", "Monk", "Shadow Knight", "Shaman"],
+ "level": "14+",
+ "era": "Kunark",
+ "start": ["Drill Master Dal", "cabeast"],
+ "rewards": ["Leech Husk Boots", "Leech Husk Gloves", "Leech Husk Leggings", "Leech Husk Tunic", "Leech Husk Wrist Bands"],
+ "source": "https://wiki.project1999.com/Marauder_Armor",
+ "checked": "2026-12-30",
+ "about": "A band of thieves says it is not there. The drill master wants the rings out of their noses, and pays with armor made of leech skin that does smell.",
+ "parts": [
+  { "title": "The rings", "steps": [
+   {"do": "Talk to Drill Master Dal", "at": [["Drill Master Dal", "cabeast", [-248, -124]]], "say": ["Hail, Drill Master Dal", "I am a legion soldier"], "note": "In Fortress Talishan, the house of the warriors."},
+   {"do": "Kill iksar marauders for four rings", "at": [["an iksar marauder", "fieldofbone"], ["an iksar marauder", "warslikswood"]], "get": ["Marauder Snout Ring"], "note": "Level 14 to 16."},
+   {"do": "Give the four rings to Drill Master Dal", "at": [["Drill Master Dal", "cabeast", [-248, -124]]], "give": ["Marauder Snout Ring"], "get": ["Leech Husk Boots", "Leech Husk Gloves", "Leech Husk Leggings", "Leech Husk Tunic", "Leech Husk Wrist Bands"], "note": "One in each place. You get one piece, not one you choose. You also get experience and a better name in Cabilis."}
+  ] }
+ ]
+}

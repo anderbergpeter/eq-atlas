@@ -1,0 +1,36 @@
+{
+ "id": "taxes",
+ "name": "Taxes",
+ "also": ["Vicus Nonad", "Tax Collection Box", "List of Debtors", "Mira Sayer"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "3+",
+ "era": "Classic",
+ "start": ["Vicus Nonad", "qeynos"],
+ "rewards": ["Brass Ring", "Copper Amulet", "Turquoise"],
+ "source": "https://wiki.project1999.com/Taxes",
+ "checked": "2026-12-30",
+ "about": "The tax collector of Qeynos is in bed with a cold, and somebody has to knock on the doors of ten shops. Nobody is happy to see you.",
+ "parts": [
+  { "title": "The list", "steps": [
+   {"do": "Talk to Vicus Nonad", "at": [["Vicus Nonad", "qeynos", [255, -285]]], "say": ["Hail, Vicus Nonad", "What's this cough you have?", "I'll help with today's collections", "Tell me about this list"], "get": ["Tax Collection Box", "List of Debtors"], "note": "On the second floor of the small white house east of the inn."}
+  ] },
+  { "title": "Ten shops", "steps": [
+   {"do": "Collect from Ton Firepride", "at": [["Ton Firepride", "qeynos", [173, -327]]], "say": ["I'm here about your tax collection"], "get": ["Firepride's Tax Payment"]},
+   {"do": "Collect from Mar Sedder", "at": [["Mar Sedder", "qeynos", [536, -87]]], "say": ["I'm here about your tax collection"], "get": ["Sedder's Tax Payment"]},
+   {"do": "Collect from Nesiff Tallaherd", "at": [["Nesiff Tallaherd", "qeynos", [440, -243]]], "say": ["I'm here about your tax collection"], "get": ["Tallaherd's Tax Payment"]},
+   {"do": "Collect from Fhara Semhart", "at": [["Fhara Semhart", "qeynos", [399, -80]]], "say": ["I'm here about your tax collection"], "get": ["Semhart's Tax Payment"]},
+   {"do": "Collect from Tasya Huntlan", "at": [["Tasya Huntlan", "qeynos", [259, -69]]], "say": ["I'm here about your tax collection"], "get": ["Huntlan's Tax Payment"]},
+   {"do": "Collect from Captain Rohand", "at": [["Captain Rohand", "qeynos", [15, -40]]], "say": ["I'm here about your tax collection"], "get": ["Rohand's Tax Payment"]},
+   {"do": "Collect from Fish Ranamer", "at": [["Fish Ranamer", "qeynos", [-292, -269]]], "say": ["I'm here about your tax collection"], "get": ["Ranamer's Tax Payment"]},
+   {"do": "Collect from Voleen Tassen", "at": [["Voleen Tassen", "qeynos", [-192, -266]]], "say": ["I'm here about your tax collection"], "get": ["Tassen's Tax Payment"]},
+   {"do": "Collect from Sneed Galliway", "at": [["Sneed Galliway", "qeynos2", [132, 243]]], "say": ["I'm here about your tax collection"], "get": ["Galliway's Tax Payment"], "note": "In North Qeynos."},
+   {"do": "Talk to Mira Sayer", "at": [["Mira Sayer", "qeytoqrg", [1404, 307]]], "say": ["I'm here about your tax collection", "Why are you crying?"], "optional": true, "note": "In the Qeynos Hills. The money was stolen by a halfling."},
+   {"do": "Beg Flynn Merrington for the money", "at": [["Flynn Merrington", "qeynos2", [39, 332]]], "say": ["Did you steal Mira Sayer's taxes?", "I am a gnoll loving weakling who isn't fit to comb your feet..."], "get": ["Sayer's Tax Payment"], "note": "In Crow's pub. You can go straight here. The whole pub will laugh at you."}
+  ] },
+  { "title": "Back with the box", "steps": [
+   {"do": "Combine the ten payments in the box in [Qeynos]", "at": [["", "qeynos", [255, -285]]], "give": ["Tax Collection Box", "Firepride's Tax Payment", "Sedder's Tax Payment", "Tallaherd's Tax Payment", "Semhart's Tax Payment", "Huntlan's Tax Payment", "Rohand's Tax Payment", "Ranamer's Tax Payment", "Tassen's Tax Payment", "Galliway's Tax Payment", "Sayer's Tax Payment"], "get": ["Full Tax Collection Box"]},
+   {"do": "Give the full box and the list to Vicus Nonad", "at": [["Vicus Nonad", "qeynos", [255, -285]]], "give": ["Full Tax Collection Box", "List of Debtors"], "get": ["Brass Ring", "Copper Amulet", "Turquoise"], "note": "One small thing by chance or a few silver. The guards and merchants of Qeynos will like you better."}
+  ] }
+ ]
+}

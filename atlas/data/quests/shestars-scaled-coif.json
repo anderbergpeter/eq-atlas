@@ -1,0 +1,22 @@
+{
+ "id": "shestars-scaled-coif",
+ "name": "Shestar's Scaled Coif Quest",
+ "also": ["Trooper Shestar", "Loose Scale"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "8+",
+ "era": "Kunark",
+ "start": ["Trooper Shestar", "cabeast"],
+ "rewards": ["Shestar's Scaled Coif"],
+ "source": "https://wiki.project1999.com/Shestar's_Scaled_Coif_Quest",
+ "checked": "2026-12-30",
+ "about": "Shestar's father was a smith, Shestar is not. You get the helm half done and make the rest yourself.",
+ "parts": [
+  { "title": "Three scales and three more", "steps": [
+   {"do": "Talk to Trooper Shestar", "at": [["Trooper Shestar", "cabeast", [1213, -399]]], "say": ["Hail, Trooper Shestar", "What is the Shestar scaled coif?"], "note": "Inside the gate to the Field of Bone."},
+   {"do": "Kill [scaled wolves] for six loose scales", "at": [["a scaled wolf", "fieldofbone", [1528, 2080]], ["a scaled wolf pup", "fieldofbone"]], "get": ["Loose Scale"], "note": "Three for Shestar and three for the forge."},
+   {"do": "Give three scales and 5 gold to Trooper Shestar", "at": [["Trooper Shestar", "cabeast", [1213, -399]]], "give": ["Loose Scale", "5 gold"], "get": ["Shestar's Unfinished Coif"]},
+   {"do": "Put the coif and three scales in a forge in [Cabilis]", "at": [["", "cabeast"]], "give": ["Shestar's Unfinished Coif", "Loose Scale"], "get": ["Shestar's Scaled Coif"], "note": "No water needed. Do not give it back to Shestar: it would be lost."}
+  ] }
+ ]
+}

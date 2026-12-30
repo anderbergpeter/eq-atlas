@@ -1,0 +1,21 @@
+{
+ "id": "discord-erudin",
+ "name": "Become PvP (Erudin)",
+ "also": ["Priest of Discord", "Tome of Order and Discord", "PvP Erudin"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Priest of Discord", "erudnext"],
+ "rewards": ["Your name turns red"],
+ "source": "https://wiki.project1999.com/Become_PvP_(Erudin)",
+ "checked": "2026-12-30",
+ "about": "The Priests of Discord stand in every large city and offer the same bargain: give back a book, and other players may attack you for the rest of your life.",
+ "parts": [
+  { "title": "The book", "steps": [
+   {"do": "Talk to the Priest of Discord", "at": [["Priest of Discord", "erudnext", [-108, 44]]], "say": ["Hail, Priest of Discord", "What Tome of Order and Discord", "I would like to read it"], "get": ["Tome of Order and Discord"], "note": "By the fountains near the docks. Only if you do not have the book you started with."},
+   {"do": "Give the book to the Priest of Discord", "at": [["Priest of Discord", "erudnext", [-108, 44]]], "give": ["Tome of Order and Discord"], "get": ["Your name turns red"], "note": "Think first. Other red players can kill you from now on, and blue players can no longer heal you or help you with spells."}
+  ] }
+ ],
+ "unsure": "The wiki points to a Priest of Order who can undo it."
+}

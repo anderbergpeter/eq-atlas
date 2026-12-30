@@ -1,0 +1,30 @@
+{
+ "id": "the-painting",
+ "name": "The Painting",
+ "also": ["Danaria Hollin", "Palatos Kynarn", "Lenka Stoutheart", "Boat Beacon"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Danaria Hollin", "qeynos"],
+ "rewards": ["Experience and platinum"],
+ "source": "https://wiki.project1999.com/The_Painting",
+ "checked": "2026-12-30",
+ "about": "A painting should have come from Freeport two weeks ago. The one who carries it has met a captain, and the captain comes in a bottle.",
+ "parts": [
+  { "title": "The man in Freeport", "steps": [
+   {"do": "Talk to Danaria Hollin", "at": [["Danaria Hollin", "qeynos", [-238, -10]]], "say": ["Hail, Danaria Hollin", "What delivery?", "I will find him"], "note": "Walks between the docks, the bakery and Fish's Ale."},
+   {"do": "Talk to Palatos Kynarn", "at": [["Palatos Kynarn", "freporte", [-288, -215]]], "say": ["Hail, Palatos Kynarn", "Danaria sent me"], "note": "In a shady pub."},
+   {"do": "Buy four Capt. Orlin's Spiced Ale from Nesin Tapper", "at": [["Nesin Tapper", "freporte", [-280, -205]]], "get": ["Capt. Orlin's Spiced Ale"], "note": "Behind the bar, right beside Palatos."},
+   {"do": "Give the four ales to Palatos Kynarn", "at": [["Palatos Kynarn", "freporte", [-288, -215]]], "give": ["Capt. Orlin's Spiced Ale"], "get": ["Beacon Mount"], "note": "Can be done over and over for a better name. The mages and guards of Erudin will like you better."}
+  ] },
+  { "title": "The boat beacon", "steps": [
+   {"do": "Buy a metal disk and a copper band from Svinal Wyspin", "at": [["Svinal Wyspin", "freportn", [64, -154]]], "say": ["Hail, Svinal Wyspin", "Tell me about the boat beacon"], "get": ["Metal Disk", "Copper Band"]},
+   {"do": "Kill willowisps for a greater lightstone", "at": [["a willowisp", "northkarana"], ["a willowisp", "ecommons"], ["a willowisp", "eastkarana"]], "get": ["Greater Lightstone"], "note": "Players often sell them."},
+   {"do": "Forge the beacon in [Freeport]", "at": [["", "freportw"]], "give": ["Beacon Mount", "Metal Disk", "Copper Band", "Greater Lightstone"], "get": ["Boat Beacon"], "note": "All four things in a forge. Said to be sure at 70 in blacksmithing."},
+   {"do": "Give the beacon to Lenka Stoutheart", "at": [["Lenka Stoutheart", "freporte", [-227, -820]]], "give": ["Boat Beacon"], "get": ["Portrait of King Ak'Anon"], "note": "In the pub by the docks, in the daytime. Halas will like you better. The ogre beside Lenka attacks those that Halas hates."},
+   {"do": "Give the portrait to Palatos Kynarn", "at": [["Palatos Kynarn", "freporte", [-288, -215]]], "give": ["Portrait of King Ak'Anon"], "get": ["Experience and platinum"], "note": "If you give Palatos the beacon instead, it ends there. The mages and guards of Erudin will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki stops when Palatos has the portrait. It does not say if Danaria gives anything."
+}

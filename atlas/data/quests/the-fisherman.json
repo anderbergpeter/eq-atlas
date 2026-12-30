@@ -1,0 +1,22 @@
+{
+ "id": "the-fisherman",
+ "name": "The Fisherman",
+ "also": ["Antus Shelbra", "Aglthin Dasmore", "Staff of the Abattoir Initiate"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "8+",
+ "era": "Classic",
+ "start": ["Antus Shelbra", "paineel"],
+ "rewards": ["Staff of the Abattoir Initiate"],
+ "source": "https://wiki.project1999.com/The_Fisherman",
+ "checked": "2026-12-30",
+ "about": "An old man has left the faith and only wants to fish. The necromancers do not let anyone leave.",
+ "parts": [
+  { "title": "The old man", "steps": [
+   {"do": "Talk to Antus Shelbra", "at": [["Antus Shelbra", "paineel", [762, 829]]], "say": ["Hail, Antus Shelbra", "I have much to learn"], "note": "On the third floor of the Abattoir."},
+   {"do": "Kill Aglthin Dasmore", "at": [["Aglthin Dasmore", "tox", [473, -461]]], "get": ["Aglthin's Fishing Pole"], "note": "Level 8. Nobody will like you less for it.", "unsure": "The quest page has another place, 370, -1670."},
+   {"do": "Give the fishing pole to Antus Shelbra", "at": [["Antus Shelbra", "paineel", [762, 829]]], "give": ["Aglthin's Fishing Pole"], "get": ["Staff of the Abattoir Initiate"], "note": "You also get 4 gold. You also get experience and a better name with the heretics. The guilds of Erudin will like you less."}
+  ] }
+ ],
+ "unsure": "The wiki does not say how well Antus must like you. Kindly is enough."
+}

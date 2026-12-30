@@ -1,8 +1,38 @@
 {
   "name": "eq-atlas",
+  "main": "./atlas/api/api.mjs",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist",
-    "html_handling": "auto-trailing-slash"
-  }
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "analytics_engine_datasets": [
+    {
+      "binding": "VISITS",
+      "dataset": "eq_atlas_visits"
+    }
+  ],
+  "analytics": {
+    "binding": "NUMBERS"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "KEEPER",
+        "class_name": "Keeper"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "Keeper"
+      ]
+    }
+  ]
 }

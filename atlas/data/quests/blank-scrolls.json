@@ -1,0 +1,22 @@
+{
+ "id": "blank-scrolls",
+ "name": "Blank Scrolls",
+ "also": ["Kazlo Naedra", "Blank Scroll Sheets", "Sequea Erthinon"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Kazlo Naedra", "qeynos"],
+ "rewards": ["1 silver and 5 copper"],
+ "source": "https://wiki.project1999.com/Blank_Scrolls",
+ "checked": "2026-12-30",
+ "about": "The wizards of Qeynos are always out of paper. There is some for sale in Surefall Glade.",
+ "parts": [
+  { "title": "Paper", "steps": [
+   {"do": "Talk to Kazlo Naedra", "at": [["Kazlo Naedra", "qeynos", [329, -633]]], "say": ["Hail, Kazlo Naedra", "What supplies?", "What blank scroll sheets?"], "note": "Walks between the hall of the wizards and the bank."},
+   {"do": "Buy blank scroll sheets from Sequea Erthinon", "at": [["Sequea Erthinon", "qrg", [-155, -293]]], "get": ["Blank Scroll Sheets"], "optional": "one", "note": "1 silver and 5 copper. You can carry only one."},
+   {"do": "Give 2 gold to Den Magason for blank scroll sheets", "at": [["Den Magason", "qeynos", [-110, 46]]], "say": ["Hail, Den Magason"], "get": ["Blank Scroll Sheets"], "optional": "one", "note": "By the docks in the daytime. Quicker, but the guards will like you less for it."},
+   {"do": "Give the sheets to Kazlo Naedra", "at": [["Kazlo Naedra", "qeynos", [329, -633]]], "give": ["Blank Scroll Sheets"], "get": ["1 silver and 5 copper"], "note": "The Order of Three and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

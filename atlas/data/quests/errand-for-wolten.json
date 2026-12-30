@@ -1,0 +1,21 @@
+{
+ "id": "errand-for-wolten",
+ "name": "Errand for Wolten",
+ "also": ["Wolten Grafe", "Eestyana Naestra", "Prayer Beads"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Wolten Grafe", "qeynos"],
+ "rewards": ["Prayer Beads", "Rusty Morning Star", "Small Lantern"],
+ "source": "https://wiki.project1999.com/Errand_for_Wolten",
+ "checked": "2026-12-30",
+ "about": "When the sad news about the knight below the city is told, the temple wants a warning carried to friends in Freeport.",
+ "parts": [
+  { "title": "A warning", "steps": [
+   {"do": "Give the letter from Drosco to Wolten Grafe", "at": [["Wolten Grafe", "qeynos", [-189, -553]]], "give": ["A Sealed Letter"], "get": ["Scroll for Eestyana"], "note": "See Drosco the Zombie, the good side."},
+   {"do": "Give the scroll to Eestyana Naestra", "at": [["Eestyana Naestra", "freportn", [186, -126]]], "say": ["What about the militia?"], "give": ["Scroll for Eestyana"], "get": ["Prayer Beads", "Rusty Morning Star", "Small Lantern"], "note": "In the Hall of Truth. You get one thing by chance and 1 platinum. The Knights of Truth will like you better."}
+  ] }
+ ],
+ "unsure": "The wiki page is thin. It does not name the scroll, nor say everything that can come out of it."
+}

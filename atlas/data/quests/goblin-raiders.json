@@ -1,0 +1,22 @@
+{
+ "id": "goblin-raiders",
+ "name": "Goblin Raiders",
+ "also": ["Captain Keatar", "Red Headband"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Kunark",
+ "start": ["Captain Keatar", "firiona"],
+ "rewards": ["Wooden Shield", "8 gold"],
+ "source": "https://wiki.project1999.com/Goblin_Raiders",
+ "checked": "2026-12-30",
+ "about": "Goblins with red headbands trouble the scouts of the outpost.",
+ "parts": [
+  { "title": "The headbands", "steps": [
+   {"do": "Talk to Captain Keatar", "at": [["Captain Keatar", "firiona", [-3445, 3319]]], "say": ["Hail, Captain Keatar", "What goblin raiders?"], "note": "In the house of the rangers."},
+   {"do": "Kill [goblins] for four red headbands", "at": [["a goblin watcher", "lakeofillomen"], ["a goblin hunter", "lakeofillomen"], ["a goblin raider", "firiona"], ["a goblin watcher", "warslikswood"]], "get": ["Red Headband (Kunark)"], "note": "Level 4 to 28. The small ones at the lake and in Warsliks Woods have them too."},
+   {"do": "Give the four headbands to Captain Keatar", "at": [["Captain Keatar", "firiona", [-3445, 3319]]], "give": ["Red Headband (Kunark)"], "get": ["Wooden Shield", "8 gold"], "note": "All four at once, or they are lost. The outpost of Firiona Vie will like you better, and Cabilis will like you less."}
+  ] }
+ ],
+ "unsure": "The wiki has no full list of what you can get."
+}

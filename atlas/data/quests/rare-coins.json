@@ -1,0 +1,31 @@
+{
+ "id": "rare-coins",
+ "name": "Rare Coins",
+ "also": ["Assistant Buford", "Star of Odus", "Ancient Coin", "Nostrolo Tambourine", "Danak Gran", "Ik Gran", "Terraz Ton", "Torsis Ton", "Veksar Gran", "Royal Crown of Dalnir"],
+ "kind": "quest",
+ "classes": ["Bard"],
+ "level": "35+",
+ "era": "Kunark",
+ "start": ["Assistant Buford", "firiona"],
+ "rewards": ["Nostrolo Tambourine"],
+ "source": "https://wiki.project1999.com/Rare_Coins",
+ "checked": "2026-12-30",
+ "about": "The banker in Firiona Vie used to collect coins. The helper wants to fill the box again, with coins from kingdoms that fell long ago.",
+ "parts": [
+  { "title": "The box", "steps": [
+   {"do": "Talk to Assistant Buford", "at": [["Assistant Buford", "firiona", [-3307, 2631]]], "say": ["Hail, Assistant Buford", "What hobby?", "I will collect rare coins."], "note": "In the bank."},
+   {"do": "Buy a Star of Odus from Anite Gemcutter", "at": [["Anite Gemcutter", "erudnint", [784, 598]]], "get": ["Star of Odus"], "note": "In the shop for jewels under the palace in Erudin, for about 115 platinum."},
+   {"do": "Give the star to Assistant Buford", "at": [["Assistant Buford", "firiona", [-3307, 2631]]], "give": ["Star of Odus"], "get": ["Tin Box (Coin Collection)"]}
+  ] },
+  { "title": "Six coins", "steps": [
+   {"do": "Forage Torsis Ton in [the Emerald Jungle]", "at": [["", "emeraldjungle"]], "get": ["Ancient Coin"], "note": "All six are called Ancient Coin. Look closer to see the right name."},
+   {"do": "Kill a kly imprecator for the Royal Crown of Dalnir", "at": [["a kly imprecator", "dalnir", [259, -887]]], "get": ["Ancient Coin"], "note": "Level 30 to 33."},
+   {"do": "Kill the failed crypt raider for Terraz Ton", "at": [["failed crypt raider", "kaesora", [297, -153]]], "get": ["Ancient Coin"], "note": "Level 34."},
+   {"do": "Kill bloodgill goblins for Veksar Gran", "at": [["a bloodgill goblin", "lakeofillomen", [64, -450]]], "get": ["Ancient Coin"], "note": "Level 35 to 39, under water."},
+   {"do": "Kill the scorpikis scrounger for Danak Gran", "at": [["a scorpikis scrounger", "overthere", [17, 1139]]], "get": ["Ancient Coin"], "note": "Level 34, in the chasm of the scorpion people. Any of them may be the scrounger the next time."},
+   {"do": "Kill the Captain of the Guard for Ik Gran", "at": [["Captain of the Guard", "citymist", [-242, -354]]], "get": ["Ancient Coin"], "note": "Level 33 to 36."},
+   {"do": "Put the six coins in the box in [Firiona Vie]", "at": [["", "firiona"]], "give": ["Ancient Coin"], "get": ["Full coin box"], "note": "Press Combine."},
+   {"do": "Give the box to Assistant Buford", "at": [["Assistant Buford", "firiona", [-3307, 2631]]], "give": ["Full coin box"], "get": ["Nostrolo Tambourine"], "note": "The outpost of Firiona Vie will like you better, and Cabilis will like you less."}
+  ] }
+ ]
+}

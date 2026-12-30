@@ -1,0 +1,21 @@
+{
+ "id": "scorpion-pincers",
+ "name": "Scorpion Pincers",
+ "also": ["Warlord Zyzz", "Tiny invaders"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Warlord Zyzz", "fieldofbone"],
+ "rewards": ["Experience and coin"],
+ "source": "https://wiki.project1999.com/Scorpion_Pincers",
+ "checked": "2026-12-30",
+ "about": "Small scorpions are everywhere outside the gate, and the warlord cannot sleep for thinking of them.",
+ "parts": [
+  { "title": "The pincers", "steps": [
+   {"do": "Talk to Warlord Zyzz", "at": [["Warlord Zyzz", "fieldofbone", [-2487, 3187]]], "say": ["Hail, Warlord Zyzz", "What tiny invaders?"], "note": "On the balcony of the southern house."},
+   {"do": "Kill scorpions for four pincers", "at": [["a scorpion", "fieldofbone"]], "get": ["Scorpion Pincer"], "note": "Level 2."},
+   {"do": "Give the four pincers to Warlord Zyzz", "at": [["Warlord Zyzz", "fieldofbone", [-2487, 3187]]], "give": ["Scorpion Pincer"], "get": ["Experience and coin"], "note": "One in each place. You also get experience and a better name in Cabilis."}
+  ] }
+ ]
+}

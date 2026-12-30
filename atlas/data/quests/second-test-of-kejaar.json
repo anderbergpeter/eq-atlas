@@ -1,0 +1,20 @@
+{
+ "id": "second-test-of-kejaar",
+ "name": "Second Test of Kejaar",
+ "also": ["Shazda Asad", "Sentinel Creot", "Sejah Ghulam Bracer"],
+ "kind": "quest",
+ "classes": ["Bard", "Cleric", "Druid", "Monk", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Shaman", "Warrior"],
+ "level": "30+",
+ "era": "Classic",
+ "start": ["Shazda Asad", "kerraridge"],
+ "rewards": ["Sejah Ghulam Bracer"],
+ "source": "https://wiki.project1999.com/Second_Test_of_Kejaar",
+ "checked": "2026-12-30",
+ "about": "One guard from Erudin has killed more cats than any other. Take care of him, and you are a warrior of the pride.",
+ "parts": [
+  { "title": "The sentinel", "steps": [
+   {"do": "Kill Sentinel Creot", "at": [["Sentinel Creot", "tox", [2197, 1030]]], "get": ["Sentinel Creot's Head"], "note": "Level 30, a paladin. Comes outside the hut in the northwest and goes south along the shore. Not there every time. Erudin will like you less."},
+   {"do": "Give the head to Shazda Asad", "at": [["Shazda Asad", "kerraridge", [397, -270]]], "say": ["Hail, Shazda Asad", "What Sejah?"], "give": ["Sentinel Creot's Head"], "get": ["Sejah Ghulam Bracer"], "note": "Comes after the First Test. Shazda must not dislike you (indifferent). A monk who sneaks up from behind gets it too. You also get experience and a better name with the cats of Kerra Isle."}
+  ] }
+ ]
+}

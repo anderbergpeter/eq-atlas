@@ -1,0 +1,23 @@
+{
+ "id": "bat-wings-and-snake-fangs",
+ "name": "Bat Wings and Snake Fangs",
+ "also": ["Coriante Verisue", "Cavorting Bones"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Coriante Verisue", "paineel"],
+ "rewards": ["Spell: Cavorting Bones", "Spell: Locate Corpse"],
+ "source": "https://wiki.project1999.com/Bat_Wings_and_Snake_Fangs",
+ "checked": "2026-12-30",
+ "about": "A first errand for young necromancers in Paineel, and a reason to learn who Miragul was.",
+ "parts": [
+  { "title": "Wings and fangs", "steps": [
+   {"do": "Talk to Coriante Verisue", "at": [["Coriante Verisue", "paineel", [797, 839]]], "say": ["Hail, Coriante Verisue", "Who is Miragul?"], "note": "High up in the building above the graveyard. Go up all the stairs."},
+   {"do": "Kill bats for two wings", "at": [["a bat", "paineel"], ["a bat", "tox"]], "get": ["Bat Wing"]},
+   {"do": "Kill snakes for two fangs", "at": [["a snake", "paineel"], ["a snake", "tox"]], "get": ["Snake Fang"]},
+   {"do": "Give the wings and the fangs to Coriante Verisue", "at": [["Coriante Verisue", "paineel", [797, 839]]], "give": ["Bat Wing", "Snake Fang"], "get": ["Spell: Cavorting Bones", "Spell: Locate Corpse"], "note": "You get one of the two scrolls. You also get experience and a better name with the heretics. The guilds of Erudin will like you less."}
+  ] }
+ ],
+ "unsure": "The wiki does not say how many wings and fangs you need. Two of each is a guess from the quest for young clerics."
+}

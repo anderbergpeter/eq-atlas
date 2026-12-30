@@ -1,0 +1,22 @@
+{
+ "id": "fern-flower-collection",
+ "name": "Fern Flower Collection",
+ "also": ["Jondin", "Frogskin Shield", "Fern Flower Pouch"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "8+",
+ "era": "Kunark",
+ "start": ["Jondin", "cabwest"],
+ "rewards": ["Frogskin Shield"],
+ "source": "https://wiki.project1999.com/Fern_Flower_Collection",
+ "checked": "2026-12-30",
+ "about": "The flowers Jondin wants grow on plants that eat people.",
+ "parts": [
+  { "title": "The flowers", "steps": [
+   {"do": "Talk to Jondin", "at": [["Jondin", "cabwest", [-36, 508]]], "say": ["Hail, Jondin", "What simple mission?", "How do I collect fern flowers?"], "get": ["Fern Flower Pouch"]},
+   {"do": "Kill man eating plants for four flowers", "at": [["a man eating shrub", "swampofnohope", [2240, 725]], ["a man eating creeper", "swampofnohope", [1790, 1250]], ["a man eating plant", "swampofnohope", [1579, -1420]]], "get": ["Fern Flower"], "note": "Level 6, 14 and 20."},
+   {"do": "Put the four flowers in the pouch in [the swamp]", "at": [["", "swampofnohope"]], "give": ["Fern Flower"], "get": ["Full Fern Flower Pouch"], "note": "Press Combine."},
+   {"do": "Give the pouch to Jondin", "at": [["Jondin", "cabwest", [-36, 508]]], "give": ["Full Fern Flower Pouch"], "get": ["Frogskin Shield"], "note": "You also get some gold. You also get experience and a better name in Cabilis."}
+  ] }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "regal-band-of-bathezid",
+ "name": "Regal Band of Bathezid",
+ "also": ["Herald Telcha", "Warlord Skargus", "Gragbar", "Chardok ring 2", "Aegis of Bathezid"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "51+",
+ "era": "Velious",
+ "start": ["Herald Telcha", "chardok"],
+ "rewards": ["Regal Band of Bathezid"],
+ "source": "https://wiki.project1999.com/Regal_Band_of_Bathezid_Quest",
+ "checked": "2026-12-30",
+ "about": "The second ring. A goblin warlord sells his own soldiers as slaves, and the sarnak want it known. Two of the goblins you need are so rare that players have made rules for the line.",
+ "parts": [
+  { "title": "The proof", "steps": [
+   {"do": "Show the ring to a goblin traitor", "at": [["a goblin traitor", "droga", [15, 150]]], "say": ["Hail, a goblin traitor", "What's the plan?", "What evidence?"], "give": ["Di'Zok Signet of Service"], "get": ["Di'Zok Signet of Service", "Traitor's note"], "note": "By the wall of the dining room. Comes back after two to three hours. You get the ring back at once.", "unsure": "The wiki has another place for the traitor too, at 0, -115."},
+   {"do": "Give the note to a sarnak spy", "at": [["a sarnak spy", "frontiermtns", [1876, 3638]]], "say": ["I am ready to proceed.", "I will get the report."], "give": ["Traitor's note"], "get": ["Forged Note to Courier"], "note": "By the wall between the way to the Burning Woods and the mountain of Droga."},
+   {"do": "Kill goblins in [Droga] for the insignia", "at": [["", "droga"], ["", "nurga"]], "get": ["Drogan Warlord's Insignia"], "note": "Many kinds have it, now and then."},
+   {"do": "Give the note and the insignia to a shady goblin", "at": [["a shady goblin", "warslikswood", [-1647, -1134]]], "say": ["Hail, a shady goblin", "I am your contact."], "give": ["Forged Note to Courier", "Drogan Warlord's Insignia"], "get": ["Report to Skargus"], "note": "On the second floor of a house near Cabilis. Comes once a day. Players keep a line, so ask."}
+  ] },
+  { "title": "The warlord", "steps": [
+   {"do": "Give the report to an angry goblin", "at": [["an angry goblin", "droga", [114, 1929]]], "say": ["Hail, an angry goblin"], "give": ["Report to Skargus"], "note": "Comes once in three days. Have your group ready and follow the goblin."},
+   {"do": "Kill Warlord Skargus", "at": [["Warlord Skargus", "droga", [150, 1950]]], "get": ["Head of Skargus"], "note": "Level 56, a shadow knight with a strong Harm Touch."},
+   {"do": "Give the head and the ring to Herald Telcha", "at": [["Herald Telcha", "chardok", [-32, 860]]], "give": ["Head of Skargus", "Di'Zok Signet of Service"], "get": ["Regal Band of Bathezid"], "note": "You must be an ally. The band has five charges, and Telcha fills it again if you hand it in. Spirit Wracked Cord comes next."}
+  ] }
+ ],
+ "unsure": "Came with the new Chardok, late in the time of Velious."
+}

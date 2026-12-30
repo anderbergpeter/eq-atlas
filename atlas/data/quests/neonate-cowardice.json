@@ -1,0 +1,27 @@
+{
+ "id": "neonate-cowardice",
+ "name": "Neonate Cowardice",
+ "also": ["Davorre Bloodthorn", "Auhrik Siet`ka", "Small Sealable Bag"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "2+",
+ "era": "Classic",
+ "start": ["Davorre Bloodthorn", "paineel"],
+ "rewards": ["Experience and 8 copper"],
+ "source": "https://wiki.project1999.com/Neonate_Cowardice",
+ "checked": "2026-12-30",
+ "about": "Davorre does not think much of beginners, and sends them with a shopping list that nobody can read but the one who wrote it.",
+ "parts": [
+  { "title": "The list", "steps": [
+   {"do": "Talk to Davorre Bloodthorn", "at": [["Davorre Bloodthorn", "paineel", [863, 444]]], "say": ["Hail, Davorre Bloodthorn", "I am a neonate.", "I will make use of my pathetic cowardice."], "get": ["A Rolled Up Note"], "note": "In the Fell Blade, the guild of the shadow knights."},
+   {"do": "Give the note to Auhrik Siet`ka", "at": [["Auhrik Siet`ka", "paineel", [762, 849]]], "say": ["I understand common."], "give": ["A Rolled Up Note"], "get": ["Small Sealable Bag"], "note": "In the Abattoir. Give the note first, then say the line."},
+   {"do": "Kill a bat for the wing", "at": [["a bat", "paineel"]], "get": ["Bat Wing"], "note": "Everything on the list is found in the yard for beginners."},
+   {"do": "Kill a pack rat for the ears", "at": [["a pack rat", "paineel"]], "get": ["Rat Ears"]},
+   {"do": "Kill a snake for the egg", "at": [["a snake", "paineel"]], "get": ["Snake Egg"]},
+   {"do": "Kill a fire beetle for the eye", "at": [["a fire beetle", "paineel"]], "get": ["Fire Beetle Eye"]},
+   {"do": "Put the four things in the bag in [the yard]", "at": [["", "paineel"]], "give": ["Bat Wing", "Rat Ears", "Snake Egg", "Fire Beetle Eye"], "get": ["Small Sealed Bag"], "note": "Press Combine."},
+   {"do": "Give the bag to Auhrik Siet`ka", "at": [["Auhrik Siet`ka", "paineel", [762, 849]]], "give": ["Small Sealed Bag"], "get": ["Experience and 8 copper"]}
+  ] }
+ ],
+ "unsure": "The wiki does not say how well Davorre must like you. Kindly is enough."
+}

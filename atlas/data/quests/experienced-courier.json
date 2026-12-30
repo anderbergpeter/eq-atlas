@@ -1,0 +1,27 @@
+{
+ "id": "experienced-courier",
+ "name": "Experienced Courier",
+ "also": ["Davorre Bloodthorn", "Veisha Fathomwalker", "Phaeril Nightshire", "Battle Worn Halberd"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "25+",
+ "era": "Classic",
+ "start": ["Davorre Bloodthorn", "paineel"],
+ "rewards": ["Battle Worn Halberd"],
+ "source": "https://wiki.project1999.com/Experienced_Courier",
+ "checked": "2026-12-30",
+ "about": "A knight of fear was once captain in Erudin and engaged to be married. Now there is a letter to deliver, and the answer is not the one the knight hoped for.",
+ "parts": [
+  { "title": "The letter", "steps": [
+   {"do": "Talk to Davorre Bloodthorn", "at": [["Davorre Bloodthorn", "paineel", [863, 444]]], "say": ["Hail, Davorre Bloodthorn", "I am experienced.", "I am willing to assist."], "get": ["Rolled up Note"], "note": "In the Fell Blade, the guild of the shadow knights."},
+   {"do": "Give the note to Veisha Fathomwalker", "at": [["Veisha Fathomwalker", "tox", [2338, 22]]], "say": ["Who is Phaeril?", "What position?"], "give": ["Rolled up Note"], "get": ["Veisha's Engagement Ring"], "note": "Walks through Toxxulia Forest from 8 in the morning to 8 in the evening, first south to the druid ring, then west along the water. Not there every time."},
+   {"do": "Give the ring to Davorre Bloodthorn", "at": [["Davorre Bloodthorn", "paineel", [863, 444]]], "give": ["Veisha's Engagement Ring"], "note": "You also get experience and a better name with the heretics. The guilds of Erudin will like you less."}
+  ] },
+  { "title": "The revenge", "steps": [
+   {"do": "Kill Phaeril Nightshire", "at": [["Phaeril Nightshire", "tox", [2350, 10]]], "get": ["Phaeril Nightshire's Head"], "note": "Level 25. Walks the same way from 8 in the evening to 8 in the morning."},
+   {"do": "Give the head to Davorre Bloodthorn", "at": [["Davorre Bloodthorn", "paineel", [863, 444]]], "give": ["Phaeril Nightshire's Head"], "get": ["A Locked Chest"]},
+   {"do": "Give the chest to Veisha Fathomwalker", "at": [["Veisha Fathomwalker", "tox", [2338, 22]]], "give": ["A Locked Chest"], "get": ["Veisha Fathomwalker's Head"], "note": "Veisha attacks you. Level 25, a paladin who can heal with a touch. Kill her and take the head."},
+   {"do": "Give the last head to Davorre Bloodthorn", "at": [["Davorre Bloodthorn", "paineel", [863, 444]]], "give": ["Veisha Fathomwalker's Head"], "get": ["Battle Worn Halberd"], "note": "You also get experience and a better name with the heretics. The guilds of Erudin will like you less. This head alone is enough for the reward: a player has skipped all the rest."}
+  ] }
+ ]
+}

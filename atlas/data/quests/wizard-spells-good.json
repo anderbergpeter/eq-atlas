@@ -1,0 +1,21 @@
+{
+ "id": "wizard-spells-good",
+ "name": "Wizard Spells (Good)",
+ "also": ["Barnal Flamehand", "Abscond", "Tears of Solusek", "Thunderbold", "Tishan's Discord"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "51+",
+ "era": "Kunark",
+ "start": ["Barnal Flamehand", "firiona"],
+ "rewards": ["Spell: Abscond", "Spell: Tears of Solusek", "Spell: Thunderbold", "Spell: Tishan's Discord"],
+ "source": "https://wiki.project1999.com/Wizard_Spells_(Good)",
+ "checked": "2026-12-30",
+ "about": "Barnal is to bring home four scrolls, and has four others that nobody has asked for.",
+ "parts": [
+  { "title": "One for another", "steps": [
+   {"do": "Talk to Barnal Flamehand", "at": [["Barnal Flamehand", "firiona", [-3269, 3077]]], "say": ["Hail, Barnal Flamehand", "I will aid you in your duty.", "What reward?"], "note": "In the outpost."},
+   {"do": "Find one of four scrolls in [the ruins of Kunark]", "at": [["", "sebilis"], ["", "charasis"], ["", "karnor"]], "get": ["Spell: Atol's Spectral Shackles", "Spell: Inferno of Al'Kabor", "Spell: Pillar of Frost", "Spell: Tears of Druzzil"], "note": "Only one is needed. Strong monsters in the later parts of Kunark have them, and players sell them."},
+   {"do": "Give the scroll to Barnal Flamehand", "at": [["Barnal Flamehand", "firiona", [-3269, 3077]]], "give": ["Spell: Atol's Spectral Shackles", "Spell: Inferno of Al'Kabor", "Spell: Pillar of Frost", "Spell: Tears of Druzzil"], "get": ["Spell: Abscond", "Spell: Tears of Solusek", "Spell: Thunderbold", "Spell: Tishan's Discord"], "note": "You get one of the four, not one you choose."}
+  ] }
+ ]
+}

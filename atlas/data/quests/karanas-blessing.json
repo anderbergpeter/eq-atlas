@@ -1,0 +1,21 @@
+{
+ "id": "karanas-blessing",
+ "name": "Karana's Blessing",
+ "also": ["Gehna Solbenya", "Minda", "Full Chalice"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Gehna Solbenya", "qeynos"],
+ "rewards": ["Spell: Center", "Spell: Root", "Spell: Soothe", "Spell: Hammer of Wrath"],
+ "source": "https://wiki.project1999.com/Karana's_Blessing",
+ "checked": "2026-12-30",
+ "about": "The farmers far out on the plains cannot come to the temple, so the temple comes to them, in a cup.",
+ "parts": [
+  { "title": "The cup", "steps": [
+   {"do": "Talk to Gehna Solbenya", "at": [["Gehna Solbenya", "qeynos", [-201, -428]]], "say": ["Hail, Gehna Solbenya", "I desire to serve Karana's flock", "I will deliver blessings to the flock"], "get": ["Full Chalice"], "note": "In the Temple of Thunder. Does not work while they are apprehensive of you."},
+   {"do": "Give the full chalice to Minda", "at": [["Minda", "qey2hh1", [-3737, -7693]]], "say": ["Hail, Minda", "Are you a follower of Karana?", "Do you require Karana's blessings?"], "give": ["Full Chalice"], "get": ["Empty Chalice"], "note": "In a farm house by the south edge of the plains. Other farmers can take it too."},
+   {"do": "Give the empty chalice to Gehna Solbenya", "at": [["Gehna Solbenya", "qeynos", [-201, -428]]], "give": ["Empty Chalice"], "get": ["Spell: Center", "Spell: Root", "Spell: Soothe", "Spell: Hammer of Wrath"], "note": "One of the four by chance. The Knights of Thunder and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

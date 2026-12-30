@@ -1,0 +1,21 @@
+{
+ "id": "bandit-spectacles",
+ "name": "Bandit Spectacles",
+ "also": ["Gehna Solbenya", "Bandit binders", "Spectacle"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Gehna Solbenya", "qeynos"],
+ "rewards": ["Spell: Center", "Spell: Endure Poison"],
+ "source": "https://wiki.project1999.com/Bandit_Spectacles",
+ "checked": "2026-12-30",
+ "about": "The healers among the bandits of the plains wear glasses. The Temple of Thunder thinks bad people should not know how to heal, and pays for every pair.",
+ "parts": [
+  { "title": "Two pairs of glasses", "steps": [
+   {"do": "Talk to Gehna Solbenya", "at": [["Gehna Solbenya", "qeynos", [-201, -428]]], "say": ["Hail, Gehna Solbenya", "I have a desire to serve Karana", "I will hunt bandit binders."], "note": "In the Temple of Thunder. Gehna takes the glasses even if you are never given the task."},
+   {"do": "Kill bandits for two spectacles", "at": [["a bandit", "eastkarana"]], "get": ["Spectacle"], "note": "Only the bandits of East Karana have them."},
+   {"do": "Give the two spectacles to Gehna Solbenya", "at": [["Gehna Solbenya", "qeynos", [-201, -428]]], "give": ["Spectacle"], "get": ["Spell: Center", "Spell: Endure Poison"], "note": "One spell scroll by chance and some coin. The Knights of Thunder and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

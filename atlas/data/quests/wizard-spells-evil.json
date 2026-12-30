@@ -1,0 +1,21 @@
+{
+ "id": "wizard-spells-evil",
+ "name": "Wizard Spells (Evil)",
+ "also": ["Utandar Rizndown", "Abscond", "Tears of Solusek", "Thunderbold", "Tishan's Discord"],
+ "kind": "quest",
+ "classes": ["Wizard"],
+ "level": "51+",
+ "era": "Kunark",
+ "start": ["Utandar Rizndown", "overthere"],
+ "rewards": ["Spell: Abscond", "Spell: Tears of Solusek", "Spell: Thunderbold", "Spell: Tishan's Discord"],
+ "source": "https://wiki.project1999.com/Wizard_Spells_(Evil)",
+ "checked": "2026-12-30",
+ "about": "The same trade as in Firiona Vie, for wizards who are not welcome there.",
+ "parts": [
+  { "title": "One for another", "steps": [
+   {"do": "Talk to Utandar Rizndown", "at": [["Utandar Rizndown", "overthere", [2792, 2371]]], "say": ["Hail, Utandar Rizndown", "What new powers?", "What are you lacking?"], "note": "In the circle of the casters in the outpost."},
+   {"do": "Find one of four scrolls in [the ruins of Kunark]", "at": [["", "sebilis"], ["", "charasis"], ["", "karnor"]], "get": ["Spell: Atol's Spectral Shackles", "Spell: Inferno of Al'Kabor", "Spell: Pillar of Frost", "Spell: Tears of Druzzil"], "note": "Only one is needed. Strong monsters in the later parts of Kunark have them, and players sell them."},
+   {"do": "Give the scroll to Utandar Rizndown", "at": [["Utandar Rizndown", "overthere", [2792, 2371]]], "give": ["Spell: Atol's Spectral Shackles", "Spell: Inferno of Al'Kabor", "Spell: Pillar of Frost", "Spell: Tears of Druzzil"], "get": ["Spell: Abscond", "Spell: Tears of Solusek", "Spell: Thunderbold", "Spell: Tishan's Discord"], "note": "You get one of the four, not one you choose."}
+  ] }
+ ]
+}

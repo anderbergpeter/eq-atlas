@@ -1,0 +1,20 @@
+{
+ "id": "madame-serena",
+ "name": "Madame Serena Quest",
+ "also": ["Madame Serena", "Riddles of the gods", "I follow"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Madame Serena", "qeynos"],
+ "rewards": ["A riddle"],
+ "source": "https://wiki.project1999.com/Madame_Serena_Quest",
+ "checked": "2026-12-30",
+ "about": "The fortune teller by the docks has a riddle for the follower of every god in Norrath, and one for those who follow none.",
+ "parts": [
+  { "title": "A riddle", "steps": [
+   {"do": "Tell Madame Serena whom you follow", "at": [["Madame Serena", "qeynos", [-38, -64]]], "say": ["I follow Karana", "I follow Tunare", "I follow Innoruuk", "I follow Brell Serilis", "I follow Bristlebane"], "get": ["A riddle"], "note": "Any god will do. Each riddle hints at a place, but nobody has found that it leads anywhere."}
+  ] }
+ ],
+ "unsure": "It gives no thing and no experience, only words."
+}

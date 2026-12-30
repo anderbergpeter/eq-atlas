@@ -1,0 +1,26 @@
+{
+ "id": "summoning-of-terror",
+ "name": "The Summoning of Terror",
+ "also": ["Miadera Shadowfyre", "Lord Soptyvr", "The Widowmistress", "Avatar of Terror", "Terror Forged Mask"],
+ "kind": "quest",
+ "classes": ["Cleric"],
+ "level": "35+",
+ "era": "Classic",
+ "start": ["Miadera Shadowfyre", "paineel"],
+ "rewards": ["Terror Forged Mask"],
+ "source": "https://wiki.project1999.com/The_Summoning_of_Terror",
+ "checked": "2026-12-30",
+ "about": "Miadera wants to call Terror itself. It takes the eye of a dead frog, the scales of a drake, a lens and a lock of hair, from four corners of Antonica.",
+ "parts": [
+  { "title": "Four parts", "steps": [
+   {"do": "Talk to Miadera Shadowfyre", "at": [["Miadera Shadowfyre", "paineel", [1130, 535]]], "say": ["Hail, Miadera Shadowfyre", "What is required for the summoning of Terror?"], "note": "In the Tabernacle of Terror. Miadera must like you at least a little (amiable)."},
+   {"do": "Kill urd ghoul wizards for the eye", "at": [["an urd ghoul wizard", "gukbottom", [707, -635]], ["an urd ghoul wizard", "gukbottom", [587, -579]], ["an urd ghoul wizard", "gukbottom", [816, -1114]]], "get": ["Eye of Urd"], "note": "Level 33 to 37. The eye is not common."},
+   {"do": "Kill basalt drakes for the scales", "at": [["a basalt drake", "rathemtn", [-1280, 740]], ["a basalt drake", "rathemtn", [1929, 2094]], ["a basalt drake", "rathemtn", [-1687, 5]]], "get": ["Basalt Drake Scales"], "note": "Level 23. The first place has a basalt drake every time."},
+   {"do": "Kill Lord Soptyvr for the lens", "at": [["Lord Soptyvr", "beholder", [492, -604]]], "get": ["Lens of Lord Soptyvr"], "note": "Level 30, an evil eye on the altar. Comes after about four hours, together with two other lords."},
+   {"do": "Kill the Widowmistress for the hair", "at": [["The Widowmistress", "najena", [460, 220]]], "get": ["Widowmistress Hair"], "note": "Level 36, hard to hit with spells. A giant black widow may be there instead, and she comes back after 19 minutes."},
+   {"do": "Give all four to Miadera Shadowfyre", "at": [["Miadera Shadowfyre", "paineel", [1130, 535]]], "give": ["Eye of Urd", "Basalt Drake Scales", "Lens of Lord Soptyvr", "Widowmistress Hair"], "get": ["Mundane Mask"], "note": "You also get experience and a better name with the heretics. The guilds of Erudin will like you less."},
+   {"do": "Give the mask to the Avatar of Terror", "at": [["Avatar of Terror", "paineel"]], "give": ["Mundane Mask"], "get": ["Terror Forged Mask"], "note": "In the next room to the east. If other avatars are there, take care that you give it to the right one."}
+  ] }
+ ],
+ "unsure": "The wiki does not agree with itself on whether several people can help with the hand-in."
+}

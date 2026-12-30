@@ -1,0 +1,22 @@
+{
+ "id": "guard-of-ik",
+ "name": "Guard of Ik Quest",
+ "also": ["Gearin Gaxx", "Trooper Shield", "Scribbled Note"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "36+",
+ "era": "Kunark",
+ "start": ["Gearin Gaxx", "firiona"],
+ "rewards": ["Guard of Ik"],
+ "source": "https://wiki.project1999.com/Guard_of_Ik_Quest",
+ "checked": "2026-12-30",
+ "about": "A gnome makes shields out of ghosts of shields, and has lost the recipe to a pirate.",
+ "parts": [
+  { "title": "Two shields and a recipe", "steps": [
+   {"do": "Talk to Gearin Gaxx", "at": [["Gearin Gaxx", "firiona", [-2844, 2753]]], "say": ["Hail, Gearin Gaxx", "What rare armor?", "What is the Guard of Ik?"]},
+   {"do": "Kill the Captain of the Guard for two shields", "at": [["Captain of the Guard", "citymist", [-242, -354]]], "get": ["Trooper Shield"], "note": "Level 33 to 36. One shield at a time, so you must meet it twice. The shields are gone if you log out."},
+   {"do": "Kill the pirate cartographer for the recipe", "at": [["A Pirate Cartographer", "firiona"]], "get": ["Scribbled Note"], "note": "Level 26 to 29, a wood elf who walks around northeast of the outpost."},
+   {"do": "Give the shields and the recipe to Gearin Gaxx", "at": [["Gearin Gaxx", "firiona", [-2844, 2753]]], "give": ["Trooper Shield", "Scribbled Note"], "get": ["Guard of Ik"], "note": "The outpost of Firiona Vie will like you better, and Cabilis will like you less."}
+  ] }
+ ]
+}

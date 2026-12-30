@@ -1,0 +1,23 @@
+{
+ "id": "beguile-plants",
+ "name": "Beguile Plants Quest",
+ "also": ["Shrub Marwood", "Fertile Crop"],
+ "kind": "quest",
+ "classes": ["Druid"],
+ "level": "29+",
+ "era": "Kunark",
+ "start": ["Shrub Marwood", "firiona"],
+ "rewards": ["Spell: Beguile Plants"],
+ "source": "https://wiki.project1999.com/Beguile_Plants_Quest",
+ "checked": "2026-12-30",
+ "about": "A druid who has sneezed too long in Kunark gives away the spell that makes plants follow you, for four things from four corners of the land.",
+ "parts": [
+  { "title": "Four things", "steps": [
+   {"do": "Kill sarnak revealers for the crystal", "at": [["a sarnak revealer", "lakeofillomen", [-2000, 2000]], ["a sarnak revenant", "lakeofillomen", [-2381, 3996]]], "get": ["A Farsight Crystal"], "note": "At the sarnak fort. Any sarnak there may be one the next time. Others often leave the crystal behind, so ask."},
+   {"do": "Kill sarnak partisans for the dust", "at": [["a sarnak partisan", "frontiermtns", [2131, -1477]], ["a sarnak partisan", "overthere"]], "get": ["Pouch of Dust"], "note": "Level 29 to 32. They blind you. One also stands just north of the outpost in the Overthere."},
+   {"do": "Kill froglok tsu shamans for the powder", "at": [["a froglok tsu shaman", "firiona"], ["a froglok tsu shaman", "trakanon"]], "get": ["Tsu Shaman Powder"]},
+   {"do": "Kill strathbone spiders for the silk", "at": [["a strathbone spider", "kaesora"], ["a strathbone spider", "droga"], ["a strathbone spider", "nurga"]], "get": ["Strathbone Silk"], "note": "Level 30 to 34. They cast spells."},
+   {"do": "Give the four things to Shrub Marwood", "at": [["Shrub Marwood", "firiona", [-3253, 2267]]], "give": ["A Farsight Crystal", "Pouch of Dust", "Tsu Shaman Powder", "Strathbone Silk"], "get": ["Spell: Beguile Plants"], "note": "In the eastern house of the outpost. The scroll is called Fertile Crop until it is in your book. The outpost of Firiona Vie will like you better, and Cabilis will like you less."}
+  ] }
+ ]
+}

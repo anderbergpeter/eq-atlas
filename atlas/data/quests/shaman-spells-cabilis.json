@@ -1,0 +1,21 @@
+{
+ "id": "shaman-spells-cabilis",
+ "name": "Shaman Spells (Evil - Iksar)",
+ "also": ["Himart Kichith", "Insidious Decay", "Shroud of the Spirits", "Talisman of Shadoo", "Torrent of Poison"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "51+",
+ "era": "Kunark",
+ "start": ["Himart Kichith", "cabeast"],
+ "rewards": ["Spell: Insidious Decay", "Spell: Shroud of the Spirits", "Spell: Talisman of Shadoo", "Spell: Torrent of Poison"],
+ "source": "https://wiki.project1999.com/Shaman_Spells_(Evil_-_Iksar)",
+ "checked": "2026-12-30",
+ "about": "Himart in the tunnels under the temple trades rare shaman spells: one you have for one of four others. There is a trader like this in Firiona Vie and in the Overthere too.",
+ "parts": [
+  { "title": "One for another", "steps": [
+   {"do": "Talk to Himart Kichith", "at": [["Himart Kichith", "cabeast", [1039, -436]]], "say": ["Hail, Himart Kichith", "What rare scrolls?"], "note": "In the tunnels under the eastern tower of the Temple of Terror."},
+   {"do": "Find one of four scrolls in [the Burning Woods]", "at": [["", "burningwood"], ["", "sebilis"], ["", "charasis"]], "get": ["Spell: Cannibalize III", "Spell: Cripple", "Spell: Spirit of Scale", "Spell: Talisman of Jasinth"], "note": "Only one is needed. Strong monsters in the later parts of Kunark have them, and players sell them."},
+   {"do": "Give the scroll to Himart Kichith", "at": [["Himart Kichith", "cabeast", [1039, -436]]], "give": ["Spell: Cannibalize III", "Spell: Cripple", "Spell: Spirit of Scale", "Spell: Talisman of Jasinth"], "get": ["Spell: Insidious Decay", "Spell: Shroud of the Spirits", "Spell: Talisman of Shadoo", "Spell: Torrent of Poison"], "note": "You get one of the four, not one you choose."}
+  ] }
+ ]
+}

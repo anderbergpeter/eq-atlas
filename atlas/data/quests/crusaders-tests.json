@@ -1,0 +1,73 @@
+{
+ "id": "crusaders-tests",
+ "name": "Crusader's Tests",
+ "also": ["Pawn's Khukri", "Knave's Khukri", "Squire's Khukri", "Knight's Khukri", "Zealot's Khukri", "Hero's Khukri", "Lord of Pain's Khukri", "Lord Qyzar", "Lord Gikzic", "Shadow knight khukri", "Goxnok"],
+ "kind": "quest",
+ "classes": ["Shadow Knight"],
+ "level": "1-50",
+ "era": "Kunark",
+ "start": ["Arch Duke Xog", "cabeast"],
+ "rewards": ["Pawn's Khukri", "Knave's Khukri", "Squire's Khukri", "Knight's Khukri", "Zealot's Khukri", "Crusader's Khukri", "Hero's Khukri", "Lord of Pain's Khukri"],
+ "source": "https://wiki.project1999.com/Crusader's_Tests",
+ "checked": "2026-12-30",
+ "about": "Iksar shadow knights climb eight steps, and each step has its own blade. It starts with a note in the bag and ends with six scrolls and a strange machine deep in Droga.",
+ "parts": [
+  { "title": "The newbie: Pawn's Khukri", "steps": [
+   {"do": "Give your guild summons to Arch Duke Xog", "at": [["Arch Duke Xog", "cabeast", [1014, -189]]], "give": ["Guild Summons"], "get": ["Pawn's Khukri"], "note": "In the Temple of Terror, the house of the shamans and the shadow knights. Lost the blade? The Penance gives a new one."}
+  ] },
+  { "title": "The pawn: Knave's Khukri", "steps": [
+   {"do": "Talk to Lord Gikzic", "at": [["Lord Gikzic", "cabeast", [1034, -165]]], "say": ["Hail, Lord Gikzic", "I am a knight in training.", "I wish to perform the test of a pawn."], "get": ["Sarnak Head Pack"]},
+   {"do": "Kill sarnak hatchlings for four heads", "at": [["a sarnak hatchling", "lakeofillomen", [5748, -5462]]], "get": ["Sarnak Whelp Head"], "note": "Level 3 to 4, near the gate to Cabilis."},
+   {"do": "Put the four heads in the pack in [the Lake of Ill Omen]", "at": [["", "lakeofillomen"]], "give": ["Sarnak Whelp Head"], "get": ["Full Pack of Sarnak Heads"], "note": "Press Combine before you give it away."},
+   {"do": "Give the pack and the khukri to Lord Gikzic", "at": [["Lord Gikzic", "cabeast", [1034, -165]]], "give": ["Full Pack of Sarnak Heads", "Pawn's Khukri"], "get": ["Knave's Khukri"], "note": "You also get experience and a better name in Cabilis."}
+  ] },
+  { "title": "Pain: Squire's Khukri", "steps": [
+   {"do": "Talk to Lord Gikzic", "at": [["Lord Gikzic", "cabeast", [1034, -165]]], "say": ["What greater concern?", "I will retrieve the tome."], "get": ["A Page of A Tome"], "note": "This is page ten."},
+   {"do": "Kill froglok raiders for nine pages and the binder", "at": [["a froglok raider", "swampofnohope", [2443, -496]]], "get": ["A Page of A Tome", "Tome Binder"], "note": "Level 11, around the camp of bandits. Many more of them at night, from 8 in the evening to 7 in the morning. Look at each page to see its number."},
+   {"do": "Put the ten pages in the binder in [the swamp]", "at": [["", "swampofnohope"]], "give": ["A Page of A Tome"], "get": ["Magically Locked Tome"], "note": "Press Combine."},
+   {"do": "Give the book and the khukri to Lord Gikzic", "at": [["Lord Gikzic", "cabeast", [1034, -165]]], "give": ["Magically Locked Tome", "Knave's Khukri"], "get": ["Squire's Khukri"], "note": "You also get experience and a better name in Cabilis."}
+  ] },
+  { "title": "Suffering: Knight's Khukri", "steps": [
+   {"do": "Talk to Lord Korzin", "at": [["Lord Korzin", "cabeast", [1062, -173]]], "say": ["Hail, Lord Korzin", "I seek eternal suffering.", "I was sent to you.", "I accept the calling."]},
+   {"do": "Kill greater scalebones for a glowing skull", "at": [["a greater scalebone", "kurn"], ["a lesser charbone skeleton", "kurn"], ["a lesser icebone skeleton", "kurn"]], "get": ["A Glowing Skull"], "note": "The skull is gone if you log out, so go straight back."},
+   {"do": "Give the skull and the khukri to Lord Korzin", "at": [["Lord Korzin", "cabeast", [1062, -173]]], "give": ["A Glowing Skull", "Squire's Khukri"], "get": ["Knight's Khukri"], "note": "You also get experience and a better name in Cabilis."}
+  ] },
+  { "title": "The zealot: Zealot's Khukri", "steps": [
+   {"do": "Talk to Lord Qyzar", "at": [["Lord Qyzar", "cabeast", [1005, -151]]], "say": ["Hail, Lord Qyzar", "The year is 371 AG and our father is Rile.", "I want a way to earn my zealot khukri.", "Chalp diagram?", "I will rescue Grizzle."], "note": "One floor up."},
+   {"do": "Kill a forest giant", "at": [["a forest giant", "warslikswood", [-957, 1087]]], "note": "Level 20, in the round house in the middle of the fort. It shouts about a lizard, and an Iksar knight jumps out and runs home. Not needed if the knight already rests near the gate to Cabilis.", "optional": true},
+   {"do": "Talk to the Iksar knight", "at": [["an Iksar knight", "warslikswood"]], "say": ["Hail, an Iksar knight", "Do you have the Chalp diagram?", "How can I retrieve some spells?"], "note": "Near the gate to Cabilis."},
+   {"do": "Kill forest giant saplings for two bad scrolls", "at": [["a forest giant sapling", "warslikswood", [-951, 1335]]], "get": ["Misscribed Gate", "Misscribed Lifetap"], "note": "Level 17 to 19."},
+   {"do": "Pick up the bottle in the river in [Warsliks Woods]", "at": [["", "warslikswood", [4235, 4220]]], "get": ["Scroll in a Bottle"], "note": "It looks like a bag, in the northwest corner."},
+   {"do": "Buy a Shovel in [Cabilis]", "at": [["", "cabeast"]], "get": ["Shovel"]},
+   {"do": "Give all four things to the Iksar knight", "at": [["an Iksar knight", "warslikswood"]], "give": ["Misscribed Gate", "Misscribed Lifetap", "Scroll in a Bottle", "Shovel"], "get": ["Chalp Diagram"]},
+   {"do": "Give the drawing and the khukri to Lord Qyzar", "at": [["Lord Qyzar", "cabeast", [1005, -151]]], "give": ["Chalp Diagram", "Knight's Khukri"], "get": ["Zealot's Khukri"], "note": "You also get experience and a better name in Cabilis."}
+  ] },
+  { "title": "Betrayal: Crusader's Khukri", "steps": [
+   {"do": "Talk to Lord Qyzar", "at": [["Lord Qyzar", "cabeast", [1005, -151]]], "say": ["What matter of betrayal?"], "note": "This makes the crusader below appear."},
+   {"do": "Talk to the Iksar crusader", "at": [["an Iksar crusader", "cabeast", [1010, -100]]], "say": ["Hail, an Iksar crusader", "What about the Charasis Tome?", "I am ready to depart."], "get": ["Coin"], "note": "At the bottom of the western tower."},
+   {"do": "Give the coin to Tracker Azeal", "at": [["Tracker Azeal", "firiona", [-2560, -1520]]], "give": ["Coin"], "note": "Around 9 in the evening Azeal walks out of the outpost and kneels at a large stone. Then the mask comes off: it is Hero Goxnok."},
+   {"do": "Talk to Hero Goxnok", "at": [["Hero Goxnok", "firiona", [-2560, -1520]]], "say": ["What news of the Charasis tome?"], "note": "Follow Goxnok north past the camp of the drolvargs."},
+   {"do": "Kill the drachnid spy", "at": [["a drachnid spy", "firiona", [667, -1769]]], "say": ["Hail, a drachnid spy"], "get": ["Charasis Tome"], "note": "Level 25."},
+   {"do": "Kill Hero Goxnok", "at": [["Hero Goxnok", "firiona", [667, -1769]]], "say": ["Hail, Hero Goxnok"], "get": ["Charasis Tome Copy"], "note": "Level 25 and a shadow knight, so expect a Harm Touch."},
+   {"do": "Give both books and the khukri to Lord Qyzar", "at": [["Lord Qyzar", "cabeast", [1005, -151]]], "give": ["Charasis Tome", "Charasis Tome Copy", "Zealot's Khukri"], "get": ["Crusader's Khukri"], "note": "You also get experience and a better name in Cabilis."}
+  ] },
+  { "title": "The hero: Hero's Khukri", "steps": [
+   {"do": "Talk to Lord Qyzar", "at": [["Lord Qyzar", "cabeast", [1005, -151]]], "say": ["What of the visceral dagger?"]},
+   {"do": "Make the dagger in [Dalnir]", "at": [["", "dalnir"]], "get": ["The Visceral Dagger"], "note": "The Visceral Dagger is a quest of its own here."},
+   {"do": "Give the dagger and the khukri to Lord Qyzar", "at": [["Lord Qyzar", "cabeast", [1005, -151]]], "give": ["The Visceral Dagger", "Crusader's Khukri"], "get": ["Hero's Khukri"], "note": "You also get experience and a better name in Cabilis."}
+  ] },
+  { "title": "The lord: Lord of Pain's Khukri", "steps": [
+   {"do": "Talk to Arch Duke Xog", "at": [["Arch Duke Xog", "cabeast", [1014, -189]]], "say": ["What about the Crusaders of Greenmist?", "Who is Argest?", "What about the ancient libraries?", "Where is Argest?"]},
+   {"do": "Kill the failed crypt raider for scroll I", "at": [["failed crypt raider", "kaesora", [297, -153]]], "get": ["Illegible Scroll"], "note": "Level 34. The librarians there hold its place."},
+   {"do": "Kill the Spectral Courier for scrolls II, III and IV", "at": [["Spectral Courier", "citymist", [-225, -438]]], "get": ["Illegible Scroll"], "note": "Level 35, in the west stables. One scroll at a time."},
+   {"do": "Kill a dark librarian for scroll V", "at": [["a dark librarian", "mistmoore", [-67, 96]]], "get": ["Illegible Scroll"], "note": "Level 31, in the library."},
+   {"do": "Kill a dark ass`t librarian for scroll VI", "at": [["a dark ass`t librarian", "mistmoore", [-86, -106]]], "get": ["Illegible Scroll"], "note": "Level 33, in the guest room on the other side."},
+   {"do": "Kill the goblin penkeeper for the stone key", "at": [["a goblin penkeeper", "droga", [-260, 1300]]], "get": ["A Stone Key"], "note": "Level 34, in the jail."},
+   {"do": "Kill the goblin penmaster for the bone key and the necklace", "at": [["a goblin penmaster", "droga", [-200, 1315]]], "get": ["A Bone Key", "A Bone Necklace"], "note": "Level 34, just outside the jail."},
+   {"do": "Give the three things to the enslaved iksar", "at": [["an enslaved iksar", "droga"]], "say": ["Hail, an enslaved iksar", "Where are the scrolls of Vok Na Zov?", "What is this Stupendous Contraption?", "I need the contraption needle.", "Which pen keys?"], "give": ["A Stone Key", "A Bone Key", "A Bone Necklace"], "get": ["Coarse Iron Needle"], "note": "In the jail. This is Argest."},
+   {"do": "Put the needle and the six scrolls in the machine in [Droga]", "at": [["", "droga", [-197, 1114]]], "give": ["Coarse Iron Needle", "Illegible Scroll"], "get": ["Stupendous Tome"], "note": "It looks like a pottery wheel. Press Combine."},
+   {"do": "Give the book and the khukri to Arch Duke Xog", "at": [["Arch Duke Xog", "cabeast", [1014, -189]]], "give": ["Stupendous Tome", "Hero's Khukri"], "get": ["Lord of Pain's Khukri"], "note": "You also get experience and a better name in Cabilis. The next step is Greenmist."}
+  ] }
+ ],
+ "unsure": "The wiki has two places for the enslaved iksar: the jail in Droga, and since the Chardok revamp the goblin caves in Frontier Mountains."
+}

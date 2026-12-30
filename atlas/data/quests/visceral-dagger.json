@@ -1,0 +1,25 @@
+{
+ "id": "visceral-dagger",
+ "name": "Visceral Dagger",
+ "also": ["Lord Qyzar", "The Visceral Dagger", "Crypt of Dalnir", "Kly Imprecator"],
+ "kind": "quest",
+ "classes": ["Shadow Knight", "Necromancer"],
+ "level": "30+",
+ "era": "Kunark",
+ "start": ["Lord Qyzar", "cabeast"],
+ "rewards": ["The Visceral Dagger"],
+ "source": "https://wiki.project1999.com/Visceral_Dagger",
+ "checked": "2026-12-30",
+ "about": "An old tool for torture lies in three pieces in the Crypt of Dalnir. Two crusaders went to find it, and one of them left notes on the way down.",
+ "parts": [
+  { "title": "The pieces", "steps": [
+   {"do": "Talk to Lord Qyzar", "at": [["Lord Qyzar", "cabeast", [1005, -151]]], "say": ["What of the visceral dagger?"], "note": "In the Temple of Terror, the house of the shamans and the shadow knights, one floor up."},
+   {"do": "Pick up the pages of the journal in [Dalnir]", "at": [["", "dalnir"]], "get": ["Journal Entry"], "note": "Six pages lie around. They tell the way, but you do not need them.", "optional": true},
+   {"do": "Kill a kly imprecator for the hilt", "at": [["a kly imprecator", "dalnir", [259, -887]]], "get": ["Dagger Hilt"], "note": "Level 30 to 33, on the second floor. Three of them have three different pieces."},
+   {"do": "Kill the undead blacksmith for the hammer", "at": [["an undead blacksmith", "dalnir", [-46, -695]]], "get": ["Forge Hammer of Dalnir"], "note": "Level 25 to 27, on the third floor, in the room with three statues."},
+   {"do": "Kill a kly imprecator for the sharp shard", "at": [["a kly imprecator", "dalnir", [205, -610]]], "get": ["Sharp Metal Shard"], "note": "At the altar in the church on the third floor."},
+   {"do": "Kill a kly imprecator for the jagged shard", "at": [["a kly imprecator", "dalnir", [10, -155]]], "get": ["Jagged Metal Shard"], "note": "In the laboratory on the third floor, before the dining room."},
+   {"do": "Forge the dagger in [Dalnir]", "at": [["", "dalnir", [-230, 30]]], "give": ["Dagger Hilt", "Sharp Metal Shard", "Jagged Metal Shard", "Forge Hammer of Dalnir"], "get": ["The Visceral Dagger"], "note": "In the Grand Forge. It never fails. Shadow knights take the dagger to Lord Qyzar, see Crusader's Tests."}
+  ] }
+ ]
+}

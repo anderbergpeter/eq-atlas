@@ -1,0 +1,24 @@
+{
+ "id": "the-lost-circle",
+ "name": "The Lost Circle",
+ "also": ["Brother Balatin", "Robe of the Whistling Fists", "Metal Pipe", "Robe of the Lost Circle"],
+ "kind": "quest",
+ "classes": ["Monk"],
+ "level": "46+",
+ "era": "Kunark",
+ "start": ["Brother Balatin", "dreadlands"],
+ "rewards": ["Robe of the Whistling Fists"],
+ "source": "https://wiki.project1999.com/The_Lost_Circle",
+ "checked": "2026-12-30",
+ "about": "A dead monk waits on a pyramid in the snow for a flute that was broken in two. The robe you get is the first big step toward the epic of the monks.",
+ "parts": [
+  { "title": "The robe before", "steps": [
+   {"do": "Kill Brother Zephyl or [Brother Qwinn|1] for the first robe", "at": [["Brother Zephyl", "rathemtn"], ["Brother Qwinn", "southkarana"]], "get": ["Robe of the Lost Circle"], "note": "They also give it to a monk who has done the quests for the purple headband."}
+  ] },
+  { "title": "Two halves of a flute", "steps": [
+   {"do": "Kill the iksar betrayer for the pipe Fi", "at": [["an iksar betrayer", "chardok", [-325, -25]]], "get": ["Metal Pipe"], "note": "Level 52 to 53."},
+   {"do": "Kill the drolvarg pawbuster for the pipe Zan", "at": [["a drolvarg pawbuster", "karnor", [105, -590]]], "get": ["Metal Pipe"], "note": "Level 51. Others hold its place in the hall."},
+   {"do": "Give the robe and both pipes to Brother Balatin", "at": [["Brother Balatin", "dreadlands", [981, 9057]]], "say": ["Hail, Brother Balatin", "I follow the brotherhood of the Lost Circle.", "I am ready for the true drape."], "give": ["Robe of the Lost Circle", "Metal Pipe"], "get": ["Robe of the Whistling Fists"], "note": "On top of a pyramid among the wizard spires. Not always there, and gone again ten minutes after coming. A monk who hails gets attacked: sneak up from behind and do not hail, or let someone charm Balatin."}
+  ] }
+ ]
+}

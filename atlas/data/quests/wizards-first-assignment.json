@@ -1,0 +1,21 @@
+{
+ "id": "wizards-first-assignment",
+ "name": "Wizard's First Assignment",
+ "also": ["Raskena Djor", "Frost Bolt"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Raskena Djor", "erudnint"],
+ "rewards": ["Spell: Frost Bolt", "Spell: Minor Shielding", "Spell: Sphere of Light"],
+ "source": "https://wiki.project1999.com/Wizard's_First_Assignment",
+ "checked": "2026-12-30",
+ "about": "The first errand for a young wizard in Erudin is about beetles, two eyes and two legs.",
+ "parts": [
+  { "title": "The beetles", "steps": [
+   {"do": "Talk to Raskena Djor", "at": [["Raskena Djor", "erudnint", [718, 804]]], "say": ["Hail, Raskena Djor", "Ghanlin sent me.", "What should I gather?"], "optional": true, "note": "In the palace."},
+   {"do": "Kill fire beetles for two legs and two eyes", "at": [["a fire beetle", "tox"]], "get": ["Fire Beetle Leg", "Fire Beetle Eye"], "note": "Level 2. Every beetle has legs, about one in four has an eye."},
+   {"do": "Give the legs and the eyes to Raskena Djor", "at": [["Raskena Djor", "erudnint", [718, 804]]], "give": ["Fire Beetle Leg", "Fire Beetle Eye"], "get": ["Spell: Frost Bolt", "Spell: Minor Shielding", "Spell: Sphere of Light"], "note": "You get one of the scrolls and experience."}
+  ] }
+ ]
+}

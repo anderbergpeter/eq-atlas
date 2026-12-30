@@ -1,0 +1,21 @@
+{
+ "id": "wislen-mamluks-catfish",
+ "name": "Wislen Mamluk's Catfish",
+ "also": ["Wislen Mamluk", "Kerra Catfish", "Kerran Fishing Pole"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Wislen Mamluk", "kerraridge"],
+ "rewards": ["Kerran Fishing Pole"],
+ "source": "https://wiki.project1999.com/Wislen_Mamluk's_Catfish",
+ "checked": "2026-12-30",
+ "about": "The cats on the island are tired of ordinary fish. They want catfish, and Wislen has had no luck today.",
+ "parts": [
+  { "title": "The catfish", "steps": [
+   {"do": "Talk to Wislen Mamluk", "at": [["Wislen Mamluk", "kerraridge", [-204, -87]]], "say": ["Hail, Wislen Mamluk", "What about fish?", "What Kerran?", "What about catfish?"], "note": "Fishing from a dock."},
+   {"do": "Fish up a Kerra Catfish at [Kerra Isle]", "at": [["", "kerraridge"], ["", "tox"]], "get": ["Kerra Catfish"], "note": "Bring a rod and bait. The water of Toxxulia Forest works too. It took one player about ten minutes."},
+   {"do": "Give the catfish to Wislen Mamluk", "at": [["Wislen Mamluk", "kerraridge", [-204, -87]]], "give": ["Kerra Catfish"], "get": ["Kerran Fishing Pole"], "note": "It is not the same rod as the one from Feren. You also get experience and a better name with the cats of Kerra Isle."}
+  ] }
+ ]
+}

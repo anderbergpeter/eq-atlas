@@ -1,0 +1,21 @@
+{
+ "id": "note-for-konem",
+ "name": "Note for Konem",
+ "also": ["Phin Esrinap", "Konem Matse", "Grathin's Invoice"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Phin Esrinap", "qeynos2"],
+ "rewards": ["Water Flask"],
+ "source": "https://wiki.project1999.com/Note_for_Konem",
+ "checked": "2026-12-30",
+ "about": "A monk was sent out for something and has not come back. He is sitting under a tree.",
+ "parts": [
+  { "title": "Under a tree", "steps": [
+   {"do": "Talk to Phin Esrinap", "at": [["Phin Esrinap", "qeynos2", [300, 329]]], "say": ["Hail, Phin Esrinap", "Where is Konem?"], "get": ["Message to Konem"], "note": "In the house of the Silent Fist."},
+   {"do": "Give the message to Konem Matse", "at": [["Konem Matse", "qeytoqrg", [1439, 327]]], "give": ["Message to Konem"], "get": ["Grathin's Invoice"], "note": "Always near one of the paths."},
+   {"do": "Give the invoice to Phin Esrinap", "at": [["Phin Esrinap", "qeynos2", [300, 329]]], "give": ["Grathin's Invoice"], "get": ["Water Flask"], "note": "The Silent Fist Clan and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

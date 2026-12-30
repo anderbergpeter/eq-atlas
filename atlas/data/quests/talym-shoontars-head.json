@@ -1,0 +1,21 @@
+{
+ "id": "talym-shoontars-head",
+ "name": "Talym Shoontar's Head",
+ "also": ["Hager Sureshot", "Tailored Quiver", "Barbarian Head"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "12+",
+ "era": "Classic",
+ "start": ["Hager Sureshot", "qrg"],
+ "rewards": ["Tailored Quiver", "6 gold and 11 silver"],
+ "source": "https://wiki.project1999.com/Talym_Shoontar's_Head",
+ "checked": "2026-12-30",
+ "about": "All the poachers in the glade work for one man, a barbarian who has got away for years.",
+ "parts": [
+  { "title": "The master poacher", "steps": [
+   {"do": "Talk to Hager Sureshot", "at": [["Hager Sureshot", "qrg", [108, 84]]], "say": ["Hail, Hager Sureshot", "I will abide by the laws.", "Who is Talym Shoontar?", "I wish to collect the bounty."], "note": "The leader of the rangers."},
+   {"do": "Kill Talym Shoontar for the head", "at": [["Talym Shoontar", "qrg", [144, -415]], ["Talym Shoontar", "qrg", [475, -177]]], "get": ["Barbarian Head (Talym's Head)"], "note": "Level 15, in the tunnels, and now and then on the road in the Qeynos Hills. The guards of Qeynos will like you less for the kill itself."},
+   {"do": "Give the head to Hager Sureshot", "at": [["Hager Sureshot", "qrg", [108, 84]]], "give": ["Barbarian Head (Talym's Head)"], "get": ["Tailored Quiver", "6 gold and 11 silver"], "note": "The quiver should make the arrows 22% lighter. Some have got one that does not. Surefall Glade and the guards of Qeynos will like you better."}
+  ] }
+ ]
+}

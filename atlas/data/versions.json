@@ -1,5 +1,98 @@
 [
  {
+  "v": "0.1.127",
+  "at": "2026-12-30T10:47Z",
+  "new": [
+   "Ogres, dwarves, halflings, gnomes and iksars made anew after pictures from the game",
+   "177 new figures: the people and monsters of the quests of Erudin, Paineel, Kerra Isle and the Stonebrunt Mountains",
+   "Going to somebody under a roof shows the room and no longer the roof: 246 of them, most of them shopkeepers",
+   "On a phone the open row of buttons no longer lies over the help"
+  ]
+ },
+ {
+  "v": "0.1.126",
+  "at": "2026-12-30T10:16Z",
+  "new": [
+   "In the search the zones always come first. Their words may stand in any order, and a small slip in the spelling still finds them"
+  ]
+ },
+ {
+  "v": "0.1.125",
+  "at": "2026-12-30T10:09Z",
+  "new": [
+   "75 new quests in Qeynos, the aqueducts under it and Surefall Glade. 472 quests in all",
+   "The dark bar with the name goes all the way across the cards and the help box, and the scrollbar begins below it"
+  ]
+ },
+ {
+  "v": "0.1.124",
+  "at": "2026-12-30T10:04Z",
+  "new": [
+   "81 new quests, which finish Kunark: Cabilis, Firiona Vie, the Overthere, Chardok and the lands around them. 397 quests in all"
+  ]
+ },
+ {
+  "v": "0.1.123",
+  "at": "2026-12-30T09:39Z",
+  "new": [
+   "The help box fits every window: two columns, it can be scrolled, and it closes with its cross or with Esc"
+  ]
+ },
+ {
+  "v": "0.1.122",
+  "at": "2026-12-30T09:31Z",
+  "new": [
+   "58 new figures: the people and monsters of the quests of Oggok and Grobb",
+   "Every ogre made anew after pictures from the game, in the clothes and armour they wear there"
+  ]
+ },
+ {
+  "v": "0.1.121",
+  "at": "2026-12-30T09:27Z",
+  "new": [
+   "Feedback is tried again by itself when the first try does not get through"
+  ]
+ },
+ {
+  "v": "0.1.120",
+  "at": "2026-12-30T09:23Z",
+  "new": [
+   "The card of a zone shows the named first, then the quests and then the shopkeepers"
+  ]
+ },
+ {
+  "v": "0.1.119",
+  "at": "2026-12-30T09:16Z",
+  "new": [
+   "A shorter text under About"
+  ]
+ },
+ {
+  "v": "0.1.118",
+  "at": "2026-12-30T09:11Z",
+  "new": [
+   "41 new quests in Paineel, on Kerra Isle and in the Stonebrunt Mountains, 316 in all",
+   "The name and the cross stay in view while you scroll the card of a zone, a figure or a shopkeeper, on a phone too"
+  ]
+ },
+ {
+  "v": "0.1.117",
+  "at": "2026-12-30T09:05Z",
+  "new": [
+   "64 new figures: the people and monsters of Neriak's quests, in clothes sewn after pictures from the game"
+  ]
+ },
+ {
+  "v": "0.1.116",
+  "at": "2026-12-30T09:00Z",
+  "new": [
+   "Feedback is sent straight from the page, with the place and the view you are at. No GitHub account is needed, and your name is not asked for",
+   "The search finds everybody who sells a thing: one row for each zone, and a word for the zone may be added, such as peridot freeport",
+   "36 new quests in Erudin and the forest round it",
+   "Visits are counted by our own small program, without cookies"
+  ]
+ },
+ {
   "v": "0.1.115",
   "at": "2026-12-30T08:52Z",
   "new": [

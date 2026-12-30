@@ -1,0 +1,21 @@
+{
+ "id": "healing-erudin",
+ "name": "Erudin Cures",
+ "also": ["Cipse Tospyr", "Healing Erudin", "Cure disease", "Cure poison"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Cipse Tospyr", "erudnext"],
+ "rewards": ["A healing spell"],
+ "source": "https://wiki.project1999.com/Erudin_Cures",
+ "checked": "2026-12-30",
+ "about": "The healer in the Temple of Divine Light helps anyone who pays.",
+ "parts": [
+  { "title": "The healer", "steps": [
+   {"do": "Give 4 gold to Cipse Tospyr to be healed", "at": [["Cipse Tospyr", "erudnext", [-682, -70]]], "say": ["Hail, Cipse Tospyr", "Bind wounds."], "give": ["4 gold"], "get": ["A healing spell"], "optional": "one", "note": "In the Temple of Divine Light."},
+   {"do": "Give 2 gold to Cipse Tospyr to cure disease", "at": [["Cipse Tospyr", "erudnext", [-682, -70]]], "say": ["Cure disease."], "give": ["2 gold"], "get": ["Your disease is cured"], "optional": "one"},
+   {"do": "Give 3 gold to Cipse Tospyr to cure poison", "at": [["Cipse Tospyr", "erudnext", [-682, -70]]], "say": ["Cure poison."], "give": ["3 gold"], "get": ["Your poison is cured"], "optional": "one"}
+  ] }
+ ]
+}

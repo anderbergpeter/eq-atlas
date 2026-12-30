@@ -1,0 +1,41 @@
+{
+ "id": "restraining-order",
+ "name": "The Restraining Order",
+ "also": ["Clerk Doval", "Legion Order", "Trooper Frogzin", "Trooper Fryp", "Trooper Gummin", "Trooper Inkin", "Trooper Nishnish", "Trooper Ogmire", "Trooper Ozlot", "Trooper Roklon", "Trooper Selbat", "Trooper Taer"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "5+",
+ "era": "Kunark",
+ "start": ["Clerk Doval", "cabeast"],
+ "rewards": ["The Book of Knowledge", "The Code of Combat"],
+ "source": "https://wiki.project1999.com/The_Restraining_Order",
+ "checked": "2026-12-30",
+ "about": "Ten troopers spend too much time in the tavern. Each of them has to sign a paper, in the order of the alphabet, and some of them want something for it.",
+ "parts": [
+  { "title": "The order", "steps": [
+   {"do": "Talk to Clerk Doval", "at": [["Clerk Doval", "cabeast", [875, -75]]], "say": ["Hail, Clerk Doval", "What proposition?", "I can deliver the restraining order."], "get": ["Legion Order"], "note": "On the second floor of the Tink 'N Babble, only in the daytime."}
+  ] },
+  { "title": "Ten names", "steps": [
+   {"do": "Give the order to Trooper Frogzin", "at": [["Trooper Frogzin", "lakeofillomen", [6332, -6658]]], "say": ["I need you to sign this restraining order."], "give": ["Legion Order"], "get": ["Legion Order"]},
+   {"do": "Buy a Quill from Visar Glolith", "at": [["Visar Glolith", "cabwest", [330, 753]]], "get": ["Quill"]},
+   {"do": "Give the order and the quill to Trooper Fryp", "at": [["Trooper Fryp", "cabeast", [-227, -88]]], "say": ["I need you to sign this restraining order."], "give": ["Legion Order", "Quill"], "get": ["Legion Order"]},
+   {"do": "Get a Legion Lager from [a brewer]", "at": [["", "cabeast"]], "get": ["Legion Lager"], "note": "Players brew it."},
+   {"do": "Give the order and the lager to Trooper Gummin", "at": [["Trooper Gummin", "fieldofbone", [-2204, 3183]]], "say": ["I need you to sign this restraining order."], "give": ["Legion Order", "Legion Lager"], "get": ["Legion Order"]},
+   {"do": "Kill froglok skippers for a flat stone", "at": [["a froglok skipper", "swampofnohope"]], "get": ["Skipping Stone"]},
+   {"do": "Give the order and the stone to Trooper Inkin", "at": [["Trooper Inkin", "swampofnohope", [2996, 3055]]], "say": ["I need you to sign this restraining order."], "give": ["Legion Order", "Skipping Stone"], "get": ["Legion Order"]},
+   {"do": "Kill pygmy barracudas for two teeth", "at": [["a pygmy barracuda", "cabeast", [530, -550]]], "get": ["Barracuda Tooth"], "note": "Level 2, in the water of the city."},
+   {"do": "Give the order and the teeth to Trooper Nishnish", "at": [["Trooper Nishnish", "cabeast", [-103, -480]]], "say": ["I need you to sign this restraining order."], "give": ["Legion Order", "Barracuda Tooth"], "get": ["Legion Order"]},
+   {"do": "Give the order to Trooper Ogmire", "at": [["Trooper Ogmire", "cabwest", [-810, 590]]], "say": ["I need you to sign this restraining order."], "give": ["Legion Order"], "get": ["Legion Order"]},
+   {"do": "Kill sabertooth kittens for two teeth", "at": [["a sabertooth kitten", "lakeofillomen"]], "get": ["Sabertooth Kitten Canine"], "note": "Kittens, not cubs."},
+   {"do": "Give the order and the teeth to Trooper Ozlot", "at": [["Trooper Ozlot", "cabwest", [691, 1148]]], "say": ["I need you to sign this restraining order."], "give": ["Legion Order", "Sabertooth Kitten Canine"], "get": ["Legion Order"]},
+   {"do": "Kill goblin scouts for the beads", "at": [["a goblin scout", "lakeofillomen"]], "get": ["Goblin Scout Beads"]},
+   {"do": "Give the order and the beads to Trooper Roklon", "at": [["Trooper Roklon", "warslikswood", [-1709, -581]]], "say": ["I need you to sign this restraining order."], "give": ["Legion Order", "Goblin Scout Beads"], "get": ["Legion Order"]},
+   {"do": "Give the order to Trooper Selbat", "at": [["Trooper Selbat", "lakeofillomen", [6202, -6102]]], "say": ["I need you to sign this restraining order."], "give": ["Legion Order"], "get": ["Legion Order"], "note": "Only there at night."},
+   {"do": "Give the order to Trooper Taer", "at": [["Trooper Taer", "fieldofbone", [-2633, 3593]]], "say": ["I need you to sign this restraining order."], "give": ["Legion Order"], "get": ["Legion Order"], "note": "Walks around, but stops at the gate now and then."}
+  ] },
+  { "title": "Back", "steps": [
+   {"do": "Give the signed order to Clerk Doval", "at": [["Clerk Doval", "cabeast", [875, -75]]], "give": ["Legion Order"], "get": ["The Book of Knowledge", "The Code of Combat"], "note": "You get one book and some silver. You also get experience and a better name in Cabilis."}
+  ] }
+ ],
+ "unsure": "The wiki names two more books you may get: The History of Combat and The Tome of Combat."
+}

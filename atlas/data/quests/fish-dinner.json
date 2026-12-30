@@ -1,0 +1,22 @@
+{
+ "id": "fish-dinner",
+ "name": "Fish Dinner",
+ "also": ["Roary Fishpouncer", "darkwater piranha", "Kerran Fishing Spear"],
+ "kind": "quest",
+ "classes": ["Bard", "Paladin", "Ranger", "Rogue", "Shadow Knight", "Shaman", "Warrior"],
+ "level": "13+",
+ "era": "Classic",
+ "start": ["Roary Fishpouncer", "kerraridge"],
+ "rewards": ["Kerran Fishing Spear"],
+ "source": "https://wiki.project1999.com/Fish_Dinner",
+ "checked": "2026-12-30",
+ "about": "The best cook on Kerra Isle dreams of a fish that only lives in the black river of the dark elves.",
+ "parts": [
+  { "title": "The fish", "steps": [
+   {"do": "Talk to Roary Fishpouncer", "at": [["Roary Fishpouncer", "kerraridge", [632, -681]]], "say": ["Hail, Roary Fishpouncer", "What rare fish?"], "note": "In the first hut on the right."},
+   {"do": "Kill a darkwater piranha", "at": [["a darkwater piranha", "nektulos"]], "get": ["Raw Darkwater Piranha"], "note": "Level 14, in the river. Rare: kill the large piranhas until it comes. It took one player 90 minutes."},
+   {"do": "Give the fish to Roary Fishpouncer", "at": [["Roary Fishpouncer", "kerraridge", [632, -681]]], "give": ["Raw Darkwater Piranha"], "get": ["Kerran Fishing Spear"], "note": "The spear lets you breathe under water three times. You also get experience and a better name with the cats of Kerra Isle."}
+  ] }
+ ],
+ "unsure": "A player gave back the used spear together with a fresh fish to have it filled again, and lost both."
+}

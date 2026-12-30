@@ -1,0 +1,23 @@
+{
+ "id": "azzars-dreadful-hat-2",
+ "name": "Azzar's Dreadful Hat, Part 2",
+ "also": ["Azzar Habbib", "The Mighty Bear Paw", "Dreadful Cap"],
+ "kind": "quest",
+ "classes": ["Cleric", "Necromancer", "Shadow Knight", "Shaman", "Warrior"],
+ "level": "20+",
+ "era": "Velious",
+ "start": ["Azzar Habbib", "paineel"],
+ "rewards": ["Dreadful Cap"],
+ "source": "https://wiki.project1999.com/Azzar's_Dreadful_Hat,_Part_2",
+ "checked": "2026-12-30",
+ "about": "Azzar has the hat back and is ready to sew one for you, if you bring the skin of a beast that others are afraid of.",
+ "parts": [
+  { "title": "The cap", "steps": [
+   {"do": "Talk to Azzar Habbib", "at": [["Azzar Habbib", "paineel", [872, -129]]], "say": ["What other tasks?"], "note": "Comes after the first part."},
+   {"do": "Kill the Mighty Bear Paw", "at": [["The Mighty Bear Paw", "warrens", [-282, 947]]], "get": ["Bear Paw's Pelt"], "note": "Level 24, deep in the Warrens. Not always there."},
+   {"do": "Buy Gold Thread from [Galbasi Weaver]", "at": [["Galbasi Weaver", "erudnext", [-753, -105]], ["Kamzar", "cabwest", [184, 544]]], "get": ["Gold Thread"], "note": "About 20 platinum. Merchants who sell things for tailors have it."},
+   {"do": "Get an Imbued Amber from [a cleric or a shaman]", "at": [["", "paineel"]], "get": ["Imbued Amber"], "note": "A cleric or a shaman of Cazic-Thule makes it out of an amber with a spell."},
+   {"do": "Give all three to Azzar Habbib", "at": [["Azzar Habbib", "paineel", [872, -129]]], "give": ["Bear Paw's Pelt", "Gold Thread", "Imbued Amber"], "get": ["Dreadful Cap"], "note": "You also get experience and a better name with the heretics. The guilds of Erudin will like you less."}
+  ] }
+ ]
+}

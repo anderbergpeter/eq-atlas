@@ -1,0 +1,24 @@
+{
+ "id": "bone-granite-powder",
+ "name": "Bone Granite Powder Quest",
+ "also": ["Jondin", "Kromdul Toothpick"],
+ "kind": "quest",
+ "classes": ["Shaman"],
+ "level": "3+",
+ "era": "Kunark",
+ "start": ["Jondin", "cabwest"],
+ "rewards": ["Kromdul Toothpick"],
+ "source": "https://wiki.project1999.com/Bone_Granite_Powder_Quest",
+ "checked": "2026-12-30",
+ "about": "A merchant of herbs in West Cabilis needs a powder and pays with something a giant has cleaned its teeth with.",
+ "parts": [
+  { "title": "The powder", "steps": [
+   {"do": "Talk to Jondin", "at": [["Jondin", "cabwest", [-36, 508]]], "say": ["Hail, Jondin", "What is the simple mission?", "I will gather bone chips."]},
+   {"do": "Kill [skeletons] for two bone chips", "at": [["a decaying skeleton", "fieldofbone"]], "get": ["Bone Chips"]},
+   {"do": "Get granite pebbles from The Toilmaster", "at": [["The Toilmaster", "cabeast", [825, -28]]], "get": ["Pile of Granite Pebbles"], "note": "Granite Pebbles is a quest of its own here."},
+   {"do": "Buy a Forging Hammer from Weaponsmith Grugl", "at": [["Weaponsmith Grugl", "cabeast", [-432, -33]]], "get": ["Forging Hammer"]},
+   {"do": "Forge the powder in [Cabilis]", "at": [["", "cabeast"]], "give": ["Bone Chips", "Pile of Granite Pebbles", "Forging Hammer"], "get": ["Bone Granite Powder"], "note": "It is safe at 21 in smithing. The powder is gone if you log out."},
+   {"do": "Give the powder to Jondin", "at": [["Jondin", "cabwest", [-36, 508]]], "give": ["Bone Granite Powder"], "get": ["Kromdul Toothpick"], "note": "You also get experience and a better name in Cabilis."}
+  ] }
+ ]
+}

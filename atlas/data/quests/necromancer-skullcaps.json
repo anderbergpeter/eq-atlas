@@ -1,0 +1,72 @@
+{
+ "id": "necromancer-skullcaps",
+ "name": "Necromancer Skullcap Quests",
+ "also": ["Apprentice Skullcap", "Dark Binder Skullcap", "Occultist Skullcap", "Revenant Skullcap", "Sorcerer Skullcap", "Master Xydoz", "Master Rixiz", "Master Kyvix", "Harbinger Glosk", "Ryx", "Kor Sha Candlestick"],
+ "kind": "quest",
+ "classes": ["Necromancer"],
+ "level": "4-45",
+ "era": "Kunark",
+ "start": ["Master Xydoz", "cabwest"],
+ "rewards": ["Apprentice Skullcap - 1st Rank", "Apprentice Skullcap - 2nd Rank", "Apprentice Skullcap - 3rd Rank", "Dark Binder Skullcap", "Occultist Skullcap", "Revenant Skullcap", "Sorcerer Skullcap"],
+ "source": "https://wiki.project1999.com/Necromancer_Skullcap_Quests",
+ "checked": "2026-12-30",
+ "about": "The necromancers of Cabilis wear their rank on the head. Seven caps can be had, and the last one takes a scepter made in the forge of a dead merchant.",
+ "parts": [
+  { "title": "First rank", "steps": [
+   {"do": "Talk to Master Xydoz", "at": [["Master Xydoz", "cabwest", [342, 812]]], "say": ["Hail, Master Xydoz", "What apprentice skullcap?"], "note": "In the Tower of Death, the house of the necromancers."},
+   {"do": "Kill sarnak hatchlings for four brains", "at": [["a sarnak hatchling", "lakeofillomen", [5748, -5462]]], "get": ["Sarnak Hatchling Brain"], "note": "Level 3 to 4. Keep any tapestry you find."},
+   {"do": "Give the four brains to Master Xydoz", "at": [["Master Xydoz", "cabwest", [342, 812]]], "give": ["Sarnak Hatchling Brain"], "get": ["Apprentice Skullcap - 1st Rank"]}
+  ] },
+  { "title": "Second rank", "steps": [
+   {"do": "Talk to Master Xydoz", "at": [["Master Xydoz", "cabwest", [342, 812]]], "say": ["What second rank skullcap?"]},
+   {"do": "Kill sarnak hatchlings for two pieces of tapestry", "at": [["a sarnak hatchling", "lakeofillomen", [5748, -5462]], ["Klok Sargin", "lakeofillomen", [6022, -6338]]], "get": ["Torn Tapestry", "Ripped Tapestry"], "note": "Klok Sargin often has them for sale."},
+   {"do": "Sew the pieces together in [Cabilis]", "at": [["", "cabwest"]], "give": ["Torn Tapestry", "Ripped Tapestry"], "get": ["Mended Tapestry"], "note": "It is safe at 23 in tailoring."},
+   {"do": "Give the tapestry and the cap to Master Xydoz", "at": [["Master Xydoz", "cabwest", [342, 812]]], "give": ["Mended Tapestry", "Apprentice Skullcap - 1st Rank"], "get": ["Apprentice Skullcap - 2nd Rank"]}
+  ] },
+  { "title": "Third rank", "steps": [
+   {"do": "Talk to Master Rixiz", "at": [["Master Rixiz", "cabwest", [289, 786]]], "say": ["Hail, Master Rixiz", "What third rank skullcap?"], "get": ["Glass Canopic"]},
+   {"do": "Kill the sarnak crypt raider for the brain", "at": [["a sarnak crypt raider", "lakeofillomen", [2016, -498]]], "get": ["Sarnak Raider Brain"], "note": "Level 10, northeast of the tower of the explorers. Kill all around it until the raider comes."},
+   {"do": "Get Embalming Fluid from [a brewer]", "at": [["", "cabwest"]], "get": ["Embalming Fluid (Item)"], "note": "Made of bog juice, rubbing alcohol and bone granite powder. Players make it."},
+   {"do": "Put brain and fluid in the jar in [Cabilis]", "at": [["", "cabwest"]], "give": ["Sarnak Raider Brain", "Embalming Fluid (Item)"], "get": ["Full Glass Canopic"], "note": "Press Combine."},
+   {"do": "Give the jar and the cap to Master Rixiz", "at": [["Master Rixiz", "cabwest", [289, 786]]], "give": ["Full Glass Canopic", "Apprentice Skullcap - 2nd Rank"], "get": ["Apprentice Skullcap - 3rd Rank"]}
+  ] },
+  { "title": "Dark Binder", "steps": [
+   {"do": "Talk to Master Kyvix", "at": [["Master Kyvix", "cabwest", [291, 783]]], "say": ["Hail, Master Kyvix", "What dark binder skullcap?"], "get": ["Brood Sack"]},
+   {"do": "Kill a man eating creeper for the cabbage", "at": [["a man eating creeper", "swampofnohope", [1790, 1250]]], "get": ["Creeper Cabbage"], "note": "Level 14. It is food: carry other food too, or you may eat it."},
+   {"do": "Kill heartsting scorpions for the sting", "at": [["a heartsting scorpion", "fieldofbone", [-43, -208]]], "get": ["A Scorpion Telson"], "note": "Level 12 to 14. The right one has a charge of Poison Bolt."},
+   {"do": "Kill a skulking brutling for whole teeth", "at": [["a skulking brutling", "warslikswood", [-1920, 1719]]], "get": ["Intact Brutling Choppers"], "note": "Level 13."},
+   {"do": "Kill greater scalebones for the cracked bone", "at": [["a greater scalebone", "kurn"], ["a greater scalebone", "lakeofillomen"]], "get": ["A Cracked Femur"], "note": "Level 14 to 15. Kurn's Tower is best."},
+   {"do": "Put the four things in the sack in [Cabilis]", "at": [["", "cabwest"]], "give": ["Creeper Cabbage", "A Scorpion Telson", "Intact Brutling Choppers", "A Cracked Femur"], "get": ["Full Brood Sack"], "note": "Press Combine."},
+   {"do": "Give the sack and the cap to Master Kyvix", "at": [["Master Kyvix", "cabwest", [291, 783]]], "give": ["Full Brood Sack", "Apprentice Skullcap - 3rd Rank"], "get": ["Dark Binder Skullcap"]}
+  ] },
+  { "title": "Occultist", "steps": [
+   {"do": "Talk to Master Kyvix", "at": [["Master Kyvix", "cabwest", [291, 783]]], "say": ["What true mission?"], "get": ["Spectacle"]},
+   {"do": "Give the glass to Ryx", "at": [["Ryx", "overthere"]], "give": ["Spectacle"], "note": "Looks like a skeleton at work, on top of the westernmost ship at the outpost. Levitate from the hill. Does not answer when you hail."},
+   {"do": "Buy Green Death Rum in [East Cabilis]", "at": [["", "cabeast"]], "get": ["Green Death Rum"]},
+   {"do": "Kill an iksar pariah for the mask", "at": [["an iksar pariah", "warslikswood", [593, 2476]], ["an iksar pariah", "swampofnohope"], ["an iksar pariah", "lakeofillomen"]], "get": ["Forsaken Pariah Mask"], "note": "Level 19."},
+   {"do": "Kill a forest giant evergreen for the ring", "at": [["a forest giant evergreen", "warslikswood", [-506, 1316]]], "get": ["Evergreen Ivy Ringband"], "note": "Level 22 to 27."},
+   {"do": "Give the three things to Ryx", "at": [["Ryx", "overthere"]], "give": ["Green Death Rum", "Forsaken Pariah Mask", "Evergreen Ivy Ringband"], "get": ["Metal Key"]},
+   {"do": "Give the key to Tin Banker Assistant", "at": [["Tin Banker Assistant", "overthere", [2638, 2157]]], "give": ["Metal Key"], "get": ["A Journal"], "note": "In the evening or at night, when the general has left the bank."},
+   {"do": "Give the journal and the cap to Master Kyvix", "at": [["Master Kyvix", "cabwest", [291, 783]]], "give": ["A Journal", "Dark Binder Skullcap"], "get": ["Occultist Skullcap"]}
+  ] },
+  { "title": "Revenant", "steps": [
+   {"do": "Talk to Master Kyvix", "at": [["Master Kyvix", "cabwest", [291, 783]]], "note": "The necromancers must like you a lot for this one (high amiable)."},
+   {"do": "Talk to Keeper Rott", "at": [["Keeper Rott", "cabwest", [-441, 233]]], "say": ["I am the chosen occultist"]},
+   {"do": "Kill sarnak revenants for the stem", "at": [["a sarnak revenant", "lakeofillomen", [-2381, 3996]]], "get": ["Stem of Candlestick"], "note": "Level 25, at the sarnak fort."},
+   {"do": "Kill the halfling swashbuckler for the stein", "at": [["a halfling swashbuckler", "firiona", [2742, -1868]]], "get": ["Stein"], "note": "Level 25. Rare."},
+   {"do": "Give the stein to Grype", "at": [["Grype", "cabeast", [876, -74]]], "say": ["What candlestick?"], "give": ["Stein"], "get": ["Foot of Candlestick"], "note": "In the Tink 'N Babble, only at night."},
+   {"do": "Give both pieces and the cap to Master Kyvix", "at": [["Master Kyvix", "cabwest", [291, 783]]], "give": ["Stem of Candlestick", "Foot of Candlestick", "Occultist Skullcap"], "get": ["Revenant Skullcap"]}
+  ] },
+  { "title": "Sorcerer", "steps": [
+   {"do": "Talk to Harbinger Glosk", "at": [["Harbinger Glosk", "cabwest", [315, 778]]], "say": ["Hail, Harbinger Glosk", "I am the new revenant."], "get": ["Unfinished Scepter"], "note": "Must like you even more (kindly). The shape of a skeleton helps."},
+   {"do": "Kill burynai slaves for the eye", "at": [["a burynai slave", "nurga", [-2162, -819]]], "get": ["Eye of RokGus"], "note": "Level 33 to 35."},
+   {"do": "Kill the sarnak gem oracle for the gem", "at": [["a sarnak gem oracle", "lakeofillomen", [-2732, 2741]]], "get": ["Gem of Yet to Come"], "note": "Level 27."},
+   {"do": "Kill Red Eye Jack for the jewel", "at": [["Red Eye Jack", "firiona", [2461, -1612]]], "get": ["Jewel of Ganak"], "note": "Level 31."},
+   {"do": "Kill greater charbones for the emerald", "at": [["a greater charbone", "emeraldjungle", [1474, 2880]]], "get": ["Shiny Emerald"], "note": "Level 32."},
+   {"do": "Kill the undead blacksmith for the hammer", "at": [["an undead blacksmith", "dalnir", [-46, -695]]], "get": ["Forge Hammer of Dalnir"], "note": "Level 25 to 27, on the third floor."},
+   {"do": "Forge the scepter in [Dalnir]", "at": [["", "dalnir", [-230, 30]]], "give": ["Unfinished Scepter", "Eye of RokGus", "Gem of Yet to Come", "Jewel of Ganak", "Shiny Emerald", "Forge Hammer of Dalnir"], "get": ["Scepter of Emperor Vekin"], "note": "In the Grand Forge. It never fails."},
+   {"do": "Give the scepter to Harbinger Glosk", "at": [["Harbinger Glosk", "cabwest", [315, 778]]], "give": ["Scepter of Emperor Vekin", "Revenant Skullcap"], "get": ["Sorcerer Skullcap"]}
+  ] }
+ ],
+ "unsure": "The wiki gives few of the words you say here; the questions are written from what it tells. The eighth cap cannot be had on Project 1999."
+}

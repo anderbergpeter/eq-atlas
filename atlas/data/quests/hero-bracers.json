@@ -1,0 +1,26 @@
+{
+ "id": "hero-bracers",
+ "name": "Hero Bracers Quest",
+ "also": ["Grahan Rothkar", "Minotaur Hero Shackles", "Nomala", "Pen Key No. 7"],
+ "kind": "quest",
+ "classes": ["Warrior", "Rogue", "Monk", "Paladin", "Shadow Knight", "Cleric", "Ranger", "Bard"],
+ "level": "30+",
+ "era": "Classic",
+ "start": ["Grahan Rothkar", "qeynos"],
+ "rewards": ["Hero Bracers"],
+ "source": "https://wiki.project1999.com/Hero_Bracers_Quest",
+ "checked": "2026-12-30",
+ "about": "Two gladiators have fled from the pens under the arena: a catman, and a minotaur hero who knocked down five warriors on the way out.",
+ "parts": [
+  { "title": "The escaped catman", "steps": [
+   {"do": "Talk to Grahan Rothkar", "at": [["Grahan Rothkar", "qeynos", [-33, -470]]], "say": ["Hail, Grahan Rothkar", "What escaped catman?", "I will retrieve key seven."], "optional": true, "note": "Under the arena. This part can be skipped."},
+   {"do": "Kill Nomala for the key", "at": [["Nomala", "erudsxing", [-1781, 1125]]], "get": ["Pen Key No. 7"], "optional": true, "note": "By the fire on the island. The other one, Monola, is the wrong catman. Friends join in."},
+   {"do": "Give the key to Grahan Rothkar", "at": [["Grahan Rothkar", "qeynos", [-33, -470]]], "give": ["Pen Key No. 7"], "optional": true, "note": "A simple weapon and experience. The Steel Warriors and the guards of Qeynos will like you better."}
+  ] },
+  { "title": "The hero", "steps": [
+   {"do": "Kill minotaur slavers until the hero comes", "at": [["a minotaur slaver", "steamfont"], ["Minotaur Lord", "steamfont"]], "note": "In the caves of the minotaurs. Now and then the hero comes when one of them dies."},
+   {"do": "Kill the Minotaur Hero", "at": [["Minotaur Hero", "steamfont", [1228, -1640]]], "get": ["Minotaur Hero Shackles"], "note": "Level 35, on the other side of the valley."},
+   {"do": "Give the shackles to Grahan Rothkar", "at": [["Grahan Rothkar", "qeynos", [-33, -470]]], "say": ["What second escaped gladiator?"], "give": ["Minotaur Hero Shackles"], "get": ["Hero Bracers"], "note": "Grahan takes them even if you are only dubious. Do not do it while you own the bracers: you may only have one pair, and the shackles are lost."}
+  ] }
+ ]
+}

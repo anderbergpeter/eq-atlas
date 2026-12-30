@@ -8,7 +8,7 @@ const site = to && new URL(to).href.replace(/\/$/, ''), PAGES = ['index.html', '
 if (job === 'build') {
   // nothing goes out in which somebody may stand under the world: the receipt of the test has to fit these very files
   try { console.log(execFileSync(process.execPath, [path.join(ROOT, 'atlas/named/tools/stand.mjs'), '--check'], { encoding: 'utf8' }).trim()); } catch (e) { console.error(e.stdout || e.message); process.exit(1); }
-  const files = execFileSync('git', ['ls-files', '-z', 'index.html', 'atlas', 'vendor', 'greater-faydark'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 26 }).split('\0').filter((f) => f && !/^atlas\/(tools|named\/tools|world)\//.test(f) && !/\.(md|bat)$/i.test(f));
+  const files = execFileSync('git', ['ls-files', '-z', 'index.html', 'atlas', 'vendor', 'greater-faydark'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 26 }).split('\0').filter((f) => f && !/^atlas\/(tools|named\/tools|world|api)\//.test(f) && !/\.(md|bat)$/i.test(f));
   fs.rmSync(OUT, { recursive: true, force: true }); let bytes = 0, big = 0, n = 0;
   for (const f of files) { const a = path.join(ROOT, f), b = path.join(OUT, f), s = fs.statSync(a).size; if (s > 25 * 1024 * 1024) throw new Error(f + ' is larger than the host takes (25 MiB)'); fs.mkdirSync(path.dirname(b), { recursive: true });
     if (f.endsWith('.html')) { let t = fs.readFileSync(a, 'utf8').replace(MARK, ''); if (site) t = t.replaceAll(OLD, site); fs.writeFileSync(b, t); } else try { fs.linkSync(a, b); } catch { fs.copyFileSync(a, b); } bytes += s; big = Math.max(big, s); n++; }
@@ -17,7 +17,7 @@ if (job === 'build') {
   fs.writeFileSync(path.join(OUT, '_headers'), ['open', 'tex', 'named/models'].map((d) => `/atlas/${d}/*\n  Cache-Control: public, max-age=600, stale-while-revalidate=604800\n`).join('') + '/vendor/*\n  Cache-Control: public, max-age=86400\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n');
   // the host itself sends the front page on, not the page's own script: so the atlas still sees which site a visitor came from
   fs.writeFileSync(path.join(OUT, '_redirects'), '/ /atlas/ 302\n');
-  fs.writeFileSync(path.join(ROOT, 'wrangler.jsonc'), JSON.stringify({ name: 'eq-atlas', compatibility_date: '2026-12-01', assets: { directory: './dist', html_handling: 'auto-trailing-slash' } }, null, 2) + '\n');
+  fs.writeFileSync(path.join(ROOT, 'wrangler.jsonc'), JSON.stringify({ name: 'eq-atlas', main: './atlas/api/api.mjs', compatibility_date: '2026-12-01', assets: { directory: './dist', binding: 'ASSETS', html_handling: 'auto-trailing-slash', run_worker_first: ['/api/*'] /* the map itself never goes through the program */ }, analytics_engine_datasets: [{ binding: 'VISITS', dataset: 'eq_atlas_visits' }], analytics: { binding: 'NUMBERS' }, durable_objects: { bindings: [{ name: 'KEEPER', class_name: 'Keeper' }] }, migrations: [{ tag: 'v1', new_sqlite_classes: ['Keeper'] }] }, null, 2) + '\n');
   if (n > 19990) throw new Error('more files than the host takes'); console.log(n, 'files', (bytes / 1e6).toFixed(0), 'MB, largest', (big / 1e6).toFixed(1), 'MB', site || '(address not set)');
 } else if (job === 'moved' || job === 'back') {
   if (job === 'moved' && !site) throw new Error('to which address?');

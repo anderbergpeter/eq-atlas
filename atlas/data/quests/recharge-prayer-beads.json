@@ -1,0 +1,20 @@
+{
+ "id": "recharge-prayer-beads",
+ "name": "Recharge Prayer Beads",
+ "also": ["Tyokan Mekase", "Prayer Beads"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Tyokan Mekase", "qeynos2"],
+ "rewards": ["Prayer Beads"],
+ "source": "https://wiki.project1999.com/Recharge_Prayer_Beads",
+ "checked": "2026-12-30",
+ "about": "Prayer beads heal a lot, but only once. For a hundred gold the Temple of Life fills them again.",
+ "parts": [
+  { "title": "New power", "steps": [
+   {"do": "Give the empty beads to Tyokan Mekase", "at": [["Tyokan Mekase", "qeynos2", [-161, -146]]], "give": ["Prayer Beads"], "note": "In the shop by the pool of the Temple of Life, only in the daytime."},
+   {"do": "Give 100 gold to Tyokan Mekase", "at": [["Tyokan Mekase", "qeynos2", [-161, -146]]], "get": ["Prayer Beads"], "note": "It must be gold, not platinum."}
+  ] }
+ ]
+}

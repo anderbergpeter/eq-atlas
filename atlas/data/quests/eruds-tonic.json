@@ -1,0 +1,21 @@
+{
+ "id": "eruds-tonic",
+ "name": "Erud's Tonic Quest",
+ "also": ["Sinnkin Highbrow", "Geoard Bluehawk", "Phloatin Highbrow"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Geoard Bluehawk", "erudnext"],
+ "rewards": ["Erud's Tonic"],
+ "source": "https://wiki.project1999.com/Erud's_Tonic_Quest",
+ "checked": "2026-12-30",
+ "about": "The tonic of the great Erud takes the edge off any drink, but it may not be sold to strangers. Somebody in the library has a weak spot for something stronger.",
+ "parts": [
+  { "title": "A kiss for the bookworm", "steps": [
+   {"do": "Talk to Geoard Bluehawk", "at": [["Geoard Bluehawk", "erudnext", [-1175, -331]]], "say": ["Hail, Geoard Bluehawk", "What about Erud's Tonic?", "Can I have some Erud's Tonic?"], "optional": true, "note": "In BlueHawk's. Phloatin beside the bar gives you the hint."},
+   {"do": "Buy Innoruuk's Kiss of Death from Geoard Bluehawk", "at": [["Geoard Bluehawk", "erudnext", [-1175, -331]]], "get": ["Innoruuk's Kiss of Death"], "note": "About 5 silver."},
+   {"do": "Give the bottle to Sinnkin Highbrow", "at": [["Sinnkin Highbrow", "erudnext", [-1053, -255]]], "give": ["Innoruuk's Kiss of Death"], "get": ["Erud's Tonic"], "note": "On the third floor of the library. You also get experience. The tonic is used in Exotic Drinks and Vasty Deep Water."}
+  ] }
+ ]
+}

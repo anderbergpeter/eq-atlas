@@ -1,0 +1,22 @@
+{
+ "id": "farens-tacklebox",
+ "name": "Faren's Tacklebox",
+ "also": ["Faren", "Guard Beren", "Trumpy Irontoe"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Guard Beren", "qeynos"],
+ "rewards": ["Hurrieta's Tunic", "9 copper"],
+ "source": "https://wiki.project1999.com/Faren's_Tacklebox",
+ "checked": "2026-12-30",
+ "about": "A bully of a dwarf kicks the tackle box of a poor fisherman into the harbour, and the fisherman cannot swim.",
+ "parts": [
+  { "title": "Into the water", "steps": [
+   {"do": "Talk to Guard Beren", "at": [["Guard Beren", "qeynos", [-247, -145]]], "say": ["Hail, Guard Beren", "What dwarf?", "Who is Faren?"], "optional": true},
+   {"do": "Talk to Faren", "at": [["Faren", "qeynos", [-173, 120]]], "say": ["Hail, Faren", "What happened to your tacklebox?"], "note": "At the end of the pier."},
+   {"do": "Pick up the tackle in the harbour of [Qeynos]", "at": [["", "qeynos", [-147, 162]]], "get": ["Wooden Fishing Tackle"], "note": "On the bottom, just to the right of the pier. It looks like a small bag."},
+   {"do": "Give the tackle to Faren", "at": [["Faren", "qeynos", [-173, 120]]], "give": ["Wooden Fishing Tackle"], "get": ["Hurrieta's Tunic", "9 copper"], "note": "The guards and merchants of Qeynos will like you better. The tunic is used in Hurrieta's Tunic Quest."}
+  ] }
+ ]
+}

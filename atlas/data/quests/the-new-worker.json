@@ -1,0 +1,21 @@
+{
+ "id": "the-new-worker",
+ "name": "The New Worker",
+ "also": ["an undead foreman", "Worker Sledgemallet", "Overthere hammer", "OT hammer"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "50+",
+ "era": "Kunark",
+ "start": ["an undead foreman", "overthere"],
+ "rewards": ["Worker Sledgemallet"],
+ "source": "https://wiki.project1999.com/The_New_Worker",
+ "checked": "2026-12-30",
+ "about": "The foreman of the shipyard gives out a hammer that takes you back to the Overthere, in the middle of a fight. All it costs is a green stone, if the foreman likes you.",
+ "parts": [
+  { "title": "The hammer", "steps": [
+   {"do": "Buy a Jade in [the Overthere]", "at": [["", "overthere"]], "get": ["Jade"], "note": "Any merchant who sells gems will do."},
+   {"do": "Talk to an undead foreman", "at": [["an undead foreman", "overthere", [2388, 3308]]], "say": ["Hail, an undead foreman", "I am a new worker."], "note": "Must like you (amiable). Protect the Shipyard makes you liked, slowly: from apprehensive it takes about a hundred turns. The quick way is to have the foreman charmed, by a necromancer, an enchanter, a bard or the item Puppet Strings."},
+   {"do": "Give the jade to an undead foreman", "at": [["an undead foreman", "overthere", [2388, 3308]]], "give": ["Jade"], "get": ["Worker Sledgemallet"], "note": "At once, while the charm holds. The hammer works from level 50, but you can get it before that."}
+  ] }
+ ]
+}

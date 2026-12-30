@@ -1,0 +1,24 @@
+{
+ "id": "bonethunder-staff",
+ "name": "Bonethunder Staff Quest",
+ "also": ["Runethar Hamest", "Bonethunder", "Bayle List II"],
+ "kind": "quest",
+ "classes": ["Cleric", "Paladin"],
+ "level": "20+",
+ "era": "Classic",
+ "start": ["Runethar Hamest", "qeynos"],
+ "rewards": ["Bonethunder Staff"],
+ "source": "https://wiki.project1999.com/Bonethunder_Staff_Quest",
+ "checked": "2026-12-30",
+ "about": "A list of names has been lost in the belly of a bear, and there are traitors in the guard of Qeynos. The Temple of Thunder pays for the list with a staff that burns the undead.",
+ "parts": [
+  { "title": "The staff and the list", "steps": [
+   {"do": "Talk to Runethar Hamest", "at": [["Runethar Hamest", "qeynos", [-150, -520]]], "say": ["Hail, Runethar Hamest", "I am already a follower of Karana", "I wish to assist Lord Bayle", "I will retrieve the Bayle list"], "note": "In the Temple of Thunder."},
+   {"do": "Get the Thunder Staff from Wolten Grafe", "at": [["Wolten Grafe", "qeynos", [-189, -553]]], "get": ["Thunder Staff"], "note": "It is the reward of Drosco the Zombie, the good side."},
+   {"do": "Talk to Frenway Marthank", "at": [["Frenway Marthank", "qrg", [-103, -303]]], "say": ["Hail, Frenway Marthank", "What bad news?"], "optional": true},
+   {"do": "Get the list out of Mammoth", "at": [["Mammoth", "qrg", [225, -180]]], "get": ["Bayle List II"], "note": "In the cave behind the waterfall. Kill the bear, or give it the Regurgitonic from The Regurgitonic quest and it coughs the list up. To kill it makes Surefall Glade angry."},
+   {"do": "Give the staff and the list to Runethar Hamest", "at": [["Runethar Hamest", "qeynos", [-150, -520]]], "give": ["Thunder Staff", "Bayle List II"], "get": ["Bonethunder Staff"], "note": "The Knights of Thunder must like you warmly or better. With less some lost both things."}
+  ] }
+ ],
+ "unsure": "How well the temple must like you has changed. Players have got the staff at amiable and lost their things at warmly. Ally is safe."
+}

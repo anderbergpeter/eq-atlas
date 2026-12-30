@@ -1,0 +1,22 @@
+{
+ "id": "illweed-parchment",
+ "name": "Illweed Parchment Quest",
+ "also": ["War Historian Kobl", "Illweed"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["War Historian Kobl", "cabeast"],
+ "rewards": ["Illweed Parchment"],
+ "source": "https://wiki.project1999.com/Illweed_Parchment_Quest",
+ "checked": "2026-12-30",
+ "about": "The other thing the war historian makes: paper out of a weed from the lake.",
+ "parts": [
+  { "title": "The paper", "steps": [
+   {"do": "Talk to War Historian Kobl", "at": [["War Historian Kobl", "cabeast", [-596, -242]]], "say": ["Hail, War Historian Kobl", "What unique writing materials?", "What is Illweed Parchment?"], "note": "In Fortress Talishan, the house of the warriors."},
+   {"do": "Fish for four pieces of illweed in [the Lake of Ill Omen]", "at": [["", "lakeofillomen"]]},
+   {"do": "Give the four pieces to War Historian Kobl", "at": [["War Historian Kobl", "cabeast", [-596, -242]]], "get": ["Illweed Parchment"], "note": "You also get experience and a better name in Cabilis."}
+  ] }
+ ],
+ "unsure": "The wiki took this from an older page and does not know if it works on Project 1999."
+}

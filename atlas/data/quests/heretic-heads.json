@@ -1,0 +1,22 @@
+{
+ "id": "heretic-heads",
+ "name": "Heretic Heads",
+ "also": ["Shazda Kaekwon", "Heretic Invader", "Jelquar the Soulslayer", "Swiftclaw Sash", "Kejekan Tribal Headband"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "25+",
+ "era": "Velious",
+ "start": ["Shazda Kaekwon", "stonebrunt"],
+ "rewards": ["Kejekan Tribal Headband", "Swiftclaw Sash"],
+ "source": "https://wiki.project1999.com/Heretic_Heads",
+ "checked": "2026-12-30",
+ "about": "Heretics from Paineel hunt in the mountains around Kejek. The leader of the cats hands out a bag for their heads, and now and then a sash that makes you fast.",
+ "parts": [
+  { "title": "Four heads", "steps": [
+   {"do": "Talk to Shazda Kaekwon", "at": [["Shazda Kaekwon", "stonebrunt", [1227, -379]]], "say": ["Hail, Shazda Kaekwon", "What trying times?", "What about the Heretics?"], "get": ["Burlap Satchel"], "note": "In Kejek, the village of the cats in the Stonebrunt Mountains."},
+   {"do": "Kill Heretic Invaders for four heads", "at": [["Heretic Invader", "stonebrunt", [-1513, -2710]], ["Heretic Invader", "stonebrunt", [-1879, 2064]], ["Jelquar the Soulslayer", "stonebrunt", [602, -1913]]], "get": ["Heretics Head"], "note": "Level 24. At most two in the mountains at a time, each back after an hour. Jelquar, level 34, may come instead and has a head too. A head weighs 7. Someone who can track helps a lot."},
+   {"do": "Put the four heads in the satchel in [the mountains]", "at": [["", "stonebrunt"]], "give": ["Heretics Head"], "get": ["Satchel of Heretic Heads"], "note": "Press Combine."},
+   {"do": "Give the full satchel to Shazda Kaekwon", "at": [["Shazda Kaekwon", "stonebrunt", [1227, -379]]], "give": ["Satchel of Heretic Heads"], "get": ["Kejekan Tribal Headband", "Swiftclaw Sash"], "note": "You get one of them and about 2 platinum. Players have got the sash about one time in ten. You also get experience and a better name with Kejek and with the Peace Keepers."}
+  ] }
+ ]
+}

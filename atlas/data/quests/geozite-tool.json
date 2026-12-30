@@ -1,0 +1,40 @@
+{
+ "id": "geozite-tool",
+ "name": "Geozite Tool Quest",
+ "also": ["Drill Master Vygan", "Warlord Hikyg", "Warlord Zyzz", "Warlord Vyzer", "Love Poem", "Pincer Satchel"],
+ "kind": "quest",
+ "classes": ["Warrior"],
+ "level": "8+",
+ "era": "Kunark",
+ "start": ["Drill Master Vygan", "cabeast"],
+ "rewards": ["Geozite Tool"],
+ "source": "https://wiki.project1999.com/Geozite_Tool_Quest",
+ "checked": "2026-12-30",
+ "about": "Every pike above the second needs this tool. The drill master sends you to one of three warlords, and each of them has a different job.",
+ "parts": [
+  { "title": "The pincers", "steps": [
+   {"do": "Talk to Drill Master Vygan", "at": [["Drill Master Vygan", "cabeast", [-455, 30]]], "say": ["Hail, Drill Master Vygan", "What geozite tool?", "I want a geozite tool."], "get": ["Pincer Satchel"], "note": "In Fortress Talishan, the house of the warriors."},
+   {"do": "Kill large scorpions for two pincers", "at": [["a large scorpion", "fieldofbone"]], "get": ["Large Scorpion Pincer"], "note": "Level 4 to 6, in the middle of the zone."},
+   {"do": "Put the pincers in the bag in [the Field of Bone]", "at": [["", "fieldofbone"]], "give": ["Large Scorpion Pincer"], "get": ["Full Pincer Satchel"], "note": "Press Combine."},
+   {"do": "Give the bag to Drill Master Vygan", "at": [["Drill Master Vygan", "cabeast", [-455, 30]]], "give": ["Full Pincer Satchel"], "get": ["Note to Iksar Lord"], "note": "Look at the note: it has the name of the warlord. You can do the pincers again to get another name. Then take only the part that fits."}
+  ] },
+  { "title": "Hikyg: the slaves", "steps": [
+   {"do": "Give the note to Warlord Hikyg", "at": [["Warlord Hikyg", "swampofnohope", [2632, 2989]]], "say": ["I am prepared to hunt escaped froglok slaves"], "give": ["Note to Iksar Lord"], "get": ["Slave Shackle Bag"], "optional": "one"},
+   {"do": "Kill escaped frogloks for eight broken shackles", "at": [["an escaped froglok", "swampofnohope"], ["escaped froglok slave", "swampofnohope", [2473, 2368]]], "get": ["Busted Froglok Slave Shackles"], "optional": "one"},
+   {"do": "Put the eight shackles in the bag in [the swamp]", "at": [["", "swampofnohope"]], "give": ["Busted Froglok Slave Shackles"], "get": ["Filled Slave Shackle Bag"], "note": "Press Combine.", "optional": "one"},
+   {"do": "Give the bag to Warlord Hikyg", "at": [["Warlord Hikyg", "swampofnohope", [2632, 2989]]], "give": ["Filled Slave Shackle Bag"], "get": ["Geozite Tool"], "note": "You also get experience and a better name in Cabilis.", "optional": "one"}
+  ] },
+  { "title": "Zyzz: the skeletons", "steps": [
+   {"do": "Give the note to Warlord Zyzz", "at": [["Warlord Zyzz", "fieldofbone", [-2487, 3187]]], "give": ["Note to Iksar Lord"], "get": ["Charred Bone Box"], "optional": "one"},
+   {"do": "Kill militia skeletons for four pieces of bone", "at": [["a militia skeleton", "fieldofbone", [-2427, 1742]]], "get": ["Charred Bone Shards"], "note": "Level 4 to 6.", "optional": "one"},
+   {"do": "Put the four pieces in the box in [the Field of Bone]", "at": [["", "fieldofbone"]], "give": ["Charred Bone Shards"], "get": ["Full Charred Bone Box"], "note": "Press Combine.", "optional": "one"},
+   {"do": "Give the box to Warlord Zyzz", "at": [["Warlord Zyzz", "fieldofbone", [-2487, 3187]]], "give": ["Full Charred Bone Box"], "get": ["Geozite Tool"], "note": "You also get experience and a better name in Cabilis.", "optional": "one"}
+  ] },
+  { "title": "Vyzer: the poem", "steps": [
+   {"do": "Give the note to Warlord Vyzer", "at": [["Warlord Vyzer", "warslikswood", [-1863, -885]]], "give": ["Note to Iksar Lord"], "get": ["Book Binder"], "note": "On the balcony.", "optional": "one"},
+   {"do": "Kill [goblin thieves] for four pages", "at": [["a goblin thief", "warslikswood", [-2133, 328]], ["a goblin scout", "warslikswood"]], "get": ["A Page of A Poem"], "note": "Level 3 to 4. Look at each page to see its number. The scouts have them too and are easier to find.", "optional": "one"},
+   {"do": "Put the four pages in the binder in [Warsliks Woods]", "at": [["", "warslikswood"]], "give": ["A Page of A Poem"], "get": ["Magically locked poem"], "note": "Press Combine.", "optional": "one"},
+   {"do": "Give the poem to Warlord Vyzer", "at": [["Warlord Vyzer", "warslikswood", [-1863, -885]]], "give": ["Magically locked poem"], "get": ["Geozite Tool"], "note": "You also get experience and a better name in Cabilis.", "optional": "one"}
+  ] }
+ ]
+}

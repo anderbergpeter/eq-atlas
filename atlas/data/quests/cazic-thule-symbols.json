@@ -1,0 +1,28 @@
+{
+ "id": "cazic-thule-symbols",
+ "name": "Cazic Thule Symbol Quests",
+ "also": ["Cazic-Thule symbol", "Sern Adolia", "Atdehim Sqonci", "Initiate Symbol of Cazic Thule", "Disciple Symbol of Cazic Thule"],
+ "kind": "quest",
+ "classes": ["Cleric", "Shaman"],
+ "level": "1+",
+ "era": "Kunark",
+ "start": ["Sern Adolia", "paineel"],
+ "rewards": ["Initiate Symbol of Cazic Thule", "Disciple Symbol of Cazic Thule"],
+ "source": "https://wiki.project1999.com/Cazic_Thule_Symbol_Quests",
+ "checked": "2026-12-30",
+ "about": "Two symbols of the Faceless. The first is paid for with rats, the second with a doll, a fang and the juice of a spider.",
+ "parts": [
+  { "title": "Initiate", "steps": [
+   {"do": "Talk to Sern Adolia", "at": [["Sern Adolia", "paineel", [1130, 522]]], "say": ["Hail, Sern Adolia", "I seek the knowledge."], "note": "In the Tabernacle of Terror."},
+   {"do": "Kill infected rats for four livers", "at": [["an infected rat", "tox", [1574, 308]], ["an infected rat", "tox", [-2051, -624]], ["an undead rat", "paineel"]], "get": ["Infected Rat Livers"], "note": "Level 2, along the shore of the forest. The undead rat in the yard for beginners has them too, and comes in place of the pack rats."},
+   {"do": "Give the four livers to Sern Adolia", "at": [["Sern Adolia", "paineel", [1130, 522]]], "give": ["Infected Rat Livers"], "get": ["Initiate Symbol of Cazic Thule"], "note": "You also get a little silver. You also get experience and a better name with the heretics. The guilds of Erudin will like you less."}
+  ] },
+  { "title": "Disciple", "steps": [
+   {"do": "Talk to Atdehim Sqonci", "at": [["Atdehim Sqonci", "paineel", [1177, 488]]], "say": ["Hail, Atdehim Sqonci", "What rituals of fear?"], "note": "In the Tabernacle of Terror, across from Sern."},
+   {"do": "Kill Lomarc or a kerran awrat for the doll", "at": [["Lomarc", "qeynos", [20, -48]], ["a kerran awrat", "kerraridge"]], "get": ["Kerran Doll"], "note": "Lomarc is level 3 and walks by the docks of South Qeynos at night. A kerran awrat on Kerra Isle is level 11 to 13 and seldom has the doll."},
+   {"do": "Kill large snakes for the fang, such as a giant snake", "at": [["a giant snake", "blackburrow"], ["a kerra snake", "erudsxing"], ["an asp", "commons"]], "get": ["Giant Snake Fang"], "note": "Large snakes in many places have it."},
+   {"do": "Kill giant wooly spiders for the ichor", "at": [["a giant wooly spider", "everfrost"]], "get": ["Ichor"], "note": "About level 8."},
+   {"do": "Give all of it and your first symbol to Atdehim Sqonci", "at": [["Atdehim Sqonci", "paineel", [1177, 488]]], "give": ["Kerran Doll", "Giant Snake Fang", "Ichor", "Initiate Symbol of Cazic Thule"], "get": ["Disciple Symbol of Cazic Thule"], "note": "You also get experience and a better name with the heretics. The guilds of Erudin will like you less."}
+  ] }
+ ]
+}

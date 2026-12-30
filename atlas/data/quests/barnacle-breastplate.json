@@ -1,0 +1,23 @@
+{
+ "id": "barnacle-breastplate",
+ "name": "Barnacle Breastplate Quest",
+ "also": ["Weligon Steelherder", "diseased shark", "Barnacle Breastplate"],
+ "kind": "quest",
+ "classes": ["Bard", "Cleric", "Paladin", "Ranger", "Shadow Knight", "Shaman", "Warrior"],
+ "level": "10+",
+ "era": "Classic",
+ "start": ["Weligon Steelherder", "erudnext"],
+ "rewards": ["Barnacle Breastplate"],
+ "source": "https://wiki.project1999.com/Barnacle_Breastplate_Quest",
+ "checked": "2026-12-30",
+ "about": "A sick shark swims in the harbor of Erudin, and she is about to have young. The Deepwater Knights want an end to it before the illness spreads.",
+ "parts": [
+  { "title": "The sick shark", "steps": [
+   {"do": "Talk to Weligon Steelherder", "at": [["Weligon Steelherder", "erudnext", [-1040, -395]]], "say": ["Hail, Weligon Steelherder", "What Deepwater tasks?", "What is ocean protection?", "I will hunt the diseased shark."], "get": ["Empty Shark Bag"], "note": "In the Temple of Deepwater Knights, in the room behind the merchants. Weligon must like you at least a little (amiable)."},
+   {"do": "Kill the diseased shark", "at": [["a diseased shark", "erudnext", [67, -22]]], "get": ["Heretic Shark Skin"], "note": "Up to level 13, in the water by the docks. An ordinary shark is there until she comes. Does not always have the skin."},
+   {"do": "Kill [her young] for three remains", "at": [["a young shark", "erudnext", [67, -22]]], "get": ["Baby Shark Remains"], "note": "Level 1. Up to eight of them come when she dies."},
+   {"do": "Put the skin and the three remains in the bag at [the docks]", "at": [["", "erudnext"]], "give": ["Heretic Shark Skin", "Baby Shark Remains"], "get": ["Bag of Shark Remains"], "note": "Press Combine on the bag."},
+   {"do": "Give the full bag to Weligon Steelherder", "at": [["Weligon Steelherder", "erudnext", [-1040, -395]]], "give": ["Bag of Shark Remains"], "get": ["Barnacle Breastplate"], "note": "You also get experience and a better name with the Deepwater Knights."}
+  ] }
+ ]
+}

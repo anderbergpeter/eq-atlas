@@ -1,0 +1,24 @@
+{
+ "id": "heretic-battle",
+ "name": "Heretic Battle",
+ "also": ["Markus Jaevins", "Elial Brook", "Warden Lius", "Bones"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "6+",
+ "era": "Classic",
+ "start": ["Markus Jaevins", "erudnint"],
+ "rewards": ["A better name with the Gate Callers"],
+ "source": "https://wiki.project1999.com/Heretic_Battle",
+ "checked": "2026-12-30",
+ "about": "A heretic has escaped from the cell under the palace, without breaking the lock. The highest man in Erudin wants the bones, and does not mind getting them many times.",
+ "parts": [
+  { "title": "The prisoner", "steps": [
+   {"do": "Talk to Markus Jaevins", "at": [["Markus Jaevins", "erudnint", [730, 915]]], "say": ["Hail, Markus Jaevins", "What about the heretics?", "What prisoner?"], "optional": true, "note": "On the top floor of the tower of the Gate Callers."},
+   {"do": "Talk to Warden Lius", "at": [["Warden Lius", "erudnint", [560, 850]]], "say": ["Hail, Warden Lius", "I need the heretic remains."], "optional": true, "note": "In the city office on the lower level."},
+   {"do": "Tell Markus Jaevins", "at": [["Markus Jaevins", "erudnint", [730, 915]]], "say": ["The heretic has escaped."], "optional": true},
+   {"do": "Kill Elial Brook", "at": [["Elial Brook", "tox", [161, 1164]]], "get": ["Bones"], "note": "Level 7, comes back every six minutes, though others may stand there instead. Always has the bones."},
+   {"do": "Give the bones to Markus Jaevins", "at": [["Markus Jaevins", "erudnint", [730, 915]]], "give": ["Bones"], "get": ["A better name with the Gate Callers"], "note": "One at a time. Markus takes them even if you are not much liked (dubious). You also get experience and a better name with the magicians of Erudin. About twenty to thirty times is enough for a stranger to be welcome."}
+  ] }
+ ],
+ "unsure": "The wiki gives another place for Elial too, at -365, 330."
+}

@@ -1,0 +1,19 @@
+{
+ "id": "nibleks-gems",
+ "name": "Niblek's Gems",
+ "also": ["Niblek", "Medallion of the Kylong", "Upper piece of the Kylong medallion"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "39+",
+ "era": "Kunark",
+ "start": ["Niblek", "chardok"],
+ "rewards": ["Upper piece of the Kylong medallion"],
+ "source": "https://wiki.project1999.com/Niblek's_Gems",
+ "checked": "2026-12-30",
+ "about": "A ratman among the slaves of Chardok finds things in the walls, and likes shiny ones better. A part of the key to Veeshan's Peak.",
+ "parts": [
+  { "title": "Two stones", "steps": [
+   {"do": "Give a ruby and a black sapphire to Niblek", "at": [["Niblek", "chardok", [506, -107]]], "say": ["Hail, Niblek", "What treasures?", "What do you want?"], "give": ["Ruby", "Black Sapphire"], "get": ["Upper piece of the Kylong medallion"], "note": "Niblek does not attack, but the sarnak around do. It is called Piece of a medallion in the game. See The Key to Veeshan's Peak for the rest."}
+  ] }
+ ]
+}

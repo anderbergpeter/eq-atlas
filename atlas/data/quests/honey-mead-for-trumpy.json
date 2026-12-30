@@ -1,0 +1,20 @@
+{
+ "id": "honey-mead-for-trumpy",
+ "name": "Honey Mead for Trumpy",
+ "also": ["Trumpy Irontoe", "Kane Bayle"],
+ "kind": "quest",
+ "classes": ["All classes"],
+ "level": "1+",
+ "era": "Classic",
+ "start": ["Trumpy Irontoe", "qeynos"],
+ "rewards": ["A better name with the Circle of Unseen Hands"],
+ "source": "https://wiki.project1999.com/Honey_Mead_for_Trumpy",
+ "checked": "2026-12-30",
+ "about": "The dwarf in the pub thinks the world owes him a drink. Four, to be exact. He knows people that decent folk do not want to know.",
+ "parts": [
+  { "title": "Four rounds", "steps": [
+   {"do": "Buy four honey meads from Tasya Huntlan", "at": [["Tasya Huntlan", "qeynos", [259, -69]]], "get": ["Honey Mead"], "note": "Most pubs sell it."},
+   {"do": "Give the four meads to Trumpy Irontoe", "at": [["Trumpy Irontoe", "qeynos", [-309, -261]]], "say": ["Hail, Trumpy Irontoe", "What drinks?"], "give": ["Honey Mead"], "get": ["A better name with the Circle of Unseen Hands"], "note": "All four at once. In Fish's Ale, or on the way to the docks and back. The Circle of Unseen Hands will like you better, and the guards and merchants of Qeynos less."}
+  ] }
+ ]
+}
