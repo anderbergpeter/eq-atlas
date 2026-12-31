@@ -4,7 +4,7 @@
 //   node tools/eq/floors.mjs cut [zones]  takes the land out of them, as boxes in data/hollow.json; after streets.mjs. Only where a roof lies over the room, or one would look down into it from outside
 // Caves and rooms where the land is taken away already do not count, nor piers, arches and ruins, where the ground outside goes on in between the pillars.
 import fs from 'node:fs'; import path from 'node:path'; import { faces, ground } from './streets.mjs'; import { writeSafe } from './write.mjs';
-/* rooms (feet of the zone) where the land comes up through the edge of the floor: Kirran-Mirrah's house (QA-161) */ const TEETH = { kerraridge: [[645, -395]] };
+/* rooms (feet of the zone) where the land comes up through the edge of the floor: Kirran-Mirrah's house (QA-161), the log house in the east of Kithicor */ const TEETH = { kerraridge: [[645, -395]], kithicor: [[-3094, 774]] };
 const ROOT = path.resolve(import.meta.dirname, '../..'), { Hollow } = await import('data:text/javascript;base64,' + fs.readFileSync(path.join(ROOT, 'js/hollow.js')).toString('base64')) /* a page's module, which node would take for the old kind */;
 const J = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, f))), L = J('world/_tmp/layout.json'), H = J('data/hollow.json'), C = .5;
 const who = [...J('named/vendors.json').vendors, ...J('named/named.json').named].filter((v) => v.loc?.length > 2);
