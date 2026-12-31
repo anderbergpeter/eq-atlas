@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.177",
+  "at": "2026-12-31T11:48Z",
+  "new": [
+   "When the browser loses the graphics card, on a computer as on a phone and while the world loads too, the page starts itself again once, at the same place and with lower graphics. If it happens again within five minutes, or if the graphics cannot start, a box tells what one can do",
+   "The graphics step is no longer raised when the graphics card has stopped answering",
+   "Find from zone line in the Warrens: all 27 from the Stonebrunt Mountains too. A line now only ends where one can see the one it leads to; those to Rijoely in Velketor's Labyrinth, and to the froglok yun priest from two of the ways into Lower Guk, ended behind a wall or a floor too high and are left out until they are found"
+  ]
+ },
+ {
   "v": "0.1.176",
   "at": "2026-12-31T11:09Z",
   "new": [
