@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.187",
+  "at": "2026-12-31T15:03Z",
+  "new": [
+   "Gear: only weapons your class can fight with are advised, so no more two-handed spade for a bard; a weapon you have no skill with says so",
+   "Gear: hold the mouse over any item, suit or saved outfit to see its stats, also where it says where your things come from"
+  ]
+ },
+ {
   "v": "0.1.186",
   "at": "2026-12-31T14:55Z",
   "new": [
