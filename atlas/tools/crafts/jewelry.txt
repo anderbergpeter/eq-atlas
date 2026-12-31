@@ -1,0 +1,46 @@
+# What the Project 1999 wiki says about jewelry: read 2026-12-31 from the page of every item and from the tables of its page Jewelcrafting.
+# gem: what it becomes in silver | electrum | gold | platinum | velium, each with its trivial. "?" where the wiki has none, or only a guess such as "above 203".
+# Where the page of the item and the table have two numbers the one of the page stands here: Silver Hematite Ring (21 in the table), Silver Turquoise Bracelet (18).
+Amber: Silver Amber Ring 36 | Electrum Amber Earring 100 | Golden Amber Earring 172 | Platinum Amber Ring 244 | Velium Amber Ring 247
+Black Pearl: Blackened Pearl Silver Ring 52 | Black Pearl Electrum Choker 122 | Golden Black Pearl Choker 194 | Black Pearl Platinum Ring 266 | Black Pearl Velium Ring 268
+Black Sapphire: Black Sapphire Silvered Necklace 68 | Black Sapphire Electrum Earring 140 | Golden Black Sapphire Earring 212 | Black Sapphire Platinum Necklace 284 | Black Sapphire Velium Necklace 287
+Bloodstone: Silver Bloodstone Earring 26 | Electrum Bloodstone Necklace 87 | Gold Bloodstone Necklace 159 | Platinum Bloodstone Earring 231 | Velium Bloodstone Earring 234
+Blue Diamond: Silver Blue Diamond Ring 75 | Blue Diamond Electrum Earring 148 | Golden Blue Diamond Pendant 228 | Platinum Blue Diamond Tiara 295 | Velium Blue Diamond Bracelet 302
+Carnelian: Silver Carnelian Wedding Ring 32 | Electrum Carnelian Wedding Ring 95 | Gold Carnelian Wedding Ring 167 | Platinum Carnelian Wedding Ring 239 | Velium Carnelian Wedding Ring 242
+Cat's Eye Agate: Silver Cat Eye Necklace 24 | Electrum Cat Eye Bracelet 84 | Golden Cat Eye Bracelet 156 | Cat Eye Platinum Necklace 228 | Cat Eye Velium Necklace 231
+Diamond: Silver Diamond Wedding Ring 71 | Diamond Electrum Mask 143 | Golden Diamond Mask 215 | Platinum Diamond Wedding Ring 287 | Velium Diamond Wedding Ring 290
+Emerald: Silver Emerald Ring 48 | Emerald Electrum Bracelet 116 | Golden Emerald Bracelet 188 | Platinum Emerald Ring 260 | Velium Emerald Ring 263
+Fire Emerald: Silvered Fire Emerald Ring 58 | Fire Emerald Electrum Bracelet 130 | Fire Emerald Golden Bracelet 202 | Fire Emerald Platinum Ring 274 | Fire Emerald Velium Ring 276
+Fire Opal: Silver Fire Wedding Ring 54 | Electrum Fire Wedding Ring 124 | Golden Fire Wedding Ring 196 | Platinum Fire Wedding Ring 268 | Velium Fire Wedding Ring 271
+Hematite: Silver Hematite Ring 22 | Electrum Hematite Choker 82 | Golden Hematite Choker 154 | Platinum Hematite Ring 226 | Velium Hematite Ring 228
+Jacinth: Silver Jacinth Wedding Ring 66 | Jacinth Electrum Wedding Ring 138 | Golden Jacinth Wedding Ring 210 | Platinum Jacinth Wedding Ring 282 | Velium Jacinth Wedding Ring 284
+Jade: Jaded Silver Ring 40 | Jaded Electrum Bracelet 106 | Golden Jaded Bracelet 178 | Jaded Platinum Ring 250 | Jaded Velium Ring 250
+Jasper: Silver Jasper Ring 30 | Electrum Jasper Earring 92 | Jasper Gold Earring 164 | Platinum Jasper Ring 236 | Velium Jasper Ring 239
+Lapis Lazuli: Silver Lapis Lazuli Necklace 21 | Electrum Lapis Lazuli Earring 76 | Gold Lapis Lazuli Earring 148 | Platinum Lapis Lazuli Necklace 220 | Velium Lapis Lazuli Necklace 223
+Malachite: Silver Malachite Ring 17 | Electrum Malachite Bracelet 74 | Gold Malachite Bracelet 146 | Platinum Malachite Ring 218 | Velium Malachite Ring 220
+Onyx: Silver Onyx Bracelet 28 | Electrum Onyx Pendant 90 | Gold Onyx Pendant 162 | Platinum Onyx Bracelet 234 | Velium Onyx Bracelet 236
+Opal: Silver Opal Engagement Ring 50 | Electrum Opal Amulet 119 | Golden Opal Amulet 191 | Platinum Opal Engagement Ring 263 | Velium Opal Engagement Ring 266
+Pearl: Silvered Pearl Ring 42 | Electrum Pearl Choker 108 | Golden Pearl Choker 180 | Platinum Pearl Ring 252 | Velium Pearl Ring 255
+Peridot: Silvered Peridot Ring 46 | Electrum Peridot Bracelet 114 | Golden Peridot Bracelet 186 | Platinum Peridot Ring 258 | Velium Peridot Ring 260
+Ruby: Silver Ruby Veil 63 | Ruby Electrum Ring 135 | Golden Ruby Ring 207 | Platinum Ruby Veil 279 | Velium Ruby Veil 282
+Sapphire: Silvered Sapphire Necklace 60 | Sapphire Electrum Earring 132 | Golden Sapphire Earring 204 | Sapphire Platinum Necklace 276 | Sapphire Velium Necklace 279
+Star Rose Quartz: Silver Rose Engagement Ring 34 | Electrum Star Amulet 98 | Golden Star Amulet 170 | Rose Platinum Engagement Ring 242 | Velium Rose Engagement Ring 244
+Star Ruby: Silvered Star Ruby Veil 56 | Electrum Star Ruby Ring 127 | Golden Star Ruby Ring 199 | Platinum Star Ruby Veil 271 | Velium Star Ruby Veil 274
+Topaz: Topaz Silver Necklace 44 | Topaz Electrum Earring 111 | Golden Topaz Earring 183 | Platinum Topaz Necklace 255 | Topaz Velium Necklace 258
+Turquoise: Silver Turquoise Bracelet 20 | Electrum Turquoise Engagement Ring 79 | Gold Turquoise Engagement Ring 151 | Platinum Turquoise Bracelet 223 | Velium Turquoise Bracelet 226
+Wolf's Eye Agate: Silver Wolf's Eye Necklace 38 | Wolf's Eye Electrum Bracelet 103 | Wolf's Eye Golden Bracelet 175 | Wolf's Eye Platinum Necklace 247 | Velium Wolf's Eye Necklace 250
+Imbued Amber: Imbued Silver Amber Ring 36 | Imbued Electrum Amber Earring 100 | Imbued Golden Amber Earring 172 | Imbued Platinum Amber Ring 244
+Imbued Black Pearl: Imbued Blackened Pearl Silver Ring ? | Imbued Black Pearl Electrum Choker ? | Imbued Golden Black Pearl Choker ? | Imbued Black Pearl Platinum Ring ?
+Imbued Black Sapphire: Imbued Black Sapphire Silvered Necklace ? | Imbued Black Sapphire Electrum Earring ? | Imbued Golden Black Sapphire Earring ? | Imbued Black Sapphire Platinum Necklace ?
+Imbued Diamond: Imbued Silver Diamond Ring ? | Imbued Diamond Electrum Mask ? | Imbued Golden Diamond Mask ? | Imbued Platinum Diamond Ring ?
+Imbued Emerald: Imbued Silver Emerald Ring ? | Imbued Emerald Electrum Bracelet ? | Imbued Golden Emerald Bracelet ? | Imbued Platinum Emerald Ring ?
+Imbued Fire Opal: Imbued Silver Fire Ring ? | Imbued Electrum Fire Ring ? | Imbued Golden Fire Ring ? | Imbued Platinum Fire Ring 268
+Imbued Ivory: Imbued Ivory Silver Necklace ? | Imbued Ivory Electrum Earring ? | Imbued Golden Ivory Earring 183 | Imbued Platinum Ivory Necklace ?
+Imbued Jade: Imbued Jaded Silver Ring ? | Imbued Jaded Electrum Bracelet ? | Imbued Golden Jaded Bracelet ? | Imbued Jaded Platinum Ring 250
+Imbued Opal: Imbued Silver Opal Ring ? | Imbued Electrum Opal Amulet ? | Imbued Golden Opal Amulet ? | Imbued Platinum Opal Ring ?
+Imbued Peridot: Imbued Silvered Peridot Ring ? | Imbued Electrum Peridot Bracelet ? | Imbued Golden Peridot Bracelet ? | Imbued Platinum Peridot Ring ?
+Imbued Plains Pebble: Imbued Silver Plains Ring ? | Imbued Electrum Plains Earring ? | Imbued Golden Plains Earring ? | Imbued Platinum Plains Ring ?
+Imbued Rose Quartz: Imbued Silver Rose Ring ? | Imbued Electrum Rose Amulet ? | Imbued Golden Rose Amulet ? | Imbued Rose Platinum Ring ?
+Imbued Ruby: Imbued Silver Ruby Veil ? | Imbued Ruby Electrum Ring ? | Imbued Golden Ruby Ring ? | Imbued Platinum Ruby Veil ?
+Imbued Sapphire: Imbued Silvered Sapphire Necklace ? | Imbued Sapphire Electrum Earring ? | Imbued Golden Sapphire Earring ? | Imbued Sapphire Platinum Necklace ?
+Imbued Topaz: Imbued Topaz Silver Necklace ? | Imbued Topaz Electrum Earring ? | Imbued Golden Topaz Earring ? | Imbued Platinum Topaz Necklace ?
