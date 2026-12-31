@@ -19,7 +19,7 @@
   // the first word with the graphics card can take half a second, and nothing on the page answers meanwhile. A worker says it now, while the rest is on its way. js/gfx.js, contact(), waits for it. Not on a phone: a second context is memory it may not have
   if (typeof OffscreenCanvas !== 'undefined' && !matchMedia('(pointer: coarse)').matches) try { const u = URL.createObjectURL(new Blob(["const g=new OffscreenCanvas(1,1).getContext('webgl2',{alpha:true,depth:true,stencil:false,antialias:false,powerPreference:'high-performance'});if(g){g.getExtension('EXT_color_buffer_float');g.getParameter(g.VERSION)}postMessage(1);onmessage=()=>{g&&g.getExtension('WEBGL_lose_context')?.loseContext();close()}"], { type: 'text/javascript' })), w = new Worker(u), p = new Promise((k) => { w.onmessage = w.onerror = k; setTimeout(k, 4000); }); window.hello = async () => { await p; URL.revokeObjectURL(u); setTimeout(() => w.postMessage(0), 1500); setTimeout(() => w.terminate(), 3500); }; } catch {}
 </script>
-<link rel="stylesheet" href="./css/atlas.css?v=2b158d1149">
+<link rel="stylesheet" href="./css/atlas.css?v=a950391374">
 </head>
 <body>
 <div id="view"></div>
@@ -57,7 +57,7 @@
   <button id="b-more" aria-expanded="false" title="Time of day, trees, graphics, help and more">More</button>
 </footer>
 
-<details id="about"><summary>About · <span id="ver">v0.1.173</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p><p class="fine">This site does not use cookies</p><p class="fine">Visits are counted without cookies, and IP addresses are not saved</p><p class="fine" id="rights">EQ Atlas is a free, unofficial fan project. It is not affiliated with or endorsed by Daybreak Game Company or Project 1999. EverQuest is a registered trademark of Daybreak Game Company LLC. The original textures and models belong to Daybreak Game Company; the rest are our own or CC0. The shapes of the zones are measured from the game and the design of the world belongs to its owners. If you hold rights to anything here and want it changed, use the Feedback button and we will fix it.</p></div></details>
+<details id="about"><summary>About · <span id="ver">v0.1.174</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p><p class="fine">This site does not use cookies</p><p class="fine">Visits are counted without cookies, and IP addresses are not saved</p><p class="fine" id="rights">EQ Atlas is a free, unofficial fan project. It is not affiliated with or endorsed by Daybreak Game Company or Project 1999. EverQuest is a registered trademark of Daybreak Game Company LLC. The original textures and models belong to Daybreak Game Company; the rest are our own or CC0. The shapes of the zones are measured from the game and the design of the world belongs to its owners. If you hold rights to anything here and want it changed, use the Feedback button and we will fix it.</p></div></details>
 
 <div id="stick" aria-hidden="true"><i></i></div>
 <button id="jump" title="Jump. In water: rise">Jump</button>
@@ -113,8 +113,8 @@
 <div id="intro"><h1>EQ Atlas</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
-<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=2b158d1149","./js/crafts.js":"./js/crafts.js?v=2b158d1149","./js/gfx.js":"./js/gfx.js?v=2b158d1149","./js/hollow.js":"./js/hollow.js?v=2b158d1149","./js/labels.js":"./js/labels.js?v=2b158d1149","./js/levels.js":"./js/levels.js?v=2b158d1149","./js/lines.js":"./js/lines.js?v=2b158d1149","./js/look.js":"./js/look.js?v=2b158d1149","./js/mini.js":"./js/mini.js?v=2b158d1149","./js/mobs.js":"./js/mobs.js?v=2b158d1149","./js/oldground.js":"./js/oldground.js?v=2b158d1149","./js/oldsky.js":"./js/oldsky.js?v=2b158d1149","./js/oldtrees.js":"./js/oldtrees.js?v=2b158d1149","./js/paint.js":"./js/paint.js?v=2b158d1149","./js/plants.js":"./js/plants.js?v=2b158d1149","./js/quests.js":"./js/quests.js?v=2b158d1149","./js/sky.js":"./js/sky.js?v=2b158d1149","./js/structs.js":"./js/structs.js?v=2b158d1149","./js/terrain.js":"./js/terrain.js?v=2b158d1149","./js/ui.js":"./js/ui.js?v=2b158d1149","./js/ultra.js":"./js/ultra.js?v=2b158d1149","./js/visit.js":"./js/visit.js?v=2b158d1149","./js/walk.js":"./js/walk.js?v=2b158d1149","./js/ways.js":"./js/ways.js?v=2b158d1149","./named/figures.js":"./named/figures.js?v=2b158d1149","./named/idle.js":"./named/idle.js?v=2b158d1149","./named/facts.js":"./named/facts.js?v=2b158d1149"}}</script>
-<script>window.V = {"js":"2b158d1149","data":"dcd1eb501d","tex":"7f368695d6","version":"0.1.173","orig":"4095916dff"};</script>
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=a950391374","./js/crafts.js":"./js/crafts.js?v=a950391374","./js/gfx.js":"./js/gfx.js?v=a950391374","./js/hollow.js":"./js/hollow.js?v=a950391374","./js/labels.js":"./js/labels.js?v=a950391374","./js/levels.js":"./js/levels.js?v=a950391374","./js/lines.js":"./js/lines.js?v=a950391374","./js/look.js":"./js/look.js?v=a950391374","./js/mini.js":"./js/mini.js?v=a950391374","./js/mobs.js":"./js/mobs.js?v=a950391374","./js/oldground.js":"./js/oldground.js?v=a950391374","./js/oldsky.js":"./js/oldsky.js?v=a950391374","./js/oldtrees.js":"./js/oldtrees.js?v=a950391374","./js/paint.js":"./js/paint.js?v=a950391374","./js/plants.js":"./js/plants.js?v=a950391374","./js/quests.js":"./js/quests.js?v=a950391374","./js/sky.js":"./js/sky.js?v=a950391374","./js/structs.js":"./js/structs.js?v=a950391374","./js/terrain.js":"./js/terrain.js?v=a950391374","./js/ui.js":"./js/ui.js?v=a950391374","./js/ultra.js":"./js/ultra.js?v=a950391374","./js/visit.js":"./js/visit.js?v=a950391374","./js/walk.js":"./js/walk.js?v=a950391374","./js/ways.js":"./js/ways.js?v=a950391374","./named/figures.js":"./named/figures.js?v=a950391374","./named/idle.js":"./named/idle.js?v=a950391374","./named/facts.js":"./named/facts.js?v=a950391374"}}</script>
+<script>window.V = {"js":"a950391374","data":"25fe3f7cad","tex":"7f368695d6","version":"0.1.174","orig":"4095916dff"};</script>
 <!-- /stamp -->
 <script>
   // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
@@ -122,7 +122,7 @@
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js?v=2b158d1149" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=a950391374" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 <script id="count">
   // visits are counted on the public address only, and not those of our own test browsers; after the page has loaded, so that it holds nothing up
   // whoever made the page opens it once with ?mine in each browser, and is not counted there from then on; ?mine=0 takes it back. Nothing is kept in the browser of anybody else
