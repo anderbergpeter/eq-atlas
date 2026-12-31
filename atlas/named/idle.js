@@ -153,7 +153,8 @@ idle.mermaid = (B, t, seed) => { const a = t * 1.3, look = glance(t, 5, seed); B
 /** a snake: the lifted neck sways, slow waves go down the body that lies on the ground, the tongue flicks with the jaw */
 idle.snake = (B, t, seed) => { const g = glance(t, 5, seed), hiss = now(t, 7, 1.4, seed + 2); B.r('neck', .05 * slow(t, .5), .06 * slow(t, .35), .08 * S(t * .8)).r('neck2', .08 * S(t * .9) - .10 * hiss, .12 * g, .06 * S(t * .8 - .8)).r('head', -.05 * S(t * .9) + .14 * hiss, .22 * g, .05 * S(t * .7)).r('jaw', .04 + .05 * Math.max(0, S(t * 5)) + .28 * hiss, 0, 0); for (let i = 1; i <= 4; i++) B.r('body' + i, 0, .035 * S(t * .7 - i * .9), 0); B.r('tail1', 0, .16 * S(t * 1.1 - 4), 0); };
 idle.sabertooth = idle.tiger = idle.leopard = idle.panther; idle.erudite = idle.person;
-idle.panda = (B, t, seed) => { idle.panther(B, t * .8, seed); B.r('jaw', -.02 + .06 * Math.max(0, S(t * .9 + seed)), 0, 0); };
+idle.panda = (B, t, seed) => { idle.panther(B, t * .8, seed); B.r('jaw', 0, 0, 0); };
+idle.bear = (B, t, seed) => { idle.panda(B, t, seed); B.r('jaw', -.02 + .06 * Math.max(0, S(t * .9 + seed)), 0, 0); };
 /** a shark: the whole body swings from the head to the tail, the long fins tilt, the jaw works */
 idle.shark = (B, t, seed) => { const a = t * 1.9, look = glance(t * .8, 5, seed); B.t('root', .10 * S(a), .18 * slow(t, .5), .12 * slow(t, .3, 2)).r('root', .03 * slow(t, .5), .06 * S(a - .4) + .05 * look, .05 * slow(t, .4)).r('head', .04 * slow(t, .7), .09 * S(a + .5) + .10 * look, 0).r('jaw', .05 + .10 * Math.max(0, S(t * .9 + seed)), 0, 0); for (let i = 1; i <= 3; i++) B.r('tail' + i, 0, (.07 + .06 * i) * S(a - .9 * i), 0); both((q, z) => B.r('fin' + z, .06 * S(a - .4), 0, q * (.05 * slow(t, .8) + .04 * S(a)))); };
 /** a sea horse stands upright in the water, the back fin whirring, the tail rolling in and out */
@@ -189,7 +190,7 @@ idle.gorilla = (B, t, seed) => { idle.panther(B, t * .8, seed); const h = now(t,
 idle.griffin = (B, t, seed) => { idle.panther(B, t, seed); const a = glance(t, 2.3, seed), b = glance(t, 3.1, seed + 7), c = now(t, 10, 1.6, seed + 2); B.r('neck', .04 * b, .10 * a, 0).r('head', .06 * b, .16 * a, .10 * b).r('jaw', .20 - .20 * now(t, 8, 1.8, seed + 3) - .03 * S(t * 1.1) + .26 * c, 0, 0); wings(B, t, seed, 1.2); };
 /** a centaur: the man of a giant, the horse of a pegasus */
 idle.centaur = (B, t, seed) => { idle.giant(B, t, seed); const br = S(t * 1.1), paw = now(t, 10, 2.6, seed); B.s('barrel', .012 * br, .010 * br, 0); for (let i = 1; i <= 3; i++) B.r('tail' + i, .03 * S(t * .9 - i * .6), .10 * S(t * 1.1 - i * .7), .10 * S(t * 1.1 - i * .7)); B.r('fupL', -.30 * paw, 0, 0).r('floL', .75 * paw * (.7 + .3 * S(t * 5))).r('fftL', .4 * paw); };
-idle.barbarian = idle.person; idle.bear = idle.panda;
+idle.barbarian = idle.person;
 idle.bigfoot = idle.yeti = idle.holgresh || idle.giant;
 // an efreeti that hangs in the air: it rises and sinks, and the legs trail after
 idle.djarn = (B, t, seed) => { idle.giant(B, t, seed); const a = t * 1.1; B.t('root', .06 * slow(t, .33), .15 * S(a), .05 * slow(t, .27, 2)).r('root', .03 * S(a - .6), .05 * slow(t, .3), .03 * slow(t, .41, 1)); both((q, z) => B.r('thigh' + z, .07 * S(a - 1.1 + q * .5), 0, q * .02 * S(a)).r('shin' + z, .09 + .09 * S(a - 1.7 + q * .5), 0, 0).r('foot' + z, .10 * S(a - 2.2 + q * .5), 0, 0)); };
