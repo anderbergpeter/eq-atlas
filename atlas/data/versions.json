@@ -1,5 +1,18 @@
 [
  {
+  "v": "0.1.169",
+  "at": "2026-12-31T07:15Z",
+  "new": [
+   "Find from zone line works in eleven more dungeons: Befallen, Blackburrow, Howling Stones, the Crypt of Dalnir, Kaesora, Kurn's Tower, Najena, Permafrost, Runnyeye and both parts of Solusek's Eye. Every line has been walked to its end. Where one has to run and jump, it says so in the air",
+   "One comes in where the game lets one in, at twelve places where one came in at the way out or far from the door: Kurn's Tower, the Crypt of Dalnir, Veeshan's Peak, the Temple of Veeshan and the Plane of Growth among them",
+   "455 monsters that had only a label have a figure: those who alone drop something. A search for an item leads to everybody who drops it",
+   "Some walls of Howling Stones, the Crypt of Dalnir and Skyshrine let one through from one side only, as in the game. Whoever falls out through a crack indoors is put back at once, and one can squeeze through a narrow gap",
+   "The yellow lines of Guk keep away from the water that takes one to the other half of Guk",
+   "Highpass Hold opens on Kithicor Forest again instead of a pit, and Rivervale and Misty Thicket hang together",
+   "The spheres one touches to come to Old Sebilis and Howling Stones are red, the dragon in the pool of Skyshrine faces the right way, the sea stays out of the houses at the docks of East Freeport, and 17 figures that stood under a floor or stuck in something have been moved"
+  ]
+ },
+ {
   "v": "0.1.168",
   "at": "2026-12-30T23:13Z",
   "new": [

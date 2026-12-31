@@ -33,7 +33,7 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 | W A S D, Q E | Move and turn |
 | F | Fly freely: mouse and WASD, E or space up, Q down, Shift is faster |
 | V, the Walk button | Go on foot at natural size: mouse and WASD, Shift runs, space jumps. Floors, stairs and walls are solid. In water you swim: look down or press Q to dive, space to rise. V takes off again |
-| Find from zone line, on the card of a named mob | Puts you on your feet at the zone line, with a yellow line to follow to where it lives. You walk it yourself. Old Sebilis and both parts of Guk so far |
+| Find from zone line, on the card of a named mob | Puts you on your feet at the zone line, with a yellow line to follow to where it lives. You walk it yourself. So far in Old Sebilis, both parts of Guk, Befallen, Blackburrow, Howling Stones, the Crypt of Dalnir, Kaesora, Kurn's Tower, Najena, Permafrost, Runnyeye and both parts of Solusek's Eye |
 | Arrow down / up | Go down into the nearest dungeon, change floor |
 | T, the Trees slider | Trees off and on, or how many are shown |
 | P | Named mobs, bosses and ground spawns off and on |
@@ -42,7 +42,7 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 
 `#gfaydark` in the address opens a zone directly. `?t=18.5` picks the hour. The **Graphics** slider (or G) has six steps from lowest to very high. Lowest leaves out shadows and grass and is meant for walking on a computer without a strong graphics card. Very high (or `?ultra`) turns on volumetric clouds, sun shafts, reflections, softer shadows and denser grass. It needs a strong graphics card: on a laptop with two, the browser has to be given the strong one in Windows Settings, Display, Graphics.
 
-The ways of the yellow lines are found with `node atlas/tools/ways.mjs <zone>`: the walker of the page tries every step from the zone line until everybody is reached, so each line can be walked.
+The ways of the yellow lines are found with `node atlas/tools/ways.mjs <zone>`: the walker of the page tries every step from the zone line until everybody is reached, so each line can be walked, and none goes through a way out. Give `RAW=<folder>` to keep what was found: next time only those who are new are looked for.
 
 ## How the world is built (`tools/eq/`)
 
