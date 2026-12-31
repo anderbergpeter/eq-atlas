@@ -1,5 +1,5 @@
-// The fourteen classes: what they begin with, how health, mana and armor class are reckoned, and what counts for them. Known formulas, not yet compared with Project 1999.
-const HUMAN = { astr: 75, asta: 75, aagi: 75, adex: 75, awis: 75, aint: 75, acha: 75 }, BARB = { astr: 103, asta: 95, aagi: 82, adex: 70, awis: 70, aint: 60, acha: 55 }, clamp = (x, a, b) => Math.max(a, Math.min(b, x)), CAP = 200;
+// The thirteen races and fourteen classes: what they begin with, how health, mana and armor class are reckoned, and what counts for them. Known formulas, not yet compared with Project 1999.
+const KEYS = ['astr', 'asta', 'aagi', 'adex', 'awis', 'aint', 'acha'], clamp = (x, a, b) => Math.max(a, Math.min(b, x)), CAP = 200;
 const step = (...l) => (lv) => l.find(([to]) => lv < to)?.[1] ?? l.at(-1)[1];
 // [name, bit, what it adds at birth, where the free points go, health a level, what mana comes from, defense at 50 and 60, two weapons from level, two strokes from level, kind]
 const T = {
@@ -17,9 +17,27 @@ const T = {
   WIZ: ['Wizard', 2048, { asta: 10, aint: 10 }, ['aint', 25], () => 12, 'aint', [145, 145], 0, 0, 'mage'],
   MAG: ['Magician', 4096, { asta: 10, aint: 10 }, ['aint', 25], () => 12, 'aint', [145, 145], 0, 0, 'mage'],
   ENC: ['Enchanter', 8192, { aint: 10, acha: 10 }, ['aint', 25], () => 12, 'aint', [145, 145], 0, 0, 'mage'] };
-export const CLASS = Object.fromEntries(Object.entries(T).map(([id, [name, bit, more, [on, pts], hp, mind, def, two, twice, kind]]) => { const barb = id === 'SHM', base = { ...(barb ? BARB : HUMAN) }; for (const k in more) base[k] += more[k]; base[on] += pts; return [id, { id, name, bit, base, on, pts, hp, mind, def, two, twice, kind, race: barb ? 2 : 1, people: barb ? 'Barbarian' : 'Human', body: { M: barb ? 'BAM' : 'HUM', F: barb ? 'BAF' : 'HUF' }, tall: barb ? 7 / 6 : 1, res: { mr: 25, fr: 25, cr: barb ? 35 : 25, dr: 15, pr: 15 } }]; }));
+// [name, bit, size (the bodies of the client are all about as tall, and are drawn by this), strength to charisma, resists that are not the common ones, body, classes]
+const P = {
+  HUM: ['Human', 1, 6, [75, 75, 75, 75, 75, 75, 75], {}, 'HU', 'WAR CLR PAL RNG SHD DRU MNK BRD ROG NEC WIZ MAG ENC'],
+  BAR: ['Barbarian', 2, 7, [103, 95, 82, 70, 70, 60, 55], { cr: 35 }, 'BA', 'WAR ROG SHM'],
+  ERU: ['Erudite', 4, 6, [60, 70, 70, 70, 83, 107, 70], { mr: 30, dr: 10 }, 'ER', 'CLR PAL SHD NEC WIZ MAG ENC'],
+  ELF: ['Wood Elf', 8, 5, [65, 65, 95, 80, 80, 75, 75], {}, 'EL', 'WAR RNG DRU BRD ROG'],
+  HIE: ['High Elf', 16, 6, [55, 65, 85, 70, 95, 92, 80], {}, 'HI', 'CLR PAL WIZ MAG ENC'],
+  DEF: ['Dark Elf', 32, 5, [60, 65, 90, 75, 83, 99, 60], {}, 'DA', 'WAR CLR SHD ROG NEC WIZ MAG ENC'],
+  HEF: ['Half Elf', 64, 5.5, [70, 70, 90, 85, 60, 75, 75], {}, 'HA', 'WAR PAL RNG DRU BRD ROG'],
+  DWF: ['Dwarf', 128, 4, [90, 90, 70, 90, 83, 60, 45], { mr: 30, pr: 20 }, 'DW', 'WAR CLR PAL ROG'],
+  TRL: ['Troll', 256, 8, [108, 109, 83, 75, 60, 52, 40], { fr: 5 }, 'TR', 'WAR SHD SHM'],
+  OGR: ['Ogre', 512, 9, [130, 122, 70, 70, 67, 60, 37], {}, 'OG', 'WAR SHD SHM'],
+  HFL: ['Halfling', 1024, 3.5, [70, 75, 95, 90, 80, 67, 50], { pr: 20, dr: 20 }, 'HO', 'WAR CLR DRU ROG'],
+  GNM: ['Gnome', 2048, 3, [60, 70, 85, 85, 67, 98, 60], {}, 'GN', 'WAR CLR ROG NEC WIZ MAG ENC'],
+  IKS: ['Iksar', 4096, 6, [70, 70, 90, 85, 80, 75, 55], { fr: 30, cr: 15 }, 'IK', 'WAR SHD MNK SHM NEC'] };
+export const RACE = Object.fromEntries(Object.entries(P).map(([id, [name, bit, size, st, res, b, can]]) => [id, { id, name, bit, tall: size / 6, base: Object.fromEntries(KEYS.map((k, i) => [k, st[i]])), res: { mr: 25, fr: 25, cr: 25, dr: 15, pr: 15, ...res }, body: { M: b + 'M', F: b + 'F' }, can: can.split(' ') }]));
+export const CLASS = Object.fromEntries(Object.entries(T).map(([id, [name, bit, more, [on, pts], hp, mind, def, two, twice, kind]]) => [id, { id, name, bit, more, on, pts, hp, mind, def, two, twice, kind, first: id === 'SHM' ? 'BAR' : 'HUM' }]));
+/** one of a class and a race */
+export function one(id, race) { const c = CLASS[id], p = RACE[RACE[race]?.can.includes(id) ? race : c.first], base = { ...p.base }; for (const k in c.more) base[k] += c.more[k]; base[c.on] += c.pts; return { ...c, base, folk: p.id, race: p.bit, people: p.name, body: p.body, tall: p.tall, res: p.res }; }
 /** more than this on a monk's back, and the hard skin is gone */
 export const LIGHT = (lv) => step([15, 14], [30, 15], [45, 16], [51, 17], [55, 18], [60, 19], [99, 20])(lv);
 export function sum(W, lv, c) { const t = { ac: 0, hp: 0, mana: 0, haste: 0, weight: 0, ...c.base, ...c.res }; if (c.id === 'WAR') t.mr += lv >> 1; for (const e of W) if (e) { for (const k of ['ac', 'hp', 'mana', 'weight', ...Object.keys(c.base), ...Object.keys(c.res)]) t[k] += e[k] || 0; t.haste = Math.max(t.haste, e.haste || 0); } t.weight /= 10; const s = (k) => clamp(t[k], 0, CAP), b = lv * c.hp(lv), mage = c.kind === 'mage', skill = lv <= 50 ? Math.min(c.def[0], lv * 5 + 5) : Math.round(c.def[0] + (c.def[1] - c.def[0]) * (lv - 50) / 10), wear = lv < 50 ? Math.min(t.ac, lv * 6 + 25) : t.ac;
   t.item = t.ac; t.health = Math.floor(5 + b + b * s('asta') / 300) + t.hp; t.pool = c.mind && !(lv < 9 && /PAL|RNG|SHD/.test(c.id)) ? Math.floor(80 * lv * s(c.mind) / 425) + t.mana : 0; t.heavy = c.id === 'MNK' && t.weight > LIGHT(lv);
-  const skin = mage ? Math.floor(skill / 4) + wear - 3 : Math.floor(wear * 4 / 3) + Math.floor(skill / 3) + (c.id === 'MNK' && !t.heavy ? Math.floor(lv * 13 / 10) : 0); t.armor = Math.floor((skin + (s('aagi') > 70 ? Math.floor(s('aagi') / 20) : 0) + Math.floor(skill * 400 / 225) + Math.floor(8000 * (s('aagi') - 40) / 36000)) * 1000 / 847); return t; }
+  const skin = mage ? Math.floor(skill / 4) + wear - 3 : Math.floor(wear * 4 / 3) + Math.floor(skill / 3) + (c.id === 'MNK' && !t.heavy ? Math.floor(lv * 13 / 10) : 0) + (c.folk === 'IKS' ? clamp(lv, 10, 35) : 0) /* the scales of an iksar */; t.armor = Math.floor((skin + (s('aagi') > 70 ? Math.floor(s('aagi') / 20) : 0) + Math.floor(skill * 400 / 225) + Math.floor(8000 * (s('aagi') - 40) / 36000)) * 1000 / 847); return t; }

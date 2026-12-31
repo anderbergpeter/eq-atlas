@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.184",
+  "at": "2026-12-31T14:24Z",
+  "new": [
+   "Gear (beta): all thirteen races, from gnome to ogre, each in its own size, with its own stats, resists, faces and armor, and only the classes it can be",
+   "Gear: the hood of an erudite's robe is seen only with a robe on"
+  ]
+ },
+ {
   "v": "0.1.183",
   "at": "2026-12-31T14:18Z",
   "new": [
