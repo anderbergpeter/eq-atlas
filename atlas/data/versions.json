@@ -1,5 +1,18 @@
 [
  {
+  "v": "0.1.172",
+  "at": "2026-12-31T09:44Z",
+  "new": [
+   "Everything a player can make with jewelcraft: search for a ring such as Velium Fire Wedding Ring and see its parts, the trivial and where to get them",
+   "Gems, metal bars and enchanted bars show what they can be made into",
+   "Halas: courts and lanes lie flat between their walls, as in the game, the walls are stone instead of mint green, and everybody stands on the ground or on their own floor",
+   "Find from zone line asks which way you come in Lower Guk and Runnyeye too. Lower Guk has four: two through the water and two dry ones, one to the frogloks and one to the ghouls",
+   "Permafrost Keep: those who are frozen in stand in real clear ice, and the blocks no longer flicker",
+   "Levels: under the name of a zone it says what level most of it is, such as \"mostly level 1–17\" in Field of Bone, instead of counting in the guards and the strongest named",
+   "Levels: the same level has the same colour everywhere. Snow used to make it paler and dark rock darker, so that Skyfire looked harder than Western Wastes. The strongest areas now go on from red to violet"
+  ]
+ },
+ {
   "v": "0.1.171",
   "at": "2026-12-31T08:55Z",
   "new": [
