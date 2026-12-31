@@ -19,7 +19,7 @@
   // the first word with the graphics card can take half a second, and nothing on the page answers meanwhile. A worker says it now, while the rest is on its way. js/gfx.js, contact(), waits for it. Not on a phone: a second context is memory it may not have
   if (typeof OffscreenCanvas !== 'undefined' && !matchMedia('(pointer: coarse)').matches) try { const u = URL.createObjectURL(new Blob(["const g=new OffscreenCanvas(1,1).getContext('webgl2',{alpha:true,depth:true,stencil:false,antialias:false,powerPreference:'high-performance'});if(g){g.getExtension('EXT_color_buffer_float');g.getParameter(g.VERSION)}postMessage(1);onmessage=()=>{g&&g.getExtension('WEBGL_lose_context')?.loseContext();close()}"], { type: 'text/javascript' })), w = new Worker(u), p = new Promise((k) => { w.onmessage = w.onerror = k; setTimeout(k, 4000); }); window.hello = async () => { await p; URL.revokeObjectURL(u); setTimeout(() => w.postMessage(0), 1500); setTimeout(() => w.terminate(), 3500); }; } catch {}
 </script>
-<link rel="stylesheet" href="./css/atlas.css?v=6d8fdfe41e">
+<link rel="stylesheet" href="./css/atlas.css?v=e8ba400e2e">
 </head>
 <body>
 <div id="view"></div>
@@ -113,8 +113,8 @@
 <div id="intro"><h1>EQ Atlas</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
-<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=6d8fdfe41e","./js/crafts.js":"./js/crafts.js?v=6d8fdfe41e","./js/gfx.js":"./js/gfx.js?v=6d8fdfe41e","./js/hollow.js":"./js/hollow.js?v=6d8fdfe41e","./js/labels.js":"./js/labels.js?v=6d8fdfe41e","./js/levels.js":"./js/levels.js?v=6d8fdfe41e","./js/lines.js":"./js/lines.js?v=6d8fdfe41e","./js/look.js":"./js/look.js?v=6d8fdfe41e","./js/mini.js":"./js/mini.js?v=6d8fdfe41e","./js/mobs.js":"./js/mobs.js?v=6d8fdfe41e","./js/oldground.js":"./js/oldground.js?v=6d8fdfe41e","./js/oldsky.js":"./js/oldsky.js?v=6d8fdfe41e","./js/oldtrees.js":"./js/oldtrees.js?v=6d8fdfe41e","./js/paint.js":"./js/paint.js?v=6d8fdfe41e","./js/plants.js":"./js/plants.js?v=6d8fdfe41e","./js/quests.js":"./js/quests.js?v=6d8fdfe41e","./js/sky.js":"./js/sky.js?v=6d8fdfe41e","./js/structs.js":"./js/structs.js?v=6d8fdfe41e","./js/terrain.js":"./js/terrain.js?v=6d8fdfe41e","./js/ui.js":"./js/ui.js?v=6d8fdfe41e","./js/ultra.js":"./js/ultra.js?v=6d8fdfe41e","./js/visit.js":"./js/visit.js?v=6d8fdfe41e","./js/walk.js":"./js/walk.js?v=6d8fdfe41e","./js/ways.js":"./js/ways.js?v=6d8fdfe41e","./named/figures.js":"./named/figures.js?v=6d8fdfe41e","./named/idle.js":"./named/idle.js?v=6d8fdfe41e","./named/facts.js":"./named/facts.js?v=6d8fdfe41e"}}</script>
-<script>window.V = {"js":"6d8fdfe41e","data":"55d7154c14","tex":"7f368695d6","version":"0.1.175","orig":"4095916dff"};</script>
+<script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/camera.js":"./js/camera.js?v=e8ba400e2e","./js/crafts.js":"./js/crafts.js?v=e8ba400e2e","./js/gfx.js":"./js/gfx.js?v=e8ba400e2e","./js/hollow.js":"./js/hollow.js?v=e8ba400e2e","./js/labels.js":"./js/labels.js?v=e8ba400e2e","./js/levels.js":"./js/levels.js?v=e8ba400e2e","./js/lines.js":"./js/lines.js?v=e8ba400e2e","./js/look.js":"./js/look.js?v=e8ba400e2e","./js/mini.js":"./js/mini.js?v=e8ba400e2e","./js/mobs.js":"./js/mobs.js?v=e8ba400e2e","./js/oldground.js":"./js/oldground.js?v=e8ba400e2e","./js/oldsky.js":"./js/oldsky.js?v=e8ba400e2e","./js/oldtrees.js":"./js/oldtrees.js?v=e8ba400e2e","./js/paint.js":"./js/paint.js?v=e8ba400e2e","./js/plants.js":"./js/plants.js?v=e8ba400e2e","./js/quests.js":"./js/quests.js?v=e8ba400e2e","./js/sky.js":"./js/sky.js?v=e8ba400e2e","./js/structs.js":"./js/structs.js?v=e8ba400e2e","./js/terrain.js":"./js/terrain.js?v=e8ba400e2e","./js/ui.js":"./js/ui.js?v=e8ba400e2e","./js/ultra.js":"./js/ultra.js?v=e8ba400e2e","./js/visit.js":"./js/visit.js?v=e8ba400e2e","./js/walk.js":"./js/walk.js?v=e8ba400e2e","./js/ways.js":"./js/ways.js?v=e8ba400e2e","./named/figures.js":"./named/figures.js?v=e8ba400e2e","./named/idle.js":"./named/idle.js?v=e8ba400e2e","./named/facts.js":"./named/facts.js?v=e8ba400e2e"}}</script>
+<script>window.V = {"js":"e8ba400e2e","data":"ee8b451a7d","tex":"7f368695d6","version":"0.1.175","orig":"4095916dff"};</script>
 <!-- /stamp -->
 <script>
   // a browser that has kept an older edition of this page: fetch the new one before anything is loaded
@@ -122,7 +122,7 @@
   // a dropped connection while the program itself loads: start over a few times instead of hanging
   function again() { const n = +(sessionStorage.getItem('norrath-try') || 0); if (n < 4) { sessionStorage.setItem('norrath-try', n + 1); setTimeout(() => location.reload(), 400 * (n + 1)); } else { sessionStorage.removeItem('norrath-try'); document.body.insertAdjacentHTML('beforeend', '<p style="position:fixed;inset:auto 0 12%;text-align:center;z-index:99;color:#eee">Could not load the world. Reload the page.</p>'); } }
 </script>
-<script type="module" src="./js/main.js?v=6d8fdfe41e" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
+<script type="module" src="./js/main.js?v=e8ba400e2e" onload="sessionStorage.removeItem('norrath-try')" onerror="again()"></script>
 <script id="count">
   // visits are counted on the public address only, and not those of our own test browsers; after the page has loaded, so that it holds nothing up
   // whoever made the page opens it once with ?mine in each browser, and is not counted there from then on; ?mine=0 takes it back. Nothing is kept in the browser of anybody else

@@ -34,5 +34,16 @@
  "templeveeshan,westwastes,-1414,1189#1": [-714,-199.7,-1383,2.88],
  "templeveeshan,westwastes,-1414,1189#2": [-714,-199.7,-1383,2.88],
  "veeshan,skyfire,1294,1109#0": [-2985,-80.8,-2785,3.01],
- "warrens,stonebrunt,-1130,86#0": [-2979,-39.7,3738,3.27]
+ "warrens,stonebrunt,-1130,86#0": [-2979,-39.7,3738,3.27],
+ "soldunga,soldungb,396,365#0": [414, 7, 381, 2.7],
+ "soldunga,soldungb,396,365#1": [519, 22, 267, 5.1],
+ "soldunga,soldungb,396,365#2": [519, -4, 1083, 0.2],
+ "soldunga,soldungb,396,365#3": [414, 7, 381, 2.7],
+ "soldunga,soldungb,396,365#4": [519, 22, 267, 5.1],
+ "soldunga,soldungb,396,365#5": [588, 14, 165, 4.7],
+ "soldungb,soldunga,508,279#0": [507, 22, 297, 3.7],
+ "soldungb,soldunga,508,279#1": [552, -4, 1083, 5.9],
+ "soldungb,soldunga,508,279#2": [384, 9, 366, 2.9],
+ "soldungb,soldunga,508,279#3": [384, 9, 366, 2.9],
+ "soldungb,soldunga,508,279#4": [566, 15, 166, 1.57]
 }
