@@ -51,7 +51,7 @@ The ways of the yellow lines are found with `node atlas/tools/ways.mjs <zone>`: 
 |---|---|
 | `s3d.mjs`, `image.mjs` | Read the client's archives (`.s3d`), zone files (`.wld`) and textures |
 | `classify.mjs` | Decides what every texture is (grass, road, cliff, water, building) and which plant every object is |
-| `zones.mjs` | Rasters the ground of each zone with the game's own heights and colours, 8 feet a square. Where two dungeons share a tunnel (Upper and Lower Guk, Solusek A and B, Neriak) the end walls between them are removed |
+| `zones.mjs` | Rasters the ground of each zone with the game's own heights and colours, 8 feet a square. Where two parts of a town are drawn at once and share a tunnel (Neriak) the end walls between them are removed; Upper and Lower Guk, and Solusek's Eye and Nagafen's Lair, are drawn one at a time and keep all their walls |
 | `layout.mjs` | Places the zones: zone lines pull together, land masses push apart, the sea ends up at one level. Zones that share streets or corridors in the client (Freeport, Commonlands and Ro, Cabilis, Qeynos, Felwithe) are fixed to each other (`RIGID`), checked against the client's own maps |
 | `foot.mjs`, `hang.mjs` | Build up the ground under the cities, and list what still hangs in the air |
 | `compose.mjs` | One height field for everything. The land between the zones is invented and eroded |
