@@ -1,13 +1,14 @@
 // Advice for a human warrior: what to wear and what to go for next, by role and by wallet. All rules are here in the open; they are rules of thumb and not the game's own.
 const R = (says, w) => ({ says, hp: 1, armor: 2, dps: 0, res: .3, reg: 4, mana: 0, mreg: 0, cha: 0, ...w });
 const melee = { Damage: R('Weapons, haste and strength first', { hp: .5, armor: .8, dps: 60, mana: .1 }), Solo: R('Damage and staying alive in even parts, and healing by itself counts for much', { dps: 35, reg: 25, mana: .2 }), Raid: R('Health and resists, with damage kept up', { hp: 1.2, armor: 1, dps: 25, res: 1.6, reg: 2, mana: .1 }) };
+const TANK = R('Health and AC first', { armor: 2.5, dps: 6, res: .5, mana: .15 });
 export const ROLES = {
-  tank: { Tank: R('Health and AC first', { armor: 2.5, dps: 6, res: .5, mana: .15 }), Damage: melee.Damage, Solo: melee.Solo, Raid: R('Health, then resists and AC', { hp: 1.3, dps: 5, res: 1.6, reg: 2, mana: .15 }) },
-  fighter: melee,
+  tank: { Tank: TANK, Damage: melee.Damage, Solo: melee.Solo, Raid: R('Health, then resists and AC', { hp: 1.3, dps: 5, res: 1.6, reg: 2, mana: .15 }) },
+  fighter: { Damage: melee.Damage, Tank: TANK, Solo: melee.Solo, Raid: melee.Raid },
   priest: { Healer: R('Mana first, then health', { hp: .5, armor: .5, mana: 1, mreg: 40 }), Solo: R('Mana, and enough health and AC to take a beating', { hp: .8, armor: 1.2, dps: 8, reg: 15, mana: .9, mreg: 40 }), Raid: R('Mana and health, then resists', { hp: .9, armor: .5, res: 1.4, mana: 1, mreg: 40 }) },
   mage: { Group: R('Mana first, then health', { hp: .5, armor: .3, mana: 1, mreg: 40 }), Solo: R('Mana, health and healing by itself', { hp: .8, armor: .6, reg: 15, mana: 1, mreg: 40 }), Raid: R('Mana and health, then resists', { hp: 1, armor: .3, res: 1.4, mana: 1, mreg: 40 }) } };
 /** the same said to one who has never heard the words */
-export const WANT = { Tank: 'take the hits for my group', Damage: 'do as much damage as I can', Solo: 'fight alone', Raid: 'go on raids', Healer: 'heal my group', Group: 'cast spells in a group' };
+export const WANT = { Tank: 'tank', Damage: 'do as much damage as I can', Solo: 'play solo', Raid: 'go on raids', Healer: 'heal my group', Group: 'cast spells in a group' };
 export const MAY = { Poor: 'what I can get myself', Twink: 'that, and what I can buy from players', Raider: 'anything, raid loot too' };
 export const PURSE = {
   Poor: 'Monsters no higher than you, quests, cheap goods in shops and simple craft',

@@ -1,5 +1,15 @@
 [
  {
+  "v": "0.1.185",
+  "at": "2026-12-31T14:41Z",
+  "new": [
+   "The yellow line shows only half as much through walls, and as well on white walls as on dark ones; in water it is as clear as before",
+   "The menu and the search stay at the top while you walk: E, Esc or / frees the mouse for them",
+   "Gear: every level from 1 to 60, tank and play solo to choose from, and a link to the P99 wiki at every item",
+   "On a phone nobody in a crowd comes or goes as you turn round the one you visit"
+  ]
+ },
+ {
   "v": "0.1.184",
   "at": "2026-12-31T14:24Z",
   "new": [
