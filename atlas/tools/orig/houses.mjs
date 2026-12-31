@@ -1,6 +1,6 @@
 // The houses of the original look, for all zones or those that are named: orig/s/<zone>.bin, raw/<zone>.webp and fine/<zone>.webp, and their lines in orig/s/index.json.
 // Many zones share their textures, so every texture is refined once and kept in <work>/cache; what is there already is not made again, and a run that was stopped goes on where it was.
-//   cd ../eq; NORRATH_S=<work>/s NORRATH_JOBS=3 node structs.mjs            reads all zones from the client (with names behind it: only those, and no index.json)
+//   cd ../eq; NORRATH_S=<work>/s NORRATH_JOBS=3 node structs.mjs            reads all zones from the client (with names behind it: only those)
 //   node houses.mjs <work> <realesrgan-ncnn-vulkan.exe> [zone …]
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import http from 'node:http'; import { createHash } from 'node:crypto'; import { spawn } from 'node:child_process'; import { read, write } from './png.mjs'; import { packer } from './webp.mjs';
 /** the same file started again by itself, for the pieces that would otherwise wait for one another: a sheet into single textures, and single textures into the sheet of a zone */
