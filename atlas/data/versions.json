@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.180",
+  "at": "2026-12-31T12:32Z",
+  "new": [
+   "Find from zone line in Chardok: a yellow line to all 42 of its named monsters",
+   "No grass comes up through the floor of high houses any more, as in West Karana, Kithicor and the Ocean of Tears",
+   "The yellow lines to Lord Nagafen and Magus Rokyl from the passages of Solusek's Eye keep away from the edge of the ramp, and the one through the southern water into Lower Guk says that one swims and goes straight on over the edge"
+  ]
+ },
+ {
   "v": "0.1.179",
   "at": "2026-12-31T12:00Z",
   "new": [
