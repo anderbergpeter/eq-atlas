@@ -1,5 +1,16 @@
 [
  {
+  "v": "0.1.183",
+  "at": "2026-12-31T14:18Z",
+  "new": [
+   "Gear (beta): what you wear is shown in the inventory window of the game, with health, armor class, stats, resists and weight, and the menu of the map stays on top",
+   "Gear: click a slot to see what is best for it and where to get it, or look at all gear to see what to go for next; Pick items searches everything your class can wear",
+   "Gear: Save is green and on top, and Stand, Walk and Run show which one is on",
+   "Links from Gear work in a map that is already open",
+   "No grass along the edges of floors"
+  ]
+ },
+ {
   "v": "0.1.182",
   "at": "2026-12-31T13:55Z",
   "new": [
