@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.178",
+  "at": "2026-12-31T11:56Z",
+  "new": [
+   "When something goes wrong the page now tells what kind of browser and system it was, whether it was opened inside another app, and where in our program it happened, so that it can be mended. Still no cookies, no IP addresses and nothing of what is searched for",
+   "The box for graphics that have stopped says so when the browser holds them back for a while, and tells when they are back",
+   "Flying freely no longer counts as a fault when the browser will not lock the mouse"
+  ]
+ },
+ {
   "v": "0.1.177",
   "at": "2026-12-31T11:48Z",
   "new": [
