@@ -16,3 +16,10 @@ export function teethRound(Te, { of, T = null, map = (p) => p, bone, up = -1, fr
   for (let j = 0; j < front; j++) { const a = ((j + .5) / front - .5) * Math.PI, c = Math.abs(j - (front - 1) / 2); one([0, to[0], to[1]], [Math.sin(a), Math.cos(a)], .7 + .3 * (1 - c / (front / 2)), side + Math.floor(front / 2 - c), true); }
   if (all.length < side * 2 + front) console.log('teethRound: only', all.length, 'of', side * 2 + front, Te.name, bone);
 }
+
+/** the teeth of the two jaws as two things: where an upper and a lower one cross at rest they would else grow together, and be drawn out to threads when the mouth opens.
+ *  Takes parts like one piece does; piece: (name, options) => a piece of the body, with the triangles for both */
+export function rows(piece, o) {
+  const half = { ...o, tris: o.tris.map((n) => Math.ceil(n / 2)) }, hi = piece('teeth', half), lo = piece('teeth low', half);
+  const both = { name: 'teeth', add(s, bone, ...a) { (bone === 'jaw' ? lo : hi).add(s, bone, ...a); return both; } }; return both;
+}

@@ -1,11 +1,12 @@
 // A sea dragon, as Lord Koi`Doken, Faydedar and Kelorek`Dar: the maw of a deep sea fish with a light on a stalk, a
 // sail along the back, webbed flippers and a long tail that ends in a fin.
 import { dragon, fin, longer } from './dragonkit.mjs';
+import { rows } from './teethkit.mjs';
 import { add, sub, mul, norm, lerp, clamp, smooth, fbm, limb, tube, egg, noise } from '../sculpt.mjs';
 
 function anglerHead(B, f, T) {
   T = longer(T, 1.16, 1.06); // a long shovel of a snout, round in front
-  const s = T.s, k = (v) => v * s, c = f.headCell, U = B.piece('head', { cell: c, slot: 'scale', tris: [4600, 920], k: k(.06), soft: k(.05) }), J = B.piece('jaw', { cell: c, slot: 'scale', tris: [1500, 320], k: k(.06), soft: k(.05) }), M = B.piece('mouth', { cell: c * 1.2, slot: 'mouth', tris: [700, 160], k: k(.04), soft: k(.04) }), Th = B.piece('teeth', { cell: c * .5, slot: 'tooth', tris: [2300, 460], k: 0, soft: .02 }), E = B.piece('eyes', { cell: c * .6, slot: 'eye', tris: [160, 50], k: 0 }), S = B.piece('stalk', { cell: c * .7, slot: 'ridge', tris: [320, 90], k: k(.01) }), G = B.piece('light', { cell: c * .7, slot: 'light', tris: [140, 50], k: 0 });
+  const s = T.s, k = (v) => v * s, c = f.headCell, U = B.piece('head', { cell: c, slot: 'scale', tris: [4600, 920], k: k(.06), soft: k(.05) }), J = B.piece('jaw', { cell: c, slot: 'scale', tris: [1500, 320], k: k(.06), soft: k(.05) }), M = B.piece('mouth', { cell: c * 1.2, slot: 'mouth', tris: [700, 160], k: k(.04), soft: k(.04) }), Th = rows((n, o) => B.piece(n, o), { cell: c * .5, slot: 'tooth', tris: [2300, 460], k: 0, soft: .02 }), E = B.piece('eyes', { cell: c * .6, slot: 'eye', tris: [160, 50], k: 0 }), S = B.piece('stalk', { cell: c * .7, slot: 'ridge', tris: [320, 90], k: k(.01) }), G = B.piece('light', { cell: c * .7, slot: 'light', tris: [140, 50], k: 0 });
   const g = f.gape, pv = f.jawAt, jr = (p) => { const y = p[1] - pv[1], z = p[2] - pv[2]; return [p[0], pv[1] + y * Math.cos(g) - z * Math.sin(g), pv[2] + y * Math.sin(g) + z * Math.cos(g)]; };
   // skull: a high back, heavy brows, a blunt snout with a hard lip
   U.add(T.egg([0, .10, -.16], [.285, .245, .33]), 'head', 0).add(T.egg([0, .12, .08], [.225, .165, .29]), 'head', k(.12)).add(T.egg([0, .06, .33], [.165, .095, .17]), 'head', k(.10)).add(T.limb([0, .27, -.32], [0, .19, .30], .055, .030), 'head', k(.08));
@@ -14,7 +15,7 @@ function anglerHead(B, f, T) {
   U.cut(T.egg([0, -.11, .16], [.185, .10, .38]), k(.04));
   // the lower jaw stands out in front of the upper one
   for (const q of [-1, 1]) { const t = (a, r, kk) => J.add(T.tube(a.map((p) => jr([q * p[0], p[1], p[2]])), r, { n: 12 }), 'jaw', k(kk)); t([[.285, -.10, -.26], [.29, -.15, -.02], [.24, -.15, .26], [.145, -.13, .47], [0, -.12, .56]], [.060, .062, .052, .050, .056], .04); t([[.27, -.20, -.24], [.23, -.25, .02], [.13, -.24, .30], [0, -.20, .50]], [.05, .06, .055, .05], .08); }
-  J.add(T.egg(jr([0, -.24, .06]), [.21, .055, .36]), 'jaw', k(.08)); J.cut(T.egg(jr([0, -.13, .13]), [.19, .07, .36]), k(.03));
+  J.add(T.egg(jr([0, -.24, .06]), [.21, .055, .36], [0, Math.cos(g), Math.sin(g)]), 'jaw', k(.08)); J.cut(T.egg(jr([0, -.13, .13]), [.19, .07, .36], [0, Math.cos(g), Math.sin(g)]), k(.03));
   M.add(T.egg(jr([0, -.175, .10]), [.17, .035, .32]), 'jaw', 0).add(T.tube([[0, -.15, -.18], [0, -.125, .05], [0, -.135, .24], [0, -.10, .36]].map(jr), [.085, .085, .065, .02], { n: 9, flat: [[0, 1, 0], .45] }), 'jaw', k(.03)).add(T.egg([0, -.045, .12], [.18, .022, .30]), 'head', 0).add(T.egg([0, -.11, -.24], [.23, .15, .09]), 'head', k(.05));
   U.add(T.limb([-.225, pv[1] - .02, pv[2] - .075], [.225, pv[1] - .02, pv[2] - .075], .105), 'head', k(.04)); // hide behind the throat, or the red shows from the back
   // the floor of the mouth right out to the lip, and the throat round about the axis that the jaw turns on, so that it stays shut however wide the jaw opens
