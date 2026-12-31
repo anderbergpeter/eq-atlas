@@ -18,6 +18,7 @@ const TREKS = [
   ['Rivervale - Misty Thicket', [-60, 60], ['rivervale:230,0,16', 'rivervale:-71,0,62', 'rivervale:-190,0,4', 'rivervale:-214,20,-126', 'rivervale:-20,-15,-216', 'misty:1016,-17,1400', 'misty:1144,-13,1064', 'misty:1816,4,1032', 'misty:2310,5,560', 'misty:2380,-7,-160', 'misty:2540,-8,-408']],
   ['Misty Thicket - Runnyeye', [-20, 20], ['misty:-1250,-9,804', 'misty:-1422,-10,819']],
   ["Beholder's Maze - Runnyeye", [-30, 30], ['beholder:1820,0,-790', 'beholder:1860,0,-903']],
+  ["Swamp of No Hope - Trakanon's Teeth", [-20, 220], ['trakanon:-3100,-400,184', 'trakanon:-3780,-345,-476', 'trakanon:-3780,-309,-796', 'trakanon:-4020,-279,-1036', 'trakanon:-4260,-234,-1276', 'trakanon:-4294,-214,-1552']], // round the hill over the game's own tunnel, to its mouth in Trakanon's Teeth
 ];
 const FIND = String.raw`window.trek=async(from,to,o)=>{const W=atlas.walk,Z=atlas.W.zones,D=4,V3=W.p.constructor,wd=(q)=>new V3(q[1]+Z[q[0]].off[0],q[2]+Z[q[0]].y,q[3]+Z[q[0]].off[1]),S=wd(from),G=wd(to),oa=Z[from[0]],loc=(p)=>[p.x-oa.off[0],p.y-oa.y,p.z-oa.off[1]].map(v=>+v.toFixed(0)).join(' '),wait=async(x,z)=>{for(let k=0;!W.gather(x,z,8);k++){if(k>4000)return false;if(k%20===0)await new Promise(r=>setTimeout(r,0))}return true};
 W._gate=()=>{};W.glide=null;W.hold=false;const V=S.clone();
