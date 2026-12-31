@@ -263,6 +263,9 @@ Kept by the QA explorer session. Only what has actually been tested is written h
 | 0.1.180 | 12-31 | Lower Guk by the water farther south: six lines walked, the signs read, over the rim with W alone and with Space | computer (headless) | QA-177 fixed |
 | 0.1.180 | 12-31 | Chardok: all 42 new lines walked, sight and height at every end, the one long marked jump tried in several ways | computer (headless) | All lead to their monsters and the jump is easy from the ledge. New: QA-186 |
 | 0.1.180 | 12-31 | QA-184 and QA-185 again | computer (headless) | Both still so |
+| 0.1.181 | 12-31 | Go there to 20 named who stand close to others, 11 indoors and 9 in the open, then a whole turn and zoom out and in | computer (headless) | In full view on arrival at all 20, and nobody comes or goes but one neighbour in Chardok (QA-187). Turning, the eye is often outside a wall, but walls are drawn from one side only and the one visited is seen through them. At Mayor Gubbin the eye is outside the upstairs window and the lower legs are behind the sill; Gath N`Mare stands partly behind the fire bowl |
+| 0.1.181 | 12-31 | The same 20 visits, turned and pinched | simulated phone 390 x 844 | The one visited is uncovered at all 20 (Gahlith Wrannstad's legs go under the card). Neighbours appear in four places (QA-187). Zoomed far out neighbours leave and come back, which is the distance |
+| 0.1.181 | 12-31 | Temple of Droga: all 13 new lines walked, sight from every end | computer (headless) | All lead to their monsters |
 
 Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 
@@ -460,6 +463,7 @@ Not tested: 0.1.1 to 0.1.6, 0.1.9, 0.1.12, 0.1.19, 0.1.20, 0.1.23, 0.1.26.
 | QA-184 | Sebilis: the yellow line to the myconid spore king ends on the floor 10 below it (line end loc -919, 125, -180; monster -920, 110, -170). From there one looks at a wall, and the test walker finds no way on up. The same kind as QA-176 and QA-180 | 0.1.179 | open | | building session |
 | QA-185 | Nagafen's Lair: the lines to the sonic bat, from all five ways in, end 14 below it (line end loc -687, -237, -83; bat -697, -236, -69). The bat is up on a ledge, out of sight, and the test walker finds no way on up | 0.1.179 | open | | building session |
 | QA-186 | Chardok: the yellow line to Deathfang says "Drop down here" at loc 25, 525, -310, but a wooden rail stands in the way. Walking stops at loc 29, 524; one gets down only by jumping over the rail | 0.1.180 | open, minor | | building session |
+| QA-187 | Visiting a named in a crowd, neighbours can still come as one turns. On a phone only the ten figures nearest the eye are drawn on arrival: at Gath N`Mare in Neriak Commons Tal G`Noir and Riv N`Mar appear during the turn, likewise a clockwork merchant in Ak'Anon and two people in South Qeynos. And where no side is free one neighbour is left out on arrival and appears at the first drag: at Watch Sergeant Riz`oul in Chardok (computer and phone) and at Gahlith Wrannstad (phone) | 0.1.181 | open, minor | | building session |
 
 Not yet a fault: 21 monsters lay more than 150 units apart between the spawn layer and the named (0.1.22). 0.1.30 moves 25 named
 to the wiki's places; in 0.1.32 all 25 are visible and the 5 compared match the wiki.
