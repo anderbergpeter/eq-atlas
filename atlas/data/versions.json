@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.179",
+  "at": "2026-12-31T12:00Z",
+  "new": [
+   "Quests is golden in the top row, and on a phone it stands in the bottom row at once instead of behind More. On a narrow phone Names is behind More instead"
+  ]
+ },
+ {
   "v": "0.1.178",
   "at": "2026-12-31T11:56Z",
   "new": [
