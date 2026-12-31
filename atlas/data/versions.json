@@ -1,5 +1,33 @@
 [
  {
+  "v": "0.1.175",
+  "at": "2026-12-31T10:46Z",
+  "new": [
+   "Levels: the ground outside the towns where beginners hunt has its colour and figures: East and West Freeport, North Qeynos, Surefall Glade, the yard of Paineel and East Cabilis, and the two ends of Highpass Hold with their orcs and gnolls. The streets have none"
+  ]
+ },
+ {
+  "v": "0.1.174",
+  "at": "2026-12-31T10:38Z",
+  "new": [
+   "Levels: the castles one hunts in have their colour and figures too, walls and floors as well: Kael Drakkel, Karnor's Castle, City of Mist, Estate of Unrest, Castle Mistmoore, Clan Crushbone and the Temple of Cazic-Thule. So has Dagnor's Cauldron, which was left out for lying lower than the sea",
+   "Levels: the colour ends where the zone ends. The mountains between the zones, where nobody lives, have none",
+   "Levels: the sign at the way into a dungeon tells how strong they are down there",
+   "Find from zone line in the Catacombs of Qeynos and Splitpaw, and to those who can be reached in Velketor's Labyrinth, the Crystal Caverns and the Tower of Frozen Shadow. A sign tells where one has to swim",
+   "The choice of zone line opens right under its button",
+   "East Freeport: people stand in their own cellars, and Gord Smith, Klan Smith, Itzia Vunpe and Sermio Capret are back, as are Boraskor in Halas and Gorng Alusnein in Paineel"
+  ]
+ },
+ {
+  "v": "0.1.173",
+  "at": "2026-12-31T09:52Z",
+  "new": [
+   "Levels: a few hares, fish or captives among strong monsters no longer make dangerous land green, as in Eastern Wastes and by Lodizal in Iceclad. Where the weak are many it is still their ground",
+   "Levels: no more dark patches with stepped edges, and where two zones meet the figures stand on the right side of the border",
+   "K and the compass turn you to the north on foot too, and Help lists the keys L, N, M and K"
+  ]
+ },
+ {
   "v": "0.1.172",
   "at": "2026-12-31T09:47Z",
   "new": [
