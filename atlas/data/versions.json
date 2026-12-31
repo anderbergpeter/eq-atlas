@@ -1,5 +1,41 @@
 [
  {
+  "v": "0.1.188",
+  "at": "2026-12-31T15:08Z",
+  "new": [
+   "Gear: two weapons always go in the hand where they do most, whatever you want to do, and the page says why; a button swaps them"
+  ]
+ },
+ {
+  "v": "0.1.187",
+  "at": "2026-12-31T15:03Z",
+  "new": [
+   "Gear: only weapons your class can fight with are advised, so no more two-handed spade for a bard; a weapon you have no skill with says so",
+   "Gear: hold the mouse over any item, suit or saved outfit to see its stats, also where it says where your things come from"
+  ]
+ },
+ {
+  "v": "0.1.186",
+  "at": "2026-12-31T14:55Z",
+  "new": [
+   "Gear: press \"Why?\" at an item to see, line by line, what its points are for, and \"How this order is worked out\" for what each stat is worth to you just now",
+   "Gear: a press on an item opens it on the P99 wiki in a new tab; Put on and Take off have their own button",
+   "Gear: what is better but has to be bought from a player, or comes only from raids, is shown under the list, and so is what you have just taken off",
+   "Gear: erudites have the back of their heads again, in the hood that belongs to each robe; whips, Fiery Avenger and four more weapons are seen in the hand, and ice shields and mallets have lost their pink",
+   "Gear: the way to the map works for things players make, a friend's link leaves your own outfit alone, and long names and narrow phones fit"
+  ]
+ },
+ {
+  "v": "0.1.185",
+  "at": "2026-12-31T14:41Z",
+  "new": [
+   "The yellow line shows only half as much through walls, and as well on white walls as on dark ones; in water it is as clear as before",
+   "The menu and the search stay at the top while you walk: E, Esc or / frees the mouse for them",
+   "Gear: every level from 1 to 60, tank and play solo to choose from, and a link to the P99 wiki at every item",
+   "On a phone nobody in a crowd comes or goes as you turn round the one you visit"
+  ]
+ },
+ {
   "v": "0.1.184",
   "at": "2026-12-31T14:24Z",
   "new": [

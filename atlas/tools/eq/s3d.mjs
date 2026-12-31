@@ -141,6 +141,10 @@ export function parseWLD(b) {
     return frags.filter((f) => f?.type === 0x36 && (f.name === name + '_DMSPRITEDEF' || f.name === name + 'HE00_DMSPRITEDEF')).map((f) => { const m = mesh(f); for (let i = 0; i < m.pos.length / 3; i++) { const [q, t] = at[m.bone[i]], v = turn(q, [m.pos[i * 3], m.pos[i * 3 + 1], m.pos[i * 3 + 2]]); for (let k = 0; k < 3; k++) m.pos[i * 3 + k] = v[k] + t[k]; } return m; });
   };
 
+  /** 0x2c, the older kind of mesh: whole numbers and floats, not packed. Two weapons of the client are still made so */
+  const old = (f) => { let o = f.o; const nv = u32(o + 4), nuv = u32(o + 8), nn = u32(o + 12), nc = u32(o + 16), np = u32(o + 20), mats = ref(i32(o + 32)), at = [48, 52, 56].map((k) => f32(o + k)); o += 64; const list = (n, w) => { const a = new Float32Array(nv * w); for (let k = 0; k < Math.min(n, nv) * w; k++) a[k] = f32(o + k * 4); o += n * w * 4; return a; }, pos = list(nv, 3).map((v, k) => v + at[k % 3]), uv = list(nuv, 2), nor = list(nn, 3).map((v) => v * 127); o += nc * 4;
+    const idx = new Uint32Array(np * 3), solid = new Uint8Array(np).fill(1), pmat = new Uint16Array(np); for (let k = 0; k < np; k++, o += 16) for (let c = 0; c < 3; c++) idx[k * 3 + c] = u16(o + 10 + c * 2); let q = 0; for (let k = u32(o), p = o + 4; k > 0 && p < f.end; k--, p += 4) for (let z = u16(p); z > 0 && q < np; z--) pmat[q++] = u16(p + 2);
+    return { old: true, bone: null, nor, name: f.name, center: at, pos, uv, col: null, idx, solid, pmat, mats: mats ? matList(mats) : [] }; };
   const meshes = () => frags.filter((f) => f?.type === 0x36).map(mesh);
   const actors = () => {
     const out = new Map();
@@ -161,5 +165,5 @@ export function parseWLD(b) {
   const regions = () => { // 0x29 region types (water, lava, zone lines)
     const c = new Map(); for (const f of frags) if (f) c.set(f.type, (c.get(f.type) || 0) + 1); return c;
   };
-  return { isNew, frags, meshes, figure, actors, instances, regions, str, ref };
+  return { isNew, frags, meshes, old, figure, actors, instances, regions, str, ref };
 }
