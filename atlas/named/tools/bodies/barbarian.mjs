@@ -1,8 +1,9 @@
 // A barbarian of the north, as Martar and Karg IceBear and Marik Clubthorn: a tall broad man with a beard, a kilt of leather straps, high boots, bare knees and
 // leather on his wrists. gear: `vest` (a breastplate of brown leather with shoulder pieces), `club`, `hose` (long trousers instead of the kilt, as Brother Qwinn),
 // `tartan` (a pleated kilt of red cloth), `woad` (blue war paint on half the face and on the chest) and `pole` (a fishing pole), as Hadden in Qeynos Hills;
-// `shirt` (red, without sleeves) and `apron` (dark, with a bib), over the tartan: the smiths and innkeepers of Halas.
-import { add, sub, mul, norm, lerp, clamp, smooth, egg, limb, tube, noise } from '../sculpt.mjs';
+// `shirt` (red, without sleeves) and `apron` (dark, with a bib), over the tartan: the smiths and innkeepers of Halas;
+// `coif` (a hood of mail) and `shield` (a round one on the left arm): the one in the ice of Permafrost.
+import { add, sub, mul, norm, lerp, clamp, smooth, ball, egg, limb, tube, ring, frame, noise } from '../sculpt.mjs';
 import { man, sweep, over, X, both } from './folkkit.mjs';
 import { fb, wear, flesh, front, boots, cuff, eyes } from './wearkit.mjs';
 import { ready } from './gripkit.mjs';
@@ -30,6 +31,12 @@ export default () => {
   { const { at, a: u, c, b: s, n: t } = B.grip.clubR, C = B.piece('club', { cell: .024, slot: 'wood', tris: [1700, 340], k: .03, part: 'club' }); C.add(tube([at(-.32), at(.2), at(1.1), at(1.9), at(2.25)], [.056, .054, .115, .205, .150], { n: 14 }), 'handR'); for (let i = 0; i < 9; i++) { const a = i * 2.4, r = .17, o = at(1.2 + .11 * i); C.add(egg(add(o, add(mul(s, Math.cos(a) * r), mul(t, Math.sin(a) * r))), [.06, .06, .06]), 'handR', .04); } C.uv = (p) => { const v = sub(p, c); return [Math.atan2(v[0] * s[0] + v[1] * s[1] + v[2] * s[2], v[0] * t[0] + v[1] * t[1] + v[2] * t[2]), (v[0] * u[0] + v[1] * u[1] + v[2] * u[2]) * .4]; }; C.paint = (p) => { const [, y] = C.uv(p), v = .55 + .8 * noise(p[0] * 14, y * 6, p[2] * 14); return [v, v * .97, v * .92]; }; }
   // an axe in each hand, as Tundra Jack
   { const H = B.piece('hafts', { cell: .018, slot: 'wood', tris: [900, 200], k: 0, part: 'axes' }), A = B.piece('axes', { cell: .016, slot: 'steel', tris: [1500, 320], k: .01, part: 'axes' }); for (const z of 'LR') { const G = B.grip['axes' + z]; H.add(limb(G.at(-.34), G.at(1.35), .042, .046), 'hand' + z); A.add((x, y, zz) => { const [t, b, s] = G.loc(x, y, zz), a = t - 1.12, hw = .10 + .30 * clamp(-b / .62) ** 1.5; return Math.max(Math.abs(a) - hw, -b - .64 + .5 * Math.min(a * a, .3), b - .10, Math.abs(s) - .055 * clamp((b + .66) / .6) - .004) * .7; }, 'hand' + z); } H.paint = wear(5, .7, .6); A.paint = wear(4, .8, .4); }
+  // the hood of mail: over the hair and down on the shoulders, open for the face
+  { const C = B.piece('coif', { cell: .020, slot: 'steel', tris: [5200, 900], soft: .06, k: .06, part: 'coif' }); C.add(T.egg([0, .10, -.07], [.400, .430, .450]), 'head', 0).add(T.egg([0, -.20, -.09], [.420, .40, .37]), 'head', .1).add(egg([0, J.sh[1] + .10, -.06], [.66, .27, .44]), 'chest', .14);
+    C.cut(T.egg([0, -.05, .42], [.250, .315, .36]), .03).cut(T.egg([0, -.52, .36], [.250, .34, .30]), .04).keep((x, y) => J.sh[1] - .06 - y); C.paint = wear(4, .62, .62); }
+  // the shield: a round one of iron, a little domed, with a rim, a boss and rivets
+  { const w = X(1, J.wr), n = norm([1, .06, .16]), c = add(lerp(X(1, J.el), w, .62), mul(n, .30)), F = frame([0, 1, 0], [0, 0, -1]), P = B.piece('shield', { cell: .026, slot: 'wood', tris: [2600, 460], k: 0, part: 'shield' }), R = B.piece('shield-rim', { cell: .020, slot: 'brass', tris: [2600, 460], k: 0, part: 'shield' });
+    P.add(egg(c, [1.02, 1.02, .17], [F[0], F[1], n]), 'farmL').keep((x, y, z) => -((x - c[0]) * n[0] + (y - c[1]) * n[1] + (z - c[2]) * n[2]) - .02); P.paint = wear(4, .6, .75); R.add(ring(c, n, 1.0, .055), 'farmL').add(egg(add(c, mul(n, .16)), [.24, .24, .12], [F[0], F[1], n]), 'farmL'); for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; R.add(ball(add(add(c, mul(n, .075)), [0, Math.sin(a) * .88, Math.cos(a) * .88]), .045), 'farmL'); } R.paint = wear(5, .6, .6); }
   // the shirt and the apron
   { const K = kit(B), Sh = K.top('shirt', 'shirt', 'shirt', { g: .045, y0: 3.60, loose: false, strap: -.02, crease: .020, neck: (x, z) => 5.48 - (z > 0 ? .42 * Math.max(0, 1 - Math.abs(x) / .32) : .12) }), side = (y) => .30 + .24 * smooth(4.95, 4.30, y), A = K.piece('apron', 'hose', 'apron', { cell: .024, tris: [4600, 880], k: .015, paint: layers(cloth(.62, .62, 3), (p) => p[2] > 0 ? 1 - .42 * smooth(.034, .014, Math.abs(Math.abs(p[0]) - side(p[1]) + .045)) : 1) });
     A.add((x, y, z) => z < 0 ? .3 : Math.max(Math.abs(Sh.d(x, y, z) - .032) - .024, Math.abs(x) - side(y), 3.62 - y, y - 5.02), K.bones, 0); K.strap(A, Sh, .26, 4.98, .22, 4.1, .060, .036, .40); K.girdle(A, [Sh], .030, .024, 3.90, 4.02, 'spine'); }

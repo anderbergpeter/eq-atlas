@@ -17,6 +17,7 @@ wiki we take facts only, each with a link.
 | `facts.js`, `facts.css` | show them in a card, with an item window like the one in the game under the mouse |
 | `item-icons.js`, `item-icons.webp` | the pictures in the item window. They look like those of the game, but every one is sculpted and painted by `tools/icons.mjs`. Loaded by `facts.js` |
 | `figures.js` | loads the models, dresses them, picks the level of detail, moves them |
+| `ice.js` | the blocks of clear ice with somebody frozen in them, in Permafrost: the ice, the three in it and the walls one meets on foot. `atlas/tools/eq/open.mjs` leaves the zone's own blocks out |
 | `idle.js` | the movements. The word before the dash in the name of a body tells how it moves: `dragon-green` moves as `dragon`, unless `idle` has a movement under the full name, as `sarnak-golem`. `KIN` says what each kin does when its temper shows |
 | `wings.js` | how wings fold and open: worked out from the body itself, for those that stand on the ground |
 | `models/` | the finished models, written by the sculptor |
