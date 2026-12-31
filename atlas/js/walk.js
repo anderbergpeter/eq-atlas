@@ -3,7 +3,7 @@
 import * as THREE from 'three';
 import { U } from './gfx.js';
 
-const cl = THREE.MathUtils.clamp, NONE = -1e9, SUNK = { highpass: [-583, -904, 280, 1040] }, DUG = { cabwest: [60, [-640, 722], [-560, 727], [-470, 748], [-384, 752], [-288, 752], [-192, 720], [-128, 688]] } /* a way dug in under the back of a town's rocks: there one does walk on the land. Half its width and its middle, in the zone's own measure */, PAVED = ['rivervale', 'grobb', 'oggok', 'crushbone', 'cazicthule', 'cabeast', 'cabwest'];
+const cl = THREE.MathUtils.clamp, NONE = -1e9, SUNK = { highpass: [-583, -904, 280, 1040] }, DUG = { cabwest: [60, [-640, 722], [-560, 727], [-470, 748], [-384, 752], [-288, 752], [-192, 720], [-128, 688]] } /* a way dug in under the back of a town's rocks: there one does walk on the land. Half its width and its middle, in the zone's own measure */, PAVED = ['halas', 'rivervale', 'grobb', 'oggok', 'crushbone', 'cazicthule', 'cabeast', 'cabwest'];
 const tapped = (e) => /^(skyshrinecobaltscar|cobaltscarskyshrine)$/.test(e.a + e.b);
 /** where one looks from on foot: a man is 8 tall and has his eyes at 7.4, a half elf at 6.1 to 6.9, a wood elf at 6.2 */
 export const VIEW = 7.4;
