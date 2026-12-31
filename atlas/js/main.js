@@ -38,7 +38,7 @@ const load = { got: 0, all: LEAN ? 9.4e6 : 16.2e6, p: 0, text: 'Starting …', p
 // dungeons whose copies of the same passage do not fit into one another: one at a time, through the zone line
 /** where to stand to look at a way: before the mouth of the cave it lies in, if it does */
 const face = (e) => e.at ? { x: e.at[0], z: e.at[1], D: 300, tilt: .34, yaw: e.at[3] } : { x: e.x, z: e.z, D: 460, tilt: .55, yaw: 0 };
-const APART = new Set(['kaladima,kaladimb', 'thurgadina,thurgadinb', 'droga,nurga']);
+const APART = new Set(['kaladima,kaladimb', 'thurgadina,thurgadinb', 'droga,nurga', 'gukbottom,guktop' /* as in the game: both at once are too much to take in */]);
 const SIGHT = 2950; // feet, 900 metres: how far one sees on foot
 class App {
   async init() {

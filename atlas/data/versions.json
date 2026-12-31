@@ -1,5 +1,16 @@
 [
  {
+  "v": "0.1.170",
+  "at": "2026-12-31T08:23Z",
+  "new": [
+   "Upper Guk and Lower Guk are shown one at a time, as in the game, and both have all their walls back; before, the halls of one lay across the halls of the other",
+   "Find from zone line: the part of the yellow line that is behind a wall is half as strong",
+   "Permafrost Keep: the ways to Lady Vox and eight others no longer lead over a drop where one easily falls too far",
+   "Grass, sand and snow no longer come up through the floors of houses, and thirteen people who stood on it stand on the floor",
+   "No red spot under the chin of Trakanon, and the teeth of the dragons part cleanly"
+  ]
+ },
+ {
   "v": "0.1.169",
   "at": "2026-12-31T07:15Z",
   "new": [
