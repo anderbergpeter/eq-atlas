@@ -33,7 +33,7 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 | W A S D, Q E | Move and turn |
 | F | Fly freely: mouse and WASD, E or space up, Q down, Shift is faster |
 | V, the Walk button | Go on foot at natural size: mouse and WASD, Shift runs, space jumps. Floors, stairs and walls are solid. In water you swim: look down or press Q to dive, space to rise. V takes off again |
-| Find from zone line, on the card of a named mob | Puts you on your feet at the zone line, with a yellow line to follow to where it lives. You walk it yourself. Where several zone lines lead in (so far in Blackburrow) you are asked which one. So far in Old Sebilis, both parts of Guk, Befallen, Blackburrow, Howling Stones, the Crypt of Dalnir, Kaesora, Kurn's Tower, Najena, Permafrost, Runnyeye and both parts of Solusek's Eye |
+| Find from zone line, on the card of a named mob | Puts you on your feet at the zone line, with a yellow line to follow to where it lives. You walk it yourself. Where several zone lines lead in (Lower Guk, Blackburrow, Runnyeye) you are asked which one. So far in Old Sebilis, both parts of Guk, Befallen, Blackburrow, Howling Stones, the Crypt of Dalnir, Kaesora, Kurn's Tower, Najena, Permafrost, Runnyeye and both parts of Solusek's Eye |
 | L, or Levels | Colours the land by the level of the ordinary monsters, from green to dark red: whole zones from far above, each part of a zone from nearer by. Those much stronger than the rest have a sign of their own instead. On foot the ground is left as it is and only the level where you stand is told |
 | Arrow down / up | Go down into the nearest dungeon, change floor |
 | T, the Trees slider | Trees off and on, or how many are shown |
