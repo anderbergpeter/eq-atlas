@@ -1,6 +1,6 @@
 // Quadtree terrain: tiles stream in by distance, morph between levels and are shaded with photographed ground.
 import * as THREE from 'three';
-import { LEAN, LIGHT, U, free, mat, depthMat } from './gfx.js';
+import { LEAN, LIGHT, U, free, mat, depthMat } from './gfx.js'; import { LEVELS, LEVELS_GLSL } from './levels.js';
 
 const K = 1.45; // a node splits when closer than K * span; Terrain.k is this, or less on the lowest graphics
 // openings in one tile of land: as many as there are. The tile is a board of 128 x 128 squares; each square knows where its own openings begin in the list and how many they are, so a pixel only asks the few that lie near it
@@ -12,7 +12,7 @@ function holeTex(own, X, Z, sp) { const k = HN / sp, at = Array.from({ length: H
 const VERT = /* glsl */`
 attribute vec3 aGrid; attribute vec2 aH; uniform vec4 uT; uniform float uRange; varying vec3 vW; varying vec2 vT;
 void main(){ vec2 g=aGrid.xy; vec3 w=vec3(uT.x+g.x*uT.z,aH.x,uT.y+g.y*uT.z); float d=distance(uCam,w); float m=smoothstep(.74,.98,d/uRange); w.y=mix(aH.x,aH.y,m)-aGrid.z*uT.z*.018; vW=w; vT=g; gl_Position=projectionMatrix*viewMatrix*vec4(w,1.); }`;
-const FRAG = /* glsl */`
+const FRAG = LEVELS_GLSL + /* glsl */`
 #ifdef HOLES
 uniform highp sampler2D tHole; uniform float uHoleK; vec4 hole(int i){ return texelFetch(tHole,ivec2(i%256,i/256),0); }
 #endif
@@ -49,14 +49,14 @@ void main(){ if(uOld>.5&&texture2D(tOld,vT).r>.5) discard; // here lies the grou
   if(y<0.&&uIndoor<.5){ float dp=-y; vec3 ab=exp(-dp*vec3(.060,.018,.0135)*1.6); vec3 sc=vec3(.012,.105,.125)*(dot(uSunC,vec3(.25))*.55*max(uSun.y,.1)+dot(uSkyC,vec3(.5))); float ca=1.; if(d<2500.){ float k=texture2D(tWave,vW.xz/64.+uTime*.02).b*texture2D(tWave,vW.xz/47.-uTime*.017).b; ca=1.+smoothstep(.28,.55,k)*1.4*exp(-dp*.06)*(1.-d/2500.);} c=c*ab*ca+sc*(1.-exp(-dp*.021)); }
   c=mix(c,(uSunC*sat(uSun.y+.1)*sh*.62+uSkyC*.8),sat(foam)*.85);
   if(!(dot(c,c)<1e5)) c=base*(uSkyC+uSunC*.5); // a broken pixel must never light up the picture
-  gl_FragColor=vec4(aerial(c,vW),1.);
+  gl_FragColor=vec4(aerial(levels(c,vW),vW),1.);
 }`;
 
 export class Terrain {
   constructor(scene, shadowScene, W, base, tex) {
     this.W = W; this.base = base; this.scene = scene; this.shadow = shadowScene; this.has = new Set(W.tiles); this.tiles = new Map(); this.pending = new Map(); this.failed = new Map(); this.queue = []; this.frame = 0; this.maxTiles = LEAN ? [90, 70, 55][LIGHT] : 300; /* what a square leaves behind is used for the next: nothing is made anew on a long flight */ this.spare = { h: [], px: [], nrm: [], half: [], 64: [], 128: [] }; this.sets = []; this.shapes = { 64: [], 128: [] }; this.drawn = [];
     this.k = K; this.grid = { 64: this._grid(64), 128: this._grid(128) };
-    this.u = { uT: { value: new THREE.Vector4() }, uRange: { value: 1 }, tCol: { value: null }, tMat: { value: null }, tNrm: { value: null }, tG: { value: tex.ground }, tGN: { value: tex.groundN }, uMean: { value: tex.means }, tWave: { value: tex.wave }, tOld: { value: null }, uOld: { value: 0 } };
+    this.u = { uT: { value: new THREE.Vector4() }, uRange: { value: 1 }, tCol: { value: null }, tMat: { value: null }, tNrm: { value: null }, tG: { value: tex.ground }, tGN: { value: tex.groundN }, uMean: { value: tex.means }, tWave: { value: tex.wave }, tOld: { value: null }, uOld: { value: 0 }, ...LEVELS };
     this.mat = mat({ vertexShader: VERT, fragmentShader: FRAG, uniforms: this.u }); this.dmat = depthMat({ vertexShader: VERT, uniforms: { uT: this.u.uT, uRange: this.u.uRange, tOld: this.u.tOld, uOld: this.u.uOld }, fragmentShader: 'varying vec2 vT; uniform sampler2D tOld; uniform float uOld; void main(){ if(uOld>.5&&texture2D(tOld,vT).r>.5) discard; gl_FragColor=vec4(1.); }', side: THREE.DoubleSide }); this.holes = [];
     this.workers = Array.from({ length: LEAN ? 2 : 4 }, () => { const w = new Worker(new URL('./tileworker.js' + new URL(import.meta.url).search, import.meta.url)); w.busy = 0; w.onmessage = (e) => { if (e.data.part) { const q = this.pending.get(e.data.id); if (q) q.got = e.data.part; return; } w.busy--; this._loaded(e.data); this._pump(); }; return w; }); this.n = 0;
   }

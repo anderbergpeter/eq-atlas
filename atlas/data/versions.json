@@ -1,5 +1,15 @@
 [
  {
+  "v": "0.1.171",
+  "at": "2026-12-31T08:54Z",
+  "new": [
+   "New button Levels: the land in colours after how strong the ordinary monsters are, green for the weakest up to dark red. From far above each zone has its colour, nearer by each part of a zone has its own, with figures. Sand giants, hill giants and others much stronger than the rest do not colour the ground, they have a sign where they live. On foot it tells the level where you stand",
+   "Guk: all four passages between Upper Guk and Lower Guk lead across, both ways, as in the game",
+   "Find from zone line asks which zone line you come from where several lead in. Blackburrow is first: Everfrost Peaks or Qeynos Hills",
+   "Keys: L turns Levels on and off, N the names, and K turns the map to north"
+  ]
+ },
+ {
   "v": "0.1.170",
   "at": "2026-12-31T08:24Z",
   "new": [

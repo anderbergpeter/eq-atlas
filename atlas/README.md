@@ -33,11 +33,12 @@ See it locally at `http://localhost:8139/atlas/?open`. Rebuild it with `node atl
 | W A S D, Q E | Move and turn |
 | F | Fly freely: mouse and WASD, E or space up, Q down, Shift is faster |
 | V, the Walk button | Go on foot at natural size: mouse and WASD, Shift runs, space jumps. Floors, stairs and walls are solid. In water you swim: look down or press Q to dive, space to rise. V takes off again |
-| Find from zone line, on the card of a named mob | Puts you on your feet at the zone line, with a yellow line to follow to where it lives. You walk it yourself. So far in Old Sebilis, both parts of Guk, Befallen, Blackburrow, Howling Stones, the Crypt of Dalnir, Kaesora, Kurn's Tower, Najena, Permafrost, Runnyeye and both parts of Solusek's Eye |
+| Find from zone line, on the card of a named mob | Puts you on your feet at the zone line, with a yellow line to follow to where it lives. You walk it yourself. Where several zone lines lead in (so far in Blackburrow) you are asked which one. So far in Old Sebilis, both parts of Guk, Befallen, Blackburrow, Howling Stones, the Crypt of Dalnir, Kaesora, Kurn's Tower, Najena, Permafrost, Runnyeye and both parts of Solusek's Eye |
+| L, or Levels | Colours the land by the level of the ordinary monsters, from green to dark red: whole zones from far above, each part of a zone from nearer by. Those much stronger than the rest have a sign of their own instead. On foot the ground is left as it is and only the level where you stand is told |
 | Arrow down / up | Go down into the nearest dungeon, change floor |
 | T, the Trees slider | Trees off and on, or how many are shown |
 | P | Named mobs, bosses and ground spawns off and on |
-| L, M, N, H, / | Names, clouds, north up, help, search |
+| N, M, K, H, / | Names, clouds, north up, help, search |
 | Esc | The whole world |
 
 `#gfaydark` in the address opens a zone directly. `?t=18.5` picks the hour. The **Graphics** slider (or G) has six steps from lowest to very high. Lowest leaves out shadows and grass and is meant for walking on a computer without a strong graphics card. Very high (or `?ultra`) turns on volumetric clouds, sun shafts, reflections, softer shadows and denser grass. It needs a strong graphics card: on a laptop with two, the browser has to be given the strong one in Windows Settings, Display, Graphics.
@@ -85,6 +86,7 @@ The ways of the yellow lines are found with `node atlas/tools/ways.mjs <zone>`: 
 | `rays.mjs` | Rays through a zone: light, shadow and a check for gaps |
 | `water.mjs` | Where the game has water inside its caves (`data/wet/`), so that one can dive through flooded tunnels |
 | `gates.mjs` | Every zone line, where one arrives on the other side, and the facing (`data/gates.json`) |
+| `spawns.py`, `levels.mjs` | Where the ordinary monsters live and how strong they are, and from that the colours and figures of Levels (`open/levels.png`, `data/levels.json`) |
 | `calm.mjs` | Finds surfaces that lie in one and the same plane and sets them a hair apart, so that they do not flicker |
 | `roads.mjs` | The zones' own roads, read from the ground of the game |
 | `labels.mjs` | Place names and zone exits |
@@ -102,6 +104,7 @@ The ways of the yellow lines are found with `node atlas/tools/ways.mjs <zone>`: 
 - Place names: Brewall's maps via [devin-hart/nox-maps](https://github.com/devin-hart/nox-maps).
 - Zone info: [wiki.project1999.com](https://wiki.project1999.com).
 - Named mobs and ground spawns: [wiki.project1999.com](https://wiki.project1999.com) (notable NPC lists, raid encounters and item pages) and Brewall's maps.
+- Places and levels of the ordinary monsters: the database of [EQMacEmu](https://github.com/SecretsOTheP/EQMacEmu). They can differ from Project 1999 here and there.
 - Ground, bark, leaves and building materials in `tex/`: [Poly Haven](https://polyhaven.com) and [ambientCG](https://ambientcg.com), CC0.
 
 EQ Atlas is a free, unofficial fan project. It is not affiliated with or endorsed by Daybreak Game Company or Project 1999. EverQuest is a registered trademark of Daybreak Game Company LLC. The original textures and models belong to Daybreak Game Company; the rest are our own or CC0. The shapes of the zones are measured from the game and the design of the world belongs to its owners. If you hold rights to anything here and want it changed, use the Feedback button and we will fix it.
