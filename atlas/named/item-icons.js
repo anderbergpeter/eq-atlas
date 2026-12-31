@@ -36,7 +36,7 @@ const SLOT = { HEAD: 628, FACE: 772, CHEST: 624, ARMS: 622, WRIST: 521, HANDS: 6
 const KIND = { blade: 590, blunt: 578, bow: 1104, shield: 606, horn: 593, bag: 582, book: 789, spell: 860, key: 1081, jewel: 1056, helm: 628, armor: 624, cloak: 662, ring: 879 };
 
 // not painted yet: the picture that comes nearest. An entry goes when its own picture is painted
-const NEAR = new Map(Object.entries({ 676: [9019] }).flatMap(([to, l]) => l.map((n) => [n, +to])));
+const NEAR = new Map(Object.entries({ 676: [9019], 877: [1047], 1061: [1059] }).flatMap(([to, l]) => l.map((n) => [n, +to])));
 /** the number of the picture that an item gets */
 export function pic(name, item) {
   if (AT.has(item.pic)) return item.pic; if (NEAR.has(item.pic)) return NEAR.get(item.pic); if (/^(spell|key|book|bag|bow|shield|blade|blunt|horn)$/.test(item.kind)) return KIND[item.kind];

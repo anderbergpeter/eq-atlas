@@ -1,6 +1,6 @@
 // A goblin, as those of Solusek's Eye and Permafrost: a wiry body with shining skin that crouches on thin legs, a small broad head right on the shoulders
 // between great pointed ears, slanting yellow eyes and a grin full of teeth, ribs that show over a belly that hangs a little, a cloth round the hips, and gold
-// round the neck, the arms and the wrists. gear: `sword`.
+// round the neck, the arms and the wrists. gear: `sword`, `crown`.
 import { add, sub, mul, norm, lerp, clamp, smooth, ball, egg, limb, tube, ring, frame, noise } from '../sculpt.mjs';
 import { giant, X, both } from './giantkit.mjs';
 import { faceBrute, hand } from './parts.mjs';
@@ -32,6 +32,10 @@ export default () => {
   G.add(tube(Array.from({ length: 17 }, (_, i) => { const a = i / 16 * 6.2832; return [Math.sin(a) * .235, 4.60 - .085 * Math.cos(a), .16 + .225 * Math.cos(a)]; }), .034, { n: 26, flat: [[0, 1, .4], .6] }), 'neck'); // the collar
   H.add(limb(T([0, -.16, -.14]), [0, 4.62, .18], .185, .160), 'neck', .10); H.paint = faceTone(T, (p) => { const c = S.paint(p), l = mul(sub(p, T([0, 0, 0])), 1 / T.s), e = 1 - .62 * Math.exp(-(((Math.abs(l[0]) - .116) / .085) ** 2) - (((l[1] - .015) / .050) ** 2)) * smooth(.12, .22, l[2]), hi = 1 + .22 * smooth(.22, .32, l[2]) * smooth(.14, .02, Math.abs(l[1] + .06)); return c.map((v) => v * e * hi); }, { hollow: 0, line: 0, brows: 0, lip: [.70, .60, .60], my: -.245, lw: .13 }); Te.paint = wear(12, .75, .5);
   E.paint = (p) => { const q = p[0] > 0 ? 1 : -1, c = T([q * .118, .006, .30]), d = Math.hypot(p[0] - c[0], p[1] - c[1]) / T.s; return d < .013 ? [.03, .03, .03] : d < .032 ? [1, .82, .5] : [1.1, 1.05, .9]; };
+  // a tall crown of gold with a jagged edge, set with round knobs: the king in the ice of Permafrost
+  { const o = T([0, 0, 0]), loc = (x, y, z) => mul(sub([x, y, z], o), 1 / T.s), top = (a) => .440 + .110 * (1 - 2 * Math.abs(((a / (Math.PI * 2) * 9 + 90) % 1) - .5)), rad = (y) => .318 + .10 * (y - .20), W = B.piece('crown', { cell: .012, slot: 'gold', tris: [3200, 520], k: .006, part: 'crown' });
+    W.add((x, y, z) => { const [a, b, c] = loc(x, y, z), t = Math.atan2(a, c + .02), r = Math.hypot(a / 1.02, c + .02) - rad(b); return Math.max(Math.min(Math.abs(r) - .016, Math.hypot(r, (b - .185) * .9) - .030, Math.hypot(r, (b - .330) * .9) - .022), .165 - b, (b - top(t)) * .6) * T.s; }, 'head');
+    for (let i = 0; i < 9; i++) for (const [y, r, h] of [[.258, .034, .5], [.548, .024, .5]]) { const a = (i + h) / 9 * Math.PI * 2, R = rad(y) + (y < .3 ? .012 : 0); W.add(T.ball([Math.sin(a) * R * 1.02, y, Math.cos(a) * R - .02], r), 'head'); } W.paint = wear(6, .75, .55); }
   sword(B, B.grip.swordR, { L: 1.75, w: .085, th: .022, guard: .19, gr: .034, pommel: .056, hilt: 'grip', tip: .30 });
   return B;
 };
