@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.189",
+  "at": "2026-12-31T15:22Z",
+  "new": [
+   "Gear: more room for the gear itself, the explanations are under the little i, the points and Why? beside each item, About down by Kick and Bash",
+   "Gear: Show on the map goes to the right place every time, also when the map is open already",
+   "Levels: a click on a warning such as a dark terror tells what it is, or flies to it if it has a figure; castles and houses can be seen under the colour"
+  ]
+ },
+ {
   "v": "0.1.188",
   "at": "2026-12-31T15:08Z",
   "new": [
