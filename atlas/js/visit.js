@@ -1,21 +1,34 @@
 // How a visit goes: how long the page is in use, how soon the world can be used, which zones, quests and shopkeepers are opened, and what goes wrong. No cookies, and nothing is
 // kept in the browser for this: the number of the visit lives in the page's memory only and is gone with it. What is typed in the search box is never sent. Any fault in here is
 // swallowed: the map must not notice whether it works.
+// When something goes wrong it also says which kind of browser and system it was, from the short lists below, and never the browser's whole description of itself.
 const id = crypto.randomUUID?.() || [...crypto.getRandomValues(new Uint8Array(16))].map((c) => c.toString(16).padStart(2, '0')).join('');
 const names = ['Lowest', 'Very low', 'Low', 'Medium', 'High', 'Very high'];
+/** the browser, the system, and the app the page is opened inside of: one word each out of these lists */
+export function kind(u = navigator.userAgent, from = document.referrer, touch = navigator.maxTouchPoints) { const one = (l) => l.find(([r]) => r.test(u))?.[1] || '';
+  const app = one([[/discord/i, 'Discord'], [/instagram/i, 'Instagram'], [/FBA[NV]|FB_IAB/, 'Facebook'], [/reddit/i, 'Reddit'], [/tiktok|musical_ly|bytedance/i, 'TikTok'], [/twitter/i, 'Twitter'], [/snapchat/i, 'Snapchat']]) || { 'com.discord': 'Discord', 'com.reddit.frontpage': 'Reddit', 'com.facebook.katana': 'Facebook' }[/^android-app:\/\/([\w.]+)/.exec(from)?.[1]] || (/; wv\)/.test(u) || /iPhone|iPad/.test(u) && !/Safari\//.test(u) ? 'other app' : '');
+  const sys = /iPhone|iPad|iPod/.test(u) || /Macintosh/.test(u) && touch > 1 ? 'iOS' : one([[/Android/, 'Android'], [/Windows/, 'Windows'], [/CrOS/, 'ChromeOS'], [/Macintosh/, 'Mac'], [/Linux/, 'Linux']]) || 'other';
+  return [app === 'other app' ? 'app' : one([[/Edg(e|A|iOS)?\//, 'Edge'], [/OPR\/|OPT\//, 'Opera'], [/SamsungBrowser/, 'Samsung'], [/Firefox|FxiOS/, 'Firefox'], [/Chrome|CriOS/, 'Chrome'], [/Safari\//, 'Safari']]) || (app ? 'app' : 'other'), sys, app]; }
+/** the first steps of a fault: names of functions, our own files and lines. Whatever comes from somewhere else, such as a program the browser or an app has put into the page, is only called that */
+export function steps(stack) { return String(stack || '').split('\n').map((l) => { const f = /\/([\w.-]+\.js)[^\s)]*?:(\d+)(?::(\d+))?\)?$/.exec(l.trim()), n = /^\s*at (?:async )?([\w.$<>]+) \(|^([\w.$<>/]*)@/.exec(l); if (f && l.includes(location.origin)) return `${n?.[1] || n?.[2] || ''} ${f[1]}:${f[2]}${f[3] ? ':' + f[3] : ''}`.trim(); return n || f ? 'elsewhere' : ''; }).filter(Boolean).filter((l, i, a) => l !== 'elsewhere' || a[i - 1] !== l).slice(0, 5).join(' < '); }
 export function visit(app, test) {
   const list = []; let on = !document.hidden, since = performance.now(), used = 0, over = false, errors = 0;
-  const send = () => { if (!list.length) return; const b = JSON.stringify({ id, v: window.V?.version, kit: matchMedia('(pointer: coarse)').matches ? 'phone' : 'computer', light: names[app.level + 1], test: test ? 1 : 0, e: list.splice(0, 40) }); try { if (!navigator.sendBeacon('/api/visit', new Blob([b], { type: 'text/plain' }))) throw 0; } catch { fetch('/api/visit', { method: 'POST', body: b, keepalive: true }).catch(() => {}); } };
-  const safe = (f) => (...a) => { try { f(...a); } catch {} }, add = (k, name = '', how = '', n = 0) => { if (list.length < 200) list.push([k, name, how, +n.toFixed(1)]); };
+  const send = () => { if (!list.length) return; const on3 = list.some((e) => e[4]) ? kind() : undefined, b = JSON.stringify({ id, v: window.V?.version, kit: matchMedia('(pointer: coarse)').matches ? 'phone' : 'computer', light: names[app.level + 1], test: test ? 1 : 0, on: on3, e: list.splice(0, 40) }); try { if (!navigator.sendBeacon('/api/visit', new Blob([b], { type: 'text/plain' }))) throw 0; } catch { fetch('/api/visit', { method: 'POST', body: b, keepalive: true }).catch(() => {}); } };
+  const safe = (f) => (...a) => { try { f(...a); } catch {} }, add = (k, name = '', how = '', n = 0, x) => { if (list.length < 200) list.push(x ? [k, name, how, +n.toFixed(1), x] : [k, name, how, +n.toFixed(1)]); };
+  // where one was and what one did, for a fault. What stands in the search box is taken out of it, should it have come along
+  const place = () => { const r = app.rig; if (!r) return ''; const p = r.foot ? app.cam.position : r.T; return app.mode === 'world' ? (r.foot || r.D < 5000 ? app.zoneHere(p.x, p.z) || '' : '') : app.zoneIn || ''; };
+  const state = () => { let zone = ''; try { zone = place(); } catch {} const r = app.rig; return { zone, did: !app.ready || app.busy ? 'loading' : r?.foot ? 'walking' : r?.anim || r?.free ? 'flying' : 'still', t: Math.round(performance.now() / 1000) }; };
+  const plain = (t) => { const q = document.querySelector('#q')?.value.trim() || ''; return q.length > 1 ? String(t).split(q).join('…') : String(t); };
   const beat = () => { const t = performance.now(); if (on) used += (t - since) / 1000; since = t; if (used >= 1) { add('beat', '', '', used); used = 0; } };
-  add('start'); send();
+  add('start', app.again ? 'again' : ''); send();
   // shut the ordinary way or only laid aside: whoever is silent after neither has probably crashed
   addEventListener('pagehide', safe(() => { if (over) return; beat(); over = true; add('end'); send(); })); addEventListener('pageshow', safe((e) => { if (e.persisted) { over = false; on = true; since = performance.now(); add('show'); send(); } }));
   document.addEventListener('visibilitychange', safe(() => { beat(); on = !document.hidden; add(on ? 'show' : 'hide'); send(); }));
   setInterval(safe(() => { if (!on || over) return; beat(); send(); }), 60000);
-  const fault = safe((m, src, line) => { if (errors++ < 5) { add('error', `${m}${src ? ` ${src}${line ? ':' + line : ''}` : ''}`.slice(0, 300)); send(); } });
-  addEventListener('error', (e) => { if (e.message) fault(e.message, e.filename, e.lineno); }); addEventListener('unhandledrejection', (e) => fault(e.reason?.message || 'rejected', (/https?:\S+\.js[^\s)]*/.exec(e.reason?.stack || '') || [''])[0]));
-  let lost = false; const gl = setInterval(safe(() => { const c = app.r?.domElement; if (!c) return; clearInterval(gl); c.addEventListener('webglcontextlost', safe(() => { if (!lost) { lost = true; add('lost'); send(); } }), true); }), 500);
+  const fault = safe((m, src, line, stack) => { if (app.gone) return; /* what follows when the graphics have gone is no fault of its own */ if (errors++ < 5) { const s = steps(stack), f = /\/([\w.-]+\.js)/.exec(src || ''); add('error', plain(m).slice(0, 200), '', 0, { ...state(), file: f ? `${f[1]}${line ? ':' + line : ''}` : /[\w.-]+\.js:\d+/.exec(s)?.[0] || '', stack: plain(s) }); send(); } });
+  addEventListener('error', (e) => { if (e.message) fault(e.message, e.filename, e.lineno, e.error?.stack); }); addEventListener('unhandledrejection', (e) => fault(e.reason?.message || 'rejected', '', 0, e.reason?.stack));
+  // the graphics went, or could not be started: rescue.js tells, and may have done so before this was here
+  { const tell = safe((k, why, card) => { add(k, plain(why || '').slice(0, 200), '', 0, { ...state(), card: card || '' }); send(); }); for (const n of app.news || []) tell(...n); app.news = { push: (n) => tell(...n) }; }
   // the world can be used from the first picture on
   const up = setInterval(safe(() => { if (!app.ready) return; clearInterval(up); add('ready', '', '', performance.now() / 1000); send(); watch(); }), 250);
   let sought = -1e9, was = '', now = '';

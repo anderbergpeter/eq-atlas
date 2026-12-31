@@ -1,5 +1,60 @@
 [
  {
+  "v": "0.1.181",
+  "at": "2026-12-31T13:01Z",
+  "new": [
+   "Nobody comes and goes any more as you turn or zoom round someone in a room, like a kobold king beside Targin the Rock in Nagafen's Lair",
+   "Go there looks from a side where nobody else stands in the way",
+   "Find from zone line in the Temple of Droga: a yellow line to all 13 of its named monsters"
+  ]
+ },
+ {
+  "v": "0.1.180",
+  "at": "2026-12-31T12:32Z",
+  "new": [
+   "Find from zone line in Chardok: a yellow line to all 42 of its named monsters",
+   "No grass comes up through the floor of high houses any more, as in West Karana, Kithicor and the Ocean of Tears",
+   "The yellow lines to Lord Nagafen and Magus Rokyl from the passages of Solusek's Eye keep away from the edge of the ramp, and the one through the southern water into Lower Guk says that one swims and goes straight on over the edge"
+  ]
+ },
+ {
+  "v": "0.1.179",
+  "at": "2026-12-31T12:00Z",
+  "new": [
+   "Quests is golden in the top row, and on a phone it stands in the bottom row at once instead of behind More. On a narrow phone Names is behind More instead"
+  ]
+ },
+ {
+  "v": "0.1.178",
+  "at": "2026-12-31T11:56Z",
+  "new": [
+   "When something goes wrong the page now tells what kind of browser and system it was, whether it was opened inside another app, and where in our program it happened, so that it can be mended. Still no cookies, no IP addresses and nothing of what is searched for",
+   "The box for graphics that have stopped says so when the browser holds them back for a while, and tells when they are back",
+   "Flying freely no longer counts as a fault when the browser will not lock the mouse"
+  ]
+ },
+ {
+  "v": "0.1.177",
+  "at": "2026-12-31T11:48Z",
+  "new": [
+   "When the browser loses the graphics card, on a computer as on a phone and while the world loads too, the page starts itself again once, at the same place and with lower graphics. If it happens again within five minutes, or if the graphics cannot start, a box tells what one can do",
+   "The graphics step is no longer raised when the graphics card has stopped answering",
+   "Find from zone line in the Warrens: all 27 from the Stonebrunt Mountains too. A line now only ends where one can see the one it leads to; those to Rijoely in Velketor's Labyrinth, and to the froglok yun priest from two of the ways into Lower Guk, ended behind a wall or a floor too high and are left out until they are found"
+  ]
+ },
+ {
+  "v": "0.1.176",
+  "at": "2026-12-31T11:09Z",
+  "new": [
+   "Trees keep out of the houses: about 1,900 trees that reached into a house or a rock with their branches are smaller, where they stand is the same, and 140 that had no room at all are gone. Gandari's house in Kithicor was full of fir",
+   "Levels: a figure tells what is common around the place, and a few stronger ones no longer stretch it: outside Freeport it says 1–2 and not 1–6. Those who are far stronger than the rest have a sign of their own",
+   "Levels: figure and colour say the same. Where the ground is red with spectres in the Feerrott it says 35, as in the Oasis",
+   "Solusek's Eye and Nagafen's Lair are two zones again, as in the game, and Find from zone line asks which way in: Lavastorm or one of the four passages between the two",
+   "Find from zone line in the Warrens, from the Stonebrunt Mountains or from Paineel",
+   "On a phone: the button with the name of the one in front no longer lies on top of an open card"
+  ]
+ },
+ {
   "v": "0.1.175",
   "at": "2026-12-31T10:46Z",
   "new": [
