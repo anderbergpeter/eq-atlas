@@ -19,6 +19,7 @@ const TREKS = [
   ['Misty Thicket - Runnyeye', [-20, 20], ['misty:-1250,-9,804', 'misty:-1422,-10,819']],
   ["Beholder's Maze - Runnyeye", [-30, 30], ['beholder:1820,0,-790', 'beholder:1860,0,-903']],
   ['Burning Wood - Chardok', [-20, 20], ['burningwood:4000,-238,-6560', 'burningwood:3990,-236,-6720', 'burningwood:3990,-236,-6900', 'burningwood:4100,-236,-7030', 'burningwood:4150,-236,-7060']],
+  ['Wakening Land - Skyshrine', [-20, 20], ['wakening:-4450,-64,-1455', 'wakening:-4560,-64,-1455', 'wakening:-4740,-64,-1545']],
   ['Halas, its lanes and courts', [-6, 40], ['halas:0,0,-15', 'halas:-50,0,-130', 'halas:-165,0,-397', 'halas:-374,0,-288', 'halas:-356,0,-354', 'halas:-50,0,-130', 'halas:50,0,-130', 'halas:346,0,-345', 'halas:449,0,-471']],
   ["Halas, up the stairs of Elona McMahon's house", [-6, 40], ['halas:-50,0,-130', 'halas:-150,2,-200', 'halas:-150,26,-200']],
   ["Swamp of No Hope - Trakanon's Teeth", [-20, 220], ['trakanon:-3100,-400,184', 'trakanon:-3780,-345,-476', 'trakanon:-3780,-309,-796', 'trakanon:-4020,-279,-1036', 'trakanon:-4260,-234,-1276', 'trakanon:-4294,-214,-1552']], // round the hill over the game's own tunnel, to its mouth in Trakanon's Teeth
