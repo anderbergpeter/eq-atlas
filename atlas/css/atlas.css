@@ -10,7 +10,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--sun); outli
 
 /* names on the map */
 #labels { position: fixed; inset: 0; overflow: hidden; pointer-events: none; }
-.lb { position: absolute; left: 0; top: 0; white-space: nowrap; text-align: center; will-change: transform; color: var(--ink); text-shadow: 0 0 2px #000, 0 0 5px rgba(0,0,0,.9), 0 1px 12px rgba(0,0,0,.7); font-size: 13px; }
+.lb { position: absolute; left: 0; top: 0; white-space: nowrap; text-align: center; will-change: transform; user-select: none; -webkit-user-select: none; color: var(--ink); text-shadow: 0 0 2px #000, 0 0 5px rgba(0,0,0,.9), 0 1px 12px rgba(0,0,0,.7); font-size: 13px; }
 .lb b { font-weight: 500; display: block; } .lb i { display: block; font: normal 12px var(--sans); color: #e2e0d4; margin-top: 1px; }
 .lb.hot { pointer-events: auto; cursor: pointer; } .lb.hot:hover { color: var(--sun); }
 .lb.cont b { font: 400 38px/1 var(--serif); letter-spacing: .06em; } .lb.zone b { font: 400 18px/1.15 var(--serif); } .lb.city b { font: 600 14.5px/1.15 var(--serif); color: #ffe9b8; }
