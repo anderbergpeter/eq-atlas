@@ -46,7 +46,7 @@ See it locally at `http://localhost:8139/atlas/` (`?exact` opens the old exact e
 
 `#gfaydark` in the address opens a zone directly. `?t=18.5` picks the hour. The **Graphics** slider (or G) has six steps from lowest to very high. Lowest leaves out shadows and grass and is meant for walking on a computer without a strong graphics card. Very high (or `?ultra`) turns on volumetric clouds, sun shafts, reflections, softer shadows and denser grass. It needs a strong graphics card: on a laptop with two, the browser has to be given the strong one in Windows Settings, Display, Graphics.
 
-The ways of the yellow lines are found with `node atlas/tools/ways.mjs <zone>`: the walker of the page tries every step from the zone line until everybody is reached, so each line can be walked, and none goes through a way out. Give `RAW=<folder>` to keep what was found: next time only those who are new are looked for.
+The ways of the yellow lines are found with `node atlas/tools/ways.mjs <zone>`: the walker of the page tries every step from the zone line until everybody is reached, so each line can be walked, and none goes through a way out. Give `RAW=<folder>` to keep what was found: next time only those who are new are looked for. `ADD=1` is quicker when a few are missing: it goes on from the ways there are, towards each of them, shopkeepers too, and leaves the others alone.
 
 ## How the world is built (`tools/eq/`)
 
