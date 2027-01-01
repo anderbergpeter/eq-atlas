@@ -1,5 +1,16 @@
 [
  {
+  "v": "0.1.229",
+  "at": "2027-01-01T19:05Z",
+  "new": [
+   "Original look: the last ten zones of Velious are in, among them Eastern Wastes, Great Divide, Kael Drakkel, Thurgadin and Skyshrine. With them every zone of the atlas can be seen with the game's own graphics",
+   "Plane of Sky: V now lands by the Key Master on the first island, and the portals in the corners take one on to the next island with E. Each says which key it asks for in the game. Who walks off the edge falls to East Freeport",
+   "Plane of Sky: those who live on the islands are seen also when one flies there in the world",
+   "Kedge Keep: the sharks, mermaids and seahorses swim instead of lying on the floor, and a visit to Undertow shows Undertow",
+   "Gear: the list of items can be sorted by Most points, counted as chosen under Advise me"
+  ]
+ },
+ {
   "v": "0.1.228",
   "at": "2027-01-01T18:34Z",
   "new": [
