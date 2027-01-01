@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.194",
+  "at": "2027-01-01T00:34Z",
+  "new": [
+   "Gear: what no longer drops is not advised any more, such as Pearly Sarnak Bangle and Hammered Golden Hoop, and it says what took its place",
+   "Gear: the item's own stats stand above what it gives on you",
+   "Gear: the stats of 57 items corrected after the P99 wiki, most of them jewelry made by players"
+  ]
+ },
+ {
   "v": "0.1.193",
   "at": "2027-01-01T00:20Z",
   "new": [
