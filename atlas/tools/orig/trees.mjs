@@ -7,7 +7,7 @@
 //   header { tex: [name of the picture], v, i, n, models: [{ name, v: [first, how many], i: [first, how many], p: [first, how many], r: how far it reaches, y: [foot, top], trunk: [x, z, radius] or null }] }
 import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib'; import { createHash } from 'node:crypto';
 import { loadZone, TMP, CELL, EQ } from '../eq/zones.mjs'; import { plant } from '../eq/classify.mjs'; import { prepZone, raise, SURF } from '../eq/compose.mjs'; import { openS3D, parseWLD } from '../eq/s3d.mjs'; import { decode } from '../eq/image.mjs'; import { write } from './png.mjs';
-const ROOT = path.resolve(import.meta.dirname, '../..'), OUT = path.join(ROOT, 'orig', 't'), RAW = path.join(OUT, 'raw'), IDX = path.join(OUT, 'index.json'); fs.mkdirSync(RAW, { recursive: true });
+const ROOT = path.resolve(import.meta.dirname, '../..'), OUT = path.join(process.env.NORRATH_ORIG || path.join(ROOT, 'orig'), 't'), RAW = path.join(OUT, 'raw'), IDX = path.join(OUT, 'index.json'); fs.mkdirSync(RAW, { recursive: true });
 const L = JSON.parse(fs.readFileSync(path.join(TMP, 'layout.json'))), I = fs.existsSync(IDX) ? JSON.parse(fs.readFileSync(IDX)) : { zones: {}, tex: {} };
 const LEAVES = { gfaydark: /^nekpine\./, qrg: /^(trees|drtree)\./ }; // leaves among the faces of the land
 

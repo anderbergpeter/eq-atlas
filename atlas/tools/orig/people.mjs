@@ -5,7 +5,7 @@
 //     orig/people/<BODY>.bin      in the form of named/models/*.bin, see pack() below; clips: the movements of the client, frame by frame
 //     orig/people/raw/<name>.png  one picture for each texture, in its own size. All of them may repeat. Only those named in "clear" have parts to see through
 import fs from 'node:fs'; import path from 'node:path'; import { openS3D, parseWLD } from '../eq/s3d.mjs'; import { decode } from '../eq/image.mjs'; import { write } from './png.mjs';
-const EQ = process.env.EQ_DIR || 'C:/Program Files (x86)/Sony/EverQuest', ROOT = path.resolve(import.meta.dirname, '../..'), OUT = path.join(ROOT, 'orig/people');
+const EQ = process.env.EQ_DIR || 'C:/Program Files (x86)/Sony/EverQuest', ROOT = path.resolve(import.meta.dirname, '../..'), OUT = path.join(process.env.NORRATH_ORIG || path.join(ROOT, 'orig'), 'people');
 const json = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8')), C = json('named/client.json'), zones = process.argv.slice(2), who = {}, need = new Map();
 const all = [...json('named/named.json').named, ...json('named/vendors.json').vendors];
 for (const e of all) if (zones.includes(e.zone)) { const c = C.who[e.id]; if (!c) { console.log('no body known for', e.id); continue; } who[e.id] = c; if (!need.has(c[0])) need.set(c[0], new Map()); const k = [...c.slice(1, 4), ...c[7] ? [c[7].join('.')] : []].join(); if (!need.get(c[0]).has(k)) need.get(c[0]).set(k, []); need.get(c[0]).get(k).push(e); }

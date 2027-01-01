@@ -7,7 +7,7 @@ export const PAST = { northkarana: [['z', 1, 4562], ['x', 1, 3170], ['x', -1, -3
 /** somewhere on each piece of a pass whose bridges are things set down, not ground */
 const PIECE = { eastkarana: [[4130, 1960], [4568, 2784], [5880, 1960], [6330, 2624], [7700, 3090]] };
 let XI = null; const ways = (s, l) => { try { XI ||= JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../open/labels.json'))).exits; } catch { XI = []; } return XI.filter((e) => e.a === s && e.k === 'line').map((e) => [e.x - l.off[0], e.z - l.off[1]]); };
-const TMP = path.resolve(import.meta.dirname, '../../world/_tmp');
+const TMP = process.env.NORRATH_TMP || path.resolve(import.meta.dirname, '../../world/_tmp');
 /** 1 for every cell of the zone's own country. r: heights and water of the zone, cov: 1 land, 2 water, l: its place in the world */
 export function core(s, r, cov, l) { const { W, H } = r, f = path.join(TMP, 'core.' + s), age = Math.max(fs.statSync(import.meta.filename).mtimeMs, fs.statSync(path.join(import.meta.dirname, 'joints.mjs')).mtimeMs, fs.statSync(path.join(TMP, s + '.v8')).mtimeMs); try { if (fs.statSync(f).mtimeMs > age) { const b = fs.readFileSync(f); if (b.length === W * H) return new Uint8Array(b); } } catch {} const o = found(s, r, cov, l); fs.writeFileSync(f, o); return o; }
 function found(s, r, cov, l) { const { W, H } = r, n = W * H, y = new Float32Array(n), ok = new Uint8Array(n); for (let i = 0; i < n; i++) if (cov[i] === 1) { ok[i] = 1; y[i] = r.g[i]; } else if (cov[i] === 2 && Math.abs(r.wat[i] + l.y) > 6) { ok[i] = 1; y[i] = r.wat[i]; }

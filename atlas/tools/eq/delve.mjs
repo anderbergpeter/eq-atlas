@@ -4,7 +4,7 @@
 //  * lower(): the land comes down to the floor before each opening
 //  * hollows(): where one may go below the land, for data/hollow.json
 import fs from 'node:fs'; import path from 'node:path'; import { K } from './classify.mjs'; import { zoneData, ASIS, OVER } from './zones.mjs'; import { wetTree, isWet } from './water.mjs';
-const DEAD = path.resolve(import.meta.dirname, '../../world/_tmp/dead.json'), FLOOR = 5; // FLOOR: laid by hands, not rock
+const DEAD = path.join(process.env.NORRATH_TMP || path.resolve(import.meta.dirname, '../../world/_tmp'), 'dead.json'), FLOOR = 5; // FLOOR: laid by hands, not rock
 const C = 4, OUT = 40, NEAR = 24;
 /** done by hand already, or built up of rooms above the ground */
 const NO = /^(unrest|karnor|highpass|kael|felwithe.|erudnext)$/;
