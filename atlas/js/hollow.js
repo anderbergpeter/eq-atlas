@@ -6,7 +6,7 @@ const NO = [];
 /** Sewers of one town that run right through the streets, yards and houses of the next. In the game those are two places that never meet; here they are there only for whoever
  *  went down into them, and the town they run through is not there for that one meanwhile. Boxes of the plan in the zone's own feet: x0, z0, x1, z1, and how high the walls of
  *  the sewer reach there; under: the town above */
-export const DRAINS = { freportw: { at: [[100, 500, 1700, 790, 30], [790, 318, 1000, 500, -28.1]], under: 'freporte' } };
+export const DRAINS = { freportw: { at: [[100, 500, 1700, 790, 30], [790, 318, 1000, 500, -28.1]], under: 'freporte', cut: [[1007, 112.5, 1065, 169, -99], [993, 112.1, 1065, 183, -2]], end: [1063, 1080, 183, 112] /* the corner of its wall that stood across the stairs of East Freeport down to the low street is not there, and the wall between x 1063 and 1080 that ran on to z 183 ends at 112 */ } };
 /** our land has a lake where the water of those sewers lay: it stood on dry ground outside the walls. index: what is left of one */
 export function drained(zones, P, I) { const B = Object.entries(DRAINS).flatMap(([z, d]) => { const o = zones[z]; return o ? d.at.map(([a, b, c, e, y]) => [a + o.off[0], b + o.off[1], c + o.off[0], e + o.off[1], y + o.y]) : []; }), out = []; for (let i = 0; i < I.length; i += 3) { const m = [0, 1, 2].map((k) => (P[I[i] * 4 + k] + P[I[i + 1] * 4 + k] + P[I[i + 2] * 4 + k]) / 3); if (!B.some((b) => m[0] > b[0] && m[2] > b[1] && m[0] < b[2] && m[2] < b[3] && m[1] < b[4])) out.push(I[i], I[i + 1], I[i + 2]); } return out.length < I.length ? out : null; }
 export class Hollow {
