@@ -1,7 +1,7 @@
 // The way as the guide in a car tells it: an arrow for what comes next, how far it is to it, what comes after, and the road ahead drawn small. For Live (follow.js).
 // Yaw as in the walk: 0 is towards -z, more of it is to the left.
 const TAU = Math.PI * 2, bend = (a) => a - TAU * Math.round(a / TAU), WIN = 18 /* so many steps before and after a place tell whether the way turns there */, FAR = 400;
-const EV = ['', 'drop', 'jump', 'swim', 'wall'];
+const EV = ['', 'drop', 'jump', 'swim', 'wall', 'lift'];
 /** the stretches that go more up or down than ahead: [{ o, e: where in w it begins and ends, d: how far it is to it on the level, n: feet, below 0 down, how }] */
 export function steep(w) { const L = []; let r = null, d = 0; const end = () => { if (r && Math.abs(r.n) >= 8) L.push(r); r = null; };
   for (let o = 4; o < w.length; o += 4) { const l = Math.hypot(w[o] - w[o - 4], w[o + 2] - w[o - 2]), y = w[o + 1] - w[o - 3], h = w[o + 3]; if (h === 1 || Math.abs(y) > l * 1.2 && Math.abs(y) > .8) { if (r && Math.sign(r.n) !== Math.sign(y)) end(); r ||= { o: o - 4, e: o, d, n: 0, how: 0 }; r.e = o; r.n += y; r.how ||= h; } else end(); d += l; } end(); return L; }
@@ -10,7 +10,7 @@ export function ahead(w, s) { for (let o = 4; o < w.length; o += 4) { const l = 
 /** w: [x, y, z, how, …], yaw: which way one faces, or null when one has not moved yet. → { first: how much to turn at once, list: [{ k, t, d }], road: [[x, y], …] with the way one faces up, all } */
 export function plan(w, yaw, wet_ = () => false) {
   const P = [[w[0], w[2], 0]], L = []; let all = 0, wet = false; const V = steep(w);
-  for (let o = 4; o < w.length && all < FAR + 60; o += 4) { const a = P[P.length - 1], h = w[o + 3], d = Math.hypot(w[o] - a[0], w[o + 2] - a[1]); const v = V.find((v) => o > v.o && o <= v.e); if (v) { if (o === v.o + 4) { const m = [0, 1, 2].map((i) => (w[v.o + i] + w[v.e + i]) / 2); L.push({ k: v.how === 1 ? 'drop' : v.n > 0 ? 'up' : 'down', d: all, t: 0, n: Math.round(Math.abs(v.n)), wet: v.how === 3 || v.how !== 1 && wet_(...m) }); } wet = false; } else { if (h > 1 && !(h === 3 && wet)) L.push({ k: EV[h], d: all, t: 0 }); wet = h === 3; } if (d > .2) { all += d; P.push([w[o], w[o + 2], all]); } }
+  for (let o = 4; o < w.length && all < FAR + 60; o += 4) { const a = P[P.length - 1], h = w[o + 3], d = Math.hypot(w[o] - a[0], w[o + 2] - a[1]); const v = V.find((v) => o > v.o && o <= v.e); if (v) { if (o === v.o + 4) { const m = [0, 1, 2].map((i) => (w[v.o + i] + w[v.e + i]) / 2); L.push({ k: v.how === 1 ? 'drop' : v.n > 0 ? 'up' : 'down', lift: v.how === 5, d: all, t: 0, n: Math.round(Math.abs(v.n)), wet: v.how === 3 || v.how !== 1 && wet_(...m) }); } wet = false; } else { if (h > 1 && !(h === 3 && wet)) L.push({ k: EV[h], d: all, t: 0 }); wet = h === 3; } if (d > .2) { all += d; P.push([w[o], w[o + 2], all]); } }
   const at = (s) => { s = Math.max(0, Math.min(all, s)); let i = 1; while (i < P.length - 1 && P[i][2] < s) i++; if (P.length < 2) return P[0]; const a = P[i - 1], b = P[i], t = (s - a[2]) / (b[2] - a[2] || 1); return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]; };
   const way = (s, e) => { const a = at(s), b = at(e); return Math.hypot(b[0] - a[0], b[1] - a[1]) < 1 ? null : Math.atan2(-(b[0] - a[0]), -(b[1] - a[1])); }, T = [];
   for (let s = 6; s < Math.min(all - 6, FAR); s += 2) { const a = way(s - WIN, s), b = way(s, s + WIN); T.push([s, a == null || b == null ? 0 : bend(b - a)]); }
@@ -18,7 +18,7 @@ export function plan(w, yaw, wet_ = () => false) {
   L.sort((a, b) => a.d - b.d); const go = way(0, Math.min(all, WIN)), up = yaw ?? go ?? 0, c = Math.cos(up), n = Math.sin(up), road = []; for (let s = 0; s <= Math.min(all, 110); s += 3) { const p = at(s), x = p[0] - P[0][0], z = p[1] - P[0][1]; road.push([x * c - z * n, x * n + z * c]); }
   return { first: yaw == null || go == null ? null : bend(go - yaw), go, list: L, road, all: all < FAR ? all : Infinity }; }
 const side = (t) => t > 0 ? 'left' : 'right', turn = (t) => { const a = Math.abs(t); return a > 2.6 ? 'turn round' : a > 1.9 ? `turn sharp ${side(t)}` : a > 1 ? `turn ${side(t)}` : `bear ${side(t)}`; };
-const say = (e) => e.k === 'turn' ? turn(e.t) : e.k === 'drop' ? `drop down, ${e.n} feet` : e.k === 'up' || e.k === 'down' ? `${e.wet ? 'swim' : 'go'} ${e.k}, ${e.n} feet` : e.k === 'jump' ? 'run and jump across' : e.k === 'swim' ? 'swim' : e.k === 'wall' ? 'walk through the wall, it is none' : 'you are there';
+const say = (e) => e.k === 'turn' ? turn(e.t) : e.k === 'drop' ? `drop down, ${e.n} feet` : e.k === 'up' || e.k === 'down' ? `${e.lift ? 'take the lift' : e.wet ? 'swim' : 'go'} ${e.k}, ${e.n} feet` : e.k === 'jump' ? 'run and jump across' : e.k === 'swim' ? 'swim' : e.k === 'wall' ? 'walk through the wall, it is none' : 'you are there';
 const big = (s) => s[0].toUpperCase() + s.slice(1), ten = (d) => d < 30 ? Math.max(5, Math.round(d / 5) * 5) : Math.round(d / 10) * 10;
 /** what to do now, and what then: { icon, t, far, now, then } */
 export function guide(p) { const L = [...p.list]; if (p.all < Infinity) L.push({ k: 'end', d: p.all, t: 0 }); let e = L.shift(), now, far = '', icon, t = 0;

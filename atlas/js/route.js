@@ -1,9 +1,15 @@
 // From where one stands in the game to a zone line, or to somebody who lives in the zone: for Live (follow.js).
 // The yellow ways in data/ways are each found from a zone line (tools/ways.mjs). Here those of one zone are knotted together into a net: every stretch of them can be walked, mostly both ways, only not up a drop.
 // From the goal the net is measured once; after that each new place only asks which knot is best to walk to, with no wall in between.
+// Over open land there is no net: js/field.js finds the way there, from wherever one stands.
+import { Field } from './field.js';
 const near2 = (a, b) => Math.hypot(a[0] - b[0], a[2] - b[2]);
 export class Route {
   constructor(app) { this.app = app; this.nets = {}; }
+  /** out of doors: is there anything to find a way on? */
+  async out(s) { const W = this.app.ways; return W.out(s) && await W.field.has(s); }
+  /** out of doors: what is left of the line that lies there for the one at p, or a new one. It lies still as long as he keeps within sixty feet of it: whoever fights beside the road has not left it. `laid`: the new line, when there is one */
+  async over(s, goal, p, line) { const r = line && Field.rest(line, p); if (r && r.from < 60) return r; const n = await this.app.ways.field.find(s, goal, p); return n && { ...n, laid: n.w }; }
   /** the net of a zone, or null where no ways are kept. Made while the rooms are there, as it asks them where the walls are */
   net(s) { return this.nets[s] ||= this._net(s).catch((e) => { console.error('route', e); delete this.nets[s]; return null; }); }
   async _net(s) { const W = this.app.ways, files = (await W.all(s)).filter(Boolean); if (!files.length) return null;
