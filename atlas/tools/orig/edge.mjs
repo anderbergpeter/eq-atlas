@@ -8,6 +8,7 @@ export const EDGE = {
   ecommons: [[0, -4972, 1]], // West Commonlands has the same hills, and no gap in them
   eastwastes: [[0, -7030, 1]], // its copy of the tunnel to Kael Drakkel went on for 300 ft inside the real one
   oasis: [[2, 2352, -1]], // South Ro goes on under it
+  qeynos2: [[2, -1588.9, 1]], // the end of Qeynos Hills comes down to it there (RAMP)
 };
 export const beyond = (zone, off, x, z) => (EDGE[zone] || []).some(([k, at, side]) => ((k ? z - off[1] : x - off[0]) - at) * side < 0);
 /** the bank that shuts the sea of a zone in. In the game nobody comes near it; here it stood in the open sea, a green wall fifty feet high.  zone: [its picture, where: feet from the middle of the zone] */
