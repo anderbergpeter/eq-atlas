@@ -1,4 +1,4 @@
-# Puts everything a player can make and wear or wield into the list of Gear (atlas/orig/dress/items.json, which is not in git). Run it again when a craft has got more recipes:
+# Puts everything a player can make, find, buy or be given, and wear or wield, into the list of Gear (atlas/orig/dress/items.json, which is not in git). Run it again when a craft has got more recipes:
 #   python atlas/tools/crafts/gear.py <folder with the unpacked .sql of EQMacEmu> <folder orig/dress> [folder to write to]
 # and after it, in orig/dress: node wiki.mjs, node sources.mjs, and node build.mjs when it says that a model for the hand is missing.
 # What is in the list already stays as it is and where it is, for the links people share hold the names. New things come last.
@@ -13,6 +13,7 @@ for c in json.load(open(os.path.join(DATA,'crafts.json'),encoding='utf8'))['craf
 for c in json.load(open(os.path.join(DATA,'crafts/index.json'),encoding='utf8'))['crafts']:
     W.update(json.load(open(os.path.join(DATA,'crafts',c['id']+'-items.json'),encoding='utf8'))['items'])
     for n in c['makes']:made.setdefault(n,c['id'])
+for n in W:made.setdefault(n,'known') # and everything else one can wear that the site has the window of: what is dropped, sold or given for a quest
 near={low(n):n for n in W}
 PLACES=sum(b for b,n in SLOTS if n not in('CHARM','AMMO'))|16|1024|65536 # the places of Gear; both ears, wrists and fingers have a bit of their own
 NUM={'STR':'astr','STA':'asta','AGI':'aagi','DEX':'adex','WIS':'awis','INT':'aint','CHA':'acha','HP':'hp','MANA':'mana','SV FIRE':'fr','SV COLD':'cr','SV MAGIC':'mr','SV DISEASE':'dr','SV POISON':'pr','AC':'ac','Atk Delay':'delay','DMG':'damage','Haste':'haste'}
@@ -28,7 +29,7 @@ for n,craft in made.items():
     if not w:print('no window:',n);continue
     L=w['lines'];t='\n'.join(L);get=lambda k:(re.search(r'^%s: ?(.*)$'%k,t,re.M) or [0,''])[1]
     slot=sum(b for b,s in SLOTS if s in get('Slot').split())
-    if not slot&PLACES:continue
+    if not slot&PLACES or re.search(r'^Class: ?NONE',t,re.M):continue
     if slot&2:slot|=16
     if slot&512:slot|=1024
     if slot&32768:slot|=65536

@@ -1,5 +1,40 @@
 [
  {
+  "v": "0.1.236",
+  "at": "2027-01-01T21:09Z",
+  "new": [
+   "Gear: a small cross beside the name of a slot closes it, and no slot is chosen any more"
+  ]
+ },
+ {
+  "v": "0.1.235",
+  "at": "2027-01-01T21:05Z",
+  "new": [
+   "Gear: the boxes stand where the inventory of the game has them, so that one finds the same thing in the same place. The instruments of a bard and the bow of a ranger lie in the places for bags",
+   "Gear: two of the same can be worn where the game allows it, as two Singing Steel Bracers. 885 things were taken for LORE though they are not",
+   "Gear: 125 things that were missing, such as the Crafted Velium Battle Axe, the Fading Shadow Long Sword and the Sash of Infinite Blows, and the whole item window on 2,200 more",
+   "Gear: who searches in one slot also sees what goes in another, with its place: Breath of Harmony, for one, only goes in Primary"
+  ]
+ },
+ {
+  "v": "0.1.234",
+  "at": "2027-01-01T20:58Z",
+  "new": [
+   "The picture no longer freezes and goes black on a ladder: in Walk, climbing stopped everything at some of them, first seen on the way to the bank in Skyshrine",
+   "Should anything else ever go wrong in one picture, the map goes on with the next instead of standing still",
+   "The thin straight line in the sea around Iceclad Ocean and Erud's Crossing is gone",
+   "Gear: the search stays in one place right under the name of the slot, what one wears is shown below it, and an empty slot takes no room",
+   "Kunark, original look: no wood hangs in the air any more where a passage gives its ground to the next zone, as between the Dreadlands and Burning Woods"
+  ]
+ },
+ {
+  "v": "0.1.233",
+  "at": "2027-01-01T20:34Z",
+  "new": [
+   "The river runs free under the bridge between North and East Karana: a bank of earth lay across it, and grass came up through the boards"
+  ]
+ },
+ {
   "v": "0.1.232",
   "at": "2027-01-01T20:09Z",
   "new": [
