@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.241",
+  "at": "2027-01-01T21:55Z",
+  "new": [
+   "Live says aloud when one you have killed can be back, a minute before and when it is time. Voice turns it off",
+   "Live shows the damage a second of everybody in the fight, what the monster hit you for, and your last fights",
+   "Live: clocks for the raid monsters that are back after days, and a box to write the time yourself where we do not know it"
+  ]
+ },
+ {
   "v": "0.1.240",
   "at": "2027-01-01T21:51Z",
   "new": [
