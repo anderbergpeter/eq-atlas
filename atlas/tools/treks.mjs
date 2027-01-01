@@ -25,7 +25,7 @@ const TREKS = [
   ['Great Divide - Eastern Wastes' /* over the mountains, needs T=150 */, [-600, 1700], ['greatdivide:4500,99,1785', 'eastwastes:-6500,170,1769']],
   ['Halas, its lanes and courts', [-6, 40], ['halas:0,0,-15', 'halas:-50,0,-130', 'halas:-165,0,-397', 'halas:-374,0,-288', 'halas:-356,0,-354', 'halas:-50,0,-130', 'halas:50,0,-130', 'halas:346,0,-345', 'halas:449,0,-471']],
   ["Halas, up the stairs of Elona McMahon's house", [-6, 40], ['halas:-50,0,-130', 'halas:-150,2,-200', 'halas:-150,26,-200']],
-  ["Swamp of No Hope - Trakanon's Teeth", [-20, 220], ['trakanon:-3100,-400,184', 'trakanon:-3780,-345,-476', 'trakanon:-3780,-309,-796', 'trakanon:-4020,-279,-1036', 'trakanon:-4260,-234,-1276', 'trakanon:-4294,-214,-1552']], // round the hill over the game's own tunnel, to its mouth in Trakanon's Teeth
+  ["Swamp of No Hope - Trakanon's Teeth", [-20, 220], ['trakanon:-3100,-400,184', 'trakanon:-3286,-352,40', 'trakanon:-3466,-348,-156', 'trakanon:-3656,-346,-367', 'trakanon:-3780,-345,-476', 'trakanon:-3780,-309,-796', 'trakanon:-4020,-279,-1036', 'trakanon:-4260,-234,-1276', 'trakanon:-4294,-214,-1552']], // round the hill over the game's own tunnel, to its mouth in Trakanon's Teeth
 ];
 const FIND = String.raw`window.trek=async(from,to,o)=>{const W=atlas.walk,Z=atlas.W.zones,D=4,V3=W.p.constructor,wd=(q)=>new V3(q[1]+Z[q[0]].off[0],q[2]+Z[q[0]].y,q[3]+Z[q[0]].off[1]),S=wd(from),G=wd(to),oa=Z[from[0]],loc=(p)=>[p.x-oa.off[0],p.y-oa.y,p.z-oa.off[1]].map(v=>+v.toFixed(0)).join(' '),wait=async(x,z)=>{for(let k=0;!W.gather(x,z,8);k++){if(k>4000)return false;if(k%20===0)await new Promise(r=>setTimeout(r,0))}return true};
 W._gate=()=>{};W.glide=null;W.hold=false;const V=S.clone();
