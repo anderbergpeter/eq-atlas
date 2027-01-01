@@ -1,5 +1,15 @@
 [
  {
+  "v": "0.1.199",
+  "at": "2027-01-01T07:56Z",
+  "new": [
+   "Find from zone line, a yellow line to follow on foot, now also in the Temple of Veeshan, Veeshan's Peak, Sleeper's Tomb, the Temple of Solusek Ro, Dragon Necropolis and Nurga",
+   "Go there is only on a card when you have left the place, not when you are there already",
+   "Three dwarves in the Great Divide, and eighteen others on the brink of a cliff, stand on the ground instead of in the air or inside the hill",
+   "Western Wastes: no way out over the mountains round the corner in the far north"
+  ]
+ },
+ {
   "v": "0.1.198",
   "at": "2027-01-01T05:59Z",
   "new": [
