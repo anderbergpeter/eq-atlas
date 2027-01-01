@@ -1,5 +1,31 @@
 [
  {
+  "v": "0.1.212",
+  "at": "2027-01-01T13:18Z",
+  "new": [
+   "Levels also shows the dungeons under the land: Guk, Old Sebilis, Nagafen's Lair and 30 more, as if the ground were cut open, each room in the colour of those who live there. You still go in by the way in",
+   "Find from zone line in Kaladim, Neriak, High Keep and the Palace of Erudin, to everybody there, shopkeepers too"
+  ]
+ },
+ {
+  "v": "0.1.211",
+  "at": "2027-01-01T13:03Z",
+  "new": [
+   "Unique loot: last on the card of a zone stands what drops there and nowhere else. Point at a thing to see it, press it for the P99 wiki, press the name beside it to fly to the one that drops it",
+   "The way down to Old Sebilis: the ground no longer comes in through the walls and jumps about. The same in rooms in Skyfire, West Freeport and North Qeynos"
+  ]
+ },
+ {
+  "v": "0.1.210",
+  "at": "2027-01-01T12:39Z",
+  "new": [
+   "The lists of who lives in a zone show the level of each on the right",
+   "Gear: half elf men stand, walk and fight as elves do, no longer with their legs wide apart like a dwarf",
+   "Gear: classes and races are listed in the order of the alphabet",
+   "Things the P99 wiki says are not on Project 1999 are gone from Gear and from what monsters drop, among them Lyendlln's Lute"
+  ]
+ },
+ {
   "v": "0.1.209",
   "at": "2027-01-01T12:28Z",
   "new": [
