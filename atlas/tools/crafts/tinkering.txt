@@ -1,0 +1,32 @@
+# What players make with tinkering on Project 1999. How it is written: see common.py. The numbers are those of the recipes in the database of EQMacEmu, names and trivials those of the Project 1999 wiki.
+
+== Tools and small things | Toolbox, Deluxe Toolbox
+421 17 Firewater
+438 21 Gnomish Firework
+340 26 Animated Bait
+413 31 Collapsible Fishing Pole
+13505 50 Compass
+479 62 Mechanized Lockpicks
+423 68 Flameless Lantern
+497 75 Standard Bow Cam
+495 95 Spyglass
+496 102 Stalking Probe
+439 302 Gnomish Vanishing Device
+
+== To wear and to fight with | Toolbox, Deluxe Toolbox
+500 82 Thermal Cloak
+499 82 Telescopic Eyepatch
+491 122 Powered Gloves
+503 135 Tinkered Catapult = Firewater, Gears, Metal Twine, Shaped Ashwood Recurve Bow (hemp), Sprockets
+347 148 Aqualung
+492 175 Rebreather
+424 235 Footwarming Boots
+
+== Clockwork Watchman armor | Deluxe Toolbox
+393 207 Clockwork Watchman Bracer = Small Fine Plate Bracer, Cogs, Gnomish Bolts, Grease, Metal Fastening, Metal Twine, Sprockets, Mana Battery - Class Five, Glob of Tar
+391 212 Clockwork Watchman Boots
+400 212 Clockwork Watchman Helm
+398 227 Clockwork Watchman Greaves
+402 227 Clockwork Watchman Vambraces
+396 236 Clockwork Watchman Gauntlets
+13452 252 Clockwork Watchman Breastplate

@@ -1015,3 +1015,22 @@
 6529 ? Trooper's Pike
 6530 ? Trooper's Pike Head
 6585 ? Vambraces of Ro
+
+== Dyes for fine plate | Medium Clay Jar
+10874 0 Black Dye
+10875 0 Blue Dye
+10876 0 Brown Rust Dye
+10877 0 Dark Blue Dye
+10878 0 Dark Green Dye
+10879 0 Dark Red Dye
+10880 0 Dark Yellow Dye
+10881 0 Green Dye
+10882 0 Grey Dye
+10883 0 Light Blue Dye
+10884 0 Light Green Dye
+10885 0 Light Grey Dye
+10886 0 Light Red Dye
+10887 0 Light Yellow Dye
+10888 0 Red Dye
+10889 0 Red Rust Dye
+10890 0 Yellow Dye

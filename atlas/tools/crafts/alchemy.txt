@@ -1,0 +1,200 @@
+# What players make with alchemy on Project 1999. How it is written: see common.py. The numbers are those of the recipes in the database of EQMacEmu, names and trivials those of the Project 1999 wiki.
+# The Serpent's Drink is called Turtle's Drink in the database; the Birthwort is spelt Birthwart there.
+
+== Travel and help on the way | Medicine Bag
+1229 37 Blood of the Wolf = Birthwort, Fenugreek, Wolf Blood
+1383 42 Potion of Unlife Awareness
+1342 49 Potion of Aquatic Haunt
+1341 52 Potion of Antiweight
+1399 63 Serpent's Conviction
+1217 70 Ant's Potion
+1378 170 Potion of the Bone Field
+1379 170 Potion of the Frost
+1380 170 Potion of the Swamp
+
+== For the fight | Medicine Bag
+1314 52 Kilva's Blistering Flesh
+1409 63 Serpent's Drink
+1410 70 Vial of Tamed Mercury
+1374 ? Potion of Spirit Shield
+1349 131 Potion of Dulsehound
+1315 136 Kilva's Skin of Flame
+1377 156 Potion of Stinging Wort
+1215 170 Adrenaline Tap
+1354 170 Potion of Graveyard Dust
+
+== Cures and healing | Medicine Bag
+1363 37 Potion of Lesser Rejuvenation
+1367 49 Potion of Negation
+1283 57 Ethira's Poison Antidote
+1316 57 Kithar's Disease Treatment
+1370 103 Potion of Rejuvenation
+1301 107 Greater Potion of Negation
+1355 163 Potion of Greater Rejuvenation
+
+== Resistance | Medicine Bag
+1325 25 Minor Potion of Heat
+1322 27 Minor Null Potion
+1323 27 Minor Potion of Antibody
+1324 27 Minor Potion of Cold = Birthwort, Allspice
+1326 32 Minor Potion of Purity
+1329 90 Null Potion
+1340 90 Potion of Antibody
+1347 96 Potion of Cold = Birthwort, Allspice, Blue Vervain Bulb
+1358 96 Potion of Heat
+1369 103 Potion of Purity
+1294 156 Greater Null Potion
+1297 156 Greater Potion of Antibody
+1299 156 Greater Potion of Cold = Birthwort, Allspice, Valerian Root
+1300 156 Greater Potion of Heat
+1303 163 Greater Potion of Purity
+
+== Strength and the other stats | Medicine Bag
+1364 17 Potion of Lesser Stability
+1359 22 Potion of Lesser Accuracy = Birthwort, Fenugreek
+1360 22 Potion of Lesser Adroitness = Sage Leaf, Birthwort
+1361 22 Potion of Lesser Cohesion
+1362 22 Potion of Lesser Power
+1365 22 Potion of Lesser Vigor = Lucerne, Birthwort
+1346 76 Potion of Cohesion
+1376 76 Potion of Stability
+1385 76 Potion of Vigor = Lucerne, Birthwort, Blue Vervain Bulb
+1338 83 Potion of Accuracy = Birthwort, Fenugreek, Blue Vervain Bulb
+1339 83 Potion of Adroitness = Sage Leaf, Birthwort, Blue Vervain Bulb
+1368 83 Potion of Power
+1298 143 Greater Potion of Cohesion
+1304 143 Greater Potion of Stability
+1305 143 Greater Potion of Vigor = Lucerne, Birthwort, Valerian Root
+1295 150 Greater Potion of Accuracy = Birthwort, Fenugreek, Valerian Root
+1296 150 Greater Potion of Adroitness = Sage Leaf, Birthwort, Valerian Root
+1302 150 Greater Potion of Power
+
+== Dyes for fine plate | Medicine Bag
+1224 36 Black Extract
+1228 36 Black Extract
+1284 36 Evergreen Extract
+1312 36 Jack-O-Lantern Extract
+1331 36 Permafrost Extract
+1391 36 Red Rust Extract
+1395 36 Russet Extract
+1398 36 Sarcoscypha Extract
+
+== Bottles of 5 doses | Bearskin Potion Bag
+1081 0 5 Dose Adrenaline Tap
+1082 0 5 Dose Ant's Potion
+1088 0 5 Dose Blood of the Wolf
+1116 0 5 Dose Ethira's Poison Antidote
+1120 0 5 Dose Greater Null Potion
+1121 0 5 Dose Greater Potion of Accuracy
+1122 0 5 Dose Greater Potion of Antibody
+1123 0 5 Dose Greater Potion of Cohesion
+1124 0 5 Dose Greater Potion of Cold
+1125 0 5 Dose Greater Potion of Heat
+1126 0 5 Dose Greater Potion of Negation
+1127 0 5 Dose Greater Potion of Power
+1128 0 5 Dose Greater Potion of Purity
+1129 0 5 Dose Greater Potion of Stability
+1130 0 5 Dose Greater Potion of Vigor
+1136 0 5 Dose Kilva's Blistering Flesh
+1137 0 5 Dose Kilva's Skin of Flame
+1138 0 5 Dose Kithar's Disease Treatment
+1143 0 5 Dose Minor Null Potion
+1144 0 5 Dose Minor Potion of Antibody
+1145 0 5 Dose Minor Potion of Cold
+1146 0 5 Dose Minor Potion of Heat
+1147 0 5 Dose Minor Potion of Purity
+1151 0 5 Dose Null Potion
+1156 0 5 Dose Potion of Accuracy
+1157 0 5 Dose Potion of Adroitness
+1158 0 5 Dose Potion of Antibody
+1159 0 5 Dose Potion of Antiweight
+1160 0 5 Dose Potion of Aquatic Haunt
+1164 0 5 Dose Potion of Cohesion
+1165 0 5 Dose Potion of Cold
+1167 0 5 Dose Potion of Dulsehound
+1172 0 5 Dose Potion of Graveyard Dust
+1175 0 5 Dose Potion of Heat
+1176 0 5 Dose Potion of Lesser Accuracy
+1177 0 5 Dose Potion of Lesser Adroitness
+1178 0 5 Dose Potion of Lesser Cohesion
+1179 0 5 Dose Potion of Lesser Power
+1180 0 5 Dose Potion of Lesser Stability
+1181 0 5 Dose Potion of Lesser Vigor
+1182 0 5 Dose Potion of Negation
+1183 0 5 Dose Potion of Power
+1184 0 5 Dose Potion of Purity
+1185 0 5 Dose Potion of Rejuvenation
+1188 0 5 Dose Potion of Spirit Shield
+1190 0 5 Dose Potion of Stability
+1191 0 5 Dose Potion of Stinging Wort
+1198 0 5 Dose Potion of Unlife Awareness
+1200 0 5 Dose Potion of Vigor
+1192 0 5 Dose Potion of the Bone Field
+1193 0 5 Dose Potion of the Frost
+1195 0 5 Dose Potion of the Swamp
+1204 0 5 Dose Serpent's Conviction
+1206 0 5 Dose Serpent's Drink = 5 Serpent's Drink
+1207 0 5 Dose Vial of Tamed Mercury
+1209 0 5 Doses of Greater Adroitness
+1210 0 5 Doses of Greater Rejuvenation
+1211 0 5 Doses of Lesser Rejuvenation
+
+== Bottles of 10 doses | Bearskin Potion Bag
+949 0 10 Dose Adrenaline Tap
+950 0 10 Dose Ant's Potion
+956 0 10 Dose Blood of the Wolf
+984 0 10 Dose Ethira's Poison Antidote
+988 0 10 Dose Greater Null Potion
+989 0 10 Dose Greater Potion of Antibody
+990 0 10 Dose Greater Potion of Cohesion
+991 0 10 Dose Greater Potion of Cold
+992 0 10 Dose Greater Potion of Heat
+993 0 10 Dose Greater Potion of Negation
+994 0 10 Dose Greater Potion of Purity
+995 0 10 Dose Greater Potion of Vigor
+1001 0 10 Dose Kilva's Blistering Flesh
+1002 0 10 Dose Kilva's Skin of Flame
+1003 0 10 Dose Kithar's Disease Treatment
+1008 0 10 Dose Minor Null Potion
+1009 0 10 Dose Minor Potion of Antibody
+1010 0 10 Dose Minor Potion of Cold
+1011 0 10 Dose Minor Potion of Heat
+1012 0 10 Dose Minor Potion of Purity
+1016 0 10 Dose Null Potion
+1021 0 10 Dose Potion of Accuracy
+1022 0 10 Dose Potion of Adroitness
+1023 0 10 Dose Potion of Antibody
+1024 0 10 Dose Potion of Antiweight
+1025 0 10 Dose Potion of Aquatic Haunt
+1029 0 10 Dose Potion of Cohesion
+1030 0 10 Dose Potion of Cold
+1032 0 10 Dose Potion of Dulsehound
+1036 0 10 Dose Potion of Graveyard Dust
+1038 0 10 Dose Potion of Heat
+1039 0 10 Dose Potion of Lesser Accuracy
+1040 0 10 Dose Potion of Lesser Cohesion
+1041 0 10 Dose Potion of Lesser Power
+1042 0 10 Dose Potion of Lesser Stability
+1043 0 10 Dose Potion of Lesser Vigor
+1044 0 10 Dose Potion of Negation
+1045 0 10 Dose Potion of Power
+1046 0 10 Dose Potion of Purity
+1047 0 10 Dose Potion of Rejuvenation
+1051 0 10 Dose Potion of Spirit Shield
+1053 0 10 Dose Potion of Stability
+1054 0 10 Dose Potion of Stinging Wort
+1059 0 10 Dose Potion of Unlife Awareness
+1061 0 10 Dose Potion of Vigor
+1055 0 10 Dose Potion of the Bone Field
+1056 0 10 Dose Potion of the Frost
+1057 0 10 Dose Potion of the Swamp
+1065 0 10 Dose Serpent's Conviction
+1068 0 10 Dose Serpent's Drink = 10 Serpent's Drink
+1069 0 10 Dose Vial of Tamed Mercury
+1072 0 10 Doses of Greater Accuracy
+1073 0 10 Doses of Greater Adroitness
+1074 0 10 Doses of Greater Power
+1075 0 10 Doses of Greater Rejuvenation
+1076 0 10 Doses of Greater Stability
+1078 0 10 Doses of Lesser Adroitness
+1079 0 10 Doses of Lesser Rejuvenation

@@ -1,5 +1,45 @@
 [
  {
+  "v": "0.1.211",
+  "at": "2027-01-01T13:03Z",
+  "new": [
+   "Unique loot: last on the card of a zone stands what drops there and nowhere else. Point at a thing to see it, press it for the P99 wiki, press the name beside it to fly to the one that drops it",
+   "The way down to Old Sebilis: the ground no longer comes in through the walls and jumps about. The same in rooms in Skyfire, West Freeport and North Qeynos"
+  ]
+ },
+ {
+  "v": "0.1.210",
+  "at": "2027-01-01T12:39Z",
+  "new": [
+   "The lists of who lives in a zone show the level of each on the right",
+   "Gear: half elf men stand, walk and fight as elves do, no longer with their legs wide apart like a dwarf",
+   "Gear: classes and races are listed in the order of the alphabet",
+   "Things the P99 wiki says are not on Project 1999 are gone from Gear and from what monsters drop, among them Lyendlln's Lute"
+  ]
+ },
+ {
+  "v": "0.1.209",
+  "at": "2027-01-01T12:28Z",
+  "new": [
+   "A click on a neighbour under From here you can reach flies straight to that zone",
+   "A click while you walk no longer opens the card of the zone",
+   "Houses and towers no longer flicker in the original graphics, in all of Faydwer",
+   "The glowing boxes that hung in the dark outside 18 dungeons are gone",
+   "Yellow lines to everybody, shopkeepers too, in both halves of Kaladim, all three of Neriak, High Keep and Erudin Palace. Find from zone line stays where the line begins",
+   "Recipes of the last crafts: fletching, alchemy, poison, tinkering, pottery, baking, spell research and fishing",
+   "Gear: 1,210 things players make, and Put on the best of everything is always there, also when you have picked a slot"
+  ]
+ },
+ {
+  "v": "0.1.208",
+  "at": "2027-01-01T12:11Z",
+  "new": [
+   "Walking in the original graphics no longer stops and starts: textures and people are made ready beside the picture, not in the middle of it",
+   "Walls at the edge of a zone no longer flicker in the original graphics, in all of Faydwer",
+   "Walk in a dungeon or a plane always begins where one zones in, however you got there and however close you had zoomed. After you go to somebody it begins in front of them"
+  ]
+ },
+ {
   "v": "0.1.207",
   "at": "2027-01-01T11:23Z",
   "new": [

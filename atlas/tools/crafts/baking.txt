@@ -1,0 +1,172 @@
+# What players make with baking on Project 1999. How it is written: see common.py. The numbers are those of the recipes in the database of EQMacEmu, names and trivials those of the Project 1999 wiki.
+
+== Dough, bread and chocolate, in a mixing bowl | Mixing Bowl
+1816 17 Clump of Dough
+2383 95 White Chocolate
+
+== Dough, bread and chocolate | Oven, Spit, Mixing Bowl
+2389 95 Winter Chocolate
+
+== Dough, bread and chocolate | Oven, Spit
+2067 115 Loaf of Bread
+
+== Cookies, muffins and sweets | Oven, Spit
+1526 46 Batwing Crunchies
+1635 46 Bixie Crunchies
+2393 46 Wooly Spider Crunchies
+1695 88 Candied Spider
+1834 102 Cookies
+2213 102 Sea Green Cookies
+1484 115 Animal Shaped Cookie
+1487 115 Barbarian Shaped Cookie
+1941 115 Gnome Shaped Cookie
+2349 115 Troll Shaped Cookie
+1828 135 Cobalt Cup Cakes
+1842 135 Cup Cakes
+2088 135 Muffin
+1999 142 Hot Cross Buns
+1791 148 Chocolate Cookies
+2384 148 White Chocolate Cookies
+1806 155 Chocolate Muffins
+
+== Cookies, muffins and sweets, in a mixing bowl | Mixing Bowl
+1798 126 Chocolate Marr Cherries
+2173 202 Pixie Powder Cinnesticks
+
+== Cookies, muffins and sweets | Oven, Spit, Mixing Bowl
+2386 155 White Chocolate Muffins
+
+== Cakes and pies | Oven, Spit
+1634 15 Birthday Cake Slice
+2382 115 Wedding Cake Slice
+2178 135 Pound Cake
+1623 142 Beetle Eye Pie
+1628 142 Berry Pie
+1892 142 Fruit Pie
+2076 142 Meat Pie
+1527 142 Batwing Pie
+2194 142 Rat Ear Turnovers
+2366 142 Vegetable Pie
+2381 157 Wedding Cake
+1633 162 Birthday Cake
+
+== Sandwiches | Oven, Spit
+2197 26 Rat Sandwich
+2210 26 Scorpion Sandwich
+1529 31 Bear Sandwich
+2071 31 Mammoth Sandwich
+2391 31 Wolf Sandwich
+2193 36 Rat Ear Sandwich
+
+== Fish and sea food | Oven, Spit
+1698 82 Carp Fillets
+1810 82 Chub Fillets
+1811 82 Chub Fillets
+1881 82 Fish Fillets
+2168 82 Pike Fillets
+2169 82 Pike Fillets
+2200 82 Salmon Fillets
+2201 82 Salmon Fillets
+2215 82 Shark Fillet
+2216 82 Shark Fillet
+2350 82 Trout Fillets
+2351 82 Trout Fillets
+2352 82 Trout Fillets
+2205 88 Salty Whitefish Fillets
+2263 95 Smoked Shark
+2127 102 Orange Flavored Cod
+2367 115 Vegetable Roughy
+1701 128 Caynar Nut Stuffed Trout
+1702 128 Caynar Nut Stuffed Trout
+1703 128 Caynar Nut Stuffed Trout
+1704 128 Caynar Nut Stuffed Trout
+1888 135 Fish Rolls
+2219 135 Shark Rolls
+2089 142 Muskie Marinade
+2198 142 Rolled Cutlassfish
+
+== Fish and sea food, in an oven | Oven
+2220 180 Shellcracker's Seaside Salad
+
+== Steaks and kabobs | Oven, Spit
+2196 26 Rat Kabobs
+1530 41 Bear Steaks
+1933 41 Gator Steaks
+2014 41 Kobold Steaks
+2061 41 Lion Steaks
+2072 41 Mammoth Steaks
+2073 41 Mammoth Steaks
+2192 41 Raptor Steak
+2278 41 Snake Steak
+2392 41 Wolf Steaks
+1939 56 Gnome Kabobs
+2066 56 Lizard-on-a-Stick
+10098 75 Yakman Steak
+10099 75 Yakman Steak
+1932 135 Gator Rolls
+1890 142 Frost Giant Steak
+1891 142 Frost Giant Steak
+2326 142 Storm Giant Steak
+2327 142 Storm Giant Steak
+1846 242 Dragon Steaks
+
+== Braised, blackened and smoked | Oven, Spit
+1858 21 Edible Goo
+1855 36 Dwarf Chops
+2000 56 Hot-N-Spicy Toelings
+1636 62 Blackened Panther
+1638 62 Blackened TeirDal
+1532 68 Beer Braised Bear
+1533 68 Beer Braised Gator
+1535 68 Beer Braised Lion
+1539 68 Beer Braised Mammoth
+1540 68 Beer Braised Mammoth
+1541 68 Beer Braised Rat
+1543 68 Beer Braised Wolf
+1544 68 Beer Braised Wolf
+2274 95 Smoked Wood Elf
+1874 115 Elven Veal
+
+== Soup and stew | Oven, Spit
+1885 68 Fish Head Soup
+2184 68 Rabbit Stew
+2368 68 Vegetable Soup
+
+== Pickled | Oven, Spit
+2141 51 Pickled Bixie
+2150 51 Pickled Froglok
+2153 51 Pickled Gator
+2156 51 Pickled Lizard
+2160 51 Pickled Troll
+2276 51 Snake Pickles
+2145 75 Pickled Drake
+2164 75 Pickled Wurm
+2166 75 Pickled Wyvern
+2221 75 Sifaye Pickles
+2222 75 Siren Pickles
+2151 88 Pickled Frost Giant
+2158 88 Pickled Storm Giant
+2148 95 Pickled Faun
+2162 108 Pickled Unicorn
+2143 115 Pickled Dragon
+
+== For the Coldain prayer shawl | Oven, Spit
+2207 26 Saucy Bearmeat
+1889 68 Frost Bunny Stew
+2279 122 Snow Griffin Souffle
+
+== For the Coldain prayer shawl, in a mixing bowl | Mixing Bowl
+2358 51 Tundrabear Sandwich
+2208 63 Saucy Bunnymeat
+2324 82 Spicy Ulthork Meat
+
+== For the Coldain prayer shawl, in an oven | Oven
+2359 95 Ulthork Meat Pie
+
+== For other quests | Oven, Spit
+2325 21 Spine Poison Extract
+13107 142 Rat Ear Pie
+
+== For other quests, in a mixing bowl | Mixing Bowl
+2360 28 Uncooked Rat Ear Pie
+2361 28 Uncooked Rat Ear Pie
