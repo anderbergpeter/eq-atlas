@@ -73,6 +73,7 @@ The ways of the yellow lines are found with `node atlas/tools/ways.mjs <zone>`: 
 | `structs.mjs`, `webp.mjs` | Cities, buildings, dungeons and planes |
 | `seat.mjs` | Sets buildings and objects down on the finished ground |
 | `clear.mjs` | Removes trees that grow through buildings, and makes those smaller that reach into one with their branches. Run it after every change to the land, the trees or the houses: a second run must find none |
+| `treeshape.mjs` | For `clear.mjs`: the trees as the page draws them, twig by twig, against the walls and roofs |
 | `measure.mjs` | Measures buildings on a grid: walls, roofs, floors and materials |
 | `simplify.mjs` | Removes points that are not needed on flat surfaces |
 | `unrest.mjs` | The manor, the hedge maze and the tunnel of the Estate of Unrest |
