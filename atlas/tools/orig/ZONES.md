@@ -28,7 +28,7 @@ zones there are. Run a lot in the background.
 Two sessions beside each other need a run folder each, and `PORT` and `CDP` at least 10 apart, for instance `PORT=8161 CDP=9971`. Give them two jobs each: the computer is to run four
 processes at the most, and one browser each.
 
-A new worktree has no `atlas/world`: give `NORRATH_TMP` the folder of one that has it. It is only read. The script stops at once if a zone lies elsewhere there than in the atlas, and says
+A new worktree has no `atlas/world`: give `NORRATH_TMP` the folder of one that has it. Nothing is changed there; the tools only leave small files of their own (`*.foot`, `core.*`) to be faster the next time. The script stops at once if a zone lies elsewhere there than in the atlas, and says
 which: after a zone has been moved only the one who moved it has the right folder.
 
 ## What it does
