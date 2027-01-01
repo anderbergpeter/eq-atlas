@@ -19,8 +19,9 @@ for n,k in (('Metal Bits',2),('Folded Sheet of Brellium',1),('Silvered Throwing 
     r=next(r for r in c.recipes if r['item']==n);r.pop('makes',0)
     if k>1:r['makes']=k
 c.out['Imbued Dwarven Battle Shield']=23383 # has the name of the plain one in the database
-# two the database has not, with the numbers of their item windows on the wiki
-WINDOWS={'Platinum Full Plate Collar':{'kind':'armor','pic':c.I[c.out['Gold Full Plate Collar']]['icon'],'lines':['Slot: NECK','AC: 9','WT: 4.5  Size: SMALL','Class: WAR CLR PAL SHD BRD','Race: HUM BAR ERU HEF']},
+# three the database has not, with the numbers of their item windows on the wiki
+WINDOWS={'Tarnished Halberd':{'kind':'blade','pic':c.ids['rusty halberd'][0]['icon'],'lines':['Slot: PRIMARY','Skill: 2H Slashing Atk Delay: 55','DMG: 11','WT: 14.0  Size: GIANT','Class: WAR PAL RNG SHD','Race: ALL except IKS']},
+ 'Platinum Full Plate Collar':{'kind':'armor','pic':c.I[c.out['Gold Full Plate Collar']]['icon'],'lines':['Slot: NECK','AC: 9','WT: 4.5  Size: SMALL','Class: WAR CLR PAL SHD BRD','Race: HUM BAR ERU HEF']},
  'Platinum Full Splinted Cloak':{'kind':'cloak','pic':c.I[c.out['Gold Full Splinted Cloak']]['icon'],'lines':['Slot: BACK','AC: 14','WT: 6.5  Size: LARGE','Class: WAR CLR PAL SHD BRD','Race: HUM BAR ERU HEF']}}
 WIKI={'Enchanted Block of Brellium':{'weight':180},'Antonian Javelin':{'slots':2048|2097152}} # where the wiki shows other numbers
 # an enchanter makes the magical metal out of the plain one
