@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.224",
+  "at": "2027-01-01T17:43Z",
+  "new": [
+   "The map starts several times faster in Firefox",
+   "Gear: “Put on the best of everything” weighs two slots against each other: a staff against a weapon and something in the other hand, and an item that fits in two places goes where it does most good"
+  ]
+ },
+ {
   "v": "0.1.223",
   "at": "2027-01-01T17:24Z",
   "new": [
