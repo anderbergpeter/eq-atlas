@@ -34,7 +34,7 @@ which: after a zone has been moved only the one who moved it has the right folde
 ## What it does
 
 1. **houses**: `tools/eq/structs.mjs`, `houses.mjs`, `glow.mjs`. 2. **pairs**: `pairs.mjs`. 3. **ground**: `ground.mjs`, twice, since the seams look at the neighbours, then `flicker.mjs`.
-4. **trees**: `trees.mjs`. The people and skies of the whole world once in each run. 5. **check**: `floors.mjs`, `torn.mjs` and `steps.mjs`, for the table only.
+4. **trees**: `trees.mjs`. It reads the finished ground: a tree with nothing under its trunk is left out (`HUNG=1` tells which), so it comes after the ground of the zone and of its neighbours. The people and skies of the whole world once in each run. 5. **check**: `floors.mjs`, `torn.mjs` and `steps.mjs`, for the table only.
 6. **look**: the page with these files laid over the finished ones. Three pictures (from above; on foot near the first way in; where the most people stand), three seconds of walking, and all errors of the page.
 7. **stand**: `stand.mjs` over the lot in the original look, and over the whole world as the site will have it, where a finished zone meets one that is not.
 
@@ -47,7 +47,7 @@ node tools/orig/zones.mjs orig-antonica serve                          the page 
 node tools/orig/zones.mjs orig-antonica merge <an atlas/orig>          put those that are ready among the finished ones
 ```
 
-By hand the order is the same: after `houses.mjs` always `glow.mjs` and `pairs.mjs`, or the order of the faces is lost. `again houses` also forgets what was built on it. After a change in `ground.mjs`: `again ground`. After one in `structs.mjs`: `again houses,ground`, since the ground is what the houses leave. After one in `js/`: `again look,stand`.
+By hand the order is the same: after `houses.mjs` always `glow.mjs` and `pairs.mjs`, or the order of the faces is lost. `again houses` also forgets what was built on it. After a change in `ground.mjs`: `again ground`, which forgets the trees too. After one in `structs.mjs`: `again houses,ground`, since the ground is what the houses leave. After one in `js/`: `again look,stand`.
 
 `merge` is for the one who publishes. It copies only zones that are ready, writes the lists anew with the others left as they are, and gives a picture another name where the folder has another
 one under the same. It prints the line for `data/original.json`. The zones of the lot are added there in the pull request.
