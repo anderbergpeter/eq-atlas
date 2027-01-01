@@ -1,0 +1,496 @@
+# What players make with tailoring on Project 1999. How it is written: see common.py. The numbers are those of the recipes in the database of EQMacEmu, names and trivials those of the Project 1999 wiki.
+# A container * means: those of the database that are in the game. A trivial 0 means that it cannot fail. One of which the wiki only says "more than" or "less than" is a ? here.
+
+== Silk, thread and skins | *
+3187 15 Silk Swatch
+2539 15 Crystalline Silk Swatch
+3188 15 Silk Thread
+3183 21 Silk Bandage
+3185 26 Silk Cord
+2876 31 Leather Padding
+2875 31 Leather Padding
+2874 31 Leather Padding
+2529 51 Crystalline Silk Fiber
+2915 15 Medium Quality Wolf Skin
+2913 15 Medium Quality Cat Pelt
+2912 15 Medium Quality Bear Skin
+2904 15 Low Quality Wolf Skin
+2902 15 Low Quality Cat Pelt
+2901 15 Low Quality Bear Skin
+3103 15 Ruined Wolf Pelt
+3102 15 Ruined Cat Pelt
+3101 15 Ruined Bear Pelt
+2720 ? Ice Silk Swatch
+
+== Bags, quivers and a whip | *
+3381 26 Tailored Wrist Pouch
+3379 31 Tailored Small Bag
+3377 36 Tailored Large Belt Pouch
+3374 41 Tailored Large Bag
+13634 68 Bearskin Potion Bag
+2686 88 Hand Made Backpack
+3378 115 Tailored Quiver
+2616 222 Fleeting Quiver
+3373 36 Tailor-made Whip
+3372 36 Tailor-made Whip
+
+== Patchwork and tattered leather, small | Small Sewing Kit, Large Sewing Kit, Loom
+3253 26 Small Tattered Belt
+3224 26 Small Patchwork Boots
+3258 26 Small Tattered Skullcap
+3225 26 Small Patchwork Cloak
+3254 26 Small Tattered Gloves
+3255 26 Small Tattered Gorget
+3256 26 Small Tattered Mask
+3226 26 Small Patchwork Pants
+3257 26 Small Tattered Shoulderpads
+3227 26 Small Patchwork Sleeves
+3228 26 Small Patchwork Tunic
+3259 26 Small Tattered Wristbands
+
+== Patchwork and tattered leather, medium | Small Sewing Kit, Large Sewing Kit, Loom
+3382 26 Tattered Belt
+2978 26 Patchwork Boots
+3399 26 Tattered Skullcap
+2979 26 Patchwork Cloak
+3383 26 Tattered Gloves
+3384 26 Tattered Gorget
+3397 26 Tattered Mask
+2980 26 Patchwork Pants
+3398 26 Tattered Shoulderpads
+2981 26 Patchwork Sleeves
+2982 26 Patchwork Tunic
+3400 26 Tattered Wristbands
+
+== Patchwork and tattered leather, large | Small Sewing Kit, Large Sewing Kit, Loom
+2859 26 Large Tattered Belt
+2829 26 Large Patchwork Boots
+2864 26 Large Tattered Skullcap
+2830 26 Large Patchwork Cloak
+2860 26 Large Tattered Gloves
+2861 26 Large Tattered Gorget
+2862 26 Large Tattered Mask
+2831 26 Large Patchwork Pants
+2863 26 Large Tattered Shoulderpads
+2832 26 Large Patchwork Sleeves
+2833 26 Large Patchwork Tunic
+2865 26 Large Tattered Wristbands
+
+== Raw silk armor | Small Sewing Kit, Large Sewing Kit, Loom
+3018 36 Raw Silk Sash
+3017 36 Raw Silk Sandals
+3012 36 Raw Silk Headband
+3009 36 Raw Silk Cloak
+3011 36 Raw Silk Gloves
+3010 36 Raw Silk Collar
+3015 36 Raw Silk Mask
+3013 36 Raw Silk Leggings
+3014 36 Raw Silk Mantle
+3019 36 Raw Silk Sleeves
+3016 36 Raw Silk Robe
+3020 36 Raw Silk Wristbands
+
+== Studded leather, small | Large Sewing Kit, Loom
+3241 56 Small Studded Belt
+3242 56 Small Studded Boots
+3249 56 Small Studded Skullcap
+3243 56 Small Studded Cloak
+3244 56 Small Studded Gloves
+3245 56 Small Studded Gorget
+3247 56 Small Studded Mask
+3246 56 Small Studded Leggings
+3248 56 Small Studded Shoulderpads
+3250 56 Small Studded Sleeves
+3251 56 Small Studded Tunic
+3252 56 Small Studded Wristbands
+
+== Studded leather, medium | Large Sewing Kit, Loom
+3331 56 Studded Belt
+3332 56 Studded Boots
+3351 56 Studded Skullcap
+3333 56 Studded Cloak
+3334 56 Studded Gloves
+3335 56 Studded Gorget
+3349 56 Studded Mask
+3348 56 Studded Leggings
+3350 56 Studded Shoulderpads
+3352 56 Studded Sleeves
+3353 56 Studded Tunic
+3354 56 Studded Wristbands
+
+== Studded leather, large | Large Sewing Kit, Loom
+2847 56 Large Studded Belt
+2848 56 Large Studded Boots
+2855 56 Large Studded Skullcap
+2849 56 Large Studded Cloak
+2850 56 Large Studded Gloves
+2851 56 Large Studded Gorget
+2853 56 Large Studded Mask
+2852 56 Large Studded Leggings
+2854 56 Large Studded Shoulderpads
+2856 56 Large Studded Sleeves
+2857 56 Large Studded Tunic
+2858 56 Large Studded Wristbands
+
+== Cured silk armor, for monks | Small Sewing Kit, Large Sewing Kit, Loom
+2564 82 Cured Silk Sash
+2563 82 Cured Silk Sandals
+2559 82 Cured Silk Headband
+2555 82 Cured Silk Cloak
+2558 82 Cured Silk Handwraps
+2556 82 Cured Silk Collar
+2562 82 Cured Silk Mask
+2560 82 Cured Silk Leggings
+2561 82 Cured Silk Mantle
+2565 82 Cured Silk Sleeves
+2557 82 Cured Silk Gi
+2566 82 Cured Silk Wristbands
+
+== Reinforced leather, small | Small Sewing Kit, Large Sewing Kit, Loom
+3229 108 Small Reinforced Belt
+3230 108 Small Reinforced Boots
+3237 108 Small Reinforced Skullcap
+3231 108 Small Reinforced Cloak
+3232 108 Small Reinforced Gloves
+3233 108 Small Reinforced Gorget
+3235 108 Small Reinforced Mask
+3234 108 Small Reinforced Leggings
+3236 108 Small Reinforced Shoulderpads
+3238 108 Small Reinforced Sleeves
+3239 108 Small Reinforced Tunic
+3240 108 Small Reinforced Wristbands
+
+== Reinforced leather, medium | Small Sewing Kit, Large Sewing Kit, Loom
+3021 108 Reinforced Belt
+3022 108 Reinforced Boots
+3041 108 Reinforced Skullcap
+3023 108 Reinforced Cloak
+3024 108 Reinforced Gloves
+3025 108 Reinforced Gorget
+3039 108 Reinforced Mask
+3038 108 Reinforced Leggings
+3040 108 Reinforced Shoulderpads
+3042 108 Reinforced Sleeves
+3043 108 Reinforced Tunic
+3044 108 Reinforced Wristbands
+
+== Reinforced leather, large | Small Sewing Kit, Large Sewing Kit, Loom
+2834 108 Large Reinforced Belt
+2835 108 Large Reinforced Boots
+2842 108 Large Reinforced Skullcap
+2836 108 Large Reinforced Cloak
+2837 108 Large Reinforced Gloves
+2838 108 Large Reinforced Gorget
+2840 108 Large Reinforced Mask
+2839 108 Large Reinforced Leggings
+2841 108 Large Reinforced Shoulderpads
+2843 108 Large Reinforced Sleeves
+2844 108 Large Reinforced Tunic
+2845 108 Large Reinforced Wristbands
+
+== Wu's Fighting armor, for monks | Large Sewing Kit, Loom
+3522 88 Wu's Fighting Gauntlets
+3521 124 Wu's Fighting Collar
+3526 128 Wu's Fighting Sash
+3524 135 Wu's Fighting Mask
+3530 135 Wu's Fighting Wristbands
+3519 142 Wu's Fighting Cap
+3523 142 Wu's Fighting Mantle
+3529 142 Wu's Fighting Slippers
+3528 151 Wu's Fighting Sleeves
+
+== Wu's Fighting armor, on a loom | Loom
+3520 135 Wu's Fighting Cloak
+3525 155 Wu's Fighting Pantaloons
+3527 158 Wu's Fighting Shirt
+
+== Crystalline silk armor | Large Sewing Kit, Coldain Tanners Kit, Loom
+2528 102 Crystalline Silk Collar
+2535 102 Crystalline Silk Sash
+2527 108 Crystalline Silk Cloak
+2532 108 Crystalline Silk Mask
+2540 108 Crystalline Silk Wristbands
+2526 115 Crystalline Silk Cap
+2538 115 Crystalline Silk Slippers
+2531 118 Crystalline Silk Mantle
+2530 124 Crystalline Silk Gloves
+2537 124 Crystalline Silk Sleeves
+2534 128 Crystalline Silk Pantaloons
+2536 131 Crystalline Silk Shirt
+
+== Ice silk armor | Large Sewing Kit, Coldain Tanners Kit, Loom
+2712 275 Ice Silk Choker
+2721 282 Ice Silk Veil
+2718 288 Ice Silk Sash
+2710 295 Ice Silk Bracelet
+2709 302 Ice Silk Amice
+2711 308 Ice Silk Cap
+2715 315 Ice Silk Lined Shoes
+2713 322 Ice Silk Cloak
+2714 328 Ice Silk Gloves
+2719 328 Ice Silk Sleeves
+2716 335 Ice Silk Pantaloons
+2717 335 Ice Silk Robe = 3 Ice Silk Swatch, Tunic Pattern, Platinum Thread, Vial of Purified Mana
+
+== Velious furs | Coldain Tanners Kit
+2967 268 Othmir Fur Moccasins
+2965 262 Othmir Fur Cap
+2966 295 Othmir Fur Cloak
+2703 282 Holgresh Fur Moccasins
+2701 268 Holgresh Fur Cap
+2702 322 Holgresh Fur Cloak
+3488 275 Velium Hound Fur Moccasins
+3486 268 Velium Hound Fur Cap
+3487 322 Velium Hound Fur Cloak
+3489 322 Velium Mastodon Fur Cloak
+
+== Cobalt drake leather | Coldain Tanners Kit
+2508 335 Cobalt Drake Belt
+2509 335 Cobalt Drake Boots
+2516 335 Cobalt Drake Skullcap
+2510 335 Cobalt Drake Cloak
+2511 335 Cobalt Drake Gloves
+2512 335 Cobalt Drake Gorget
+2514 335 Cobalt Drake Mask
+2513 335 Cobalt Drake Leggings
+2515 335 Cobalt Drake Shoulderpads
+2517 335 Cobalt Drake Sleeves
+2518 335 Cobalt Drake Tunic
+2519 335 Cobalt Drake Wristbands
+
+== Black pantherskin, for monks | Coldain Tanners Kit
+2456 335 Black Pantherskin Belt
+2457 335 Black Pantherskin Boots
+2464 335 Black Pantherskin Skullcap
+2458 335 Black Pantherskin Cloak
+2459 335 Black Pantherskin Gloves
+2460 335 Black Pantherskin Gorget
+2462 335 Black Pantherskin Mask
+2461 335 Black Pantherskin Leggings
+2463 335 Black Pantherskin Shoulderpads
+2465 335 Black Pantherskin Sleeves
+2466 335 Black Pantherskin Tunic
+2467 335 Black Pantherskin Wristbands
+
+== Tigeraptor, for rangers | Coldain Tanners Kit
+3403 335 Tigeraptor Belt
+3404 335 Tigeraptor Boots
+3411 335 Tigeraptor Skullcap
+3405 335 Tigeraptor Cloak
+3406 335 Tigeraptor Gloves
+3407 335 Tigeraptor Gorget
+3409 335 Tigeraptor Mask
+3408 335 Tigeraptor Leggings
+3410 335 Tigeraptor Shoulderpads
+3412 335 Tigeraptor Sleeves
+3413 335 Tigeraptor Tunic
+3414 335 Tigeraptor Wristbands
+
+== Haze panther, for rogues | Coldain Tanners Kit
+2688 335 Haze Panther Belt
+2689 335 Haze Panther Boots
+2696 335 Haze Panther Skullcap
+2690 335 Haze Panther Cloak
+2691 335 Haze Panther Gloves
+2692 335 Haze Panther Gorget
+2694 335 Haze Panther Mask
+2693 335 Haze Panther Leggings
+2695 335 Haze Panther Shoulderpads
+2697 335 Haze Panther Sleeves
+2698 335 Haze Panther Tunic
+2699 335 Haze Panther Wristbands
+
+== Arctic wyvern, for shamans | Coldain Tanners Kit
+2435 335 Arctic Wyvern Belt
+2436 335 Arctic Wyvern Boots
+2443 335 Arctic Wyvern Skullcap
+2437 335 Arctic Wyvern Cloak
+2438 335 Arctic Wyvern Gloves
+2439 335 Arctic Wyvern Gorget
+2441 335 Arctic Wyvern Mask
+2440 335 Arctic Wyvern Leggings
+2442 335 Arctic Wyvern Shoulderpads
+2444 335 Arctic Wyvern Sleeves
+2445 335 Arctic Wyvern Tunic
+2446 335 Arctic Wyvern Wristbands
+
+== Wood elf, mithril studded | Fier`Dal Sewing Kit
+10106 108 Mithril Studded Mask
+10108 108 Mithril Studded Skullcap
+10104 108 Mithril Studded Gorget
+10107 108 Mithril Studded Shoulderpads
+10111 108 Mithril Studded Wristbands
+10100 108 Mithril Studded Belt
+10109 108 Mithril Studded Sleeves
+10103 108 Mithril Studded Gloves
+10101 108 Mithril Studded Boots
+10110 108 Mithril Studded Tunic
+10102 108 Mithril Studded Cloak
+10105 108 Mithril Studded Leggings
+
+== Wood elf, imbued mithril studded | Fier`Dal Sewing Kit
+13255 122 Imbued Mithril Studded Mask
+13256 122 Imbued Mithril Studded Skullcap
+13252 122 Imbued Mithril Studded Gorget
+13254 122 Imbued Mithril Studded Mantle
+10124 122 Imbued Mithril Studded Bracer
+10113 122 Imbued Mithril Studded Belt
+13257 122 Imbued Mithril Studded Sleeves
+10116 122 Imbued Mithril Studded Gloves
+10114 122 Imbued Mithril Studded Boots
+13258 122 Imbued Mithril Studded Tunic
+10115 122 Imbued Mithril Studded Cloak
+13253 122 Imbued Mithril Studded Leggings
+
+== Wood elf, mithril reinforced | Fier`Dal Sewing Kit
+10135 215 Mithril Reinforced Mask
+10137 215 Mithril Reinforced Skullcap
+10133 215 Mithril Reinforced Gorget
+10136 215 Mithril Reinforced Shoulderpads
+10140 215 Mithril Reinforced Wristbands
+10129 215 Mithril Reinforced Belt
+10138 215 Mithril Reinforced Sleeves
+10132 215 Mithril Reinforced Gloves
+10130 215 Mithril Reinforced Boots
+10139 215 Mithril Reinforced Tunic
+10131 215 Mithril Reinforced Cloak
+10134 215 Mithril Reinforced Leggings
+
+== Wood elf, imbued mithril reinforced | Fier`Dal Sewing Kit
+2730 228 Imbued Mithril Reinforced Mask
+2731 228 Imbued Mithril Reinforced Skullcap
+2727 228 Imbued Mithril Reinforced Gorget
+2729 228 Imbued Mithril Reinforced Mantle
+2724 228 Imbued Mithril Reinforced Bracer
+2722 228 Imbued Mithril Reinforced Belt
+2732 228 Imbued Mithril Reinforced Sleeves
+2726 228 Imbued Mithril Reinforced Gloves
+2723 228 Imbued Mithril Reinforced Boots
+2733 228 Imbued Mithril Reinforced Tunic
+2725 228 Imbued Mithril Reinforced Cloak
+2728 228 Imbued Mithril Reinforced Leggings
+
+== Erudite, steelsilk | Erudite Sewing Kit
+3401 15 Terrorantula Swatch
+3286 ? Steelsilk Mask
+3285 ? Steelsilk Helm
+3282 ? Steelsilk Collar
+13262 ? Steelsilk Pauldron
+13260 ? Steelsilk Bracers
+13264 ? Steelsilk Waistband
+13263 ? Steelsilk Vambraces
+3283 ? Steelsilk Gauntlets
+13259 ? Steelsilk Boots
+3281 ? Steelsilk Breastplate
+13261 ? Steelsilk Cloak
+3284 ? Steelsilk Greaves
+
+== Erudite, imbued steelsilk | Erudite Sewing Kit
+2756 ? Imbued Steelsilk Mask (Cazic Thule)
+2753 ? Imbued Steelsilk Helm (Cazic Thule)
+2744 ? Imbued Steelsilk Collar (Cazic Thule)
+2759 ? Imbued Steelsilk Pauldron (Cazic Thule)
+13266 ? Imbued Steelsilk Bracers (Cazic Thule)
+13265 ? Imbued Steelsilk Bracers (Prexus) = Terrorantula Swatch, Wristband Pattern, Platinum Thread, Vial of Purified Mana, Imbued Black Pearl
+2765 ? Imbued Steelsilk Waistband (Cazic Thule)
+2762 ? Imbued Steelsilk Vambraces (Cazic Thule)
+2747 ? Imbued Steelsilk Gauntlets (Cazic Thule)
+2735 ? Imbued Steelsilk Boots (Cazic Thule)
+2738 ? Imbued Steelsilk Breastplate (Cazic Thule)
+2741 ? Imbued Steelsilk Cloak (Cazic Thule)
+2750 ? Imbued Steelsilk Greaves (Cazic Thule)
+2755 ? Imbued Steelsilk Mask (Quellious)
+2752 ? Imbued Steelsilk Helm (Quellious)
+2743 ? Imbued Steelsilk Collar (Quellious)
+2758 ? Imbued Steelsilk Pauldron (Quellious)
+13267 ? Imbued Steelsilk Bracers (Quellious)
+2764 ? Imbued Steelsilk Waistband (Quellious)
+2761 ? Imbued Steelsilk Vambraces (Quellious)
+2746 ? Imbued Steelsilk Gauntlets (Quellious)
+2734 ? Imbued Steelsilk Boots (Quellious)
+2737 ? Imbued Steelsilk Breastplate (Quellious)
+2740 ? Imbued Steelsilk Cloak (Quellious)
+2749 ? Imbued Steelsilk Greaves (Quellious)
+2757 ? Imbued Steelsilk Mask (Prexus)
+2754 ? Imbued Steelsilk Helm (Prexus)
+2745 ? Imbued Steelsilk Collar (Prexus)
+2760 ? Imbued Steelsilk Pauldron (Prexus)
+2766 ? Imbued Steelsilk Waistband (Prexus)
+2763 ? Imbued Steelsilk Vambraces (Prexus)
+2748 ? Imbued Steelsilk Gauntlets (Prexus)
+2736 ? Imbued Steelsilk Boots (Prexus)
+2739 ? Imbued Steelsilk Breastplate (Prexus)
+2742 ? Imbued Steelsilk Cloak (Prexus)
+2751 ? Imbued Steelsilk Greaves (Prexus)
+
+== Halfling, vale studded | Vale Sewing Kit
+3480 106 Vale Studded Mask
+13282 106 Vale Studded Skullcap
+3479 106 Vale Studded Gorget
+3481 106 Vale Studded Shoulderpads
+3484 106 Vale Studded Wristbands
+3475 106 Vale Studded Belt
+3482 106 Vale Studded Sleeves
+3478 106 Vale Studded Gloves
+3476 106 Vale Studded Boots
+3483 106 Vale Studded Tunic
+3477 106 Vale Studded Cloak
+13281 106 Vale Studded Leggings
+
+== Halfling, imbued vale studded | Vale Sewing Kit
+2784 122 Imbued Vale Studded Mask
+2786 122 Imbued Vale Studded Skullcap
+2782 122 Imbued Vale Studded Gorget
+2785 122 Imbued Vale Studded Shoulderpads
+2789 122 Imbued Vale Studded Wristbands
+2778 122 Imbued Vale Studded Belt
+2787 122 Imbued Vale Studded Sleeves
+2781 122 Imbued Vale Studded Gloves
+2779 122 Imbued Vale Studded Boots
+2788 122 Imbued Vale Studded Tunic
+2780 122 Imbued Vale Studded Cloak
+2783 122 Imbued Vale Studded Leggings
+
+== Halfling, vale reinforced | Vale Sewing Kit
+3470 215 Vale Reinforced Mask
+3471 215 Vale Reinforced Skullcap
+3467 215 Vale Reinforced Gorget
+3469 215 Vale Reinforced Mantle
+3474 215 Vale Reinforced Wristbands
+3463 215 Vale Reinforced Belt
+3472 215 Vale Reinforced Sleeves
+3466 215 Vale Reinforced Gloves
+3464 215 Vale Reinforced Boots
+3473 215 Vale Reinforced Tunic
+3465 215 Vale Reinforced Cloak
+3468 215 Vale Reinforced Leggings
+
+== Halfling, imbued vale reinforced | Vale Sewing Kit
+2773 228 Imbued Vale Reinforced Mask
+2774 228 Imbued Vale Reinforced Skullcap
+2770 228 Imbued Vale Reinforced Gorget
+2772 228 Imbued Vale Reinforced Mantle
+2777 228 Imbued Vale Reinforced Wristbands
+2767 228 Imbued Vale Reinforced Belt
+2775 228 Imbued Vale Reinforced Sleeves
+13283 228 Imbued Vale Reinforced Gloves
+2768 228 Imbued Vale Reinforced Boots
+2776 228 Imbued Vale Reinforced Tunic
+2769 228 Imbued Vale Reinforced Cloak
+2771 228 Imbued Vale Reinforced Leggings
+
+== For quests | *
+2658 21 Gnoll Fur Patch
+2659 26 Gnoll Fur Patch Quarter
+2977 31 Patched Gnoll Fur Bundle
+2916 23 Mended Tapestry
+2846 34 Large Shadow Silk
+2800 34 Inky Shadow Silk
+3173 36 Shadow Silk
+2520 41 Coldain Hunting Blanket
+3184 115 Silk Coldain Prayer Shawl
+3266 162 Spool of Sacred Coldain Thread
+3104 162 Runed Coldain Prayer Shawl
+2583 208 Embroidered Coldain Prayer Shawl
+3093 0 Robe of the Lost Circle
+2918 0 Monk Training Bag

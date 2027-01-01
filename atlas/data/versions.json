@@ -1,5 +1,18 @@
 [
  {
+  "v": "0.1.200",
+  "at": "2027-01-01T08:36Z",
+  "new": [
+   "Gear: each class now fights the way it usually does. Rangers, warriors, rogues and bards get a weapon in each hand, tanking paladins and shadow knights a shield. Buttons with pictures let you choose another way",
+   "Gear: a box of its own for the bow of a ranger, and for the lute, drum, flute and horn of a bard",
+   "Gear: choose the class first, then one of the races it can be. Weapons say if they are one-handed or two-handed",
+   "Blacksmithing and tailoring: 1,397 recipes with their parts, where to get them, where to make them and the trivial. Search for an item, or for smithing or tailoring",
+   "Find from zone line, a yellow line to follow on foot, now also to many in Thurgadin, Icewell Keep, Skyshrine and Siren's Grotto",
+   "Ladders: stepping over the edge at the top brings you down to the floor at the foot, and you can take hold on the way, also high up in Oggok",
+   "Back in the browser brings back the view you had, also to a card or from far out"
+  ]
+ },
+ {
   "v": "0.1.199",
   "at": "2027-01-01T07:56Z",
   "new": [
