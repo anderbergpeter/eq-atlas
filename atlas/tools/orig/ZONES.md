@@ -69,8 +69,9 @@ the floor, pages that stop. If a zone resists for half an hour leave it out: it 
 - **people: … a floor goes through the body / no ground under its feet**. From `stand.mjs`. First ask whether the floor is right: two floors a few feet apart mean a house that is drawn twice, by this zone
   and its neighbour. If the floor is right, the figure needs a `stand` in `named/named.json`. Wrong only where two looks meet (listed under the table) is someone in the wall of a neighbour: a few
   feet to the side is enough, in the same way.
-- **fell … ft on foot / no ground under the walker**. A hole, or a picture taken from a bad spot: look at the picture. Mostly the mask of `ground.mjs`, which says where our land is left out, or a sewer that
-  is only solid for who is in it (`DRAINS` in `js/hollow.js`).
+- **fell … ft on foot and never landed / sank … ft through the floor where it began**. A hole. Mostly the mask of `ground.mjs`, which says where our land is left out, or a sewer that is only solid
+  for who is in it (`DRAINS` in `js/hollow.js`).
+- **came down … ft on foot and landed**. Not a failure: the walker goes straight on for a second and a half and may step off a ledge, as in West Cabilis. Walk there once if the picture shows no ledge.
 - **walked into something at once**. The walker began close to a wall. Look at the picture; nothing else is wrong as a rule.
 - **A wall across a passage, or a house twice**. Two zones have the same passage in their files. One gives its copy up: `joints.mjs` for our look, `DRAINS … cut` in `js/hollow.js` for a single corner.
 - **it is not shown in the original look**. No ground for an outdoor zone, or the houses failed: see the column before.
