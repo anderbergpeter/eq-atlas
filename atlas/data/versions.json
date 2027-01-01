@@ -1,7 +1,20 @@
 [
  {
+  "v": "0.1.204",
+  "at": "2027-01-01T10:28Z",
+  "new": [
+   "Walking is smooth: the short stops while new houses and people came into view are gone, most of all in Firefox",
+   "The map starts faster, and Firefox builds fewer things twice",
+   "V up in the trees of Kelethin, or on any high floor: the camera stays on that floor, and V again puts you back on it",
+   "Gear knows the limits of the game: how much worn AC counts for your class and level, 255 for a stat, agility 75, how much haste is of use and the weight of a monk. What is past a limit is yellow in the inventory, and the i button tells them all",
+   "Gear, play solo: only what one can get alone. No more things from deep in Howling Stones",
+   "Gear, bard: mana and intelligence count for little, as few songs cost mana",
+   "The Fly button is gone. The F key still flies freely"
+  ]
+ },
+ {
   "v": "0.1.203",
-  "at": "2027-01-01T09:27Z",
+  "at": "2027-01-01T10:23Z",
   "new": [
    "Walking: V sets you down on the ground in the middle of the picture, from however high up. Behind a hill you could land a thousand feet too far on, and from flight straight below",
    "Zoom and the W A S D keys are twice as fast near the ground",
