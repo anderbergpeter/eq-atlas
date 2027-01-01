@@ -1,6 +1,7 @@
 // Zones in the original look, from the client to a table that says which of them are ready. The guide is ZONES.md beside this file: read that first.
 //   node zones.mjs <run> <zone …|lot>       builds, checks and looks at them, and ends with the table. Started again it goes on where it stopped
 //   node zones.mjs <run> table              the table once more, and the sheets
+//   node zones.mjs <run> serve              the page alone, as the site will look with this lot, to walk about in
 //   node zones.mjs <run> again <steps> <zone …>   forgets these steps (houses,pairs,ground,trees,check,look) for these zones; then start it anew
 //   node zones.mjs <run> merge <orig>       puts the zones that passed into another folder like it (atlas/orig), pictures with the same name and another look kept apart
 // <run> is a folder of this run alone, outside the repository or in atlas/orig-<name> (ignored by git). Lots: antonica kunark velious odus ocean planes, without what is out already.
@@ -94,6 +95,7 @@ function merge(to) { const good = Object.keys(S).filter((z) => !verdict(z).lengt
 
 // ---- what was asked
 const [cmd, ...rest] = args; if (cmd === 'table') { table(); await sheets(); process.exit(0); } if (cmd === 'merge') { if (!rest[0]) { console.log('into which folder?'); process.exit(2); } merge(path.resolve(rest[0])); process.exit(0); }
+if (cmd === 'serve') { await serve(); tell(`http://127.0.0.1:${PORT}/atlas/?q=2&open&test`); await new Promise(() => {}); }
 if (cmd === 'again') { const [steps, ...zs] = rest, AFTER = { houses: ['pairs', 'check', 'look', 'stand'], ground: ['check', 'look', 'stand'], trees: ['look'], pairs: ['houses', 'check', 'look'] /* it is written into the file of the houses, which have to be made anew */ }; for (const z of zs) for (const s of steps.split(',')) for (const k of [s, ...(AFTER[s] || [])]) delete S[z]?.[k]; save(); console.log('forgotten:', steps, 'for', zs.join(' ')); process.exit(0); }
 const list = [...new Set(args.flatMap((a) => LOTS[a] || [a]))], unknown = list.filter((z) => !W[z]); if (unknown.length) { console.log('no such zone or lot:', unknown.join(' ')); process.exit(2); }
 { const L = J(path.join(TMP, 'layout.json')), moved = list.filter((z) => !L[z] || Math.abs(L[z].off[0] - W[z].off[0]) > .1 || Math.abs(L[z].off[1] - W[z].off[1]) > .1 || Math.abs(L[z].y - W[z].y) > .01); if (moved.length) { console.log('These zones lie elsewhere in', TMP, 'than in open/world.json, so they would be built in the wrong place:', moved.join(' ') + '. Give NORRATH_TMP the folder of the one who moved them.'); process.exit(2); } }
