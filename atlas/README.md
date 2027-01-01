@@ -97,6 +97,7 @@ The ways of the yellow lines are found with `node atlas/tools/ways.mjs <zone>`: 
 | `calm.mjs` | Finds surfaces that lie in one and the same plane and sets them a hair apart, so that they do not flicker |
 | `roads.mjs` | The zones' own roads, read from the ground of the game |
 | `labels.mjs` | Place names and zone exits |
+| `../arrive.mjs` | Goes through every zone line that loads a zone, both ways, on foot, and tells where one lands wrong: in the wrong zone, falling, turned to the line or a wall, or straight out again. `node tools/arrive.mjs 1/4` takes a fourth of them, about two and a half minutes |
 | `../stamp.mjs` | Run before publishing (`stamp.mjs next` raises the version number): stamps the program, the data and the textures, so that no browser mixes an old edition with a new one |
 
 **Exactly from the game:** terrain, roads, water, buildings, dungeons and where every tree stands.

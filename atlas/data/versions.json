@@ -1,5 +1,16 @@
 [
  {
+  "v": "0.1.203",
+  "at": "2027-01-01T09:27Z",
+  "new": [
+   "Walking: V sets you down on the ground in the middle of the picture, from however high up. Behind a hill you could land a thousand feet too far on, and from flight straight below",
+   "Zoom and the W A S D keys are twice as fast near the ground",
+   "Zone lines: you look into the zone when you come through, not at the wall or back at the line. The Crypt of Dalnir and a cave between Upper and Lower Guk sent you straight out again",
+   "Gear: class, race and level stand on one row, so the whole inventory with the bow or the instruments fits, and the names no longer cover the pictures",
+   "Recipes: brewing, 81 of them, with the brew barrels on the map and where the foraged parts are"
+  ]
+ },
+ {
   "v": "0.1.202",
   "at": "2027-01-01T08:52Z",
   "new": [
