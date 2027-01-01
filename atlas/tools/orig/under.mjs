@@ -1,0 +1,17 @@
+// What lies under a spot in the original look: the ground of every zone as ground.mjs made it last (orig/g), the floors of the zone's own houses, and our land where none of them takes its place.
+// trees.mjs asks it: where ground.mjs leaves the far half of a passage out, high over the next zone, the wood that stood on it hung in the air (between the Dreadlands and Burning Wood, seen all over Kunark).
+import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib';
+import { TMP } from '../eq/zones.mjs'; import { gather } from '../eq/structs.mjs';
+const B = 64, key = (x, z) => Math.floor(x / B) * 1e5 + Math.floor(z / B);
+/** faces by the squares they lie over, seen from above */
+class Floors { constructor() { this.by = new Map(); }
+  add(a, b, c) { const D = (b[0] - a[0]) * (c[2] - a[2]) - (c[0] - a[0]) * (b[2] - a[2]); if (Math.abs(D) < .1) return; const f = [a, b, c, D], lo = [0, 2].map((k) => Math.floor(Math.min(a[k], b[k], c[k]) / B)), hi = [0, 2].map((k) => Math.floor(Math.max(a[k], b[k], c[k]) / B)); for (let x = lo[0]; x <= hi[0]; x++) for (let z = lo[1]; z <= hi[1]; z++) { const k = x * 1e5 + z; (this.by.get(k) || this.by.set(k, []).get(k)).push(f); } }
+  each(x, z, f) { for (const [a, b, c, D] of this.by.get(key(x, z)) || []) { const p = ((x - a[0]) * (c[2] - a[2]) - (c[0] - a[0]) * (z - a[2])) / D, q = ((b[0] - a[0]) * (z - a[2]) - (x - a[0]) * (b[2] - a[2])) / D; if (p >= -.001 && q >= -.001 && p + q <= 1.001) f(a[1] + p * (b[1] - a[1]) + q * (c[1] - a[1])); } } }
+const files = new Map();
+function ground(G, z) { const f = path.join(G, z + '.bin'); if (files.has(f)) return files.get(f); if (!fs.existsSync(f)) return files.set(f, null), null; const b = zlib.gunzipSync(fs.readFileSync(f)), n = b.readUInt32LE(0), H = JSON.parse(b.subarray(4, 4 + n)), o = 4 + n, q = o + H.v * 32, all = H.i[0] + H.i[1] + H.i[2], m = H.mask, bits = b.subarray(q + all * 4), F = new Floors(), P = (i) => { const k = o + b.readUInt32LE(q + i * 4) * 32; return [b.readFloatLE(k), b.readFloatLE(k + 4), b.readFloatLE(k + 8)]; };
+  for (let i = 0; i < all; i += 3) if (i < H.i[0] || i >= H.i[0] + H.i[1]) F.add(P(i), P(i + 1), P(i + 2)); /* the seam is no ground, water is: something may stand in a lake */
+  const e = { F, min: H.min, max: H.max, cut: (x, z) => { const i = Math.floor((x - m.x) / m.s), j = Math.floor((z - m.z) / m.s); return i >= 0 && j >= 0 && i < m.w && j < m.h && !!(bits[(j * m.w + i) >> 3] >> ((j * m.w + i) & 7) & 1); } }; files.set(f, e); return e; }
+/** for the zone s, with the grounds in the folder G: (x, y, z) => how far under y the next floor lies, 0 when one lies up to `up` feet over it, Infinity when there is none below at all. Null when the zone has no ground there yet */
+export function under(s, G, land, up = 14) { const idx = path.join(G, 'index.json'); if (!fs.existsSync(idx)) return null; const Z = JSON.parse(fs.readFileSync(idx)).zones; if (!Z[s]) return null;
+  const own = new Floors(); gather(s, { asis: true, left: (mt, v, c, is) => { if (is) own.add(v[0], v[1], v[2]); } });
+  return (x, y, z) => { let d = Infinity, off = false; const f = (h) => { if (h < y + up) d = Math.min(d, Math.max(0, y - h)); }; own.each(x, z, f); for (const k in Z) { const b = Z[k]; if (!b || x < b.min[0] - 8 || x > b.max[0] + 8 || z < b.min[2] - 8 || z > b.max[2] + 8) continue; const g = ground(G, k); if (!g) continue; if (g.cut(x, z)) off = true; g.F.each(x, z, f); } if (!off) f(land(x, z)); return d; }; }
