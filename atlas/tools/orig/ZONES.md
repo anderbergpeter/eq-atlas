@@ -100,3 +100,5 @@ the floor, pages that stop. If a zone resists for half an hour leave it out: it 
 - **More than 17 ms a picture**: 17 is as fast as the browser shows them. Over 33 on this computer is too slow: mostly a zone with very many small pieces.
 
 Shared code (`js/`, `ground.mjs`, `structs.mjs`) also draws what is out already. After a change there look at Greater Faydark and West Freeport as well, and say in the pull request which files changed.
+
+After a merge that brings new ground, or after a zone has been moved, run `node atlas/tools/orig/far.mjs`: it makes `orig/far.webp`, the colours of the game's ground seen from above, which our land wears until the ground itself is put up. A line `no picture …` from ground.mjs means that faces were left out: the picture may lie in a neighbour's file (`LENT`).

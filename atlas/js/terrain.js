@@ -16,7 +16,7 @@ const FRAG = LEVELS_GLSL + /* glsl */`
 #ifdef HOLES
 uniform highp sampler2D tHole; uniform float uHoleK; vec4 hole(int i){ return texelFetch(tHole,ivec2(i%256,i/256),0); }
 #endif
-varying vec3 vW; varying vec2 vT; uniform vec4 uT; uniform sampler2D tCol,tMat,tNrm,tWave,tOld; uniform float uOld; uniform sampler2DArray tG,tGN; uniform vec3 uMean[8]; uniform float uLayerTint;
+varying vec3 vW; varying vec2 vT; uniform vec4 uT; uniform sampler2D tCol,tMat,tNrm,tWave,tOld,tFar; uniform float uOld,uFar; uniform sampler2DArray tG,tGN; uniform vec3 uMean[8]; uniform float uLayerTint;
 vec3 dn; vec2 gx_,gy_; float lam;
 vec3 one(int L, vec2 p, vec2 dx, vec2 dy, float s, out vec2 n){ vec4 c=textureGrad(tG,vec3(p/s,float(L)),dx/s,dy/s); vec3 m=uBare>.5?vec3(0.,0.,1.):textureGrad(tGN,vec3(p/s,float(L)),dx/s,dy/s).xyz*2.-1.; n=m.xy; return c.rgb*c.rgb; }
 // detail that keeps the same size on screen at every zoom level
@@ -39,11 +39,13 @@ void main(){ if(uOld>.5&&texture2D(tOld,vT).r>.5) discard; // here lies the grou
   // steep rock in the invented mountains takes the photographed stone colour, grass keeps the client's hue
   vec3 stone=vec3(.17,.155,.135)*(.7+.6*nB); alb=mix(alb,mix(base,stone,.55),rk*(1.-snow)); alb=mix(alb,vec3(.62,.67,.74),snow*.7); alb=mix(alb,tone*vec3(.8,.85,.6),fo*.25); alb=mix(alb,vec3(.040,.052,.017),fo*.5);
   alb*=rel*(.72+.38*nA+.22*nB)*(.92+.16*nC);
+  /* in the original look our land wears the colours of the game's own ground (tools/orig/far.mjs) until that one is put up: then nothing changes when it comes */
+  float far=0.; if(uFar>.5){ vec4 f=texture2D(tFar,(vW.xz-vec2(-89152.,-45120.))/vec2(178176.,90112.)); far=f.a*smoothstep(-1.,5.,vW.y); if(far>.01){ vec3 q=f.rgb/max(f.a,.01); alb=mix(alb,q*q*1.55*mix(1.,clamp(dot(rel,vec3(.33)),.6,1.5),.3),far); ao=mix(ao,.74,far); snow*=1.-far; } }
   vec3 nn=N; { float s=fd*(.85-.45*snow)*(1.+.75*uUltra); vec3 t=normalize(vec3(N.y,-N.x,0.)), b=cross(t,N); nn=normalize(N+(t*an.x+b*-an.y)*s); }
   // shore: wet sand, foam lines, and water that swallows light with depth
   float y=vW.y; if(y<14.&&dry(vW.xz)) y=30.; float foam=0.; if(y<14.&&uIndoor<.5){ float wet=1.-smoothstep(.5,7.+nB*4.,y); alb*=mix(1.,.52,wet); float wv=texture2D(uNoise,vW.xz/900.+uTime*.004).r; float ph=y*.42+uTime*.55+wv*9.; foam=smoothstep(.72,1.,sin(ph))*smoothstep(-9.,-1.5,y)*(1.-smoothstep(1.,3.2,y))*(.45+.8*texture2D(uNoise,vW.xz/38.+uTime*.01).g); foam+=smoothstep(1.3,.0,abs(y-.4-.8*sin(uTime*.5+wv*9.)))*.55*smoothstep(.35,.6,texture2D(uNoise,vW.xz/26.).b); foam*=1.-smoothstep(5000.,14000.,d)*.6; }
   float sh=shadowAt(vW,N)*cloudShade(vW); vec3 c;
-  c=lit(alb,nn,vW,ao*(.75+.25*min(1.,dot(rel,vec3(.33)))),sh);
+  c=lit(alb,nn,vW,ao*mix(.75+.25*min(1.,dot(rel,vec3(.33))),1.,far),sh);
   { vec3 Hh=normalize(V+uSun); float sp=pow(sat(dot(nn,Hh)),mix(18.,60.,snow)); float wet=(1.-smoothstep(.0,5.,y)); c+=uSunC*sp*sh*(.018+snow*.07+wet*.10)*ao; }
   if(snow>.3&&d<900.){ float g=hash12(floor(vW.xz*3.)); c+=uSunC*step(.9965,g)*sh*pow(sat(dot(nn,normalize(V+uSun))),6.)*1.4*(1.-d/900.); }
   if(y<0.&&uIndoor<.5){ float dp=-y; vec3 ab=exp(-dp*vec3(.060,.018,.0135)*1.6); vec3 sc=vec3(.012,.105,.125)*(dot(uSunC,vec3(.25))*.55*max(uSun.y,.1)+dot(uSkyC,vec3(.5))); float ca=1.; if(d<2500.){ float k=texture2D(tWave,vW.xz/64.+uTime*.02).b*texture2D(tWave,vW.xz/47.-uTime*.017).b; ca=1.+smoothstep(.28,.55,k)*1.4*exp(-dp*.06)*(1.-d/2500.);} c=c*ab*ca+sc*(1.-exp(-dp*.021)); }
@@ -60,7 +62,7 @@ export class Terrain {
   constructor(scene, shadowScene, W, base, tex) {
     this.W = W; this.base = base; this.scene = scene; this.shadow = shadowScene; this.has = new Set(W.tiles); this.tiles = new Map(); this.pending = new Map(); this.failed = new Map(); this.queue = []; this.frame = 0; this.maxTiles = LEAN ? [90, 70, 55][LIGHT] : 300; /* what a square leaves behind is used for the next: nothing is made anew on a long flight */ this.spare = { h: [], px: [], nrm: [], half: [], 64: [], 128: [] }; this.sets = []; this.shapes = { 64: [], 128: [] }; this.drawn = [];
     this.k = K; this.grid = { 64: this._grid(64), 128: this._grid(128) };
-    this.u = { uT: { value: new THREE.Vector4() }, uRange: { value: 1 }, tCol: { value: null }, tMat: { value: null }, tNrm: { value: null }, tG: { value: tex.ground }, tGN: { value: tex.groundN }, uMean: { value: tex.means }, tWave: { value: tex.wave }, tOld: { value: null }, uOld: { value: 0 }, ...LEVELS };
+    this.u = { uT: { value: new THREE.Vector4() }, uRange: { value: 1 }, tCol: { value: null }, tMat: { value: null }, tNrm: { value: null }, tG: { value: tex.ground }, tGN: { value: tex.groundN }, uMean: { value: tex.means }, tWave: { value: tex.wave }, tOld: { value: null }, uOld: { value: 0 }, tFar: { value: null }, uFar: { value: 0 }, ...LEVELS };
     this.mat = FOX ? null : mat({ vertexShader: VERT, fragmentShader: FRAG, uniforms: this.u }); this.dmat = depthMat({ vertexShader: VERT, uniforms: { uT: this.u.uT, uRange: this.u.uRange, tOld: this.u.tOld, uOld: this.u.uOld }, fragmentShader: OLD, side: THREE.DoubleSide }); this.holes = [];
     this.workers = Array.from({ length: WEAK ? 1 : LEAN ? 2 : 4 }, () => { const w = new Worker(new URL('./tileworker.js' + new URL(import.meta.url).search, import.meta.url)); w.busy = 0; w.onmessage = (e) => { if (e.data.part) { const q = this.pending.get(e.data.id); if (q) q.got = e.data.part; return; } w.busy--; this._loaded(e.data); this._pump(); }; return w; }); this.n = 0;
   }
