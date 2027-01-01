@@ -1,5 +1,17 @@
 [
  {
+  "v": "0.1.230",
+  "at": "2027-01-01T19:44Z",
+  "new": [
+   "The picture no longer goes black while a dungeon or a house is fetched: the map stays, with a note of how far it has come, and one can pick something else meanwhile",
+   "What one waits for is fetched first, and everything else makes way for it",
+   "Lowest graphics: figures inside houses and dungeons no longer glare as if a lamp shone on them. Without shadows the evening sun came through the walls",
+   "Who opens a link to a zone sees the original graphics from the first picture: our own ground and trees no longer show first",
+   "Most of the green line in the sea outside East Freeport is gone, and those off Butcherblock and Warsliks Wood",
+   "Freeport can be seen again when one looks down from about 9,000 feet: only clouds were shown there"
+  ]
+ },
+ {
   "v": "0.1.229",
   "at": "2027-01-01T19:05Z",
   "new": [
