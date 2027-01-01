@@ -1,0 +1,163 @@
+# What players make with spell research on Project 1999. How it is written: see common.py. The numbers are those of the recipes in the database of EQMacEmu, names and trivials those of the Project 1999 wiki.
+# Of the torn pages the database has both halves under one name; which half is the faded one is from the wiki.
+
+== Spells for enchanters | Tome of Endless Enchantments
+770 22 Spell: Levitate = Part of Tasarin's Grimoire Pg. 23 (Left), Part of Tasarin's Grimoire Pg. 23 (Right)
+670 22 Spell: Disempower = Part of Tasarin's Grimoire Pg. 24 (Left), Part of Tasarin's Grimoire Pg. 24 (Right)
+791 22 Spell: Mesmerization = Part of Tasarin's Grimoire Pg. 26 (Left), Part of Tasarin's Grimoire Pg. 26 (Right)
+621 42 Spell: Berserker Strength = Part of Tasarin's Grimoire Pg. 30 (Left), Part of Tasarin's Grimoire Pg. 30 (Right)
+643 42 Spell: Color Shift = Part of Tasarin's Grimoire Pg. 312 (Left), Part of Tasarin's Grimoire Pg. 312 (Right)
+677 42 Spell: Endure Magic = Part of Tasarin's Grimoire Pg. 375 (Left), Part of Tasarin's Grimoire Pg. 375 (Right)
+849 62 Spell: Strip Enchantment = Part of Tasarin's Grimoire Pg. 390 (Left), Part of Tasarin's Grimoire Pg. 390 (Right)
+874 62 Spell: Tepid Deeds = Velishoul's Tome Pg. 8, Velishoul's Tome Pg. 9
+12998 62 Spell: Invigor = Velishoul's Tome Pg. 16, Velishoul's Tome Pg. 17
+10260 95 Spell: Ultravision = Velishoul's Tome Pg. 43, Velishoul's Tome Pg. 44
+10259 95 Spell: Nullify Magic = Velishoul's Tome Pg. 67, Velishoul's Tome Pg. 68
+752 95 Spell: Enstill = Velishoul's Tome Pg. 75, Velishoul's Tome Pg. 76
+693 95 Spell: Feedback = Velishoul's Tome Pg. 108, Velishoul's Tome Pg. 109
+750 122 Spell: Insipid Weakness = Salil's Writ Pg. 60 (Left), Salil's Writ Pg. 60 (Right)
+820 122 Spell: Radiant Visage = Salil's Writ Pg. 64 (Left), Salil's Writ Pg. 64 (Right)
+783 122 Spell: Mana Sieve = Salil's Writ Pg. 90 (Left), Salil's Writ Pg. 90 (Right)
+828 142 Spell: Resist Magic = Salil's Writ Pg. 153 (Left), Salil's Writ Pg. 153 (Right)
+715 142 Spell: Gravity Flux = Salil's Writ Pg. 174 (Left), Salil's Writ Pg. 174 (Right)
+741 142 Spell: Immobilize = Salil's Writ Pg. 282 (Left), Salil's Writ Pg. 282 (Right)
+792 142 Spell: Mind Wipe = Salil's Writ Pg. 288 (Left), Salil's Writ Pg. 288 (Right)
+807 162 Spell: Pillage Enchantment = Nilitim's Grimoire Pg. 35, Nilitim's Grimoire Pg. 36
+644 162 Spell: Color Skew = Nilitim's Grimoire Pg. 115, Nilitim's Grimoire Pg. 116
+840 162 Spell: Shiftless Deeds = Nilitim's Grimoire Pg. 300, Nilitim's Grimoire Pg. 301
+690 162 Spell: Extinguish Fatigue = Nilitim's Grimoire Pg. 351, Nilitim's Grimoire Pg. 352
+604 182 Spell: Allure = Nilitim's Grimoire Pg. 378, Nilitim's Grimoire Pg. 379
+804 182 Spell: Paralyzing Earth = Nilitim's Grimoire Pg. 400, Nilitim's Grimoire Pg. 401
+622 182 Spell: Blanket of Forgetfulness = Nilitim's Grimoire Pg. 415, Nilitim's Grimoire Pg. 416
+827 182 Spell: Reoccurring Amnesia = Nilitim's Grimoire Pg. 449, Nilitim's Grimoire Pg. 450
+
+== Spells for magicians | Elemental Grimoire
++ 22 Spell: Summon Heatstone = Words of the Element, Spell: Elemental Armor, Bloodstone
+10253 22 Spell: Minor Summoning: Air = Words of Tyranny, Spell: Elemental: Air, Aviak Feather
+797 22 Spell: Minor Summoning: Earth = Words of Tyranny, Spell: Elemental: Earth, Small Brick of Ore
+10252 22 Spell: Minor Summoning: Fire = Words of Tyranny, Spell: Elemental: Fire, Halas Heater
+10251 22 Spell: Minor Summoning: Water = Words of Tyranny, Spell: Elemental: Water, Shark Skin
+765 41 Spell: Lesser Summoning: Air = Words of Dominion, Spell: Minor Summoning: Air, Pearl Shard
+766 41 Spell: Lesser Summoning: Earth = Words of Dominion, Spell: Minor Summoning: Earth, Topaz
+767 41 Spell: Lesser Summoning: Fire = Words of Dominion, Spell: Minor Summoning: Fire, Jade Shard
+768 41 Spell: Lesser Summoning: Water = Words of Dominion, Spell: Minor Summoning: Water, Ice of Velious
+654 62 Spell: Cornucopia = Words of Transcendence, Spell: Summon Food, Loaf of Bread
+687 62 Spell: Everfount = Words of Transcendence, Spell: Summon Drink, Water Flask
+856 62 Spell: Summoning: Air = Words of Dimension, Spell: Lesser Summoning: Air, Pearl Shard
+857 62 Spell: Summoning: Earth = Words of Dimension, Spell: Lesser Summoning: Earth, Glove of Rallos Zek
+858 62 Spell: Summoning: Fire = Words of Dimension, Spell: Lesser Summoning: Fire, Jade Shard
+859 62 Spell: Summoning: Water = Words of Dimension, Spell: Lesser Summoning: Water, Ice of Velious
+852 82 Spell: Summon Coldstone = Words of Sight, Spell: Summon Heatstone, Eye of Serilis
+721 82 Spell: Greater Summoning: Air = Words of Coercion, Spell: Summoning: Air, The Scent of Marr
+722 82 Spell: Greater Summoning: Earth = Words of Coercion, Spell: Summoning: Earth, Glove of Rallos Zek
+723 82 Spell: Greater Summoning: Fire = Words of Coercion, Spell: Summoning: Fire, Breath of Solusek
+724 82 Spell: Greater Summoning: Water = Words of Coercion, Spell: Summoning: Water, Flame of Vox
+802 122 Spell: Nullify Magic = Words of Detention, Spell: Cancel Magic, Blood of Velious
+795 122 Spell: Minor Conjuration: Air = Words of Duress, Spell: Greater Summoning: Air, The Scent of Marr
+796 122 Spell: Minor Conjuration: Fire = Words of Duress, Spell: Greater Summoning: Fire, Breath of Solusek
+658 142 Spell: Dagger of Symbols = Words of Collection (Azia), Dagger
+854 142 Spell: Summon Ring of Flight = Words of Collection (Azia), Star Rose Quartz
+763 142 Spell: Lesser Conjuration: Earth = Words of Convocation, Spell: Minor Conjuration: Earth, Glove of Rallos Zek
+764 142 Spell: Lesser Conjuration: Water = Words of Convocation, Spell: Minor Conjuration: Water, Flame of Vox
+648 162 Spell: Conjuration: Air = Words of Incarceration, Spell: Lesser Conjuration: Air, The Scent of Marr
+649 162 Spell: Conjuration: Earth = Words of Incarceration, Spell: Lesser Conjuration: Earth, Essence of Rathe
+651 162 Spell: Conjuration: Water = Words of Incarceration, Spell: Lesser Conjuration: Water, Tears of Prexus
+650 162 Spell: Conjuration: Fire = Words of Incarceration, Spell: Lesser Conjuration: Fire, Breath of Ro
+717 182 Spell: Greater Conjuration: Air = Words of Bondage, Spell: Conjuration: Air, Wing of Xegony
+718 182 Spell: Greater Conjuration: Fire = Words of Bondage, Spell: Conjuration: Fire, Breath of Ro
+719 182 Spell: Greater Conjuration: Water = Words of Bondage, Spell: Conjuration: Water, Tears of Prexus
++ 182 Spell: Greater Conjuration: Earth = Words of Bondage, Spell: Conjuration: Earth, Essence of Rathe
+
+== Spells for necromancers | Book of Dark Bindings
+619 21 Spell: Banshee Aura = Words of Derivation, Words of Eradication
+896 21 Spell: Voice Graft = Words of Possession, Words of the Spoken
+735 21 Spell: Hungry Earth = Words of Materials, Words of Spirit
+829 21 Spell: Restless Bones = Words of Reviviscence, Words of the Sentient (Azia)
+731 41 Spell: Harmshield = Words of Refuge, Words of Absorption
+738 41 Spell: Identify = Words of Enlightenment, Words of Anthology
+838 41 Spell: Shadow Vortex = Words of Imitation, Words of Dissolution
+605 41 Spell: Animate Dead = Words of the Extinct, Words of the Quickening
+904 41 Spell: Word of Shadow = Words of Cazic-Thule, Words of Radiance
+837 62 Spell: Shadow Sight = Words of Discernment, Words of Eventide
+753 62 Spell: Intensify Death = Words of the Sentient (Beza), Words of Recluse, Words of Absorption
+629 62 Spell: Breath of the Dead = Words of Cloudburst, Words of Mistbreath, Words of Cazic-Thule
+732 62 Spell: Haunting Corpse = Words of Possession, Words of Detachment, Words of Allure
+853 87 Spell: Summon Dead = Words of Possession, Words of Haunting, Words of Rupturing
+826 ? Spell: Renew Bones = Words of Purification, Words of the Incorporeal, Words of Acquisition (Azia)
+891 95 Spell: Vampiric Curse = Words of Possession, Words of Dissemination, Words of Parasitism
+756 122 Spell: Invoke Fear = Words of Duration, Words of Quivering, Words of Resolve
+633 120 Spell: Call of Bones = Words of Motion, Words of Neglect, Words of Endurance
+863 122 Spell: Surge of Enfeeblement = Words of Abatement, Words of Cazic-Thule, Words of Efficacy
+757 122 Spell: Invoke Shadow = Words of Dark Paths, Words of Haunting, Words of the Suffering
+803 140 Spell: Nullify Magic = Words of Descrying, Words of Seizure, Words of Dissolution
+905 142 Spell: Word of Souls = Words of Projection, Words of Cazic-Thule, Words of the Spectre
+780 142 Spell: Malignant Dead = Words of Bidding, Words of the Suffering, Words of Collection (Beza)
+659 162 Spell: Dead Man Floating = Words of the Psyche, Words of Burnishing
+632 162 Spell: Cackling Bones = Words of Obligation, Words of Collection (Caza)
+755 184 Spell: Invoke Death = Words of Requisition, Words of Acquisition (Beza)
+775 184 Spell: Lich = Words of the Ethereal
+805 184 Spell: Paralyzing Earth = Words of Crippling Force
+626 184 Spell: Bond of Death = Words of Grappling, Words of Odus
+
+== Spells for wizards | Lexicon
+739 21 Spell: Identify = Rune of Falhalem, Rune of Substance
+808 21 Spell: Pillar of Fire = Rune of Nagafen, Rune of Proximity
+816 21 Spell: Project Lightning = Rune of Fulguration, Rune of Periphery
+751 41 Spell: Enstill = Rune of Neglect, Rune of Oppression
+694 41 Spell: Fire Spiral of Al'Kabor = Rune of Al'Kabor, Rune of Velious
+637 62 Spell: Cast Force = Rune of Disassociation, Rune of Presence
+645 62 Spell: Column of Lightning = Rune of Trauma, Rune of Xegony
+771 62 Spell: Levitate = Rune of Attraction, Rune of Expulsion
+776 62 Spell: Lightning Storm = Rune of Karana, Rune of Xegony
+678 96 Spell: Energy Storm = Rune of Fulguration, Rune of Karana, Rune of Xegony
+842 95 Spell: Shock Spiral of Al'Kabor = Rune of Al'Kabor, Rune of the Helix, Rune of Rallos Zek
+884 95 Spell: Tox Portal = Rune of the Combine, Rune of Dismemberment, Rune of Regeneration
+639 120 Spell: Circle of Force = Rune of Banding, Rune of the Catalyst, Rune of Concussion
+761 120 Spell: Lava Storm = Rune of Concussion, Rune of the Cyclone, Rune of Solusek Ro
+12994 ? Spell: Nullify Magic = Rune of Arrest, Rune of Consumption, Rune of Sorcery
+878 120 Spell: Thunderclap = Rune of Conception, Rune of Contortion, Rune of Howling
+646 140 Spell: Common Portal = Rune of the Combine, Rune of Conception, Rune of Embrace
+699 140 Spell: Force Spiral of Al'Kabor = Rune of Al'Kabor, Rune of the Helix, Rune of Infraction
+742 140 Spell: Immobilize = Rune of Paralysis, Rune of Petrification, Rune of Tyranny
+716 162 Spell: Gravity Flux = Rune of Attraction, Rune of the Inverse, Rune of Rathe
+10071 184 Spell: Ice Comet = Rune of the Astral, Rune of Frost
+806 182 Spell: Paralyzing Earth = Rune of Crippling, Rune of Rathe
+862 182 Spell: Supernova = Rune of the Astral, Rune of Impetus
+907 184 Spell: Wrath of Al'Kabor = Rune of Ap'Sagor, Rune of Concussion
+
+== Faded pages made readable | Tome of Endless Enchantments
+596 ? Salil's Writ Pg. 64 (Left) = Faded Salil's Writ Page
+597 ? Salil's Writ Pg. 90 (Right) = Faded Salil's Writ Page
+593 ? Salil's Writ Pg. 153 (Left) = Faded Salil's Writ Page
+594 ? Salil's Writ Pg. 282 (Right) = Faded Salil's Writ Page
+595 ? Salil's Writ Pg. 288 (Right) = Faded Salil's Writ Page
+944 ? Velishoul's Tome Pg. 16 = Faded Velishoul's Tome Page
+945 122 Velishoul's Tome Pg. 108 = Faded Velishoul's Tome Page
+
+== Halves of the practice runes | Concordance of Research
+578 0 Practice Rune (Azia) = Lapis Lazuli, Quill, Piece of Parchment, Bat Wing, Bone Chips
+579 0 Practice Rune (Beza) = Rusty Long Sword, Turquoise, Fire Beetle Eye, Quill, Piece of Parchment
+508 0 Apprentice Rune (Azia) = Hematite, Quill, Piece of Parchment, Froglok Eye, Bixie Wing
+509 0 Apprentice Rune (Beza) = Rusty Mace, Cat's Eye Agate, Quill, Large Snake Rattle, Piece of Parchment
+924 0 Training Rune (Azia) = Bloodstone, Quill, Piece of Parchment, Zombie Skin, Wasp Wing
+931 0 Training Rune (Beza) = Raw-hide Skullcap, Onyx, Quill, Piece of Parchment, Spiderling Silk
+551 0 Journeyman Rune (Azia) = Jasper, Quill, Piece of Parchment, Bat Fur, Pixie Wing
+558 0 Journeyman Rune (Beza) = Raw-hide Belt, Star Rose Quartz, Burned Out Lightstone, Quill, Piece of Parchment
+913 0 Study Rune (Azia) = Amber, Quill, Giant Bat Wing, Piece of Parchment, Giant Scarab Eye
+914 0 Study Rune (Beza) = Ringmail Coif, Giant Snake Fang, Amber, Quill, Piece of Parchment
+529 0 Expert Rune (Azia) = Jade, Quill, Piece of Parchment, Faerie Wing, Fire Drake Scale
+530 0 Expert Rune (Beza) = Ringmail Skirt, Jade, Quill, Giant Snake Rattle, Piece of Parchment
+10149 0 Master Rune (Azia) = Pearl, Quill, Piece of Parchment, Undead Froglok Tongue, Griffon Feathers
+10150 0 Master Rune (Beza) = Fine Steel Long Sword, Pearl, Quill, Piece of Parchment, Giant Fire Beetle Eye
+572 0 Magi Rune (Azia) = Topaz, Quill, Piece of Parchment, Shark Skin, Brownie Parts
+10174 0 Magi Rune (Beza) = Fine Steel Warhammer, Topaz, Quill, Piece of Parchment, Hill Giant Toes
+
+== Practice runes, to learn from | Tome of Endless Enchantments, Elemental Grimoire, Book of Dark Bindings, Lexicon
+590 21 Practice Rune (Complete)
+517 41 Apprentice Rune (Complete)
+943 62 Training Rune (Complete)
+570 95 Journeyman Rune (Complete)
+919 122 Study Rune (Complete)
+548 142 Expert Rune (Complete)
+10172 162 Master Rune (Complete)
+10173 182 Magi Rune (Complete)

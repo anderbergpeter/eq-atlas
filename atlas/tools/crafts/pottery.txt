@@ -1,0 +1,103 @@
+# What players make with pottery on Project 1999. How it is written: see common.py. The numbers are those of the recipes in the database of EQMacEmu, names and trivials those of the Project 1999 wiki.
+# Nearly everything is made twice: shaped on the wheel, where it can go wrong, and then fired in the kiln. Things on the wheel that share one name in the game have a word in brackets here.
+
+== Clay | Pottery Wheel
+9254 21 Small Block of Clay
+8545 21 Block of Clay
+8546 21 Block of Clay
+8902 21 Large Block of Clay
+8644 26 Clay/water mixture
+8643 128 Clay coated blade
+
+== Shaped on the wheel | Pottery Wheel
+9563 21 Unfired Skewers
+9565 31 Unfired Small Container
+9459 36 Unfired Ceramic Lining
+9507 36 Unfired Medium Container
+9455 37 Unfired Cake Round
+9483 41 Unfired Large Container
+9536 56 Unfired Pot
+9462 68 Unfired Deity (protection)
+9567 82 Unfired Smoker
+9448 102 Unfired Cutter (animal)
+9450 102 Unfired Cutter (barbarian)
+9464 102 Unfired Cutter (gnome)
+9570 102 Unfired Cutter (troll)
+9564 102 Unfired Small Bowl
+9513 115 Unfired Pie Tin
+9463 122 Unfired Deity (resisting)
+9506 122 Unfired Medium Bowl
+9509 122 Unfired Muffin Tin
+9572 122 Unfired Velium Vial
+9508 128 Unfired Mixing Bowl
+9461 135 Unfired Deity (wisdom)
+9482 148 Unfired Large Bowl
+9531 148 Unfired Poison Vial = Water Flask, Zombie Skin, Small Block of Clay, Vial Sketch
+9539 162 Unfired Rune
+9500 168 Unfired Lined Poison Vial
+9557 188 Unfired Sealed Poison Vial
+
+== Fired in the kiln | Kiln
+9234 17 Skewers
+9257 17 Small Clay Jar
+8627 17 Ceramic Lining
+8937 17 Medium Clay Jar
+8612 17 Cake Round
+8904 17 Large Clay Jar
+9121 17 Pot
+9262 17 Smoker
+8471 17 Animal Shaped Cookie Cutter = High Quality Firing Sheet, Unfired Cutter (animal)
+8516 17 Barbarian Shaped Cookie Cutter = High Quality Firing Sheet, Unfired Cutter (barbarian)
+8800 17 Gnome Shaped Cookie Cutter = High Quality Firing Sheet, Unfired Cutter (gnome)
+9359 17 Troll Shaped Cookie Cutter = High Quality Firing Sheet, Unfired Cutter (troll)
+9256 17 Small Bowl
+9064 17 Pie Tin
+8936 17 Medium Bowl
+9032 17 Muffin Tin
+8954 17 Mixing Bowl
+9261 17 Small Wisdom Deity = High Quality Firing Sheet, Unfired Deity (wisdom)
+9260 17 Small Resisting Deity = High Quality Firing Sheet, Unfired Deity (resisting)
+9259 17 Small Protection Deity = Firing Sheet, Unfired Deity (protection)
+8903 17 Large Bowl
+9120 17 Poison Vial
+8924 17 Lined Poison Vial
+9191 17 Sealed Poison Vial
+9581 122 Velium Vial
+8542 0 Blank Rune
+
+== Idols of the gods, shaped on the wheel | Pottery Wheel
+9476 242 Unfired Idol (Karana)
+9477 248 Unfired Idol (Cazic Thule)
+9470 248 Unfired Idol (Bristlebane)
+9468 248 Unfired Idol (Rallos Zek)
+9472 252 Unfired Idol (Quellious)
+9471 252 Unfired Idol (Tribunal)
+9473 255 Unfired Idol (Erollisi Marr)
+10317 255 Unfired Idol (Prexus)
+9474 255 Unfired Idol (Rodcet Nife)
+9478 262 Unfired Idol (Solusek Ro)
+10319 282 Unfired Idol (Bertoxxulous)
+9475 282 Unfired Idol (Brell Serilis)
+9479 282 Unfired Idol (Innoruuk)
+9469 282 Unfired Idol (Tunare)
+10318 288 Unfired Idol (Mithaniel Marr)
+
+== The glaze for the idols | Glaze Mortar
+8721 0 Divine Crystalline Glaze
+
+== Idols of the gods, fired in the kiln | Kiln
+8852 ? Idol of Bertoxxulous = High Quality Firing Sheet, Divine Crystalline Glaze, Unfired Idol (Bertoxxulous)
+8854 ? Idol of Brell Serilis = High Quality Firing Sheet, Divine Crystalline Glaze, Unfired Idol (Brell Serilis)
+8856 ? Idol of Cazic Thule = High Quality Firing Sheet, Divine Crystalline Glaze, Unfired Idol (Cazic Thule)
+8858 ? Idol of Erollisi Marr = High Quality Firing Sheet, Divine Crystalline Glaze, Unfired Idol (Erollisi Marr)
+8860 ? Idol of Fizzlethorpe Bristlebane = High Quality Firing Sheet, Divine Crystalline Glaze, Unfired Idol (Bristlebane)
+8862 ? Idol of Innoruuk = High Quality Firing Sheet, Divine Crystalline Glaze, Unfired Idol (Innoruuk)
+8864 ? Idol of Karana = High Quality Firing Sheet, Divine Crystalline Glaze, Unfired Idol (Karana)
+10315 ? Idol of Mithaniel Marr = High Quality Firing Sheet, Divine Crystalline Glaze, Unfired Idol (Mithaniel Marr)
+10314 ? Idol of Prexus = High Quality Firing Sheet, Divine Crystalline Glaze, Unfired Idol (Prexus)
+8866 ? Idol of Quellious = High Quality Firing Sheet, Divine Crystalline Glaze, Unfired Idol (Quellious)
+8868 ? Idol of Rallos Zek = High Quality Firing Sheet, Divine Crystalline Glaze, Unfired Idol (Rallos Zek)
+8870 ? Idol of Rodcet Nife = High Quality Firing Sheet, Divine Crystalline Glaze, Unfired Idol (Rodcet Nife)
+8872 ? Idol of Solusek Ro = High Quality Firing Sheet, Divine Crystalline Glaze, Unfired Idol (Solusek Ro)
+8874 ? Idol of the Tribunal = High Quality Firing Sheet, Divine Crystalline Glaze, Unfired Idol (Tribunal)
+8876 ? Idol of Tunare = High Quality Firing Sheet, Divine Crystalline Glaze, Unfired Idol (Tunare)
