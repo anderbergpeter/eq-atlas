@@ -15,12 +15,12 @@
   { "title": "The needle", "steps": [
    {"do": "Talk to Brother Qwinn", "at": [["Brother Qwinn", "southkarana", [-4833, 3176]]], "say": ["Hail, Brother Qwinn", "What about the Brotherhood of the Lost Circle?", "What Monks of the Whistling Fist?", "What is the Code of Zan Fi?", "I am an interested monk"], "note": "Walks all over the zone, and is not always there."},
    {"do": "Kill Targin the Rock for the book", "at": [["Targin the Rock", "soldungb", [-533, -345]]], "get": ["Code of Zan Fi"], "note": "To the left of the throne in the room of the kobold king. Rare."},
-   {"do": "Give the book and the purple headband to Brother Qwinn", "at": [["Brother Qwinn", "southkarana", [-4833, 3176]]], "give": ["Code of Zan Fi", "Purple Headband"], "get": ["Needle of the Void"], "note": "See Monk Headband Quests. Brother Qwinn gives the headband back for the needle or the finished robe: Return the headband?"}
+   {"do": "Give the book and the purple headband to Brother Qwinn", "at": [["Brother Qwinn", "southkarana", [-4833, 3176]]], "give": ["Code of Zan Fi", "Purple Headband"], "get": ["Needle of the Void"], "note": "See {Monk Headband Quests|monk-headbands}. Brother Qwinn gives the headband back for the needle or the finished robe: Return the headband?"}
   ] },
   { "title": "The pattern", "steps": [
    {"do": "Talk to Brother Zephyl", "at": [["Brother Zephyl", "rathemtn", [-15, -2085]]], "say": ["Hail, Brother Zephyl", "What about the Lost Circle?", "What is the Idol of Zan Fi?", "I am an interested monk"], "note": "Rare. Shares the place with Hasten Bootstrutter."},
    {"do": "Kill Raster of Guk for the idol", "at": [["Raster of Guk", "gukbottom", [944, -387]]], "get": ["The Idol"], "note": "Very rare, in the room of the minotaur elder. People wait for days."},
-   {"do": "Give the idol and the red sash to Brother Zephyl", "at": [["Brother Zephyl", "rathemtn", [-15, -2085]]], "give": ["The Idol", "Red Sash of Order"], "get": ["Rare Robe Pattern"], "note": "See Monk Sash Quests. Brother Zephyl gives the sash back for the pattern or the robe: Can you return the sash?"}
+   {"do": "Give the idol and the red sash to Brother Zephyl", "at": [["Brother Zephyl", "rathemtn", [-15, -2085]]], "give": ["The Idol", "Red Sash of Order"], "get": ["Rare Robe Pattern"], "note": "See {Monk Sash Quests|monk-sashes}. Brother Zephyl gives the sash back for the pattern or the robe: Can you return the sash?"}
   ] },
   { "title": "The robe", "steps": [
    {"do": "Kill [shadow wolves] for a pelt", "at": [["a shadow wolf", "ecommons", [645, 2508]], ["a shadow wolf", "nektulos", [2098, 626]]], "get": ["Shadow Wolf Pelt"], "note": "One for each silk, two for the large one."},

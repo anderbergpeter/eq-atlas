@@ -10,7 +10,7 @@
  "rewards": ["SoulFire"],
  "source": "https://wiki.project1999.com/Zimel's_Blades_(SoulFire)",
  "checked": "2026-12-29",
- "about": "A holy sword from the days of Zimel's Blades in Freeport, made for paladins. Anybody can do the quest, but the sword has no charges for other classes. A paladin needs it for the Fiery Avenger, and so for the Paladin Epic. The note, the testimony, and the hilt and sword can be done in any order. Two of the last steps want a good name with the Knights of Truth and the Priests of Life.",
+ "about": "A holy sword from the days of Zimel's Blades in Freeport, made for paladins. Anybody can do the quest, but the sword has no charges for other classes. A paladin needs it for the Fiery Avenger, and so for {the Paladin Epic|paladin-epic}. The note, the testimony, and the hilt and sword can be done in any order. Two of the last steps want a good name with the Knights of Truth and the Priests of Life.",
  "parts": [
   { "title": "The start", "steps": [
    {"do": "Talk to Kalatrina Plossen", "note": "The story begins here. You can skip it and start with the note.", "at": [["Kalatrina Plossen", "freportn", [185, -46]]], "say": ["Hail, Kalatrina Plossen"], "optional": true}

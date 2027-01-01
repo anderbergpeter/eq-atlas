@@ -10,7 +10,7 @@
  "rewards": ["Only a story"],
  "source": "https://wiki.project1999.com/Cabilis_Pale_Ale_(Firiona_Vie)",
  "checked": "2026-12-30",
- "about": "Two old friends in the tavern talk about beer from a town full of lizards. The talk leads to Sir Hobble and the Wurmslayer, see Dragon Scales Quest.",
+ "about": "Two old friends in the tavern talk about beer from a town full of lizards. The talk leads to Sir Hobble and the Wurmslayer, see {Dragon Scales Quest|dragon-scales}.",
  "parts": [
   { "title": "The talk", "steps": [
    {"do": "Talk to Lenka Stoutheart", "at": [["Lenka Stoutheart", "firiona", [-2978, 3000]]], "say": ["Hail, Lenka Stoutheart", "I want to see something interesting."]},

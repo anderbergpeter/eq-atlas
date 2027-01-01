@@ -14,7 +14,7 @@
  "parts": [
   { "title": "The bracers", "steps": [
    {"do": "Kill goblin battlemasters for four bracers", "at": [["a goblin battlemaster", "firiona", [-2054, 837]], ["a goblin battlemaster", "lakeofillomen"], ["a goblin battlemaster", "warslikswood"]], "get": ["Goblin Bracer"], "note": "Up to level 31."},
-   {"do": "Give the four bracers to Captain Keatar", "at": [["Captain Keatar", "firiona", [-3445, 3319]]], "give": ["Goblin Bracer"], "get": ["Faydark Ringmail Boots", "Faydark Ringmail Bracer", "Faydark Ringmail Coat", "Faydark Ringmail Coif", "Faydark Ringmail Collar", "Faydark Ringmail Gloves", "Faydark Ringmail Mantle", "Faydark Ringmail Pants", "Faydark Ringmail Skirt", "Faydark Ringmail Sleeves"], "note": "You get one piece, not one you choose. Goblin Raiders comes before this one. The outpost of Firiona Vie will like you better, and Cabilis will like you less."}
+   {"do": "Give the four bracers to Captain Keatar", "at": [["Captain Keatar", "firiona", [-3445, 3319]]], "give": ["Goblin Bracer"], "get": ["Faydark Ringmail Boots", "Faydark Ringmail Bracer", "Faydark Ringmail Coat", "Faydark Ringmail Coif", "Faydark Ringmail Collar", "Faydark Ringmail Gloves", "Faydark Ringmail Mantle", "Faydark Ringmail Pants", "Faydark Ringmail Skirt", "Faydark Ringmail Sleeves"], "note": "You get one piece, not one you choose. {Goblin Raiders|goblin-raiders} comes before this one. The outpost of Firiona Vie will like you better, and Cabilis will like you less."}
   ] }
  ]
 }

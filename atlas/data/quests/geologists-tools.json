@@ -13,7 +13,7 @@
  "about": "A scholar measures stones on an island in the middle of the sea, and has stopped writing home. A cat has taken the tools and lost them one by one on the way.",
  "parts": [
   { "title": "The brother", "steps": [
-   {"do": "Talk to Gans Paust", "at": [["Gans Paust", "erudnext", [-1045, -384]]], "say": ["Hail, Gans Paust", "What of your brother?", "I will check on him for you."], "get": ["Gans's note to Yelesom"], "note": "In the Temple of Deepwater Knights. Comes after Kobold Shaman Artifacts."},
+   {"do": "Talk to Gans Paust", "at": [["Gans Paust", "erudnext", [-1045, -384]]], "say": ["Hail, Gans Paust", "What of your brother?", "I will check on him for you."], "get": ["Gans's note to Yelesom"], "note": "In the Temple of Deepwater Knights. Comes after {Kobold Shaman Artifacts|kobold-shaman-artifacts}."},
    {"do": "Give the note to Yelesom Paust", "at": [["Yelesom Paust", "erudsxing", [-1175, 1239]]], "say": ["I will help you.", "Where is your camp?"], "give": ["Gans's note to Yelesom"], "note": "On the wall of the crater in the middle of the island in Erud's Crossing. Give the note first, then say the lines."}
   ] },
   { "title": "The tools", "steps": [

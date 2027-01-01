@@ -10,7 +10,7 @@
  "rewards": ["Spell: Endure Fire", "Polar Bear Cloak"],
  "source": "https://wiki.project1999.com/Karana_Clovers",
  "checked": "2026-12-29",
- "about": "The magic shop in Halas gets its clovers from the fishing village on the plains of Karana, and somebody must fetch them each month. It goes well together with the Lion Meat Shipment, which has the same road.",
+ "about": "The magic shop in Halas gets its clovers from the fishing village on the plains of Karana, and somebody must fetch them each month. It goes well together with {the Lion Meat Shipment|lion-meat-shipment}, which has the same road.",
  "parts": [
   { "title": "The errand", "steps": [
    {"do": "Talk to Jinkus Felligan", "at": [["Jinkus Felligan", "halas", [312, 444]]], "say": ["Hail, Jinkus Felligan"], "optional": true, "note": "In the guild of the shamans. Jinkus must like you at least a little (amiable), and asks if you want to do something for the guild.", "unsure": "The wiki does not give the words to answer with."},

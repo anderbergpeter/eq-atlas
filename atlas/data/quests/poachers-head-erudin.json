@@ -15,7 +15,7 @@
   { "title": "The poachers", "steps": [
    {"do": "Talk to Jras Solsier", "at": [["Jras Solsier", "erudnext", [-610, -135]]], "say": ["Hail, Jras Solsier", "I will protect the peace.", "I will catch the poachers."], "optional": true, "note": "Outside the Temple of Divine Light."},
    {"do": "Kill poachers until one has the head, such as Poacher Dell", "at": [["Poacher Dell", "tox", [2208, 389]], ["Poacher Hill", "tox", [2208, 389]], ["Poacher Shelli", "tox", [2208, 389]], ["Poacher Topi", "tox", [2208, 389]], ["Poacher Willa", "tox", [2208, 389]]], "get": ["Poacher's Head"], "note": "Level 3 to 5, around the huts just outside Erudin. Only one of them is there at a time. About one in three has it. The heads of the poachers in Surefall Glade work too."},
-   {"do": "Give the head to Jras Solsier", "at": [["Jras Solsier", "erudnext", [-610, -135]]], "give": ["Poacher's Head"], "get": ["Copper Band", "Fishing Spear", "Malachite", "Rusty Rapier", "Small Lantern"], "note": "Jras must like you better than indifferent. You get one of them and some coins. You also get experience and a better name with the Peace Keepers. Then you can go on with Poacher Leader."}
+   {"do": "Give the head to Jras Solsier", "at": [["Jras Solsier", "erudnext", [-610, -135]]], "give": ["Poacher's Head"], "get": ["Copper Band", "Fishing Spear", "Malachite", "Rusty Rapier", "Small Lantern"], "note": "Jras must like you better than indifferent. You get one of them and some coins. You also get experience and a better name with the Peace Keepers. Then you can go on with {Poacher Leader|poacher-leader}."}
   ] }
  ]
 }

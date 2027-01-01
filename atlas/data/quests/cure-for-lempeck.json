@@ -14,7 +14,7 @@
  "parts": [
   { "title": "The potion", "steps": [
    {"do": "Talk to Astaed Wemor", "at": [["Astaed Wemor", "qeynos2", [-175, -471]]], "say": ["Hail, Astaed Wemor", "I am here to assist the temple", "I will be traveling afar"], "optional": true, "note": "In the Temple of Life."},
-   {"do": "Get Honey Jum from Kizzie Mintopp", "at": [["Kizzie Mintopp", "rivervale", [-229, -217]]], "get": ["Honey Jum"], "note": "This is the quest Honey Jum: three honeycombs and 30 gold."},
+   {"do": "Get Honey Jum from Kizzie Mintopp", "at": [["Kizzie Mintopp", "rivervale", [-229, -217]]], "get": ["Honey Jum"], "note": "This is the quest {Honey Jum|honey-jum}: three honeycombs and 30 gold."},
    {"do": "Give the honey jum to Astaed Wemor", "at": [["Astaed Wemor", "qeynos2", [-175, -471]]], "give": ["Honey Jum"], "get": ["Prime Healer Potion"], "note": "Astaed must like you at least a little (amiable), or keeps the jar and gives you nothing."}
   ] },
   { "title": "The cure", "steps": [

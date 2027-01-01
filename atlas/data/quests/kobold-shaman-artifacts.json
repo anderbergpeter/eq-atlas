@@ -13,11 +13,11 @@
  "about": "After the teeth come the tools: the pouch in which a kobold shaman keeps herbs and bones, and a bowl that shows what will be.",
  "parts": [
   { "title": "The tools of the shamans", "steps": [
-   {"do": "Talk to Tiam Khonsir", "at": [["Tiam Khonsir", "erudnext", [-1127, -419]]], "say": ["What quest of greater importance?"], "note": "Comes after Kobold Molars (Good)."},
+   {"do": "Talk to Tiam Khonsir", "at": [["Tiam Khonsir", "erudnext", [-1127, -419]]], "say": ["What quest of greater importance?"], "note": "Comes after {Kobold Molars (Good)|kobold-molars-erudin}."},
    {"do": "Talk to Breya Nostulia", "at": [["Breya Nostulia", "erudnext", [-1062, -387]]], "say": ["Hail, Breya Nostulia", "Tiam sent me.", "What instruments?", "What other item?"], "note": "In the Temple of Deepwater Knights, on the second floor."},
    {"do": "Kill greater shamans for the pouch", "at": [["a greater shaman", "warrens"], ["a greater shaman", "stonebrunt", [-642, -2732]]], "get": ["Kobold Shaman's Pouch"], "note": "Level 18."},
    {"do": "Kill Krode the Diviner for the bowl", "at": [["Krode the Diviner", "warrens", [425, 233]]], "get": ["Diviner's Bowl"], "note": "Level 18, at the bottom of a pit full of small bats. There about every other time, and about one time in four with the bowl."},
-   {"do": "Give the pouch and the bowl to Breya Nostulia", "at": [["Breya Nostulia", "erudnext", [-1062, -387]]], "give": ["Kobold Shaman's Pouch", "Diviner's Bowl"], "get": ["Midnight Sea Mail Leggings"], "note": "At the same time. Only erudites can wear them. You also get experience and a better name with the Deepwater Knights. Breya tells you to ask Gans about a brother, see The Geologist's Purloined Tools."}
+   {"do": "Give the pouch and the bowl to Breya Nostulia", "at": [["Breya Nostulia", "erudnext", [-1062, -387]]], "give": ["Kobold Shaman's Pouch", "Diviner's Bowl"], "get": ["Midnight Sea Mail Leggings"], "note": "At the same time. Only erudites can wear them. You also get experience and a better name with the Deepwater Knights. Breya tells you to ask Gans about a brother, see {The Geologist's Purloined Tools|geologists-tools}."}
   ] }
  ]
 }

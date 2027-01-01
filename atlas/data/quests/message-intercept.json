@@ -16,8 +16,8 @@
    {"do": "Talk to Raltur Caliskon", "at": [["Raltur Caliskon", "freporte", [-18, -250]]], "say": ["Hail, Raltur Caliskon", "I wish to serve Innoruuk."], "note": "In the tunnels under Freeport. The way in is behind the crates in the cellar of the Seafarer's Roost."},
    {"do": "Report to Sir Lucan D`Lere", "at": [["Sir Lucan D`Lere", "freportw", [29, -178]]], "say": ["I am from the Shrine of Innoruuk"], "optional": true, "note": "In the militia house, when he is alive."},
    {"do": "Kill Mojax Hikspin for the note", "at": [["Mojax Hikspin", "commons", [-307, 2770]]], "get": ["Note To Hall Of Truth"], "note": "Level 3, on the south side of the lake by the inn."},
-   {"do": "Give the note to Sir Lucan D`Lere", "at": [["Sir Lucan D`Lere", "freportw", [29, -178]]], "give": ["Note To Hall Of Truth"], "get": ["10 silver"], "optional": "one", "note": "The Freeport Militia will like you better, and the Knights of Truth less. Leads on to The Traitor."},
-   {"do": "Give the note to Raltur Caliskon", "at": [["Raltur Caliskon", "freporte", [-18, -250]]], "give": ["Note To Hall Of Truth"], "optional": "one", "note": "Experience and no coin. The Dismal Rage will like you better, and the Knights of Truth less. Leads on to The Bayle List."}
+   {"do": "Give the note to Sir Lucan D`Lere", "at": [["Sir Lucan D`Lere", "freportw", [29, -178]]], "give": ["Note To Hall Of Truth"], "get": ["10 silver"], "optional": "one", "note": "The Freeport Militia will like you better, and the Knights of Truth less. Leads on to {The Traitor|the-traitor}."},
+   {"do": "Give the note to Raltur Caliskon", "at": [["Raltur Caliskon", "freporte", [-18, -250]]], "give": ["Note To Hall Of Truth"], "optional": "one", "note": "Experience and no coin. The Dismal Rage will like you better, and the Knights of Truth less. Leads on to {The Bayle List|the-bayle-list}."}
   ] }
  ]
 }

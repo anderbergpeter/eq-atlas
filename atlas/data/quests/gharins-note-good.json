@@ -16,7 +16,7 @@
    {"do": "Talk to Gharin", "at": [["Gharin", "qeynos", [464, -317]]], "say": ["Hail, Gharin", "What job?", "Where is the Jaggedpine?", "What is the Lion's Mane?"], "note": "Outside the Bag n Barrel, or on the third floor of the inn."},
    {"do": "Buy four Crows Special Brew from Crow", "at": [["Crow", "qeynos2", [88, 343]]], "get": ["Crows Special Brew"], "note": "Crow has only 20 of them. The brew spelled Crow's, with an apostrophe, is another one and does not work."},
    {"do": "Give the four brews to Gharin", "at": [["Gharin", "qeynos", [464, -317]]], "give": ["Crows Special Brew"], "get": ["Note To Jaggedpine"], "note": "The guards and merchants of Qeynos will like you better."},
-   {"do": "Give the letter to Te`Anara", "at": [["Te`Anara", "qrg", [-209, -441]]], "say": ["Hail, TeAnara"], "give": ["Note To Jaggedpine"], "get": ["2 gold"], "note": "Surefall Glade and the guards of Qeynos will like you better. It leads on to the Plaguebringer Proof."}
+   {"do": "Give the letter to Te`Anara", "at": [["Te`Anara", "qrg", [-209, -441]]], "say": ["Hail, TeAnara"], "give": ["Note To Jaggedpine"], "get": ["2 gold"], "note": "Surefall Glade and the guards of Qeynos will like you better. It leads on to {the Plaguebringer Proof|plaguebringer-proof}."}
   ] }
  ]
 }

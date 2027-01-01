@@ -14,7 +14,7 @@
  "parts": [
   { "title": "The first list", "steps": [
    {"do": "Talk to Commander Kane", "at": [["Commander Kane", "qcat", [357, -308]]], "say": ["Hail, Commander Kane", "The disease is spreading."], "get": ["Case of Blackburrow Stout"], "optional": "one", "note": "In the shrine under the city. The Bloodsabers must like you warmly."},
-   {"do": "Give the stout to Barn Bloodstone", "at": [["Barn Bloodstone", "highpass", [422, -60]]], "give": ["Case of Blackburrow Stout"], "get": ["Bayle List I"], "optional": "one", "note": "Outside the Golden Rooster. Barn must be at least indifferent to you. Note for Janam and Note for Rebby in Freeport help."},
+   {"do": "Give the stout to Barn Bloodstone", "at": [["Barn Bloodstone", "highpass", [422, -60]]], "give": ["Case of Blackburrow Stout"], "get": ["Bayle List I"], "optional": "one", "note": "Outside the Golden Rooster. Barn must be at least indifferent to you. {Note for Janam|note-for-janam} and {Note for Rebby|note-for-rebby} in Freeport help."},
    {"do": "Kill Mutt Rootlit for the list", "at": [["Mutt Rootlit", "highpass", [422, -60]]], "get": ["Bayle List I"], "optional": "one", "note": "Level 5, stands beside Barn. The militia, the merchants of Freeport and Highpass will hate you for it."}
   ] }
  ],

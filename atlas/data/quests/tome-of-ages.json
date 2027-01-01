@@ -14,7 +14,7 @@
  "parts": [
   { "title": "The Book of Scale", "steps": [
    {"do": "Talk to the Oracle of K`Arnon", "at": [["Oracle of K`Arnon", "oot", [-529, -8843]]], "say": ["Hail, Oracle of K`Arnon", "What do you seek?", "What is the Tome of Ages?", "What about the Book of Scale?"], "note": "On top of the mountain."},
-   {"do": "Find the Book of Scale and give it to the Oracle of K`Arnon", "at": [["Oracle of K`Arnon", "oot", [-529, -8843]]], "give": ["Book of Scale"], "get": ["Miragul's Phylactery"], "note": "Where the book is belongs to The Fiery Avenger, on the way to the paladin epic. The other book is in Book of Turmoil."}
+   {"do": "Find the Book of Scale and give it to the Oracle of K`Arnon", "at": [["Oracle of K`Arnon", "oot", [-529, -8843]]], "give": ["Book of Scale"], "get": ["Miragul's Phylactery"], "note": "Where the book is belongs to The Fiery Avenger, on the way to the paladin epic. The other book is in {Book of Turmoil|book-of-turmoil}."}
   ] }
  ]
 }

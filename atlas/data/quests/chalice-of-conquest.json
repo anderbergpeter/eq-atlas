@@ -19,7 +19,7 @@
   ] },
   { "title": "The candle", "steps": [
    {"do": "Kill unkempt druids for the foot", "at": [["an unkempt druid", "rathemtn", [5298, 1765]]], "get": ["Foot of Candlestick"], "note": "Only those without a name of their own. Can be very rare."},
-   {"do": "Get the soil from Priestess Ghalea", "at": [["Priestess Ghalea", "kaladimb", [788, 134]]], "say": ["Tell me about the Candle of Bravery.", "What soil of Underfoot?"], "get": ["Soil of Underfoot"], "note": "For four fairy dusts. See Soil of Underfoot."},
+   {"do": "Get the soil from Priestess Ghalea", "at": [["Priestess Ghalea", "kaladimb", [788, 134]]], "say": ["Tell me about the Candle of Bravery.", "What soil of Underfoot?"], "get": ["Soil of Underfoot"], "note": "For four fairy dusts. See {Soil of Underfoot|soil-of-underfoot}."},
    {"do": "Kill bixies for a honeycomb", "at": [["a bixie", "misty"], ["a bixie", "kithicor"], ["a bixie", "ecommons"]], "get": ["Honeycomb"]},
    {"do": "Give the four to Dok", "at": [["Dok", "halas", [212, 275]]], "say": ["Hail, Dok", "No thanks, but I would like a Candle of Bravery."], "give": ["Stem of Candlestick", "Foot of Candlestick", "Honeycomb", "Soil of Underfoot"], "get": ["Candle of Bravery"], "note": "In Dok's Cigars. The people of Halas will like you better."}
   ] },

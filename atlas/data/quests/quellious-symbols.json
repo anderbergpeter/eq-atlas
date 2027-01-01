@@ -13,7 +13,7 @@
  "about": "Three symbols for the priests of the Tranquil. To earn them you take the signs of another faith from the kobolds, and in the end you learn whose signs they are.",
  "parts": [
   { "title": "Initiate", "steps": [
-   {"do": "Talk to Leraena Shelyrak", "at": [["Leraena Shelyrak", "erudnext", [-640, -94]]], "say": ["What more powerful shamen?"], "get": ["Small Embroidered Sack"], "note": "In the Temple of Divine Light. Comes after Kobold Shaman Paws. Write shamen with an e."},
+   {"do": "Talk to Leraena Shelyrak", "at": [["Leraena Shelyrak", "erudnext", [-640, -94]]], "say": ["What more powerful shamen?"], "get": ["Small Embroidered Sack"], "note": "In the Temple of Divine Light. Comes after {Kobold Shaman Paws|kobold-shaman-paws}. Write shamen with an e."},
    {"do": "Kill lesser shamans for eight bone necklaces", "at": [["a lesser shaman", "warrens"]], "get": ["Odd Bone Necklace"], "note": "About one in ten has it, and none if they are too easy for you."},
    {"do": "Put the eight necklaces in the sack in [the Warrens]", "at": [["", "warrens"]], "give": ["Odd Bone Necklace"], "get": ["Embroidered Bag of Bone Necklaces"], "note": "Press Combine."},
    {"do": "Give the full sack to Leraena Shelyrak", "at": [["Leraena Shelyrak", "erudnext", [-640, -94]]], "give": ["Embroidered Bag of Bone Necklaces"], "get": ["Initiate Symbol of Quellious"], "note": "You also get experience and a better name with the Peace Keepers."}

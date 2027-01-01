@@ -13,7 +13,7 @@
  "about": "One of the battle staffs of Erudin's guard has been stolen, cut in pieces and hidden. Nobody is known to have put it together again.",
  "parts": [
   { "title": "The pieces", "steps": [
-   {"do": "Talk to Lumi Stergnon", "at": [["Lumi Stergnon", "erudnext", [-652, -94]]], "say": ["What important missions?", "I will track down the staff"], "note": "In the Temple of Divine Light. Comes after Peacekeeper Staff Quest, and Lumi must like you well. How well is not known."},
+   {"do": "Talk to Lumi Stergnon", "at": [["Lumi Stergnon", "erudnext", [-652, -94]]], "say": ["What important missions?", "I will track down the staff"], "note": "In the Temple of Divine Light. Comes after {Peacekeeper Staff Quest|peacekeeper-staff}, and Lumi must like you well. How well is not known."},
    {"do": "Kill Tallus Holton", "at": [["Tallus Holton", "eastkarana", [1528, -647]]], "get": ["H.K. 401", "Staff Segment"], "note": "Level 15. Not always there, and has each thing about one time in three."},
    {"do": "Give the key to Bank Clerk Jaylin", "at": [["Bank Clerk Jaylin", "highkeep", [-29, -338]]], "give": ["H.K. 401"], "get": ["Staff Segment"], "note": "In the basement of High Keep. About every other time Assistant Kiolna stands there instead. You also get 7 gold."},
    {"do": "Talk to Lady McCabe", "at": [["Lady McCabe", "highkeep", [21, -81]]], "say": ["Hail, Lady McCabe", "Tell me about the staff segments"], "note": "On the fourth floor, not always there. Knows nothing, and here the trail ends."}

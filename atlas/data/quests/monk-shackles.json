@@ -13,7 +13,7 @@
  "about": "The monks of Cabilis wear their rank around the wrist. Seven shackles, from dust to steel, and the road goes from the city gate to a goblin jail.",
  "parts": [
   { "title": "Dust", "steps": [
-   {"do": "Give your guild summons to Grand Master Glox", "at": [["Grand Master Glox", "cabeast", [420, -30]]], "give": ["Guild Summons"], "get": ["Shackle of Dust"], "note": "In the Court of Pain, the house of the monks. Lost the shackle? The Penance gives a new one."}
+   {"do": "Give your guild summons to Grand Master Glox", "at": [["Grand Master Glox", "cabeast", [420, -30]]], "give": ["Guild Summons"], "get": ["Shackle of Dust"], "note": "In the Court of Pain, the house of the monks. Lost the shackle? {The Penance|the-penance} gives a new one."}
   ] },
   { "title": "Clay", "steps": [
    {"do": "Talk to Master Raska", "at": [["Master Raska", "cabeast", [387, 122]]], "say": ["Hail, Master Raska", "What is a whiff?", "I want to earn the second shackle."], "get": ["First Rite Pack"], "note": "Raska must like you (amiable or better)."},

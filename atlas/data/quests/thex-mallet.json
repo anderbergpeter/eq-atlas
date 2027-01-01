@@ -13,7 +13,7 @@
  "about": "The queen of the dark elves wants an old hammer of elven make. It lies in three pieces in the ruins of Befallen, where a dead commander still guards the stem.",
  "parts": [
   { "title": "The password", "steps": [
-   {"do": "Talk to Loveal S`Nez", "at": [["Loveal S`Nez", "neriakc", [1255, -1270]]], "say": ["I am interested in your appointed tasks."], "optional": true, "note": "In the Lodge of the Dead, on the second floor, after Sir Lindeal's Testimony."},
+   {"do": "Talk to Loveal S`Nez", "at": [["Loveal S`Nez", "neriakc", [1255, -1270]]], "say": ["I am interested in your appointed tasks."], "optional": true, "note": "In the Lodge of the Dead, on the second floor, after {Sir Lindeal's Testimony|sir-lindeals-testimony}."},
    {"do": "Talk to Kizdean Gix", "at": [["Kizdean Gix", "commons", [-162, 262]]], "say": ["Hail, Kizdean Gix", "Utalk Adarev Otcin"], "get": ["Tattered Cloth Note"], "note": "By the toll booth, or walking along the southern road. Must not dislike you (indifferent or better)."}
   ] },
   { "title": "Three pieces", "steps": [

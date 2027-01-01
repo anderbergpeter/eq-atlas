@@ -13,7 +13,7 @@
  "about": "A dead lord misses the one he once put together himself, a bit of flesh here and a bit of bone there. Arlena ran away to Mistmoore.",
  "parts": [
   { "title": "Arlena", "steps": [
-   {"do": "Talk to Lord Grimrot", "at": [["Lord Grimrot", "southkarana", [1377, 1172]]], "say": ["Who is Arlena?", "What about Mistmoore Castle?"], "note": "Follows on Trumpy's Head. The lord asks you to find Arlena in the castle and bring back a lute or the bones."}
+   {"do": "Talk to Lord Grimrot", "at": [["Lord Grimrot", "southkarana", [1377, 1172]]], "say": ["Who is Arlena?", "What about Mistmoore Castle?"], "note": "Follows on {Trumpy's Head|trumpys-head}. The lord asks you to find Arlena in the castle and bring back a lute or the bones."}
   ] }
  ],
  "unsure": "This quest was taken out of the game very early and cannot be finished on Project 1999. Lord Grimrot may still talk about it."

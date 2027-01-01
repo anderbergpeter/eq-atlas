@@ -13,12 +13,12 @@
  "about": "Six elves around the world each keep a chapter of a book about a star that cracked. Sew them together, and a scholar by the tunnel changes the book for something far better.",
  "parts": [
   { "title": "Six chapters", "steps": [
-   {"do": "Do The Icestar Dims for [Watcher Aenwen]", "at": [["Watcher Aenwen", "everfrost", [3100, 750]]], "get": ["Chapter I, The Shatter Sky"]},
-   {"do": "Do The Unnamed Gift for [Archivist Tyriele]", "at": [["Archivist Tyriele", "iceclad", [4645, 1930]]], "get": ["Chapter II, Of Bards and Bitter Winters"]},
-   {"do": "Do The Four Fragments for [Windscribe Thaloria]", "at": [["Windscribe Thaloria", "greatdivide", [-1950, -2650]]], "get": ["Chapter III, When Stars Forget Their Light"]},
-   {"do": "Do Emberfold Exchange for [Frosti Bramblebrew]", "at": [["Frosti Bramblebrew", "dreadlands", [725, 6700]]], "get": ["Chapter IV, Of Flame and Frost"]},
-   {"do": "Do The Icestar Remembers for [Isolde Winterveil]", "at": [["Isolde Winterveil", "eastwastes", [-4500, -4400]]], "get": ["Chapter V, Ashes in the Margins"], "note": "Keep the gift unopened for the next one."},
-   {"do": "Do Old Dreams for [Dreamspeaker Lyssiara]", "at": [["Dreamspeaker Lyssiara", "eastwastes", [-4140, -2490]]], "get": ["Chapter VI, The First Frost"]}
+   {"do": "Do the quest {The Icestar Dims|the-icestar-dims} for [Watcher Aenwen]", "at": [["Watcher Aenwen", "everfrost", [3100, 750]]], "get": ["Chapter I, The Shatter Sky"]},
+   {"do": "Do the quest {The Unnamed Gift|the-unnamed-gift} for [Archivist Tyriele]", "at": [["Archivist Tyriele", "iceclad", [4645, 1930]]], "get": ["Chapter II, Of Bards and Bitter Winters"]},
+   {"do": "Do the quest {The Four Fragments|the-four-fragments} for [Windscribe Thaloria]", "at": [["Windscribe Thaloria", "greatdivide", [-1950, -2650]]], "get": ["Chapter III, When Stars Forget Their Light"]},
+   {"do": "Do the quest {Emberfold Exchange|emberfold-exchange} for [Frosti Bramblebrew]", "at": [["Frosti Bramblebrew", "dreadlands", [725, 6700]]], "get": ["Chapter IV, Of Flame and Frost"]},
+   {"do": "Do the quest {The Icestar Remembers|the-icestar-remembers} for [Isolde Winterveil]", "at": [["Isolde Winterveil", "eastwastes", [-4500, -4400]]], "get": ["Chapter V, Ashes in the Margins"], "note": "Keep the gift unopened for the next one."},
+   {"do": "Do the quest {Old Dreams|old-dreams} for [Dreamspeaker Lyssiara]", "at": [["Dreamspeaker Lyssiara", "eastwastes", [-4140, -2490]]], "get": ["Chapter VI, The First Frost"]}
   ] },
   { "title": "The book", "steps": [
    {"do": "Sew the six chapters and give the book to Scholar Darnath", "at": [["Scholar Darnath", "ecommons", [-1705, -145]]], "give": ["Whispers of the Icestar"], "get": ["Zombie Flesh Bracer", "Paebala Fetish", "Cloak of Confusion", "Supple Scale Armband", "Matchless Dragonwing Mantle", "Gangrenous Beetle Mask", "Coldain Military Wristguard"], "note": "Sew in a loom or a sewing kit. From level 46 you get one of the first three, below that one of the last four. Give a reward back to get the next one in the ring. Do not carry the first reward when you hand in the book."}

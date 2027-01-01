@@ -13,7 +13,7 @@
  "about": "An ogre once paid the thieves of Kaladim to get away from the Stormguard, but not all of what was agreed. Now Mater wants the money, and the head too. The pick is for dwarf rogues only.",
  "parts": [
   { "title": "The debt", "steps": [
-   {"do": "Talk to Mater", "at": [["Mater", "kaladimb", [560, 205]]], "say": ["Hail, Mater", "I am ready to earn my Miners Pick 628", "Who is Boog Mudtoe?"], "optional": true, "note": "Just outside the bank. The Parrying Pick Quest comes before this."},
+   {"do": "Talk to Mater", "at": [["Mater", "kaladimb", [560, 205]]], "say": ["Hail, Mater", "I am ready to earn my Miners Pick 628", "Who is Boog Mudtoe?"], "optional": true, "note": "Just outside the bank. {The Parrying Pick Quest|parrying-pick} comes before this."},
    {"do": "Ask Glorin Binfurr about the Mudtoes", "at": [["Glorin Binfurr", "butcher", [1360, 3263]]], "say": ["Hail, Glorin Binfurr", "Do you know of the Mudtoe's whereabouts?"], "optional": true, "note": "At the docks."},
    {"do": "Kill Boog Mudtoe", "at": [["Boog Mudtoe", "oot", [1008, -8022]]], "get": ["Ogre Head"], "note": "Level 18. On the island where people wait for the ancient cyclops, and comes in its place. If others camp there, ask them for the head. The head of Goob Mudtoe looks the same but is lost if you hand it in."},
    {"do": "Give the head and 300 gold to Mater", "at": [["Mater", "kaladimb", [560, 205]]], "give": ["Ogre Head", "300 gold"], "get": ["Mining Pick 628"], "note": "In the same trade."}

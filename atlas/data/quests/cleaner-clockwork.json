@@ -15,7 +15,7 @@
   { "title": "The metal rat", "steps": [
    {"do": "Ask Beno Targnarle about the metal rat", "at": [["Beno Targnarle", "kaladima", [84, 404]]], "say": ["What metal rat"], "optional": true, "note": "In the north tower of the warriors' guild. Beno must like you at least a little (amiable)."},
    {"do": "Kill Cleaner VII", "at": [["Cleaner VII", "kaladimb", [761, 289]]], "get": ["Scrap Metal"], "note": "Level 4. Comes in the place of a giant rat in the mines under the bank, about one time in three, so keep killing the rats there. It walks up to the bank."},
-   {"do": "Give the metal to Beno Targnarle", "at": [["Beno Targnarle", "kaladima", [84, 404]]], "give": ["Scrap Metal"], "get": ["Knight Card"], "note": "It must be the scrap of Cleaner VII. The card is used in the Knight Card Quest. You also get experience and a better name in Kaladim."}
+   {"do": "Give the metal to Beno Targnarle", "at": [["Beno Targnarle", "kaladima", [84, 404]]], "give": ["Scrap Metal"], "get": ["Knight Card"], "note": "It must be the scrap of Cleaner VII. The card is used in {the Knight Card Quest|knight-card}. You also get experience and a better name in Kaladim."}
   ] }
  ]
 }

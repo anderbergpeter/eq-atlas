@@ -10,7 +10,7 @@
  "rewards": ["Longbow", "Tarnished Bastard Sword", "Rusty Two Handed Sword", "Rusty Short Sword", "Rusty Spear"],
  "source": "https://wiki.project1999.com/Orc_Runner_(Kelethin)",
  "checked": "2026-12-29",
- "about": "Somebody is helping the orcs of Crushbone, and their runners carry the letters. The rangers of Kelethin want the pouch and the letter. It goes on from the Orc Hatchets.",
+ "about": "Somebody is helping the orcs of Crushbone, and their runners carry the letters. The rangers of Kelethin want the pouch and the letter. It goes on from {the Orc Hatchets|orc-hatchets}.",
  "parts": [
   { "title": "The runner", "steps": [
    {"do": "Talk to Dill Fireshine", "at": [["Dill Fireshine", "gfaydark", [-433, 524]]], "say": ["What Crushbone allies", "I will intercept the Crushbone runners"], "optional": true, "note": "In the guild of the rangers."},

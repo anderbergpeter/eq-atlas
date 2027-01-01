@@ -20,7 +20,7 @@
    {"do": "Give Words of Wealth to Bob the Painter", "at": [["Bob the Painter", "mischiefplane", [15, -450]]], "give": ["Words of Wealth"], "get": ["Empty Pot of Gold"]}
   ] },
   { "title": "Funny money", "steps": [
-   {"do": "Make a thing of two thrones with the deck of [Ferjeneror]", "at": [["Ferjeneror", "mischiefplane"]], "note": "Anything from the Deck of Spontaneous Generation that takes two thrones will do. So do the Vambraces of Distraction and the Mask of Melodies. You need two such things in all."},
+   {"do": "Make a thing of two thrones with the deck of [Ferjeneror]", "at": [["Ferjeneror", "mischiefplane"]], "note": "Anything from {the Deck of Spontaneous Generation|deck-of-spontaneous-generation} that takes two thrones will do. So do the Vambraces of Distraction and the Mask of Melodies. You need two such things in all."},
    {"do": "Combine the thing and new Words of Wealth in the pot by [Peachy D`Vicci]", "at": [["Peachy D`Vicci", "mischiefplane", [-341, -363]]], "give": ["Words of Wealth"], "get": ["Funny Money"], "note": "Do it twice, since a box costs two."},
    {"do": "Give two Funny Money to Peachy D`Vicci", "at": [["Peachy D`Vicci", "mischiefplane", [-341, -363]]], "give": ["Funny Money"], "get": ["Black Gift Box", "Blue Gift Box", "Green Gift Box", "Grey Gift Box", "Purple Gift Box", "Red Gift Box", "Silver Gift Box", "White Gift Box", "Frostmaidens Idol"], "note": "Not in a stack, and give both yourself. You get one box of a color by chance, or now and then the idol."}
   ] },

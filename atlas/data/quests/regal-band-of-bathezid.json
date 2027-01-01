@@ -21,7 +21,7 @@
   { "title": "The warlord", "steps": [
    {"do": "Give the report to an angry goblin", "at": [["an angry goblin", "droga", [114, 1929]]], "say": ["Hail, an angry goblin"], "give": ["Report to Skargus"], "note": "Comes once in three days. Have your group ready and follow the goblin."},
    {"do": "Kill Warlord Skargus", "at": [["Warlord Skargus", "droga", [150, 1950]]], "get": ["Head of Skargus"], "note": "Level 56, a shadow knight with a strong Harm Touch."},
-   {"do": "Give the head and the ring to Herald Telcha", "at": [["Herald Telcha", "chardok", [-32, 860]]], "give": ["Head of Skargus", "Di'Zok Signet of Service"], "get": ["Regal Band of Bathezid"], "note": "You must be an ally. The band has five charges, and Telcha fills it again if you hand it in. Spirit Wracked Cord comes next."}
+   {"do": "Give the head and the ring to Herald Telcha", "at": [["Herald Telcha", "chardok", [-32, 860]]], "give": ["Head of Skargus", "Di'Zok Signet of Service"], "get": ["Regal Band of Bathezid"], "note": "You must be an ally. The band has five charges, and Telcha fills it again if you hand it in. {Spirit Wracked Cord|spirit-wracked-cord} comes next."}
   ] }
  ],
  "unsure": "Came with the new Chardok, late in the time of Velious."
