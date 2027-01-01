@@ -1,5 +1,15 @@
 [
  {
+  "v": "0.1.243",
+  "at": "2027-01-01T22:20Z",
+  "new": [
+   "Live leads you to the next zone or to a named: a yellow line from where you stand in the game, seen from your own eyes, with the way in words",
+   "Live: the small window over the game shows the same picture, also when the game covers the map",
+   "Live remembers your log file and starts by itself when you load the page again",
+   "Gear: set where your starting points went, so that strength, stamina and health are those of your own character"
+  ]
+ },
+ {
   "v": "0.1.242",
   "at": "2027-01-01T21:59Z",
   "new": [
