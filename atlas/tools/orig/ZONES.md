@@ -71,9 +71,13 @@ the floor, pages that stop. If a zone resists for half an hour leave it out: it 
   high, and write it in `EDGE` in `edge.mjs`: each gives up what lies beyond it, and nothing is bent. All of the Karanas, and Oasis and South Ro, were mended so, in minutes. Then `again ground,trees` for both.
   Only where they do not overlap is the way `RAMP` in `tools/eq/structs.mjs`, `zone: [z from, z to,
   height at the far end]` in the zone's own feet: the empty end of one zone leans down with all that stands on it. It knows the z axis only, and `trees.mjs` does not know it at all: add what the place needs.
-  East Freeport was the first. Then `again houses,ground,trees`. Only steps between two zones that are both in the original look are told of.
+  East Freeport was the first. **Every `RAMP` needs an `UNDER` for the neighbour** (in `structs.mjs` too, from 0.1.216): its own lids, rims and walls under the slope stand up through it otherwise, seen as
+  V-shaped edges in the sand and a wall standing twice. Then `again houses,ground,trees` for **both** zones, and look at the slope from both sides and at both ends of the wall. If it takes more than half
+  an hour leave the step as it is, and write it in the list of what is left. Only steps between two zones that are both in the original look are told of.
 - **A wall or a strip in the open sea**. Many zones shut their sea in with a high bank that nobody in the game comes near; here it stands in the middle of the ocean (Erudin), or the bed comes up to the
   surface along the edge (Erud's Crossing). Write its picture and where it stands in `BANK` in `edge.mjs`. Then `again ground`.
+- **A thin line in the open sea**. The water of an ocean zone ends in squares of six hundred feet, a little before that of the coast begins, and the bottom shows between the two. `node gaps.mjs` finds the
+  places; `ground.mjs` carries the sea of the zones in `OPEN` on under the water of the coast. After a change to a coast: `again ground` for its ocean zone as well.
 - **A square of another sea**. The water of a harbour may have another colour than the ocean round it (Qeynos is green). Write the edges that lie in the open sea in `BLEND` in `edge.mjs`, and how wide the
   passage is: there one picture goes over into the other. Look at it from 1,000, 6,000 and 14,000 ft, and run `flicker.mjs`.
 - **A shelf high over the next zone's open ground**, flat, bare of trees, or upright slabs left of one. Both neighbours have the passage between them in their files, and here the far half of one lies over the country of
