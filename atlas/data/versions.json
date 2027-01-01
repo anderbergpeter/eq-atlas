@@ -1,5 +1,15 @@
 [
  {
+  "v": "0.1.228",
+  "at": "2027-01-01T18:34Z",
+  "new": [
+   "Zooming in no longer changes from our look to the original one before your eyes: from far off the whole world already wears the colours of the original ground, and the ground, trees and houses of the place you zoom towards are fetched while you are still on the way.",
+   "The trees of the original look are fetched quietly once the map is up, and are seen from further off.",
+   "No more long stops when zooming in on places near the great seas.",
+   "The island of the spectres is back in the Oasis of Marr."
+  ]
+ },
+ {
   "v": "0.1.227",
   "at": "2027-01-01T18:14Z",
   "new": [
