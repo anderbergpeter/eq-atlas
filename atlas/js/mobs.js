@@ -6,10 +6,11 @@ const NEAR = LEAN ? 1800 : 3600, FAR = LEAN ? 2400 : 4600, MOST = LEAN ? [10, 6,
 const OWN = new Set(['kael', 'unrest', 'karnor']); // here one stands on a floor, not on the land
 export const plain = (s) => String(s ?? '').toLowerCase().replace(/[`'´’]/g, '');
 const V = new THREE.Vector3();
+const GPS = new URLSearchParams(location.search).has('gps');
 export class Mobs {
   constructor(app) { this.app = app; this.list = []; this.out = new Map(); this.on = this.shops = true; this.t = 0; try { this.on = localStorage.getItem('norrath-mobs') !== '0'; this.shops = localStorage.getItem('norrath-shops') !== '0'; } catch {} }
   /** the named and the shopkeepers have a button each */
-  wants(e) { return !e.astray && (e.shop ? this.shops : this.on); }
+  wants(e) { if (GPS) return e === this.app.ui.live?.goal?.e; /* in the small window of Live nobody stands in the way but the one it leads to */ return !e.astray && (e.shop ? this.shops : this.on); }
   async load() { const a = this.app, v = '?v=' + (window.V?.js || ''); this.N = new Named({ U, mat, depthMat }, './named/', v); this.N.lean = LEAN; this.N.first = a.first; if (a.look?.any) this.N.old = new Original(this.N, (e) => a.look.of(e.zone)); this.ice = new Ice(this.N, a); later(a.r, () => [this.N.surfaces(), this.ice.surfaces()]); const [l, sh, at] = await Promise.all([this.N.load(), a.ui.facts.vendors().catch((e) => { console.warn(e.message); return []; }), fetch('./data/named.json?v=' + (window.V?.js || '') + (window.V?.data || '')).then((r) => r.json())]);
     for (const e of [...l, ...sh]) { const p = at[e.id], w = a.W.zones[e.zone]; if (!p || !w) continue; const open = w.kind === 'surface' || w.kind === 'ocean'; this.list.push(Object.assign(e, { at: new THREE.Vector3(p[0] + w.off[0], p[1] + w.y + (e.swim || 0) /* so far over the bottom it swims: the place in the list is that of its feet, and a long body went through the walls of its pool */, p[2] + w.off[1]), yaw: p[3], room: p[4], tall: p[5], roof: p[6] || 1e3, ring: p[8], phone: p[9] || 1e3, side: innerWidth <= 820 ? p[11] ?? p[10] : p[10], other: p[11] != null, built: !!p[7] || OWN.has(e.zone) || (open && !!a.hollow?.cell(p[0] + w.off[0], p[1] + w.y + 2, p[2] + w.off[1], e.zone)), loft: open && a.hollow?.loft(p[0] + w.off[0], p[1] + w.y + 2, p[2] + w.off[1], e.zone) /* in rooms that only those inside can see */, open })); }
     a.scene.add(this.N.group); a.shadows.scene.add(this.N.shade); a.labels.mobs(this.list); this.ready = true; }

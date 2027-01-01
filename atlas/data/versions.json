@@ -1,5 +1,15 @@
 [
  {
+  "v": "0.1.249",
+  "at": "2027-01-01T23:05Z",
+  "new": [
+   "Live: the picture stands exactly where you stand and looks the way you go, as in the game",
+   "Live: the yellow line is plain to see behind walls too, in dashes",
+   "Siren's Grotto: the way from the Western Wastes to Cobalt Scar goes through the pool and over its edge, no longer over a rock",
+   "The way from Misty Thicket to Rivervale is open: no bank stands across it any more"
+  ]
+ },
+ {
   "v": "0.1.248",
   "at": "2027-01-01T22:45Z",
   "new": [
