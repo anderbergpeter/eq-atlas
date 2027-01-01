@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.238",
+  "at": "2027-01-01T21:33Z",
+  "new": [
+   "Live (beta), beside Gear: the map follows you while you play. Choose the log of your character, and the map goes to your zone, shows where you stand after /loc and which way you go, and who of the named lives near you",
+   "Live: the facts and the loot of a named when you /con it, a clock for when those you have killed are back, and where your corpse lies. Small window keeps it on top of the game",
+   "The log is read in your browser only. Nothing of it is sent or saved. It works in Chrome and Edge on a computer"
+  ]
+ },
+ {
   "v": "0.1.237",
   "at": "2027-01-01T21:26Z",
   "new": [
