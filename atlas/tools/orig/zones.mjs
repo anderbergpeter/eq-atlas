@@ -14,7 +14,7 @@ const PORT = +process.env.PORT || 8141, CDP = +process.env.CDP || 9951, JOBS = +
 const main = () => { const g = execFileSync('git', ['rev-parse', '--path-format=absolute', '--git-common-dir'], { cwd: A, encoding: 'utf8' }).trim(); return path.join(path.dirname(g), 'atlas/orig'); }, FROM = process.env.FROM || main();
 const Z = J(path.join(A, 'data/zones.json')).zones, W = J(path.join(A, 'open/world.json')).zones, OUT = J(path.join(A, 'data/original.json')).zones, LOTS = {}; for (const z in Z) if (W[z] && !OUT.includes(z)) (LOTS[Z[z].cont] ||= []).push(z);
 const S = J(STATE, {}), save = () => put(STATE, S), open = (z) => W[z].kind === 'surface' || W[z].kind === 'ocean', PAIRS = 20, FLICKER = 20;
-const ENV = { ...process.env, NORRATH_ORIG: O, NORRATH_TMP: TMP, NORRATH_JOBS: String(JOBS), NORRATH_WEBP: String(PORT + 1) };
+const ENV = { ...process.env, NORRATH_ORIG: O, NORRATH_G: path.join(O, 'g'), NORRATH_TMP: TMP, NORRATH_JOBS: String(JOBS), NORRATH_WEBP: String(PORT + 1) };
 
 /** runs a tool and gives back all it said; its words are kept in log/ */
 const tool = (name, file, a, env = {}, minutes = 30) => new Promise((ok) => { let t = ''; const c = spawn(process.execPath, ['--max-old-space-size=6000', file, ...a], { cwd: path.dirname(file), env: { ...ENV, ...env } }), w = setTimeout(() => { t += '\nSTOPPED: it took more than ' + minutes + ' minutes'; c.kill(); }, minutes * 6e4); c.stdout.on('data', (d) => { t += d; }); c.stderr.on('data', (d) => { t += d; }); c.on('close', (code) => { clearTimeout(w); fs.appendFileSync(path.join(LOG, name + '.txt'), `\n== ${a.join(' ').slice(0, 300)}\n${t}\n== ended with ${code}\n`); ok({ code, t }); }); });

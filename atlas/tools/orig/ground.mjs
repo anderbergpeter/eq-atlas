@@ -8,7 +8,7 @@
 // The seam closes the gap where the ground of the zone ends and our own land beside it lies higher or lower. The mask says where our land is left out: it would show through.
 import { spawn } from 'node:child_process'; import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib'; import { createHash } from 'node:crypto';
 import { TMP, CELL } from '../eq/zones.mjs'; import { gather } from '../eq/structs.mjs'; import { K } from '../eq/classify.mjs'; import { openS3D } from '../eq/s3d.mjs'; import { EQ } from '../eq/zones.mjs'; import { decode } from '../eq/image.mjs'; import { write } from './png.mjs'; import { left as given } from '../eq/joints.mjs'; import { CRAG } from '../eq/crag.mjs'; import v8 from 'node:v8';
-const ROOT = path.resolve(import.meta.dirname, '../..'), OUT = process.env.NORRATH_G || path.join(process.env.NORRATH_ORIG || path.join(ROOT, 'orig'), 'g'), RAW = path.join(OUT, 'raw'), IDX = path.join(OUT, 'index.json'); fs.mkdirSync(RAW, { recursive: true }); const PART = process.env.NORRATH_PART;
+const ROOT = path.resolve(import.meta.dirname, '../..'), OUT = process.env.NORRATH_G || path.join(ROOT, 'orig', 'g'), RAW = path.join(OUT, 'raw'), IDX = path.join(OUT, 'index.json'); fs.mkdirSync(RAW, { recursive: true }); const PART = process.env.NORRATH_PART;
 const L = JSON.parse(fs.readFileSync(path.join(TMP, 'layout.json'))), I = fs.existsSync(IDX) ? JSON.parse(fs.readFileSync(IDX)) : { zones: {}, tex: {} };
 const LEAVES = { gfaydark: /^nekpine\./, qrg: /^(trees|drtree)\./ }; // as in trees.mjs
 // where the ground meets the wall of a passage at the edge of its zone, and one can come behind that wall on our land: the seam goes there too, or one sees in under the hill. Boxes in the world: x, z, x, z

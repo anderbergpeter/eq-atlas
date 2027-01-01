@@ -67,7 +67,9 @@ the floor, pages that stop. If a zone resists for half an hour leave it out: it 
 - **A step of … ft up to …**. An upright wall of sand or grass where two zones meet: the game has them at different heights, and the atlas lays them side by side. Only a hint, and the numbers are world
   feet, x and z. Go there on foot: mend it if one meets it on the way from the one zone into the other, leave it if it is a hill or a cliff. The way is `RAMP` in `tools/eq/structs.mjs`, `zone: [z from, z to,
   height at the far end]` in the zone's own feet: the empty end of one zone leans down with all that stands on it. It knows the z axis only, and `trees.mjs` does not know it at all: add what the place needs.
-  East Freeport was the first. Then `again houses,ground,trees`. Only steps between two zones that are both in the original look are told of.
+  East Freeport was the first. **Every `RAMP` needs an `UNDER` for the neighbour** (in `structs.mjs` too, from 0.1.216): its own lids, rims and walls under the slope stand up through it otherwise, seen as
+  V-shaped edges in the sand and a wall standing twice. Then `again houses,ground,trees` for **both** zones, and look at the slope from both sides and at both ends of the wall. If it takes more than half
+  an hour leave the step as it is, and write it in the list of what is left. Only steps between two zones that are both in the original look are told of.
 - **Houses hang over the ground, or stand in it**. The atlas lifts some land by a few feet, and the original ground does not follow: `LEVEL`, as above. Seen in the Freeports.
 - **Off the floor**. How many stand more than .3 ft from a floor of the houses. Only a hint: the ground is not in it. What counts is the next one.
 - **people: … a floor goes through the body / no ground under its feet**. From `stand.mjs`. First ask whether the floor is right: two floors a few feet apart mean a house that is drawn twice, by this zone
