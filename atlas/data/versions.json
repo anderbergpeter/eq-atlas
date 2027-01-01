@@ -1,5 +1,33 @@
 [
  {
+  "v": "0.1.232",
+  "at": "2027-01-01T20:09Z",
+  "new": [
+   "Qeynos Hills comes down to the gates of North Qeynos in the original look: a cliff of 67 feet stood in the way there, and nobody could walk between the two"
+  ]
+ },
+ {
+  "v": "0.1.231",
+  "at": "2027-01-01T19:55Z",
+  "new": [
+   "What one looks at is fetched first: zones one has left are no longer fetched to the end, and trees, ground and neighbours wait while a dungeon is on its way",
+   "Who has been here before fetches only the ground that is new, and not all of it again with every version",
+   "Plane of Sky: the island no longer disappears when one takes off from it with V"
+  ]
+ },
+ {
+  "v": "0.1.230",
+  "at": "2027-01-01T19:44Z",
+  "new": [
+   "The picture no longer goes black while a dungeon or a house is fetched: the map stays, with a note of how far it has come, and one can pick something else meanwhile",
+   "What one waits for is fetched first, and everything else makes way for it",
+   "Lowest graphics: figures inside houses and dungeons no longer glare as if a lamp shone on them. Without shadows the evening sun came through the walls",
+   "Who opens a link to a zone sees the original graphics from the first picture: our own ground and trees no longer show first",
+   "Most of the green line in the sea outside East Freeport is gone, and those off Butcherblock and Warsliks Wood",
+   "Freeport can be seen again when one looks down from about 9,000 feet: only clouds were shown there"
+  ]
+ },
+ {
   "v": "0.1.229",
   "at": "2027-01-01T19:05Z",
   "new": [

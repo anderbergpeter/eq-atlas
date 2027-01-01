@@ -8,6 +8,7 @@ export const EDGE = {
   ecommons: [[0, -4972, 1]], // West Commonlands has the same hills, and no gap in them
   eastwastes: [[0, -7030, 1]], // its copy of the tunnel to Kael Drakkel went on for 300 ft inside the real one
   oasis: [[2, 2352, -1]], // South Ro goes on under it
+  qeynos2: [[2, -1588.9, 1]], // the end of Qeynos Hills comes down to it there (RAMP)
 };
 /** a hole in the ground, shut in by its own cliffs: nothing of the country round it may be seen over them (tools/eq/brim.mjs raises a rim there). The seam goes up to the back of the rim,
  *  and that of a neighbour, where it faces the hole, wears the same rock.  zone: { box: its square in its own feet, wall: the picture, ft: how large one is } */
