@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.239",
+  "at": "2027-01-01T21:45Z",
+  "new": [
+   "My gear, in Gear: write /outputfile inventory in the game and choose the file, and Gear shows what you wear. The advice then finds what is better in your own bags and bank first",
+   "Gear: choose \"only what I have already\" to see the best you can put on right now",
+   "Live says where the log file lies, and what to do when the game is under Program Files"
+  ]
+ },
+ {
   "v": "0.1.238",
   "at": "2027-01-01T21:33Z",
   "new": [
