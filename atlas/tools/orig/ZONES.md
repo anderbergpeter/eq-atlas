@@ -76,6 +76,8 @@ the floor, pages that stop. If a zone resists for half an hour leave it out: it 
   the other. `shelf()` in `ground.mjs` leaves it out by itself where it is wider than 130 ft and our land says that the neighbour is right; it looks at the neighbour's ground as it was made last, so run twice. A hill over a trail
   of ours opens with `LANES`, a neighbour's hill inside the walls of a town with `HULL`, both in `ground.mjs` too. Seen all over Kunark.
 - **Houses hang over the ground, or stand in it**. The atlas lifts some land by a few feet, and the original ground does not follow: `LEVEL`, as above. Seen in the Freeports.
+- **Mist, ice or glass that is solid**. What the client draws see-through stands as `clear` in `s/index.json`, from `glow.mjs`, with how solid it is in quarters; `_clear` in `js/structs.js` draws it.
+  Zones made before this came have none: `again houses` gives it. Water and lava keep the atlas's own look, and so does a picture that the client uses for solid walls too.
 - **Off the floor**. How many stand more than .3 ft from a floor of the houses. Only a hint: the ground is not in it. What counts is the next one.
 - **people: … a floor goes through the body / no ground under its feet**. From `stand.mjs`. First ask whether the floor is right: two floors a few feet apart mean a house that is drawn twice, by this zone
   and its neighbour. If the floor is right, the figure needs a `stand` in `named/named.json`. Wrong only where two looks meet (listed under the table) is someone in the wall of a neighbour: a few
