@@ -1,0 +1,99 @@
+# What players make with brewing on Project 1999. How it is written: see common.py. The numbers are those of the recipes in the database of EQMacEmu, names and trivials those of the Project 1999 wiki.
+# The bottle, cask or shotglass is a part like the others: it goes into the drink, and is only given back when the brew fails.
+
+== Juice, tea and other soft drinks | Brew Barrel
+7677 21 Flask of Berry Juice
+7862 21 Water Flask
+7678 24 Flask of Fruit Juice
+7682 26 Flask of Rathe Berry Juice
+7684 26 Flask of Sylvan Berry Juice
+7749 26 Malted Milk
+7679 29 Flask of Karana Brown Tea
+7788 31 Root Beer Float
+7817 31 Stormguard Root Beer
+7681 35 Flask of Orange Juice
+7643 55 Egg Nog
+
+== Beer and ale | Brew Barrel
+7767 31 Othmir Algae Ale
+7770 31 Othmir Short Beer = Bottle, Azure Algae, Ochre Algae, White Algae
+7800 31 Short Beer
+7737 36 Legion Lager
+7613 41 Caynar Nut Brown Ale
+7601 51 Brackish Othmir Ale
+7765 51 Ogre Swill
+7799 51 Short Ale
+7580 68 Ale
+7660 68 Faydwer Porter
+7711 68 Gypsy Porter
+7785 68 Red Porter
+7787 68 Ro Porter
+7850 68 Thubr's Darkened Ale
+7547 142 2x Brewed 2x Stout Dwarven Ale
+7846 142 Tail Kicker Lager
+7581 148 Armadillo Simmer Ale
+7801 151 Skull Ale
+7803 155 Skunk Breath Ale
+7599 162 Boot Beer
+7855 168 Underfoot Brown
+
+== Mead, wine and schnapps | Brew Barrel
+7721 41 Honey Mead
+7752 41 Mead
+7672 62 Fish Wine
+7712 68 Gypsy Wine
+7866 82 White Wine
+7786 95 Red Wine
+7649 115 Elven Wine
+7651 148 Emerald Orange Schnapps
+7661 148 Faydwer Schnapps
+
+== Spirits and strong mixes | Brew Barrel
+7645 56 Egg Nog XXX
+7696 102 Gnomish Spirits
+7602 122 Brandy
+7714 135 Halas Heater
+7716 135 Halfling Stouters
+7853 135 Tumpy Tonic
+7861 135 Vodka
+7748 143 Lothran's Ancient Absinthe
+7722 155 Hulgarsh
+7629 158 Coldain Heater
+7594 168 Bleeding Brain
+7691 168 Ginesh
+7663 188 Faydwer Shaker
+
+== Tempers, for smiths | Brew Barrel
+7596 135 Blood Temper
+7641 135 Earthen Temper
+7686 135 Frost Temper
+7757 135 Moonlight Temper
+7789 135 Royal Temper
+7793 135 Scale Temper
+7794 135 Sea Temper
+7797 135 Shadow Temper
+
+== Oils and tannins, for tailors and cooks | Brew Barrel
+7718 46 Heady Kiola
+7626 68 Cod Oil
+7639 68 Drake Egg Oil
+7669 68 Fish Oil
+7805 68 Snake Egg Oil
+7867 68 Yew Leaf Tannin
+7578 102 Acorn Oil
+7583 102 Aviak Egg Oil
+7762 102 Oak Bark Tannin
+7806 150 Snapper Oil
+
+== For quests | Brew Barrel
+7597 21 Bog Juice
+7703 21 Grayish Liquid
+7600 31 Bottle of Kalish
+7746 135 Liquid Velium
+7766 135 Ol'Tujim's Fierce Brew
+7791 168 Sacred Velium Ink
+7755 248 Minotaur Hero's Brew
+7848 248 Tainted Avalanche Ale
+
+== For quests, in a cask from Blackburrow | Blackburrow Cask
++ 0 Blackburrow Swig = 4 Blackburrow Gnoll Skin, 2 Gnoll Pup Scalp, 2 Ol'Tujim's Fierce Brew

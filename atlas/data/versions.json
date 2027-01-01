@@ -1,5 +1,56 @@
 [
  {
+  "v": "0.1.203",
+  "at": "2027-01-01T09:27Z",
+  "new": [
+   "Walking: V sets you down on the ground in the middle of the picture, from however high up. Behind a hill you could land a thousand feet too far on, and from flight straight below",
+   "Zoom and the W A S D keys are twice as fast near the ground",
+   "Zone lines: you look into the zone when you come through, not at the wall or back at the line. The Crypt of Dalnir and a cave between Upper and Lower Guk sent you straight out again",
+   "Gear: class, race and level stand on one row, so the whole inventory with the bow or the instruments fits, and the names no longer cover the pictures",
+   "Recipes: brewing, 81 of them, with the brew barrels on the map and where the foraged parts are"
+  ]
+ },
+ {
+  "v": "0.1.202",
+  "at": "2027-01-01T08:52Z",
+  "new": [
+   "Gear: stats count up to 255, not 200 as it said. Above 200, wisdom and intelligence give half the mana. Health, AC, mana, damage and the advice follow"
+  ]
+ },
+ {
+  "v": "0.1.201",
+  "at": "2027-01-01T08:48Z",
+  "new": [
+   "Graphics: some computers and phones lost the picture while the map was loading. The heaviest moment of the start was a thousand times more work than it had to be, and is gone",
+   "Graphics: cards built into the processor by Intel begin on Low, and go up to Medium by themselves when the map has run evenly for a while",
+   "Recipes tell about what the parts cost in shops",
+   "Trees: none reaches into a house any more, in Highpass Hold, the Emerald Jungle and Trakanon's Teeth too"
+  ]
+ },
+ {
+  "v": "0.1.200",
+  "at": "2027-01-01T08:36Z",
+  "new": [
+   "Gear: each class now fights the way it usually does. Rangers, warriors, rogues and bards get a weapon in each hand, tanking paladins and shadow knights a shield. Buttons with pictures let you choose another way",
+   "Gear: a box of its own for the bow of a ranger, and for the lute, drum, flute and horn of a bard",
+   "Gear: choose the class first, then one of the races it can be. Weapons say if they are one-handed or two-handed",
+   "Blacksmithing and tailoring: 1,397 recipes with their parts, where to get them, where to make them and the trivial. Search for an item, or for smithing or tailoring",
+   "Find from zone line, a yellow line to follow on foot, now also to many in Thurgadin, Icewell Keep, Skyshrine and Siren's Grotto",
+   "Ladders: stepping over the edge at the top brings you down to the floor at the foot, and you can take hold on the way, also high up in Oggok",
+   "Back in the browser brings back the view you had, also to a card or from far out"
+  ]
+ },
+ {
+  "v": "0.1.199",
+  "at": "2027-01-01T07:56Z",
+  "new": [
+   "Find from zone line, a yellow line to follow on foot, now also in the Temple of Veeshan, Veeshan's Peak, Sleeper's Tomb, the Temple of Solusek Ro, Dragon Necropolis and Nurga",
+   "Go there is only on a card when you have left the place, not when you are there already",
+   "Three dwarves in the Great Divide, and eighteen others on the brink of a cliff, stand on the ground instead of in the air or inside the hill",
+   "Western Wastes: no way out over the mountains round the corner in the far north"
+  ]
+ },
+ {
   "v": "0.1.198",
   "at": "2027-01-01T05:59Z",
   "new": [
