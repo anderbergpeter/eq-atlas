@@ -1,6 +1,6 @@
-# Butcherblock - Greater Faydark: parked on 2027-01-01
+# Butcherblock - Greater Faydark
 
-The user wants the original graphics in all zones first and the ways between the zones later. This branch (`claude/butcher-place`, pull request 160, a draft) is **not to be merged until somebody takes it up again**. Master 0.1.216 is merged into it.
+Mended in pull request 160, 2027-01-01. What was settled, what holds it together, and the passages that are still open.
 
 ## Settled, with the user's yes
 - "Ja, flytta" (2027-01-01, in the World builder session), to the drawing `butcher-gfaydark-forslag.png`, way A: Butcherblock, Kaladim (both), Dagnor's Cauldron, Unrest and Kedge Keep move sideways. With it goes that the way to the Cauldron is bent (same length, climb and loops) and that the back of Butcherblock's south-eastern mountain gives way to Lesser Faydark.
@@ -15,30 +15,23 @@ The user wants the original graphics in all zones first and the ways between the
 
 The rest is in `places.json`. Anything else that has to change in the plan: ask the user first.
 
-## Done
-- The zones moved, land, houses, trees, doors, names, figures and the Levels squares of Kedge Keep with them. One gorge, 1240 ft on foot (1180 in the game), level; it was 1330 ft apart.
-- `walls.mjs` -> `data/walls.json`: the game's unseen walls for butcher, cauldron, gfaydark, lfaydark and steamfont, and the walker holds to them. `closed.mjs`: nobody came over the hills. `treks.mjs lines`: walks every passage named.
-- Passed on this version: `passages.mjs`, `arrive.mjs` for the 14 zones, `clear.mjs` twice, `stand.mjs` (4534 right), `treks.mjs`, `flicker.mjs` for the ten outdoor zones and Felwithe. The numbers are in the pull request.
+## What holds it together
+- One gorge, 1240 ft on foot (1180 in the game), level; it was 1330 ft apart. The walls of both copies of the gorge are drawn face by face (`joints.mjs`).
+- `walls.mjs` -> `data/walls.json`: the game's unseen walls for butcher, cauldron, gfaydark, lfaydark and steamfont, and the walker holds to them. `closed.mjs`: nobody comes over the hills.
+- **Dagnor's Cauldron is a hole between cliffs**, and the country round it lay a hundred feet higher: meadows, woods and sky showed over them. `brim.mjs` raises a rim of rock round its edge, 80 ft high with a back of 260, and takes away our trees whose crowns would look over it. In the original look the seam (`CLIFFS` in `orig/edge.mjs`) goes up to the top of that rim in the cliffs' own rock, and a neighbour's seam that faces the hole wears the same. After every change to the land there: `brim.mjs`, `tiles.mjs`, `brim.mjs` once more (`tiles.mjs` writes the trees anew), `clear.mjs`.
+- **Under the sea, and dry**: 106 hollows in the lowered zones lie below sea level. None of them is joined to the sea; only Butcherblock's own shore is. Only the pool in Unrest holds water, as in the game.
+- The open sea off Butcherblock belongs to Ocean of Tears: after a move of the coast its ground is built anew as well.
 
-## Left, in this order
-1. Merge master. These will clash or have to be made anew: `data/hollow.json` (one long line: take master's file, then run `open.mjs` for the moved zones, `inside.mjs`), `data/named.json` (take master's, then `named.mjs butcher`), `data/gates.json`, `data/under/`, `open/` (built files and tiles), `stand-passed.json`.
-2. The edge of Dagnor's Cauldron, **not looked at yet**. The user saw at loc 889, -723 and 355, -2122, towards Lesser Faydark and Mistmoore: a flat green-brown wall, a striped dark blue wall of our seam, a gap with sky, and sand with a tan hill over the cliffs. Nothing of the neighbours or of our own land may rise over the Cauldron's cliffs, and there may be no gap. Walk round the inside of the edge in both looks and compare with the client.
-3. Places under the sea, **not looked at yet**: list them, and look at each on foot and from the air. No water inside, no sea through the coast. Steamfont's and Lesser Faydark's shores first.
-4. `inside.mjs` on the 14 zones names 1844 sq ft of land inside rooms, all in Unrest, **not looked into**, nor whether master has the same. Look at a picture before cutting.
-5. A side view for the user, before and after: Butcherblock with its docks, the way to Greater Faydark, and the lowered zones against the sea. They were told that it is coming.
-6. All checks again (see Done), then `pairs.mjs` for the houses. Tell the steering session which zones got new ground or moved houses: all 14 of Faydwer. They build the original look of them anew; the commands are in the pull request.
-7. Once it is live, `land_next.bin` becomes `land.bin`.
+Known and left: in the original look one cannot walk from the Cauldron to Unrest (the same on the live site); Mistmoore and Unrest have no unseen walls in the client, so one gets round from Lesser Faydark to the Cauldron over Mistmoore's hills; a strip of our paving lies across the mouth of the gorge in Greater Faydark, in our own look; over the Cauldron's cliffs one still sees the highest tops of Butcherblock's mountains and some of Lesser Faydark's own big trees, which are the game's.
 
-Known and left: in the original look one cannot walk from the Cauldron to Unrest (the same on the live site); Mistmoore and Unrest have no unseen walls in the client, so one gets round from Lesser Faydark to the Cauldron over Mistmoore's hills; a strip of our paving lies across the mouth of the gorge in Greater Faydark, in our own look.
-
-**Before other work in this worktree:** `world/_tmp` (`layout.json`, `h16.bin`, `land_next.bin`) and `orig/` hold the moved world. `layout.before-butcher.json` is the layout of before, and `land.bin` is still the land of before.
+In the worktree that built it `world/_tmp` holds the moved world. Once it is live, `land_next.bin` becomes `land.bin`.
 
 ## Other passages that are open (qa/testlogg.md)
 | No. | What |
 |---|---|
 | QA-213, 214 | Northern - Southern Felwithe: shut at the first turn; no floor on the ledge by the guild building |
 | QA-217 | Lesser Faydark - Mistmoore: 868 ft off, 41 ft too low at the line, bare land past it |
-| QA-218, 219, 220 | Butcherblock - Greater Faydark and its hills: mended here, to be tried again once live |
+| QA-218, 219, 220 | Butcherblock - Greater Faydark and its hills: mended, to be tried again once live |
 | QA-221 | East Commonlands - North Ro: the narrow pass is missing, land 176 and 324 ft too high |
 | QA-226 | Misty Thicket - Rivervale: about 3000 ft against 810 |
 | QA-224 | North Ro - Oasis: 1980 ft against 440 to 860 |

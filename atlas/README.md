@@ -62,6 +62,7 @@ The ways of the yellow lines are found with `node atlas/tools/ways.mjs <zone>`: 
 | `core.mjs` | Each zone's own country: what one can walk to inside its zone lines. Where two zones reach over one another this ground comes first, and the backs of the neighbour's hills give way |
 | `vale.mjs` | The valleys that a zone lies in when the land around it is higher |
 | `passes.mjs` | Passages between the zones: a walkable way through every zone line |
+| `brim.mjs` | Raises a rim of rock round Dagnor's Cauldron, a hole between cliffs: nothing of the country round it is seen from inside. Before `tiles.mjs`, and once more after it for the trees. |
 | `walls.mjs` | The walls nobody sees round every zone: the game has them along the hills at its edge, and they are what stops whoever climbs there. Writes `data/walls.json` in the zone's own feet, so a zone may be moved without it; after a change to `joints.mjs`: `node walls.mjs <both zones>` |
 | `bend.mjs` | The winding way from Butcherblock down to Dagnor's Cauldron, turned a little as it goes, so that the Cauldron does not lie on Lesser Faydark: the same length, fall, width and bends |
 | `back.mjs` | Where the back of Butcherblock's mountain would lie on Lesser Faydark's ground, Lesser Faydark keeps its own |
