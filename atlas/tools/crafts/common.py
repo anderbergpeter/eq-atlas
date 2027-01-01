@@ -21,6 +21,7 @@ def window(i):
     f=[t for c,t in((i['magic'],'MAGIC ITEM'),(i['lore'][:1]=='*','LORE ITEM'),(i['nodrop']==0,'NO DROP')) if c];L=[' '.join(f)] if f else [];s=[n for b,n in SLOTS if i['slots']&b]
     if s:L.append('Slot: '+' '.join(s))
     if i['damage'] and i['itemtype'] in SKILLS:L+=['Skill: %s Atk Delay: %d'%(SKILLS[i['itemtype']],i['delay']),'DMG: %d'%i['damage']]
+    if i['damage'] and i['itemtype']==27:L.append('DMG: %d'%i['damage']) # arrows
     if i['ac']:L.append('AC: %d'%i['ac'])
     for l in STATS:
         t='  '.join('%s: %+d'%(k,i[c]) for k,c in l if i[c])
