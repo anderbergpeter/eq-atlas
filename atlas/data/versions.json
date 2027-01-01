@@ -1,5 +1,18 @@
 [
  {
+  "v": "0.1.209",
+  "at": "2027-01-01T12:28Z",
+  "new": [
+   "A click on a neighbour under From here you can reach flies straight to that zone",
+   "A click while you walk no longer opens the card of the zone",
+   "Houses and towers no longer flicker in the original graphics, in all of Faydwer",
+   "The glowing boxes that hung in the dark outside 18 dungeons are gone",
+   "Yellow lines to everybody, shopkeepers too, in both halves of Kaladim, all three of Neriak, High Keep and Erudin Palace. Find from zone line stays where the line begins",
+   "Recipes of the last crafts: fletching, alchemy, poison, tinkering, pottery, baking, spell research and fishing",
+   "Gear: 1,210 things players make, and Put on the best of everything is always there, also when you have picked a slot"
+  ]
+ },
+ {
   "v": "0.1.208",
   "at": "2027-01-01T12:11Z",
   "new": [
