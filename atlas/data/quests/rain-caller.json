@@ -10,10 +10,10 @@
  "rewards": ["Rain Caller", "Mane Attraction"],
  "source": "https://wiki.project1999.com/Rain_Caller_Quest",
  "checked": "2026-12-29",
- "about": "An enchanter in Felwithe can put a spell on a Trueshot Longbow, but only with gold dust from the fairies. Their princess gives none, because a bald gnome stole one of her wings. So it begins with a toupee.",
+ "about": "An enchanter in Felwithe can put a spell on a {Trueshot Longbow|trueshot-longbow}, but only with gold dust from the fairies. Their princess gives none, because a bald gnome stole one of her wings. So it begins with a toupee.",
  "parts": [
   { "title": "What is missing", "steps": [
-   {"do": "Get the bow from Maesyn Trueshot", "at": [["Maesyn Trueshot", "gfaydark", [-461, 523]]], "get": ["Trueshot Longbow"], "note": "Do the quest Trueshot Longbow, or buy the bow from another player."},
+   {"do": "Get the bow from Maesyn Trueshot", "at": [["Maesyn Trueshot", "gfaydark", [-461, 523]]], "get": ["Trueshot Longbow"], "note": "Do the quest {Trueshot Longbow|trueshot-longbow}, or buy the bow from another player."},
    {"do": "Talk to Kinool Goldsinger", "at": [["Kinool Goldsinger", "felwitheb", [556, -839]]], "say": ["Where can I get an Enchanted Bow?", "What is the Rain Caller?", "What deal with the fairie folk?"], "optional": true, "note": "In the guild of the enchanters."},
    {"do": "Talk to Princess Joleena", "at": [["Princess Joleena", "lfaydark", [1094, 3618]]], "say": ["Hail, Princess Joleena", "I want fairie gold dust.", "Who snatched your wing?"], "optional": true, "note": "The princess appears at 8 in the morning or 8 in the evening. Otherwise a guard stands there."}
   ] },

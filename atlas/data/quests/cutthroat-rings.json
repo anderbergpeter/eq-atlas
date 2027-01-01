@@ -10,10 +10,10 @@
  "rewards": ["Militia Armory Token"],
  "source": "https://wiki.project1999.com/Cutthroat_Rings",
  "checked": "2026-12-29",
- "about": "When Guard Valon trusts you, he sends you after the dervish cutthroats of the desert. His token opens the door to the Reserve Militia.",
+ "about": "When Guard Valon trusts you, he sends you after the dervish cutthroats of the desert. His token opens the door to {the Reserve Militia|reserve-militia}.",
  "parts": [
   { "title": "The rings", "steps": [
-   {"do": "Give orc pawn picks to Guard Valon", "note": "Four at a time, to earn trust first. That is the quest Orc Picks.", "at": [["Guard Valon", "commons", [-13, 69]]], "give": ["Orc Pawn Pick"], "get": ["Experience and coin"]},
+   {"do": "Give orc pawn picks to Guard Valon", "note": "Four at a time, to earn trust first. That is the quest {Orc Picks|orc-picks}.", "at": [["Guard Valon", "commons", [-13, 69]]], "give": ["Orc Pawn Pick"], "get": ["Experience and coin"]},
    {"do": "Talk to Guard Valon", "note": "Offer to hunt the cutthroats. He gives you a bag with eight places.", "at": [["Guard Valon", "commons", [-13, 69]]], "say": ["I want to hunt dervish cutthroats"], "get": ["Bag for Cutthroat Rings"]},
    {"do": "Kill dervish cutthroats", "note": "Level 11 to 13, until every place in the bag has a ring.", "at": [["a dervish cutthroat", "commons"], ["a dervish cutthroat", "nro"], ["a dervish cutthroat", "sro"]], "get": ["Cutthroat Insignia Ring"]},
    {"do": "Give the combined rings to Guard Valon", "note": "Combine them in the bag first.", "at": [["Guard Valon", "commons", [-13, 69]]], "give": ["Bag for Cutthroat Rings", "Cutthroat Insignia Ring"], "get": ["Militia Armory Token"]}

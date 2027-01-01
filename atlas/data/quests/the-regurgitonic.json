@@ -14,7 +14,7 @@
  "parts": [
   { "title": "The drink", "steps": [
    {"do": "Talk to Te`Anara", "at": [["Te`Anara", "qrg", [-209, -441]]], "say": ["Hail, Te`Anara", "What are the laws of the Jaggedpine?", "Who is the great bear?", "What is wrong with Mammoth?", "I will fetch a special potion"], "get": ["Flask of Nitrates"], "note": "In the druids' guild in Surefall Glade."},
-   {"do": "Give the flask to Kimble Nogflop", "at": [["Kimble Nogflop", "akanon", [1335, -795]]], "give": ["Flask of Nitrates"], "get": ["Regurgitonic"], "note": "In the zoo, one floor below the tiger. Now and then you get a bad one that does not work. The drink is also used in Frostbite's Fish and some other quests."}
+   {"do": "Give the flask to Kimble Nogflop", "at": [["Kimble Nogflop", "akanon", [1335, -795]]], "give": ["Flask of Nitrates"], "get": ["Regurgitonic"], "note": "In the zoo, one floor below the tiger. Now and then you get a bad one that does not work. The drink is also used in {Frostbite's Fish|frostbites-fish} and some other quests."}
   ] }
  ]
 }

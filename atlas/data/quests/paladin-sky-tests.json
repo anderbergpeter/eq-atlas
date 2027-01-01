@@ -10,7 +10,7 @@
  "rewards": ["Girdle of Faith", "Aldryn, Blade of the Ocean", "Thelvorn, Blade of Light", "Truvinan"],
  "source": "https://wiki.project1999.com/Paladin_Plane_of_Sky_Tests",
  "checked": "2026-12-30",
- "about": "Four tests for the pure of heart in the sky, with two swords and a belt that makes you fast. A fifth, by Inte Akera, gives the Fiery Avenger and is part of the Paladin Epic.",
+ "about": "Four tests for the pure of heart in the sky, with two swords and a belt that makes you fast. A fifth, by Inte Akera, gives the Fiery Avenger and is part of {the Paladin Epic|paladin-epic}.",
  "parts": [
   { "title": "The tester", "steps": [
    {"do": "Talk to Dason Goldblade", "at": [["Dason Goldblade", "airplane", [1340, 564]]], "say": ["Hail, Dason Goldblade", "I am pure of heart and soul"], "note": "In the room of the quests, below the first island. The key to it is given out by the Key Master."},

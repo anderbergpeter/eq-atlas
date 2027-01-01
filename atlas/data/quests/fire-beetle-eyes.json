@@ -16,7 +16,7 @@
    {"do": "Talk to Noxhil V`Sek", "at": [["Noxhil V`Sek", "neriakc", [1303, -1255]]], "say": ["Hail, Noxhil V`Sek", "What menial tasks?", "Collecting fire beetle eyes?"], "get": ["Fire Beetle Eye Box"], "note": "At the top of the Lodge of the Dead. Noxhil must like you at least a little (amiable)."},
    {"do": "Kill fire beetles for ten eyes", "at": [["a fire beetle", "nektulos"]], "get": ["Fire Beetle Eye"], "note": "Level 2. About one in four has an eye. The pyre beetles in the same forest have them too."},
    {"do": "Combine the ten eyes in the box in [Nektulos Forest]", "at": [["", "nektulos"]], "give": ["Fire Beetle Eye"], "get": ["Box of Beetle Eyes"], "note": "Wherever you are."},
-   {"do": "Give the full box to Noxhil V`Sek", "at": [["Noxhil V`Sek", "neriakc", [1303, -1255]]], "give": ["Box of Beetle Eyes"], "get": ["Rotgrub Rye", "Neriak Nectar", "16 silver"], "note": "Food or drink and some coin. You also get experience and a better name with the Dead, but a worse one with the king's own people. Now you can go on with Mammoth Tusks Quest."}
+   {"do": "Give the full box to Noxhil V`Sek", "at": [["Noxhil V`Sek", "neriakc", [1303, -1255]]], "give": ["Box of Beetle Eyes"], "get": ["Rotgrub Rye", "Neriak Nectar", "16 silver"], "note": "Food or drink and some coin. You also get experience and a better name with the Dead, but a worse one with the king's own people. Now you can go on with {Mammoth Tusks Quest|mammoth-tusks}."}
   ] }
  ]
 }

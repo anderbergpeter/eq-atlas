@@ -10,7 +10,7 @@
  "rewards": ["Experience and coin"],
  "source": "https://wiki.project1999.com/Orc_Picks",
  "checked": "2026-12-29",
- "about": "Guard Valon at the toll gate in West Commonlands pays for the picks of orc pawns. Quick experience for the very first levels, over and over, and the way into the Reserve Militia.",
+ "about": "Guard Valon at the toll gate in West Commonlands pays for the picks of orc pawns. Quick experience for the very first levels, over and over, and the way into {the Reserve Militia|reserve-militia}.",
  "parts": [
   { "title": "The picks", "steps": [
    {"do": "Talk to Guard Valon", "at": [["Guard Valon", "commons", [-13, 69]]], "say": ["Hail, Guard Valon", "dangers in the commonlands.", "assist the freeport militia."], "optional": true},

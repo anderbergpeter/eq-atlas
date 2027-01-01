@@ -13,7 +13,7 @@
  "about": "In the middle of the rogue epic you can change sides. Instead of helping the smuggler in Highpass you carry the smuggler's head to the general who lost everything to him, and get a mask that makes you a high elf.",
  "parts": [
   { "title": "Up to the box", "steps": [
-   {"do": "Do the Rogue Epic as far as the sealed box from [Stanos]", "at": [["Stanos Herkanor", "highpass", [35, 327]]], "get": ["Sealed Box"], "note": "All the steps are in the Rogue Epic: the pouch, the two parchments, Eldreth, Yendar Starpyre, the Book of Souls and Renux."}
+   {"do": "Do {the Rogue Epic|rogue-epic} as far as the sealed box from [Stanos]", "at": [["Stanos Herkanor", "highpass", [35, 327]]], "get": ["Sealed Box"], "note": "All the steps are in {the Rogue Epic|rogue-epic}: the pouch, the two parchments, Eldreth, Yendar Starpyre, the Book of Souls and Renux."}
   ] },
   { "title": "The other side", "steps": [
    {"do": "Kill Stanos Herkanor for the head", "at": [["Stanos Herkanor", "highpass", [35, 327]]], "get": ["Head of Stanos"], "note": "Level 65."},

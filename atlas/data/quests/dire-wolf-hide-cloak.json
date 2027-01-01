@@ -13,7 +13,7 @@
  "about": "More proof against the noble who trades with the dragons.",
  "parts": [
   { "title": "More proof", "steps": [
-   {"do": "Talk to Captain Bvellos", "at": [["Captain Bvellos", "kael", [-274, 1428]]], "say": ["More proof"], "note": "It carries on from the Mask of War, but can be done alone."},
+   {"do": "Talk to Captain Bvellos", "at": [["Captain Bvellos", "kael", [-274, 1428]]], "say": ["More proof"], "note": "It carries on from {the Mask of War|mask-of-war}, but can be done alone."},
    {"do": "Kill the Shardwing Courier for the Sealed Letter", "at": [["Shardwing Courier", "westwastes", [410, -4565]]], "get": ["Sealed Letter"]},
    {"do": "Give the Sealed Letter to Captain Bvellos", "at": [["Captain Bvellos", "kael", [-274, 1428]]], "give": ["Sealed Letter"], "get": ["Dire Wolf-Hide Cloak"], "note": "You must be kindly or better."}
   ] }

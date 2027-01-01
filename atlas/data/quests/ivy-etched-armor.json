@@ -44,11 +44,11 @@
    {"do": "Give the full quiver and the star to Leaf Falldim", "at": [["Leaf Falldim", "kithicor", [1394, 2288]]], "give": ["Quiver of Kithicor", "Star of Odus"], "get": ["Ivy Etched Leggings"]}
   ] },
   { "title": "Boots", "steps": [
-   {"do": "Get the Sol Cauldron from Lord Searfire", "at": [["Lord Searfire", "soltemple", [482, 88]]], "get": ["Sol Cauldron"], "note": "Amiably is needed. Rathmana's Traveling Offer and the shadowed men are the ways there."},
+   {"do": "Get the Sol Cauldron from Lord Searfire", "at": [["Lord Searfire", "soltemple", [482, 88]]], "get": ["Sol Cauldron"], "note": "Amiably is needed. {Rathmana's Traveling Offer|rathmanas-offer} and the shadowed men are the ways there."},
    {"do": "Kill [clockworks] for melatite", "at": [["CWG Model CA", "soldunga"], ["CWG Model MA", "soldunga"]], "get": ["Melatite"], "note": "Often for sale at merchants near by."},
    {"do": "Kill a leering gargoyle for two pieces of granite", "at": [["a leering gargoyle", "mistmoore"], ["a jeering gargoyle", "mistmoore"], ["a flouting gargoyle", "mistmoore"]], "get": ["Mistmoore Granite"], "note": "One for the bar and one for the last step. More common on those inside."},
    {"do": "Kill a sand giant for sand", "at": [["a sand giant", "nro"], ["a sand giant", "oasis"], ["a sand giant", "sro"]], "get": ["Sands of Ro"]},
-   {"do": "Get the soil from Priestess Ghalea", "at": [["Priestess Ghalea", "kaladimb", [788, 134]]], "get": ["Soil of Underfoot"], "note": "For four fairy dusts, at kindly. See Soil of Underfoot."},
+   {"do": "Get the soil from Priestess Ghalea", "at": [["Priestess Ghalea", "kaladimb", [788, 134]]], "get": ["Soil of Underfoot"], "note": "For four fairy dusts, at kindly. See {Soil of Underfoot|soil-of-underfoot}."},
    {"do": "Combine all with two platinum bars and give the ronium to Leaf Falldim", "at": [["Leaf Falldim", "kithicor", [1394, 2288]]], "give": ["Bar of Ronium", "Mistmoore Granite"], "get": ["Ivy Etched Boots"], "note": "The bars must be enchanted by an enchanter from level 34. In the cauldron go melatite, two bars, granite, sand and soil, and no skill is needed. With the bar and the other granite you give 2000 gold, in gold."}
   ] }
  ],

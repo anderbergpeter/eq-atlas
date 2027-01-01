@@ -10,7 +10,7 @@
  "rewards": ["Copper Ring (Ring of Opolla)", "Silver Ring (Ring of Opolla)", "Gold Ring (Ring of Opolla)"],
  "source": "https://wiki.project1999.com/Shiny_Rings",
  "checked": "2026-12-30",
- "about": "A trader on Kerra Isle has found three rings, one dull, one less dull and one that shines. All three are needed for the Paw of Opolla.",
+ "about": "A trader on Kerra Isle has found three rings, one dull, one less dull and one that shines. All three are needed for {the Paw of Opolla|paw-of-opolla}.",
  "parts": [
   { "title": "Three rings", "steps": [
    {"do": "Talk to Melixis", "at": [["Melixis", "kerraridge", [519, 179]]], "say": ["Hail, Melixis", "What shiny tings?", "What dull ring?", "What kinda shiny ring?", "What really shiny ring?"], "note": "In the hut nearest to the temple."},

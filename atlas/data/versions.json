@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.237",
+  "at": "2027-01-01T21:26Z",
+  "new": [
+   "A quest that sends you to another quest now has its name as a link: one click opens it, and the arrow takes you back. Over 150 links, in the steps and in the notes",
+   "The fog of the game is thinner from the air, so that you see across zones like The Wakening Land. On foot it is as in the game",
+   "Isolde Winterveil stands on the road of the ice bridge and not inside the bridge, Guard Oystind on his bridge and not under it, and nine others have moved a few steps from steep slopes to even ground"
+  ]
+ },
+ {
   "v": "0.1.236",
   "at": "2027-01-01T21:09Z",
   "new": [

@@ -15,7 +15,7 @@
   { "title": "The false brother", "steps": [
    {"do": "Look for Brother Trintle and [Brother Estle|1]", "at": [["Brother Trintle", "qey2hh1", [-13, -1543]], ["Brother Estle", "qey2hh1", [3, -1538]]], "optional": true, "note": "In the north west of the plains. When they meet, Trintle attacks."},
    {"do": "Tell Suuspa Clanim what you saw", "at": [["Suuspa Clanim", "qeynos2", [-180, -629]]], "say": ["Brother Trintle attacked Brother Estle."], "optional": true, "note": "In the Temple of Life."},
-   {"do": "Kill Brother Trintle for the beads", "at": [["Brother Trintle", "qey2hh1", [-13, -1543]]], "get": ["Busted Prayer Beads"], "note": "Level 6. A Rat Shaped Ring from the same body is worth something too, see Rat Shaped Rings."},
+   {"do": "Kill Brother Trintle for the beads", "at": [["Brother Trintle", "qey2hh1", [-13, -1543]]], "get": ["Busted Prayer Beads"], "note": "Level 6. A Rat Shaped Ring from the same body is worth something too, see {Rat Shaped Rings|rat-shaped-rings}."},
    {"do": "Give the beads to Suuspa Clanim", "at": [["Suuspa Clanim", "qeynos2", [-180, -629]]], "give": ["Busted Prayer Beads"], "get": ["7 copper"], "note": "The Temple of Life and the guards of Qeynos will like you better."}
   ] }
  ],

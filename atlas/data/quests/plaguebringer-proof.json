@@ -14,7 +14,7 @@
  "parts": [
   { "title": "The letter", "steps": [
    {"do": "Talk to Roesager Thusten", "at": [["Roesager Thusten", "qeynos2", [-128, -116]]], "say": ["Hail, Roesager Thusten", "What Plaguebringers?", "What proof?"], "optional": true, "note": "In the first building on the right in the Temple of Life."},
-   {"do": "Do Gharin's Note for [Gharin]", "at": [["Gharin", "qeynos", [464, -317]]], "optional": true, "note": "Needed before, but now Tovax comes every night anyway."},
+   {"do": "Do the quest {Gharin's Note|gharins-note-good} for [Gharin]", "at": [["Gharin", "qeynos", [464, -317]]], "optional": true, "note": "Needed before, but now Tovax comes every night anyway."},
    {"do": "Follow Tovax Vmar until he drops the letter", "at": [["Tovax Vmar", "qeytoqrg", [827, -1046]]], "get": ["A Sealed Letter"], "note": "From 9 in the evening to 7 in the morning. He stops here and there, and at some stop he lays a small bag on the ground. Take it at once. The guards kill him if they see him, so lead them away first."}
   ] },
   { "title": "Who gets it", "steps": [

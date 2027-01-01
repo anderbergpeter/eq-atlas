@@ -15,7 +15,7 @@
   { "title": "The tails", "steps": [
    {"do": "Talk to Grevak", "at": [["Grevak", "oggok", [311, 27]]], "say": ["Hail, Grevak", "I am a new peon"], "optional": true, "note": "In the shadow knights' guild, Greenblood Rock."},
    {"do": "Kill lizardman mystics for four tails", "at": [["a lizardman mystic", "feerrott"], ["a lizard man broodling", "feerrott"]], "get": ["Lizard Tail"], "note": "Mystics, level 3 to 11, always have a tail. Of the broodlings only about one in eight has one."},
-   {"do": "Give the four tails to Grevak", "at": [["Grevak", "oggok", [311, 27]]], "give": ["Lizard Tail"], "get": ["A piece of tattered armor", "6 silver"], "note": "Hand in things of one kind one by one, not in a stack. You also get experience and a better name with the Greenblood knights of Oggok. Two lizard dolls give more, see Lizard Dolls."}
+   {"do": "Give the four tails to Grevak", "at": [["Grevak", "oggok", [311, 27]]], "give": ["Lizard Tail"], "get": ["A piece of tattered armor", "6 silver"], "note": "Hand in things of one kind one by one, not in a stack. You also get experience and a better name with the Greenblood knights of Oggok. Two lizard dolls give more, see {Lizard Dolls|lizard-dolls}."}
   ] }
  ],
  "unsure": "Some players got only the coins."

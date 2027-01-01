@@ -20,7 +20,7 @@
    {"do": "Talk to Tolon Nurbyte", "at": [["Tolon Nurbyte", "felwithea", [155, -350]]], "say": ["Hail, Tolon Nurbyte", "The glory of the Mother shines bright.", "I accept the mission."], "optional": true, "note": "Last door to the right on the second floor. Never say that you wish to leave, or he attacks."}
   ] },
   { "title": "High Keep", "steps": [
-   {"do": "Get the suite key from Treasurer Lynn", "at": [["Treasurer Lynn", "highkeep", [-69, -374]]], "get": ["Highkeep Royal Suite"], "note": "Do the quest Lottery Ticket. Keep the key, you must give it away at the end."},
+   {"do": "Get the suite key from Treasurer Lynn", "at": [["Treasurer Lynn", "highkeep", [-69, -374]]], "get": ["Highkeep Royal Suite"], "note": "Do the quest {Lottery Ticket|lottery-ticket}. Keep the key, you must give it away at the end."},
    {"do": "Talk to Tearon Bleanix", "at": [["Tearon Bleanix", "highkeep", [15, 50]]], "say": ["Hail, Tearon Bleanix", "Who is Princess Lenya Thex?", "All is not bright above the clouds"], "get": ["Tearon's Bracer"], "note": "In the royal suite, behind the locked door."},
    {"do": "Talk to Mistress Anna", "at": [["Mistress Anna", "highkeep", [-78, -87]]], "say": ["Hail, Mistress Anna", "Who is Princess Lenya?", "I was sent by someone else"], "optional": true, "note": "On the fourth level."},
    {"do": "Kill Tyrana Slil", "at": [["Tyrana Slil", "highkeep", [90, -209]]], "get": ["Fish Food Vial", "Torn Parchment"], "note": "Level 32, on the fourth level. She calls the guards."}

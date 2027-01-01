@@ -15,7 +15,7 @@
   { "title": "A first hat", "steps": [
    {"do": "Talk to Errgriz", "at": [["Errgriz", "iceclad", [1064, 2409]]], "say": ["Hail, Errgriz", "What are you learning?", "You clean furs?", "What things do you make?"], "note": "In a hut in the camp of the gnolls."},
    {"do": "Kill a dire wolf for a High Quality Dire Wolf Fur", "at": [["a dire wolf", "iceclad"], ["a dire wolf", "eastwastes"]], "get": ["High Quality Dire Wolf Fur"]},
-   {"do": "Give the fur to Errgriz", "at": [["Errgriz", "iceclad", [1064, 2409]]], "give": ["High Quality Dire Wolf Fur"], "get": ["Wolf Fur Earcovers"], "note": "They are a part of Captain Nalot's Triple Strength Rum."}
+   {"do": "Give the fur to Errgriz", "at": [["Errgriz", "iceclad", [1064, 2409]]], "give": ["High Quality Dire Wolf Fur"], "get": ["Wolf Fur Earcovers"], "note": "They are a part of {Captain Nalot's Triple Strength Rum|nalots-rum}."}
   ] }
  ]
 }

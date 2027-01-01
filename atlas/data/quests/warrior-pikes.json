@@ -20,7 +20,7 @@
    {"do": "Kill the Froglok Escort", "at": [["Froglok Escort", "swampofnohope", [2670, 2521]]], "get": ["Froglok Escort Fife", "Bixie Berry Pie"], "note": "Level 5, south of the city along the road."},
    {"do": "Give the pie to Klok Unlar", "at": [["Klok Unlar", "cabeast", [531, 162]]], "say": ["Hail, Klok Unlar", "What bixie berry pie?"], "give": ["Bixie Berry Pie"], "note": "Be ready to run out: the traitor comes at once."},
    {"do": "Kill Bugrin the Gatherer", "at": [["Bugrin the Gatherer", "cabeast", [530, 160]]], "get": ["Iksar Head"], "note": "Level 3, right outside the shop. Runs away fast."},
-   {"do": "Give head, fife and pike to Drill Master Vygan", "at": [["Drill Master Vygan", "cabeast", [-455, 30]]], "give": ["Iksar Head", "Froglok Escort Fife", "Partisan's Pike"], "get": ["Militia's Pike"], "note": "You also get experience and a better name in Cabilis. The next pikes need the Geozite Tool, a quest of its own here."}
+   {"do": "Give head, fife and pike to Drill Master Vygan", "at": [["Drill Master Vygan", "cabeast", [-455, 30]]], "give": ["Iksar Head", "Froglok Escort Fife", "Partisan's Pike"], "get": ["Militia's Pike"], "note": "You also get experience and a better name in Cabilis. The next pikes need {the Geozite Tool|geozite-tool}, a quest of its own here."}
   ] },
   { "title": "Footman", "steps": [
    {"do": "Talk to Drill Master Kyg", "at": [["Drill Master Kyg", "cabeast", [-425, -317]]], "say": ["Hail, Drill Master Kyg", "What footman pike?", "I will slay many beasts", "What weapons of our foes?"], "get": ["Footmans Pack"]},

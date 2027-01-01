@@ -13,7 +13,7 @@
  "about": "Tolkar Parlone's daughter went off to see the world and has not come back. She sits in a cell in Najena, and the key is in the Estate of Unrest. Her mother in Erudin has the thanks: a cloak that turns your skin to steel.",
  "parts": [
   { "title": "The daughter", "steps": [
-   {"do": "Talk to Tolkar Parlone", "at": [["Tolkar Parlone", "felwithea", [-65, -690]]], "say": ["Hail, Tolkar Parlone", "Who is your daughter?", "Where is she adventuring?"], "optional": true, "note": "By the lake. The Keepers of the Art must not dislike you. Bat Wings gives a better name with them."},
+   {"do": "Talk to Tolkar Parlone", "at": [["Tolkar Parlone", "felwithea", [-65, -690]]], "say": ["Hail, Tolkar Parlone", "Who is your daughter?", "Where is she adventuring?"], "optional": true, "note": "By the lake. The Keepers of the Art must not dislike you. {Bat Wings|bat-wings} gives a better name with them."},
    {"do": "Kill the priest of Najena", "at": [["a priest of najena", "unrest", [504, 62]]], "get": ["Tarnished Bronze Key"], "note": "Level 29 to 31, on the third floor of the southwest tower. Rare, with others in the same place. A new one comes every 55 minutes."},
    {"do": "Kill Moosh", "at": [["Moosh", "najena", [-6, -92]]], "get": ["Guard's Keyring"], "optional": true, "note": "In the cellar. The keyring opens the cells. Other ogres there can have it too, or you fall in through the right trap."},
    {"do": "Give the bronze key to Linara Parlone", "at": [["Linara Parlone", "najena"]], "give": ["Tarnished Bronze Key"], "get": ["A Sealed Letter"], "note": "In the western cell of the jail, on the north wall."}

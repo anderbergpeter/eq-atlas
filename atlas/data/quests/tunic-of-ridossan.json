@@ -13,7 +13,7 @@
  "about": "The heretics have found out who arms the kobolds, and now they want the kobolds gone. The plague bringers in the sewers of Qeynos know how.",
  "parts": [
   { "title": "The chest", "steps": [
-   {"do": "Talk to Royal Guard Sheltuin", "at": [["Royal Guard Sheltuin", "paineel", [1308, 685]]], "say": ["What more important task?", "I will be the knight."], "get": ["Heavy Locked Chest"], "note": "Comes after Cold Iron."},
+   {"do": "Talk to Royal Guard Sheltuin", "at": [["Royal Guard Sheltuin", "paineel", [1308, 685]]], "say": ["What more important task?", "I will be the knight."], "get": ["Heavy Locked Chest"], "note": "Comes after {Cold Iron|cold-iron}."},
    {"do": "Give the chest to Lyris Moonbane", "at": [["Lyris Moonbane", "qcat", [301, -445]]], "say": ["What assignment?", "What goblin source?", "What green river sludge?", "What portion of an experimental nature?"], "give": ["Heavy Locked Chest"], "get": ["Thick Glass Jar"], "note": "In the sewers under Qeynos. The jar is a bag with four places."}
   ] },
   { "title": "Four filthy things", "steps": [

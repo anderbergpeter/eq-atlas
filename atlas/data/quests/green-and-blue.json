@@ -13,7 +13,7 @@
  "about": "Once the Steel Warriors of Freeport gave a sword to those who brought them the shoulder pads of two clans of orcs. The swords ran out.",
  "parts": [
   { "title": "A closed test", "steps": [
-   {"do": "Talk to Cain Darkmoore", "at": [["Cain Darkmoore", "freportw", [-321, -42]]], "say": ["Hail, Cain Darkmoore", "What Clan Deathfist?", "What is the green and blue?", "What bunker battle blade?"], "get": ["Bunker Battle Blade"], "note": "You only hear that there are no more blades to give away. They are had in another way now, see Corrupt Guards."}
+   {"do": "Talk to Cain Darkmoore", "at": [["Cain Darkmoore", "freportw", [-321, -42]]], "say": ["Hail, Cain Darkmoore", "What Clan Deathfist?", "What is the green and blue?", "What bunker battle blade?"], "get": ["Bunker Battle Blade"], "note": "You only hear that there are no more blades to give away. They are had in another way now, see {Corrupt Guards|corrupt-guards}."}
   ] }
  ],
  "unsure": "Taken out early in the old game. A player in 1999 wrote that it took two Deathfist and two Crushbone pads."

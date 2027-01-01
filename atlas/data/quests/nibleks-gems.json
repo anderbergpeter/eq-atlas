@@ -13,7 +13,7 @@
  "about": "A ratman among the slaves of Chardok finds things in the walls, and likes shiny ones better. A part of the key to Veeshan's Peak.",
  "parts": [
   { "title": "Two stones", "steps": [
-   {"do": "Give a ruby and a black sapphire to Niblek", "at": [["Niblek", "chardok", [506, -107]]], "say": ["Hail, Niblek", "What treasures?", "What do you want?"], "give": ["Ruby", "Black Sapphire"], "get": ["Upper piece of the Kylong medallion"], "note": "Niblek does not attack, but the sarnak around do. It is called Piece of a medallion in the game. See The Key to Veeshan's Peak for the rest."}
+   {"do": "Give a ruby and a black sapphire to Niblek", "at": [["Niblek", "chardok", [506, -107]]], "say": ["Hail, Niblek", "What treasures?", "What do you want?"], "give": ["Ruby", "Black Sapphire"], "get": ["Upper piece of the Kylong medallion"], "note": "Niblek does not attack, but the sarnak around do. It is called Piece of a medallion in the game. See {The Key to Veeshan's Peak|key-to-veeshans-peak} for the rest."}
   ] }
  ]
 }

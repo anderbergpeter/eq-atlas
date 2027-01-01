@@ -13,7 +13,7 @@
  "about": "The Eldritch Collective has ordered pestles from the dwarves, but none have come. One of the gnomes' own machines has got loose in the mines of Kaladim and eats the bozinite.",
  "parts": [
   { "title": "The pestle", "steps": [
-   {"do": "Talk to Larkon Theardor", "at": [["Larkon Theardor", "akanon", [1029, -978]]], "say": ["I will go to Kaladim"], "optional": true, "note": "Behind the library, on the right. The Minotaur Horns come before this."},
+   {"do": "Talk to Larkon Theardor", "at": [["Larkon Theardor", "akanon", [1029, -978]]], "say": ["I will go to Kaladim"], "optional": true, "note": "Behind the library, on the right. {The Minotaur Horns|minotaur-horns} come before this."},
    {"do": "Talk to Myre", "at": [["Myre", "kaladimb", [570, 225]]], "say": ["Hail, Myre", "I am from the Eldritch Collective and desire the bozinite pestles."], "optional": true, "note": "By the bank in North Kaladim."},
    {"do": "Kill Cleaner VII", "at": [["Cleaner VII", "kaladimb", [761, 289]]], "get": ["Bozinite Pestle"], "note": "Level 4. Comes in the place of a giant rat in the mines under the bank, so keep killing the rats there. It does not always have the pestle."},
    {"do": "Give the pestle to Larkon Theardor", "at": [["Larkon Theardor", "akanon", [1029, -978]]], "give": ["Bozinite Pestle"], "get": ["A scroll for magicians"], "note": "Not to Myre, who will not take it. You also get some coins. You also get experience and a better name in Ak'Anon."}

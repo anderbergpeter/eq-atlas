@@ -32,7 +32,7 @@
    {"do": "Give the three pieces to Professor Akabao", "note": "In a tower southeast of the lake.", "at": [["Professor Akabao", "lakeofillomen", [-2540, -2996]]], "say": ["Hail, Professor Akabao", "Where is the medallion?"], "give": ["Upper piece of the Kylong medallion", "Middle piece of the Kylong medallion", "Bottom piece of the Kylong medallion"], "get": ["Medallion of the Kylong"]}
   ] },
   { "title": "The key", "steps": [
-   {"do": "Kill Trakanon", "at": [["Trakanon", "sebilis", [-2133, -679]]], "get": ["Trakanon's Tooth"], "note": "In Old Sebilis, with a raid. He has two to five teeth. The Trakanon called up for the Bard Epic has no teeth. You need the key to Old Sebilis to get there."},
+   {"do": "Kill Trakanon", "at": [["Trakanon", "sebilis", [-2133, -679]]], "get": ["Trakanon's Tooth"], "note": "In Old Sebilis, with a raid. He has two to five teeth. The Trakanon called up for {the Bard Epic|bard-epic} has no teeth. You need the key to Old Sebilis to get there."},
    {"do": "Give the three medallions and the tooth to Emperor Ganak", "at": [["Emperor Ganak", "trakanon", [-3333, 2648]]], "say": ["Hail, Emperor Ganak"], "give": ["Medallion of the Jarsath", "Medallion of the Obulus", "Medallion of the Kylong", "Trakanon's Tooth"], "get": ["Key of Veeshan"]}
   ] }
  ],

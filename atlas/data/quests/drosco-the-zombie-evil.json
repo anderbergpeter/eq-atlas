@@ -15,7 +15,7 @@
   { "title": "The restless one", "steps": [
    {"do": "Talk to Kurne Rextula", "at": [["Kurne Rextula", "qcat", [296, -298]]], "say": ["Hail, Kurne Rextula", "What pets?", "Who is Drosco?", "How does he compromise the shrine's location?"], "note": "In the shrine under the city, first to the right."},
    {"do": "Kill Drosco", "at": [["Drosco", "qcat", [412, -24]]], "get": ["A Sealed Letter"], "note": "Level 8 to 10. A gelatinous cube often stands in his place."},
-   {"do": "Give the letter to Kurne Rextula", "at": [["Kurne Rextula", "qcat", [296, -298]]], "give": ["A Sealed Letter"], "get": ["3 silver and a small thing"], "note": "Leads on to Trumpy's Head. The Bloodsabers will like you better, and the guards of Qeynos less."}
+   {"do": "Give the letter to Kurne Rextula", "at": [["Kurne Rextula", "qcat", [296, -298]]], "give": ["A Sealed Letter"], "get": ["3 silver and a small thing"], "note": "Leads on to {Trumpy's Head|trumpys-head}. The Bloodsabers will like you better, and the guards of Qeynos less."}
   ] }
  ]
 }

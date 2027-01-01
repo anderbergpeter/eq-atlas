@@ -13,7 +13,7 @@
  "about": "A squire went down with his ship on the way from Odus, and with him a map. He still walks about down there.",
  "parts": [
   { "title": "The drowned squire", "steps": [
-   {"do": "Do the Kobold Killing for Tabure Ahendle first", "at": [["Tabure Ahendle", "qeynos", [65, -507]]], "say": ["What dangerous task?"], "optional": true, "note": "Tabure must like you at least a little."},
+   {"do": "Do {the Kobold Killing|kobold-killing} for Tabure Ahendle first", "at": [["Tabure Ahendle", "qeynos", [65, -507]]], "say": ["What dangerous task?"], "optional": true, "note": "Tabure must like you at least a little."},
    {"do": "Kill zombie sailors for the map", "at": [["a zombie sailor", "erudsxing", [-1157, 2108]]], "get": ["Blurred Map"], "note": "Level 10, at the bottom of the sea. They are not there often, and not all have the map."},
    {"do": "Give the map to Tabure Ahendle", "at": [["Tabure Ahendle", "qeynos", [65, -507]]], "give": ["Blurred Map"], "get": ["Cast-Iron Long Sword", "Cast-Iron Mace"], "note": "One of the two weapons and 10 silver. The Steel Warriors and the guards of Qeynos will like you better."}
   ] }

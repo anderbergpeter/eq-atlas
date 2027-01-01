@@ -22,7 +22,7 @@
   { "title": "The log", "steps": [
    {"do": "Give the four boxes to Manik Compolten", "at": [["Manik Compolten", "akanon", [902, -470]]], "give": ["Blackbox XIIC", "Blackbox XVIIC", "Blackbox XXVIC", "Blackbox XXVIIC"], "get": ["Blackbox XXVIIC"], "note": "You get one of them back, to be read."},
    {"do": "Give the box to Jogl Doobraugh", "at": [["Jogl Doobraugh", "steamfont", [-157, -495]]], "say": ["Hail, Jogl Doobraugh"], "give": ["Blackbox XXVIIC"], "get": ["Daily Log"], "note": "Walks by the windmills with a spider called Charlotte."},
-   {"do": "Give the log to Drekon Vebnebber", "at": [["Drekon Vebnebber", "akanon", [866, -475]]], "say": ["Hail, Drekon Vebnebber"], "give": ["Daily Log"], "get": ["A better name in Ak'Anon"], "note": "Next door to Manik. There are two logs. Number 5663172 leads to Red V Clockwork, number 5673172 to Duster Models. For the second, be ready before you hand it in."}
+   {"do": "Give the log to Drekon Vebnebber", "at": [["Drekon Vebnebber", "akanon", [866, -475]]], "say": ["Hail, Drekon Vebnebber"], "give": ["Daily Log"], "get": ["A better name in Ak'Anon"], "note": "Next door to Manik. There are two logs. Number 5663172 leads to {Red V Clockwork|red-v-clockwork}, number 5673172 to {Duster Models|duster-models}. For the second, be ready before you hand it in."}
   ] }
  ]
 }

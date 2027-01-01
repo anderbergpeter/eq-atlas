@@ -10,7 +10,7 @@
  "rewards": ["A small healing"],
  "source": "https://wiki.project1999.com/Bone_Chips_Qeynos",
  "checked": "2026-12-29",
- "about": "Lashun Novashine of the Temple of Life takes the bones of the undead. It pays in a good name with the Priests of Life, which paladins need for SoulFire.",
+ "about": "Lashun Novashine of the Temple of Life takes the bones of the undead. It pays in a good name with the Priests of Life, which paladins need for {SoulFire|soulfire}.",
  "parts": [
   { "title": "The bones", "steps": [
    {"do": "Kill [skeletons] for two bone chips", "at": [["a decaying skeleton", "qeytoqrg"]], "get": ["Bone Chips"]},
