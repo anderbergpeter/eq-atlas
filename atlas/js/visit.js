@@ -11,7 +11,14 @@ export function kind(u = navigator.userAgent, from = document.referrer, touch = 
   return [app === 'other app' ? 'app' : one([[/Edg(e|A|iOS)?\//, 'Edge'], [/OPR\/|OPT\//, 'Opera'], [/SamsungBrowser/, 'Samsung'], [/Firefox|FxiOS/, 'Firefox'], [/Chrome|CriOS/, 'Chrome'], [/Safari\//, 'Safari']]) || (app ? 'app' : 'other'), sys, app]; }
 /** the first steps of a fault: names of functions, our own files and lines. Whatever comes from somewhere else, such as a program the browser or an app has put into the page, is only called that */
 export function steps(stack) { return String(stack || '').split('\n').map((l) => { const f = /\/([\w.-]+\.js)[^\s)]*?:(\d+)(?::(\d+))?\)?$/.exec(l.trim()), n = /^\s*at (?:async )?([\w.$<>]+) \(|^([\w.$<>/]*)@/.exec(l); if (f && l.includes(location.origin)) return `${n?.[1] || n?.[2] || ''} ${f[1]}:${f[2]}${f[3] ? ':' + f[3] : ''}`.trim(); return n || f ? 'elsewhere' : ''; }).filter(Boolean).filter((l, i, a) => l !== 'elsewhere' || a[i - 1] !== l).slice(0, 5).join(' < '); }
-export function visit(app, test) {
+/** where somebody came from: one word out of this list. Either what the link says, ?from=reddit, or else the site that led here. Its address is only looked at here, and never sent */
+const SITES = [['reddit', /(^|\.)(reddit\.com|redd\.it)$|^com\.reddit/], ['discord', /(^|\.)discord(app)?\.com$|^com\.discord/], ['youtube', /(^|\.)(youtube\.com|youtu\.be)$|android\.youtube/], ['facebook', /(^|\.)(facebook\.com|fb\.me|messenger\.com)$|^com\.facebook/], ['p99wiki', /^wiki\.project1999\.com$/], ['p99forum', /(^|\.)project1999\.(com|org)$/], ['google', /(^|\.)google\.[a-z.]+$|^com\.google\.android\.(googlequicksearchbox|gm)$/],
+  ['search', /(^|\.)(bing|duckduckgo|ecosia|qwant|startpage)\.(com|org)$|(^|\.)yahoo\.[a-z.]+$|^search\.brave\.com$/], ['twitch', /(^|\.)twitch\.tv$/], ['twitter', /(^|\.)(twitter\.com|x\.com|t\.co)$/], ['instagram', /(^|\.)instagram\.com$/], ['tiktok', /(^|\.)tiktok\.com$/], ['github', /(^|\.)github\.(com|io)$/]];
+const SAID = { dc: 'discord', yt: 'youtube', fb: 'facebook', p99: 'p99forum', forum: 'p99forum', wiki: 'p99wiki', x: 'twitter' };
+export function source(said, from = document.referrer, here = location.host) { if (said) { const s = said.toLowerCase(); return SAID[s] || SITES.find(([n]) => n === s)?.[0] || 'other'; } if (!from) return 'unknown'; let h = ''; try { h = new URL(from).host; } catch {} if (h === here) return 'own'; return SITES.find(([, r]) => r.test(h.replace(/:\d+$/, '')))?.[0] || 'other'; }
+/** Gear is a page of its own: that it was opened, and from where. Nothing else is counted there */
+export function gear(test, said) { if (performance.getEntriesByType?.('navigation')[0]?.type === 'reload') return; const b = JSON.stringify({ id, v: window.V?.version, kit: matchMedia('(pointer: coarse)').matches ? 'phone' : 'computer', test: test ? 1 : 0, e: [['gear', source(said), '', 0]] }); if (!navigator.sendBeacon?.('/api/visit', new Blob([b], { type: 'text/plain' }))) fetch('/api/visit', { method: 'POST', body: b, keepalive: true }).catch(() => {}); }
+export function visit(app, test, said) {
   const list = []; let on = !document.hidden, since = performance.now(), used = 0, over = false, errors = 0;
   const send = () => { if (!list.length) return; const on3 = list.some((e) => e[4]) ? kind() : undefined, b = JSON.stringify({ id, v: window.V?.version, kit: matchMedia('(pointer: coarse)').matches ? 'phone' : 'computer', light: names[app.level + 1], test: test ? 1 : 0, on: on3, e: list.splice(0, 40) }); try { if (!navigator.sendBeacon('/api/visit', new Blob([b], { type: 'text/plain' }))) throw 0; } catch { fetch('/api/visit', { method: 'POST', body: b, keepalive: true }).catch(() => {}); } };
   const safe = (f) => (...a) => { try { f(...a); } catch {} }, add = (k, name = '', how = '', n = 0, x) => { if (list.length < 200) list.push(x ? [k, name, how, +n.toFixed(1), x] : [k, name, how, +n.toFixed(1)]); };
@@ -20,7 +27,7 @@ export function visit(app, test) {
   const state = () => { let zone = ''; try { zone = place(); } catch {} const r = app.rig; return { zone, did: !app.ready || app.busy ? 'loading' : r?.foot ? 'walking' : r?.anim || r?.free ? 'flying' : 'still', t: Math.round(performance.now() / 1000) }; };
   const plain = (t) => { const q = document.querySelector('#q')?.value.trim() || ''; return q.length > 1 ? String(t).split(q).join('…') : String(t); };
   const beat = () => { const t = performance.now(); if (on) used += (t - since) / 1000; since = t; if (used >= 1) { add('beat', '', '', used); used = 0; } };
-  add('start', app.again ? 'again' : ''); send();
+  add('start', app.again ? 'again' : ''); if (!app.again) safe(() => add('from', source(said)))(); send();
   // shut the ordinary way or only laid aside: whoever is silent after neither has probably crashed
   addEventListener('pagehide', safe(() => { if (over) return; beat(); over = true; add('end'); send(); })); addEventListener('pageshow', safe((e) => { if (e.persisted) { over = false; on = true; since = performance.now(); add('show'); send(); } }));
   document.addEventListener('visibilitychange', safe(() => { beat(); on = !document.hidden; add(on ? 'show' : 'hide'); send(); }));
@@ -36,6 +43,8 @@ export function visit(app, test) {
     document.querySelector('#hits')?.addEventListener('click', () => sought = performance.now(), true); document.querySelector('#q')?.addEventListener('keydown', (e) => { if (e.key === 'Enter') sought = performance.now(); }, true);
     const how = () => app.rig.foot ? 'walk' : performance.now() - sought < 20000 ? 'search' : app.rig.free ? 'fly' : 'map'; let last = '';
     wrap(u, 'mob', (e) => { if (e?.shop && e.id !== last) add('shop', last = e.id, how()); }); wrap(u.quests, 'at', (q) => { if (q?.id && q.id !== last) add('quest', last = q.id, how()); });
+    // the levels switched on, and a card that says how something is made or all that a craft makes
+    wrap(app.levels, 'set', (v) => { if (v) add('levels', '', how()); }); if (app.levels.on) add('levels'); let made = ''; wrap(u.crafts, '_from', (k) => { const c = u.crafts, s = k.startsWith('item:') ? k.slice(5) : ''; if (s && s !== made && (c.crafts.some((x) => x.id === s) || c.made.get(c.names.get(s))?.length)) add('craft', made = s, how()); });
     // a zone counts when one has been in it, or close over it, for some seconds
     setInterval(safe(() => { if (!on || app.busy) return; const r = app.rig, p = app.rig.foot ? app.cam.position : r.T, z = app.mode === 'world' ? (r.foot || r.D < 5000 ? app.zoneHere(p.x, p.z) : '') : app.zoneIn; if (z && z === now && z !== was) add('zone', was = z, how()); now = z || ''; }), 3000); }
 }
