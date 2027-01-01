@@ -1,0 +1,218 @@
+{
+ "wild": [
+  "Berries",
+  "Fruit",
+  "Pod of Water",
+  "Roots",
+  "Vegetables"
+ ],
+ "found": {
+  "Alligator Eggs": {
+   "feerrott": "Foraged here"
+  },
+  "Arctic King Crab": {
+   "cobaltscar": "Foraged here",
+   "eastwastes": "Foraged here",
+   "westwastes": "Foraged here"
+  },
+  "Arctic Mussels": {
+   "cobaltscar": "Foraged here",
+   "greatdivide": "Foraged here",
+   "iceclad": "Foraged here",
+   "skyshrine": "Foraged here",
+   "thurgadina": "Foraged here"
+  },
+  "Arctic Scallop": {
+   "cobaltscar": "Foraged here",
+   "crystal": "Foraged here",
+   "eastwastes": "Foraged here",
+   "greatdivide": "Foraged here",
+   "iceclad": "Foraged here",
+   "kael": "Foraged here",
+   "skyshrine": "Foraged here",
+   "thurgadina": "Foraged here"
+  },
+  "Aviak Eggs": {
+   "butcher": "Foraged here"
+  },
+  "Bag of Caynar Nuts": {
+   "tox": "Foraged here"
+  },
+  "Bloodfin Trout": {
+   "lakeofillomen": "Fished here"
+  },
+  "Boar Carp": {
+   "crushbone": "Fished here"
+  },
+  "Brackish Water": {
+   "cobaltscar": "Foraged here"
+  },
+  "Cauldron Trout": {
+   "cauldron": "Fished here"
+  },
+  "Cinnamon Sticks": {
+   "gfaydark": "Foraged here"
+  },
+  "Cobalt Abalone": {
+   "cobaltscar": "Foraged here, and lies on the ground"
+  },
+  "Cobalt Cod": {
+   "cobaltscar": "Fished here"
+  },
+  "Cobalt Rock Crab": {
+   "cobaltscar": "Foraged here",
+   "crystal": "Foraged here",
+   "eastwastes": "Foraged here",
+   "greatdivide": "Foraged here",
+   "iceclad": "Foraged here",
+   "kael": "Foraged here",
+   "skyshrine": "Foraged here",
+   "thurgadina": "Foraged here"
+  },
+  "Deadbone Barley": {
+   "fieldofbone": "Foraged here"
+  },
+  "Despair Chub": {
+   "swampofnohope": "Fished here"
+  },
+  "Dragon Bay Snapper": {
+   "cobaltscar": "Fished here"
+  },
+  "Dragon Egg": {
+   "skyshrine": "Foraged here",
+   "templeveeshan": "Foraged here",
+   "westwastes": "Foraged here"
+  },
+  "Drake Egg": {
+   "skyshrine": "Foraged here",
+   "templeveeshan": "Foraged here",
+   "westwastes": "Foraged here"
+  },
+  "Emerald Orange": {
+   "emeraldjungle": "Foraged here",
+   "trakanon": "Foraged here"
+  },
+  "Fish Scales": {
+   "blackburrow": "Foraged here",
+   "mistmoore": "Foraged here",
+   "ecommons": "Foraged here",
+   "commons": "Foraged here",
+   "kael": "Foraged here",
+   "kedge": "Foraged here",
+   "kithicor": "Foraged here",
+   "lakeofillomen": "Foraged here",
+   "nektulos": "Foraged here",
+   "qcat": "Foraged here",
+   "rivervale": "Foraged here",
+   "steamfont": "Foraged here",
+   "feerrott": "Foraged here",
+   "freportw": "Foraged here"
+  },
+  "Fogwater Trout": {
+   "citymist": "Fished here"
+  },
+  "Frosty Cave Trout": {
+   "kael": "Fished here"
+  },
+  "Greengill Salmon": {
+   "tox": "Fished here"
+  },
+  "Griffon Eggs": {
+   "commons": "Foraged here",
+   "ecommons": "Foraged here"
+  },
+  "Gunthak Mackerel": {
+   "oot": "Fished here"
+  },
+  "Highland Pike": {
+   "highpass": "Fished here"
+  },
+  "Hopeless Willow Moss": {
+   "swampofnohope": "Foraged here"
+  },
+  "Hound Pike": {
+   "blackburrow": "Fished here"
+  },
+  "Iceclad Cutlassfish": {
+   "iceclad": "Fished here"
+  },
+  "Misty Acorn": {
+   "misty": "Foraged here, and lies on the ground"
+  },
+  "Morning Dew": {
+   "gfaydark": "Foraged here",
+   "lfaydark": "Foraged here, and lies on the ground"
+  },
+  "Oak Bark": {
+   "butcher": "Lies on the ground here",
+   "kithicor": "Foraged here",
+   "warslikswood": "Foraged here"
+  },
+  "Rabbit Meat": {
+   "misty": "Foraged here",
+   "fieldofbone": "Foraged here",
+   "timorous": "Foraged here"
+  },
+  "Rathe Berries": {
+   "lakerathe": "Foraged here"
+  },
+  "Rathe Muskie": {
+   "lakerathe": "Fished here"
+  },
+  "Red Roughy": {
+   "westwastes": "Fished here"
+  },
+  "Rujarkian Chub": {
+   "innothule": "Fished here"
+  },
+  "Saltwater Seaweed": {
+   "oot": "Fished here"
+  },
+  "Salty Whitefish": {
+   "iceclad": "Fished here"
+  },
+  "Small Clam": {
+   "cobaltscar": "Foraged here"
+  },
+  "Steamfont Spring Water": {
+   "steamfont": "Foraged here"
+  },
+  "Swamp Vegetables": {
+   "innothule": "Lies on the ground here"
+  },
+  "Sylvan Berries": {
+   "lfaydark": "Foraged here"
+  },
+  "Tea Leaves": {
+   "eastkarana": "Foraged here"
+  },
+  "Thunder Salmon": {
+   "northkarana": "Fished here",
+   "southkarana": "Fished here",
+   "eastkarana": "Fished here",
+   "qey2hh1": "Fished here"
+  },
+  "Wurm Egg": {
+   "skyshrine": "Foraged here",
+   "templeveeshan": "Foraged here",
+   "westwastes": "Foraged here"
+  },
+  "Yew Leaf": {
+   "wakening": "Lies on the ground here"
+  }
+ },
+ "sold": {
+  "Gelsemium Root": {
+   "halas": "Elona McMahon"
+  },
+  "Gelsemium Petals": {
+   "halas": "Elona McMahon"
+  },
+  "Hounds Tongue": {
+   "lfaydark": "Anelia Thrywiel"
+  },
+  "Snakes Head Iris": {
+   "lfaydark": "Anelia Thrywiel"
+  }
+ }
+}

@@ -1,0 +1,86 @@
+# What players make with poison making on Project 1999. How it is written: see common.py. The numbers are those of the recipes in the database of EQMacEmu, names and trivials those of the Project 1999 wiki.
+
+== Quicksilver and the other first mixtures | Mortar and Pestle
+254 15 Iron Sulphide
+258 15 Lead Peroxide
+286 15 Quicksilver
+332 15 White Lead
+
+== Poison in a poison vial | Mortar and Pestle
+311 17 Spider Venom
+247 20 Giant Wasp Venom
+308 20 Snake Venom
+292 22 Regalis Poison
+206 24 Asp Poison
+309 40 Solvent Gangrene
+236 66 Delusional Swiftness
+
+== Poison in a lined poison vial | Mortar and Pestle
+294 24 Retinal Deactivator
+208 32 Basilisk Poison
+313 32 Spine Break
+233 42 Crystal Eritus
+234 48 Cyclan Butil
+285 56 Putrid Bane
+322 66 Sweet Lathyris
+205 76 Anti-Element
+289 76 Rancid Wolfkiller
+261 78 Lixt Wing Dust
+245 87 Festering Nettle
+262 87 Maddening Sap
+207 98 Atrophic Sap
+198 108 Aching Blood
+244 108 Eyeburn Solution
+256 119 Kinetic Suppressant
+260 119 Lethargic Bliss
+259 140 Leprous Pus
+335 160 Xegony's Curse
+
+== Poison in a sealed poison vial | Mortar and Pestle
+220 130 Brain Freeze
+283 140 Powdered Banality
+224 151 Choking Asmag
+257 162 Languid Lixt Wing
+209 172 Beastchoker
+221 172 Calcium Rot
+227 172 Corrosive Solvent
+237 183 Dilapidating Ash
+336 183 Zek Frost
+274 194 Monk's Hood Aconite
+301 194 Shadowveil Hemlock
+318 204 Stiffening Ergot
+328 204 Visionistic Pain
+270 213 Metallic Alkaloid
+279 215 Pacifying Whisper
+228 226 Cranial Cryofrost
+327 231 Visceral Rot
+201 236 Amnesic Lolium
+199 245 Acidic Dissolver
+229 245 Crippling Peptide
+280 247 Paradoxical Peptide
+222 258 Carnivore Mortis
+235 258 Cyclic Vertigo
+323 258 Temporal Rot
+242 268 Essence of Rallos
+253 268 Iron Dimethyl
+307 268 Smoldering Cyanide
+317 276 Spirit of Sloth
+263 282 Mages Bane
+321 288 Susceptible Essence
+250 295 Horrendous Atrophy
+310 302 Soul Burn
+329 308 Warlords Rage
+293 315 Rending Swiftness
+271 322 Mind Melt
+325 328 Twisting Disorientation
+252 335 Inferno Blood
+
+== Dyes for fine plate | Mortar and Pestle
+217 36 Black Extract
+218 36 Black Extract
+243 36 Evergreen Extract
+255 36 Jack-O-Lantern Extract
+282 36 Permafrost Extract
+290 36 Red Rust Extract
+295 36 Russet Extract
+296 36 Sarcoscypha Extract

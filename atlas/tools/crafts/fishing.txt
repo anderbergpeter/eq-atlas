@@ -1,0 +1,37 @@
+# What players make in a tackle box on Project 1999. How it is written: see common.py. The numbers are those of the recipes in the database of EQMacEmu, the names those of the items.
+# The wiki has only a bound for the flies: trivial below 29 with a dry or a treble hook, above 29 with a circle hook. So none is told.
+
+== Fish and bait | Tackle Box
+42 135 Fish Eggs
+43 135 Fish Eggs
+47 ? Fishing Bait
+
+== Flies with a dry hook | Tackle Box
+3 ? Busy Bee Dry Fly
+74 ? Night Swooper Dry Fly
+134 ? Purple Trickster Dry Fly
+137 ? Screeching Dry Fly
+140 ? Shimmering Gossamer Dry Fly
+149 ? Squeaking Nibbler Dry Fly
+153 ? Yappin Doggy Dry Fly
+156 ? Yellowjacket Dry Fly
+
+== Flies with a treble hook | Tackle Box
+4 ? Busy Bee Treble Fly
+75 ? Night Swooper Treble Fly
+135 ? Purple Trickster Treble Fly
+138 ? Screeching Treble Fly
+141 ? Shimmering Gossamer Treble Fly
+150 ? Squeaking Nibbler Treble Fly
+154 ? Yappin Doggy Treble Fly
+157 ? Yellowjacket Treble Fly
+
+== Flies with a circle hook | Tackle Box
+2 ? Busy Bee Circle Fly
+73 ? Night Swooper Circle Fly
+133 ? Purple Trickster Circle Fly
+136 ? Screeching Circle Fly
+139 ? Shimmering Gossamer Circle Fly
+148 ? Squeaking Nibbler Circle Fly
+152 ? Yappin Doggy Circle Fly
+155 ? Yellowjacket Circle Fly
