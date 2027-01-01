@@ -381,7 +381,7 @@
 4904 ? Imbued Field Plate Visor (Mithaniel Marr)
 
 == Human, in Qeynos | Royal Qeynos Forge
-4267 2 Enchanted Full Breastplate (gold)
+4267 ? Enchanted Full Breastplate (gold)
 13562 142 Enchanted Antonian Long Sword (Fire Emerald)
 4223 142 Enchanted Antonian Long Sword (Star Ruby)
 6006 190 Silver Full Breastplate
