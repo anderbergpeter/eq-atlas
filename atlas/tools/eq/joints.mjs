@@ -29,6 +29,8 @@ export const JOINTS = [
   { a: 'beholder', b: 'eastkarana', d: [-1640.92, 21, 4763.79], y: [-120, 300], A: [box(-200, 900, 1180, 2700)], B: [box(-60, 1200, -1200, 1180)] },
   { a: 'gfaydark', b: 'lfaydark', sky: true, d: [-86.25, 0, 4806.94], y: [-60, 175], A: [box(985, 1180, 2630, 2800)], B: [box(985, 1180, 2496, 2630)] },
   { a: 'lfaydark', b: 'steamfont', sky: true, K: [box(2090, 2196, -1230, -860)], d: [4397.38, 108.47, -334.31], y: [-60, 260], A: [box(2196, 2400, -1240, -860)], B: [box(1980, 2196, -1240, -860)] },
+  /* the winding way through the hedge between the two halves of Felwithe: the copies lie 8 ft beside each other, but not in its middle leg, and there the one ends and the other begins */
+  { a: 'felwithea', b: 'felwitheb', d: [-112, 0, -104], y: [-20, 6], A: [box(660, 740, -420, -345)], B: [box(660, 740, -345, -280)] },
   { a: 'lakerathe', b: 'southkarana', d: [0, 0, -12944], y: [-60, 110], A: [box(-1400, -1100, -4600, -4376)], B: [box(-1360, -1080, -4376, -3960)] },
 ];
 /** the pieces a zone leaves out: {p: its outline, y: [from, to]} in its own coordinates */
