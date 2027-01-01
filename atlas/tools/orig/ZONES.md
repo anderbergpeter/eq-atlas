@@ -72,6 +72,9 @@ the floor, pages that stop. If a zone resists for half an hour leave it out: it 
   Only where they do not overlap is the way `RAMP` in `tools/eq/structs.mjs`, `zone: [z from, z to,
   height at the far end]` in the zone's own feet: the empty end of one zone leans down with all that stands on it. It knows the z axis only, and `trees.mjs` does not know it at all: add what the place needs.
   East Freeport was the first. Then `again houses,ground,trees`. Only steps between two zones that are both in the original look are told of.
+- **A shelf high over the next zone's open ground**, flat, bare of trees, or upright slabs left of one. Both neighbours have the passage between them in their files, and here the far half of one lies over the country of
+  the other. `shelf()` in `ground.mjs` leaves it out by itself where it is wider than 130 ft and our land says that the neighbour is right; it looks at the neighbour's ground as it was made last, so run twice. A hill over a trail
+  of ours opens with `LANES`, a neighbour's hill inside the walls of a town with `HULL`, both in `ground.mjs` too. Seen all over Kunark.
 - **Houses hang over the ground, or stand in it**. The atlas lifts some land by a few feet, and the original ground does not follow: `LEVEL`, as above. Seen in the Freeports.
 - **Off the floor**. How many stand more than .3 ft from a floor of the houses. Only a hint: the ground is not in it. What counts is the next one.
 - **people: … a floor goes through the body / no ground under its feet**. From `stand.mjs`. First ask whether the floor is right: two floors a few feet apart mean a house that is drawn twice, by this zone

@@ -10,7 +10,7 @@ const VS = /* glsl */`attribute vec3 aP; attribute vec2 aU; attribute vec4 aN,aL
 export const CLIENT = /* glsl */`vec3 client(vec3 a,vec3 N,vec3 p,vec3 g){ float day=smoothstep(0.,.85,g.y); vec3 fire=g.z>.47?mix(vec3(1.),vec3(1.,.74,.30),sat((g.z-.47)*2.)):mix(vec3(1.),vec3(.34,.58,1.),sat((.47-g.z)*2.2)); fire=mix(vec3(1.),fire,day); return lit(a,N,p,.74*mix(.52,1.,day),shadowAt(p,N)*cloudShade(p))+a*fire*g.x*g.x*g.x*1.35; }
 `;
 const FS = LEVELS_GLSL + CLIENT + /* glsl */`uniform sampler2DArray tO; varying vec3 vW,vN,vG; varying vec2 vU; varying float vS,vK,vA;
-void main(){ vec4 t=texture(tO,vec3(vU,vS)); if(t.a<.45) discard; vec3 a=toLin(t.rgb)*1.55; vec3 N=normalize(vN); if(vK>.5&&N.y<0.||vK<.5&&!gl_FrontFacing) N=-N;
+void main(){ vec4 t=texture(tO,vec3(vU,vS)); if(t.a<.45) discard; vec3 a=toLin(t.rgb)*1.55; vec3 N=dot(vN,vN)>1e-4?normalize(vN):vec3(0.,1.,0.); /* a few corners have no direction */ if(vK>.5&&N.y<0.||vK<.5&&!gl_FrontFacing) N=-N;
   if(vK>1.5){ float w=texture2D(uNoise,vW.xz/160.+uTime*.006).r; gl_FragColor=vec4(aerial(mix(vec3(.5,.03,.0),vec3(6.,1.6,.15),smoothstep(.35,.8,w))*(.5+t.r),vW),1.); return; }
   vec3 c=client(a,N,vW,vG); gl_FragColor=vec4(aerial(levels(c,vW),vW),vK>.5?vA:1.); }`;
 
