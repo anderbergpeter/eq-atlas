@@ -21,14 +21,14 @@ const TREKS = [
   ['Burning Wood - Chardok', [-20, 20], ['burningwood:4000,-238,-6560', 'burningwood:3990,-236,-6720', 'burningwood:3990,-236,-6900', 'burningwood:4100,-236,-7030', 'burningwood:4150,-236,-7060']],
   ['Wakening Land - Skyshrine', [-20, 20], ['wakening:-4450,-64,-1455', 'wakening:-4560,-64,-1455', 'wakening:-4740,-64,-1545']],
   ['Eastern Wastes - Kael Drakkel', [-45, 12], ['eastwastes:-6300,-305,6390', 'eastwastes:-6800,-305,6390', 'eastwastes:-6950,-305,6390', 'eastwastes:-6950,-305,6250', 'eastwastes:-7040,-305,6250', 'kael:630,120,10', 'kael:630,120,150', 'kael:570,120,150', 'kael:530,120,190', 'kael:460,96,200', 'kael:380,88,150']], /* between the towers, right, left, in Kael: as in the game */
-  ['Kael Drakkel - Wakening Land', [-10, 420], ['kael:-3168,-400,250', 'kael:-3168,-400,130', 'kael:-3288,-400,130', 'kael:-3288,-400,250', 'kael:-3288,-158,1522', 'kael:-3640,-94,1522', 'kael:-3955,-39,1522', 'wakening:4900,-198,682', 'wakening:4700,-188,560', 'wakening:4500,-170,520']],
+  ['Kael Drakkel - Wakening Land', [-10, 40], ['kael:-3168,-400,250', 'kael:-3168,-400,130', 'kael:-3288,-400,130', 'kael:-3288,-400,250', 'kael:-3395,-400,250', 'wakening:4840,-198,682', 'wakening:4700,-188,560', 'wakening:4500,-170,520']], /* two corners and out into the jungle, as in the game */
   ['Great Divide - Eastern Wastes' /* over the mountains, needs T=150 */, [-600, 1700], ['greatdivide:4500,99,1785', 'eastwastes:-6500,170,1769']],
   ['Halas, its lanes and courts', [-6, 40], ['halas:0,0,-15', 'halas:-50,0,-130', 'halas:-165,0,-397', 'halas:-374,0,-288', 'halas:-356,0,-354', 'halas:-50,0,-130', 'halas:50,0,-130', 'halas:346,0,-345', 'halas:449,0,-471']],
   ["Halas, up the stairs of Elona McMahon's house", [-6, 40], ['halas:-50,0,-130', 'halas:-150,2,-200', 'halas:-150,26,-200']],
   ["Swamp of No Hope - Trakanon's Teeth", [-20, 220], ['trakanon:-3100,-400,184', 'trakanon:-3286,-352,40', 'trakanon:-3466,-348,-156', 'trakanon:-3656,-346,-367', 'trakanon:-3780,-345,-476', 'trakanon:-3780,-309,-796', 'trakanon:-4020,-279,-1036', 'trakanon:-4260,-234,-1276', 'trakanon:-4294,-214,-1552']], // round the hill over the game's own tunnel, to its mouth in Trakanon's Teeth
   /* shut: the game has no way here but through Siren's Grotto, so nobody may get up on the range; looked for from the Wakening Land only */
-  ["Over the mountains to Western Wastes", [-1e9, 1e9], ['wakening:-7924,423,-5640', 'wakening:-9124,1066,-5410'], true],
-  ["Over the mountains to Cobalt Scar", [-1e9, 1e9], ['wakening:-6984,240,-980', 'wakening:-7660,843,-1030'], true],
+  ["Over the mountains to Western Wastes", [-1e9, 1e9], ['wakening:-8620,784,-4368', 'wakening:-9820,1427,-4138'], true],
+  ["Over the mountains to Cobalt Scar", [-1e9, 1e9], ['wakening:-7680,601,292', 'wakening:-8356,1204,242'], true],
 ];
 const FIND = String.raw`window.trek=async(from,to,o)=>{const W=atlas.walk,Z=atlas.W.zones,D=4,V3=W.p.constructor,wd=(q)=>new V3(q[1]+Z[q[0]].off[0],q[2]+Z[q[0]].y,q[3]+Z[q[0]].off[1]),S=wd(from),G=wd(to),oa=Z[from[0]],loc=(p)=>[p.x-oa.off[0],p.y-oa.y,p.z-oa.off[1]].map(v=>+v.toFixed(0)).join(' '),wait=async(x,z)=>{for(let k=0;!W.gather(x,z,8);k++){if(k>4000)return false;if(k%20===0)await new Promise(r=>setTimeout(r,0))}return true};
 W._gate=()=>{};W.glide=null;W.hold=false;const V=S.clone();

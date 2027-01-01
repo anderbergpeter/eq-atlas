@@ -40,6 +40,10 @@ jobs:
           console.log(`Checked ${files.length} JSON files`);
           NODE
 
+      # Zone line against zone line as the game's own table has them: no passage may get longer or steeper than it is today
+      - name: Every passage as near the game as before
+        run: node atlas/tools/eq/passages.mjs
+
       # Nobody may stand under the world. The test itself needs a browser and is run before each version (atlas/named/tools/stand.mjs);
       # here only its receipt is compared with the files. Not on pull requests: the one who puts them together runs the test
       - name: Every figure stands right
