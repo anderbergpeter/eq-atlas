@@ -51,6 +51,8 @@ See it locally at `http://localhost:8139/atlas/` (`?exact` opens the old exact e
 
 The ways of the yellow lines are found with `node atlas/tools/ways.mjs <zone>`: the walker of the page tries every step from the zone line until everybody is reached, so each line can be walked, and none goes through a way out. Give `RAW=<folder>` to keep what was found: next time only those who are new are looked for. `ADD=1` is quicker when a few are missing: it goes on from the ways there are, towards each of them, shopkeepers too, and leaves the others alone.
 
+Under the open sky there are too many places to keep a way to each. There the page finds it when it is asked for, from wherever one stands (`js/field.js`, and `js/fieldworker.js` off the main thread). `node atlas/tools/field.mjs <zone>` writes what it needs to `data/field/<zone>.bin`, a hundred kB or two: spots sixteen feet apart on bare land and four feet where something is built, and from each of them which of eight ways the walker of the page can go on. It is measured on the ground and the walls of the game itself, so `atlas/orig` has to be there. `node atlas/tools/fieldwalk.mjs <zone>` then asks for the way between all zone lines and to everybody, follows the lines on foot, and writes `data/field/index.json`: which zones have lines, from which neighbours, and who cannot be reached. Both have to be run again when the houses or the ground of a zone change. In Live the line lies still until one is sixty feet from it; then a new one is found.
+
 ## How the world is built (`tools/eq/`)
 
 | Step | What it does |
