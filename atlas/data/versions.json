@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.244",
+  "at": "2027-01-01T22:25Z",
+  "new": [
+   "Live guides you as in a car: an arrow for the next turn, how many steps it is to it, what comes after, and the road ahead drawn small, also in the small window over the game"
+  ]
+ },
+ {
   "v": "0.1.243",
   "at": "2027-01-01T22:20Z",
   "new": [
