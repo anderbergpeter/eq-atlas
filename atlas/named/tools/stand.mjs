@@ -17,6 +17,7 @@ if (A === '--check') { const now = print(), p = fs.existsSync(PASS) ? JSON.parse
 // the atlas at that address has to be this one, and not another copy
 const START = print(); for (const f of files().filter((f) => /\.(js|json)$/.test(f) && !f.startsWith('named/tools'))) { const q = await fetch(A + f).catch(() => null); if (!q?.ok || !body(f, Buffer.from(await q.arrayBuffer())).equals(body(f))) { console.log(`${A} is not this atlas: ${f} differs`); process.exit(2); } }
 // looked at by eye and found right, though the numbers say otherwise: id -> [height it was seen at, why]. When the height changes, it has to be looked at again
+const ORIG = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/original.json'))).zones);
 const SEEN = JSON.parse(fs.readFileSync(path.join(HERE, 'stand-seen.json')));
 
 // runs in the page: everything that is drawn at the spot of one figure, as heights over its feet
@@ -57,7 +58,7 @@ let queue, lost = 0; const tries = new Map(), work = async (k) => { let c = awai
 const t0 = Date.now(), R = (await Promise.all(Array.from({ length: N }, (_, k) => work(k)))).flat(); if (process.env.RAW) fs.writeFileSync(process.env.RAW, JSON.stringify(R));
 // everyone in the lists has to be on the map, too: one without a place is one that nobody has looked at
 const D = path.join(HERE, '..'), lists = [...JSON.parse(fs.readFileSync(path.join(D, 'named.json'))).named, ...JSON.parse(fs.readFileSync(path.join(D, 'vendors.json'))).vendors].filter((e) => e.model && !e.unbuilt /* its room is not in the atlas yet, so it is on no map */ && (e.loc || e.stand) && (!only || only.split(',').includes(e.zone))), have = new Set(R.map((r) => r.id)), gone = lists.filter((e) => !have.has(e.id)), blind = R.filter((r) => !r.ok);
-const bad = R.filter((r) => r.ok).map((r) => [r, wrong(r)]).filter(([r, w]) => w && !(SEEN[r.id] && Math.abs(SEEN[r.id][0] - r.y) < (process.env.LOOK ? 2 : .3))).sort(([p], [q]) => p.zone < q.zone ? -1 : p.zone > q.zone ? 1 : 0);
+const bad = R.filter((r) => r.ok).map((r) => [r, wrong(r)]).filter(([r, w]) => w && !(SEEN[r.id] && Math.abs(SEEN[r.id][0] - r.y) < (process.env.LOOK || ORIG.has(r.zone) /* the ground of the game lies a little lower or higher than ours */ ? 2 : .3))).sort(([p], [q]) => p.zone < q.zone ? -1 : p.zone > q.zone ? 1 : 0);
 // two may not stand inside each other: a named one and whoever keeps its place in the game share a spot there, and take turns; on the map both are seen at once
 { const P = JSON.parse(fs.readFileSync(process.env.PLACES || path.join(ROOT, 'data/named.json'))), m = new Map(); for (const e of lists) if (P[e.id]) (m.get(e.zone) || m.set(e.zone, []).get(e.zone)).push(e.id);
   for (const [zone, l] of m) l.forEach((a, i) => { for (const b of l.slice(i + 1)) { const p = P[a], q = P[b], low = Math.min(p[5], q[5]), off = Math.hypot(p[0] - q[0], p[2] - q[2]); if (off < low * .36 && Math.abs(p[1] - q[1]) < low * .7) bad.push([{ zone, id: a, y: p[1] }, `inside ${b}, ${off.toFixed(1)} apart: give one of them a \`stand\` beside the other`]); } }); }

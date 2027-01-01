@@ -7,7 +7,7 @@
 //   header { zone, tex: [name of the picture], v, i: [ground, seam, water], pieces: the same three, each a list of [first index, how many, middle x y z, radius], min, max, mask: { x, z, w, h, s } }
 // The seam closes the gap where the ground of the zone ends and our own land beside it lies higher or lower. The mask says where our land is left out: it would show through.
 import { spawn } from 'node:child_process'; import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib'; import { createHash } from 'node:crypto';
-import { TMP, CELL } from '../eq/zones.mjs'; import { gather, UNDER } from '../eq/structs.mjs'; import { K } from '../eq/classify.mjs'; import { openS3D } from '../eq/s3d.mjs'; import { EQ } from '../eq/zones.mjs'; import { decode } from '../eq/image.mjs'; import { write } from './png.mjs'; import { left as given } from '../eq/joints.mjs'; import { CRAG } from '../eq/crag.mjs'; import v8 from 'node:v8';
+import { TMP, CELL } from '../eq/zones.mjs'; import { gather, UNDER } from '../eq/structs.mjs'; import { K } from '../eq/classify.mjs'; import { openS3D } from '../eq/s3d.mjs'; import { EQ } from '../eq/zones.mjs'; import { decode } from '../eq/image.mjs'; import { write } from './png.mjs'; import { left as given } from '../eq/joints.mjs'; import { CRAG } from '../eq/crag.mjs'; import { EDGE, trim } from './edge.mjs'; import v8 from 'node:v8';
 const ROOT = path.resolve(import.meta.dirname, '../..'), OUT = process.env.NORRATH_G || path.join(process.env.NORRATH_ORIG || path.join(ROOT, 'orig'), 'g'), RAW = path.join(OUT, 'raw'), IDX = path.join(OUT, 'index.json'); fs.mkdirSync(RAW, { recursive: true }); const PART = process.env.NORRATH_PART;
 const L = JSON.parse(fs.readFileSync(path.join(TMP, 'layout.json'))), I = fs.existsSync(IDX) ? JSON.parse(fs.readFileSync(IDX)) : { zones: {}, tex: {} };
 const LEAVES = { gfaydark: /^nekpine\./, qrg: /^(trees|drtree)\./ }; // as in trees.mjs
@@ -52,6 +52,7 @@ function build(s) {
   // the floors and walls of a room below the ground go with the houses, at the height of the client; here they came a second time, moved with the hill over them
   { let n = 0, d = 0; for (const f of F) { const y = f.kind ? undefined : twin.get(flat(f.mt.tex, f.v)); if (y !== undefined && Math.abs(y - (f.v[0][1] + f.v[1][1] + f.v[2][1]) / 3) < 600) { d++; continue; } F[n++] = f; } F.length = n; if (d) console.log(s, 'faces that the houses hold already', d); }
   { const T = [...towns(s), ...lanes(s)]; if (T.length) { const all = F.splice(0); let n = 0; for (const f of all) { const l = clear(f.v, T); if (l.length !== 1 || l[0] !== f.v) n++; for (const v of l) F.push({ ...f, v, n: up(v) }); } console.log(s, 'faces cut back from a town or a trail', n); } }
+  if (EDGE[s]) { const t = trim(s, [WZ[s].off[0], WZ[s].off[1]], F); F.length = 0; for (const f of t) { f.n = up(f.v); F.push(f); } }
   /* all of its floors go with its houses (Clan Crushbone): they are not drawn a second time, but our land has to be left out under them all the same, or it stands up through them */
   const ghost = !F.length && GHOST.has(s); if (ghost) kept.forEach((v, i) => { const mt = keptOf[i], n = up(v); if (mt.cls?.k !== K.WATER && Math.abs(n[1]) > .02) F.push({ mt, v, kind: 0, n, ghost }); });
   if (!F.length) return null;
