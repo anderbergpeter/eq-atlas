@@ -1,0 +1,16 @@
+// Is every passage between two zones as in the game? Walking it through is not enough: the way from Kael Drakkel to the Wakening Land could be walked, but was 2500 feet long and climbed 360, where the
+// game has 500 level feet. Here the two zones' own zone lines are laid on each other. What one zone calls the way out and the other the way in is one spot in the game, so what lies between
+// them in our world has been put there by us: a longer way, a climb, or a hop.
+//   node atlas/tools/eq/passages.mjs            what has got worse than passages.json allows; ends with 1 if anything has
+//   node atlas/tools/eq/passages.mjs all        every passage that is off by more than 300 ft or 40 in height
+//   node atlas/tools/eq/passages.mjs keep       writes passages.json anew: only after the user has seen a drawing of what changed and said yes
+import fs from 'node:fs'; import path from 'node:path';
+const ROOT = path.resolve(import.meta.dirname, '../..'), J = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, f))), Z = J('open/world.json').zones, P = J('tools/eq/places.json'), FILE = path.join(import.meta.dirname, 'passages.json'), mode = process.argv[2];
+const place = (z) => P[z] ? { x: P[z][0], z: P[z][1], y: P[z][2] } : Z[z] && { x: Z[z].off[0], z: Z[z].off[1], y: Z[z].y };
+const by = new Map(); for (const e of J('data/zones.json').edges) { if (e.kind !== 'line' || [e.ax, e.ay, e.az, e.bx, e.by, e.bz].some((v) => v == null)) continue; const a = place(e.a), b = place(e.b); if (!a || !b) continue; const s = e.a < e.b ? 1 : -1, k = s > 0 ? e.a + ' - ' + e.b : e.b + ' - ' + e.a; (by.get(k) || by.set(k, []).get(k)).push([s * (b.x + e.bx - a.x - e.ax), s * (b.z + e.by - a.z - e.ay), s * (b.y + e.bz - a.y - e.az)]); }
+// a zone line that runs for a mile along a border is crossed anywhere: the way with the least between its ends speaks for the passage
+const now = {}; for (const [k, l] of by) { const b = l.map((d) => [Math.round(Math.hypot(d[0], d[1])), Math.round(Math.abs(d[2]))]).sort((p, q) => p[0] + 3 * p[1] - q[0] - 3 * q[1])[0]; now[k] = b; }
+if (mode === 'keep') { fs.writeFileSync(FILE, '{\n' + Object.keys(now).sort().map((k) => `${JSON.stringify(k)}: ${JSON.stringify(now[k])}`).join(',\n') + '\n}\n'); console.log(Object.keys(now).length, 'passages kept'); process.exit(0); }
+if (mode === 'all') { for (const [k, v] of Object.entries(now).sort((p, q) => q[1][0] - p[1][0])) if (v[0] > 300 || v[1] > 40) console.log(k.padEnd(28), String(v[0]).padStart(6), 'ft apart', String(v[1]).padStart(5), 'in height'); process.exit(0); }
+const was = JSON.parse(fs.readFileSync(FILE)); let bad = 0; for (const [k, v] of Object.entries(now)) { const w = was[k] || [0, 0]; if (v[0] > w[0] + 24 || v[1] > w[1] + 12) { bad++; console.log('FURTHER FROM THE GAME:', k, `${v[0]} ft apart and ${v[1]} in height, was ${w[0]} and ${w[1]}`); } else if (v[0] < w[0] - 24 || v[1] < w[1] - 12) console.log('nearer the game:', k, `${v[0]} ft apart and ${v[1]} in height, was ${w[0]} and ${w[1]}`); }
+console.log(bad ? bad + ' passages further from the game than agreed: show the user a drawing before anything is built' : Object.keys(now).length + ' passages, none further from the game than agreed'); process.exit(bad ? 1 : 0);
