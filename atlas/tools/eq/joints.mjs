@@ -17,9 +17,9 @@ export const JOINTS = [
   { a: 'feerrott', b: 'cazicthule', d: [152, 47.9, 1496], y: [40, 62], A: [box(69, 73, 1498.7, 1518.7)], B: [box(67, 69, 1498.7, 1518.5)] },
   { a: 'nektulos', b: 'lavastorm', sky: true, d: [-491.35, 0, -5226.23], y: [-120, 130], A: [box(-740, -190, -3420, -3100)], B: [box(-740, -190, -3100, -2790)] },
   { a: 'ecommons', b: 'nektulos', sky: true, d: [-1289.22, 0, -4253.06], y: [-60, 215], A: [box(-900, -540, -1920, -1535)], B: [box(-1010, -540, -1535, -1255)] },
-  { a: 'butcher', b: 'cauldron', sky: true, d: [599.16, -469.34, 5801.12], y: [-20, 165], A: [box(225, 385, 2944, 3030)], B: [box(170, 525, 2800, 2944)] },
-  /* far: laid corner on corner Lesser Faydark and Mistmoore would lie over Dagnor's Cauldron. So each zone keeps all of the winding way as it has it, and passes.mjs leads on from the one to the other */
-  { a: 'butcher', b: 'gfaydark', sky: true, far: true, d: [5768.47, 0, -331.21], y: [-20, 165], A: [], B: [], K: [box(2990, 3245, 1080, 1360)], Kb: [box(2995, 3245, 1080, 1360)] },
+  { a: 'butcher', b: 'cauldron', sky: true, d: [-727.53, -469.34, 5492.79] /* the client has [599.16, -469.34, 5801.12]: see bend.mjs */, y: [-20, 165], A: [box(225, 385, 2944, 3030)], B: [box(170, 525, 2800, 2944)] },
+  /* the same winding way in both, corner for corner; the line is crossed at the bottom of its bend */
+  { a: 'butcher', b: 'gfaydark', sky: true, d: [5768.47, 0, -331.21], y: [-20, 190], A: [box(3092, 3262, 1040, 1430)], B: [box(2920, 3092, 1040, 1430)], K: [box(2985, 3092, 1060, 1390)] },
   { a: 'burningwood', b: 'frontiermtns', d: [8918.89, 434.11, 466.02], y: [-80, 60], A: [[[4545, 2600], [4680, 2600], [4680, 2800], [4572, 2800], [4545, 2740]], box(4680, 5160, 2600, 3130)], B: [box(4545, 4685, 2800, 2995)] /* zones.mjs has it go downhill */ },
   { a: 'tox', b: 'erudnext', d: [-481.5, -.5, -4111], y: [-70, 20], A: [box(-345, -180, -2645, -2555)], B: [box(-345, -150, -2555, -2480)] /* zones.mjs has it go downhill */ },
   { a: 'tox', b: 'paineel', d: [532.5, -45, 3518], y: [-70, 20], A: [box(270, 480, 2622, 2720)], B: [box(270, 520, 2480, 2622)] /* the city lies further south, zones.mjs has the tunnel run on to it */ },
