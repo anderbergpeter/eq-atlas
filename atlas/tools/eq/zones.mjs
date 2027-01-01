@@ -5,7 +5,7 @@ import { mere } from './mere.mjs'; import { isMainThread, Worker, parentPort, wo
 import { openS3D, parseWLD } from './s3d.mjs'; import { decode, resize } from './image.mjs'; import { classify, K, G } from './classify.mjs';
 export const EQ = process.env.EQ_DIR || 'C:/Program Files (x86)/Sony/EverQuest/';
 export const CELL = 8;
-const ROOT = path.resolve(import.meta.dirname, '../..'); export const TMP = path.join(ROOT, 'world', '_tmp');
+const ROOT = path.resolve(import.meta.dirname, '../..'); export const TMP = process.env.NORRATH_TMP || path.join(ROOT, 'world', '_tmp');
 
 // Zones whose compass disagrees with their neighbour's: turned half a circle so that they lie beyond their entrance, not on top of the zone you came from.
 export const TURN = new Set(['unrest', 'mistmoore', 'cazicthule']);

@@ -1,7 +1,7 @@
 // The stream from Lake of Ill Omen down to Firiona Vie. Both zones hold a copy of the reach at the zone line; Lake of Ill Omen's is cut off
 // just short of it and the two are joined by the same water, in a gorge of its own between the zones. Heights and streams of the client stay as they are.
 import fs from 'node:fs'; import path from 'node:path'; import { K } from './classify.mjs';
-const TMP = path.resolve(import.meta.dirname, '../../world/_tmp'); let L_ = null; const L = () => { if (L_) return L_; try { L_ = JSON.parse(fs.readFileSync(path.join(TMP, 'layout.json'))); } catch { L_ = {}; } return L_; };
+const TMP = process.env.NORRATH_TMP || path.resolve(import.meta.dirname, '../../world/_tmp'); let L_ = null; const L = () => { if (L_) return L_; try { L_ = JSON.parse(fs.readFileSync(path.join(TMP, 'layout.json'))); } catch { L_ = {}; } return L_; };
 export const STREAM = /^stwt/;
 const CUT = 4362; // where Lake of Ill Omen's copy ends
 // the way between, in world coordinates; first and last are the ends of the client's own water

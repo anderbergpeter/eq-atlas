@@ -1,0 +1,82 @@
+# Zones in the original look: how to run `zones.mjs`
+
+One command takes a list of zones from the client on this computer to a table that says which of them are ready, with three pictures of each. It goes on after a zone that fails,
+and it can be stopped and started again at any time: what is done is kept.
+
+**Nothing of the client, and nothing made out of it, ever goes into git or is uploaded by the one who builds.** A run folder holds such files from the first to the last. Call it
+`atlas/orig-<name>` (ignored by git), or keep it outside the repository. The client's own folder is only read. We have no permission from Daybreak, so never write that we do.
+
+## Run it
+
+```
+cd atlas
+node tools/orig/zones.mjs orig-antonica antonica          a whole lot, without the zones that are out already
+node tools/orig/zones.mjs orig-antonica qeynos befallen   or some zones
+```
+
+Lots: `antonica`, `kunark`, `velious`, `odus`, `ocean`, `planes`. Three zones take about two and a half minutes, 50 of those seconds for the last test, which costs the same however many
+zones there are. Run a lot in the background.
+
+| Setting | What it is | If not given |
+|---|---|---|
+| `PORT` | the pages; `PORT`+1 makes the webp files | 8141 |
+| `CDP` | the browser; `CDP`+1 for stand.mjs | 9951 |
+| `JOBS` | processes at a time | 3 |
+| `NORRATH_TMP` | what the zones are built from: a `world/_tmp` in which they lie where `open/world.json` has them | `atlas/world/_tmp` of this worktree |
+| `FROM` | the `atlas/orig` with the finished zones | the one in the main checkout |
+
+Two sessions beside each other need a run folder each, and `PORT` and `CDP` at least 10 apart, for instance `PORT=8161 CDP=9971`. Give them two jobs each: the computer is to run four
+processes at the most, and one browser each.
+
+A new worktree has no `atlas/world`: give `NORRATH_TMP` the folder of one that has it. It is only read. The script stops at once if a zone lies elsewhere there than in the atlas, and says
+which: after a zone has been moved only the one who moved it has the right folder.
+
+## What it does
+
+1. **houses**: `tools/eq/structs.mjs`, `houses.mjs`, `glow.mjs`. 2. **pairs**: `pairs.mjs`. 3. **ground**: `ground.mjs`, twice, since the seams look at the neighbours, then `flicker.mjs`.
+4. **trees**: `trees.mjs`. The people and skies of the whole world once in each run. 5. **check**: `floors.mjs` and `torn.mjs`, for the table only.
+6. **look**: the page with these files laid over the finished ones. Three pictures (from above; on foot near the first way in; where the most people stand), three seconds of walking, and all errors of the page.
+7. **stand**: `stand.mjs` over the lot in the original look, and over the whole world as the site will have it, where a finished zone meets one that is not.
+
+In the run folder: `table.md`, `sheet-1.jpg` and on (five zones each), `pics/`, `stand.json`, `log/<tool>.txt` with every word the tools said, `state.json`, and `orig/`, the files.
+
+```
+node tools/orig/zones.mjs orig-antonica table                          the table and the sheets once more
+node tools/orig/zones.mjs orig-antonica again ground,look commons      forget these steps for these zones; then start the run again with the same zones
+node tools/orig/zones.mjs orig-antonica merge <an atlas/orig>          put those that are ready among the finished ones
+```
+
+`again houses` also forgets what was built on it. After a change in `ground.mjs`: `again ground`. After one in `structs.mjs`: `again houses,ground`, since the ground is what the houses leave. After one in `js/`: `again look,stand`.
+
+`merge` is for the one who publishes. It copies only zones that are ready, writes the lists anew with the others left as they are, and gives a picture another name where the folder has another
+one under the same. It prints the line for `data/original.json`. The zones of the lot are added there in the pull request.
+
+## The table: what a failure means, and how it was mended before
+
+Look at the sheets, not at every picture. Mend only what a visitor would notice at once: flicker, holes one sees the sky or falls through, wrong or missing textures, people in the air or in
+the floor, pages that stop. If a zone resists for half an hour leave it out: it keeps our own look. What is not ready is never merged.
+
+- **Pairs left** (20 at most). Faces of houses that share a plane, so that now one is seen and now the other. `pairs.mjs` gives each a place in an order and `js/structs.js` holds the later
+  ones a hair further off. If some are left, see `log/pairs.txt`.
+- **Flicker sq ft** (20 at most, 0 is usual). The same in the ground. `N=10 NORRATH_ORIG=<run>/orig node tools/orig/flicker.mjs <zone>` tells where and which textures. Ground and seam get their
+  order in `ground.mjs` ("two faces in one plane"). A ground file older than 0.1.208 has no such order: it has to be built anew, which the run does.
+- **Water twice**. Dark jagged patches that flicker in a harbour or moat. Three causes: our sea lies under the client's (`_sea` and `_moats` in `js/oldground.js`); the water is in the houses and in
+  the ground (let `gather()` in `structs.mjs` skip it, as it does in the zones of `LEVEL`); or the client's own sheet lies twice.
+- **Torn, widest ft**. Corners that are one in the client and lie apart here, so that one sees through the ground. A few along the edge are the walls `ground.mjs` hangs there itself. Many, or wide ones
+  in the middle, come from ground that was lifted in one place and not in the next: put the zone in `LEVEL` in `structs.mjs`, then nothing is lifted.
+- **Houses hang over the ground, or stand in it**. The atlas lifts some land by a few feet, and the original ground does not follow: `LEVEL`, as above. Seen in the Freeports.
+- **Off the floor**. How many stand more than .3 ft from a floor of the houses. Only a hint: the ground is not in it. What counts is the next one.
+- **people: … a floor goes through the body / no ground under its feet**. From `stand.mjs`. First ask whether the floor is right: two floors a few feet apart mean a house that is drawn twice, by this zone
+  and its neighbour. If the floor is right, the figure needs a `stand` in `named/named.json`. Wrong only where two looks meet (listed under the table) is someone in the wall of a neighbour: a few
+  feet to the side is enough, in the same way.
+- **fell … ft on foot / no ground under the walker**. A hole, or a picture taken from a bad spot: look at the picture. Mostly the mask of `ground.mjs`, which says where our land is left out, or a sewer that
+  is only solid for who is in it (`DRAINS` in `js/hollow.js`).
+- **walked into something at once**. The walker began close to a wall. Look at the picture; nothing else is wrong as a rule.
+- **A wall across a passage, or a house twice**. Two zones have the same passage in their files. One gives its copy up: `joints.mjs` for our look, `DRAINS … cut` in `js/hollow.js` for a single corner.
+- **it is not shown in the original look**. No ground for an outdoor zone, or the houses failed: see the column before.
+- **houses: … other textures now**. `glow.mjs` met a file made by other code: `again houses`.
+- **page error**. The words are in the table. Try the zone alone with `again look`; a second time at the same place is a fault of `js/`.
+- **STOPPED: it took more than 30 minutes**, or a process that ran out of memory: run that zone alone with `JOBS=1`.
+- **More than 17 ms a picture**: 17 is as fast as the browser shows them. Over 33 on this computer is too slow: mostly a zone with very many small pieces.
+
+Shared code (`js/`, `ground.mjs`, `structs.mjs`) also draws what is out already. After a change there look at Greater Faydark and West Freeport as well, and say in the pull request which files changed.

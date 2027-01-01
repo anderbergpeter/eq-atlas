@@ -3,7 +3,7 @@
 // filled with mountain. Near the faces, and over the rooms, that is a lid which meets their upper edges; further in it is the land itself.
 import fs from 'node:fs'; import path from 'node:path'; import v8 from 'node:v8';
 import { K, G } from './classify.mjs';
-const TMP = path.join(import.meta.dirname, '../../world/_tmp');
+const TMP = process.env.NORRATH_TMP || path.join(import.meta.dirname, '../../world/_tmp');
 export const CRAG = {
   highpass: { land: /^(dirt|dirt2|dirt3und|rock|grass)\.bmp$/, over: 200, next: ['kithicor', 'eastkarana'], gates: [{ z: -846, d: -1, x: [-112, -98], y: 0, top: 60, join: true /* East Karana's half goes on from here */ }, { z: 988.4, d: 1, x: [-98, -84], y: 0, top: 60, join: true /* and Kithicor's */ }] },
   // Kael Drakkel: halls and caves in the ice under a mountain. Its two gates turn round a corner and end blind (cut: what lies beyond them)

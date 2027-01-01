@@ -1,7 +1,7 @@
 // What of the original look goes out with the site: the zones named in data/original.json, and nothing at all while that list is empty.
 // The files themselves are not in git (see .gitignore), so the site takes them from this computer: site.mjs asks files() for them, stamp.mjs asks stamp().
 import fs from 'node:fs'; import path from 'node:path'; import { createHash } from 'node:crypto';
-const A = path.resolve(import.meta.dirname, '../..'), O = path.join(A, 'orig'), J = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
+const A = path.resolve(import.meta.dirname, '../..'), O = process.env.NORRATH_ORIG || path.join(A, 'orig'), J = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 export const zones = () => J(path.join(A, 'data/original.json')).zones;
 /** [{ to: 'orig/…', from: a file } or { to, text }]: the houses, ground, trees and skies of these zones, and those who stand there with their bodies and pictures. The lists say only what goes out, and of the pictures only those of the client itself (look.js) */
 export function files() { const Z = zones(), out = []; if (!Z.length) return out; const add = (f) => { const from = path.join(O, f); if (!fs.existsSync(from)) throw new Error('orig/' + f + ' is not there'); out.push({ to: 'orig/' + f, from }); };
