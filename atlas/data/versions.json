@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.208",
+  "at": "2027-01-01T12:11Z",
+  "new": [
+   "Walking in the original graphics no longer stops and starts: textures and people are made ready beside the picture, not in the middle of it",
+   "Walls at the edge of a zone no longer flicker in the original graphics, in all of Faydwer",
+   "Walk in a dungeon or a plane always begins where one zones in, however you got there and however close you had zoomed. After you go to somebody it begins in front of them"
+  ]
+ },
+ {
   "v": "0.1.207",
   "at": "2027-01-01T11:23Z",
   "new": [
