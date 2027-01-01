@@ -27,6 +27,8 @@ const TREKS = [
   ['Great Divide - Eastern Wastes' /* over the mountains, needs T=150 */, [-600, 1700], ['greatdivide:4500,99,1785', 'eastwastes:-6500,170,1769']],
   ['Butcherblock - Greater Faydark', [-10, 30], ['butcher:2500,0,1100', 'gfaydark:-2400,0,1510'], false, 1180], /* one winding red gorge, level all the way: the last field is how long the client has it */
   ["Butcherblock - Dagnor's Cauldron, the winding way", [-345, 25], ['butcher:290,0,2750', 'cauldron:1139,361,-1924', 'cauldron:515,303,-2133', 'cauldron:-21,195,-1832', 'cauldron:116,149,-1156'], false, 900], /* 2969 ft and 320 down, as in the game */
+  ['Lesser Faydark - Castle Mistmoore', [-20, 40], ['lfaydark:-3200,-5,800', 'mistmoore:126,-182,-347']],
+  ["Dagnor's Cauldron - Estate of Unrest", [-125, 25], ['cauldron:400,185,1700', 'unrest:0,0,200']], /* out through the low door in the game's own unseen wall (walls.mjs) */
   ['Halas, its lanes and courts', [-6, 40], ['halas:0,0,-15', 'halas:-50,0,-130', 'halas:-165,0,-397', 'halas:-374,0,-288', 'halas:-356,0,-354', 'halas:-50,0,-130', 'halas:50,0,-130', 'halas:346,0,-345', 'halas:449,0,-471']],
   ["Halas, up the stairs of Elona McMahon's house", [-6, 40], ['halas:-50,0,-130', 'halas:-150,2,-200', 'halas:-150,26,-200']],
   ["Swamp of No Hope - Trakanon's Teeth", [-20, 220], ['trakanon:-3100,-400,184', 'trakanon:-3286,-352,40', 'trakanon:-3466,-348,-156', 'trakanon:-3656,-346,-367', 'trakanon:-3780,-345,-476', 'trakanon:-3780,-309,-796', 'trakanon:-4020,-279,-1036', 'trakanon:-4260,-234,-1276', 'trakanon:-4294,-214,-1552']], // round the hill over the game's own tunnel, to its mouth in Trakanon's Teeth
