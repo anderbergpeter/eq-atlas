@@ -144,7 +144,7 @@ list. `F.vendors()` unfolds that: every entry gets `sells` (the names, the cheap
 
 `goods.json` has `items`, the same as in `facts.json`, `prices` in copper (1 platinum = 1000), and `reckoned`: the goods for which the wiki has no price. For
 those the price is the one of the open EQEmu database times 1.05, which is what the wiki has for 219 of 230 ordinary goods; the card says "about". A price is
-the best that one gets, with high charisma and good faction. Without an entry in `prices` the card says that it is not known.
+the best that one gets, with high charisma and good faction. The recipe cards add up the same prices for what one try uses up (`_pay` in `js/crafts.js`). Without an entry in `prices` the card says that it is not known.
 
 Something is on a list when two of these three agree: the page of the vendor on the P99 wiki, "sold by" on the page of the item, and the database. Places
 and facings are those of the database, but for some twenty, who stand where the wiki has them. Left out are those that the database has and P99 has not, such as what came with later expansions.
