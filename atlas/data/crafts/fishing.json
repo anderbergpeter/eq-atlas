@@ -1,0 +1,31 @@
+{"version":1,"from":["https://github.com/SecretsOTheP/EQMacEmu","https://wiki.project1999.com"],"checked":"2027-01-01","groups":["Fish and bait","Flies with a dry hook","Flies with a treble hook","Flies with a circle hook"],"keeps":["Skinning Knife"],"wild":{},"found":{"Greengill Salmon":[["","tox","Fished here"]],"Gunthak Mackerel":[["","oot","Fished here"]],"Thunder Salmon":[["","northkarana","Fished here"],["","southkarana","Fished here"],["","eastkarana","Fished here"],["","qey2hh1","Fished here"]]},"other":{"Silk Thread":["tailoring"],"Skinning Knife":["blacksmithing","tailoring"]},"spells":[
+
+],"recipes":[
+{"item":"Fish Eggs","parts":{"Skinning Knife":1,"Thunder Salmon":1},"makes":2,"plus":{"Fish Scales":2},"trivial":135,"group":0},
+{"item":"Fish Eggs","parts":{"Skinning Knife":1,"Greengill Salmon":1},"makes":2,"plus":{"Fish Scales":2},"trivial":135,"group":0},
+{"item":"Fishing Bait","parts":{"Skinning Knife":1,"Gunthak Mackerel":1},"makes":5,"group":0},
+{"item":"Busy Bee Dry Fly","parts":{"Bixie Wing":1,"Silk Thread":1,"Dry Hook":1},"group":1},
+{"item":"Night Swooper Dry Fly","parts":{"Bat Fur":1,"Silk Thread":1,"Dry Hook":1},"group":1},
+{"item":"Purple Trickster Dry Fly","parts":{"Pixie Wing":1,"Silk Thread":1,"Dry Hook":1},"group":1},
+{"item":"Screeching Dry Fly","parts":{"Giant Bat Fur":1,"Silk Thread":1,"Dry Hook":1},"group":1},
+{"item":"Shimmering Gossamer Dry Fly","parts":{"Faerie Wing":1,"Silk Thread":1,"Dry Hook":1},"group":1},
+{"item":"Squeaking Nibbler Dry Fly","parts":{"A Piece of Rat Fur":1,"Silk Thread":1,"Dry Hook":1},"group":1},
+{"item":"Yappin Doggy Dry Fly","parts":{"Patch of Gnoll Fur":1,"Silk Thread":1,"Dry Hook":1},"group":1},
+{"item":"Yellowjacket Dry Fly","parts":{"Wasp Wing":1,"Silk Thread":1,"Dry Hook":1},"group":1},
+{"item":"Busy Bee Treble Fly","parts":{"Bixie Wing":1,"Silk Thread":1,"Treble Hook":1},"group":2},
+{"item":"Night Swooper Treble Fly","parts":{"Bat Fur":1,"Silk Thread":1,"Treble Hook":1},"group":2},
+{"item":"Purple Trickster Treble Fly","parts":{"Pixie Wing":1,"Silk Thread":1,"Treble Hook":1},"group":2},
+{"item":"Screeching Treble Fly","parts":{"Giant Bat Fur":1,"Silk Thread":1,"Treble Hook":1},"group":2},
+{"item":"Shimmering Gossamer Treble Fly","parts":{"Faerie Wing":1,"Silk Thread":1,"Treble Hook":1},"group":2},
+{"item":"Squeaking Nibbler Treble Fly","parts":{"A Piece of Rat Fur":1,"Silk Thread":1,"Treble Hook":1},"group":2},
+{"item":"Yappin Doggy Treble Fly","parts":{"Patch of Gnoll Fur":1,"Silk Thread":1,"Treble Hook":1},"group":2},
+{"item":"Yellowjacket Treble Fly","parts":{"Wasp Wing":1,"Silk Thread":1,"Treble Hook":1},"group":2},
+{"item":"Busy Bee Circle Fly","parts":{"Bixie Wing":1,"Silk Thread":1,"Circle Hook":1},"group":3},
+{"item":"Night Swooper Circle Fly","parts":{"Bat Fur":1,"Silk Thread":1,"Circle Hook":1},"group":3},
+{"item":"Purple Trickster Circle Fly","parts":{"Pixie Wing":1,"Silk Thread":1,"Circle Hook":1},"group":3},
+{"item":"Screeching Circle Fly","parts":{"Giant Bat Fur":1,"Silk Thread":1,"Circle Hook":1},"group":3},
+{"item":"Shimmering Gossamer Circle Fly","parts":{"Faerie Wing":1,"Silk Thread":1,"Circle Hook":1},"group":3},
+{"item":"Squeaking Nibbler Circle Fly","parts":{"A Piece of Rat Fur":1,"Silk Thread":1,"Circle Hook":1},"group":3},
+{"item":"Yappin Doggy Circle Fly","parts":{"Patch of Gnoll Fur":1,"Silk Thread":1,"Circle Hook":1},"group":3},
+{"item":"Yellowjacket Circle Fly","parts":{"Wasp Wing":1,"Silk Thread":1,"Circle Hook":1},"group":3}
+]}

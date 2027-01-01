@@ -5,7 +5,7 @@
 # The pages it was checked against: Tailoring, and Cultural Tradeskills of the Erudites, halflings and wood elves.
 import sys
 from common import *
-c=Craft(61,'tailoring','Tailoring',['tailoring','tailor','sewing'],'tailoring.txt','Loom',['Small Sewing Kit','Large Sewing Kit','Coldain Tanners Kit','Loom'])
+c=Craft(61,'tailoring','Tailoring',['tailoring','tailor','sewing'],'tailoring.txt','Loom',['Small Sewing Kit','Large Sewing Kit','Coldain Tanners Kit','Loom'],more=[8799])
 ids={z['zoneidnumber']:z['short_name'] for z in table('zone')};zones=json.load(open(os.path.join(DATA,'zones.json'),encoding='utf8'))['zones'];zones=set(zones) if isinstance(zones,dict) else {z['short'] for z in zones}
 looms=sorted({(ids[o['zoneid']],round(o['ypos']),round(o['xpos'])) for o in table('object') if o['type']==16 and ids.get(o['zoneid']) in zones});assert looms
 # a people's own recipes are for that people only

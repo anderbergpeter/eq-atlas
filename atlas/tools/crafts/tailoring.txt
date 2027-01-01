@@ -494,3 +494,6 @@
 2583 208 Embroidered Coldain Prayer Shawl
 3093 0 Robe of the Lost Circle
 2918 0 Monk Training Bag
+
+== For the silk prayer shawl | Glowing Bile Soaker
+8799 0 Glowing Crystalline Silk Piece
