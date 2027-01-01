@@ -129,8 +129,10 @@
   // whoever made the page opens it once with ?mine in each browser, and is not counted there from then on; ?mine=0 takes it back. Nothing is kept in the browser of anybody else
   const own = (() => { try { const v = new URLSearchParams(location.search).get('mine'); if (v !== null) { v === '0' ? localStorage.removeItem('norrath-mine') : localStorage.setItem('norrath-mine', '1'); const t = setInterval(() => { if (!window.atlas?.ready) return; clearInterval(t); atlas.ui.brief(v === '0' ? 'Visits from this browser are counted again.' : 'Visits from this browser are not counted from now on.', 9000); }, 500); } return localStorage.getItem('norrath-mine') === '1'; } catch { return false; } })();
   // ?test marks a visit that tries the counting out: it is kept apart from the others
+  // ?from=reddit in a link says where it stood. It is read here and taken out of the address, so that it does not come along when that is copied
+  const said = new URLSearchParams(location.search).get('from'); if (said !== null) { const t = setInterval(() => { if (!window.atlas?.ready) return; clearInterval(t); const u = new URL(location.href); if (u.searchParams.has('from')) { u.searchParams.delete('from'); history.replaceState(history.state, '', u); } }, 200); }
   const trial = new URLSearchParams(location.search).has('test'), here = location.hostname === 'eq-atlas.abacs.workers.dev';
-  { const t = setInterval(() => { if (!window.atlas) return; clearInterval(t); atlas.testing = trial; if (trial || (here && !own && !/headless/i.test(navigator.userAgent))) import('./js/visit.js').then((m) => m.visit(atlas, trial)).catch(() => {}); }, 100); }
+  { const t = setInterval(() => { if (!window.atlas) return; clearInterval(t); atlas.testing = trial; if (trial || (here && !own && !/headless/i.test(navigator.userAgent))) import('./js/visit.js').then((m) => m.visit(atlas, trial, said)).catch(() => {}); }, 100); }
 </script>
 </body>
 </html>
