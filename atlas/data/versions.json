@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.246",
+  "at": "2027-01-01T22:35Z",
+  "new": [
+   "Live: the small window over the game has a picture of its own, and goes on showing the way while you use the big map for something else",
+   "Live: the picture is steady and glides along at every /loc, it no longer zooms in and out"
+  ]
+ },
+ {
   "v": "0.1.245",
   "at": "2027-01-01T22:30Z",
   "new": [
