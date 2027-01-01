@@ -9,8 +9,9 @@ const POOR = /PowerVR (SGX|Rogue (?!GM9)|B-Series BXE)|Mali-(4\d\d|T[67]\d\d|T8[
 /** is this such a phone? Asked of a picture of one point before anything is loaded, and only on Android, where they are: it goes away again at once */
 export const WEAK = LEAN && /Android/.test(navigator.userAgent) && (() => { let n = ''; try { const c = document.createElement('canvas'); c.width = c.height = 1; const g = c.getContext('webgl', { antialias: false, depth: false, stencil: false }); if (g) { n = g.getParameter(g.getExtension('WEBGL_debug_renderer_info')?.UNMASKED_RENDERER_WEBGL ?? g.RENDERER) || ''; g.getExtension('WEBGL_lose_context')?.loseContext(); } } catch {} if (!n) try { n = JSON.parse(localStorage.getItem('norrath-gfx-auto'))?.card || ''; } catch {} return poor(n); })();
 /** Cards built into the processor by Intel, and those that do not say what they are: Windows starts a card again that is busy with one and the same thing for two seconds, and then the map is gone.
- *  They, and phones, get the work in small pieces, and the next one only when the last is done. on: set when the card has told its name (main.js) */
-export const care = { on: LEAN, slow: (n) => !n || /or similar/i.test(n) || /Intel/i.test(n) && !/Arc.{0,8} [AB]\d{3}/.test(n) };
+ *  They, and phones, get the work in small pieces, and the next one only when the last is done. on: set when the card has told its name (main.js).
+ *  Firefox never gives the true name but that of a card of the same kind, "or similar": a GTX 980 stands for every newer card of NVIDIA. It may be measured like any other, and still gets its work in small pieces */
+export const care = { on: LEAN, hid: (n) => /or similar/i.test(n), slow: (n) => !n || /or similar/i.test(n) && !/GTX 980/.test(n) || /Intel/i.test(n) && !/Arc.{0,8} [AB]\d{3}/.test(n) };
 /** Did the phone close the page last time? While the page is open it leaves a mark, and takes it away when it is closed as it should be. A mark still there means that it was shut down:
  *  then everything is kept smaller for a week, one step at a time. LIGHT: 0, 1 or 2 */
 export const SHUT = LEAN ? (() => { try { const m = localStorage.getItem('norrath-open'); localStorage.removeItem('norrath-open'); const q = m && JSON.parse(m); return q && Date.now() - q.at < 864e5 ? q : null; } catch { return null; } })() : null;
