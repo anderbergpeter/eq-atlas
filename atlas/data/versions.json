@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.202",
+  "at": "2027-01-01T08:52Z",
+  "new": [
+   "Gear: stats count up to 255, not 200 as it said. Above 200, wisdom and intelligence give half the mana. Health, AC, mana, damage and the advice follow"
+  ]
+ },
+ {
   "v": "0.1.201",
   "at": "2027-01-01T08:48Z",
   "new": [
