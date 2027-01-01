@@ -1,5 +1,16 @@
 [
  {
+  "v": "0.1.234",
+  "at": "2027-01-01T20:58Z",
+  "new": [
+   "The picture no longer freezes and goes black on a ladder: in Walk, climbing stopped everything at some of them, first seen on the way to the bank in Skyshrine",
+   "Should anything else ever go wrong in one picture, the map goes on with the next instead of standing still",
+   "The thin straight line in the sea around Iceclad Ocean and Erud's Crossing is gone",
+   "Gear: the search stays in one place right under the name of the slot, what one wears is shown below it, and an empty slot takes no room",
+   "Kunark, original look: no wood hangs in the air any more where a passage gives its ground to the next zone, as between the Dreadlands and Burning Woods"
+  ]
+ },
+ {
   "v": "0.1.233",
   "at": "2027-01-01T20:34Z",
   "new": [
