@@ -20,8 +20,8 @@ const TREKS = [
   ["Beholder's Maze - Runnyeye", [-30, 30], ['beholder:1820,0,-790', 'beholder:1860,0,-903']],
   ['Burning Wood - Chardok', [-20, 20], ['burningwood:4000,-238,-6560', 'burningwood:3990,-236,-6720', 'burningwood:3990,-236,-6900', 'burningwood:4100,-236,-7030', 'burningwood:4150,-236,-7060']],
   ['Wakening Land - Skyshrine', [-20, 20], ['wakening:-4450,-64,-1455', 'wakening:-4560,-64,-1455', 'wakening:-4740,-64,-1545']],
-  ['Eastern Wastes - Kael Drakkel', [-5, 400], ['eastwastes:-6500,-305,6390', 'eastwastes:-7025,-279,6416', 'eastwastes:-7187,-240,6528', 'eastwastes:-7168,-214,6662', 'eastwastes:-7111,-162,6927', 'eastwastes:-7030,-104,7219', 'eastwastes:-6902,-65,7373', 'eastwastes:-6909,-27,7564', 'eastwastes:-7089,19,7727', 'eastwastes:-7466,56,7774', 'kael:600,120,13']],
-  ['Kael Drakkel - Wakening Land', [-20, 40], ['kael:-3200,-400,130', 'wakening:5100,-198,560', 'wakening:4700,-188,560', 'wakening:4500,-170,520']],
+  ['Eastern Wastes - Kael Drakkel', [-45, 12], ['eastwastes:-6300,-305,6390', 'eastwastes:-6800,-305,6390', 'eastwastes:-6950,-305,6390', 'eastwastes:-6950,-305,6250', 'eastwastes:-7040,-305,6250', 'kael:630,120,10', 'kael:630,120,150', 'kael:570,120,150', 'kael:530,120,190', 'kael:460,96,200', 'kael:380,88,150']], /* between the towers, right, left, in Kael: as in the game */
+  ['Kael Drakkel - Wakening Land', [-10, 420], ['kael:-3168,-400,250', 'kael:-3168,-400,130', 'kael:-3288,-400,130', 'kael:-3288,-400,250', 'kael:-3288,-158,1522', 'kael:-3640,-94,1522', 'kael:-3955,-39,1522', 'wakening:4900,-198,682', 'wakening:4700,-188,560', 'wakening:4500,-170,520']],
   ['Great Divide - Eastern Wastes' /* over the mountains, needs T=150 */, [-600, 1700], ['greatdivide:4500,99,1785', 'eastwastes:-6500,170,1769']],
   ['Halas, its lanes and courts', [-6, 40], ['halas:0,0,-15', 'halas:-50,0,-130', 'halas:-165,0,-397', 'halas:-374,0,-288', 'halas:-356,0,-354', 'halas:-50,0,-130', 'halas:50,0,-130', 'halas:346,0,-345', 'halas:449,0,-471']],
   ["Halas, up the stairs of Elona McMahon's house", [-6, 40], ['halas:-50,0,-130', 'halas:-150,2,-200', 'halas:-150,26,-200']],
