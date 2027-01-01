@@ -132,6 +132,8 @@ The order before publishing is: build, `named.mjs`, this test, `stamp.mjs`, comm
 Who answers for what: whoever builds and publishes the world answers for nobody standing under it, in every version that goes out. Whoever makes the figures answers for
 the right place and size in the lists, and for this test having been run before anything is handed over.
 
+`swim` in an entry of `named.json` says how many units over the bottom a swimmer hangs. Its place in `data/named.json` is still that of the bottom. A long body needs it, or it goes through the walls of its pool.
+
 ## vendors.json and goods.json
 
 An entry of `vendors` is like one of `named.json` (`id`, `name`, `zone`, `loc`, `face`, `level`, `race`, `model`, `look`), and has `class: "Merchant"`. It may have `where` (the

@@ -72,9 +72,15 @@ the floor, pages that stop. If a zone resists for half an hour leave it out: it 
   Only where they do not overlap is the way `RAMP` in `tools/eq/structs.mjs`, `zone: [z from, z to,
   height at the far end]` in the zone's own feet: the empty end of one zone leans down with all that stands on it. It knows the z axis only, and `trees.mjs` does not know it at all: add what the place needs.
   East Freeport was the first. Then `again houses,ground,trees`. Only steps between two zones that are both in the original look are told of.
+- **A wall or a strip in the open sea**. Many zones shut their sea in with a high bank that nobody in the game comes near; here it stands in the middle of the ocean (Erudin), or the bed comes up to the
+  surface along the edge (Erud's Crossing). Write its picture and where it stands in `BANK` in `edge.mjs`. Then `again ground`.
+- **A square of another sea**. The water of a harbour may have another colour than the ocean round it (Qeynos is green). Write the edges that lie in the open sea in `BLEND` in `edge.mjs`, and how wide the
+  passage is: there one picture goes over into the other. Look at it from 1,000, 6,000 and 14,000 ft, and run `flicker.mjs`.
 - **A shelf high over the next zone's open ground**, flat, bare of trees, or upright slabs left of one. Both neighbours have the passage between them in their files, and here the far half of one lies over the country of
   the other. `shelf()` in `ground.mjs` leaves it out by itself where it is wider than 130 ft and our land says that the neighbour is right; it looks at the neighbour's ground as it was made last, so run twice. A hill over a trail
   of ours opens with `LANES`, a neighbour's hill inside the walls of a town with `HULL`, both in `ground.mjs` too. Seen all over Kunark.
+- **A wall hundreds of feet high along the back of a zone**, where the other side of the mountain is another zone's valley (Great Divide over Wakening Land, both in Velious). Write the zone in `RIM` in `ground.mjs`, 1 where
+  its back stands too high and -1 where it lies too low: from its outer edge inwards it gives way to our land, until the two are of one height. Then `again ground`, and look at the cliffs inside it too.
 - **Houses hang over the ground, or stand in it**. The atlas lifts some land by a few feet, and the original ground does not follow: `LEVEL`, as above. Seen in the Freeports.
 - **Mist, ice or glass that is solid**. What the client draws see-through stands as `clear` in `s/index.json`, from `glow.mjs`, with how solid it is in quarters; `_clear` in `js/structs.js` draws it.
   Zones made before this came have none: `again houses` gives it. Water and lava keep the atlas's own look, and so does a picture that the client uses for solid walls too.

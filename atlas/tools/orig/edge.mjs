@@ -10,6 +10,13 @@ export const EDGE = {
   oasis: [[2, 2352, -1]], // South Ro goes on under it
 };
 export const beyond = (zone, off, x, z) => (EDGE[zone] || []).some(([k, at, side]) => ((k ? z - off[1] : x - off[0]) - at) * side < 0);
+/** the bank that shuts the sea of a zone in. In the game nobody comes near it; here it stood in the open sea, a green wall fifty feet high.  zone: [its picture, where: feet from the middle of the zone] */
+export const BANK = { erudnext: [/^dirt3und\./, (x, z) => x > 1115 && z > 1087 || x > 2690 || x > 270 && z < -830 || x > 95 && z < -1190],
+  erudsxing: [/./, (x, z) => x < -4865 || x > 2885 || z < -2855 || z > 4810] /* its bed comes up to the surface there */ };
+/** the sea of a zone that has another colour than the open sea it lies in: towards its edges one goes over into the other.
+ *  zone: { edges: [axis, feet, which side it lies on], wide: how many feet, sea: the zone of the open sea, u and v: how its picture lies there ([axis, feet where it is 0, feet of one]) } */
+const OPEN = { sea: 'erudsxing', u: [2, 4838.2, 161.4], v: [0, 2889.9, -162] };
+export const BLEND = { erudnext: { edges: [[0, 2699, -1], [2, -1399, 1], [2, 1208, -1]], wide: 700, ...OPEN }, qeynos: { edges: [[0, -1176, 1], [2, -602, 1], [2, 798, -1]], wide: 520, ...OPEN } };
 /** the faces [{ v: [corner, corner, corner], … }], each corner [x y z in the world, u, v, a mark that cannot be mixed], cut along the lines of the zone */
 export function trim(zone, off, F) { for (const [k, at, side] of EDGE[zone] || []) { const line = at + off[k ? 1 : 0], out = []; for (const f of F) { const d = f.v.map((p) => (p[k] - line) * side); if (d.every((e) => e >= 0)) { out.push(f); continue; } if (d.every((e) => e <= 0)) continue;
   const ring = []; for (let i = 0; i < 3; i++) { const j = (i + 1) % 3, a = f.v[i], b = f.v[j]; if (d[i] >= 0) ring.push(a); if (d[i] * d[j] < 0) { const t = d[i] / (d[i] - d[j]), c = a.map((p, n) => n < 5 ? p + (b[n] - p) * t : t < .5 ? p : b[n]); c[k] = line; ring.push(c); } }
