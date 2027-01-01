@@ -65,6 +65,8 @@ The ways of the yellow lines are found with `node atlas/tools/ways.mjs <zone>`: 
 | `bore.mjs` | Tunnels between zones |
 | `delve.mjs` | Caves and tunnels under the open land: finds them, draws their rock, and opens the land at their mouths |
 | `crag.mjs` | The mountain around High Pass Hold |
+| `home.mjs` | The Wakening Land where the game has it, 500 level feet behind Kael Drakkel: the back of the Great Divide's mountains comes down to its rim, and the land it moved from is laid evenly again |
+| `passages.mjs` | Is every passage as in the game? Lays the two zones' own zone lines on each other and tells how far apart and how far in height they lie; ends with 1 if one is further from the game than `passages.json` allows. Run it before every pull request that moves a zone |
 | `tiles.mjs` | Terrain tiles in eight levels, lakes and all the trees |
 | `shores.mjs` | Edges of lakes and brooks at eight feet, as the zones have them |
 | `whose.mjs` | Whose country every spot is, where the rectangles of two zones overlap: the zone name and the loc on the screen go by it |
