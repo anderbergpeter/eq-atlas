@@ -1,0 +1,1008 @@
+# What players make with blacksmithing on Project 1999. How it is written: see common.py. The numbers are those of the recipes in the database of EQMacEmu, names and trivials those of the Project 1999 wiki.
+# A trivial of which the wiki only says "more than" or "less than" is a ? here.
+
+== Metal and parts | Forge
+3781 21 Block of Ore
+5458 21 Metal Bits
+6098 21 Small Brick of Enchanted Ore
+6586 21 Velium Bits
+3779 27 Block of Medium Quality Ore
+3782 27 Block of Velium
+5118 27 Large Brick of High Quality Ore
+5120 27 Large Brick of Medium Quality Ore
+5123 27 Large Brick of Ore
++ 27 Small Brick of High Quality Ore = 3 Small Piece of High Quality Ore, Water Flask
+6111 27 Small Brick of Ore
+3777 32 Block of Enchanted Ore
+4436 33 Folded Sheet Metal
+4733 36 High Quality Sheet Metal
+5455 37 Medium Quality Folded Sheet Metal
+4730 39 High Quality Folded Sheet Metal
+5459 40 Metal Rings
+6410 41 Steel Boning
+6438 41 Studs
+4319 42 Enchanted Sheet Metal
+5456 43 Medium Quality Metal Rings
+4264 44 Enchanted Folded Sheet Metal
+6587 45 Velium Boning
+4732 46 High Quality Metal Rings
+6657 49 Velium Rings
+4311 51 Enchanted Metal Rings
+5965 56 Sheet Metal
+3935 95 Chain Jointing
++ 100 Medium Quality Chain Jointing = Medium Quality Metal Rings, Smithy Hammer, File, Water Flask
+4237 106 Enchanted Chain Jointing
+3778 ? Block of High Quality Ore
+5127 ? Large Brick of Velium
+5981 ? Sheet of Velium
+6660 ? Velium Studs
+
+== Tools and containers | Forge
+4397 21 File
+6256 31 Small Metal Container
+5507 35 Muffin Tin
+5765 35 Pie Tin
+3842 38 Bread Tin
+3910 38 Cake Round
+5910 39 Scaler
+5453 40 Medium Metal Container
+6033 41 Skinning Knife
+5265 46 Large Metal Container
+6385 50 Smoker
+5264 68 Large Lantern
+5401 88 Lockpicks
+9233 115 Skewers
+5790 122 Pot
+6370 135 Small Sewing Kit
+13633 ? Toolbox
+
+== Tarnished weapons | Forge
+6466 18 Tarnished Dagger
+6472 19 Tarnished Mining Pick
+6480 19 Tarnished Shortened Spear
+6474 20 Tarnished Rapier
+6479 20 Tarnished Short Sword
+6484 20 Tarnished Warhammer
+6468 21 Tarnished Flail
+6471 21 Tarnished Mace
+6481 21 Tarnished Spear
+6461 22 Tarnished Axe
+6465 22 Tarnished Broad Sword
+6470 23 Tarnished Long Sword
+6475 23 Tarnished Scimitar
+6463 24 Tarnished Battle Axe
++ 24 Tarnished Halberd = Rusty Halberd, Sharpening Stone
+6473 24 Tarnished Morning Star
+6462 25 Tarnished Bastard Sword
+6476 25 Tarnished Scythe
+6483 25 Tarnished Two Handed Sword
+6482 26 Tarnished Two Handed Battle Axe
+
+== Forged weapons | Forge
+4456 48 Forged Dagger
+4490 49 Forged Pick
+4500 53 Forged Throwing Knife
+4499 56 Forged Throwing Axe
+4497 58 Forged Shuriken
+4512 58 Forged Warhammer
+4486 60 Forged Javelin
+4496 62 Forged Short Sword
+4498 66 Forged Spear
+4487 68 Forged Long Sword
+4488 68 Forged Mace
+4489 68 Forged Morning Star
+4492 68 Forged Scimitar
+4454 72 Forged Bastard Sword
+4491 72 Forged Rapier
+4455 73 Forged Battle Axe
+4501 73 Forged Two Handed Sword
+4485 82 Forged Halberd
+
+== Silvered weapons | Forge
+6010 115 Silvered Battle Axe
+6011 115 Silvered Dagger
+6013 115 Silvered Javelin
+6014 115 Silvered Long Sword
+6015 115 Silvered Mace
+6016 115 Silvered Pick
+6017 115 Silvered Rapier
+6018 115 Silvered Scimitar
+6019 115 Silvered Short Sword
+6020 115 Silvered Shuriken
+6021 115 Silvered Spear
+6022 115 Silvered Throwing Axe
+6023 115 Silvered Throwing Knife
+6024 115 Silvered Warhammer
+
+== Velium weapons | Forge
+4503 95 Forged Velium Dagger
+4510 98 Forged Velium Throwing Knife
+4509 102 Forged Velium Throwing Axe
+4508 104 Forged Velium Shuriken
+4511 106 Forged Velium Throwing Spear
+4507 108 Forged Velium Short Sword = Short Blade Mold, Hilt Mold, Pommel Mold, Sheet of Velium, Coldain Velium Temper
+4504 115 Forged Velium Long Sword
+4506 115 Forged Velium Scimitar
+4505 119 Forged Velium Morning Star
+4502 122 Forged Velium 2-Handed Sword
+
+== Arrows and throwing weapons | Forge
+4381 41 Field Point Arrowheads
+3896 44 Bundled Steel Arrow Shafts
+4742 44 Hooked Arrowheads
+6009 79 Silver Tipped Arrowheads
+
+== Banded armor | Forge
+3639 102 Banded Bracer
+3642 102 Banded Gorget
+3648 102 Banded Sleeves
+5090 102 Large Banded Bracer
+5093 102 Large Banded Gorget
+5099 102 Large Banded Sleeves
+6073 102 Small Banded Bracer
+6076 102 Small Banded Gorget
+6082 102 Small Banded Sleeves
+3637 135 Banded Belt
+3638 135 Banded Boots
+3643 135 Banded Helm
+3645 135 Banded Mail
+3647 135 Banded Mask
+5088 135 Large Banded Belt
+5089 135 Large Banded Boots
+5094 135 Large Banded Helm
+5096 135 Large Banded Mail
+5098 135 Large Banded Mask
+6071 135 Small Banded Belt
+6072 135 Small Banded Boots
+6077 135 Small Banded Helm
+6079 135 Small Banded Mail
+6081 135 Small Banded Mask
+3641 168 Banded Gauntlets
+3644 168 Banded Leggings
+3646 168 Banded Mantle
+5092 168 Large Banded Gauntlets
+5095 168 Large Banded Leggings
+5097 168 Large Banded Mantle
+6075 168 Small Banded Gauntlets
+6078 168 Small Banded Leggings
+6080 168 Small Banded Mantle
+3640 175 Banded Cloak
+5091 175 Large Banded Cloak
+6074 175 Small Banded Cloak
+
+== Shields | Forge
+13405 82 Buckler
+13407 82 Large Buckler
+13406 82 Small Buckler
+5338 115 Large Round Shield
+5857 115 Round Shield
+6346 115 Small Round Shield
+5369 135 Large Targ Shield
+6377 135 Small Targ Shield
+6460 135 Targ Shield
+5041 155 Kite Shield
+5263 155 Large Kite Shield
+6255 155 Small Kite Shield
+5370 175 Large Tower Shield
+6378 175 Small Tower Shield
+6513 175 Tower Shield
+
+== Ornate chain armor | Forge
+5267 155 Large Ornate Chain Bracelet
+5271 155 Large Ornate Chain Gorget
+5277 155 Large Ornate Chain Veil
+5612 155 Ornate Chain Bracelet
+5616 155 Ornate Chain Gorget
+5622 155 Ornate Chain Veil
+6258 155 Small Ornate Chain Bracelet
+6262 155 Small Ornate Chain Gorget
+6268 155 Small Ornate Chain Veil
+5275 168 Large Ornate Chain Skirt
+5276 168 Large Ornate Chain Sleeves
+5620 168 Ornate Chain Skirt
+5621 168 Ornate Chain Sleeves
+6266 168 Small Ornate Chain Skirt
+6267 168 Small Ornate Chain Sleeves
+5269 170 Large Ornate Chain Coif
+5614 170 Ornate Chain Coif
+6260 170 Small Ornate Chain Coif
+5268 175 Large Ornate Chain Cloak
+5272 175 Large Ornate Chain Leggings
+5613 175 Ornate Chain Cloak
+5617 175 Ornate Chain Leggings
+6259 175 Small Ornate Chain Cloak
+6263 175 Small Ornate Chain Leggings
+5266 182 Large Ornate Chain Boots
+5270 182 Large Ornate Chain Gloves
+5274 182 Large Ornate Chain Mantle
+5611 182 Ornate Chain Boots
+5615 182 Ornate Chain Gloves
+5619 182 Ornate Chain Mantle
+6257 182 Small Ornate Chain Boots
+6261 182 Small Ornate Chain Gloves
+6265 182 Small Ornate Chain Mantle
+5273 ? Large Ornate Chain Mail
+5618 ? Ornate Chain Mail
+6264 ? Small Ornate Chain Mail
+
+== Fine plate armor | Forge
+4414 182 Fine Plate Collar
+5201 182 Large Fine Plate Collar
+6193 182 Small Fine Plate Collar
+4418 188 Fine Plate Helm
+5205 188 Large Fine Plate Helm
+6197 188 Small Fine Plate Helm
+4421 195 Fine Plate Visor
+5208 195 Large Fine Plate Visor
+6200 195 Small Fine Plate Visor
+4412 208 Fine Plate Bracer
+5200 208 Large Fine Plate Bracer
+6192 208 Small Fine Plate Bracer
+4419 222 Fine Plate Pauldron
+5206 222 Large Fine Plate Pauldron
+6198 222 Small Fine Plate Pauldron
+4411 228 Fine Plate Boots
+4413 228 Fine Plate Breastplate
+4416 228 Fine Plate Girdle
+4417 228 Fine Plate Greaves
+4420 228 Fine Plate Vambraces
+5199 228 Large Fine Plate Boots
+5203 228 Large Fine Plate Girdle
+5204 228 Large Fine Plate Greaves
+5207 228 Large Fine Plate Vambraces
+13185 228 Large Fine Steel Breastplate
+6191 228 Small Fine Plate Boots
+6195 228 Small Fine Plate Girdle
+6196 228 Small Fine Plate Greaves
+6199 228 Small Fine Plate Vambraces
+6202 228 Small Fine Steel Breastplate
+4415 235 Fine Plate Gauntlets
+5202 235 Large Fine Plate Gauntlets
+6194 235 Small Fine Plate Gauntlets
+13555 242 Fine Splinted Cloak
+13556 242 Large Fine Splinted Cloak
+6201 242 Small Fine Splinted Cloak
+
+== Human, in Freeport | Antonican Forge
+5919 88 Seafarers Buckler Shield
+5921 95 Seafarers Dirk
+3585 112 Antonian Javelin
+5922 112 Seafarers Harpoon
+5920 115 Seafarers Cutlass
+13211 116 Seafarer Ring Mask
+13209 119 Seafarer Ring Gorget
+4317 122 Enchanted Seafarers Dirk
+13208 122 Seafarer Ring Belt
+5912 122 Seafarer Ring Boots
+5913 122 Seafarer Ring Bracer
+13210 122 Seafarer Ring Mantle
+3586 125 Antonian Long Sword
+5915 128 Seafarer Ring Gauntlets
+13212 128 Seafarer Ring Sleeves
+5916 132 Seafarer Ring Helm
+5917 135 Seafarer Ring Leggings
+4318 139 Enchanted Seafarers Harpoon
+5914 140 Seafarer Ring Cloak
+4316 142 Enchanted Seafarers Cutlass
+5918 142 Seafarer Ring Mail
+4380 190 Field Plate Visor
+4373 192 Field Plate Collar
+4370 195 Field Plate Boots
+4371 195 Field Plate Bracers
+4377 195 Field Plate Helm
+4378 195 Field Plate Pauldron
+4379 198 Field Plate Vambraces
+4374 200 Field Plate Gauntlets
+4375 200 Field Plate Girdle
+4372 202 Field Plate Cloak
+4369 215 Field Breastplate
+4376 215 Field Plate Greaves
+4834 222 Imbued Field Plate Boots (Bertoxxulous)
+4828 222 Imbued Field Plate Boots (Erollisi Marr)
+4830 222 Imbued Field Plate Boots (Innoruuk)
+4831 222 Imbued Field Plate Boots (Karana)
+4829 222 Imbued Field Plate Boots (Mithaniel Marr)
+4832 222 Imbued Field Plate Boots (Rallos Zek)
+4833 222 Imbued Field Plate Boots (Rodcet Nife)
+4841 222 Imbued Field Plate Bracers (Bertoxxulous)
+4835 222 Imbued Field Plate Bracers (Erollisi Marr)
+4837 222 Imbued Field Plate Bracers (Innoruuk)
+4838 222 Imbued Field Plate Bracers (Karana)
+4836 222 Imbued Field Plate Bracers (Mithaniel Marr)
+4839 222 Imbued Field Plate Bracers (Rallos Zek)
+4840 222 Imbued Field Plate Bracers (Rodcet Nife) = High Quality Folded Sheet Metal, Plate Bracer Mold, Leather Padding, Chain Jointing, Sea Temper, Imbued Opal, Smithy Hammer
+4867 223 Imbued Field Plate Girdle (Bertoxxulous)
+4862 223 Imbued Field Plate Girdle (Erollisi Marr)
+4863 223 Imbued Field Plate Girdle (Innoruuk)
+4864 223 Imbued Field Plate Girdle (Karana)
+13214 223 Imbued Field Plate Girdle (Mithaniel Marr)
+4865 223 Imbued Field Plate Girdle (Rallos Zek)
+4866 223 Imbued Field Plate Girdle (Rodcet Nife)
+4895 223 Imbued Field Plate Pauldron (Bertoxxulous)
+4889 223 Imbued Field Plate Pauldron (Erollisi Marr)
+4891 223 Imbued Field Plate Pauldron (Innoruuk)
+4892 223 Imbued Field Plate Pauldron (Karana)
+4890 223 Imbued Field Plate Pauldron (Mithaniel Marr)
+4893 223 Imbued Field Plate Pauldron (Rallos Zek)
+4894 223 Imbued Field Plate Pauldron (Rodcet Nife)
+4847 228 Imbued Field Plate Cloak (Bertoxxulous)
+4842 228 Imbued Field Plate Cloak (Erollisi Marr)
+4843 228 Imbued Field Plate Cloak (Innoruuk)
+4844 228 Imbued Field Plate Cloak (Karana)
+13213 228 Imbued Field Plate Cloak (Mithaniel Marr)
+4845 228 Imbued Field Plate Cloak (Rallos Zek)
+4846 228 Imbued Field Plate Cloak (Rodcet Nife)
+4854 228 Imbued Field Plate Collar (Bertoxxulous)
+4848 228 Imbued Field Plate Collar (Erollisi Marr)
+4850 228 Imbued Field Plate Collar (Innoruuk)
+4851 228 Imbued Field Plate Collar (Karana)
+4849 228 Imbued Field Plate Collar (Mithaniel Marr)
+4852 228 Imbued Field Plate Collar (Rallos Zek)
+4853 228 Imbued Field Plate Collar (Rodcet Nife)
+4861 228 Imbued Field Plate Gauntlets (Bertoxxulous)
+4855 228 Imbued Field Plate Gauntlets (Erollisi Marr)
+4857 228 Imbued Field Plate Gauntlets (Innoruuk)
+4858 228 Imbued Field Plate Gauntlets (Karana)
+4856 228 Imbued Field Plate Gauntlets (Mithaniel Marr)
+4859 228 Imbued Field Plate Gauntlets (Rallos Zek)
+4860 228 Imbued Field Plate Gauntlets (Rodcet Nife)
+4902 228 Imbued Field Plate Vambraces (Bertoxxulous)
+4896 228 Imbued Field Plate Vambraces (Erollisi Marr)
+4898 228 Imbued Field Plate Vambraces (Innoruuk)
+4899 228 Imbued Field Plate Vambraces (Karana)
+4897 228 Imbued Field Plate Vambraces (Mithaniel Marr)
+4900 228 Imbued Field Plate Vambraces (Rallos Zek)
+4901 228 Imbued Field Plate Vambraces (Rodcet Nife)
+4881 229 Imbued Field Plate Helm (Bertoxxulous)
+4875 229 Imbued Field Plate Helm (Erollisi Marr)
+4877 229 Imbued Field Plate Helm (Innoruuk)
+4878 229 Imbued Field Plate Helm (Karana)
+4876 229 Imbued Field Plate Helm (Mithaniel Marr)
+4879 229 Imbued Field Plate Helm (Rallos Zek)
+4880 229 Imbued Field Plate Helm (Rodcet Nife)
+4874 236 Imbued Field Plate Greaves (Bertoxxulous)
+4868 236 Imbued Field Plate Greaves (Erollisi Marr)
+4870 236 Imbued Field Plate Greaves (Innoruuk)
+4871 236 Imbued Field Plate Greaves (Karana)
+4869 236 Imbued Field Plate Greaves (Mithaniel Marr)
+4872 236 Imbued Field Plate Greaves (Rallos Zek)
+4873 236 Imbued Field Plate Greaves (Rodcet Nife)
+4827 245 Imbued Field Breastplate (Bertoxxulous)
+4821 245 Imbued Field Breastplate (Erollisi Marr)
+4823 245 Imbued Field Breastplate (Innoruuk)
+4824 245 Imbued Field Breastplate (Karana)
+4822 245 Imbued Field Breastplate (Mithaniel Marr)
+4825 245 Imbued Field Breastplate (Rallos Zek)
+4826 245 Imbued Field Breastplate (Rodcet Nife)
+4909 ? Imbued Field Plate Visor (Bertoxxulous)
+4903 ? Imbued Field Plate Visor (Erollisi Marr)
+4905 ? Imbued Field Plate Visor (Innoruuk)
+4906 ? Imbued Field Plate Visor (Karana)
+4904 ? Imbued Field Plate Visor (Mithaniel Marr)
+
+== Human, in Qeynos | Royal Qeynos Forge
+4267 ? Enchanted Full Breastplate (gold)
+13562 142 Enchanted Antonian Long Sword (Fire Emerald)
+4223 142 Enchanted Antonian Long Sword (Star Ruby)
+6006 190 Silver Full Breastplate
+13186 190 Silver Full Plate Boots
+6008 190 Silver Full Plate Collar
+13193 190 Silver Full Plate Visor
+4201 195 Electrum Full Plate Girdle
+4204 195 Electrum Full Plate Pauldron
+6007 195 Silver Full Plate Bracer
+13188 195 Silver Full Plate Girdle
+13191 195 Silver Full Plate Pauldron
+4206 196 Electrum Full Plate Visor
+4595 198 Gold Full Plate Girdle
+4598 198 Gold Full Plate Pauldron
+4199 199 Electrum Full Plate Collar
+4600 199 Gold Full Plate Visor
+13204 200 Platinum Full Plate Pauldron
+4197 202 Electrum Full Plate Boots
+4198 202 Electrum Full Plate Bracer
+4207 202 Electrum Full Splinted Cloak
+4593 202 Gold Full Plate Collar
+13206 202 Platinum Full Plate Visor
+13187 202 Silver Full Plate Gauntlets
+13192 202 Silver Full Plate Vambraces
+13194 202 Silver Full Splinted Cloak
+4591 204 Gold Full Plate Boots
+4592 204 Gold Full Plate Bracer
+4601 204 Gold Full Splinted Cloak
+13190 206 Silver Full Plate Helm
+13199 207 Platinum Full Plate Boots
+5776 207 Platinum Full Plate Bracer
+13201 207 Platinum Full Plate Girdle
+4200 208 Electrum Full Plate Gauntlets
+4205 208 Electrum Full Plate Vambraces
+4272 208 Enchanted Full Plate Boots (silver)
+13189 208 Silver Full Plate Greaves
+4275 209 Enchanted Full Plate Bracers (silver)
+4273 210 Enchanted Full Plate Bracers (electrum)
+13197 210 Enchanted Full Plate Collar (silver)
+4306 210 Enchanted Full Plate Visor (silver)
+4594 211 Gold Full Plate Gauntlets
+4599 211 Gold Full Plate Vambraces
+4203 212 Electrum Full Plate Helm
+5775 213 Platinum Full Breastplate
+13203 213 Platinum Full Plate Helm
+13200 214 Platinum Full Plate Gauntlets
+13205 214 Platinum Full Plate Vambraces
+4202 215 Electrum Full Plate Greaves
+4270 215 Enchanted Full Plate Boots (electrum)
+4274 215 Enchanted Full Plate Bracers (gold)
+4286 215 Enchanted Full Plate Girdle (silver)
+4299 215 Enchanted Full Plate Pauldron (silver)
+4303 215 Enchanted Full Plate Visor (electrum)
+4597 215 Gold Full Plate Helm
+4596 218 Gold Full Plate Greaves
+4276 220 Enchanted Full Plate Collar (electrum)
+4283 220 Enchanted Full Plate Girdle (electrum)
+4291 220 Enchanted Full Plate Helm (electrum)
+4295 220 Enchanted Full Plate Pauldron (electrum)
+4304 220 Enchanted Full Plate Visor (gold) = Enchanted Folded Sheet Metal, Full Plate Visor Mold, Leather Padding, Enchanted Chain Jointing, Royal Temper, Enchanted Gold Bar, Smithy Hammer
+13202 220 Platinum Full Plate Greaves
+4196 222 Electrum Full Breastplate
+4302 224 Enchanted Full Plate Vambraces (silver)
+4590 224 Gold Full Breastplate
+13195 225 Enchanted Full Plate Boots (gold)
+13196 225 Enchanted Full Plate Bracers (platinum)
+4277 225 Enchanted Full Plate Collar (gold)
+4282 225 Enchanted Full Plate Gauntlets (silver)
+4284 225 Enchanted Full Plate Girdle (gold)
+4292 225 Enchanted Full Plate Helm (gold)
+4294 225 Enchanted Full Plate Helm (silver)
+4296 225 Enchanted Full Plate Pauldron (gold)
+4305 225 Enchanted Full Plate Visor (platinum)
+4310 226 Enchanted Full Splinted Cloak (silver)
+4279 228 Enchanted Full Plate Gauntlets (electrum)
+4290 228 Enchanted Full Plate Greaves (silver) = 2 Enchanted Folded Sheet Metal, Full Plate Greaves Mold, Leather Padding, Enchanted Chain Jointing, Royal Temper, Enchanted Silver Bar, Smithy Hammer
+4300 228 Enchanted Full Plate Vambraces (electrum)
+4271 230 Enchanted Full Plate Boots (platinum)
+4278 230 Enchanted Full Plate Collar (platinum)
+4280 230 Enchanted Full Plate Gauntlets (gold)
+4293 230 Enchanted Full Plate Helm (platinum)
+4298 230 Enchanted Full Plate Pauldron (platinum)
+4307 230 Enchanted Full Splinted Cloak (electrum)
+4287 232 Enchanted Full Plate Greaves (electrum) = 2 Enchanted Folded Sheet Metal, Full Plate Greaves Mold, Leather Padding, Enchanted Chain Jointing, Royal Temper, Enchanted Electrum Bar, Smithy Hammer
+13198 232 Enchanted Full Plate Vambraces (gold)
+4308 234 Enchanted Full Splinted Cloak (gold)
+4269 235 Enchanted Full Breastplate (silver)
+4281 235 Enchanted Full Plate Gauntlets (platinum)
+4285 235 Enchanted Full Plate Girdle (platinum)
+4266 236 Enchanted Full Breastplate (electrum)
+4288 236 Enchanted Full Plate Greaves (gold) = 2 Enchanted Folded Sheet Metal, Full Plate Greaves Mold, Leather Padding, Enchanted Chain Jointing, Royal Temper, Enchanted Gold Bar, Smithy Hammer
+4301 236 Enchanted Full Plate Vambraces (platinum)
+4309 238 Enchanted Full Splinted Cloak (platinum)
+4268 240 Enchanted Full Breastplate (platinum)
+4289 240 Enchanted Full Plate Greaves (platinum) = 2 Enchanted Folded Sheet Metal, Full Plate Greaves Mold, Leather Padding, Enchanted Chain Jointing, Royal Temper, Enchanted Platinum Bar, Smithy Hammer
++ ? Platinum Full Plate Collar = High Quality Folded Sheet Metal, Full Plate Gorget Mold, Leather Padding, Chain Jointing, Royal Temper, Platinum Bar, Smithy Hammer
++ ? Platinum Full Splinted Cloak = 3 High Quality Folded Sheet Metal, Full Splinted Cloak Mold, Leather Padding, Chain Jointing, Royal Temper, Platinum Bar, Smithy Hammer
+
+== Barbarian, in Halas | Northman Forge
+5570 94 Northman Throwing Axe
+13563 97 Imbued Northman Long Dagger (Rallos Zek) = Medium Quality Folded Sheet Metal, Hilt Mold, Pommel Mold, Dagger Blade Mold, Imbued Jade, Frost Temper
+4927 97 Imbued Northman Long Dagger (The Tribunal) = Medium Quality Folded Sheet Metal, Hilt Mold, Pommel Mold, Dagger Blade Mold, Imbued Ivory, Frost Temper
+5557 104 Northman Mace
+5553 110 Northman Battle Axe
+5555 114 Northman Kite Shield
+5556 114 Northman Long Dagger
+4926 115 Imbued Northman Kite Shield
+13566 115 Imbued Northman Mace (Rallos Zek)
+4930 115 Imbued Northman Mace (The Tribunal)
+5554 118 Northman Claymore
+5559 120 Northman Ring Boots
+5560 120 Northman Ring Bracer
+5561 120 Northman Ring Cloak
+5562 120 Northman Ring Gauntlets
+5564 120 Northman Ring Helm
+5567 120 Northman Ring Mantle
+5568 120 Northman Ring Mask
+5569 120 Northman Ring Sleeves
+5558 124 Northman Ring Belt
+4936 139 Imbued Northman Ring Gorget
+4931 143 Imbued Northman Ring Belt
+4941 146 Imbued Northman Ring Mask
+4932 147 Imbued Northman Ring Boots
+4933 147 Imbued Northman Ring Bracer
+4935 147 Imbued Northman Ring Gauntlets
+4937 147 Imbued Northman Ring Helm
+4940 147 Imbued Northman Ring Mantle
+4942 147 Imbued Northman Ring Sleeves
+4934 150 Imbued Northman Ring Cloak
+4938 155 Imbued Northman Ring Leggings
+4939 155 Imbued Northman Ring Mail
+5566 162 Northman Ring Mail
+5563 ? Northman Ring Gorget
+5565 ? Northman Ring Leggings
+
+== Dwarf, in Kaladim | Stormguard Forge
+4321 21 Enchanted Sm. Brick of Brellium
+3776 29 Block of Brellium
+5116 29 Large Brick of Brellium
+4232 32 Enchanted Block of Brellium
++ 37 Sheet of Brellium = 2 Small Brick of Brellium, Dwarven Ale
+4440 39 Folded Sheet of Brellium
+4320 42 Enchanted Sheet of Brellium
+4263 44 Enchanted Folded Brellium Sheet
+3878 46 Brellium Rings
+4235 51 Enchanted Brellium Rings
+4234 106 Enchanted Brellium Jointing
+3854 107 Brellium Chain Jointing
+6429 108 Stormguard Battle Hammer
+6097 110 Small Brick of Brellium
+4157 115 Dwarven Battle Shield
+6427 119 Stormguard Battle Axe
+4158 122 Dwarven Chain Boots = 2 Brellium Rings, Small Chainmail Boot Pattern, Earthen Temper, Dwarven Smithy Hammer
+6430 122 Stormguard Battle Hammer of Brell
+4167 123 Dwarven Chain Veil
+4162 126 Dwarven Chain Gorget
+4159 128 Dwarven Chain Bracelet
+4165 128 Dwarven Chain Mantle
+13558 128 Dwarven Chain Skirt
++ 128 Imbued Dwarven Battle Shield = Block of Brellium, Small Kite Shield Mold, Earthen Temper, Imbued Ruby, Dwarven Smithy Hammer
+4775 128 Imbued Dwarven Chain Boots (Brell Serilis)
+4776 128 Imbued Dwarven Chain Boots (Bristlebane)
+4797 130 Imbued Dwarven Chain Veil (Brell Serilis)
+4798 130 Imbued Dwarven Chain Veil (Bristlebane)
+4785 132 Imbued Dwarven Chain Gorget (Brell Serilis)
+4786 132 Imbued Dwarven Chain Gorget (Bristlebane)
+6428 132 Stormguard Battle Axe of Brell
+13557 135 Dwarven Chain Cloak
+4161 135 Dwarven Chain Gloves
+4166 135 Dwarven Chain Sleeves
+4777 135 Imbued Dwarven Chain Bracelet (Brell Serilis)
+4778 135 Imbued Dwarven Chain Bracelet (Bristlebane)
+4791 135 Imbued Dwarven Chain Mantle (Brell Serilis)
+4792 135 Imbued Dwarven Chain Mantle (Bristlebane)
+4793 135 Imbued Dwarven Chain Skirt (Brell Serilis)
+4794 135 Imbued Dwarven Chain Skirt (Bristlebane)
+4160 139 Dwarven Chain Coif
+4163 142 Dwarven Chain Leggings
+4779 142 Imbued Dwarven Chain Cloak (Brell Serilis)
+4780 142 Imbued Dwarven Chain Cloak (Bristlebane)
+4783 142 Imbued Dwarven Chain Gloves (Brell Serilis)
+4784 142 Imbued Dwarven Chain Gloves (Bristlebane)
+4795 142 Imbued Dwarven Chain Sleeves (Brell Serilis)
+4796 142 Imbued Dwarven Chain Sleeves (Bristlebane)
+4781 146 Imbued Dwarven Chain Coif (Brell Serilis)
+4782 146 Imbued Dwarven Chain Coif (Bristlebane)
+4164 148 Dwarven Chain Mail
+4787 148 Imbued Dwarven Chain Leggings (Brell Serilis)
+4788 148 Imbued Dwarven Chain Leggings (Bristlebane)
+4789 155 Imbued Dwarven Chain Mail (Brell Serilis)
+4790 155 Imbued Dwarven Chain Mail (Bristlebane)
+4184 163 Dwarven Plate Visor
+4172 166 Dwarven Plate Collar
+4168 168 Dwarven Plate Boots
+13183 168 Dwarven Plate Bracers
+4174 168 Dwarven Plate Girdle
+4180 168 Dwarven Plate Pauldron
+13181 175 Dwarven Plate Gauntlets
+4182 175 Dwarven Plate Vambraces
+13217 175 Dwarven Splinted Cloak
+4178 179 Dwarven Plate Helm
+13207 179 Enchanted Dwarven Plate Gauntlets
+4176 182 Dwarven Plate Greaves
+4170 188 Dwarven Plate Breastplate
+4247 190 Enchanted Dwarven Plate Visor
+4241 192 Enchanted Dwarven Plate Collar
+4239 195 Enchanted Dwarven Plate Boots
+4240 195 Enchanted Dwarven Plate Bracers
+4242 195 Enchanted Dwarven Plate Girdle
+4245 195 Enchanted Dwarven Plate Pauldron
+13219 201 Enchanted Dwarven Splinted Cloak
+4243 208 Enchanted Dwarven Plate Greaves
+4238 210 Enchanted Dwarven Breastplate
+4244 210 Enchanted Dwarven Plate Helm
+4806 216 Imbued Dwarven Plate Visor
+4800 219 Imbued Dwarven Plate Collar
+4799 222 Imbued Dwarven Plate Boots
+13579 222 Imbued Dwarven Plate Bracers
+4801 222 Imbued Dwarven Plate Girdle
+4804 222 Imbued Dwarven Plate Pauldron
+13580 228 Imbued Dwarven Plate Gauntlets
+4805 228 Imbued Dwarven Plate Vambraces
+4807 228 Imbued Dwarven Splinted Cloak
+4185 230 Dwarven Plate Visor (Enchanted Imbued)
+4173 232 Dwarven Plate Collar (Enchanted Imbued)
+4803 232 Imbued Dwarven Plate Helm
+4169 235 Dwarven Plate Boots (Enchanted Imbued)
+13184 235 Dwarven Plate Bracers (Enchanted Imbued)
+4175 235 Dwarven Plate Girdle (Enchanted Imbued)
+4181 235 Dwarven Plate Pauldron (Enchanted Imbued)
+4802 235 Imbued Dwarven Plate Greaves
+13182 242 Dwarven Plate Gauntlets (Enchanted Imbued)
+4183 242 Dwarven Plate Vambraces (Enchanted Imbued)
+13218 242 Dwarven Splinted Cloak (Enchanted Imbued)
+4774 242 Imbued Dwarven Breastplate
+4179 246 Dwarven Plate Helm (Enchanted Imbued)
+4177 248 Dwarven Plate Greaves (Enchanted Imbued)
+4246 ? Enchanted Dwarven Plate Vambraces
+
+== High elf, in Felwithe | Koada`dal Forge
+5122 29 Large Brick of Mithril
+4265 44 Enchanted Folded Sheet of Mithril
+5498 46 Mithril Rings
+4313 51 Enchanted Mithril Rings
+4312 95 Enchanted Mithril Chain Jointing
+5042 104 Koada`Dal Falchion
+4447 106 Folded Sheet of Mithril
+5489 106 Mithril Chain Jointing
+5043 115 Koada`Dal Falchion of Tunare
+13577 115 Koada`Dal Woodlanders Shield
+3780 120 Block of Mithril
+4210 122 Elven Chainmail Boots
+13492 123 Elven Chain Veil
+13308 126 Elven Chainmail Neckguard
+4211 128 Elven Chainmail Bracelet = Mithril Rings, Chainmail Bracelet Pattern, Silk Swatch, Moonlight Temper, Elven Smithy Hammer
+13578 128 Imbued Woodlanders Shield
+4255 130 Enchanted Elven Chain Veil
+4249 132 Enchanted Elven Chain Boots
+4253 132 Enchanted Elven Chain Neckguard
+4252 135 Enchanted Elven Chain Mantle
+4256 135 Enchanted Elven Chainmail Bracelet
+4259 135 Enchanted Elven Chainmail Skirt
+4250 142 Enchanted Elven Chain Cape
+4257 142 Enchanted Elven Chainmail Gloves
+4260 142 Enchanted Elven Chainmail Sleeves
+4814 142 Imbued Elven Chainmail Boots
+4813 143 Imbued Elven Chain Veil
+4251 146 Enchanted Elven Chain Coif
+4811 146 Imbued Elven Chain Neckguard
+4217 148 Elven Chainmail Tunic
+4258 148 Enchanted Elven Chainmail Leggings
+4810 148 Imbued Elven Chain Mantle
+4815 148 Imbued Elven Chainmail Bracelet
+4818 148 Imbued Elven Chainmail Skirt
+4254 155 Enchanted Elven Chain Tunic
+4808 155 Imbued Elven Chain Cape
+4816 155 Imbued Elven Chainmail Gloves
+4819 155 Imbued Elven Chainmail Sleeves
+4809 159 Imbued Elven Chain Coif
+4812 167 Imbued Elven Chain Tunic
+4817 167 Imbued Elven Chainmail Leggings
+5050 168 Koada`Dal Mithril Girdle
+5053 168 Koada`Dal Mithril Pauldron
+4209 175 Elven Chain Coif
+4233 175 Enchanted Block of Mithril
+5047 175 Koada`Dal Mithril Cloak
+5049 175 Koada`Dal Mithril Gauntlets
+5054 175 Koada`Dal Mithril Vambraces
+4215 176 Elven Chainmail Mantle
+13309 176 Elven Chainmail Skirt
+5052 179 Koada`Dal Mithril Helm
+5051 183 Koada`Dal Mithril Greaves
+13310 187 Mystic Koada`Dal Mithril Bracers
+4212 188 Elven Chainmail Cape
+4213 188 Elven Chainmail Gloves
+4214 188 Elven Chainmail Leggings
+4216 188 Elven Chainmail Sleeves
+5044 188 Koada`Dal Mithril Boots
+5045 188 Koada`Dal Mithril Bracers
+5046 188 Koada`Dal Mithril Breastplate
+5048 188 Koada`Dal Mithril Collar
+5055 188 Koada`Dal Mithril Visor
+5519 190 Mystic Koada`Dal Mithril Visor
+5512 192 Mystic Koada`Dal Mithril Collar
+5510 195 Mystic Koada`Dal Mithril Boots
+5515 195 Mystic Koada`Dal Mithril Girdle
+5518 195 Mystic Koada`Dal Mithril Pauldron
+13311 202 Mystic Koada`Dal Mithril Vambraces
+5511 205 Mystic Koada`Dal Mithril Cloak
+5514 206 Mystic Koada`Dal Mithril Gauntlets
+5517 206 Mystic Koada`Dal Mithril Helm
+5513 207 Mystic Koada`Dal Mithril Cuirass
+5516 207 Mystic Koada`Dal Mithril Greaves
+4921 216 Imbued Koada`Dal Mithril Visor
+4913 219 Imbued Koada`Dal Mithril Collar
+4910 222 Imbued Koada`Dal Mithril Boots
+4911 224 Imbued Koada`Dal Mithril Bracers
+4916 224 Imbued Koada`Dal Mithril Girdle
+4919 224 Imbued Koada`Dal Mithril Pauldron
+4920 228 Imbued Koada`Dal Mithril Vambraces
+4915 230 Imbued Koada`Dal Mithril Gauntlets
+4918 231 Imbued Koada`Dal Mithril Helm
+4917 237 Imbued Koada`Dal Mithril Greaves
+4912 239 Imbued Koada`Dal Mithril Cloak
+4914 242 Imbued Koada`Dal Mithril Cuirass
+
+== Wood elf, in Kelethin | Fier`dal Forge
+5486 43 Mithril Bits
+5499 47 Mithril Studs
+5487 68 Mithril Boning
+
+== Dark elf, in Neriak | Teir`dal Forge
+3775 29 Block of Adamantite
+5115 29 Large Brick of Adamantite
+10238 32 Enchanted Block of Adamantite
+5968 37 Sheet of Adamantite = 2 Small Brick of Adamantite, Neriak Nectar
+4262 39 Enchanted Folded Adamantite Sheet
+4439 39 Folded Sheet of Adamantite
+3565 46 Adamantite Rings
+4222 51 Enchanted Adamantite Rings
+4220 95 Enchanted Adamantite Jointing
+13166 104 Indigo Sabre
+3563 106 Adamantite Chain Jointing
+13167 116 Indigo Sabre of Innoruuk
+13559 122 Teir`Dal Chainmail Boots
+13165 128 Imbued Teir`Dal Dragoon Shield
+13501 128 Teir`Dal Chainmail Bracelet
+10249 135 Enchanted Teir`Dal Chainmail Skirt
+13498 135 Teir`Dal Chainmail Cape
+10244 145 Enchanted Teir`Dal Chain Mantle
+10248 145 Enchanted Teir`Dal Chain Veil
+13115 146 Enchanted Teir`Dal Chain Cape
+10245 146 Enchanted Teir`Dal Chain Neckguard
+10242 147 Enchanted Teir`Dal Chain Coif
+10239 148 Enchanted Teir`Dal Chain Boots
+10240 148 Enchanted Teir`Dal Chain Bracelet
+10243 148 Enchanted Teir`Dal Chain Gloves
+10246 148 Enchanted Teir`Dal Chain Sleeves
+13496 148 Teir`Dal Chainmail Tunic
+10241 155 Enchanted Teir`Dal Chain Leggings
+10247 155 Enchanted Teir`Dal Chain Tunic
+13117 168 Imbued Teir`Dal Chain Bracelet
+13119 168 Imbued Teir`Dal Chain Coif
+13120 168 Imbued Teir`Dal Chain Gloves
+13122 168 Imbued Teir`Dal Chain Mantle
+13123 168 Imbued Teir`Dal Chain Neckguard
+13125 168 Imbued Teir`Dal Chain Sleeves
+13127 168 Imbued Teir`Dal Chain Veil
+13116 168 Imbued Teir`Dal Chainmail Boots
+13124 168 Imbued Teir`Dal Chainmail Skirt
+13493 172 Teir`Dal Chain Coif
+13495 172 Teir`Dal Chain Neckguard
+13494 172 Teir`Dal Chain Veil
+13503 172 Teir`Dal Chainmail Leggings
+13497 172 Teir`Dal Chainmail Mantle
+13499 172 Teir`Dal Chainmail Skirt
+13500 172 Teir`Dal Chainmail Sleeves
+13164 175 Teir`Dal Dragoon Shield
+13118 180 Imbued Teir`Dal Chain Cape
+13121 180 Imbued Teir`Dal Chain Leggings
+13126 180 Imbued Teir`Dal Chain Tunic
+13129 190 Teir`Dal Adamantite Bracers
+13130 190 Teir`Dal Adamantite Breastplate
+13131 190 Teir`Dal Adamantite Cloak
+13132 190 Teir`Dal Adamantite Collar
+13133 190 Teir`Dal Adamantite Gauntlets
+13134 190 Teir`Dal Adamantite Girdle
+13135 190 Teir`Dal Adamantite Greaves
+13136 190 Teir`Dal Adamantite Helm
+13137 190 Teir`Dal Adamantite Pauldron
+13138 190 Teir`Dal Adamantite Vambraces
+13139 190 Teir`Dal Adamantite Visor
+13151 190 Teir`Dal Adamantite Visor (Enchanted)
+13502 190 Teir`Dal Chainmail Gloves
+13144 194 Teir`Dal Adamantite Collar (Enchanted)
+13128 195 Teir`Dal Adamantite Boots
+13140 195 Teir`Dal Adamantite Boots (Enchanted)
+13141 195 Teir`Dal Adamantite Bracers (Enchanted)
+13146 195 Teir`Dal Adamantite Girdle (Enchanted)
+13149 195 Teir`Dal Adamantite Pauldron (Enchanted)
+13150 200 Teir`Dal Adamantite Vambraces (Enchanted)
+13143 205 Teir`Dal Adamantite Cloak (Enchanted)
+13148 207 Teir`Dal Adamantite Helm (Enchanted)
+13145 208 Teir`Dal Adamantite Gauntlets (Enchanted)
+13147 211 Teir`Dal Adamantite Greaves (Enchanted)
+13142 213 Teir`Dal Adamantite Breastplate (Enchanted)
+13156 220 Teir`Dal Adamantite Collar (Imbued)
+13152 222 Teir`Dal Adamantite Boots (Imbued)
+13161 222 Teir`Dal Adamantite Pauldron (Imbued)
+13153 223 Teir`Dal Adamantite Bracers (Imbued)
+13158 223 Teir`Dal Adamantite Girdle (Imbued)
+13163 223 Teir`Dal Adamantite Visor (Imbued)
+13157 225 Teir`Dal Adamantite Gauntlets (Imbued)
+13155 230 Teir`Dal Adamantite Cloak (Imbued)
+13160 230 Teir`Dal Adamantite Helm (Imbued)
+13162 230 Teir`Dal Adamantite Vambraces (Imbued)
+13159 237 Teir`Dal Adamantite Greaves (Imbued)
+13154 240 Teir`Dal Adamantite Breastplate (Imbued)
+
+== Ogre, in Oggok | Oggok Forge
+3774 29 Block of Adamantite
+5114 29 Large Brick of Adamantite
+4231 32 Enchanted Block of Adamantite
+5967 37 Sheet of Adamantite
+4261 39 Enchanted Folded Adamantite Sheet
+4438 39 Folded Sheet of Adamantite
+3564 46 Adamantite Rings
+4221 51 Enchanted Adamantite Rings
+4219 95 Enchanted Adamantite Jointing
+5601 102 Ogre War Mace
+3562 106 Adamantite Chain Jointing
+5595 122 Ogre Splintmail Boots = Sheet of Adamantite, Large Chainmail Boot Pattern, Large Leather Boots, Blood Temper, Smithy Hammer
+13316 123 Ogre Splintmail Bracer
+13321 123 Ogre Splintmail Mask
+13319 126 Ogre Splintmail Gorget
+5594 128 Ogre Splintmail Belt
+13320 128 Ogre Splintmail Mantle
+4958 130 Imbued Ogre War Hammer (Cazic Thule)
+4957 130 Imbued Ogre War Hammer (Rallos Zek)
+13317 135 Ogre Splintmail Cloak
+13318 135 Ogre Splintmail Gauntlets
+5599 135 Ogre Splintmail Sleeves
+5596 139 Ogre Splintmail Helm
+5572 142 Ogre Imbued Splint Boots (Cazic Thule) = Sheet of Adamantite, Large Chainmail Boot Pattern, Large Leather Boots, Imbued Amber, Blood Temper, Smithy Hammer
+5573 142 Ogre Imbued Splint Boots (Rallos Zek) = Sheet of Adamantite, Large Chainmail Boot Pattern, Large Leather Boots, Imbued Jade, Blood Temper, Smithy Hammer
+5597 142 Ogre Splintmail Leggings
+5592 143 Ogre Imbued Splint Mask (Cazic Thule)
+5593 143 Ogre Imbued Splint Mask (Rallos Zek)
+13314 143 Ogre Imbued Splint Sleeves (Cazic Thule)
+5582 146 Ogre Imbued Splint Gorget (Cazic Thule)
+5583 146 Ogre Imbued Splint Gorget (Rallos Zek)
+13312 148 Ogre Imbued Splint Belt (Cazic Thule)
+13313 148 Ogre Imbued Splint Belt (Rallos Zek)
+5574 148 Ogre Imbued Splint Bracer (Cazic Thule)
+5575 148 Ogre Imbued Splint Bracer (Rallos Zek)
+5590 148 Ogre Imbued Splint Mantle (Cazic Thule)
+5591 148 Ogre Imbued Splint Mantle (Rallos Zek)
+5598 148 Ogre Splintmail Mail
+5578 155 Ogre Imbued Splint Cloak (Cazic Thule)
+5579 155 Ogre Imbued Splint Cloak (Rallos Zek)
+5580 155 Ogre Imbued Splint Gauntlets (Cazic Thule)
+5581 155 Ogre Imbued Splint Gauntlets (Rallos Zek)
+13315 155 Ogre Imbued Splint Sleeves (Rallos Zek)
+5584 159 Ogre Imbued Splint Helm (Cazic Thule)
+5585 159 Ogre Imbued Splint Helm (Rallos Zek)
+5586 162 Ogre Imbued Splint Leggings (Cazic Thule)
+5587 162 Ogre Imbued Splint Leggings (Rallos Zek)
+5610 163 Ogre War Plate Visor
+5605 166 Ogre War Plate Collar
+5588 168 Ogre Imbued Splint Mail (Cazic Thule)
+5589 168 Ogre Imbued Splint Mail (Rallos Zek)
+5602 168 Ogre War Plate Boots
+5603 168 Ogre War Plate Bracers
+13322 168 Ogre War Plate Girdle
+13323 168 Ogre War Plate Pauldron
+5571 175 Ogre Bouncer Shield
+5606 175 Ogre War Plate Gauntlets
+5609 175 Ogre War Plate Vambraces
+13504 175 Ogre War Splinted Cloak
+5608 179 Ogre War Plate Helm
+5607 182 Ogre War Plate Greaves
+5604 188 Ogre War Plate Breastplate
+13561 190 Imbued Ogre War Mace (Cazic Thule)
+13560 190 Imbued Ogre War Mace (Rallos Zek)
+4953 200 Imbued Ogre War Girdle (Cazic Thule)
+4954 200 Imbued Ogre War Girdle (Rallos Zek)
+4965 214 Imbued Ogre War Visor (Rallos Zek)
+4966 216 Imbued Ogre War Visor (Cazic Thule)
+13226 218 Imbued Ogre War Collar (Cazic Thule)
+4956 218 Imbued Ogre War Greaves (Rallos Zek)
+13227 219 Imbued Ogre War Collar (Rallos Zek)
+4946 220 Imbued Ogre War Bracer (Rallos Zek)
+4943 222 Imbued Ogre War Boots (Cazic Thule)
+4944 222 Imbued Ogre War Boots (Rallos Zek)
+4945 222 Imbued Ogre War Bracer (Cazic Thule)
+4961 222 Imbued Ogre War Pauldron (Cazic Thule)
+4962 222 Imbued Ogre War Pauldron (Rallos Zek)
+4949 228 Imbued Ogre War Cloak (Cazic Thule)
+4950 228 Imbued Ogre War Cloak (Rallos Zek)
+4951 228 Imbued Ogre War Gauntlets (Cazic Thule)
+4952 228 Imbued Ogre War Gauntlets (Rallos Zek)
+4963 228 Imbued Ogre War Vambraces (Cazic Thule)
+4964 228 Imbued Ogre War Vambraces (Rallos Zek)
+4959 232 Imbued Ogre War Helm (Cazic Thule)
+4960 232 Imbued Ogre War Helm (Rallos Zek)
+4955 235 Imbued Ogre War Greaves (Cazic Thule)
+4947 242 Imbued Ogre War Breastplate (Cazic Thule)
+4948 242 Imbued Ogre War Breastplate (Rallos Zek)
+5600 ? Ogre War Hammer
+
+== Iksar, in Cabilis | Cabilis Forge
+6038 37 Skyiron Sheet
+4449 39 Folded Skyiron Sheet
+4493 82 Forged Shan`Tok
+6034 90 Skyiron Fer`Esh = Folded Skyiron Sheet, Fer`Esh Blade Mold, Hilt Mold, Pommel Mold, Flask of Bloodwater
+4968 108 Imbued Skyiron Fer`Esh
+4969 114 Imbued Skyiron Shan`Tok
+4471 115 Forged Fer`Esh
+4494 115 Forged Sheer Blade
+4760 115 Iksar Skyiron Targ Shield
+3907 116 Cabilis Scale Mask
+3904 119 Cabilis Scale Gorget
+4970 119 Imbued Skyiron Sheer Blade
+3897 122 Cabilis Scale Belt
+3898 122 Cabilis Scale Boots
+3899 122 Cabilis Scale Bracelet
+3906 122 Cabilis Scale Mantle
+3901 128 Cabilis Scale Cape
+3903 128 Cabilis Scale Gloves
+3908 128 Cabilis Scale Sleeves
+3900 132 Cabilis Scale Cap
+3905 135 Cabilis Scale Leggings
+6036 136 Skyiron Shan`Tok
+6037 136 Skyiron Sheer Blade
+3902 142 Cabilis Scale Coat
+4769 146 Imbued Cabilis Scale Gorget
+4772 147 Imbued Cabilis Scale Mask
+4762 148 Imbued Cabilis Scale Belt
+4763 148 Imbued Cabilis Scale Boots
+4764 148 Imbued Cabilis Scale Bracelet
+4771 148 Imbued Cabilis Scale Mantle
+4766 155 Imbued Cabilis Scale Cape
+4768 155 Imbued Cabilis Scale Gloves
+4773 155 Imbued Cabilis Scale Sleeves
+4765 159 Imbued Cabilis Scale Cap
+4770 162 Imbued Cabilis Scale Leggings
+4767 168 Imbued Cabilis Scale Coat
+6035 ? Skyiron Scales
+
+== For quests | Forge
+3532 ? A Ruby
+3729 ? Blade core-1st fold
+3730 ? Blade core-2nd fold
+3731 ? Blade core-3rd fold
+3732 ? Blade core-4th fold
+3733 ? Blade core-5th fold
+3734 ? Blade skin-10th fold
+3735 ? Blade skin-1st fold
+3736 ? Blade skin-2nd fold
+3737 ? Blade skin-3rd fold
+3738 ? Blade skin-4th fold
+3739 ? Blade skin-5th fold
+3740 ? Blade skin-6th fold
+3741 ? Blade skin-7th fold
+3742 ? Blade skin-8th fold
+3743 ? Blade skin-9th fold
+3783 ? Bloodclaw Long Sword
+3784 ? Bloodclaw Scimitar
+3813 ? Bone Granite Powder
+3815 ? Boots of Ro
+3829 ? Bracer of Ro
+3844 ? Breastplate of Ro
+13337 ? Chronium Plate
+3951 ? Coldain Hunting Knife
+3965 ? Complete raw blade
+3966 ? Complete shaped blade
+4154 ? Dusted Starmetal Block
+13332 ? Ethereal Bladed Naginata
+4434 ? Finished Naginata Blade
+4450 ? Footman's Pike
+4451 ? Footman's Pike Head
+4574 ? Gauntlets of Ro
+4646 ? Greaves of Ro
+4720 ? Helm of Ro
+5380 ? Legionnaire's Mancatcher
+5381 ? Legionnaire's Mancatcher Crown
+5402 ? Long Iron Rod
+5789 ? Portion of Starmetal
+10178 ? Purified Claymore
+10188 ? Purified Crystal Claymore
+10189 ? Purified Crystal Dagger
+10190 ? Purified Crystal Long Sword
+10191 ? Purified Crystal Rapier
+10192 ? Purified Crystal Scimitar
+10193 ? Purified Crystal Short Sword
+10194 ? Purified Crystal Spear
+10195 ? Purified Crystal Star
+10196 ? Purified Crystal Warhammer
+10179 ? Purified Dagger
+10180 ? Purified Long Sword
+10181 ? Purified Rapier
+10182 ? Purified Scimitar
+10183 ? Purified Short Sword
+10184 ? Purified Spear
+10197 ? Purified Spirit Belt
+10198 ? Purified Spirit Boots
+10199 ? Purified Spirit Bracer
+10201 ? Purified Spirit Gloves
+10200 ? Purified Spirit Helm
+10202 ? Purified Spirit Leggings
+10203 ? Purified Spirit Sleeves
+10204 ? Purified Spirit Tunic
+10185 ? Purified Staff
+10186 ? Purified Star
+10187 ? Purified Warhammer
+5865 ? Sack of Writhing Hay
+5949 ? Shaped blade core
+5950 ? Sharp Cutting Disk
+5983 ? Shestar's Scaled Coif
+6389 ? Soldier's Pike
+6388 ? Soldier's Pike Head
+6529 ? Trooper's Pike
+6530 ? Trooper's Pike Head
+6585 ? Vambraces of Ro
