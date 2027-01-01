@@ -6,6 +6,8 @@ import { launch } from './cdp.mjs'; import path from 'node:path'; const A = proc
 const WAYS = [
   { name: 'Dreadlands - Frontier Mountains', a: 'dreadlands', b: 'frontiermtns', at: [-252, -485.5, 6120.5], y: [165, -340], eye: [3528, 138, -2284, -1.9],
     way: [[3386, -2130], [3386, -2190], [3390, -2240], [3384, -2290], [3382, -2335], [3402, -2364], [3440, -2378], [3468, -2362], [3482, -2332], [3498, -2300], [3528, -2280], [3560, -2298], [3584, -2325], [3584, -2390], [3582, -2424], [3600, -2475]] },
+  { name: 'Dreadlands - Burning Woods', a: 'dreadlands', b: 'burningwood', at: [0, 1, 8454.5], y: [215, 200], eye: [800, 196, -3338, 0],
+    way: [[800, -2450], [860, -2600], [830, -2750], [860, -2950], [850, -3150], [830, -3300], [820, -3450], [860, -3650], [850, -3850], [870, -4100], [900, -4300], [860, -4480], [800, -4700]] }, // in the open: js/beyond.js
 ];
 let bad = 0; const c = await launch(900, 560, +(process.env.PORT || 9760));
 try {

@@ -87,6 +87,7 @@ The ways of the yellow lines are found with `node atlas/tools/ways.mjs <zone>`: 
 | `castle.mjs` | Joins Karnor's Castle to the wall and hall in the Dreadlands: gates, yard, moat, roofs and the height of the walls |
 | `keep.mjs` | Karnor's Castle in the public edition: rooms, furniture, torches and light with our own surfaces, and where the camera may go below the yard |
 | `shut.mjs` | Fills in a gorge of ours over a tunnel that leads across by itself (`LINKS` in `js/walk.js`), followed by `PATCH=… tiles.mjs`, which makes only the tiles it touched. `../cross.mjs` walks such a tunnel both ways in both looks |
+| `ravine.mjs` | The land on both sides of the middle of the ravine Dreadlands - Burning Woods, from wall to wall as in the client; then `PATCH=… tiles.mjs` for each box it prints. What one sees past the middle is the next zone itself, drawn by `js/beyond.js` |
 | `places.json` | Where the zones lie. Locks the world so that a changed zone does not push the others |
 | `paintestate.mjs`, `paintkarnor.mjs` | The pictures for `tex/estate.webp` and `tex/karnor.webp` (`node paint.mjs estate` or `karnor`) |
 | `open.mjs`, `opengeo.mjs` | Draw the buildings and dungeons of the public edition from the measures |

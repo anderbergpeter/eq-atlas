@@ -43,12 +43,13 @@ export async function known(r) { for (const p of [...r.info.programs]) { try { p
 export const U = {
   uCam: { value: new THREE.Vector3() }, uTime: { value: 0 }, uSun: { value: new THREE.Vector3(0.4, 0.7, 0.3).normalize() }, uSunC: { value: new THREE.Color() }, uSkyC: { value: new THREE.Color() }, uHorC: { value: new THREE.Color() }, uGndC: { value: new THREE.Color() },
   uNoise: { value: null }, uShA: { value: null }, uShB: { value: null }, uShC: { value: null }, uShM: { value: [new THREE.Matrix4(), new THREE.Matrix4(), new THREE.Matrix4()] }, uShR: { value: new THREE.Vector3() }, uShOn: { value: 1 },
-  uHaze: { value: 1 }, uCloud: { value: 0.41 }, uIndoor: { value: 0 }, uClip: { value: 1e6 }, uLamp: { value: new THREE.Vector3() }, uLampR: { value: 600 }, uNight: { value: 0 }, uPx: { value: 1000 }, uClear: { value: 0 }, uUltra: { value: 0 }, uBare: { value: 0 }, uShowV: { value: 0 }, uSight: { value: 0 }, uWet: { value: 0 }, uFoot: { value: 0 }, uDep: { value: null }, uDepR: { value: new THREE.Vector4(0, 0, 1, 1) }, uAir: { value: new THREE.Vector4(0, 0, 0, 0) }, uAirR: { value: 1200 },
+  uHaze: { value: 1 }, uCloud: { value: 0.41 }, uIndoor: { value: 0 }, uClip: { value: 1e6 }, uLamp: { value: new THREE.Vector3() }, uLampR: { value: 600 }, uNight: { value: 0 }, uPx: { value: 1000 }, uClear: { value: 0 }, uUltra: { value: 0 }, uBare: { value: 0 }, uShowV: { value: 0 }, uSight: { value: 0 }, uWet: { value: 0 }, uFoot: { value: 0 }, uDep: { value: null }, uDepR: { value: new THREE.Vector4(0, 0, 1, 1) }, uAir: { value: new THREE.Vector4(0, 0, 0, 0) }, uAirR: { value: 1200 }, uBeyK: { value: 0 }, uBey: { value: new THREE.Vector4() }, uBeyM: { value: new THREE.Matrix4() },
 };
 export const CLOUD_Y = 6800;
 
 export const COMMON = /* glsl */`
 precision highp float; precision highp int; precision highp sampler2DArray; precision highp sampler2DShadow; precision highp sampler3D;
+/* what lies past the middle of a way whose ends lie apart is another part of the world, drawn by itself: beyond.js */ uniform float uBeyK; uniform vec4 uBey; uniform mat4 uBeyM; bool beyond(vec3 w){ return uBeyK>1.5?w.z<uBey.w:uBeyK>.5&&(w.z>uBey.w||w.z>uBey.z&&(w.x<uBey.x||w.x>uBey.y)); }
 uniform vec3 uCam, uSun, uSunC, uSkyC, uHorC, uGndC, uShR, uLamp; uniform float uTime, uHaze, uCloud, uIndoor, uClip, uLampR, uNight, uShOn, uPx, uClear, uUltra, uBare, uShowV, uWet, uFoot, uSight;
 uniform sampler2D uNoise; uniform sampler2DShadow uShA, uShB, uShC; uniform mat4 uShM[3];
 uniform sampler2D uDep; uniform vec4 uDepR; uniform vec4 uAir; uniform float uAirR; // the colour of the air in the original look, and how much of it: oldsky.js
@@ -118,8 +119,10 @@ let hand = 0, line_ = Promise.resolve(); if (FOX) for (const e of ['pointerdown'
 export function later(r, more) { if (!FOX) return warm(r, more); const had = made; made = []; more(); const l = made; made = had; return line_ = line_.then(async () => { for (const m of l) { const t = performance.now(); do await new Promise((k) => setTimeout(k, 60)); while (performance.now() - hand < 500 && performance.now() - t < 8000); if (r.getContext().isContextLost()) return; await warm(r, () => made.push(m)); await settled(r.getContext(), false, 4000); /* it says that it is done long before it is */ } }); }
 /** from now on only what is named by warm(r, more) */
 warm.done = () => { made = null; };
-export const mat = (o) => { const m = new THREE.ShaderMaterial({ ...o, uniforms: { ...U, ...(o.uniforms || {}) }, vertexShader: COMMON + o.vertexShader, fragmentShader: '#define FRAG\n' + COMMON + o.fragmentShader }); m.toneMapped = false; if (made) made.push(m); return m; };
-export const depthMat = (o) => mat({ ...o, fragmentShader: o.fragmentShader || 'void main(){ gl_FragColor=vec4(1.); }' });
+/** part: what it draws belongs to the land, and is left out where that is another part of the world just now. Shadows are told by where they lie in their picture; a phone draws them whole, it would pay for it in every picture */
+const parts = (o, test) => { const s = o.fragmentShader, t = s.replace(/void main\(\)\s*\{/, (m) => m + ` if(uBeyK>.5&&beyond(${test})) discard; `); if (s === t) throw new Error('no main to leave parts out of'); return t; };
+export const mat = ({ part, ...o }) => { if (part) o = { ...o, fragmentShader: parts(o, 'vW') }; const m = new THREE.ShaderMaterial({ ...o, uniforms: { ...U, ...(o.uniforms || {}) }, vertexShader: COMMON + o.vertexShader, fragmentShader: '#define FRAG\n' + COMMON + o.fragmentShader }); m.toneMapped = false; if (made) made.push(m); return m; };
+export const depthMat = ({ part, ...o }) => { o = { ...o, fragmentShader: o.fragmentShader || 'void main(){ gl_FragColor=vec4(1.); }' }; if (part && !LEAN) o.fragmentShader = parts(o, `(uBeyM*vec4(gl_FragCoord.xy/${SH}.*2.-1.,gl_FragCoord.z*2.-1.,1.)).xyz`); return mat(o); };
 
 // ---------- tiling noise + water normals ----------
 export function makeNoise(size = 512, d = noise(size)) { // tiling gradient noise, four independent channels: worked out in paint.js
@@ -145,7 +148,7 @@ export class Shadows {
   update(focus, dist, onCascade, easy) {
     const sun = U.uSun.value; const base = THREE.MathUtils.clamp(dist * 0.85, 110, 9000); const R = [base, base * 3.6, base * 13]; this.frame++; const old = this.r.getRenderTarget(); const b = new THREE.Matrix4().set(0.5, 0, 0, 0.5, 0, 0.5, 0, 0.5, 0, 0, 0.5, 0.5, 0, 0, 0, 1);
     for (let i = 0; i < 3; i++) { const c = this.cams[i], r = R[i], w = c.last; if (this.ready && w && easy) { const f = this.frame & 7, turn = f & 1 ? (f === 3 ? 2 : f === 7 ? -1 : 1) : 0; if (turn !== i && w.r / r < 1.35 && r / w.r < 1.35 && w.p.distanceTo(focus) < r * .3) continue; } else if (i > 0 && this.ready && (this.frame + i) % (i === 1 ? 2 : 4) !== 0) continue; c.last = { r, p: focus.clone() }; const D = r * 2.2 + 5000; c.left = c.bottom = -r; c.right = c.top = r; c.near = 0; c.far = D * 2; c.position.copy(focus).addScaledVector(sun, D); c.up.set(0, 0, -1); c.lookAt(focus); c.updateMatrixWorld(); const t = r * 2 / SH; const p = c.position.clone().applyMatrix4(new THREE.Matrix4().extractRotation(c.matrixWorldInverse)); const dx = p.x - Math.round(p.x / t) * t, dy = p.y - Math.round(p.y / t) * t; const e = c.matrixWorld.elements; c.position.x -= e[0] * dx + e[4] * dy; c.position.y -= e[1] * dx + e[5] * dy; c.position.z -= e[2] * dx + e[6] * dy; c.updateMatrixWorld(); c.updateProjectionMatrix();
-      U.uShM.value[i].copy(b).multiply(c.projectionMatrix).multiply(c.matrixWorldInverse); U.uShR.value.setComponent(i, r); onCascade?.(i, r); this.r.setRenderTarget(this.rts[i]); this.r.clear(); this.r.render(this.scene, c); }
+      U.uShM.value[i].copy(b).multiply(c.projectionMatrix).multiply(c.matrixWorldInverse); U.uShR.value.setComponent(i, r); U.uBeyM.value.multiplyMatrices(c.projectionMatrix, c.matrixWorldInverse).invert(); onCascade?.(i, r, focus); this.r.setRenderTarget(this.rts[i]); this.r.clear(); this.r.render(this.scene, c); this.more?.(c, i, r, focus, onCascade); }
     this.ready = true; this.r.setRenderTarget(old);
   }
 }
