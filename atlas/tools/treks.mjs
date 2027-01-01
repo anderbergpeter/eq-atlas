@@ -26,6 +26,9 @@ const TREKS = [
   ['Halas, its lanes and courts', [-6, 40], ['halas:0,0,-15', 'halas:-50,0,-130', 'halas:-165,0,-397', 'halas:-374,0,-288', 'halas:-356,0,-354', 'halas:-50,0,-130', 'halas:50,0,-130', 'halas:346,0,-345', 'halas:449,0,-471']],
   ["Halas, up the stairs of Elona McMahon's house", [-6, 40], ['halas:-50,0,-130', 'halas:-150,2,-200', 'halas:-150,26,-200']],
   ["Swamp of No Hope - Trakanon's Teeth", [-20, 220], ['trakanon:-3100,-400,184', 'trakanon:-3286,-352,40', 'trakanon:-3466,-348,-156', 'trakanon:-3656,-346,-367', 'trakanon:-3780,-345,-476', 'trakanon:-3780,-309,-796', 'trakanon:-4020,-279,-1036', 'trakanon:-4260,-234,-1276', 'trakanon:-4294,-214,-1552']], // round the hill over the game's own tunnel, to its mouth in Trakanon's Teeth
+  /* shut: the game has no way here but through Siren's Grotto, so nobody may get up on the range; looked for from the Wakening Land only */
+  ["Over the mountains to Western Wastes", [-1e9, 1e9], ['wakening:-7924,423,-5640', 'wakening:-9124,1066,-5410'], true],
+  ["Over the mountains to Cobalt Scar", [-1e9, 1e9], ['wakening:-6984,240,-980', 'wakening:-7660,843,-1030'], true],
 ];
 const FIND = String.raw`window.trek=async(from,to,o)=>{const W=atlas.walk,Z=atlas.W.zones,D=4,V3=W.p.constructor,wd=(q)=>new V3(q[1]+Z[q[0]].off[0],q[2]+Z[q[0]].y,q[3]+Z[q[0]].off[1]),S=wd(from),G=wd(to),oa=Z[from[0]],loc=(p)=>[p.x-oa.off[0],p.y-oa.y,p.z-oa.off[1]].map(v=>+v.toFixed(0)).join(' '),wait=async(x,z)=>{for(let k=0;!W.gather(x,z,8);k++){if(k>4000)return false;if(k%20===0)await new Promise(r=>setTimeout(r,0))}return true};
 W._gate=()=>{};W.glide=null;W.hold=false;const V=S.clone();
@@ -41,12 +44,12 @@ const want = process.argv.slice(2).map((s) => s.toLowerCase()), P = (s) => { con
 let bad = 0; const c = await launch(900, 560, +(process.env.PORT || 9760));
 try {
   await c.go(A + '?q=1&open&test' + (process.env.LOOK === 'orig' ? '&orig' : '')); for (let i = 0; i < 300 && await c.ev('!!window.atlas?.ready') !== true; i++) await c.wait(200); await c.ev(FIND + ';0');
-  for (const [name, road, spots] of TREKS) { if (want.length && !want.some((w) => name.toLowerCase().includes(w))) continue; const legs = spots.slice(1).map((s, i) => [spots[i], s]);
-    for (const [dir, list] of [['there', legs], ['back', legs.map(([a, b]) => [b, a]).reverse()]]) for (const [a, b] of list) { const f = P(a), y0 = await c.ev(`atlas.W.zones['${f[0]}'].y-atlas.W.zones['${P(spots[0])[0]}'].y`), z0 = P(spots[0])[2];
+  for (const [name, road, spots, shut] of TREKS) { if (want.length && !want.some((w) => name.toLowerCase().includes(w))) continue; const legs = spots.slice(1).map((s, i) => [spots[i], s]);
+    for (const [dir, list] of [['there', legs], ['back', shut ? [] : legs.map(([a, b]) => [b, a]).reverse()]]) for (const [a, b] of list) { const f = P(a), y0 = await c.ev(`atlas.W.zones['${f[0]}'].y-atlas.W.zones['${P(spots[0])[0]}'].y`), z0 = P(spots[0])[2];
       await c.ev(`(()=>{const o=atlas.W.zones['${f[0]}'];atlas.walk.on&&atlas.walk.stop?.();atlas.rig.fly(o.off[0]+(${f[1]}),o.off[1]+(${f[3]}),60,{dur:0})})();0`); await c.wait(1500); await c.ev('atlas.walk.on||atlas.walk.start();0'); for (let i = 0; i < 50 && !(await c.ev('!!atlas.rig.foot')); i++) await c.wait(200);
       for (let i = 0, q = 0; i < 100 && q < 5; i++) { q = await c.ev('atlas.structs.busy+(atlas.oldground?.busy||0)+atlas.terrain.pending.size') ? 0 : q + 1; await c.wait(150); }
       const r = await c.ev(`trek(${JSON.stringify(f)},${JSON.stringify(P(b))},{T:${T},paths:${process.env.PATHS ? 1 : 0}})`), rel = (v) => v + y0 - z0; if (!r || typeof r !== 'object' || r.nowhere) { bad++; console.log('FAILED ', name, a, '->', b, r?.nowhere ? 'no ground to stand on at the ' + r.nowhere : r); continue; }
-      const off = r.walked && (rel(r.lo) < road[0] || rel(r.hi) > road[1]), ok = r.found && r.walked && !off; if (!ok) bad++;
+      if (shut) { if (r.found) bad++; console.log(r.found ? 'OPEN    ' : 'shut    ', name + ',', dir + ':', a, '->', b, r.found ? `${r.ft} ft on foot` : `nearest ${r.near.toFixed(0)} ft from it, at ${r.at}`, `(${r.looked} s)`, r.path ? '\n        ' + r.path : ''); continue; } const off = r.walked && (rel(r.lo) < road[0] || rel(r.hi) > road[1]), ok = r.found && r.walked && !off; if (!ok) bad++;
       console.log(ok ? 'ok     ' : !r.found ? 'NO WAY ' : !r.walked ? 'STUCK  ' : 'OFF THE ROAD', name + ',', dir + ':', a, '->', b, r.found ? `${r.ft} ft on foot, ${r.straight.toFixed(0)} straight, between ${r.lo?.toFixed(0)} and ${r.hi?.toFixed(0)} ft${r.stuck ? ', stuck at ' + r.stuck + ' after ' + r.log : ''}` : `nearest ${r.near.toFixed(0)} ft from it, at ${r.at}`, `(${r.looked} s)`, r.path ? '\n        ' + r.path : ''); } }
 } finally { c.close(); }
 console.log(bad ? bad + ' ways not walked' : 'every way walked, both directions'); process.exit(bad ? 1 : 0);
