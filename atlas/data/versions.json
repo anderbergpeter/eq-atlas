@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.236",
+  "at": "2027-01-01T21:09Z",
+  "new": [
+   "Gear: a small cross beside the name of a slot closes it, and no slot is chosen any more"
+  ]
+ },
+ {
   "v": "0.1.235",
   "at": "2027-01-01T21:05Z",
   "new": [
