@@ -2,7 +2,7 @@
 // Finds a way from spot to spot with the walker of the page itself (js/walk.js) and then really walks it, round the trees and all. A passage counts as
 // open only when both have been done in both directions: the gorge from Highpass Hold measured right at the seam for weeks and led nowhere.
 // The spots lie on the road of the client, so a way that climbs over the hill instead shows as "off the road": low and high are what the road itself has.
-// PATHS=1 prints the ways. A=address of the atlas (http://127.0.0.1:8150/atlas/), PORT=for the browser, LOOK=orig for the ground and walls of the original look, T=seconds at most to look for one way
+// PATHS=1 prints the ways. A=address of the atlas (http://127.0.0.1:8150/atlas/), PORT=for the browser, LOOK=orig for the ground and walls of the original look, LOOK=ours for our own, T=seconds at most to look for one way
 //   node tools/treks.mjs lines [zone …]     every passage out of doors instead, from where the game sets one down on the one side of the line to where it does on the other.
 // There the way may be 150 ft longer than in the game, for stems and bends: TOO LONG means that we have put something between the two zones
 // Ends with 0 only when every way was walked to its end.
@@ -25,6 +25,8 @@ const TREKS = [
   ['Eastern Wastes - Kael Drakkel', [-45, 12], ['eastwastes:-6300,-305,6390', 'eastwastes:-6800,-305,6390', 'eastwastes:-6950,-305,6390', 'eastwastes:-6950,-305,6250', 'eastwastes:-7040,-305,6250', 'kael:630,120,10', 'kael:630,120,150', 'kael:570,120,150', 'kael:530,120,190', 'kael:460,96,200', 'kael:380,88,150']], /* between the towers, right, left, in Kael: as in the game */
   ['Kael Drakkel - Wakening Land', [-10, 40], ['kael:-3168,-400,250', 'kael:-3168,-400,130', 'kael:-3288,-400,130', 'kael:-3288,-400,250', 'kael:-3395,-400,250', 'wakening:4840,-198,682', 'wakening:4700,-188,560', 'wakening:4500,-170,520']], /* two corners and out into the jungle, as in the game */
   ['Great Divide - Eastern Wastes' /* over the mountains, needs T=150 */, [-600, 1700], ['greatdivide:4500,99,1785', 'eastwastes:-6500,170,1769']],
+  ['Butcherblock - Greater Faydark', [-10, 30], ['butcher:2500,0,1100', 'gfaydark:-2400,0,1510'], false, 1180], /* one winding red gorge, level all the way: the last field is how long the client has it */
+  ["Butcherblock - Dagnor's Cauldron, the winding way", [-345, 25], ['butcher:290,0,2750', 'cauldron:1139,361,-1924', 'cauldron:515,303,-2133', 'cauldron:-21,195,-1832', 'cauldron:116,149,-1156'], false, 900], /* 2969 ft and 320 down, as in the game */
   ['Halas, its lanes and courts', [-6, 40], ['halas:0,0,-15', 'halas:-50,0,-130', 'halas:-165,0,-397', 'halas:-374,0,-288', 'halas:-356,0,-354', 'halas:-50,0,-130', 'halas:50,0,-130', 'halas:346,0,-345', 'halas:449,0,-471']],
   ["Halas, up the stairs of Elona McMahon's house", [-6, 40], ['halas:-50,0,-130', 'halas:-150,2,-200', 'halas:-150,26,-200']],
   ["Swamp of No Hope - Trakanon's Teeth", [-20, 220], ['trakanon:-3100,-400,184', 'trakanon:-3286,-352,40', 'trakanon:-3466,-348,-156', 'trakanon:-3656,-346,-367', 'trakanon:-3780,-345,-476', 'trakanon:-3780,-309,-796', 'trakanon:-4020,-279,-1036', 'trakanon:-4260,-234,-1276', 'trakanon:-4294,-214,-1552']], // round the hill over the game's own tunnel, to its mouth in Trakanon's Teeth
@@ -50,7 +52,7 @@ W.p.copy(S);W.v.set(0,0,0);W.ground=true;W.soil=false;const K=atlas.rig.keys,HO=
 const want = process.argv.slice(LINES ? 3 : 2).map((s) => s.toLowerCase()), P = (s) => { const [z, r] = s.split(':'); return [z, ...r.split(',').map(Number)]; };
 let bad = 0; const c = await launch(900, 560, +(process.env.PORT || 9760));
 try {
-  await c.go(A + '?q=1&open&test' + (process.env.LOOK === 'orig' ? '&orig' : '')); for (let i = 0; i < 300 && await c.ev('!!window.atlas?.ready') !== true; i++) await c.wait(200); await c.ev(FIND + ';0');
+  await c.go(A + '?q=1&open&test' + (process.env.LOOK === 'orig' ? '&orig' : '')); for (let i = 0; i < 300 && await c.ev('!!window.atlas?.ready') !== true; i++) await c.wait(200); if (process.env.LOOK === 'ours') await c.ev('atlas.look.set(false);0'); await c.ev(FIND + ';0');
   for (const [name, road, spots, shut, game] of LINES ? lines() : TREKS) { if (want.length && !want.some((w) => name.toLowerCase().includes(w))) continue; const legs = spots.slice(1).map((s, i) => [spots[i], s]);
     for (const [dir, list] of [['there', legs], ['back', shut ? [] : legs.map(([a, b]) => [b, a]).reverse()]]) for (const [a, b] of list) { const f = P(a), y0 = await c.ev(`atlas.W.zones['${f[0]}'].y-atlas.W.zones['${P(spots[0])[0]}'].y`), z0 = P(spots[0])[2];
       await c.ev(`(()=>{const o=atlas.W.zones['${f[0]}'];atlas.walk.on&&atlas.walk.stop?.();atlas.rig.fly(o.off[0]+(${f[1]}),o.off[1]+(${f[3]}),60,{dur:0})})();0`); await c.wait(1500); await c.ev('atlas.walk.on||atlas.walk.start();0'); for (let i = 0; i < 50 && !(await c.ev('!!atlas.rig.foot')); i++) await c.wait(200);
