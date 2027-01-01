@@ -6,6 +6,7 @@ export const EDGE = {
   northkarana: [[0, -3682, 1] /* West Karana */, [0, 3118, -1] /* East Karana, in the middle of the river */, [2, 5414, -1] /* South Karana */],
   qey2hh1: [[0, 16374, -1]], eastkarana: [[0, -1250, 1]],
   ecommons: [[0, -4972, 1]], // West Commonlands has the same hills, and no gap in them
+  eastwastes: [[0, -7030, 1]], // its copy of the tunnel to Kael Drakkel went on for 300 ft inside the real one
   oasis: [[2, 2352, -1]], // South Ro goes on under it
 };
 export const beyond = (zone, off, x, z) => (EDGE[zone] || []).some(([k, at, side]) => ((k ? z - off[1] : x - off[0]) - at) * side < 0);
