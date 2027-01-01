@@ -9,7 +9,7 @@ import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:z
 import { loadZone, TMP, CELL, EQ } from '../eq/zones.mjs'; import { plant } from '../eq/classify.mjs'; import { prepZone, raise, SURF } from '../eq/compose.mjs'; import { openS3D, parseWLD } from '../eq/s3d.mjs'; import { decode } from '../eq/image.mjs'; import { write } from './png.mjs'; import { beyond } from './edge.mjs';
 const ROOT = path.resolve(import.meta.dirname, '../..'), OUT = path.join(process.env.NORRATH_ORIG || path.join(ROOT, 'orig'), 't'), RAW = path.join(OUT, 'raw'), IDX = path.join(OUT, 'index.json'); fs.mkdirSync(RAW, { recursive: true });
 const L = JSON.parse(fs.readFileSync(path.join(TMP, 'layout.json'))), I = fs.existsSync(IDX) ? JSON.parse(fs.readFileSync(IDX)) : { zones: {}, tex: {} };
-const LEAVES = { gfaydark: /^nekpine\./, qrg: /^(trees|drtree)\./ }; // leaves among the faces of the land
+const LEAVES = { gfaydark: /^nekpine\./, qrg: /^drtree\./ }; // leaves among the faces of the land. Not trees.bmp of Surefall Glade: a painted row of trees that closes the game's zone off, on bare pink; here it stood as a wall in the middle of Qeynos Hills
 
 // ---- our own trees, by where they stand
 const near = (m, x, z, r) => { const i = Math.round(x / 4), j = Math.round(z / 4), R = Math.ceil(r / 4); for (let u = -R; u <= R; u++) for (let v = -R; v <= R; v++) { const l = m.get((i + u) + ',' + (j + v)); if (l) for (let k = 0; k < l.length; k += 2) if ((l[k] - x) ** 2 + (l[k + 1] - z) ** 2 < r * r) return true; } return false; }, put = (m, x, z) => { const e = Math.round(x / 4) + ',' + Math.round(z / 4); (m.get(e) || m.set(e, []).get(e)).push(x, z); };
