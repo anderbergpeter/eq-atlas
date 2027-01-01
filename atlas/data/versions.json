@@ -1,5 +1,115 @@
 [
  {
+  "v": "0.1.229",
+  "at": "2027-01-01T19:05Z",
+  "new": [
+   "Original look: the last ten zones of Velious are in, among them Eastern Wastes, Great Divide, Kael Drakkel, Thurgadin and Skyshrine. With them every zone of the atlas can be seen with the game's own graphics",
+   "Plane of Sky: V now lands by the Key Master on the first island, and the portals in the corners take one on to the next island with E. Each says which key it asks for in the game. Who walks off the edge falls to East Freeport",
+   "Plane of Sky: those who live on the islands are seen also when one flies there in the world",
+   "Kedge Keep: the sharks, mermaids and seahorses swim instead of lying on the floor, and a visit to Undertow shows Undertow",
+   "Gear: the list of items can be sorted by Most points, counted as chosen under Advise me"
+  ]
+ },
+ {
+  "v": "0.1.228",
+  "at": "2027-01-01T18:34Z",
+  "new": [
+   "Zooming in no longer changes from our look to the original one before your eyes: from far off the whole world already wears the colours of the original ground, and the ground, trees and houses of the place you zoom towards are fetched while you are still on the way.",
+   "The trees of the original look are fetched quietly once the map is up, and are seen from further off.",
+   "No more long stops when zooming in on places near the great seas.",
+   "The island of the spectres is back in the Oasis of Marr."
+  ]
+ },
+ {
+  "v": "0.1.227",
+  "at": "2027-01-01T18:14Z",
+  "new": [
+   "Original graphics in all of Odus, in Ocean of Tears, Erud's Crossing and Timorous Deep, and in the planes: Fear, Hate, Sky, Growth and Mischief. 111 of 121 zones have them now",
+   "The harbours of Qeynos and Erudin go over softly into the open sea",
+   "The Graphics slider is set by what the computer can carry in Firefox too. It always began on Low there"
+  ]
+ },
+ {
+  "v": "0.1.226",
+  "at": "2027-01-01T18:05Z",
+  "new": [
+   "The world shows sooner, above all in Firefox: what is not seen from above is fetched and built when it is needed, 3.6 MB less at the start",
+   "Lord Koi`Doken swims free in his pool instead of sticking in its walls, and so do Vilefang, the neriad weavers and the Muglwump"
+  ]
+ },
+ {
+  "v": "0.1.225",
+  "at": "2027-01-01T17:50Z",
+  "new": [
+   "Original graphics in seven dungeons of Velious: Crystal Caverns, Dragon Necropolis, Siren's Grotto, Sleeper's Tomb, Temple of Veeshan, Tower of Frozen Shadow and Velketor's Labyrinth",
+   "Mist and crystal that the game draws see-through are see-through there"
+  ]
+ },
+ {
+  "v": "0.1.224",
+  "at": "2027-01-01T17:43Z",
+  "new": [
+   "The map starts several times faster in Firefox",
+   "Gear: “Put on the best of everything” weighs two slots against each other: a staff against a weapon and something in the other hand, and an item that fits in two places goes where it does most good"
+  ]
+ },
+ {
+  "v": "0.1.223",
+  "at": "2027-01-01T17:24Z",
+  "new": [
+   "Original graphics in the nine dungeons of Kunark: Chardok, Crypt of Dalnir, Howling Stones, Kaesora, Kurn's Tower, Mines of Nurga, Temple of Droga, Old Sebilis and Veeshan's Peak. All of Kunark now has the original graphics",
+   "Gear: only the fastest haste counts, and every item whose haste is not counted now says so",
+   "Gear: “Put on the best of everything” finds a better outfit when several items have haste"
+  ]
+ },
+ {
+  "v": "0.1.222",
+  "at": "2027-01-01T17:09Z",
+  "new": [
+   "The white glowing spots on the backs of the sarnaks, and on some other figures in the original graphics, are gone"
+  ]
+ },
+ {
+  "v": "0.1.221",
+  "at": "2027-01-01T16:46Z",
+  "new": [
+   "Original graphics in the towns and the open country of Kunark: Cabilis, Firiona Vie, Karnor's Castle, the City of Mist and the eleven zones around them",
+   "Clazxiss in Frontier Mountains, Tourmaline in The Overthere and Trooper Frogzin at the Lake of Ill Omen stand where one can reach them"
+  ]
+ },
+ {
+  "v": "0.1.220",
+  "at": "2027-01-01T16:40Z",
+  "new": [
+   "Original graphics in the thirteen dungeons of Antonica: Befallen, Blackburrow, Runnyeye, High Keep, Upper and Lower Guk, Solusek's Eye, Nagafen's Lair, Temple of Solusek Ro, Najena, Permafrost, Qeynos Aqueducts and Splitpaw",
+   "All of Antonica and Faydwer now has the original graphics"
+  ]
+ },
+ {
+  "v": "0.1.219",
+  "at": "2027-01-01T16:30Z",
+  "new": [
+   "The bright pink wall in Qeynos Hills, near Blackburrow, is gone"
+  ]
+ },
+ {
+  "v": "0.1.218",
+  "at": "2027-01-01T16:27Z",
+  "new": [
+   "The lake of Halas no longer flickers between two kinds of water"
+  ]
+ },
+ {
+  "v": "0.1.217",
+  "at": "2027-01-01T16:18Z",
+  "new": [
+   "Original graphics in all the towns and all the open country of Antonica, from Qeynos and Halas to the Feerrott, Neriak and Cazic-Thule with them. The dungeons of Antonica and the other continents follow",
+   "The pale torn patches and dark strips in the sand of West Commonlands are gone",
+   "Walls of earth between the Plains of Karana, and between South Ro and the Oasis, are gone in the original graphics",
+   "Eight people and two quests that are not on Project 1999 have been taken away"
+  ]
+ },
+ {
   "v": "0.1.216",
   "at": "2027-01-01T14:51Z",
   "new": [

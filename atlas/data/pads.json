@@ -1,0 +1,28 @@
+{
+ "note": "The portals of the Plane of Sky, called ashtrays: the game has the server put them there, so the files of the zone lack them. Where they stand is read off the old map in data/maps/airplane.json, and the one on island 5, which that map has beside its island, off the overview map on the wiki. from and to are islands; at and land are [north, west, height] as the game counts; each leads one way only and wants its key",
+ "airplane": [
+  { "from": "1", "to": "Quest room", "key": "Veeshan's Key", "at": [1612, 533, -686.9], "land": [1574, 615, -770], "face": [1480, 615] },
+  { "from": "1", "to": "Island 1.5", "key": "Key of Swords", "at": [1419, 839, -686.9], "land": [516, 1108, -15.3] },
+  { "from": "1", "to": "Island 2", "key": "Key of the Misplaced", "at": [1360, 370, -686], "land": [-103, -434, -363.6] },
+  { "from": "1.5", "to": "Island 2", "key": "Key of the Misplaced", "at": [454, 1171, -7.3], "land": [-103, -434, -363.6] },
+  { "from": "2", "to": "Island 3", "key": "Key of Misfortune", "at": [-460, -580, -363.6], "land": [563, 320, -58.8] },
+  { "from": "3", "to": "Island 4", "key": "Key of Beasts", "at": [189, 231, -119.2], "land": [1196, -787, 125.9] },
+  { "from": "4", "to": "Island 5", "key": "Avian Key", "at": [493, -344, 123.9], "land": [-855, 1111, 418.8] },
+  { "from": "5", "to": "Island 6", "key": "Key of the Swarm", "at": [-208, 738, 406.5], "land": [-775, 408, 766.1] },
+  { "from": "6", "to": "Island 7", "key": "Key of Scale", "at": [-1208, 429, 766.1], "land": [-906, -388, 1006.6] },
+  { "from": "7", "to": "Island 8", "key": "Veeshan's Key", "at": [-717, -1136, 1008.9], "land": [-262, -1294, 1217.1] }
+ ],
+ "in": [1415, 547, -666.1],
+ "face": [1385, 601],
+ "isles": [
+  ["Island 1: thunder spirits", 1290, 660, -640],
+  ["Island 1.5: Noble Dojorn", 380, 1090, 60],
+  ["Island 2: azaracks", -260, -590, -290],
+  ["Island 3: Gorgalosk", 700, 420, 140],
+  ["Island 4: pegasi", 620, -700, 240],
+  ["Island 5: spirocs", -560, 1020, 500],
+  ["Island 6: bees", -1000, 220, 850],
+  ["Island 7: drakes", -1080, -850, 1150],
+  ["Island 8: Eye of Veeshan", -230, -1430, 1320]
+ ]
+}

@@ -4,7 +4,7 @@
 //  * Firiona Vie - the Dreadlands: each zone holds its own end and both the piece where they meet; one passes from the one to the other there.
 //  * Firiona Vie: the way down from a house by the harbour, under the bay and up again by the shore in the west ("Tunnel to City").
 import fs from 'node:fs'; import path from 'node:path'; import { K } from './classify.mjs'; import { openS3D, parseWLD } from './s3d.mjs'; import { EQ } from './zones.mjs';
-const TMP = path.resolve(import.meta.dirname, '../../world/_tmp'); let L_ = null; const L = () => { if (L_) return L_; try { L_ = JSON.parse(fs.readFileSync(path.join(TMP, 'layout.json'))); } catch { L_ = {}; } return L_; };
+const TMP = process.env.NORRATH_TMP || path.resolve(import.meta.dirname, '../../world/_tmp'); let L_ = null; const L = () => { if (L_) return L_; try { L_ = JSON.parse(fs.readFileSync(path.join(TMP, 'layout.json'))); } catch { L_ = {}; } return L_; };
 const inBox = (b, x, z, e = 0) => x >= b[0] - e && x <= b[2] + e && z >= b[1] - e && z <= b[3] + e;
 // centre line of the tunnel in East Commonlands' own coordinates; the merchants' cave lies between the 8th point and the 12th
 const EC = [[-850, 1060], [-840, 1260], [-820, 1380], [-740, 1500], [-705, 1610], [-630, 1690], [-420, 1690], [-200, 1690], [-60, 1735], [10, 1800], [30, 1880], [30, 2040], [0, 2140], [-55, 2280], [20, 2385], [120, 2455], [330, 2475], [560, 2460], [780, 2440], [900, 2490], [1000, 2580], [1050, 2720], [1080, 2900], [1180, 3010], [1270, 3070], [1340, 3125], [1700, 3135]];

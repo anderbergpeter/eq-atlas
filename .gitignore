@@ -7,6 +7,8 @@ atlas/world/
 
 # the original graphics of the game: they belong to Daybreak Game Company, and never go into this repository
 atlas/orig/
+# a run of tools/orig/zones.mjs, the same kind of files
+atlas/orig-*/
 
 # the site for another host, built by atlas/tools/site.mjs
 /dist/
