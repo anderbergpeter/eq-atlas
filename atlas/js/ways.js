@@ -9,7 +9,7 @@ const HAVE = new Set(['sebilis', 'guktop', 'gukbottom', 'befallen', 'blackburrow
 const DOORS = { warrens: ['Stonebrunt Mountains', 'Paineel'], gukbottom: ['Upper Guk, through the water in the north', 'Upper Guk, through the water farther south', 'Upper Guk, the dry passage in the west, to the frogloks', 'Upper Guk, the dry passage in the east, to the ghouls'], blackburrow: ['Everfrost Peaks', 'Qeynos Hills'], runnyeye: ['Gorge of King Xorbb', 'Misty Thicket'], soldunga: ['Lavastorm Mountains', "Nagafen's Lair, the passage in the west", "Nagafen's Lair, the passage in the middle", "Nagafen's Lair, the passage far in the south", "Nagafen's Lair, the passage in the north"], soldungb: ['Lavastorm Mountains', "Solusek's Eye, the passage in the west", "Solusek's Eye, the passage in the middle", "Solusek's Eye, the passage far in the south", "Solusek's Eye, the passage in the north"] };
 export class Ways {
   constructor(app) { this.app = app; this.got = {}; this.on = null; }
-  has(e) { return HAVE.has(e?.zone) && !e.shop && !e.astray; }
+  has(e) { return HAVE.has(e?.zone) && !e.astray; }
   async _load(s) { return this.got[s] ||= await fetch(`./data/ways/${s}.json?v=${window.V?.data || ''}`).then((r) => { if (!r.ok) throw new Error('ways ' + r.status); return r.json(); }); }
   async find(e) { return !!(await this._load(e.zone)).ways[e.id]; }
   /** the zone lines from which there is a way to e: [[number, name]] */
