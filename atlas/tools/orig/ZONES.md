@@ -34,7 +34,7 @@ which: after a zone has been moved only the one who moved it has the right folde
 ## What it does
 
 1. **houses**: `tools/eq/structs.mjs`, `houses.mjs`, `glow.mjs`. 2. **pairs**: `pairs.mjs`. 3. **ground**: `ground.mjs`, twice, since the seams look at the neighbours, then `flicker.mjs`.
-4. **trees**: `trees.mjs`. The people and skies of the whole world once in each run. 5. **check**: `floors.mjs` and `torn.mjs`, for the table only.
+4. **trees**: `trees.mjs`. The people and skies of the whole world once in each run. 5. **check**: `floors.mjs`, `torn.mjs` and `steps.mjs`, for the table only.
 6. **look**: the page with these files laid over the finished ones. Three pictures (from above; on foot near the first way in; where the most people stand), three seconds of walking, and all errors of the page.
 7. **stand**: `stand.mjs` over the lot in the original look, and over the whole world as the site will have it, where a finished zone meets one that is not.
 
@@ -46,7 +46,7 @@ node tools/orig/zones.mjs orig-antonica again ground,look commons      forget th
 node tools/orig/zones.mjs orig-antonica merge <an atlas/orig>          put those that are ready among the finished ones
 ```
 
-`again houses` also forgets what was built on it. After a change in `ground.mjs`: `again ground`. After one in `structs.mjs`: `again houses,ground`, since the ground is what the houses leave. After one in `js/`: `again look,stand`.
+By hand the order is the same: after `houses.mjs` always `glow.mjs` and `pairs.mjs`, or the order of the faces is lost. `again houses` also forgets what was built on it. After a change in `ground.mjs`: `again ground`. After one in `structs.mjs`: `again houses,ground`, since the ground is what the houses leave. After one in `js/`: `again look,stand`.
 
 `merge` is for the one who publishes. It copies only zones that are ready, writes the lists anew with the others left as they are, and gives a picture another name where the folder has another
 one under the same. It prints the line for `data/original.json`. The zones of the lot are added there in the pull request.
@@ -64,6 +64,10 @@ the floor, pages that stop. If a zone resists for half an hour leave it out: it 
   the ground (let `gather()` in `structs.mjs` skip it, as it does in the zones of `LEVEL`); or the client's own sheet lies twice.
 - **Torn, widest ft**. Corners that are one in the client and lie apart here, so that one sees through the ground. A few along the edge are the walls `ground.mjs` hangs there itself. Many, or wide ones
   in the middle, come from ground that was lifted in one place and not in the next: put the zone in `LEVEL` in `structs.mjs`, then nothing is lifted.
+- **A step of … ft up to …**. An upright wall of sand or grass where two zones meet: the game has them at different heights, and the atlas lays them side by side. Only a hint, and the numbers are world
+  feet, x and z. Go there on foot: mend it if one meets it on the way from the one zone into the other, leave it if it is a hill or a cliff. The way is `RAMP` in `tools/eq/structs.mjs`, `zone: [z from, z to,
+  height at the far end]` in the zone's own feet: the empty end of one zone leans down with all that stands on it. It knows the z axis only, and `trees.mjs` does not know it at all: add what the place needs.
+  East Freeport was the first. Then `again houses,ground,trees`. Only steps between two zones that are both in the original look are told of.
 - **Houses hang over the ground, or stand in it**. The atlas lifts some land by a few feet, and the original ground does not follow: `LEVEL`, as above. Seen in the Freeports.
 - **Off the floor**. How many stand more than .3 ft from a floor of the houses. Only a hint: the ground is not in it. What counts is the next one.
 - **people: … a floor goes through the body / no ground under its feet**. From `stand.mjs`. First ask whether the floor is right: two floors a few feet apart mean a house that is drawn twice, by this zone
