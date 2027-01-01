@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.211",
+  "at": "2027-01-01T13:03Z",
+  "new": [
+   "Unique loot: last on the card of a zone stands what drops there and nowhere else. Point at a thing to see it, press it for the P99 wiki, press the name beside it to fly to the one that drops it",
+   "The way down to Old Sebilis: the ground no longer comes in through the walls and jumps about. The same in rooms in Skyfire, West Freeport and North Qeynos"
+  ]
+ },
+ {
   "v": "0.1.210",
   "at": "2027-01-01T12:39Z",
   "new": [
