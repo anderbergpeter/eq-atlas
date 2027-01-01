@@ -35,8 +35,9 @@ have={} # the windows the site has already; craft-items.json are those of the je
 for f in('data/quest-items.json','named/drop-items.json','named/goods.json','named/facts.json','data/craft-items.json'):have.update(json.load(open(os.path.join(HERE,'../..',f),encoding='utf8'))['items'])
 spelt={low(n):n for n in have}
 class Craft:
-    def __init__(self,skill,id,name,also,text):
-        self.id,self.name,self.also=id,name,also;self.I={r['id']:r for r in table('items')};self.R={r['id']:r for r in table('tradeskill_recipe') if r['tradeskill']==skill and r['enabled']};self.by=collections.defaultdict(list);self.skills={r['id']:r['tradeskill'] for r in table('tradeskill_recipe') if r['enabled']};self.entries=table('tradeskill_recipe_entries')
+    KITS=[] # the containers of this craft that are in the game so far, for a group whose container is *: those of them the database names
+    def __init__(self,skill,id,name,also,text,tool,kits=()):
+        self.tool=tool;self.KITS=list(kits);self.boxes=[];self.id,self.name,self.also=id,name,also;self.I={r['id']:r for r in table('items')};self.R={r['id']:r for r in table('tradeskill_recipe') if r['tradeskill']==skill and r['enabled']};self.by=collections.defaultdict(list);self.skills={r['id']:r['tradeskill'] for r in table('tradeskill_recipe') if r['enabled']};self.entries=table('tradeskill_recipe_entries')
         for e in self.entries:self.by[e['recipe_id']].append(e)
         self.ids=collections.defaultdict(list)
         for i in self.I.values():self.ids[low(i['Name'])].append(i)
@@ -65,7 +66,12 @@ class Craft:
             if trivial!='?' and int(trivial)!=t:self.differ.append('%s %s (%d)'%(name,trivial,t))
         elif len(self.ids[low(name)])>=1:self.out.setdefault(name,self.ids[low(name)][0]['id'])
         if trivial!='?':e['trivial']=int(trivial)
-        if box!='Forge':e['in']=box
+        if trivial=='0':e.pop('trivial');e['sure']=1 # it cannot fail, and teaches nothing
+        l=box.split(', ') if box!='*' else [k for k in self.KITS if k==self.tool and any(x['iscontainer'] and x['item_id']<1000 for x in b) or any(x['iscontainer'] and x['item_id'] in self.I and low(self.I[x['item_id']]['Name'])==low(k) for x in b)]
+        n=sum(want.values());l=[k for k in l if not self.ids[low(k)] or self.ids[low(k)][0]['bagslots']>=n];assert l,(name,'fits nowhere') # a part lies in every slot, and a small kit has only two
+        for k in l:
+            if k not in self.boxes:self.boxes.append(k)
+        if l!=[self.tool]:e['in']=l[0] if len(l)==1 else l
         e['group']=len(self.groups)-1;self.recipes.append(e)
     def elsewhere(self,names):
         """what another craft makes, by its name"""
@@ -74,7 +80,7 @@ class Craft:
             if e['successcount'] and not e['componentcount'] and e['item_id'] in want and e['recipe_id'] in self.skills and N.get(self.skills[e['recipe_id']],self.name.lower())!=self.name.lower():o.setdefault(want[e['item_id']],set()).add(N[self.skills[e['recipe_id']]])
         return {n:sorted(s) for n,s in sorted(o.items())}
     def write(self,extra,wiki={},pages={},windows={}):
-        made=list(dict.fromkeys(r['item'] for r in self.recipes));uses=list(dict.fromkeys([p for r in self.recipes for p in r['parts']]+[p for t in extra.get('notes',[]) for p in t['parts']]+[x for s in extra['spells'] for x in[s['item'],s['spell'],*s['parts']]]));items={}
+        made=list(dict.fromkeys(r['item'] for r in self.recipes));uses=list(dict.fromkeys([p for r in self.recipes for p in r['parts']]+[p for t in extra.get('notes',[]) for p in t['parts']]+[x for s in extra['spells'] for x in[s['item'],s['spell'],*s['parts']]]+[k for k in self.boxes if k not in extra.get('places',{})]));items={}
         for n in made+uses:
             i=self.I.get(self.out.get(n)) or (self.ids[low(n)] or [None])[0]
             if n in have or n in items:continue
@@ -87,10 +93,10 @@ class Craft:
             l=[p for p in r.pop('lost',[]) if p in self.back]
             if l:r['lost']=l;print('not given back:',r['item'],l)
         J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'));d=os.path.join(DATA,'crafts');os.makedirs(d,exist_ok=True);save=lambda f,s:open(os.path.join(d,f),'w',encoding='utf8',newline='\n').write(s);CHECKED='2027-01-01'
-        head={'version':1,'from':['https://github.com/SecretsOTheP/EQMacEmu','https://wiki.project1999.com'],'checked':CHECKED,'groups':self.groups,'keeps':keeps,**{k:v for k,v in extra.items() if k!='spells'}}
+        head={'version':1,'from':['https://github.com/SecretsOTheP/EQMacEmu','https://wiki.project1999.com'],'checked':CHECKED,'groups':self.groups,'keeps':keeps,**{k:v for k,v in extra.items() if k not in('spells','with')}}
         save(self.id+'.json',J(head)[:-1]+',"spells":[\n'+',\n'.join(map(J,extra['spells']))+'\n],"recipes":[\n'+',\n'.join(map(J,self.recipes))+'\n]}\n')
         save(self.id+'-items.json','{"version":1,"checked":"'+CHECKED+'","items":{\n'+',\n'.join(J(n)+':'+J(items[n]) for n in sorted(items))+'\n}}\n')
-        f=os.path.join(d,'index.json');old=json.load(open(f,encoding='utf8'))['crafts'] if os.path.exists(f) else [];new={'id':self.id,'name':self.name,'also':self.also,'tool':extra['tool'],'things':len(made),'places':sorted(extra.get('places',{})),'makes':made,'uses':[u for u in uses if u not in made]+[],'both':[u for u in uses if u in made]};l=[c for c in old if c['id']!=self.id]+[new];l.sort(key=lambda c:c['id'])
+        f=os.path.join(d,'index.json');old=json.load(open(f,encoding='utf8'))['crafts'] if os.path.exists(f) else [];new={'id':self.id,'name':self.name,'also':self.also,'tool':self.tool,'with':extra['with'],'things':len(made),'boxes':sorted({*self.boxes,*extra.get('places',{})}),'makes':made,'uses':[u for u in uses if u not in made]+[],'both':[u for u in uses if u in made]};l=[c for c in old if c['id']!=self.id]+[new];l.sort(key=lambda c:c['id'])
         save('index.json','{"version":1,"crafts":[\n'+',\n'.join(map(J,l))+'\n]}\n')
         print(len(self.recipes),'recipes for',len(made),'items,',sum('trivial' not in r for r in self.recipes),'without a trivial on the wiki,',len(self.own),'with the parts of the wiki and not of the database;',len(items),'item windows');print('given back:',dict(self.back));print('another trivial than the database:',len(self.differ))
         return made,uses,items

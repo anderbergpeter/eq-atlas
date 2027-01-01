@@ -2,6 +2,7 @@
 # A trivial of which the wiki only says "more than" or "less than" is a ? here.
 
 == Metal and parts | Forge
+4731 20 High Quality Metal Bits
 3781 21 Block of Ore
 5458 21 Metal Bits
 6098 21 Small Brick of Enchanted Ore
@@ -502,6 +503,8 @@
 5569 120 Northman Ring Sleeves
 5558 124 Northman Ring Belt
 4936 139 Imbued Northman Ring Gorget
+13565 142 Imbued Northman Claymore (Rallos Zek)
+4924 142 Imbued Northman Claymore (The Tribunal)
 4931 143 Imbued Northman Ring Belt
 4941 146 Imbued Northman Ring Mask
 4932 147 Imbued Northman Ring Boots
@@ -510,6 +513,8 @@
 4937 147 Imbued Northman Ring Helm
 4940 147 Imbued Northman Ring Mantle
 4942 147 Imbued Northman Ring Sleeves
+13564 150 Imbued Northman Battle Axe (Rallos Zek)
+4922 150 Imbued Northman Battle Axe (The Tribunal)
 4934 150 Imbued Northman Ring Cloak
 4938 155 Imbued Northman Ring Leggings
 4939 155 Imbued Northman Ring Mail
@@ -712,6 +717,10 @@
 5486 43 Mithril Bits
 5499 47 Mithril Studs
 5487 68 Mithril Boning
+4396 ? Fier`Dal Sewing Kit
+
+== Halfling, in Rivervale | Vale Forge
+13333 162 Vale Sewing Kit
 
 == Dark elf, in Neriak | Teir`dal Forge
 3775 29 Block of Adamantite

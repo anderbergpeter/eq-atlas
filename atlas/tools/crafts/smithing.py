@@ -1,18 +1,18 @@
 # What players can make with blacksmithing, into data/crafts/ (see common.py):
 #   python atlas/tools/crafts/smithing.py <folder with the unpacked .sql of EQMacEmu>
 # As with the jewelry (jewelry.py) a recipe is taken only when the Project 1999 wiki has it too, and the wiki decides. smithing.txt is the list; what is left out is counted at the end.
-# The pages it was checked against: Blacksmithing, and Cultural Tradeskills of the barbarians, dark elves, dwarves, high elves, humans, iksar, ogres and wood elves. What is made for a quest was checked against the quest on the site.
+# The pages it was checked against: Blacksmithing, and Cultural Tradeskills of the barbarians, dark elves, dwarves, halflings, high elves, humans, iksar, ogres and wood elves. What is made for a quest was checked against the quest on the site.
 import sys,re,collections
 from common import *
-c=Craft(63,'smithing','Blacksmithing',['smithing','smith'],'smithing.txt')
+c=Craft(63,'smithing','Blacksmithing',['smithing','smith'],'smithing.txt','Forge')
 # where the forges stand: the objects of the database, and where the wiki gives a place it is the same. kind of object there, page on the wiki
-FORGES={'Forge':(17,'Blacksmithing'),'Koada`dal Forge':(31,'Cultural Tradeskills: High Elf'),'Teir`dal Forge':(32,'Cultural Tradeskills: Dark Elf'),'Oggok Forge':(33,'Cultural Tradeskills: Ogre'),'Stormguard Forge':(34,'Cultural Tradeskills: Dwarf'),'Northman Forge':(36,'Cultural Tradeskills: Barbarian'),'Cabilis Forge':(38,'Cultural Tradeskills: Iksar'),'Antonican Forge':(39,'Cultural Tradeskills: Human'),'Royal Qeynos Forge':(40,'Cultural Tradeskills: Human'),'Fier`dal Forge':(48,'Cultural Tradeskills: Wood Elf')}
+FORGES={'Forge':(17,'Blacksmithing'),'Koada`dal Forge':(31,'Cultural Tradeskills: High Elf'),'Teir`dal Forge':(32,'Cultural Tradeskills: Dark Elf'),'Oggok Forge':(33,'Cultural Tradeskills: Ogre'),'Stormguard Forge':(34,'Cultural Tradeskills: Dwarf'),'Northman Forge':(36,'Cultural Tradeskills: Barbarian'),'Cabilis Forge':(38,'Cultural Tradeskills: Iksar'),'Antonican Forge':(39,'Cultural Tradeskills: Human'),'Royal Qeynos Forge':(40,'Cultural Tradeskills: Human'),'Fier`dal Forge':(48,'Cultural Tradeskills: Wood Elf'),'Vale Forge':(49,'Cultural Tradeskills: Halfling')}
 NEAR={'Antonican Forge':'Behind the warriors, on the wooden platform','Royal Qeynos Forge':'Near the clock','Cabilis Forge':'At the top of Fortress Talishan','Stormguard Forge':"By Redfist's Metals"}
-RACE={'Koada`dal Forge':'high elves','Teir`dal Forge':'dark elves','Oggok Forge':'ogres','Stormguard Forge':'dwarves','Northman Forge':'barbarians','Cabilis Forge':'iksar','Antonican Forge':'humans','Royal Qeynos Forge':'humans','Fier`dal Forge':'wood elves'} # a people's own recipes are for that people only
+RACE={'Koada`dal Forge':'high elves','Teir`dal Forge':'dark elves','Oggok Forge':'ogres','Stormguard Forge':'dwarves','Northman Forge':'barbarians','Cabilis Forge':'iksar','Antonican Forge':'humans','Royal Qeynos Forge':'humans','Fier`dal Forge':'wood elves','Vale Forge':'halflings'} # a people's own recipes are for that people only
 ids={z['zoneidnumber']:z['short_name'] for z in table('zone')};zones=json.load(open(os.path.join(DATA,'zones.json'),encoding='utf8'))['zones'];zones=set(zones) if isinstance(zones,dict) else {z['short'] for z in zones};places={}
 for n,(t,page) in FORGES.items():
     l=sorted({(ids[o['zoneid']],round(o['ypos']),round(o['xpos'])) for o in table('object') if o['type']==t and ids.get(o['zoneid']) in zones});assert l,n
-    places[n]={'page':page,**({'race':RACE[n]} if n in RACE else {}),'at':[[z,NEAR.get(n,''),[y,x]] for z,y,x in l]}
+    places[n]={'page':page,'at':[[z,NEAR.get(n,''),[y,x]] for z,y,x in l]}
 places['Grand Forge']={'page':'Long Iron Rod Quest','at':[['dalnir','Deep in the crypt']]}
 next(r for r in c.recipes if r['item']=='Long Iron Rod')['in']='Grand Forge'
 for n,k in (('Metal Bits',2),('Folded Sheet of Brellium',1),('Silvered Throwing Knife',1)): # how many at a time, where the wiki says another number
@@ -34,7 +34,7 @@ notes=[{'for':fine,'title':'In another color','text':'Put the finished piece bac
 FOUND={**{'%s Blade Mold'%n:[['Smithy Krikt','cabeast','Sells it']] for n in('Fer`Esh','Shan`Tok','Sheer')},'A Mancatcher Crown':[['Weaponsmith Grugl','cabeast','Sells it']]}
 other={**{d:['resin and an extract, in a Medium Clay Jar'] for d in dyes}}
 parts={p for r in c.recipes for p in r['parts']}|{'Jar of Acid','Jar of Lacquer',*dyes};made={r['item'] for r in c.recipes}|{s['item'] for s in spells}
-made,uses,items=c.write({'tool':'Forge','spells':spells,'places':places,'notes':notes,'found':FOUND,'other':{**c.elsewhere(parts-made),**other}},wiki=WIKI,windows=WINDOWS)
+made,uses,items=c.write({'with':'in a forge','only':RACE,'spells':spells,'places':places,'notes':notes,'found':FOUND,'other':{**c.elsewhere(parts-made),**other}},wiki=WIKI,pages={'Fier`Dal Sewing Kit':"Feir'Dal Sewing Kit"},windows=WINDOWS)
 left=[r for i,r in c.R.items() if i not in c.used];dyed=[r for r in left if any(c.I[e['item_id']]['Name'] in dyes for e in c.by[r['id']] if e['componentcount'] and e['item_id'] in c.I)];later=[r for r in left if r['min_expansion']>=3]
 print(len(c.R),'recipes in the database;',len(left),'left out:',len(dyed),'of them dyed fine plate, told in a note,',len(later),'marked as later than Velious,',len(left)-len(dyed)-len(later),'others that the wiki does not have for Project 1999')
 if '-v' in sys.argv:print('; '.join(sorted(r['name'] for r in left if r not in dyed and r not in later)))
