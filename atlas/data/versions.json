@@ -1,5 +1,15 @@
 [
  {
+  "v": "0.1.235",
+  "at": "2027-01-01T21:05Z",
+  "new": [
+   "Gear: the boxes stand where the inventory of the game has them, so that one finds the same thing in the same place. The instruments of a bard and the bow of a ranger lie in the places for bags",
+   "Gear: two of the same can be worn where the game allows it, as two Singing Steel Bracers. 885 things were taken for LORE though they are not",
+   "Gear: 125 things that were missing, such as the Crafted Velium Battle Axe, the Fading Shadow Long Sword and the Sash of Infinite Blows, and the whole item window on 2,200 more",
+   "Gear: who searches in one slot also sees what goes in another, with its place: Breath of Harmony, for one, only goes in Primary"
+  ]
+ },
+ {
   "v": "0.1.234",
   "at": "2027-01-01T20:58Z",
   "new": [
