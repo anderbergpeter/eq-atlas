@@ -62,6 +62,8 @@ class Craft:
             assert int(no) not in self.used,name;self.used.add(int(no));assert len(made)==1 or re.sub(r' \(.*','',low(name)) in map(lambda i:low(self.I[i]['Name']),made),(name,made)
             m=next((i for i in made if low(self.I[i]['Name'])==low(re.sub(r' \((?!x).*\)$','',name))),made[0]);self.out.setdefault(name,m);assert self.out[name]==m,('two items of one name',name)
             if out[m]>1:e['makes']=out[m]
+            more={self.call(self.I[i]['Name']):k for i,k in out.items() if i!=m and i in made}
+            if more:e['plus']=more # what comes out besides, such as the empty bottles of a mix
             t=self.R[int(no)]['trivial']
             if trivial!='?' and int(trivial)!=t:self.differ.append('%s %s (%d)'%(name,trivial,t))
         elif len(self.ids[low(name)])>=1:self.out.setdefault(name,self.ids[low(name)][0]['id'])
