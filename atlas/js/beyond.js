@@ -1,19 +1,21 @@
-// The view through a way in the open whose two ends lie far apart in our world, as the wooded ravine from the Dreadlands to the Burning Woods. In the game both zones hold the
-// whole ravine, each its own copy; here one walks over from the one to the other halfway, unseen (LINKS in walk.js). What lies past the middle is not the copy, which hangs over
+// The view through a way in the open whose two ends lie far apart in our world, as the wooded ravine from the Dreadlands to the Burning Woods and the pass from Eastern Wastes to the Great Divide. In the game both zones hold the
+// whole way, each its own copy; here one walks over from the one to the other halfway, unseen (LINKS in walk.js). What lies past the middle is not the copy, which hangs over
 // other land: it is the next zone itself, drawn in the same picture by a second eye that stands in the other copy where one stands in this one. So both sides of the middle are
 // the same picture before the step and after it, in both looks, with their trees and shadows. Whoever is not in the ravine, or on foot before it, sees the world as it lies.
 import * as THREE from 'three';
 import { U } from './gfx.js';
 
 /** a, b: the two zones; d: the first one's place less the second's [x, z, height]; in the first one's own feet, at: the middle (a lies north of it), x: how wide the ravine is, side: where a's own ground
- *  begins (between that and the middle only the ravine is a's, what lies beside it belongs to others), hall: how far south and between which heights one is in the ravine, mid: the middle of the way */
-export const WAYS = [{ a: 'burningwood', b: 'dreadlands', d: [0, 8454.5, 1], at: 5114.5, x: [240, 1328], side: 3975, hall: [6150, 130, 520], mid: 800 }];
+ *  begins (between that and the middle only the ravine is a's, what lies beside it belongs to others), hall: how far south and between which heights one is in the ravine, mid: the middle of the way. ax 0: the way runs east and west instead. Then a lies west of the middle, x is how wide it is from north to south, and
+ *  at, side and hall go eastwards. from: where the ravine itself begins, when that is not where a's ground begins */
+export const WAYS = [{ a: 'burningwood', b: 'dreadlands', d: [0, 8454.5, 1], at: 5114.5, x: [240, 1328], side: 3975, hall: [6150, 130, 520], mid: 800 },
+  { a: 'greatdivide', b: 'eastwastes', d: [11810.2, 0, 0], at: 5110, x: [1450, 2160], side: 5110 /* nobody else has land beside it */, from: 4560, hall: [6200, 60, 430], mid: 1800, ax: 0 }];
 const FAR = 2950;
 export class Beyond {
   constructor(app) { this.app = app; this.eye = null; this.cam = new THREE.PerspectiveCamera(); this.fr = new THREE.Frustum(); this.m = new THREE.Matrix4(); this.T = new THREE.Vector3(); this.f = new THREE.Vector3(); this.sc = new THREE.OrthographicCamera(); app.shadows.more = (c, i, r, f, cast) => this._shade(c, i, r, f, cast); }
   /** on which side of which way does one stand, and is there anything of it to see? */
-  _at(p) { const a = this.app, Z = a.W.zones; if (a.mode !== 'world' || a.only) return null; for (const w of WAYS) { const A = Z[w.a], B = Z[w.b]; if (!A || !B) continue; for (const back of [false, true]) { const o = back ? B : A, d = back ? w.d : [0, 0, 0], x = p.x - o.off[0] + d[0], z = p.z - o.off[1] + d[1], y = p.y - o.y + d[2]; if (back ? z < w.at - 12 : z > w.at + 12) continue;
-      const hall = x > w.x[0] && x < w.x[1] && z > w.side && z < w.hall[0] && y > w.hall[1] && y < w.hall[2]; if (!hall && !(a.rig.foot && Math.hypot(x - w.mid, z - w.at) < FAR && a.zoneAt(p.x, p.z) === (back ? w.b : w.a))) continue; return { w, back }; } } return null; }
+  _at(p) { const a = this.app, Z = a.W.zones; if (a.mode !== 'world' || a.only) return null; for (const w of WAYS) { const A = Z[w.a], B = Z[w.b]; if (!A || !B) continue; for (const back of [false, true]) { const o = back ? B : A, d = back ? w.d : [0, 0, 0], q = [p.x - o.off[0] + d[0], p.z - o.off[1] + d[1]], [x, z] = w.ax === 0 ? [q[1], q[0]] : q, y = p.y - o.y + d[2]; if (back ? z < w.at - 12 : z > w.at + 12) continue;
+      const hall = x > w.x[0] && x < w.x[1] && z > (w.from ?? w.side) && z < w.hall[0] && y > w.hall[1] && y < w.hall[2]; if (!hall && !(a.rig.foot && Math.hypot(x - w.mid, z - w.at) < FAR && a.zoneAt(p.x, p.z) === (back ? w.b : w.a))) continue; return { w, back }; } } return null; }
   /** before anything is asked for: c, the eye. Sets where the second one stands (eye), or null */
   update(c) { const p = c.position, h = this._at(p), was = this.here; this.here = h; U.uBeyK.value = 0; if (!h) { this.eye = null; return; } const { w, back } = h, Z = this.app.W.zones, A = Z[w.a], B = Z[w.b], s = back ? -1 : 1;
     if (was && was.w === w && was.back !== back) this._over(this.T); this.T.set(B.off[0] - A.off[0] - w.d[0], B.y - A.y - w.d[2], B.off[1] - A.off[1] - w.d[1]).multiplyScalar(s);
@@ -22,12 +24,12 @@ export class Beyond {
   begin() { if (this.eye) this._part(this.here.back); }
   /** which part of the world is drawn now: the first zone's, or the second's */
   _part(b) { this.sow(b); this.part = b; this._guests(!b); }
-  sow(b) { const { w } = this.here, Z = this.app.W.zones, A = Z[w.a], B = Z[w.b]; U.uBeyK.value = b ? 2 : 1; if (b) U.uBey.value.set(0, 0, 0, B.off[1] + w.at - w.d[1]); else U.uBey.value.set(A.off[0] + w.x[0], A.off[0] + w.x[1], A.off[1] + w.side, A.off[1] + w.at); }
+  sow(b) { const { w } = this.here, Z = this.app.W.zones, A = Z[w.a], B = Z[w.b], l = w.ax ?? 1, c = 1 - l; U.uBeyK.value = b ? 2 : 1; U.uBeyX.value = c; U.uBeyT.value.set(A.off[0] + w.d[0] - B.off[0], A.off[1] + w.d[1] - B.off[1]); if (b) U.uBey.value.set(0, 0, 0, B.off[l] + w.at - w.d[l]); else U.uBey.value.set(A.off[c] + w.x[0], A.off[c] + w.x[1], A.off[l] + w.side, A.off[l] + w.at); }
   /** the second zone's own hills reach into the walls of the first one's copy */
   _guests(hide) { const a = this.app, z = this.here.w.b; for (const e of [a.oldground?.live.get(z), a.plants.old?.live.get(z), a.structs.live.get(z)]) for (const g of [e?.group, e?.sg]) if (g) { if (hide) { if (g.visible) { g.visible = false; (this.hid ||= []).push(g); } } } if (!hide) this._back(); }
   _back() { for (const g of this.hid || []) g.visible = true; this.hid = null; }
   /** is this spot left out of the part that is drawn there? For grass, which is sown where one stands */
-  out(x, z) { const k = U.uBeyK.value, q = U.uBey.value; return k > 1.5 ? z < q.w : k > .5 && (z > q.w || z > q.z && (x < q.x || x > q.y)); }
+  out(x, z) { if (U.uBeyX.value) [x, z] = [z, x]; const k = U.uBeyK.value, q = U.uBey.value; return k > 1.5 ? z < q.w : k > .5 && (z > q.w || z > q.z && (x < q.x || x > q.y)); }
   /** one has just stepped over: the shadows that were drawn lie as they did, only elsewhere */
   _over(T) { const t = new THREE.Matrix4().makeTranslation(-T.x, -T.y, -T.z); for (const m of U.uShM.value) m.multiply(t); for (const c of this.app.shadows.cams) c.last?.p.add(T); }
   /** the other part into the same shadow picture */

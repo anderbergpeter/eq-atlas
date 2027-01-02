@@ -28,6 +28,7 @@ void main(){ if(uOld>.5&&texture2D(tOld,vT).r>.5) discard; // here lies the grou
   vec3 V=uCam-vW; float d=length(V); V/=d; vec2 uv=vT; vec4 nt=texture2D(tNrm,(uv*128.+.5)/129.); vec3 N; N.xz=(nt.xy*2.-1.)*(1.+.75*smoothstep(9000.,70000.,d)); N.y=sqrt(max(.02,1.-dot(N.xz,N.xz))); float ao=nt.z;
   vec2 cu=(uv*255.+.5)/256.; vec4 col=texture2D(tCol,cu), mt=texture2D(tMat,cu);
   float nA=texture2D(uNoise,vW.xz/2300.).r, nB=texture2D(uNoise,vW.xz/310.).g, nC=texture2D(uNoise,vW.xz/47.).b;
+  /* past the middle of a way that one steps over in (beyond.js) it is as light and as dark as on the other side, and goes over into its own */ if(uBeyK>1.5){ vec2 o=vW.xz+uBeyT; vec3 q=vec3(texture2D(uNoise,o/2300.).r,texture2D(uNoise,o/310.).g,texture2D(uNoise,o/47.).b); q=mix(q,vec3(nA,nB,nC),smoothstep(0.,600.,(uBeyX>.5?vW.x:vW.z)-uBey.w)); nA=q.x; nB=q.y; nC=q.z; }
   vec3 base=min(toLin(col.rgb)*1.95,vec3(.66)); base*=vec3(.97,1.05,.93);
   float w[8]; float steep=1.-N.y; float green=smoothstep(.02,.034,mt.y)*(1.-smoothstep(.05,.075,mt.y)); float rk=max(mt.y*(1.-green),smoothstep(.30,.46,steep+(nB-.5)*.16)*(1.-mt.w*.6)*(1.-green*(1.-smoothstep(.58,.78,steep)))); float snow=mt.w*(1.-smoothstep(.34,.52,steep+(nB-.5)*.2)); float sand=mt.z*(1.-rk); float dirt=mt.x*(1.-rk); float fo=col.a; float rest=max(0.,1.-max(dirt+sand+snow,rk));
   fo=sat(fo*1.3+(nB-.5)*.8)*rest; float gr=rest-fo; w[0]=gr*(1.-nA*.7); w[7]=gr*nA*.7; w[1]=dirt; float cl=smoothstep(.42,.6,steep); w[2]=rk*(1.-cl); w[6]=rk*cl; w[3]=sand; w[4]=snow; w[5]=fo;

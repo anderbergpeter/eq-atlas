@@ -4,7 +4,7 @@ import fs from 'node:fs'; import path from 'node:path'; import { TUNNEL_WAY } fr
 // East Commonlands - North Ro and Firiona Vie - the Dreadlands go underground: bore.mjs. Lake of Ill Omen - Firiona Vie follows the stream: river.mjs
 // The Overthere - Skyfire: a hall with a front on either side, the same in both zones
 // between North and South Karana there is a bridge, and between North and East Karana another: the river runs on beneath them. At the second a bank of earth was laid right across the river, and came up through the boards
-const UNDER = new Set(['cauldron>unrest', 'unrest>cauldron', 'northkarana>southkarana', 'southkarana>northkarana', 'northkarana>eastkarana', 'eastkarana>northkarana', 'ecommons>nro', 'nro>ecommons', 'firiona>dreadlands', 'dreadlands>firiona', 'overthere>skyfire', 'skyfire>overthere', 'dreadlands>frontiermtns', 'frontiermtns>dreadlands', 'burningwood>frontiermtns', 'frontiermtns>burningwood', 'tox>paineel', 'paineel>tox']);
+const UNDER = new Set(['cauldron>unrest', 'unrest>cauldron', 'northkarana>southkarana', 'southkarana>northkarana', 'northkarana>eastkarana', 'eastkarana>northkarana', 'ecommons>nro', 'nro>ecommons', 'firiona>dreadlands', 'dreadlands>firiona', 'overthere>skyfire', 'skyfire>overthere', 'dreadlands>frontiermtns', 'frontiermtns>dreadlands', 'burningwood>frontiermtns', 'frontiermtns>burningwood', 'tox>paineel', 'paineel>tox', 'eastwastes>greatdivide', 'greatdivide>eastwastes']);
 // the zones between Lake Rathetear and the desert form a ring that does not close; what is missing lies here, as one long pass
 const FAR = new Set(['rathemtnfeerrott', 'feerrottrathemtn']);
 const clamp = (v, a, b) => v < a ? a : v > b ? b : v;
