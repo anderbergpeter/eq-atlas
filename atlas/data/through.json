@@ -16,5 +16,9 @@
  "thurgadina": { "on": true, "starts": [["greatdivide", ""], ["thurgadinb", "From the passage in the north"], ["thurgadinb", "From the passage in the south, far down"]], "to": { "thurgadinb": { "1": "The passage in the north", "0": "The passage in the south, far down" }, "greatdivide": { "0": "" } } },
  "warrens": { "on": true, "starts": [["stonebrunt", ""], ["paineel", ""]], "to": { "paineel": { "0": "" }, "stonebrunt": { "0": "" } } },
  "freportw": { "on": true, "starts": [["ecommons", ""], ["freportn", ""], ["freporte", ""]], "to": {"freporte": {"0": ""}, "freportn": {"0": ""}, "ecommons": {"0": ""}} },
- "freporte": { "on": true, "starts": [["nro", ""], ["freportw", ""]], "to": {"freportw": {"0": ""}, "airplane": {"0": ""}, "nro": {"0": ""}} }
+ "freporte": { "on": true, "starts": [["nro", ""], ["freportw", ""]], "to": {"freportw": {"0": ""}, "airplane": {"0": ""}, "nro": {"0": ""}} },
+ "qeynos": { "on": true, "starts": [["qeynos2", ""], ["qcat", ""]], "to": {"qcat": {"0": ""}, "qeynos2": {"0": ""}} },
+ "qeynos2": { "on": true, "starts": [["qeytoqrg", ""], ["qeynos", ""], ["qcat", ""]], "to": {"qcat": {"0": ""}, "qeynos": {"0": ""}, "qeytoqrg": {"0": ""}} },
+ "felwithea": { "on": true, "starts": [["gfaydark", ""], ["felwitheb", ""]], "to": {"felwitheb": {"0": ""}, "gfaydark": {"0": ""}} },
+ "rivervale": { "on": true, "starts": [["misty", ""], ["kithicor", ""]], "to": {"kithicor": {"0": ""}, "misty": {"0": ""}} }
 }
