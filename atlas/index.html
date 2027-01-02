@@ -1,20 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script data-moved>if (location.hostname === 'anderbergpeter.github.io') location.replace('https://eq-atlas.abacs.workers.dev' + location.pathname.replace(/^\/eq-atlas/, '') + location.search + location.hash);</script>
+<script data-moved>(() => { const NEW = 'https://eqpilot.app', OLD = ['eq-atlas.abacs.workers.dev', 'anderbergpeter.github.io'], M = '~kept='; const KEYS = 'norrath-mine norrath-step norrath-gfx norrath-gfx-auto norrath-ultra nq norrath-look norrath-trees norrath-mobs norrath-shops norrath-quests norrath-tip eq-where eq-dress-own eq-dress-kept eq-dress-now eq-dress-points eq-dress-skills eq-live-voice eq-live-times eq-live-zoom'.split(' '); const L = location, i = L.hash.indexOf(M), hash = i < 0 ? L.hash : L.hash.slice(0, i), host = (u) => { try { return new URL(u).host; } catch { return ''; } }; if (OLD.includes(L.host)) { const o = { from: host(document.referrer) }; try { for (const k of KEYS) { const v = localStorage.getItem(k); if (v !== null) o[k] = v; } } catch {  } const s = encodeURIComponent(JSON.stringify(o)); L.replace(NEW + L.pathname.replace(/^\/eq-atlas(?=\/)/, '') + L.search + (s.length < 4e5 ? (hash || '#') + M + s : hash)); } else if (i >= 0) { const s = L.hash.slice(i + M.length); history.replaceState(history.state, '', L.pathname + L.search + (hash === '#' ? '' : hash)); if (!OLD.includes(host(document.referrer))) return; try { const o = JSON.parse(decodeURIComponent(s)); window.CAME = typeof o.from === 'string' && o.from ? 'https://' + o.from + '/' : ''; if (localStorage.getItem('eq-moved') === null) { let n = 0; for (const k of KEYS) if (typeof o[k] === 'string' && localStorage.getItem(k) === null) { localStorage.setItem(k, o[k]); n++; } if (n) localStorage.setItem('eq-moved', '1'); } } catch {  } } })();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>EQ Atlas · Norrath in 3D</title>
-<meta name="description" content="Every zone of Project 1999 EverQuest as one 3D world. Zoom from space down to the grass, walk through the cities and go down into the dungeons.">
-<meta property="og:title" content="EQ Atlas">
-<meta property="og:description" content="Every zone of Project 1999 EverQuest as one 3D world. Zoom from space down to the grass, walk through the cities and go down into the dungeons.">
-<meta property="og:url" content="https://eq-atlas.abacs.workers.dev/">
+<title>EQ Pilot · Map, GPS, gear and quests for Project 1999</title>
+<meta name="description" content="Every zone of Project 1999 EverQuest as one 3D world, with a GPS that follows you while you play, advice on gear, and quests step by step.">
+<meta property="og:title" content="EQ Pilot">
+<meta property="og:description" content="Every zone of Project 1999 EverQuest as one 3D world, with a GPS that follows you while you play, advice on gear, and quests step by step.">
+<meta property="og:url" content="https://eqpilot.app/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://eq-atlas.abacs.workers.dev/atlas/share.jpg">
+<meta property="og:image" content="https://eqpilot.app/atlas/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The dragon Trakanon in Old Sebilis, as EQ Atlas shows him">
+<meta property="og:image:alt" content="The dragon Trakanon in Old Sebilis, as EQ Pilot shows him">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://eqpilot.app/atlas/">
 <script>
   // the first word with the graphics card can take half a second, and nothing on the page answers meanwhile. A worker says it now, while the rest is on its way. js/gfx.js, contact(), waits for it. Not on a phone: a second context is memory it may not have
   if (typeof OffscreenCanvas !== 'undefined' && !matchMedia('(pointer: coarse)').matches) try { const u = URL.createObjectURL(new Blob(["const g=new OffscreenCanvas(1,1).getContext('webgl2',{alpha:true,depth:true,stencil:false,antialias:false,powerPreference:'high-performance'});if(g){g.getExtension('EXT_color_buffer_float');g.getParameter(g.VERSION)}postMessage(1);onmessage=()=>{g&&g.getExtension('WEBGL_lose_context')?.loseContext();close()}"], { type: 'text/javascript' })), w = new Worker(u), p = new Promise((k) => { w.onmessage = w.onerror = k; setTimeout(k, 4000); }); window.hello = async () => { await p; URL.revokeObjectURL(u); setTimeout(() => w.postMessage(0), 1500); setTimeout(() => w.terminate(), 3500); }; } catch {}
@@ -26,7 +27,7 @@
 <div id="labels"></div>
 
 <header>
-  <button id="home" title="Whole world (Esc)">EQ Atlas</button>
+  <button id="home" title="Whole world (Esc)">EQ Pilot</button>
   <nav id="conts" aria-label="Continents"></nav>
   <div id="search"><input id="q" type="text" placeholder="Zone, mob, quest or item" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="Search zone, place, monster, quest or item"><div id="hits"></div></div>
 </header>
@@ -57,7 +58,7 @@
   <button id="b-more" aria-expanded="false" title="Time of day, trees, graphics, help and more">More</button>
 </footer>
 
-<details id="about"><summary>About · <span id="ver">v0.1.269</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p><p class="fine">This site does not use cookies</p><p class="fine">Visits are counted without cookies, and IP addresses are not saved</p><p class="fine" id="rights">EQ Atlas is a free, unofficial fan project. It is not affiliated with or endorsed by Daybreak Game Company or Project 1999. EverQuest is a registered trademark of Daybreak Game Company LLC. The original textures and models belong to Daybreak Game Company; the rest are our own or CC0. The shapes of the zones are measured from the game and the design of the world belongs to its owners. If you hold rights to anything here and want it changed, use the Feedback button and we will fix it.</p></div></details>
+<details id="about"><summary>About · <span id="ver">v0.1.269</span></summary><div><p>Made by <b>Abacs</b>, Blue server - Europa</p><p class="fine">This site does not use cookies</p><p class="fine">Visits are counted without cookies, and IP addresses are not saved</p><p class="fine" id="rights">EQ Pilot is a free, unofficial fan project. It is not affiliated with or endorsed by Daybreak Game Company or Project 1999. EverQuest is a registered trademark of Daybreak Game Company LLC. The original textures and models belong to Daybreak Game Company; the rest are our own or CC0. The shapes of the zones are measured from the game and the design of the world belongs to its owners. If you hold rights to anything here and want it changed, use the Feedback button and we will fix it.</p></div></details>
 
 <div id="stick" aria-hidden="true"><i></i></div>
 <button id="jump" title="Jump. In water: rise">Jump</button>
@@ -111,7 +112,7 @@
   </div>
 </div>
 
-<div id="intro"><h1>EQ Atlas</h1><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
+<div id="intro"><h1>EQ Pilot</h1><p class="what">Map, GPS, gear and quests for Project 1999</p><div id="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><p id="status">Starting …</p></div>
 
 <!-- stamp: written by tools/stamp.mjs -->
 <script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","./js/beyond.js":"./js/beyond.js?v=2bf5e79e3b","./js/camera.js":"./js/camera.js?v=2bf5e79e3b","./js/crafts.js":"./js/crafts.js?v=2bf5e79e3b","./js/field.js":"./js/field.js?v=2bf5e79e3b","./js/fieldworker.js":"./js/fieldworker.js?v=2bf5e79e3b","./js/first.js":"./js/first.js?v=2bf5e79e3b","./js/follow.js":"./js/follow.js?v=2bf5e79e3b","./js/gfx.js":"./js/gfx.js?v=2bf5e79e3b","./js/gps.js":"./js/gps.js?v=2bf5e79e3b","./js/hollow.js":"./js/hollow.js?v=2bf5e79e3b","./js/labels.js":"./js/labels.js?v=2bf5e79e3b","./js/levels.js":"./js/levels.js?v=2bf5e79e3b","./js/lines.js":"./js/lines.js?v=2bf5e79e3b","./js/look.js":"./js/look.js?v=2bf5e79e3b","./js/mini.js":"./js/mini.js?v=2bf5e79e3b","./js/mobs.js":"./js/mobs.js?v=2bf5e79e3b","./js/oldground.js":"./js/oldground.js?v=2bf5e79e3b","./js/oldsky.js":"./js/oldsky.js?v=2bf5e79e3b","./js/oldtrees.js":"./js/oldtrees.js?v=2bf5e79e3b","./js/open.js":"./js/open.js?v=2bf5e79e3b","./js/paint.js":"./js/paint.js?v=2bf5e79e3b","./js/plants.js":"./js/plants.js?v=2bf5e79e3b","./js/quests.js":"./js/quests.js?v=2bf5e79e3b","./js/rescue.js":"./js/rescue.js?v=2bf5e79e3b","./js/route.js":"./js/route.js?v=2bf5e79e3b","./js/sky.js":"./js/sky.js?v=2bf5e79e3b","./js/structs.js":"./js/structs.js?v=2bf5e79e3b","./js/terrain.js":"./js/terrain.js?v=2bf5e79e3b","./js/tip.js":"./js/tip.js?v=2bf5e79e3b","./js/ui.js":"./js/ui.js?v=2bf5e79e3b","./js/ultra.js":"./js/ultra.js?v=2bf5e79e3b","./js/under.js":"./js/under.js?v=2bf5e79e3b","./js/visit.js":"./js/visit.js?v=2bf5e79e3b","./js/walk.js":"./js/walk.js?v=2bf5e79e3b","./js/ways.js":"./js/ways.js?v=2bf5e79e3b","./named/figures.js":"./named/figures.js?v=2bf5e79e3b","./named/idle.js":"./named/idle.js?v=2bf5e79e3b","./named/facts.js":"./named/facts.js?v=2bf5e79e3b"}}</script>
@@ -131,7 +132,7 @@
   // ?test marks a visit that tries the counting out: it is kept apart from the others
   // ?from=reddit in a link says where it stood. It is read here and taken out of the address, so that it does not come along when that is copied
   const said = new URLSearchParams(location.search).get('from'); if (said !== null) { const t = setInterval(() => { if (!window.atlas?.ready) return; clearInterval(t); const u = new URL(location.href); if (u.searchParams.has('from')) { u.searchParams.delete('from'); history.replaceState(history.state, '', u); } }, 200); }
-  const trial = new URLSearchParams(location.search).has('test'), here = location.hostname === 'eq-atlas.abacs.workers.dev';
+  const trial = new URLSearchParams(location.search).has('test'), here = location.hostname === 'eqpilot.app';
   { const t = setInterval(() => { if (!window.atlas) return; clearInterval(t); atlas.testing = trial; if (!/[?&]gps\b/.test(location.search) /* the small window of Live, within a visit that is counted already */ && (trial || here && !own && !/headless/i.test(navigator.userAgent))) import('./js/visit.js').then((m) => m.visit(atlas, trial, said)).catch(() => {}); }, 100); }
 </script>
 </body>

@@ -1,9 +1,11 @@
-# EQ Atlas
+# EQ Pilot
+
+Map, GPS, gear and quests for Project 1999.
 
 The whole world of EverQuest, as it is on Project 1999, as one 3D map in the browser. Zoom from space down to the
 grass, walk through the cities, go down into the dungeons floor by floor and step through the portals to the planes.
 
-**[Open EQ Atlas](https://eq-atlas.abacs.workers.dev/)**
+**[Open EQ Pilot](https://eqpilot.app/)**
 
 It runs in the browser with nothing to install. A computer with a graphics card gives the best picture. Phones work too.
 
@@ -39,10 +41,10 @@ How the world is measured and built is described in [`atlas/README.md`](atlas/RE
 ## Also in this repo
 
 [`greater-faydark/`](greater-faydark/) is the small game it all started with, where you explore Kelethin as a wood elf
-bard. [Play it here](https://eq-atlas.abacs.workers.dev/greater-faydark/).
+bard. [Play it here](https://eqpilot.app/greater-faydark/).
 
 ## About
 
 Made by Abacs, Blue server - Europa.
 
-EQ Atlas is a free, unofficial fan project. It is not affiliated with or endorsed by Daybreak Game Company or Project 1999. EverQuest is a registered trademark of Daybreak Game Company LLC. The original textures and models belong to Daybreak Game Company; the rest are our own or CC0. The shapes of the zones are measured from the game and the design of the world belongs to its owners. If you hold rights to anything here and want it changed, use the Feedback button and we will fix it.
+EQ Pilot is a free, unofficial fan project. It is not affiliated with or endorsed by Daybreak Game Company or Project 1999. EverQuest is a registered trademark of Daybreak Game Company LLC. The original textures and models belong to Daybreak Game Company; the rest are our own or CC0. The shapes of the zones are measured from the game and the design of the world belongs to its owners. If you hold rights to anything here and want it changed, use the Feedback button and we will fix it.
