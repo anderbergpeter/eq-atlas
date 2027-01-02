@@ -10,6 +10,9 @@ export const EDGE = {
   oasis: [[2, 2352, -1]], // South Ro goes on under it
   qeynos2: [[2, -1599, 1]], // the end of Qeynos Hills comes down to it there (RAMP), and goes in under it for its last ten feet (LIP)
 };
+/** a hole in the ground, shut in by its own cliffs: nothing of the country round it may be seen over them (tools/eq/brim.mjs raises a rim there). The seam goes up to the back of the rim,
+ *  and that of a neighbour, where it faces the hole, wears the same rock.  zone: { box: its square in its own feet, wall: the picture, ft: how large one is } */
+export const CLIFFS = { cauldron: { box: [-776, -1288, 2408, 1896], wall: 'caulstone.bmp', ft: 89 } };
 /** zones that end in under the lip of a neighbour: where that one has ground they lay no lid of turf over our land */
 export const TAKEN = new Set(['qeytoqrg']);
 export const beyond = (zone, off, x, z) => (EDGE[zone] || []).some(([k, at, side]) => ((k ? z - off[1] : x - off[0]) - at) * side < 0);
