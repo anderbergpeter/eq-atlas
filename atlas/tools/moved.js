@@ -6,7 +6,7 @@
   const L = location, i = L.hash.indexOf(M), hash = i < 0 ? L.hash : L.hash.slice(0, i), host = (u) => { try { return new URL(u).host; } catch { return ''; } };
   if (OLD.includes(L.host)) {
     const o = { from: host(document.referrer) }; try { for (const k of KEYS) { const v = localStorage.getItem(k); if (v !== null) o[k] = v; } } catch { /* nothing may be kept here */ }
-    const s = encodeURIComponent(JSON.stringify(o)); L.replace(NEW + L.pathname.replace(/^\/eq-atlas(?=\/)/, '') + L.search + (s.length < 4e5 ? (hash || '#') + M + s : hash));
+    const s = encodeURIComponent(JSON.stringify(o)); L.replace(NEW + L.pathname.replace(/^(\/eq-atlas)?(\/atlas)?(?=\/|$)/, '') + L.search + (s.length < 4e5 ? (hash || '#') + M + s : hash));
   } else if (i >= 0) {
     const s = L.hash.slice(i + M.length); history.replaceState(history.state, '', L.pathname + L.search + (hash === '#' ? '' : hash)); if (!OLD.includes(host(document.referrer))) return;
     try { const o = JSON.parse(decodeURIComponent(s)); window.CAME = typeof o.from === 'string' && o.from ? 'https://' + o.from + '/' : ''; /* which site a visitor came from, for the counting */
