@@ -1,5 +1,34 @@
 [
  {
+  "v": "0.1.259",
+  "at": "2027-01-02T10:13Z",
+  "new": [
+   "Yellow lines, and Live, in the Planes of Sky, Fear, Hate, Growth and Mischief. In Sky the line goes from island to island by the teleporters",
+   "The yellow lines in Crushbone go in through the tunnel and in Mistmoore along the road, no longer over the hills outside. In Mistmoore only six figures by the road have one until the way into the castle is found",
+   "Yellow lines in both Cabilis are laid anew, and a few lines that went behind the rock are taken away"
+  ]
+ },
+ {
+  "v": "0.1.258",
+  "at": "2027-01-02T10:04Z",
+  "new": [
+   "Live: the small window shows the land round you from above, with you in the middle, the names of the ways out, and \"below ground\" when you are in a tunnel",
+   "Live: − and + in the small window, and it stays as near as you left it, the next time too",
+   "Live: how to have the log of the game on always",
+   "Live: the arrow at a drop sits where it belongs in the small window",
+   "Quests: how to paste a copied line in the game, which needs a key of its own"
+  ]
+ },
+ {
+  "v": "0.1.257",
+  "at": "2027-01-02T09:55Z",
+  "new": [
+   "Live says when the game has written nothing in the log for three minutes, and what to write then: the game turns its log off each time you quit",
+   "Live: clearer steps, for the first time and for each time you start the game",
+   "Live: when the log is turned on again, the map waits for /who instead of trusting the zone you were in before"
+  ]
+ },
+ {
   "v": "0.1.256",
   "at": "2027-01-02T08:37Z",
   "new": [
