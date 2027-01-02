@@ -1,5 +1,38 @@
 [
  {
+  "v": "0.1.269",
+  "at": "2027-01-02T12:16Z",
+  "new": [
+   "Live: seen from above, the map turns and comes along as in a car. You are at the foot of it, and the goal is at the top",
+   "Live, outdoors: a flag stands at the goal and is seen from far off, with how far it is",
+   "Live, outdoors: the arrow points far ahead and not at the line beside you, so nobody is told to turn for running a little to one side"
+  ]
+ },
+ {
+  "v": "0.1.268",
+  "at": "2027-01-02T12:06Z",
+  "new": [
+   "Live: See from above shows the whole way at once, with you at one end and the goal at the other, on the map and in the small window. Zoom in from there as you like",
+   "Gear shows ATK as the game does",
+   "Gear: write down your own skills under Starting points, and AC and ATK are the very numbers of the game",
+   "Gear: AC of a bard past level 50 was too low, since Defense rises faster than we had thought",
+   "Misty Thicket and Rivervale are one short tunnel apart, as in the game"
+  ]
+ },
+ {
+  "v": "0.1.267",
+  "at": "2027-01-02T11:56Z",
+  "new": [
+   "Live: the yellow line to Siren's Grotto in Cobalt Scar now goes the way one really gets there: along the shore, down under the cliff and up through the cave. It led up on the mountain before",
+   "Live: the line to Skyshrine is there from everywhere in Cobalt Scar, up the tower too",
+   "Live: on a straight stretch the arrow stays straight ahead, also when you swim high above the line. It told you to turn before",
+   "Live: whether your log is on, off or quiet stands beside the heading, and the Live button turns orange or red when nothing comes in",
+   "Small arrows along the yellow lines show which way to go",
+   "The arrow for a sharp turn is drawn right",
+   "From the Lake of Ill Omen one runs straight into Firiona Vie through the game's own gorge, and back"
+  ]
+ },
+ {
   "v": "0.1.266",
   "at": "2027-01-02T11:32Z",
   "new": [
