@@ -1,11 +1,13 @@
 {
+ "beholder": {"to":["eastkarana","runnyeye"],"no":["lord-syrkl","lord-sviir","lord-soptyvr"]},
  "butcher": {"to":["cauldron","gfaydark","kaladima"],"no":[]},
  "cauldron": {"to":["kedge","unrest"],"no":[]},
  "commons": {"to":["befallen","ecommons","kithicor"],"no":["orc-oracle-commons"]},
- "eastkarana": {"to":["beholder","northkarana"],"no":["tenal-redblade","milea-clothspinner"]},
+ "eastkarana": {"to":["beholder","highpass","northkarana"],"no":[]},
  "eastwastes": {"to":["crystal","greatdivide","iceclad","kael","sleeper"],"no":[]},
  "ecommons": {"to":["commons","freportw","nektulos","nro"],"no":[]},
  "gfaydark": {"to":["butcher","crushbone","felwithea","lfaydark"],"no":["barkeep-aanlawen","merchant-laedar"]},
+ "innothule": {"to":["feerrott","grobb","guktop","sro"],"no":["a-shadowed-man-innothule"]},
  "kithicor": {"to":["commons","highpass","rivervale"],"no":[]},
  "lavastorm": {"to":["najena","nektulos","soldunga","soldungb","soltemple","hateplane"],"no":["eejag"]},
  "lfaydark": {"to":["gfaydark","mistmoore","steamfont"],"no":[]},
@@ -14,6 +16,7 @@
  "northkarana": {"to":["eastkarana","qey2hh1","southkarana"],"no":[]},
  "nro": {"to":["ecommons","freporte","oasis"],"no":[]},
  "oasis": {"to":["nro","sro"],"no":["a-spectre-oasis"]},
+ "qey2hh1": {"to":["northkarana","qeytoqrg"],"no":[]},
  "southkarana": {"to":["lakerathe","northkarana","paw"],"no":[]},
  "sro": {"to":["innothule","oasis"],"no":[]},
  "steamfont": {"to":["akanon","lfaydark"],"no":["meldrath-the-malignant","minotaur-lord","minotaur-sentry"]}

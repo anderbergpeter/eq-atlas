@@ -1,6 +1,8 @@
 // The yellow line over open land. Under ground every way is found beforehand (tools/ways.mjs); out here there are too many places for that, so the page looks for
 // the way itself when somebody asks, from where he stands: js/fieldworker.js, over the spots in data/field/<zone>.bin. Nothing of it is fetched before.
 // data/field/index.json, from tools/fieldwalk.mjs, says for each zone which neighbours one can walk to and who cannot be reached: { zone: { to: [zone, …], no: [id, …] } }
+/* where a line to a neighbour ends, when that is not at the zone line itself: Kedge Keep lies at the bottom of a lake, and the line goes on the water above its gate */
+const AT = { cauldron: { kedge: [1040, -12, 1020] } };
 const near2 = (a, b) => Math.hypot(a[0] - b[0], a[2] - b[2]);
 export class Field {
   constructor(app) { this.app = app; this.kept = new Map(); this.wait = new Map(); this.n = 0; }
@@ -11,7 +13,7 @@ export class Field {
   async zones(s) { return (await this.index())[s]?.to || []; }
   _ask(q) { if (!this.w) { this.w = new Worker(new URL('./fieldworker.js' + new URL(import.meta.url).search, import.meta.url)); this.w.onmessage = ({ data: d }) => { const p = this.wait.get(d.id); this.wait.delete(d.id); if (d.e) p?.no(new Error(d.e)); else p?.yes(d.r); }; this.w.onerror = (e) => { e.preventDefault?.(); const l = [...this.wait.values()]; this.wait.clear(); this.w.terminate(); this.w = null; for (const p of l) p.no(new Error(e.message || 'worker')); }; } return new Promise((yes, no) => { const id = ++this.n; this.wait.set(id, { yes, no }); this.w.postMessage({ id, v: window.V?.data || '', ...q }); }); }
   /** where the zone lines of s towards b lie, in the measure of the zone. By a gate one stands right before it, not in it */
-  lines(s, b) { const o = this.app.W.zones[s], l = []; for (const e of this.app.exits) if (e.a === s && e.b === b && e.k !== 'boat' && e.k !== 'pad') { const g = (e.gates || []).map((g) => g.in || g.at).filter(Boolean); for (const p of g.length ? g : [[e.x, e.y, e.z]]) l.push([p[0] - o.off[0], p[1] - o.y, p[2] - o.off[1]]); } /* between two open zones the line may lie a little way out on our own land, past the last ground of the game */ return l; }
+  lines(s, b) { const o = this.app.W.zones[s], l = [], at = AT[s]?.[b]; if (at) return [at]; for (const e of this.app.exits) if (e.a === s && e.b === b && e.k !== 'boat' && e.k !== 'pad') { const g = (e.gates || []).map((g) => g.in || g.at).filter(Boolean); for (const p of g.length ? g : [[e.x, e.y, e.z]]) l.push([p[0] - o.off[0], p[1] - o.y, p[2] - o.off[1]]); } /* between two open zones the line may lie a little way out on our own land, past the last ground of the game */ return l; }
   goal(s, k) { const a = this.app, o = a.W.zones[s]; if (k.startsWith('zone ')) return { at: this.lines(s, k.slice(5)), reach: 420, flat: true }; const e = a.mobs.find(k.slice(4)); if (!e?.at) return null; const y = a.mobs.feet(e), sea = a.walk.water({ x: e.at.x, y, z: e.at.z }); /* to those who live under water the line goes on the top of it, until one is right above them */ return { at: [[e.at.x - o.off[0], (sea > y + 8 && sea < 1e5 ? sea - 4 : y) - o.y, e.at.z - o.off[1]]], reach: 40, touch: true }; }
   /** the way from p to the goal ('zone b' or 'mob id'): { w: [x, y, z, how, …], d: how far, off }, or null */
   async find(s, k, p) { const goal = this.goal(s, k); if (!goal?.at.length) return null; const r = await this._ask({ zone: s, from: p, goal }); return r && r.w.length > 4 ? { ...r, at: r.w.slice(0, 3) } : null; }
