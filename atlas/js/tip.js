@@ -1,5 +1,5 @@
 // A line that tells of Live and Gear, the first time somebody has the map before them: new visitors did not find them in the menu. Shown once in a browser, and never again after that.
-// Live needs Chrome or Edge on a computer. Where it cannot run the line is about Gear alone, so that nobody is sent to something that will not start.
+// Live needs Chrome, Edge or Firefox on a computer. Where it cannot run the line is about Gear alone, so that nobody is sent to something that will not start.
 const KEY = 'norrath-tip';
 export class Tip {
   /** `did`: what has been done with it, for the figures (js/visit.js): shown, live, gear or close, and nothing else */

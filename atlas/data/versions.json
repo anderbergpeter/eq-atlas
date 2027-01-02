@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.256",
+  "at": "2027-01-02T08:37Z",
+  "new": [
+   "Live works in Firefox on a computer too, with the small window in newer versions. Firefox cannot remember the log, so it is chosen again at each visit",
+   "Gear: Load my gear follows the file of the game in Firefox too, until the page is left"
+  ]
+ },
+ {
   "v": "0.1.255",
   "at": "2027-01-02T08:06Z",
   "new": [
