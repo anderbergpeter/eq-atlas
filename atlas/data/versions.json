@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.273",
+  "at": "2027-01-02T13:40Z",
+  "new": [
+   "Small window of Live: hold the mouse over what a named drops, and its stats are shown. Whoever you have just considered comes before those who live near you"
+  ]
+ },
+ {
   "v": "0.1.272",
   "at": "2027-01-02T13:30Z",
   "new": [
