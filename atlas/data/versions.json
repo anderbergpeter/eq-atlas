@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.265",
+  "at": "2027-01-02T10:59Z",
+  "new": [
+   "Gear: the green button “Load my gear” is in the inventory window, at the far right of the bottom row"
+  ]
+ },
+ {
   "v": "0.1.264",
   "at": "2027-01-02T10:55Z",
   "new": [
