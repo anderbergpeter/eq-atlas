@@ -1,0 +1,11 @@
+{"freportw": ["ecommons", "freportn", "freporte"], "freporte": ["nro", "freportw"], "freportn": ["freportw"],
+ "qeynos": ["qeynos2", "qcat"], "qeynos2": ["qeytoqrg", "qeynos", "qcat"], "felwithea": ["gfaydark", "felwitheb"], "felwitheb": ["felwithea"],
+ "cabeast": ["fieldofbone", "swampofnohope", "cabwest"], "cabwest": ["lakeofillomen", "warslikswood", "cabeast"],
+ "halas": ["everfrost"], "rivervale": ["misty", "kithicor"], "oggok": ["feerrott"], "grobb": ["innothule"], "highpass": ["eastkarana", "kithicor", "highkeep"],
+ "erudnext": ["tox", "erudnint"], "paineel": ["tox", "warrens", "hole"], "kael": ["eastwastes", "wakening"],
+ "crushbone": ["gfaydark"], "mistmoore": ["lfaydark"], "unrest": ["cauldron"], "karnor": ["dreadlands"], "cazicthule": ["feerrott"], "citymist": ["emeraldjungle"],
+ "pads": {"with": {"cabeast": ["cabwest"], "cabwest": ["cabeast"]},
+  "freportw": [[[657, -41, -98], [689, -21, -147]]],
+  "qeynos2": [[[468, 30, 169], [729, -14, 132]], [[703, -14, 132], [152, 6, 31]]],
+  "felwitheb": [[[586, 31, -437], [498, -5.6, -525]], [[619, 31, -437], [719, -7, -485]], [[602, 31, -460], [602, -9.2, -584]]]},
+ "holes": {"qeynos,qcat": [474, -18, -174.6]}}
