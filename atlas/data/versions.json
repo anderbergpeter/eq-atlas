@@ -1,10 +1,17 @@
 [
  {
+  "v": "0.1.253",
+  "at": "2027-01-02T07:41Z",
+  "new": [
+   "The zone the map shows is counted with Live on too, as on every visit: only the name of the zone, never who or where. The text in Live says so"
+  ]
+ },
+ {
   "v": "0.1.252",
   "at": "2027-01-02T07:37Z",
   "new": [
    "The camera no longer stops with a fault when the figure it looks at is fetched anew",
-   "How far people get with Live is counted, in seven fixed words such as opened and got there. Nothing out of the log is ever sent, and the zone one plays in is not counted either"
+   "How far people get with Live is counted, in seven fixed words such as opened and got there. The log itself is never sent"
   ]
  },
  {

@@ -47,6 +47,6 @@ export function visit(app, test, said) {
     wrap(app.levels, 'set', (v) => { if (v) add('levels', '', how()); }); if (app.levels.on) add('levels'); let made = ''; wrap(u.crafts, '_from', (k) => { const c = u.crafts, s = k.startsWith('item:') ? k.slice(5) : ''; if (s && s !== made && (c.crafts.some((x) => x.id === s) || c.made.get(c.names.get(s))?.length)) add('craft', made = s, how()); });
     // how far one gets with Live: one of seven words, and nothing out of the log
     { const l = u.live, step = safe((w) => add('live', w)); if (l) { const d = l.did || []; l.did = { push: step }; for (const w of d) step(w); } }
-    // a zone counts when one has been in it, or close over it, for some seconds. Not while the map follows the game: then the zone is known from the log, and that stays in the browser
-    setInterval(safe(() => { if (!on || app.busy) return; const r = app.rig, p = app.rig.foot ? app.cam.position : r.T, z = app.mode === 'world' ? (r.foot || r.D < 5000 ? app.zoneHere(p.x, p.z) : '') : app.zoneIn; if (u.live?.on) { was = z || was; now = ''; return; } /* nor right after, where the game left the map */ if (z && z === now && z !== was) add('zone', was = z, how()); now = z || ''; }), 3000); }
+    // a zone counts when one has been in it, or close over it, for some seconds. With Live too, where it is the zone the map stands in: its name and nothing else
+    setInterval(safe(() => { if (!on || app.busy) return; const r = app.rig, p = app.rig.foot ? app.cam.position : r.T, z = app.mode === 'world' ? (r.foot || r.D < 5000 ? app.zoneHere(p.x, p.z) : '') : app.zoneIn; if (z && z === now && z !== was) add('zone', was = z, how()); now = z || ''; }), 3000); }
 }
