@@ -1,5 +1,16 @@
 [
  {
+  "v": "0.1.258",
+  "at": "2027-01-02T10:04Z",
+  "new": [
+   "Live: the small window shows the land round you from above, with you in the middle, the names of the ways out, and \"below ground\" when you are in a tunnel",
+   "Live: − and + in the small window, and it stays as near as you left it, the next time too",
+   "Live: how to have the log of the game on always",
+   "Live: the arrow at a drop sits where it belongs in the small window",
+   "Quests: how to paste a copied line in the game, which needs a key of its own"
+  ]
+ },
+ {
   "v": "0.1.257",
   "at": "2027-01-02T09:55Z",
   "new": [
