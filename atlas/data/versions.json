@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.260",
+  "at": "2027-01-02T10:24Z",
+  "new": [
+   "Live: drag your log from a folder and drop it on the map. That works for a game under Program Files too, where the browser refuses to open the file when you choose it",
+   "Gear: the same with the file of your inventory, and it says how",
+   "Live: the small window sees a fifth wider from your own eyes, so the yellow line stays in sight round a corner"
+  ]
+ },
+ {
   "v": "0.1.259",
   "at": "2027-01-02T10:13Z",
   "new": [
