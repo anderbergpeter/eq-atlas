@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.252",
+  "at": "2027-01-02T07:37Z",
+  "new": [
+   "The camera no longer stops with a fault when the figure it looks at is fetched anew",
+   "How far people get with Live is counted, in seven fixed words such as opened and got there. Nothing out of the log is ever sent, and the zone one plays in is not counted either"
+  ]
+ },
+ {
   "v": "0.1.251",
   "at": "2027-01-02T07:23Z",
   "new": [
