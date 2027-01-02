@@ -76,7 +76,7 @@ export class Walk {
       if (w) for (const t of [s, s + S / 2]) { if (t > far) break; const X = o.x + d.x * t, Y = o.y + d.y * t, Z = o.z + d.z * t; if (Y < a.terrain.height(X, Z) - 1 && !a.hollow.about(X, Y, Z)) return false; } }
     return true; }
   /** nothing at all to come down on: the outside of the world */
-  empty(x, z, top) { if (this.steep(x, z, top) !== NONE || this.land(x, z, top) !== NONE) return false; for (let i = 0, o = 0; i < this.n; i++, o += 12) if (this.K[i] === 1 && Math.abs(this.T[o + 10]) > .5 && this._y(o, x, z) <= top) return false; /* the lava of Solusek's Eye has no bed, and one may jump over it */ return true; }
+  empty(x, z, top) { if (this.steep(x, z, top) !== NONE || this.land(x, z, top) !== NONE) return false; for (let i = 0, o = 0; i < this.n; i++, o += 12) if (this.K[i] === 1 && Math.abs(this.T[o + 10]) > .5 && this._y(o, x, z) <= top) return false; /* the lava of Solusek's Eye has no bed, and one may jump over it */ const on = (i, j) => this.steep(x + i, z + j, top) !== NONE, D = .55; return !(on(D, 0) && on(-D, 0) || on(0, D) && on(0, -D)); /* floor on either hand: a crack, such as the joint in the tunnel to Unrest, and no end of the ground */ }
   /** the nearest thing overhead: [height, is it water] */
   over(x, z, y, water) { let b = 1e9, w = false; const C = this.C; for (let i = 0, o = 0; i < this.n; i++, o += 12) { const q_ = i * 4; if (x < C[q_] || x > C[q_ + 1] || z < C[q_ + 2] || z > C[q_ + 3]) continue; if ((this.K[i] && !water) || this.K[i] >= 10 || Math.abs(this.T[o + 10]) < .15) continue; const h = this._y(o, x, z); if (h > y && h < b) { b = h; w = this.K[i] === 1; } } return [b, w]; }
   /** the ground itself, unless there is a room dug into it here */
