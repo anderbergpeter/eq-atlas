@@ -17,7 +17,6 @@ const TREKS = [
   ['Kithicor Forest - Rivervale', [-20, 20], ['kithicor:-3790,452,-1880', 'rivervale:300,0,378', 'rivervale:0,0,0']],
   ['into High Keep', [-6, 40], ['highpass:90,0,30', 'highpass:122,0,-63']],
   ['Kithicor Forest - West Commonlands', [-70, 10], ['kithicor:760,-46,-1400', 'commons:-4329,-55,-762']],
-  ['Rivervale - Misty Thicket', [-60, 60], ['rivervale:230,0,16', 'rivervale:-71,0,62', 'rivervale:-190,0,4', 'rivervale:-214,20,-126', 'rivervale:-20,-15,-216', 'misty:1016,-17,1400', 'misty:1144,-13,1064', 'misty:1816,4,1032', 'misty:2310,5,560', 'misty:2380,-7,-160', 'misty:2540,-8,-408']],
   ['Misty Thicket - Runnyeye', [-20, 20], ['misty:-1250,-9,804', 'misty:-1422,-10,819']],
   ["Beholder's Maze - Runnyeye", [-30, 30], ['beholder:1820,0,-790', 'beholder:1860,0,-903']],
   ['Burning Wood - Chardok', [-20, 20], ['burningwood:4000,-238,-6560', 'burningwood:3990,-236,-6720', 'burningwood:3990,-236,-6900', 'burningwood:4100,-236,-7030', 'burningwood:4150,-236,-7060']],
