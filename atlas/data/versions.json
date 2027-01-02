@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.257",
+  "at": "2027-01-02T09:55Z",
+  "new": [
+   "Live says when the game has written nothing in the log for three minutes, and what to write then: the game turns its log off each time you quit",
+   "Live: clearer steps, for the first time and for each time you start the game",
+   "Live: when the log is turned on again, the map waits for /who instead of trusting the zone you were in before"
+  ]
+ },
+ {
   "v": "0.1.256",
   "at": "2027-01-02T08:37Z",
   "new": [
