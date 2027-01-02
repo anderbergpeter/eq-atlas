@@ -24,7 +24,6 @@ const TREKS = [
   ['Wakening Land - Skyshrine', [-20, 20], ['wakening:-4450,-64,-1455', 'wakening:-4560,-64,-1455', 'wakening:-4740,-64,-1545']],
   ['Eastern Wastes - Kael Drakkel', [-45, 12], ['eastwastes:-6300,-305,6390', 'eastwastes:-6800,-305,6390', 'eastwastes:-6950,-305,6390', 'eastwastes:-6950,-305,6250', 'eastwastes:-7040,-305,6250', 'kael:630,120,10', 'kael:630,120,150', 'kael:570,120,150', 'kael:530,120,190', 'kael:460,96,200', 'kael:380,88,150']], /* between the towers, right, left, in Kael: as in the game */
   ['Kael Drakkel - Wakening Land', [-10, 40], ['kael:-3168,-400,250', 'kael:-3168,-400,130', 'kael:-3288,-400,130', 'kael:-3288,-400,250', 'kael:-3395,-400,250', 'wakening:4840,-198,682', 'wakening:4700,-188,560', 'wakening:4500,-170,520']], /* two corners and out into the jungle, as in the game */
-  ['Great Divide - Eastern Wastes' /* over the mountains, needs T=150 */, [-600, 1700], ['greatdivide:4500,99,1785', 'eastwastes:-6500,170,1769']],
   ['Butcherblock - Greater Faydark', [-10, 30], ['butcher:2500,0,1100', 'gfaydark:-2400,0,1510'], false, 1180], /* one winding red gorge, level all the way: the last field is how long the client has it */
   ["Butcherblock - Dagnor's Cauldron, the winding way", [-345, 25], ['butcher:290,0,2750', 'cauldron:1139,361,-1924', 'cauldron:515,303,-2133', 'cauldron:-21,195,-1832', 'cauldron:116,149,-1156'], false, 900], /* 2969 ft and 320 down, as in the game */
   ['Lesser Faydark - Castle Mistmoore', [-20, 40], ['lfaydark:-3200,-5,800', 'mistmoore:126,-182,-347']],

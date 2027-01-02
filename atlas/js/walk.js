@@ -45,6 +45,7 @@ const LINKS = [
   { a: 'dreadlands', b: 'firiona', d: [12094.97, 23.63, 218.13], ax: 1, at: -290, box: [6060, 6240, -420, -150, 90, 240] },
   { a: 'dreadlands', b: 'frontiermtns', d: [252, -6120.5, 485.5], ax: 0, at: 3530, box: [3350, 3640, -2480, -2180, 115, 195] }, // the winding one through the mountain, in the bend where both are lit alike (ONE in tools/eq/zones.mjs); the box is the whole tunnel, so that whoever lands beyond the bend goes over too: the zones lie 1950 feet further apart than in the game, and there was a gorge of ours over it instead
   { a: 'burningwood', b: 'dreadlands', d: [0, 8454.5, 1], ax: 1, at: 5114.5, box: [240, 1328, 5080, 6000, 130, 520], open: true }, // the wooded ravine, in the open; the box goes on to the blind end, for whoever lands there. What lies past the middle is drawn by beyond.js
+  { a: 'greatdivide', b: 'eastwastes', d: [11810.2, 0, 0], ax: 0, at: 5110, box: [4410, 6000, 1450, 2160, 60, 480], open: true }, // the pass through the snow, in the open as well, with both blind ends: beside each other as in the game the Great Divide would lie over the Wakening Land and cut through Kael Drakkel
   { a: 'trakanon', b: 'swampofnohope', d: [-8985.07, 203.22, -363.29], ax: 1, at: -1697, box: [-4660, -4360, -1900, -1500, -363, -103] },
   { a: 'freporte', b: 'freportw', d: [-1973.2, -559.8, 0], ax: 1, at: 168, box: [-380, -280, 112, 226, -102, -80] }, // the sewers
 ];
