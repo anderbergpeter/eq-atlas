@@ -1,5 +1,16 @@
 [
  {
+  "v": "0.1.268",
+  "at": "2027-01-02T12:06Z",
+  "new": [
+   "Live: See from above shows the whole way at once, with you at one end and the goal at the other, on the map and in the small window. Zoom in from there as you like",
+   "Gear shows ATK as the game does",
+   "Gear: write down your own skills under Starting points, and AC and ATK are the very numbers of the game",
+   "Gear: AC of a bard past level 50 was too low, since Defense rises faster than we had thought",
+   "Misty Thicket and Rivervale are one short tunnel apart, as in the game"
+  ]
+ },
+ {
   "v": "0.1.267",
   "at": "2027-01-02T11:56Z",
   "new": [
