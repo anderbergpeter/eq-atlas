@@ -4,7 +4,7 @@
 const DX = [1, 1, 0, -1, -1, -1, 0, 1], DZ = [0, 1, 1, 1, 0, -1, -1, -1], WET = 1, MORE = 2, ROAD = 4, got = {};
 const STEEP = Math.tan(50 * Math.PI / 180), SWIM = 3, PAVED = .8;
 /** where the walker of tools/fieldwalk.mjs was caught: a crack as thin as a hair in the ground of the game, or a ledge he slides off. The way goes round such a spot as it goes round a tree: [x, z, how wide] in the measure of the zone */
-const CRACKS = { skyfire: [[-1454, 4710, 6], [-2886, -2402, 5]], westwastes: [[-601, 2972, 8]], warslikswood: [[497, 1722, 7]], iceclad: [[-2467, -4349, 8], [-2578, -4274, 6]], greatdivide: [[108, 30, 3], [694, 4012, 6]] };
+const CRACKS = { skyfire: [[-1454, 4710, 6], [-2886, -2402, 5]], westwastes: [[-601, 2972, 8]], warslikswood: [[497, 1722, 7]], iceclad: [[-2467, -4349, 8], [-2578, -4274, 6]], greatdivide: [[108, 30, 3]] };
 async function load(zone, v) { const r = await fetch(new URL(`../data/field/${zone}.bin?v=${v}`, self.location.href)); if (!r.ok) throw new Error('field ' + r.status); const b = await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer(); const hl = new DataView(b).getUint32(0, true), H = JSON.parse(new TextDecoder().decode(new Uint8Array(b, 4, hl))); let o = 4 + hl; const take = (n) => { const a = new Uint8Array(b, o, n); o += n; return a; };
   const { u, c, bw, bh, n } = H, used = take(Math.ceil(bw * bh / 8)), built = take(Math.ceil(bw * bh / 8)), bits = take(H.bits), mask = take(n), flag = take(n), lo = take(n), hi = take(n), tr = take(H.trees * 5);
   const on = (a, k) => a[k >> 3] >> (k & 7) & 1, sq = (i, j) => i < 0 || j < 0 || i >= bw || j >= bh ? 0 : on(built, j * bw + i);
