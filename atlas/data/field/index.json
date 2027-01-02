@@ -1,15 +1,21 @@
 {
  "beholder": {"to":["eastkarana","runnyeye"],"no":["lord-syrkl","lord-sviir","lord-soptyvr"]},
+ "burningwood": {"to":["dreadlands","frontiermtns","skyfire"],"no":["korasal-klyseer"]},
  "butcher": {"to":["cauldron","gfaydark","kaladima"],"no":[]},
  "cauldron": {"to":["kedge","unrest"],"no":[]},
+ "cobaltscar": {"to":["sirens","skyshrine"],"no":[]},
  "commons": {"to":["befallen","ecommons","kithicor"],"no":["orc-oracle-commons"]},
+ "dreadlands": {"to":["burningwood","firiona","frontiermtns","karnor"],"no":[]},
  "eastkarana": {"to":["beholder","highpass","northkarana"],"no":[]},
  "eastwastes": {"to":["crystal","greatdivide","iceclad","kael","sleeper"],"no":[]},
  "ecommons": {"to":["commons","freportw","nektulos","nro"],"no":[]},
+ "emeraldjungle": {"to":["citymist","fieldofbone","trakanon"],"no":[]},
  "everfrost": {"to":["blackburrow","halas","permafrost"],"no":["miragul","lich-of-miragul","a-glacier-bear","redwind","starn-bearjumper"]},
  "feerrott": {"to":["cazicthule","fearplane","innothule","oggok","rathemtn"],"no":[]},
+ "fieldofbone": {"to":["cabeast","emeraldjungle","kaesora","kurn","swampofnohope","warslikswood"],"no":["gharg-oberbord","a-servant-of-sythrax","a-skeletal-jester"]},
  "firiona": {"to":["dreadlands","lakeofillomen","swampofnohope"],"no":[]},
  "gfaydark": {"to":["butcher","crushbone","felwithea","lfaydark"],"no":["barkeep-aanlawen","merchant-laedar"]},
+ "greatdivide": {"to":["eastwastes","thurgadina","velketor"],"no":[]},
  "innothule": {"to":["feerrott","grobb","guktop","sro"],"no":["a-shadowed-man-innothule"]},
  "kerraridge": {"to":["tox"],"no":["shazda-asad","kerran-tiger-spahi"]},
  "kithicor": {"to":["commons","highpass","rivervale"],"no":[]},
@@ -34,5 +40,8 @@
  "stonebrunt": {"to":["warrens"],"no":[]},
  "swampofnohope": {"to":["cabeast","fieldofbone","firiona"],"no":["dugroz"]},
  "tox": {"to":["erudnext","kerraridge","paineel"],"no":[]},
- "warslikswood": {"to":["cabwest","dalnir","fieldofbone","lakeofillomen","overthere"],"no":[]}
+ "trakanon": {"to":["emeraldjungle","sebilis","swampofnohope"],"no":[]},
+ "wakening": {"to":["kael","skyshrine","growthplane"],"no":[]},
+ "warslikswood": {"to":["cabwest","dalnir","fieldofbone","lakeofillomen","overthere"],"no":[]},
+ "westwastes": {"to":["necropolis","sirens","templeveeshan"],"no":[]}
 }
