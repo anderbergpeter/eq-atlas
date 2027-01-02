@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.261",
+  "at": "2027-01-02T10:29Z",
+  "new": [
+   "Gear no longer guesses where you put your starting points. The button is red and says how many are left until you have set them",
+   "Gear: do you not remember them? Write the numbers the game shows, and the points fall into place. Plus and minus go one at a time, and on while you hold them down",
+   "Gear: the points of an item no longer have a line called “Together”. Its lines add up to the whole by themselves"
+  ]
+ },
+ {
   "v": "0.1.260",
   "at": "2027-01-02T10:24Z",
   "new": [
