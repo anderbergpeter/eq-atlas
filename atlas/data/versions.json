@@ -1,5 +1,15 @@
 [
  {
+  "v": "0.1.277",
+  "at": "2027-01-02T14:29Z",
+  "new": [
+   "Live can lead you to the bank, the docks, the druid ring and the wizard spires of the zone you are in",
+   "Live: the yellow line of the zone you have left is gone when you come into the next one",
+   "Live: the white pin on the way stands only where you have to go through a tunnel or a narrow passage, no longer on open ground",
+   "Live: straight columns in the list of all named, with the level and the distance under each other"
+  ]
+ },
+ {
   "v": "0.1.276",
   "at": "2027-01-02T14:13Z",
   "new": [
