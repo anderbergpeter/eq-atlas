@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.276",
+  "at": "2027-01-02T14:13Z",
+  "new": [
+   "Small window of Live: the list of all named opens downwards with a scrollbar, and the map stays over it"
+  ]
+ },
+ {
   "v": "0.1.275",
   "at": "2027-01-02T14:07Z",
   "new": [
