@@ -35,10 +35,10 @@ const P = {
   IKS: ['Iksar', 4096, 6, [70, 70, 90, 85, 80, 75, 55], { fr: 30, cr: 15 }, 'IK', 'WAR SHD MNK SHM NEC'] };
 export const RACE = Object.fromEntries(Object.entries(P).map(([id, [name, bit, size, st, res, b, can]]) => [id, { id, name, bit, tall: size / 6, base: Object.fromEntries(KEYS.map((k, i) => [k, st[i]])), res: { mr: 25, fr: 25, cr: 25, dr: 15, pr: 15, ...res }, body: { M: b + 'M', F: b + 'F' }, can: can.split(' ') }]));
 export const CLASS = Object.fromEntries(Object.entries(T).map(([id, [name, bit, more, [on, pts], hp, mind, def, two, twice, kind]]) => [id, { id, name, bit, more, on, pts, hp, mind, def, two, twice, kind, first: id === 'SHM' ? 'BAR' : 'HUM' }]));
-/** the points one shared out oneself when the character was made, as seven signs for a link: an outfit says it only where it is not what most do */
-export const sown = (c, own) => !own || KEYS.every((k) => (own[k] || 0) === (k === c.on ? c.pts : 0)) ? '' : KEYS.map((k) => (own[k] || 0).toString(36)).join(''), reap = (t, c) => { const o = {}; let n = 0; KEYS.forEach((k, i) => { const v = parseInt(t?.[i], 36) || 0; if (v) o[k] = v; n += v; }); return t?.length === 7 && n <= c.pts ? o : null; };
-/** one of a class and a race. `own`: how the free points were shared out, else all of them where most put them */
-export function one(id, race, own) { const c = CLASS[id], p = RACE[RACE[race]?.can.includes(id) ? race : c.first], base = { ...p.base }; for (const k in c.more) base[k] += c.more[k]; if (own) for (const k of KEYS) base[k] += own[k] || 0; else base[c.on] += c.pts; return { ...c, base, folk: p.id, race: p.bit, people: p.name, body: p.body, tall: p.tall, res: p.res }; }
+/** the points one shared out oneself when the character was made, as seven signs for a link. Nothing, when nobody has said how it was */
+export const sown = (c, own) => !own || KEYS.every((k) => !own[k]) ? '' : KEYS.map((k) => (own[k] || 0).toString(36)).join(''), reap = (t, c) => { const o = {}; let n = 0; KEYS.forEach((k, i) => { const v = parseInt(t?.[i], 36) || 0; if (v) o[k] = v; n += v; }); return t?.length === 7 && n <= c.pts ? o : null; };
+/** one of a class and a race. `own`: how the free points were shared out. None are counted until one has said it: a guess looked like a fault in the numbers */
+export function one(id, race, own) { const c = CLASS[id], p = RACE[RACE[race]?.can.includes(id) ? race : c.first], base = { ...p.base }; for (const k in c.more) base[k] += c.more[k]; if (own) for (const k of KEYS) base[k] += own[k] || 0; return { ...c, base, folk: p.id, race: p.bit, people: p.name, body: p.body, tall: p.tall, res: p.res }; }
 /** more than this on a monk's back, and the hard skin is gone */
 export const LIGHT = (lv) => step([15, 14], [30, 15], [45, 16], [51, 17], [55, 18], [60, 20], [99, 24])(lv);
 // ---- the limits

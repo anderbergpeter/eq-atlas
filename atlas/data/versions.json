@@ -1,5 +1,43 @@
 [
  {
+  "v": "0.1.261",
+  "at": "2027-01-02T10:29Z",
+  "new": [
+   "Gear no longer guesses where you put your starting points. The button is red and says how many are left until you have set them",
+   "Gear: do you not remember them? Write the numbers the game shows, and the points fall into place. Plus and minus go one at a time, and on while you hold them down",
+   "Gear: the points of an item no longer have a line called “Together”. Its lines add up to the whole by themselves"
+  ]
+ },
+ {
+  "v": "0.1.260",
+  "at": "2027-01-02T10:24Z",
+  "new": [
+   "Live: drag your log from a folder and drop it on the map. That works for a game under Program Files too, where the browser refuses to open the file when you choose it",
+   "Gear: the same with the file of your inventory, and it says how",
+   "Live: the small window sees a fifth wider from your own eyes, so the yellow line stays in sight round a corner"
+  ]
+ },
+ {
+  "v": "0.1.259",
+  "at": "2027-01-02T10:13Z",
+  "new": [
+   "Yellow lines, and Live, in the Planes of Sky, Fear, Hate, Growth and Mischief. In Sky the line goes from island to island by the teleporters",
+   "The yellow lines in Crushbone go in through the tunnel and in Mistmoore along the road, no longer over the hills outside. In Mistmoore only six figures by the road have one until the way into the castle is found",
+   "Yellow lines in both Cabilis are laid anew, and a few lines that went behind the rock are taken away"
+  ]
+ },
+ {
+  "v": "0.1.258",
+  "at": "2027-01-02T10:04Z",
+  "new": [
+   "Live: the small window shows the land round you from above, with you in the middle, the names of the ways out, and \"below ground\" when you are in a tunnel",
+   "Live: − and + in the small window, and it stays as near as you left it, the next time too",
+   "Live: how to have the log of the game on always",
+   "Live: the arrow at a drop sits where it belongs in the small window",
+   "Quests: how to paste a copied line in the game, which needs a key of its own"
+  ]
+ },
+ {
   "v": "0.1.257",
   "at": "2027-01-02T09:55Z",
   "new": [

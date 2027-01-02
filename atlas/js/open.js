@@ -5,6 +5,12 @@ export const OLD = !window.showOpenFilePicker && /firefox/i.test(navigator.userA
 const KEEP = 9e6; /* so much of the end is held on to: more than Live asks for the first time (TAIL in js/follow.js) */
 /** asks for a file. Nothing, if nothing was chosen */
 export const ask = (accept = '.txt,text/plain') => new Promise((ok) => { const i = document.createElement('input'); i.type = 'file'; i.accept = accept; i.onchange = () => ok(i.files[0] ? new Again(i.files[0]) : null); i.oncancel = () => ok(null); i.click(); });
+/** the first file that was dropped on the page, as one that can be read while it grows. Chrome and Edge open nothing under Program Files or AppData when it is chosen in their window, but what is dropped they give: that is the way in to the
+ *  hidden folder where Windows puts the files of a game under Program Files */
+export const dropped = async (e) => { const i = [...e.dataTransfer?.items || []].find((x) => x.kind === 'file'), f = i?.getAsFile(); if (!f) return null; if (OLD) return new Again(f); const en = i.webkitGetAsEntry?.(), q = i.getAsFileSystemHandle?.(); let h = null; try { h = await q; } catch { /* then the older way */ } if (h?.kind === 'file') return h;
+  const yes = async () => 'granted'; return en?.isFile ? { name: f.name, once: true, queryPermission: yes, requestPermission: yes, getFile: () => new Promise((a, b) => en.file(a, b)) } : null; };
+/** a folder in the address bar of a folder window */
+export const HIDDEN = '%LOCALAPPDATA%\\VirtualStore\\Program Files (x86)\\Sony\\EverQuest';
 /** the same that Chrome gives, as far as Live and Gear use it: name, getFile(), and a yes to every question. `once`: not to be kept */
 export class Again {
   constructor(f) { this.f = f; this.name = f.name; this.once = true; this.n = 0; this.at = f.lastModified; this.due = 0; }
