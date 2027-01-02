@@ -16,7 +16,7 @@ export class Route {
   /** out of doors: is there anything to find a way on? */
   async out(s) { const W = this.app.ways; return W.out(s) && await W.field.has(s); }
   /** out of doors: what is left of the line that lies there for the one at p, or a new one. It lies still as long as he keeps within sixty feet of it: whoever fights beside the road has not left it. `laid`: the new line, when there is one */
-  async over(s, goal, p, line) { const r = line && Field.rest(line, p); if (r && r.from < 60) return r; const n = await this.cut(s, goal, await this.app.ways.field.find(s, goal, p)); return n && { ...n, laid: n.w }; }
+  async over(s, goal, p, line) { const r = line && Field.rest(line, p); if (r && r.from < 60) return r; const n = await this.cut(s, goal, await this.app.ways.field.find(s, goal, p, true)); return n && { ...n, laid: n.w }; }
   /** the net of a zone, or null where no ways are kept. Made while the rooms are there, as it asks them where the walls are */
   /** are the houses of a town up? The net asks them where the walls are */
   async up(s) { const S = this.app.structs; for (let i = 0; i < 100 && !S.live.get(s)?.ready; i++) await new Promise((r) => setTimeout(r, 100)); return !!S.live.get(s)?.ready; }

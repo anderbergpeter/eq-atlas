@@ -3,6 +3,8 @@
 // data/field/index.json, from tools/fieldwalk.mjs, says for each zone which neighbours one can walk to and who cannot be reached: { zone: { to: [zone, …], no: [id, …] } }
 /* where a line to a neighbour ends, when that is not at the zone line itself: Kedge Keep lies at the bottom of a lake, and the line goes on the water above its gate */
 const AT = { cauldron: { kedge: [1040, -12, 1020] } };
+/* and the way to where the game has it, when the gate stands elsewhere here: who plays is led there and not to ours (Live, route.over). The first place is where our own ground ends; on from it straight, whatever lies there here */
+const GAME = { lakeofillomen: { cabwest: [[4380, 75, -6080], [6590, 35, -6310], [6700, 35, -6415], [6770, 35, -6335], [6800, 35, -6330]] } };
 const near2 = (a, b) => Math.hypot(a[0] - b[0], a[2] - b[2]);
 export class Field {
   constructor(app) { this.app = app; this.kept = new Map(); this.wait = new Map(); this.n = 0; }
@@ -20,7 +22,8 @@ export class Field {
   lines(s, b) { const o = this.app.W.zones[s], l = [], at = AT[s]?.[b]; if (at) return [at]; for (const e of this.ends(s)) if (e.b === b) { const g = (e.gates || []).map((g) => g.in || g.at).filter(Boolean); for (const p of g.length ? g : [[e.x, e.y, e.z]]) l.push([p[0] - o.off[0], p[1] - o.y, p[2] - o.off[1]]); } /* between two open zones the line may lie a little way out on our own land, past the last ground of the game */ return l; }
   goal(s, k) { const a = this.app, o = a.W.zones[s]; if (k.startsWith('zone ')) return { at: this.lines(s, k.slice(5)), reach: 420, flat: true }; const e = a.mobs.find(k.slice(4)); if (!e?.at) return null; const y = a.mobs.feet(e), sea = a.walk.water({ x: e.at.x, y, z: e.at.z }); /* to those who live under water the line goes on the top of it, until one is right above them */ return { at: [[e.at.x - o.off[0], (sea > y + 8 && sea < 1e5 ? sea - 4 : y) - o.y, e.at.z - o.off[1]]], reach: 40, touch: true }; }
   /** the way from p to the goal ('zone b' or 'mob id'): { w: [x, y, z, how, …], d: how far, off }, or null */
-  async find(s, k, p) { const q = k.startsWith('zone ') && await this.mouth(s, k.slice(5)); if (!q || near2(q.at, p) < 20) return this._find(s, k, p);
+  async find(s, k, p, game) { const G = game && k.startsWith('zone ') && GAME[s]?.[k.slice(5)]; if (G) { const z = G.at(-1), on = G.filter((v) => near2(v, z) < near2(p, z)), r = on[0] === G[0] && await this._find(s, k, p, { at: [G[0]], reach: 12 }), w = r ? [...r.w] : [...p, 0]; for (const v of on.length ? r ? on.slice(1) : on : [z]) w.push(...v, 0); return { off: 0, ...r, w, d: Field.far(w), at: w.slice(0, 3), end: 0 }; }
+    const q = k.startsWith('zone ') && await this.mouth(s, k.slice(5)); if (!q || near2(q.at, p) < 20) return this._find(s, k, p);
     /* the line lies in a passage without spots: to where they end, and on from there, or straight there when one is in the passage already */ const to = near2(q.p, q.at), here = near2(p, q.at) < to && await this._ask({ zone: s, edge: p }), last = here && !here.ok, a = last ? p : q.p, l = await this._gap(s, a, q.at).catch(() => null) || [...a, 0, ...q.at, 0]; if (near2(l.slice(-4), q.at) > 1) l.push(...q.at, 0); let w = l, r = { off: 0 };
     if (!last) { r = await this._find(s, k, p, { at: [q.p], reach: 12 }); if (!r) return null; w = [...r.w, ...l.slice(4)]; } return { ...r, w, d: Field.far(w), at: w.slice(0, 3), end: 0 }; }
   /** where one leaves a zone in the game: the rooms one steps into (tools/eq/lines.mjs) */
