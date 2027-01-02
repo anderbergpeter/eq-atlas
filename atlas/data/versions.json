@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.272",
+  "at": "2027-01-02T13:30Z",
+  "new": [
+   "Live: a list of all named in the zone, the nearest first, in the small window and on the map. Press one and the way leads there"
+  ]
+ },
+ {
   "v": "0.1.271",
   "at": "2027-01-02T13:22Z",
   "new": [
