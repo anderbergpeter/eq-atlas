@@ -15,7 +15,7 @@
   { "title": "A bottle", "steps": [
    {"do": "Talk to the drunkard", "at": [["a drunkard", "gfaydark", [431, 390]]], "say": ["Hail, a drunkard"], "note": "Walks between three platforms."},
    {"do": "Buy an elven wine from any [barkeep] in Kelethin", "at": [["", "gfaydark", [429, 392]]], "get": ["Elven Wine"]},
-   {"do": "Give the wine to the drunkard", "at": [["a drunkard", "gfaydark", [431, 390]]], "give": ["Elven Wine"], "say": ["What shocking experience?"], "get": ["The way in to Bandit Sisters"], "note": "From here it goes on as Bandit Sisters."}
+   {"do": "Give the wine to the drunkard", "at": [["a drunkard", "gfaydark", [431, 390]]], "give": ["Elven Wine"], "say": ["What shocking experience?"], "get": ["The way in to Bandit Sisters"], "note": "From here it goes on as {Bandit Sisters|bandit-sisters}."}
   ] }
  ]
 }

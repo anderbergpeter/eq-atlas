@@ -18,7 +18,7 @@
    {"do": "Talk to Ulrich McMannus", "at": [["Ulrich McMannus", "qey2hh1", [-3793, -2353]]], "say": ["Hail, Ulrich McMannus"], "optional": true, "note": "In the fishing village. Ulrich tells that the dog Frostbite can follow a smell."}
   ] },
   { "title": "The shirt", "steps": [
-   {"do": "Get a Lion Delight from Teria O`Danos", "at": [["Teria O`Danos", "halas", [-6, -33]]], "get": ["Lion Delight"], "note": "Do the quest Lion Meat Shipment. Lay the food deep in your bags, or you eat it."},
+   {"do": "Get a Lion Delight from Teria O`Danos", "at": [["Teria O`Danos", "halas", [-6, -33]]], "get": ["Lion Delight"], "note": "Do the quest {Lion Meat Shipment|lion-meat-shipment}. Lay the food deep in your bags, or you eat it."},
    {"do": "Give the food to Iceberg", "at": [["Iceberg", "everfrost", [2859, -1620]]], "give": ["Lion Delight"], "get": ["Sweaty Shirt"], "note": "The polar bear that follows Tundra Jack. Jack starts at the mark and runs fast south over the hills."}
   ] },
   { "title": "The hunt", "steps": [

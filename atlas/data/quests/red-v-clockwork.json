@@ -13,7 +13,7 @@
  "about": "They say that a broken clockwork has put itself together again and lives in the scrapyard. If you are lucky, its black box is worth a weapon that small warriors want.",
  "parts": [
   { "title": "The box", "steps": [
-   {"do": "Give the log to Drekon Vebnebber", "at": [["Drekon Vebnebber", "akanon", [866, -475]]], "say": ["what about red 5?"], "give": ["Daily Log"], "optional": true, "note": "The one with number 5663172, from the quest Series C Black Boxes. You can also go straight for Red V."},
+   {"do": "Give the log to Drekon Vebnebber", "at": [["Drekon Vebnebber", "akanon", [866, -475]]], "say": ["what about red 5?"], "give": ["Daily Log"], "optional": true, "note": "The one with number 5663172, from the quest {Series C Black Boxes|series-c-black-boxes}. You can also go straight for Red V."},
    {"do": "Kill Red V", "at": [["Red V", "akanon", [2020, -628]]], "get": ["Incomplete Blackbox"], "note": "Level 5, deep in the Mines of Malfunction. Comes about one time in four, in the place of an obsolete model, every eight minutes. Large people cannot stand up in there, and so not fight. The necromancers in the mines attack those they hate, so take the right hand wall."},
    {"do": "Kill obsolete models for four Blackbox Fragments", "at": [["obsolete model", "akanon", [2020, -532]], ["obsolete model", "akanon", [2083, -485]]], "get": ["Blackbox Fragment"], "note": "Level 3, in the same mines."},
    {"do": "Combine the four fragments in the box in [Ak'Anon]", "at": [["", "akanon"]], "give": ["Incomplete Blackbox", "Blackbox Fragment"], "get": ["Rusted Blackbox"], "note": "Wherever you are."},

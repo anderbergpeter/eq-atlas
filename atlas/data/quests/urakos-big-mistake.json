@@ -22,7 +22,7 @@
   { "title": "The butcher", "steps": [
    {"do": "Talk to Basher Nanrum", "at": [["Basher Nanrum", "grobb", [-7, -67]]], "say": ["Hail, Basher Nanrum", "Wheres the skeleton"], "note": "In a cave near the way in. Write it without the apostrophe, or Nanrum does not answer."},
    {"do": "Talk to [the skeleton beside the carver]", "at": [["a skeleton", "grobb", [377, -458]]], "say": ["Hail, a skeleton", "Come back to the closet"], "note": "On the platform of Carver Cagrek. Wants an ogre apron."},
-   {"do": "Give three Pickled Froglok and 10 gold to Chef Dooga", "at": [["Chef Dooga", "oggok", [201, -243]]], "give": ["Pickled Froglok", "10 gold"], "get": ["Ogre Butcher Apron"], "note": "In the tavern in Oggok. See Pickled Frogloks for how to make them, or buy them from a baker."},
+   {"do": "Give three Pickled Froglok and 10 gold to Chef Dooga", "at": [["Chef Dooga", "oggok", [201, -243]]], "give": ["Pickled Froglok", "10 gold"], "get": ["Ogre Butcher Apron"], "note": "In the tavern in Oggok. See {Pickled Frogloks|pickled-frogloks} for how to make them, or buy them from a baker."},
    {"do": "Buy a Ship in a Bottle from Clurg", "at": [["Clurg", "oggok", [262, -249]]], "get": ["Ship in a Bottle"], "note": "In the same tavern. You need it for the captain."},
    {"do": "Give the apron to [the skeleton beside the carver]", "at": [["a skeleton", "grobb", [377, -458]]], "give": ["Ogre Butcher Apron"], "get": ["The Butcher"]}
   ] },

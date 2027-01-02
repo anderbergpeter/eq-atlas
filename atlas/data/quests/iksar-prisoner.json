@@ -19,5 +19,5 @@
    {"do": "Give the icon to Arch Duke Xog", "at": [["Arch Duke Xog", "cabeast", [1014, -189]]], "give": ["Greenmist Icon"], "note": "Only if you want to see what happens: it is thrown away, and your name in Cabilis gets worse.", "optional": true}
   ] }
  ],
- "unsure": "The other way is to kill the prisoner and take the heart to Arch Duke Xog. That is a part of Trooper Scale Armor."
+ "unsure": "The other way is to kill the prisoner and take the heart to Arch Duke Xog. That is a part of {Trooper Scale Armor|trooper-scale-armor}."
 }

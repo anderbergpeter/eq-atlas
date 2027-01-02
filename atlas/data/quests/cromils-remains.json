@@ -13,7 +13,7 @@
  "about": "Gunlok Jure had a brother, Cromil, who now walks with an army of the dead on the plains of Karana. Bring the bones home, so that they can rest.",
  "parts": [
   { "title": "The bones", "steps": [
-   {"do": "Give four Bone Chips to Gunlok Jure", "at": [["Gunlok Jure", "kaladimb", [1315, 158]]], "give": ["Bone Chips"], "optional": true, "note": "Do the quest Bone Chips (Kaladim). If Gunlok likes you, you are told of Cromil afterwards."},
+   {"do": "Give four Bone Chips to Gunlok Jure", "at": [["Gunlok Jure", "kaladimb", [1315, 158]]], "give": ["Bone Chips"], "optional": true, "note": "Do the quest {Bone Chips (Kaladim)|bone-chips-kaladim}. If Gunlok likes you, you are told of Cromil afterwards."},
    {"do": "Kill the dwarf skeleton in South Karana", "at": [["a dwarf skeleton", "southkarana", [1397, 1082]], ["a putrid skeleton", "southkarana", [1397, 1082]]], "get": ["Dwarf Bones"], "note": "Rare. It comes in the place of a putrid skeleton in the camp of the undead. Watch out for Lord Grimrot and the cyclops that walks around there."},
    {"do": "Give the bones to Gunlok Jure", "at": [["Gunlok Jure", "kaladimb", [1315, 158]]], "give": ["Dwarf Bones"], "get": ["Spell: Hammer of Wrath"], "note": "Gunlok must like you at least a little (amiable). You also get experience and a better name in Kaladim."}
   ] }

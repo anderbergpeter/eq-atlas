@@ -10,7 +10,7 @@
  "rewards": ["Rat Pelt Cape", "Small Lantern", "Torch", "Malachite"],
  "source": "https://wiki.project1999.com/Rat_Pelts",
  "checked": "2026-12-29",
- "about": "There are rats in the mines of Kaladim, and Beno Targnarle of the warriors has no time for them. The pelts are worth a little to the one who has. It is the first step on the long way to the Eye of Stormhammer.",
+ "about": "There are rats in the mines of Kaladim, and Beno Targnarle of the warriors has no time for them. The pelts are worth a little to the one who has. It is the first step on the long way to {the Eye of Stormhammer|eye-of-stormhammer}.",
  "parts": [
   { "title": "The rats", "steps": [
    {"do": "Talk to Beno Targnarle", "at": [["Beno Targnarle", "kaladima", [84, 404]]], "say": ["Hail, Beno Targnarle", "Ponder what", "I will exterminate the rats"], "optional": true, "note": "In the north tower of the warriors' guild. Beno must like you at least a little (amiable)."},

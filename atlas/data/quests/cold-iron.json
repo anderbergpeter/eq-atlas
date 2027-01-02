@@ -22,7 +22,7 @@
   { "title": "Two heads", "steps": [
    {"do": "Kill the erudite traveler", "at": [["erudite traveler", "qeytoqrg", [3489, 1039]]], "get": ["Courier's Head", "Crate full of Ore"], "note": "Level 20, by the lake in Qeynos Hills. The crate weighs 30."},
    {"do": "Kill Eichvul", "at": [["Eichvul", "everfrost", [2816, -6278]]], "get": ["Supplier's Head", "Sealed Letter"], "note": "Level 22, in a tower near the way in to Permafrost. Two goblins come to help."},
-   {"do": "Give all four to Royal Guard Sheltuin", "at": [["Royal Guard Sheltuin", "paineel", [1308, 685]]], "give": ["Courier's Head", "Crate full of Ore", "Supplier's Head", "Sealed Letter"], "get": ["Leggings of Ridossan"], "note": "You also get experience and a better name with the heretics. The guilds of Erudin will like you less. The next part is Tunic of Ridossan Quest."}
+   {"do": "Give all four to Royal Guard Sheltuin", "at": [["Royal Guard Sheltuin", "paineel", [1308, 685]]], "give": ["Courier's Head", "Crate full of Ore", "Supplier's Head", "Sealed Letter"], "get": ["Leggings of Ridossan"], "note": "You also get experience and a better name with the heretics. The guilds of Erudin will like you less. The next part is {Tunic of Ridossan Quest|tunic-of-ridossan}."}
   ] }
  ]
 }

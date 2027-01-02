@@ -10,7 +10,7 @@
  "rewards": ["Bonethunder Staff"],
  "source": "https://wiki.project1999.com/Enchant_Bonethunder",
  "checked": "2026-12-30",
- "about": "The temple offers to fill the Bonethunder Staff with power again. The staff never runs dry on this server, so you only lose the money.",
+ "about": "The temple offers to fill {the Bonethunder Staff|bonethunder-staff} with power again. The staff never runs dry on this server, so you only lose the money.",
  "parts": [
   { "title": "Do not do this", "steps": [
    {"do": "Talk to Kasine Paegra", "at": [["Kasine Paegra", "qeynos", [-246, -477]]], "say": ["Will you please enchant bonethunder?"], "note": "In the Temple of Thunder."},

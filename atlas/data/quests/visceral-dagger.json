@@ -19,7 +19,7 @@
    {"do": "Kill the undead blacksmith for the hammer", "at": [["an undead blacksmith", "dalnir", [-46, -695]]], "get": ["Forge Hammer of Dalnir"], "note": "Level 25 to 27, on the third floor, in the room with three statues."},
    {"do": "Kill a kly imprecator for the sharp shard", "at": [["a kly imprecator", "dalnir", [205, -610]]], "get": ["Sharp Metal Shard"], "note": "At the altar in the church on the third floor."},
    {"do": "Kill a kly imprecator for the jagged shard", "at": [["a kly imprecator", "dalnir", [10, -155]]], "get": ["Jagged Metal Shard"], "note": "In the laboratory on the third floor, before the dining room."},
-   {"do": "Forge the dagger in [Dalnir]", "at": [["", "dalnir", [-230, 30]]], "give": ["Dagger Hilt", "Sharp Metal Shard", "Jagged Metal Shard", "Forge Hammer of Dalnir"], "get": ["The Visceral Dagger"], "note": "In the Grand Forge. It never fails. Shadow knights take the dagger to Lord Qyzar, see Crusader's Tests."}
+   {"do": "Forge the dagger in [Dalnir]", "at": [["", "dalnir", [-230, 30]]], "give": ["Dagger Hilt", "Sharp Metal Shard", "Jagged Metal Shard", "Forge Hammer of Dalnir"], "get": ["The Visceral Dagger"], "note": "In the Grand Forge. It never fails. Shadow knights take the dagger to Lord Qyzar, see {Crusader's Tests|crusaders-tests}."}
   ] }
  ]
 }

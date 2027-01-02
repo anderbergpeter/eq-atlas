@@ -13,7 +13,7 @@
  "about": "Harkin thinks there are better things to do than fetching ale for the guard. A note, for example, that could cost two men their heads if it is lost.",
  "parts": [
   { "title": "There and back", "steps": [
-   {"do": "Do Ale for Beur for [Beur Tenlah]", "at": [["Beur Tenlah", "freporte", [-332, -836]]], "optional": true, "note": "After the ale Harkin speaks up."},
+   {"do": "Do the quest {Ale for Beur|ale-for-beur} for [Beur Tenlah]", "at": [["Beur Tenlah", "freporte", [-332, -836]]], "optional": true, "note": "After the ale Harkin speaks up."},
    {"do": "Talk to Harkin Duskfoot", "at": [["Harkin Duskfoot", "freporte", [-331, -827]]], "say": ["Hail, Harkin Duskfoot", "What message?"], "get": ["Note to Janam"], "note": "In the tunnels under Freeport. The way in is behind the crates in the cellar of the Seafarer's Roost."},
    {"do": "Give the note to Janam Rekish", "at": [["Janam Rekish", "freportw", [-156, -725]]], "say": ["Hail, Janam Rekish"], "give": ["Note to Janam"], "get": ["Note to Harkin"], "note": "In front of the Theater of the Tranquil."},
    {"do": "Give the answer to Harkin Duskfoot", "at": [["Harkin Duskfoot", "freporte", [-331, -827]]], "give": ["Note to Harkin"], "get": ["6 copper"], "note": "The smugglers and the militia of Freeport will like you better."}

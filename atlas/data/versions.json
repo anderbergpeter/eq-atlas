@@ -1,5 +1,198 @@
 [
  {
+  "v": "0.1.256",
+  "at": "2027-01-02T08:37Z",
+  "new": [
+   "Live works in Firefox on a computer too, with the small window in newer versions. Firefox cannot remember the log, so it is chosen again at each visit",
+   "Gear: Load my gear follows the file of the game in Firefox too, until the page is left"
+  ]
+ },
+ {
+  "v": "0.1.255",
+  "at": "2027-01-02T08:06Z",
+  "new": [
+   "Gear: Load my gear remembers the file of the game. Write /outputfile inventory again, and what you wear there is put on here by itself. What you only try on is left alone. In Chrome and Edge on a computer",
+   "Gear: the box My gear no longer lies over the whole page"
+  ]
+ },
+ {
+  "v": "0.1.254",
+  "at": "2027-01-02T07:46Z",
+  "new": [
+   "A line that tells of Live and Gear the first time the map is open. It can be closed, and it does not come back"
+  ]
+ },
+ {
+  "v": "0.1.253",
+  "at": "2027-01-02T07:41Z",
+  "new": [
+   "The zone the map shows is counted with Live on too, as on every visit: only the name of the zone, never who or where. The text in Live says so"
+  ]
+ },
+ {
+  "v": "0.1.252",
+  "at": "2027-01-02T07:37Z",
+  "new": [
+   "The camera no longer stops with a fault when the figure it looks at is fetched anew",
+   "How far people get with Live is counted, in seven fixed words such as opened and got there. The log itself is never sent"
+  ]
+ },
+ {
+  "v": "0.1.251",
+  "at": "2027-01-02T07:23Z",
+  "new": [
+   "Yellow lines under the open sky, in all 51 open zones and oceans: to a named, a merchant, a quest person or a zone line, and in Live from where you stand",
+   "Yellow lines in 23 towns and keeps, from Freeport and Qeynos to Cabilis, Karnor's Castle and Kael Drakkel, with the teleporters",
+   "420 lines in the dungeons are mended: no longer over rocks nobody can climb, nor along the bottom of deep water",
+   "Where no way is known, you get the direction and the distance, as before",
+   "On a phone: those who stand by the sea, like Lodizal, are seen from above the water and no longer from under it"
+  ]
+ },
+ {
+  "v": "0.1.250",
+  "at": "2027-01-01T23:21Z",
+  "new": [
+   "Find the way through: the choices unfold right under the button, and the card stays where it is"
+  ]
+ },
+ {
+  "v": "0.1.249",
+  "at": "2027-01-01T23:05Z",
+  "new": [
+   "Live: the picture stands exactly where you stand and looks the way you go, as in the game",
+   "Live: the yellow line is plain to see behind walls too, in dashes",
+   "Siren's Grotto: the way from the Western Wastes to Cobalt Scar goes through the pool and over its edge, no longer over a rock",
+   "The way from Misty Thicket to Rivervale is open: no bank stands across it any more"
+  ]
+ },
+ {
+  "v": "0.1.248",
+  "at": "2027-01-01T22:45Z",
+  "new": [
+   "The ravine between the Dreadlands and the Burning Woods leads through, both ways",
+   "Qeynos Hills runs on into North Qeynos: the road and the walls meet, and the green line there is gone"
+  ]
+ },
+ {
+  "v": "0.1.247",
+  "at": "2027-01-01T22:39Z",
+  "new": [
+   "Live: the whole yellow line lies there from the one end of the zone to the other, and stays while you walk",
+   "Live: a little closer again, and without the ring in the picture"
+  ]
+ },
+ {
+  "v": "0.1.246",
+  "at": "2027-01-01T22:35Z",
+  "new": [
+   "Live: the small window over the game has a picture of its own, and goes on showing the way while you use the big map for something else",
+   "Live: the picture is steady and glides along at every /loc, it no longer zooms in and out"
+  ]
+ },
+ {
+  "v": "0.1.245",
+  "at": "2027-01-01T22:30Z",
+  "new": [
+   "Live looks down over the edge and up through the water where the way goes, from some steps behind you and with a wider view, and marks the next point in the picture",
+   "Live says how far to swim up, or how deep the drop is"
+  ]
+ },
+ {
+  "v": "0.1.244",
+  "at": "2027-01-01T22:25Z",
+  "new": [
+   "Live guides you as in a car: an arrow for the next turn, how many steps it is to it, what comes after, and the road ahead drawn small, also in the small window over the game"
+  ]
+ },
+ {
+  "v": "0.1.243",
+  "at": "2027-01-01T22:20Z",
+  "new": [
+   "Live leads you to the next zone or to a named: a yellow line from where you stand in the game, seen from your own eyes, with the way in words",
+   "Live: the small window over the game shows the same picture, also when the game covers the map",
+   "Live remembers your log file and starts by itself when you load the page again",
+   "Gear: set where your starting points went, so that strength, stamina and health are those of your own character"
+  ]
+ },
+ {
+  "v": "0.1.242",
+  "at": "2027-01-01T21:59Z",
+  "new": [
+   "Live rings softly before it speaks, and speaks also on computers that have no English voice of their own"
+  ]
+ },
+ {
+  "v": "0.1.241",
+  "at": "2027-01-01T21:55Z",
+  "new": [
+   "Live says aloud when one you have killed can be back, a minute before and when it is time. Voice turns it off",
+   "Live shows the damage a second of everybody in the fight, what the monster hit you for, and your last fights",
+   "Live: clocks for the raid monsters that are back after days, and a box to write the time yourself where we do not know it"
+  ]
+ },
+ {
+  "v": "0.1.240",
+  "at": "2027-01-01T21:51Z",
+  "new": [
+   "The tunnel between the Dreadlands and the Frontier Mountains leads all the way through, and the mountain over it is closed as in the game"
+  ]
+ },
+ {
+  "v": "0.1.239",
+  "at": "2027-01-01T21:45Z",
+  "new": [
+   "My gear, in Gear: write /outputfile inventory in the game and choose the file, and Gear shows what you wear. The advice then finds what is better in your own bags and bank first",
+   "Gear: choose \"only what I have already\" to see the best you can put on right now",
+   "Live says where the log file lies, and what to do when the game is under Program Files"
+  ]
+ },
+ {
+  "v": "0.1.238",
+  "at": "2027-01-01T21:33Z",
+  "new": [
+   "Live (beta), beside Gear: the map follows you while you play. Choose the log of your character, and the map goes to your zone, shows where you stand after /loc and which way you go, and who of the named lives near you",
+   "Live: the facts and the loot of a named when you /con it, a clock for when those you have killed are back, and where your corpse lies. Small window keeps it on top of the game",
+   "The log is read in your browser only. Nothing of it is sent or saved. It works in Chrome and Edge on a computer"
+  ]
+ },
+ {
+  "v": "0.1.237",
+  "at": "2027-01-01T21:26Z",
+  "new": [
+   "A quest that sends you to another quest now has its name as a link: one click opens it, and the arrow takes you back. Over 150 links, in the steps and in the notes",
+   "The fog of the game is thinner from the air, so that you see across zones like The Wakening Land. On foot it is as in the game",
+   "Isolde Winterveil stands on the road of the ice bridge and not inside the bridge, Guard Oystind on his bridge and not under it, and nine others have moved a few steps from steep slopes to even ground"
+  ]
+ },
+ {
+  "v": "0.1.236",
+  "at": "2027-01-01T21:09Z",
+  "new": [
+   "Gear: a small cross beside the name of a slot closes it, and no slot is chosen any more"
+  ]
+ },
+ {
+  "v": "0.1.235",
+  "at": "2027-01-01T21:05Z",
+  "new": [
+   "Gear: the boxes stand where the inventory of the game has them, so that one finds the same thing in the same place. The instruments of a bard and the bow of a ranger lie in the places for bags",
+   "Gear: two of the same can be worn where the game allows it, as two Singing Steel Bracers. 885 things were taken for LORE though they are not",
+   "Gear: 125 things that were missing, such as the Crafted Velium Battle Axe, the Fading Shadow Long Sword and the Sash of Infinite Blows, and the whole item window on 2,200 more",
+   "Gear: who searches in one slot also sees what goes in another, with its place: Breath of Harmony, for one, only goes in Primary"
+  ]
+ },
+ {
+  "v": "0.1.234",
+  "at": "2027-01-01T20:58Z",
+  "new": [
+   "The picture no longer freezes and goes black on a ladder: in Walk, climbing stopped everything at some of them, first seen on the way to the bank in Skyshrine",
+   "Should anything else ever go wrong in one picture, the map goes on with the next instead of standing still",
+   "The thin straight line in the sea around Iceclad Ocean and Erud's Crossing is gone",
+   "Gear: the search stays in one place right under the name of the slot, what one wears is shown below it, and an empty slot takes no room",
+   "Kunark, original look: no wood hangs in the air any more where a passage gives its ground to the next zone, as between the Dreadlands and Burning Woods"
+  ]
+ },
+ {
   "v": "0.1.233",
   "at": "2027-01-01T20:34Z",
   "new": [

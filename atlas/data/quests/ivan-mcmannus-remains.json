@@ -24,7 +24,7 @@
    {"do": "Pick up the skull in the river of [Everfrost Peaks]", "at": [["", "everfrost", [1580, -4485]]], "get": ["Barbarian Skull"], "note": "Deepest of the three."},
    {"do": "Kill the goblin diver", "at": [["goblin diver", "everfrost", [1523, -4504]]], "get": ["Barbarian Rib"], "note": "It is rare. Kill the ice goblins between the femur and the skull until it comes. They flee when they are hurt, so fight them up on the ice."},
    {"do": "Combine the four pieces in the box in [Everfrost Peaks]", "at": [["", "everfrost", [1405, -4570]]], "give": ["Box For Ivan's Remains", "Barbarian Femur", "Barbarian Jaw", "Barbarian Skull", "Barbarian Rib"], "get": ["Box of Remains"]},
-   {"do": "Give the box to Renth McLanis", "at": [["Renth McLanis", "halas", [367, -278]]], "give": ["Box of Remains"], "get": ["Purse", "Wrist Pouch"], "note": "You get one small thing at random. You also get experience and a better name in Halas. Renth then talks of a dangerous matter, which is the Langseax."}
+   {"do": "Give the box to Renth McLanis", "at": [["Renth McLanis", "halas", [367, -278]]], "give": ["Box of Remains"], "get": ["Purse", "Wrist Pouch"], "note": "You get one small thing at random. You also get experience and a better name in Halas. Renth then talks of a dangerous matter, which is {the Langseax|langseax}."}
   ] }
  ]
 }

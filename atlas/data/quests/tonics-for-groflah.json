@@ -14,7 +14,7 @@
  "parts": [
   { "title": "A round", "steps": [
    {"do": "Talk to Groflah Steadirt", "at": [["Groflah Steadirt", "freporte", [-211, -884]]], "say": ["Hail, Groflah Steadirt", "What celebration?", "What Tumpy Tonics?"], "note": "At the bar, some nights from 9 in the evening to 9 in the morning."},
-   {"do": "Brew a tonic, or get one from [Kaladim]", "at": [["", "kaladimb"]], "get": ["Tumpy Tonic"], "note": "It is made by brewing. See also the quest Tumpy Tonics in Kaladim."},
+   {"do": "Brew a tonic, or get one from [Kaladim]", "at": [["", "kaladimb"]], "get": ["Tumpy Tonic"], "note": "It is made by brewing. See also the quest {Tumpy Tonics|tumpy-tonics} in Kaladim."},
    {"do": "Give the tonic to Groflah Steadirt", "at": [["Groflah Steadirt", "freporte", [-211, -884]]], "give": ["Tumpy Tonic"], "get": ["1 to 3 gold"], "note": "The drink soon sends him out on the docks, alone."}
   ] }
  ]

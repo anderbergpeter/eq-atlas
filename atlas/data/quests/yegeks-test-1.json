@@ -17,7 +17,7 @@
    {"do": "Kill fire beetles for three eyes", "at": [["a fire beetle", "nektulos"]], "get": ["Fire Beetle Eye"], "note": "Level 2. About one in four has an eye."},
    {"do": "Kill decaying skeletons for three bone chips", "at": [["a decaying skeleton", "nektulos"]], "get": ["Bone Chips"], "note": "Level 1 and up, and they attack."},
    {"do": "Combine the six parts in the bag in [Nektulos Forest]", "at": [["", "nektulos"]], "give": ["Fire Beetle Eye", "Bone Chips"], "get": ["Bag of Eyes n Bones"], "note": "Wherever you are."},
-   {"do": "Give the full bag to Yegek B`Larin", "at": [["Yegek B`Larin", "neriakb", [-51, -1217]]], "give": ["Bag of Eyes n Bones"], "get": ["Iron Ration", "Torch", "4 silver"], "note": "You also get experience and a better name with the Indigo Brotherhood. Now you can go on with Yegek's Test, Part 2."}
+   {"do": "Give the full bag to Yegek B`Larin", "at": [["Yegek B`Larin", "neriakb", [-51, -1217]]], "give": ["Bag of Eyes n Bones"], "get": ["Iron Ration", "Torch", "4 silver"], "note": "You also get experience and a better name with the Indigo Brotherhood. Now you can go on with {Yegek's Test, Part 2|yegeks-test-2}."}
   ] }
  ]
 }

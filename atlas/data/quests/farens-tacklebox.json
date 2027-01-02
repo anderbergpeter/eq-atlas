@@ -16,7 +16,7 @@
    {"do": "Talk to Guard Beren", "at": [["Guard Beren", "qeynos", [-247, -145]]], "say": ["Hail, Guard Beren", "What dwarf?", "Who is Faren?"], "optional": true},
    {"do": "Talk to Faren", "at": [["Faren", "qeynos", [-173, 120]]], "say": ["Hail, Faren", "What happened to your tacklebox?"], "note": "At the end of the pier."},
    {"do": "Pick up the tackle in the harbour of [Qeynos]", "at": [["", "qeynos", [-147, 162]]], "get": ["Wooden Fishing Tackle"], "note": "On the bottom, just to the right of the pier. It looks like a small bag."},
-   {"do": "Give the tackle to Faren", "at": [["Faren", "qeynos", [-173, 120]]], "give": ["Wooden Fishing Tackle"], "get": ["Hurrieta's Tunic", "9 copper"], "note": "The guards and merchants of Qeynos will like you better. The tunic is used in Hurrieta's Tunic Quest."}
+   {"do": "Give the tackle to Faren", "at": [["Faren", "qeynos", [-173, 120]]], "give": ["Wooden Fishing Tackle"], "get": ["Hurrieta's Tunic", "9 copper"], "note": "The guards and merchants of Qeynos will like you better. The tunic is used in {Hurrieta's Tunic Quest|hurrietas-tunic}."}
   ] }
  ]
 }

@@ -10,7 +10,7 @@
  "rewards": ["Lion Delight"],
  "source": "https://wiki.project1999.com/Lion_Meat_Shipment_Quest",
  "checked": "2026-12-29",
- "about": "Teria O`Danos cooks lion in Halas, but the lions live on the plains of Karana. Fetch the next load of meat. The food you get for it is needed for the Langseax.",
+ "about": "Teria O`Danos cooks lion in Halas, but the lions live on the plains of Karana. Fetch the next load of meat. The food you get for it is needed for {the Langseax|langseax}.",
  "parts": [
   { "title": "The errand", "steps": [
    {"do": "Talk to Teria O`Danos", "at": [["Teria O`Danos", "halas", [-6, -33]]], "say": ["Hail, Teria O`Danos", "what lion roast?", "I will pick up your lion meat shipment."], "optional": true},

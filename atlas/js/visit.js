@@ -23,7 +23,7 @@ export function visit(app, test, said) {
   const send = () => { if (!list.length) return; const on3 = list.some((e) => e[4]) ? kind() : undefined, b = JSON.stringify({ id, v: window.V?.version, kit: matchMedia('(pointer: coarse)').matches ? 'phone' : 'computer', light: names[app.level + 1], test: test ? 1 : 0, on: on3, e: list.splice(0, 40) }); try { if (!navigator.sendBeacon('/api/visit', new Blob([b], { type: 'text/plain' }))) throw 0; } catch { fetch('/api/visit', { method: 'POST', body: b, keepalive: true }).catch(() => {}); } };
   const safe = (f) => (...a) => { try { f(...a); } catch {} }, add = (k, name = '', how = '', n = 0, x) => { if (list.length < 200) list.push(x ? [k, name, how, +n.toFixed(1), x] : [k, name, how, +n.toFixed(1)]); };
   // where one was and what one did, for a fault. What stands in the search box is taken out of it, should it have come along
-  const place = () => { const r = app.rig; if (!r) return ''; const p = r.foot ? app.cam.position : r.T; return app.mode === 'world' ? (r.foot || r.D < 5000 ? app.zoneHere(p.x, p.z) || '' : '') : app.zoneIn || ''; };
+  const place = () => { const r = app.rig; if (!r || app.ui?.live?.on /* where somebody plays is nobody's business */) return ''; const p = r.foot ? app.cam.position : r.T; return app.mode === 'world' ? (r.foot || r.D < 5000 ? app.zoneHere(p.x, p.z) || '' : '') : app.zoneIn || ''; };
   const state = () => { let zone = ''; try { zone = place(); } catch {} const r = app.rig; return { zone, did: !app.ready || app.busy ? 'loading' : r?.foot ? 'walking' : r?.anim || r?.free ? 'flying' : 'still', t: Math.round(performance.now() / 1000) }; };
   const plain = (t) => { const q = document.querySelector('#q')?.value.trim() || ''; return q.length > 1 ? String(t).split(q).join('…') : String(t); };
   const beat = () => { const t = performance.now(); if (on) used += (t - since) / 1000; since = t; if (used >= 1) { add('beat', '', '', used); used = 0; } };
@@ -45,6 +45,10 @@ export function visit(app, test, said) {
     wrap(u, 'mob', (e) => { if (e?.shop && e.id !== last) add('shop', last = e.id, how()); }); wrap(u.quests, 'at', (q) => { if (q?.id && q.id !== last) add('quest', last = q.id, how()); });
     // the levels switched on, and a card that says how something is made or all that a craft makes
     wrap(app.levels, 'set', (v) => { if (v) add('levels', '', how()); }); if (app.levels.on) add('levels'); let made = ''; wrap(u.crafts, '_from', (k) => { const c = u.crafts, s = k.startsWith('item:') ? k.slice(5) : ''; if (s && s !== made && (c.crafts.some((x) => x.id === s) || c.made.get(c.names.get(s))?.length)) add('craft', made = s, how()); });
-    // a zone counts when one has been in it, or close over it, for some seconds
+    // how far one gets with Live: one of seven words, and nothing out of the log
+    { const l = u.live, step = safe((w) => add('live', w)); if (l) { const d = l.did || []; l.did = { push: step }; for (const w of d) step(w); } }
+    // the line about Live and Gear: was it seen, and what was pressed in it. It can leave the page with Gear, so it is sent at once
+    { const l = u.tip, step = safe((w) => { add('tip', w); send(); }); if (l) { const d = l.did; l.did = { push: step }; for (const w of d) step(w); } }
+    // a zone counts when one has been in it, or close over it, for some seconds. With Live too, where it is the zone the map stands in: its name and nothing else
     setInterval(safe(() => { if (!on || app.busy) return; const r = app.rig, p = app.rig.foot ? app.cam.position : r.T, z = app.mode === 'world' ? (r.foot || r.D < 5000 ? app.zoneHere(p.x, p.z) : '') : app.zoneIn; if (z && z === now && z !== was) add('zone', was = z, how()); now = z || ''; }), 3000); }
 }

@@ -14,7 +14,7 @@
  "parts": [
   { "title": "The tunics", "steps": [
    {"do": "Talk to Treskar", "at": [["Treskar", "grobb", [483, -905]]], "say": ["Hail, Treskar", "I sent by Hukulk", "What other weak shadowknights"], "note": "In the shadow knights' guild, Night Keep."},
-   {"do": "Get three tunics from Bonlarg", "at": [["Bonlarg", "oggok"]], "get": ["Black Shadow Tunic"], "note": "Each new ogre shadow knight can earn one, see Greenblood Shadowknight Tunic. They can be traded."},
+   {"do": "Get three tunics from Bonlarg", "at": [["Bonlarg", "oggok"]], "get": ["Black Shadow Tunic"], "note": "Each new ogre shadow knight can earn one, see {Greenblood Shadowknight Tunic|greenblood-tunic}. They can be traded."},
    {"do": "Give the three tunics to Treskar", "at": [["Treskar", "grobb", [483, -905]]], "give": ["Black Shadow Tunic"], "get": ["A rusty weapon"], "note": "You also get experience and a better name with the shadow knights of Grobb. The Greenblood knights of Oggok will like you less."}
   ] }
  ]

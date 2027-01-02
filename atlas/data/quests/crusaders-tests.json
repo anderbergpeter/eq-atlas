@@ -13,7 +13,7 @@
  "about": "Iksar shadow knights climb eight steps, and each step has its own blade. It starts with a note in the bag and ends with six scrolls and a strange machine deep in Droga.",
  "parts": [
   { "title": "The newbie: Pawn's Khukri", "steps": [
-   {"do": "Give your guild summons to Arch Duke Xog", "at": [["Arch Duke Xog", "cabeast", [1014, -189]]], "give": ["Guild Summons"], "get": ["Pawn's Khukri"], "note": "In the Temple of Terror, the house of the shamans and the shadow knights. Lost the blade? The Penance gives a new one."}
+   {"do": "Give your guild summons to Arch Duke Xog", "at": [["Arch Duke Xog", "cabeast", [1014, -189]]], "give": ["Guild Summons"], "get": ["Pawn's Khukri"], "note": "In the Temple of Terror, the house of the shamans and the shadow knights. Lost the blade? {The Penance|the-penance} gives a new one."}
   ] },
   { "title": "The pawn: Knave's Khukri", "steps": [
    {"do": "Talk to Lord Gikzic", "at": [["Lord Gikzic", "cabeast", [1034, -165]]], "say": ["Hail, Lord Gikzic", "I am a knight in training.", "I wish to perform the test of a pawn."], "get": ["Sarnak Head Pack"]},
@@ -53,7 +53,7 @@
   ] },
   { "title": "The hero: Hero's Khukri", "steps": [
    {"do": "Talk to Lord Qyzar", "at": [["Lord Qyzar", "cabeast", [1005, -151]]], "say": ["What of the visceral dagger?"]},
-   {"do": "Make the dagger in [Dalnir]", "at": [["", "dalnir"]], "get": ["The Visceral Dagger"], "note": "The Visceral Dagger is a quest of its own here."},
+   {"do": "Make the dagger in [Dalnir]", "at": [["", "dalnir"]], "get": ["The Visceral Dagger"], "note": "{The Visceral Dagger|visceral-dagger} is a quest of its own here."},
    {"do": "Give the dagger and the khukri to Lord Qyzar", "at": [["Lord Qyzar", "cabeast", [1005, -151]]], "give": ["The Visceral Dagger", "Crusader's Khukri"], "get": ["Hero's Khukri"], "note": "You also get experience and a better name in Cabilis."}
   ] },
   { "title": "The lord: Lord of Pain's Khukri", "steps": [

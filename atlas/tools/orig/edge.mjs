@@ -8,11 +8,13 @@ export const EDGE = {
   ecommons: [[0, -4972, 1]], // West Commonlands has the same hills, and no gap in them
   eastwastes: [[0, -7030, 1]], // its copy of the tunnel to Kael Drakkel went on for 300 ft inside the real one
   oasis: [[2, 2352, -1]], // South Ro goes on under it
-  qeynos2: [[2, -1588.9, 1]], // the end of Qeynos Hills comes down to it there (RAMP)
+  qeynos2: [[2, -1599, 1]], // the end of Qeynos Hills comes down to it there (RAMP), and goes in under it for its last ten feet (LIP)
 };
 /** a hole in the ground, shut in by its own cliffs: nothing of the country round it may be seen over them (tools/eq/brim.mjs raises a rim there). The seam goes up to the back of the rim,
  *  and that of a neighbour, where it faces the hole, wears the same rock.  zone: { box: its square in its own feet, wall: the picture, ft: how large one is } */
 export const CLIFFS = { cauldron: { box: [-776, -1288, 2408, 1896], wall: 'caulstone.bmp', ft: 89 } };
+/** zones that end in under the lip of a neighbour: where that one has ground they lay no lid of turf over our land */
+export const TAKEN = new Set(['qeytoqrg']);
 export const beyond = (zone, off, x, z) => (EDGE[zone] || []).some(([k, at, side]) => ((k ? z - off[1] : x - off[0]) - at) * side < 0);
 /** the bank that shuts the sea of a zone in. In the game nobody comes near it; here it stood in the open sea, a green wall fifty feet high.  zone: [its picture, where: feet from the middle of the zone] */
 export const BANK = { erudnext: [/^dirt3und\./, (x, z) => x > 1115 && z > 1087 || x > 2690 || x > 270 && z < -830 || x > 95 && z < -1190],

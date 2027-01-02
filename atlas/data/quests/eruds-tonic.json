@@ -15,7 +15,7 @@
   { "title": "A kiss for the bookworm", "steps": [
    {"do": "Talk to Geoard Bluehawk", "at": [["Geoard Bluehawk", "erudnext", [-1175, -331]]], "say": ["Hail, Geoard Bluehawk", "What about Erud's Tonic?", "Can I have some Erud's Tonic?"], "optional": true, "note": "In BlueHawk's. Phloatin beside the bar gives you the hint."},
    {"do": "Buy Innoruuk's Kiss of Death from Geoard Bluehawk", "at": [["Geoard Bluehawk", "erudnext", [-1175, -331]]], "get": ["Innoruuk's Kiss of Death"], "note": "About 5 silver."},
-   {"do": "Give the bottle to Sinnkin Highbrow", "at": [["Sinnkin Highbrow", "erudnext", [-1053, -255]]], "give": ["Innoruuk's Kiss of Death"], "get": ["Erud's Tonic"], "note": "On the third floor of the library. You also get experience. The tonic is used in Exotic Drinks and Vasty Deep Water."}
+   {"do": "Give the bottle to Sinnkin Highbrow", "at": [["Sinnkin Highbrow", "erudnext", [-1053, -255]]], "give": ["Innoruuk's Kiss of Death"], "get": ["Erud's Tonic"], "note": "On the third floor of the library. You also get experience. The tonic is used in {Exotic Drinks|exotic-drinks} and {Vasty Deep Water|vasty-deep-water}."}
   ] }
  ]
 }

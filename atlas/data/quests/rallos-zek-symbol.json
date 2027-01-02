@@ -13,7 +13,7 @@
  "about": "Ogre shamans who have fed the god of war can go on to wear the god's sign. First the lizards have to lose the magic they are so proud of.",
  "parts": [
   { "title": "The first symbol", "steps": [
-   {"do": "Talk to Zulort", "at": [["Zulort", "oggok", [630, 983]]], "say": ["i bedder shaman"], "note": "In the shamans' guild. First do Froglock Tadpole Fleshies."},
+   {"do": "Talk to Zulort", "at": [["Zulort", "oggok", [630, 983]]], "say": ["i bedder shaman"], "note": "In the shamans' guild. First do {Froglock Tadpole Fleshies|tadpole-fleshies}."},
    {"do": "Kill lizardman mystics for three dolls and a bag", "at": [["a lizardman mystic", "feerrott"], ["a lizardman mystic", "rathemtn"]], "get": ["Mystic Doll", "Allize Volew Medicine Bag"], "note": "Level 3 to 11. Both are rare. You see the doll in the hand of the one who has it."},
    {"do": "Give the three dolls and the bag to Zulort", "at": [["Zulort", "oggok", [630, 983]]], "give": ["Mystic Doll", "Allize Volew Medicine Bag"], "get": ["Initiate Symbol of Rallos Zek"], "note": "Only ogre shamans of Rallos Zek can wear it. You also get experience and a better name with the shamans of Oggok."}
   ] }

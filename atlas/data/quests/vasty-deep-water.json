@@ -13,7 +13,7 @@
  "about": "A sister saved a brother from the executioner with a spell and a lie. Now he sells the holy water of Erudin in Qeynos, together with a halfling who has to go.",
  "parts": [
   { "title": "The brother who did not die", "steps": [
-   {"do": "Talk to Rarnan Lapice", "at": [["Rarnan Lapice", "erudnext", [-725, -85]]], "say": ["Hail, Rarnan Lapice", "I am a cleric of Quellious."], "optional": true, "note": "Outside the Temple of Divine Light. The same talk begins Library Book."},
+   {"do": "Talk to Rarnan Lapice", "at": [["Rarnan Lapice", "erudnext", [-725, -85]]], "say": ["Hail, Rarnan Lapice", "I am a cleric of Quellious."], "optional": true, "note": "Outside the Temple of Divine Light. The same talk begins {Library Book|library-book}."},
    {"do": "Talk to Tol Nicelot", "at": [["Tol Nicelot", "erudnext", [-1096, -232]]], "say": ["Hail, Tol Nicelot", "Did you know Moodoro?", "Who is Nolusia?"], "optional": true, "note": "In the library."},
    {"do": "Talk to Nolusia Finharn at night", "at": [["Nolusia Finharn", "erudnext", [-1110, -105]], ["Nolusia Finharn", "erudnint", [695, 651]]], "say": ["Hail, Nolusia Finharn", "Who is your brother?", "Who is Flynn?", "What business?", "What doppelganger?", "Yes, I will help."], "note": "Outside the Vasty Deep Inn at night. By day Nolusia is in the palace and does not talk about it."}
   ] },

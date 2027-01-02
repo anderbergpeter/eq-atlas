@@ -2,7 +2,7 @@
 // picture is then gone for good, since what lay on the card is not kept anywhere else. So the page starts itself again, once, where one was and a step lower. If that does not help within five
 // minutes it says what one can do, and never goes round in circles. After a stop Chrome may block 3D for the page ("Web page caused context loss and was blocked"): then a new start is in vain,
 // so the page asks first, and if the answer is no it says what to do and stays where it is.
-const K = 'norrath-lost', REST = 3e5, coarse = () => matchMedia('(pointer: coarse)').matches;
+const K = 'norrath-lost' + (/[?&]gps\b/.test(location.search) ? '-gps' : '') /* the small window of Live is a page within the page */, REST = 3e5, coarse = () => matchMedia('(pointer: coarse)').matches;
 const read = () => { try { return JSON.parse(sessionStorage.getItem(K)) || {}; } catch { return {}; } };
 /** kept for this tab only. False when the browser keeps nothing: then the page could not know that it has tried already, and does not start itself again */
 const keep = (m) => { try { const s = JSON.stringify(m); sessionStorage.setItem(K, s); return sessionStorage.getItem(K) === s; } catch { return false; } };

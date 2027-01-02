@@ -14,5 +14,17 @@
  "soldungb": { "on": true, "starts": [["lavastorm", ""], ["soldunga", "From the passage in the west"], ["soldunga", "From the passage in the middle"], ["soldunga", "From the passage far in the south"], ["soldunga", "From the passage in the north"]], "to": { "soldunga": { "2": "The passage in the west", "0": "The passage in the middle", "1": "The passage far in the south", "4": "The passage in the north" }, "lavastorm": { "0": "" } } },
  "templeveeshan": { "on": true, "starts": [["westwastes", ""], ["mischiefplane", ""]], "to": { "mischiefplane": { "0": "" } } },
  "thurgadina": { "on": true, "starts": [["greatdivide", ""], ["thurgadinb", "From the passage in the north"], ["thurgadinb", "From the passage in the south, far down"]], "to": { "thurgadinb": { "1": "The passage in the north", "0": "The passage in the south, far down" }, "greatdivide": { "0": "" } } },
- "warrens": { "on": true, "starts": [["stonebrunt", ""], ["paineel", ""]], "to": { "paineel": { "0": "" }, "stonebrunt": { "0": "" } } }
+ "warrens": { "on": true, "starts": [["stonebrunt", ""], ["paineel", ""]], "to": { "paineel": { "0": "" }, "stonebrunt": { "0": "" } } },
+ "freportw": { "on": true, "starts": [["ecommons", ""], ["freportn", ""], ["freporte", ""]], "to": {"freporte": {"0": ""}, "freportn": {"0": ""}, "ecommons": {"0": ""}} },
+ "freporte": { "on": true, "starts": [["nro", ""], ["freportw", ""]], "to": {"freportw": {"0": ""}, "airplane": {"0": ""}, "nro": {"0": ""}} },
+ "qeynos": { "on": true, "starts": [["qeynos2", ""], ["qcat", ""]], "to": {"qcat": {"0": ""}, "qeynos2": {"0": ""}} },
+ "qeynos2": { "on": true, "starts": [["qeytoqrg", ""], ["qeynos", ""], ["qcat", ""]], "to": {"qcat": {"0": ""}, "qeynos": {"0": ""}, "qeytoqrg": {"0": ""}} },
+ "felwithea": { "on": true, "starts": [["gfaydark", ""], ["felwitheb", ""]], "to": {"felwitheb": {"0": ""}, "gfaydark": {"0": ""}} },
+ "rivervale": { "on": true, "starts": [["misty", ""], ["kithicor", ""]], "to": {"kithicor": {"0": ""}, "misty": {"0": ""}} },
+ "highpass": { "on": true, "starts": [["eastkarana", ""], ["kithicor", ""], ["highkeep", ""]], "to": {"highkeep": {"0": "", "1": ""}, "kithicor": {"0": ""}, "eastkarana": {"0": ""}} },
+ "erudnext": { "on": true, "starts": [["tox", ""], ["erudnint", ""]], "to": {"erudnint": {"0": ""}, "tox": {"0": ""}} },
+ "paineel": { "on": true, "starts": [["tox", ""], ["warrens", ""], ["hole", ""]], "to": {"hole": {"0": ""}, "warrens": {"0": ""}, "tox": {"0": ""}} },
+ "cabeast": { "on": true, "starts": [["fieldofbone", ""], ["swampofnohope", ""], ["cabwest", ""]], "to": {"cabwest": {"0": ""}, "swampofnohope": {"0": ""}, "fieldofbone": {"0": ""}} },
+ "cabwest": { "on": true, "starts": [["lakeofillomen", ""], ["warslikswood", ""], ["cabeast", ""]], "to": {"cabeast": {"0": ""}, "warslikswood": {"0": ""}, "lakeofillomen": {"0": ""}} },
+ "kael": { "on": true, "starts": [["eastwastes", ""], ["wakening", ""]], "to": {"wakening": {"0": ""}, "eastwastes": {"0": ""}} }
 }

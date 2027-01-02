@@ -13,7 +13,7 @@
  "about": "After the first ten eyes the necromancers want rarer things: eyes from an island far to the west and tusks from the cold north. A long walk, but it pays with a spell.",
  "parts": [
   { "title": "The parts", "steps": [
-   {"do": "Talk to Noxhil V`Sek", "at": [["Noxhil V`Sek", "neriakc", [1303, -1255]]], "say": ["what other components?"], "get": ["Empty Chest"], "note": "Right after the last step of Fire Beetle Eyes."},
+   {"do": "Talk to Noxhil V`Sek", "at": [["Noxhil V`Sek", "neriakc", [1303, -1255]]], "say": ["what other components?"], "get": ["Empty Chest"], "note": "Right after the last step of {Fire Beetle Eyes|fire-beetle-eyes}."},
    {"do": "Kill Kerra Isle beetles for their eyes", "at": [["Kerra Isle beetle", "erudsxing", [-1200, 1315]]], "get": ["Kerra Isle Beetle Eye"], "note": "Level 2, but rare. Kerra spiders and snakes take their place, and the cat people of the island help them.", "unsure": "The wiki does not say how many eyes fill the chest."},
    {"do": "Combine the eyes in the chest in [Erud's Crossing]", "at": [["", "erudsxing"]], "give": ["Kerra Isle Beetle Eye"], "get": ["Beetle Eye Chest"], "note": "Wherever you are, as soon as you have enough."},
    {"do": "Kill a wooly mammoth", "at": [["a wooly mammoth", "everfrost", [2470, -3041]], ["a wooly mammoth", "everfrost", [1515, -6023]]], "get": ["Mammoth Tusks"], "note": "Level 22 to 36. Giant wooly spiders take their place. The elephants in South Karana can have tusks too."},

@@ -18,7 +18,7 @@
   ] },
   { "title": "The slayers", "steps": [
    {"do": "Kill the Slayer Captain", "at": [["Slayer Captain", "innothule", [110, 100]], ["a troll slayer", "innothule", [110, 100]]], "get": ["Frog Eye Necklace"], "note": "Level 14 to 16. Comes now and then in place of a troll slayer, level 7 to 11, every six minutes. The slayers have a necklace too, but mostly the plain one, which gives only 7 silver."},
-   {"do": "Give the captain's necklace to Emissary Glib", "at": [["Emissary Glib", "oggok"]], "give": ["Frog Eye Necklace"], "get": ["Forager Bag", "Hopper Spear", "Rusty Halberd", "Short Sword"], "note": "Ask Marda again to make Glib come. You get one of them. Now you can go on with Marda's Secret Mission."}
+   {"do": "Give the captain's necklace to Emissary Glib", "at": [["Emissary Glib", "oggok"]], "give": ["Frog Eye Necklace"], "get": ["Forager Bag", "Hopper Spear", "Rusty Halberd", "Short Sword"], "note": "Ask Marda again to make Glib come. You get one of them. Now you can go on with {Marda's Secret Mission|mardas-secret-mission}."}
   ] }
  ],
  "unsure": "The two necklaces have the same name. Identify shows which is the captain's."

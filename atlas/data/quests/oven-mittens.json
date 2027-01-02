@@ -15,7 +15,7 @@
   { "title": "The mittens", "steps": [
    {"do": "Talk to Carver Cagrek", "at": [["Carver Cagrek", "grobb", [377, -458]]], "say": ["Hail, Carver Cagrek", "What oven mittens?"], "optional": true, "note": "Near the bank and the shamans' guild, beside a dwarf on a hook."},
    {"do": "Kill frogloks in the swamp for three pieces of meat", "at": [["a froglok fisherman", "innothule"], ["a froglok", "innothule"]], "get": ["Froglok Meat"], "note": "Level 3 to 6, near the way into Guk."},
-   {"do": "Give the three meats and 10 gold to Carver Cagrek", "at": [["Carver Cagrek", "grobb", [377, -458]]], "give": ["Froglok Meat", "10 gold"], "get": ["Grobb Oven Mittens"], "note": "Hand in things of one kind one by one, not in a stack. You also get experience and a better name with Da Bashers of Grobb. The mittens are used in Urako's Big Mistake."}
+   {"do": "Give the three meats and 10 gold to Carver Cagrek", "at": [["Carver Cagrek", "grobb", [377, -458]]], "give": ["Froglok Meat", "10 gold"], "get": ["Grobb Oven Mittens"], "note": "Hand in things of one kind one by one, not in a stack. You also get experience and a better name with Da Bashers of Grobb. The mittens are used in {Urako's Big Mistake|urakos-big-mistake}."}
   ] }
  ]
 }

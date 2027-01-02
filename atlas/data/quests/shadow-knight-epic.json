@@ -16,7 +16,7 @@
    { "do": "Give the tome to Duriek Bloodpool", "note": "Then hear what he needs.", "at": [["Duriek Bloodpool", "paineel", [905, -100]]], "say": ["What items?"], "give": ["Dusty Tome"], "optional": true }
   ] },
   { "title": "The Corrupted Ghoulbane", "steps": [
-   { "do": "Kill the froglok shin lord", "at": [["the froglok shin lord", "guktop", [-5, 288]]], "get": ["Ghoulbane"], "note": "He does not always come. Go on until he has the Ghoulbane. It is a rare drop. The quest The Sword of Nobility gives one too." },
+   { "do": "Kill the froglok shin lord", "at": [["the froglok shin lord", "guktop", [-5, 288]]], "get": ["Ghoulbane"], "note": "He does not always come. Go on until he has the Ghoulbane. It is a rare drop. The quest {The Sword of Nobility|sword-of-nobility} gives one too." },
    { "do": "Kill Fright, Dread or Terror", "at": [["Fright", "fearplane", [-636, -358]], ["Dread", "fearplane", [-635, -1201]], ["Terror", "fearplane", [200, -365]]], "get": ["Soul Leech, Dark Sword of Blood"], "note": "The great golems of the Plane of Fear, with a raid. Before the plane was remade, Cazic-Thule himself had the sword." },
    { "do": "Get the Blade of Abrogation", "note": "In the Plane of Sky. Many monsters there can have it, among them azaracks, gorgalasks and thunder spirits.", "at": [["", "airplane"]], "get": ["Blade of Abrogation"] },
    { "do": "Kill Rharzar", "note": "A drake, level 55, a rare spawn who circles a hill in the far south.", "at": [["Rharzar", "rathemtn", [-1146, 1046]]], "get": ["Drake Spine"] },

@@ -17,7 +17,7 @@
    {"do": "Kill [shadow wolves] for a pelt", "at": [["a shadow wolf", "ecommons", [645, 2508]], ["a shadow wolf", "nektulos", [2098, 626]]], "get": ["Shadow Wolf Pelt"], "note": "One for each silk, two for the large one."}
   ] },
   { "title": "Boots", "steps": [
-   {"do": "Give the flower from [the tomb|1] to Ssynthi", "at": [["Ssynthi", "mistmoore", [-55, 385]], ["", "mistmoore", [-25, 375]]], "get": ["Scepter"], "note": "See Solusek's Flower."},
+   {"do": "Give the flower from [the tomb|1] to Ssynthi", "at": [["Ssynthi", "mistmoore", [-55, 385]], ["", "mistmoore", [-25, 375]]], "get": ["Scepter"], "note": "See {Solusek's Flower|solusek-flower}."},
    {"do": "Kill a giant skeleton for the toe", "at": [["a giant skeleton", "rathemtn", [3650, 1515]]], "get": ["A skeletal toe"]},
    {"do": "Kill a shadowed man for the eye", "at": [["a shadowed man", "commons", [-839, 3746]], ["a shadowed man", "lavastorm", [-920, 735]], ["a shadowed man", "lfaydark", [1784, -505]], ["a shadowed man", "nektulos", [-1565, 788]]], "get": ["Eye of Shadow"]},
    {"do": "Sew the shadow silk at [a sewing kit]", "at": [["", "soltemple"]], "give": ["Shadow Wolf Pelt", "Silk Swatch", "Spell: Gather Shadows"], "get": ["Shadow Silk"], "note": "One scroll, one swatch and one pelt. Trivial at 36. Two spider silks make the swatch."},

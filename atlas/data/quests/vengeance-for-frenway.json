@@ -14,7 +14,7 @@
  "parts": [
   { "title": "The great bear", "steps": [
    {"do": "Talk to Frenway Marthank", "at": [["Frenway Marthank", "qrg", [-103, -303]]], "say": ["Hail, Frenway Marthank", "What bad news?", "What is Mammoth?"]},
-   {"do": "Kill Mammoth for the hide", "at": [["Mammoth", "qrg", [225, -180]]], "get": ["Mammoth's Hide"], "note": "Level 20 to 25, in the cave behind the waterfall. Surefall Glade will hate you for it. The hand-in only mends a part of that. If you find the Bayle List II, keep it for the Bonethunder Staff or The Bayle List."},
+   {"do": "Kill Mammoth for the hide", "at": [["Mammoth", "qrg", [225, -180]]], "get": ["Mammoth's Hide"], "note": "Level 20 to 25, in the cave behind the waterfall. Surefall Glade will hate you for it. The hand-in only mends a part of that. If you find the Bayle List II, keep it for {the Bonethunder Staff|bonethunder-staff} or {The Bayle List|the-bayle-list}."},
    {"do": "Give the hide to Frenway Marthank", "at": [["Frenway Marthank", "qrg", [-103, -303]]], "give": ["Mammoth's Hide"], "get": ["6 gold and 6 silver"], "note": "Surefall Glade and the guards of Qeynos will like you better."}
   ] }
  ],

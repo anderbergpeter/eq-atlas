@@ -7,7 +7,7 @@
 import { DurableObject } from 'cloudflare:workers';
 import page from './numbers.mjs';
 const no = (s, t = null) => new Response(t, { status: s, headers: { 'cache-control': 'no-store' } }), ok = () => no(204);
-const KIND = new Set(['start', 'ready', 'zone', 'quest', 'shop', 'error', 'lost', 'nogl', 'beat', 'hide', 'show', 'end', 'from', 'gear', 'levels', 'craft']), HOW = new Set(['walk', 'fly', 'search', 'map', '']);
+const KIND = new Set(['start', 'ready', 'zone', 'quest', 'shop', 'error', 'lost', 'nogl', 'beat', 'hide', 'show', 'end', 'from', 'gear', 'levels', 'craft', 'live', 'tip']), TIP = new Set(['shown', 'live', 'gear', 'close']) /* the line that tells of Live and Gear */, LIVE = new Set(['open', 'file', 'again', 'loc', 'way', 'there', 'small']) /* how far somebody gets with Live. Nothing out of the log comes here, and nothing but these words gets in */, HOW = new Set(['walk', 'fly', 'search', 'map', '']);
 const id = (v) => typeof v === 'string' && /^[a-z0-9-]{1,64}$/.test(v) ? v : '', num = (v, max) => Number.isFinite(+v) ? Math.max(0, Math.min(max, +v)) : 0;
 /** what is told of a fault, and only of one: words out of these lists, and nothing else gets in */
 const BROWSER = new Set(['Chrome', 'Edge', 'Firefox', 'Safari', 'Opera', 'Samsung', 'app', 'other']), SYSTEM = new Set(['Windows', 'Mac', 'iOS', 'Android', 'Linux', 'ChromeOS', 'other']), INSIDE = new Set(['Discord', 'Facebook', 'Reddit', 'Instagram', 'TikTok', 'Twitter', 'Snapchat', 'other app']), DID = new Set(['loading', 'still', 'flying', 'walking']), BAD = new Set(['error', 'lost', 'nogl']);
@@ -31,7 +31,7 @@ async function body(req, most) { if (+(req.headers.get('content-length') || 0) >
 const more = (on, x, k) => { const o = Array.isArray(on) ? on : [], y = x && typeof x === 'object' ? x : {}; return [of(BROWSER, o[0]), of(SYSTEM, o[1]), of(INSIDE, o[2]), file(y.file), stack(y.stack), id(y.zone), of(DID, y.did), k === 'error' ? '' : card(y.card)]; };
 async function visit(req, env) { const q = await body(req, 8000); if (!q || !id(q.id) || q.id.length < 16 || !Array.isArray(q.e)) return no(400);
   const own = await who(req, env).catch((e) => { note(env, 'visit', e); return ''; }) /* the visit counts all the same, only not as a different visitor */, land = /^[A-Z]{2}$/.test(req.cf?.country || '') ? req.cf.country : '', kit = q.kit === 'phone' ? 'phone' : 'computer', light = /^[A-Za-z ]{1,12}$/.test(q.light) ? q.light : '', v = /^\d+\.\d+\.\d+$/.test(q.v) ? q.v : '', test = q.test ? 'test' : '';
-  for (const e of q.e.slice(0, 40)) { if (!Array.isArray(e) || !KIND.has(e[0])) continue; const [k, name, how, n] = e;
+  for (const e of q.e.slice(0, 40)) { if (!Array.isArray(e) || !KIND.has(e[0]) || e[0] === 'live' && !LIVE.has(e[1]) || e[0] === 'tip' && !TIP.has(e[1])) continue; const [k, name, how, n] = e;
     env.VISITS.writeDataPoint({ indexes: [`${q.id.slice(0, 36).padEnd(36)} ${crypto.randomUUID().slice(0, 8)}`] /* a key of its own for each: several with the same key in one call are thinned out by the store, and a fault went missing */, blobs: [k, own, land, kit, light, v, BAD.has(k) ? fault(name) : k === 'from' || k === 'gear' ? of(FROM, name) || 'other' : id(name), HOW.has(how) ? how : '', test, ...(BAD.has(k) ? more(q.on, e[4], k) : [])], doubles: [num(n, 86400), BAD.has(k) ? num(e[4]?.t, 86400) : 0] }); }
   return ok(); }
 
