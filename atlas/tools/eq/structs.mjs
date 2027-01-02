@@ -29,8 +29,8 @@ function skirt(meshes, outside, floor) {
 // The client stores two kinds of light in every wall: how much daylight reaches it, and the light of the torches near it.
 // Packed as [torches 8 bits][daylight 4 bits][hue 4 bits: 0 blue .. 7 white .. 15 amber]
 const BARE = 0xff | 15 << 8 | 7 << 12, pack = (r, g, b, a) => { const m = Math.max(r, g, b); return Math.min(255, Math.round(m)) | Math.round(a / 17) << 8 | (m < 4 ? 7 : Math.max(0, Math.min(15, Math.round(7 + (r - b) / m * 8)))) << 12; }, light = (c) => pack(c >> 16 & 255, c >> 8 & 255, c & 255, c >>> 24);
-// fake walls, loose doors and webs that are things of their own, not part of the zone: let through where the client marks every face of them so (the fake walls of Velketor, the wall coverings in Nagafen's lair)
-const AIRY = /^(velkwall|wallcover|ksdoor|hbrkbar|web\d|ksweb)/, airy = (ms) => ms.every((m) => m.solid && m.solid.every((v) => v === 0));
+// fake walls, loose doors and webs that are things of their own, not part of the zone: let through where the client marks every face of them so (the fake walls of Velketor, the wall coverings in Nagafen's lair), and the water that drips from the roofs of the caves in Warsliks Woods, sheets a hundred feet high
+const AIRY = /^(velkwall|wallcover|ksdoor|hbrkbar|web\d|ksweb|drop\d)/, airy = (ms) => ms.every((m) => m.solid && m.solid.every((v) => v === 0));
 const upright = (P, m, t) => { const [a, b, c] = [0, 1, 2].map((q) => m.idx[t * 3 + q] * 3), u = [0, 1, 2].map((k) => P[b + k] - P[a + k]), w = [0, 1, 2].map((k) => P[c + k] - P[a + k]), n = [u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]]; return Math.abs(n[2]) < .5 * Math.hypot(...n); };
 /** light at a point, from the walls and floors around it: things carry none of their own */
 function glowMap(meshes) { const S = 16, M = new Map(); for (const m of meshes) if (m.col) for (let i = 0; i < m.col.length; i++) { const k = [0, 1, 2].map((q) => Math.floor(m.pos[i * 3 + q] / S)).join(); let l = M.get(k); if (!l) M.set(k, l = []); l.push(m.pos[i * 3], m.pos[i * 3 + 1], m.pos[i * 3 + 2], m.col[i]); }
