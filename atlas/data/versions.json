@@ -1,5 +1,12 @@
 [
  {
+  "v": "0.1.254",
+  "at": "2027-01-02T07:46Z",
+  "new": [
+   "A line that tells of Live and Gear the first time the map is open. It can be closed, and it does not come back"
+  ]
+ },
+ {
   "v": "0.1.253",
   "at": "2027-01-02T07:41Z",
   "new": [
