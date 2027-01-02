@@ -23,7 +23,7 @@
  "innothule": {"to":["feerrott","grobb","guktop","sro"],"no":["a-shadowed-man-innothule"]},
  "kerraridge": {"to":["tox"],"no":["shazda-asad","kerran-tiger-spahi"]},
  "kithicor": {"to":["commons","highpass","rivervale"],"no":[]},
- "lakeofillomen": {"to":["firiona","frontiermtns","warslikswood"],"no":["vorash","a-bloodgill-marauder","xenevorash","trooper-frogzin","a-sabertooth-kitten","a-sarnak-recruit"]},
+ "lakeofillomen": {"to":["cabwest","firiona","frontiermtns","warslikswood"],"no":["vorash","a-bloodgill-marauder","xenevorash","trooper-frogzin","a-sabertooth-kitten","a-sarnak-recruit"]},
  "lakerathe": {"to":["arena","rathemtn","southkarana"],"no":[]},
  "lavastorm": {"to":["najena","nektulos","soldunga","soldungb","soltemple","hateplane"],"no":["eejag"]},
  "lfaydark": {"to":["gfaydark","mistmoore","steamfont"],"no":[]},
