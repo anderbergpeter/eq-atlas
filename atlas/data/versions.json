@@ -1,5 +1,18 @@
 [
  {
+  "v": "0.1.267",
+  "at": "2027-01-02T11:56Z",
+  "new": [
+   "Live: the yellow line to Siren's Grotto in Cobalt Scar now goes the way one really gets there: along the shore, down under the cliff and up through the cave. It led up on the mountain before",
+   "Live: the line to Skyshrine is there from everywhere in Cobalt Scar, up the tower too",
+   "Live: on a straight stretch the arrow stays straight ahead, also when you swim high above the line. It told you to turn before",
+   "Live: whether your log is on, off or quiet stands beside the heading, and the Live button turns orange or red when nothing comes in",
+   "Small arrows along the yellow lines show which way to go",
+   "The arrow for a sharp turn is drawn right",
+   "From the Lake of Ill Omen one runs straight into Firiona Vie through the game's own gorge, and back"
+  ]
+ },
+ {
   "v": "0.1.266",
   "at": "2027-01-02T11:32Z",
   "new": [
