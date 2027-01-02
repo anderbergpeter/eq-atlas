@@ -24,7 +24,7 @@ export class Beyond {
   begin() { if (this.eye) this._part(this.here.back); }
   /** which part of the world is drawn now: the first zone's, or the second's */
   _part(b) { this.sow(b); this.part = b; this._guests(!b); }
-  sow(b) { const { w } = this.here, Z = this.app.W.zones, A = Z[w.a], B = Z[w.b], l = w.ax ?? 1, c = 1 - l; U.uBeyK.value = b ? 2 : 1; U.uBeyX.value = c; U.uBeyT.value.set(A.off[0] + w.d[0] - B.off[0], A.off[1] + w.d[1] - B.off[1]); if (b) U.uBey.value.set(0, 0, 0, B.off[l] + w.at - w.d[l]); else U.uBey.value.set(A.off[c] + w.x[0], A.off[c] + w.x[1], A.off[l] + w.side, A.off[l] + w.at); }
+  sow(b) { const { w } = this.here, Z = this.app.W.zones, A = Z[w.a], B = Z[w.b], l = w.ax ?? 1, c = 1 - l; U.uBeyK.value = b ? 2 : 1; U.uBeyX.value = c; U.uBeyT.value.set(A.off[0] + w.d[0] - B.off[0], A.off[1] + w.d[1] - B.off[1], A.y + w.d[2] - B.y); if (b) U.uBey.value.set(0, 0, 0, B.off[l] + w.at - w.d[l]); else U.uBey.value.set(A.off[c] + w.x[0], A.off[c] + w.x[1], A.off[l] + w.side, A.off[l] + w.at); }
   /** the second zone's own hills reach into the walls of the first one's copy */
   _guests(hide) { const a = this.app, z = this.here.w.b; for (const e of [a.oldground?.live.get(z), a.plants.old?.live.get(z), a.structs.live.get(z)]) for (const g of [e?.group, e?.sg]) if (g) { if (hide) { if (g.visible) { g.visible = false; (this.hid ||= []).push(g); } } } if (!hide) this._back(); }
   _back() { for (const g of this.hid || []) g.visible = true; this.hid = null; }
