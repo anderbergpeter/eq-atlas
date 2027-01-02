@@ -1,5 +1,61 @@
 [
  {
+  "v": "0.1.256",
+  "at": "2027-01-02T08:37Z",
+  "new": [
+   "Live works in Firefox on a computer too, with the small window in newer versions. Firefox cannot remember the log, so it is chosen again at each visit",
+   "Gear: Load my gear follows the file of the game in Firefox too, until the page is left"
+  ]
+ },
+ {
+  "v": "0.1.255",
+  "at": "2027-01-02T08:06Z",
+  "new": [
+   "Gear: Load my gear remembers the file of the game. Write /outputfile inventory again, and what you wear there is put on here by itself. What you only try on is left alone. In Chrome and Edge on a computer",
+   "Gear: the box My gear no longer lies over the whole page"
+  ]
+ },
+ {
+  "v": "0.1.254",
+  "at": "2027-01-02T07:46Z",
+  "new": [
+   "A line that tells of Live and Gear the first time the map is open. It can be closed, and it does not come back"
+  ]
+ },
+ {
+  "v": "0.1.253",
+  "at": "2027-01-02T07:41Z",
+  "new": [
+   "The zone the map shows is counted with Live on too, as on every visit: only the name of the zone, never who or where. The text in Live says so"
+  ]
+ },
+ {
+  "v": "0.1.252",
+  "at": "2027-01-02T07:37Z",
+  "new": [
+   "The camera no longer stops with a fault when the figure it looks at is fetched anew",
+   "How far people get with Live is counted, in seven fixed words such as opened and got there. The log itself is never sent"
+  ]
+ },
+ {
+  "v": "0.1.251",
+  "at": "2027-01-02T07:23Z",
+  "new": [
+   "Yellow lines under the open sky, in all 51 open zones and oceans: to a named, a merchant, a quest person or a zone line, and in Live from where you stand",
+   "Yellow lines in 23 towns and keeps, from Freeport and Qeynos to Cabilis, Karnor's Castle and Kael Drakkel, with the teleporters",
+   "420 lines in the dungeons are mended: no longer over rocks nobody can climb, nor along the bottom of deep water",
+   "Where no way is known, you get the direction and the distance, as before",
+   "On a phone: those who stand by the sea, like Lodizal, are seen from above the water and no longer from under it"
+  ]
+ },
+ {
+  "v": "0.1.250",
+  "at": "2027-01-01T23:21Z",
+  "new": [
+   "Find the way through: the choices unfold right under the button, and the card stays where it is"
+  ]
+ },
+ {
   "v": "0.1.249",
   "at": "2027-01-01T23:05Z",
   "new": [

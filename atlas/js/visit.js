@@ -45,6 +45,10 @@ export function visit(app, test, said) {
     wrap(u, 'mob', (e) => { if (e?.shop && e.id !== last) add('shop', last = e.id, how()); }); wrap(u.quests, 'at', (q) => { if (q?.id && q.id !== last) add('quest', last = q.id, how()); });
     // the levels switched on, and a card that says how something is made or all that a craft makes
     wrap(app.levels, 'set', (v) => { if (v) add('levels', '', how()); }); if (app.levels.on) add('levels'); let made = ''; wrap(u.crafts, '_from', (k) => { const c = u.crafts, s = k.startsWith('item:') ? k.slice(5) : ''; if (s && s !== made && (c.crafts.some((x) => x.id === s) || c.made.get(c.names.get(s))?.length)) add('craft', made = s, how()); });
-    // a zone counts when one has been in it, or close over it, for some seconds
+    // how far one gets with Live: one of seven words, and nothing out of the log
+    { const l = u.live, step = safe((w) => add('live', w)); if (l) { const d = l.did || []; l.did = { push: step }; for (const w of d) step(w); } }
+    // the line about Live and Gear: was it seen, and what was pressed in it. It can leave the page with Gear, so it is sent at once
+    { const l = u.tip, step = safe((w) => { add('tip', w); send(); }); if (l) { const d = l.did; l.did = { push: step }; for (const w of d) step(w); } }
+    // a zone counts when one has been in it, or close over it, for some seconds. With Live too, where it is the zone the map stands in: its name and nothing else
     setInterval(safe(() => { if (!on || app.busy) return; const r = app.rig, p = app.rig.foot ? app.cam.position : r.T, z = app.mode === 'world' ? (r.foot || r.D < 5000 ? app.zoneHere(p.x, p.z) : '') : app.zoneIn; if (z && z === now && z !== was) add('zone', was = z, how()); now = z || ''; }), 3000); }
 }
