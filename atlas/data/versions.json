@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.269",
+  "at": "2027-01-02T12:16Z",
+  "new": [
+   "Live: seen from above, the map turns and comes along as in a car. You are at the foot of it, and the goal is at the top",
+   "Live, outdoors: a flag stands at the goal and is seen from far off, with how far it is",
+   "Live, outdoors: the arrow points far ahead and not at the line beside you, so nobody is told to turn for running a little to one side"
+  ]
+ },
+ {
   "v": "0.1.268",
   "at": "2027-01-02T12:06Z",
   "new": [
