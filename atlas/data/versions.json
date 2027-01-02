@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.274",
+  "at": "2027-01-02T13:45Z",
+  "new": [
+   "Small window of Live: opens from above, and goes down to where you run when you choose where to be led",
+   "Small window of Live: the list of all named opens under those who live near you"
+  ]
+ },
+ {
   "v": "0.1.273",
   "at": "2027-01-02T13:40Z",
   "new": [
