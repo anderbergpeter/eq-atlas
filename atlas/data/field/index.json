@@ -1,4 +1,5 @@
 {
+ "arena": {"to":["lakerathe"],"no":[]},
  "beholder": {"to":["eastkarana","runnyeye"],"no":["lord-syrkl","lord-sviir","lord-soptyvr"]},
  "burningwood": {"to":["dreadlands","frontiermtns","skyfire"],"no":["korasal-klyseer"]},
  "butcher": {"to":["cauldron","gfaydark","kaladima"],"no":[]},
