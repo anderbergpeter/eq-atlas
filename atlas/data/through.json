@@ -20,5 +20,11 @@
  "qeynos": { "on": true, "starts": [["qeynos2", ""], ["qcat", ""]], "to": {"qcat": {"0": ""}, "qeynos2": {"0": ""}} },
  "qeynos2": { "on": true, "starts": [["qeytoqrg", ""], ["qeynos", ""], ["qcat", ""]], "to": {"qcat": {"0": ""}, "qeynos": {"0": ""}, "qeytoqrg": {"0": ""}} },
  "felwithea": { "on": true, "starts": [["gfaydark", ""], ["felwitheb", ""]], "to": {"felwitheb": {"0": ""}, "gfaydark": {"0": ""}} },
- "rivervale": { "on": true, "starts": [["misty", ""], ["kithicor", ""]], "to": {"kithicor": {"0": ""}, "misty": {"0": ""}} }
+ "rivervale": { "on": true, "starts": [["misty", ""], ["kithicor", ""]], "to": {"kithicor": {"0": ""}, "misty": {"0": ""}} },
+ "highpass": { "on": true, "starts": [["eastkarana", ""], ["kithicor", ""], ["highkeep", ""]], "to": {"highkeep": {"0": "", "1": ""}, "kithicor": {"0": ""}, "eastkarana": {"0": ""}} },
+ "erudnext": { "on": true, "starts": [["tox", ""], ["erudnint", ""]], "to": {"erudnint": {"0": ""}, "tox": {"0": ""}} },
+ "paineel": { "on": true, "starts": [["tox", ""], ["warrens", ""], ["hole", ""]], "to": {"hole": {"0": ""}, "warrens": {"0": ""}, "tox": {"0": ""}} },
+ "cabeast": { "on": true, "starts": [["fieldofbone", ""], ["swampofnohope", ""], ["cabwest", ""]], "to": {"cabwest": {"0": ""}, "swampofnohope": {"0": ""}, "fieldofbone": {"0": ""}} },
+ "cabwest": { "on": true, "starts": [["lakeofillomen", ""], ["warslikswood", ""], ["cabeast", ""]], "to": {"cabeast": {"0": ""}, "warslikswood": {"0": ""}, "lakeofillomen": {"0": ""}} },
+ "kael": { "on": true, "starts": [["eastwastes", ""], ["wakening", ""]], "to": {"wakening": {"0": ""}, "eastwastes": {"0": ""}} }
 }
