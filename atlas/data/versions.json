@@ -1,5 +1,13 @@
 [
  {
+  "v": "0.1.255",
+  "at": "2027-01-02T08:06Z",
+  "new": [
+   "Gear: Load my gear remembers the file of the game. Write /outputfile inventory again, and what you wear there is put on here by itself. What you only try on is left alone. In Chrome and Edge on a computer",
+   "Gear: the box My gear no longer lies over the whole page"
+  ]
+ },
+ {
   "v": "0.1.254",
   "at": "2027-01-02T07:46Z",
   "new": [
