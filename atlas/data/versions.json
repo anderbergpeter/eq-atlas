@@ -1,5 +1,14 @@
 [
  {
+  "v": "0.1.275",
+  "at": "2027-01-02T14:07Z",
+  "new": [
+   "Live: a red dot on the map marks whoever you are being led to, and as in the game a red pin stands right over the head",
+   "Live: consider an ordinary monster too, and see its level and what it drops",
+   "Live: the lists only hold those who have a place of their own. Who walks about or has several places to come up in is marked so, and the ordinary monsters are left out"
+  ]
+ },
+ {
   "v": "0.1.274",
   "at": "2027-01-02T13:51Z",
   "new": [
