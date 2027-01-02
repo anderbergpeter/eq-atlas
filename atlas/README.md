@@ -1,4 +1,4 @@
-# EQ Atlas
+# EQ Pilot
 
 The whole Project 1999 world as a single landscape in the browser. Zoom from all five continents down to the
 blades of grass, go down into the dungeons floor by floor, and step through the portals to the planes.
@@ -131,4 +131,4 @@ Under the open sky there are too many places to keep a way to each. There the pa
 - What players make (`data/crafts.json`, `data/craft-items.json`, `data/crafts/`; jewelcraft, blacksmithing, tailoring, brewing, fletching, alchemy, poison making, tinkering, pottery, baking, spell research and fishing): the recipes come from the database of [EQMacEmu](https://github.com/SecretsOTheP/EQMacEmu), and each was checked against [wiki.project1999.com](https://wiki.project1999.com), which decides where they differ.
 - Ground, bark, leaves and building materials in `tex/`: [Poly Haven](https://polyhaven.com) and [ambientCG](https://ambientcg.com), CC0.
 
-EQ Atlas is a free, unofficial fan project. It is not affiliated with or endorsed by Daybreak Game Company or Project 1999. EverQuest is a registered trademark of Daybreak Game Company LLC. The original textures and models belong to Daybreak Game Company; the rest are our own or CC0. The shapes of the zones are measured from the game and the design of the world belongs to its owners. If you hold rights to anything here and want it changed, use the Feedback button and we will fix it.
+EQ Pilot is a free, unofficial fan project. It is not affiliated with or endorsed by Daybreak Game Company or Project 1999. EverQuest is a registered trademark of Daybreak Game Company LLC. The original textures and models belong to Daybreak Game Company; the rest are our own or CC0. The shapes of the zones are measured from the game and the design of the world belongs to its owners. If you hold rights to anything here and want it changed, use the Feedback button and we will fix it.
