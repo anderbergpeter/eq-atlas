@@ -1,5 +1,30 @@
 [
  {
+  "v": "0.1.265",
+  "at": "2027-01-02T10:59Z",
+  "new": [
+   "Gear: the green button “Load my gear” is in the inventory window, at the far right of the bottom row"
+  ]
+ },
+ {
+  "v": "0.1.264",
+  "at": "2027-01-02T10:55Z",
+  "new": [
+   "Live and Gear: a guide for the first time. Say where your game is, and it shows only the steps you need, also when Windows has hidden the files"
+  ]
+ },
+ {
+  "v": "0.1.263",
+  "at": "2027-01-02T10:47Z",
+  "new": [
+   "The way from Butcherblock to Greater Faydark is as in the game: one winding gorge, level all the way, where there were 1,330 feet of made up hills",
+   "Butcherblock, Kaladim, Dagnor's Cauldron, the Estate of Unrest and Kedge Keep have moved closer to Greater Faydark, and the rest of Faydwer lies 40 feet lower",
+   "The winding way from Butcherblock down to Dagnor's Cauldron is as long as in the game, and Live finds it",
+   "One can no longer climb over the hills of Faydwer where the game has walls",
+   "Gear: the button “Load my gear” is green and stands beside the inventory, and its box opens there"
+  ]
+ },
+ {
   "v": "0.1.262",
   "at": "2027-01-02T10:35Z",
   "new": [
