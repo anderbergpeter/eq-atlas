@@ -4,6 +4,8 @@
 import { launch } from './cdp.mjs'; import path from 'node:path'; const A = process.env.A || 'http://127.0.0.1:8150/atlas/', want = process.argv.slice(2).map((s) => s.toLowerCase());
 /** from one mouth to the other along the middle, all in the first zone's own feet [x, z]; at: what to add for the other zone [x, y, z]; y: the height at either end, in its own zone; eye: where the two pictures are taken [x, y, z, heading] */
 const WAYS = [
+  { name: 'Misty Thicket - Rivervale', a: 'misty', b: 'rivervale', at: [-2702, 11, 491], y: [-8, 0], eye: [2585, -5, -401, -1.5708],
+    way: [[2420, -490], [2480, -490], [2536, -490], [2540, -430], [2550, -403], [2590, -401], [2625, -403], [2634, -430], [2636, -484], [2700, -490], [2780, -490]] },
   { name: 'Dreadlands - Frontier Mountains', a: 'dreadlands', b: 'frontiermtns', at: [-252, -485.5, 6120.5], y: [165, -340], eye: [3528, 138, -2284, -1.9],
     way: [[3386, -2130], [3386, -2190], [3390, -2240], [3384, -2290], [3382, -2335], [3402, -2364], [3440, -2378], [3468, -2362], [3482, -2332], [3498, -2300], [3528, -2280], [3560, -2298], [3584, -2325], [3584, -2390], [3582, -2424], [3600, -2475]] },
   { name: 'Dreadlands - Burning Woods', a: 'dreadlands', b: 'burningwood', at: [0, 1, 8454.5], y: [215, 200], eye: [800, 196, -3338, 0],
