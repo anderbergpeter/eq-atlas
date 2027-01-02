@@ -1,9 +1,19 @@
 [
  {
   "v": "0.1.270",
-  "at": "2027-01-02T12:56Z",
+  "at": "2027-01-02T12:57Z",
   "new": [
-   "Live: a golden pin stands at the goal, instead of the red flag"
+   "Live: a yellow line from every pass and zone entrance, also where there was none, as from Frontier Mountains down to Dreadlands",
+   "Live: a second, paler pin shows what you have to pass first, a cave or the way round a mountain",
+   "Live: steps and pin end where the game zones you, in every zone",
+   "Live: a button at the top of the map says whether the map follows you, and it follows you again when you zone",
+   "Live: between two /loc the picture runs over the hills as you do, and not through them",
+   "Live: a golden pin stands at the goal, and no clouds lie over the way from above",
+   "Small window: everything fits without a scrollbar, the arrow is always there, and you can choose somebody who lives near you as the goal",
+   "Small window and map keep a view of their own: as in the game in the one, from above in the other",
+   "Gear: takes race, class and level from your log when you have written /who, and has a Live button",
+   "You can walk between Burning Woods and Skyfire in the original look, and in and out of Cabilis by its gates to Warsliks Woods and the Swamp of No Hope",
+   "Nobody sticks on the rim of Mistmoore or in the tunnel to Unrest any more"
   ]
  },
  {
