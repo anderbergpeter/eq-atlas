@@ -9,7 +9,8 @@ import { U } from './gfx.js';
  *  begins (between that and the middle only the ravine is a's, what lies beside it belongs to others), hall: how far south and between which heights one is in the ravine, mid: the middle of the way. ax 0: the way runs east and west instead. Then a lies west of the middle, x is how wide it is from north to south, and
  *  at, side and hall go eastwards. from: where the ravine itself begins, when that is not where a's ground begins */
 export const WAYS = [{ a: 'burningwood', b: 'dreadlands', d: [0, 8454.5, 1], at: 5114.5, x: [240, 1328], side: 3975, hall: [6150, 130, 520], mid: 800 },
-  { a: 'greatdivide', b: 'eastwastes', d: [11810.2, 0, 0], at: 5110, x: [1450, 2160], side: 5110 /* nobody else has land beside it */, from: 4560, hall: [6200, 60, 430], mid: 1800, ax: 0 }];
+  { a: 'greatdivide', b: 'eastwastes', d: [11810.2, 0, 0], at: 5110, x: [1450, 2160], side: 5110 /* nobody else has land beside it */, from: 4560, hall: [6200, 60, 430], mid: 1800, ax: 0 },
+  { a: 'lakeofillomen', b: 'firiona', d: [7982.6, 0, 0], at: 4512, x: [-1960, -620], side: 4000, from: 3930, hall: [5500, 150, 520], mid: -1290, ax: 0 }];
 const FAR = 2950;
 export class Beyond {
   constructor(app) { this.app = app; this.eye = null; this.cam = new THREE.PerspectiveCamera(); this.fr = new THREE.Frustum(); this.m = new THREE.Matrix4(); this.T = new THREE.Vector3(); this.f = new THREE.Vector3(); this.sc = new THREE.OrthographicCamera(); app.shadows.more = (c, i, r, f, cast) => this._shade(c, i, r, f, cast); }
